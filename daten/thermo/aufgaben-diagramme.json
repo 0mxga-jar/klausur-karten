@@ -469,7 +469,7 @@
      "loesung": [
       {
        "titel": "a) Die vier Fehler",
-       "text": "1. **Zustand 1 liegt im Nassdampfgebiet.** Überhitzt heißt: rechts von der Taulinie, 5 K über der Verdampfungstemperatur.\n2. **2s liegt nicht senkrecht über 1.** Reversibel und adiabat heißt $s$ = konstant. Und der reale Punkt 2 muss **rechts** von 2s liegen, weil in der realen Verdichtung Entropie entsteht.\n3. **2 → 3 ist eine schräge Gerade quer durch das Gebiet.** Die Isobare fällt erst im Gas bis zur Taulinie auf 45 °C (enthitzen) und läuft dann **waagerecht** zur Siedelinie (kondensieren).\n4. **Die Drossel 3 → 4 ist senkrecht.** Das wäre eine ideale Turbine. Bei der Drossel bleibt $h$, und $s$ steigt: Die Linie geht nach **rechts** unten."
+       "text": "1. **Zustand 1 liegt im Nassdampfgebiet.** Überhitzt heißt: rechts von der Taulinie, 5 K über der Verdampfungstemperatur.\n2. **2s liegt nicht senkrecht über 1.** Reversibel und adiabat heißt $s$ = konstant. Und der reale Punkt 2 muss **rechts** von 2s liegen, weil in der realen Verdichtung Entropie entsteht. Im Bild liegt 2 dadurch sogar auf der Taulinie statt im überhitzten Gebiet. Wer das nennt, hat denselben Fehler gefunden.\n3. **2 → 3 ist eine schräge Gerade quer durch das Gebiet.** Die Isobare fällt erst im Gas bis zur Taulinie auf 45 °C (enthitzen) und läuft dann **waagerecht** zur Siedelinie (kondensieren).\n4. **Die Drossel 3 → 4 ist senkrecht.** Das wäre eine ideale Turbine. Bei der Drossel bleibt $h$, und $s$ steigt: Die Linie geht nach **rechts** unten."
       },
       {
        "titel": "a) So ist es richtig",
@@ -513,7 +513,7 @@
      "loesung": [
       {
        "titel": "a) Die drei Fehler",
-       "text": "1. **1 → 2 ist senkrecht.** Das wäre isentrop. Der Tank ist aber isochor: $v$ und $\\rho$ bleiben, nicht $s$. Beim Abkühlen geht Wärme hinaus und nimmt Entropie mit, $s$ sinkt. Die Linie läuft nach **links unten**. Senkrecht ist die Isochore nur im T,ρ- und im p,v-Diagramm.\n2. **2 → 3 läuft nach links.** Im Diagramm steht der Zustand dessen, was **im Tank bleibt**, pro Kilogramm. Der Rest wird immer dampfiger, $x$ und $s$ steigen. Die Linie läuft nach **rechts**.\n3. **Punkt 3 liegt auf der Siedelinie.** „Nur noch Sattdampf“ heißt $x = 1$, also auf der **Taulinie**. Auf der Siedelinie liegt das, was entnommen wurde."
+       "text": "1. **1 → 2 ist senkrecht.** Das wäre isentrop. Der Tank ist aber isochor: $v$ und $\\rho$ bleiben, nicht $s$. Beim Abkühlen geht Wärme hinaus und nimmt Entropie mit, $s$ sinkt. Die Linie läuft nach **links unten**. Senkrecht ist die Isochore nur im T,ρ- und im p,v-Diagramm.\n2. **2 → 3 läuft nach links.** Im Diagramm steht der Zustand dessen, was **im Tank bleibt**, pro Kilogramm. Der Rest wird immer dampfiger, $x$ und $s$ steigen. Die Linie läuft nach **rechts**.\n3. **Punkt 3 liegt auf der Siedelinie.** „Nur noch Sattdampf“ heißt $x = 1$, also auf der **Taulinie**. Auf der Siedelinie liegt das, was entnommen wurde.\n\nAuch richtig als Fehler: 1 und 2 liegen im Bild viel zu weit rechts, mitten im Nassdampfgebiet. Wohin sie gehören, klärt Teil b)."
       },
       {
        "titel": "b) So ist es richtig",

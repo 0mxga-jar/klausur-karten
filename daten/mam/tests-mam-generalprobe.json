@@ -1,0 +1,383 @@
+{
+ "art": "tests",
+ "id": "mam-tests-generalprobe",
+ "name": "Generalprobe",
+ "reihenfolge": 90,
+ "tests": [
+  {
+   "id": "MYT1",
+   "titel": "Generalprobe A, Teil 1",
+   "gruppe": "Generalprobe",
+   "minuten": 90,
+   "hinweis": "So nah an WiSe 25/26 wie möglich. Schreib sie zuerst.\n\n**Erlaubt: nur ein nicht programmierbarer Taschenrechner.** Kein eigenes Blatt, keine Formelsammlung. Skizzen auf Papier, Kriterien stehen in der Lösung.\n\n10 Aufgaben, 50 Punkte, also 1,8 min je Punkt. Bestanden ab 25 Punkten **in diesem Teil**.",
+   "slots": [
+    {
+     "typen": [
+      "MY01"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY02"
+     ],
+     "punkte": 3
+    },
+    {
+     "typen": [
+      "MY03"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY04"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY05"
+     ],
+     "punkte": 3
+    },
+    {
+     "typen": [
+      "MY06"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY07"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY08"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "MY09"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY10"
+     ],
+     "punkte": 6
+    }
+   ]
+  },
+  {
+   "id": "MYT2",
+   "titel": "Generalprobe A, Teil 2",
+   "gruppe": "Generalprobe",
+   "minuten": 90,
+   "hinweis": "So nah an WiSe 25/26 wie möglich. Schreib sie zuerst.\n\n**Erlaubt: nur ein nicht programmierbarer Taschenrechner.** Die Tabellen der Klausurbeilage (IR, NMR, Isotope) kannst du öffnen, sonst nichts. Ladung und ungepaartes Elektron immer an einem Atom zeichnen.\n\n8 Aufgaben, 50 Punkte, also 1,8 min je Punkt. Bestanden ab 25 Punkten **in diesem Teil**.",
+   "slots": [
+    {
+     "typen": [
+      "MY30"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "MY31"
+     ],
+     "punkte": 4.5
+    },
+    {
+     "typen": [
+      "MY32"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY33"
+     ],
+     "punkte": 15.5
+    },
+    {
+     "typen": [
+      "MY34"
+     ],
+     "punkte": 3
+    },
+    {
+     "typen": [
+      "MY35"
+     ],
+     "punkte": 7.5
+    },
+    {
+     "typen": [
+      "MY36"
+     ],
+     "punkte": 3.5
+    },
+    {
+     "typen": [
+      "MY37"
+     ],
+     "punkte": 6
+    }
+   ],
+   "anhang": "MSR16"
+  },
+  {
+   "id": "MYT3",
+   "titel": "Generalprobe B, Teil 1",
+   "gruppe": "Generalprobe",
+   "minuten": 90,
+   "hinweis": "Schwerer als echt: bekannte Verfahren in ungewohnter Verpackung. Wer hier 25 Punkte holt, ist gut vorbereitet.\n\n**Erlaubt: nur ein nicht programmierbarer Taschenrechner.** Kein eigenes Blatt, keine Formelsammlung. Skizzen auf Papier, Kriterien stehen in der Lösung.\n\n10 Aufgaben, 50 Punkte, also 1,8 min je Punkt. Bestanden ab 25 Punkten **in diesem Teil**.",
+   "slots": [
+    {
+     "typen": [
+      "MY11"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY12"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY13"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY14"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY15"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY16"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY17"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "MY18"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY19"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY20"
+     ],
+     "punkte": 4
+    }
+   ]
+  },
+  {
+   "id": "MYT4",
+   "titel": "Generalprobe B, Teil 2",
+   "gruppe": "Generalprobe",
+   "minuten": 90,
+   "hinweis": "Schwerer als echt: bekannte Verfahren in ungewohnter Verpackung. Wer hier 25 Punkte holt, ist gut vorbereitet.\n\n**Erlaubt: nur ein nicht programmierbarer Taschenrechner.** Die Tabellen der Klausurbeilage (IR, NMR, Isotope) kannst du öffnen, sonst nichts. Ladung und ungepaartes Elektron immer an einem Atom zeichnen.\n\n8 Aufgaben, 50 Punkte, also 1,8 min je Punkt. Bestanden ab 25 Punkten **in diesem Teil**.",
+   "slots": [
+    {
+     "typen": [
+      "MY38"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "MY39"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY40"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY41"
+     ],
+     "punkte": 15.5
+    },
+    {
+     "typen": [
+      "MY42"
+     ],
+     "punkte": 3
+    },
+    {
+     "typen": [
+      "MY43"
+     ],
+     "punkte": 6.5
+    },
+    {
+     "typen": [
+      "MY44"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "MY45"
+     ],
+     "punkte": 6
+    }
+   ],
+   "anhang": "MSR16"
+  },
+  {
+   "id": "MYT5",
+   "titel": "Generalprobe C, Teil 1",
+   "gruppe": "Generalprobe",
+   "minuten": 90,
+   "hinweis": "Andere Themenmischung, Niveau zwischen A und B.\n\n**Erlaubt: nur ein nicht programmierbarer Taschenrechner.** Kein eigenes Blatt, keine Formelsammlung. Skizzen auf Papier, Kriterien stehen in der Lösung.\n\n9 Aufgaben, 50 Punkte, also 1,8 min je Punkt. Bestanden ab 25 Punkten **in diesem Teil**.",
+   "slots": [
+    {
+     "typen": [
+      "MY21"
+     ],
+     "punkte": 8
+    },
+    {
+     "typen": [
+      "MY22"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY23"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY24"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "MY25"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY26"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "MY27"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY28"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY29"
+     ],
+     "punkte": 7
+    }
+   ]
+  },
+  {
+   "id": "MYT6",
+   "titel": "Generalprobe C, Teil 2",
+   "gruppe": "Generalprobe",
+   "minuten": 90,
+   "hinweis": "Andere Themenmischung, Niveau zwischen A und B.\n\n**Erlaubt: nur ein nicht programmierbarer Taschenrechner.** Die Tabellen der Klausurbeilage (IR, NMR, Isotope) kannst du öffnen, sonst nichts. Ladung und ungepaartes Elektron immer an einem Atom zeichnen.\n\n8 Aufgaben, 50 Punkte, also 1,8 min je Punkt. Bestanden ab 25 Punkten **in diesem Teil**.",
+   "slots": [
+    {
+     "typen": [
+      "MY46"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MY47"
+     ],
+     "punkte": 4.5
+    },
+    {
+     "typen": [
+      "MY48"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY49"
+     ],
+     "punkte": 15.5
+    },
+    {
+     "typen": [
+      "MY50"
+     ],
+     "punkte": 2.5
+    },
+    {
+     "typen": [
+      "MY51"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MY52"
+     ],
+     "punkte": 4.5
+    },
+    {
+     "typen": [
+      "MY53"
+     ],
+     "punkte": 6
+    }
+   ],
+   "anhang": "MSR16"
+  }
+ ]
+}

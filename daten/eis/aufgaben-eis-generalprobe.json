@@ -404,59 +404,59 @@
   {
    "id": "EY10",
    "titel": "Generalprobe A, Aufgabe 2.2",
-   "info": "16 P · etwa 27 min",
+   "info": "16 P · etwa 28 min",
    "rezept": "EZ25",
    "nurTest": true,
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Verdunstung, dann Bilanz der Raumluft",
-     "aufgabe": "**Lösemittel in der Werkstatt**\n\nIn einer Werkstatt steht ein offenes Tauchbecken mit Aceton (Stoff A), in dem Metallteile entfettet werden. Aceton verdunstet und verteilt sich in der Raumluft. Eine Lüftung führt saubere Luft zu und gleich viel Raumluft ab. Zu Beginn ($t = 0$) ist die Raumluft frei von Aceton. Die Konzentration in der Luft darf einen Grenzwert nicht überschreiten.\n\n![Werkstatt mit Tauchbecken, Zuluft und Abluft](img/ey-10-a.svg)\n\n**Annahmen**\n\n- Alle Stoff- und Betriebsdaten sind konstant, überall herrscht dieselbe Temperatur.\n- Alle Gase sind ideal.\n- Zwischen Acetonoberfläche und Beckenrand liegt eine ruhende Luftschicht der Höhe $\\Delta y$. Am Beckenrand ist die Acetonkonzentration vernachlässigbar klein.\n- Das Aceton ist mit Luft gesättigt. Direkt über dem Aceton ist die Luft mit Acetondampf gesättigt.\n- Die Raumluft ist ideal durchmischt. Aceton reagiert nicht.\n\nZuerst wird die Verdunstung im stationären Zustand betrachtet.\n\na) Welcher Transportvorgang findet in der ruhenden Luftschicht statt? Begründe mit den Annahmen. (2 P)\n\nb) Berechne den Stoffmengenstrom $\\dot N_A$ und den Massenstrom $\\dot M_A$ des verdunstenden Acetons. (5 P)\n\n*Zwischeneinstieg: Rechne ab hier mit $\\dot N_A = 6{,}5\\cdot10^{-4}\\,\\mathrm{mol/s}$ weiter.*\n\nNun wird der zeitliche Verlauf der Konzentration in der Raumluft betrachtet.\n\nc) Zeichne eine Skizze mit Systemgrenze und allen Stoffströmen und stelle eine Bilanz für Aceton in der Raumluft auf. (3 P)\n\nd) Formuliere die Differentialgleichung für $c_A(t)$ und nenne ein geeignetes Lösungsverfahren. Lösen musst du sie nicht. (2 P)\n\n*Zwischeneinstieg: Gehe von folgender Lösung aus:* $c_A(t)=\\dfrac{\\dot N_A}{\\dot V}\\left(1-e^{-\\dot V t/V}\\right)$\n\ne) Welche Konzentration herrscht nach einer Stunde? (1 P)\n\nf) Welche Konzentration stellt sich nach langer Zeit ein? Vergleiche mit dem Grenzwert und schlage eine Maßnahme vor. Begründe sie mit der Gleichung. (3 P)\n\n| Größe | Wert |\n|---|---|\n| Acetonoberfläche | $A=0{,}5\\,\\mathrm{m^2}$ |\n| Höhe der ruhenden Luftschicht | $\\Delta y=0{,}10\\,\\mathrm m$ |\n| Füllhöhe des Acetons | $h=0{,}25\\,\\mathrm m$ |\n| Raumvolumen | $V=150\\,\\mathrm{m^3}$ |\n| Zuluft = Abluft | $\\dot V=72\\,\\mathrm{m^3/h}$ |\n| Sättigungsdampfdruck bei $\\vartheta_U$ | $p_{A,S}=24\\,600\\,\\mathrm{Pa}$ |\n| Umgebungsdruck, Temperatur | $p=1\\,\\mathrm{bar}$, $\\vartheta_U=20\\,{}^\\circ\\mathrm C$ |\n| Diffusionskoeffizient in Luft | $D=1{,}1\\cdot10^{-5}\\,\\mathrm{m^2/s}$ |\n| Molmasse Aceton | $\\tilde M_A=58\\,\\mathrm{g/mol}$ |\n| Grenzwert in der Raumluft | $\\rho_{A,max}=1{,}2\\,\\mathrm{g/m^3}$ |\n| Gaskonstante | $\\tilde R=8{,}314\\,\\mathrm{J/(mol\\,K)}$ |",
-     "ergebnis": "a) einseitige Diffusion\n\nb) $\\dot N_A=6{,}37\\cdot10^{-4}\\,\\mathrm{mol/s}$, $\\dot M_A=3{,}70\\cdot10^{-5}\\,\\mathrm{kg/s}$ (etwa 133 g je Stunde)\n\nc) $V\\,\\dfrac{dc_A}{dt}=\\dot N_A-\\dot V\\,c_A$\n\nd) $\\dfrac{dc_A}{dt}+\\dfrac{\\dot V}{V}\\,c_A=\\dfrac{\\dot N_A}{V}$, z. B. Trennung der Variablen oder partikulärer Ansatz\n\ne) $0{,}0124\\,\\mathrm{mol/m^3}$ ($0{,}72\\,\\mathrm{g/m^3}$, noch unter dem Grenzwert)\n\nf) $0{,}0325\\,\\mathrm{mol/m^3}$ ($1{,}89\\,\\mathrm{g/m^3}$, **über** dem Grenzwert); mehr Lüftung (mindestens 113 m³/h) oder kleinerer Verdunstungsstrom",
+     "spielart": "CO₂ wandert nach unten und speist den Reaktor",
+     "aufgabe": "**Abwasser mit Rauchgas neutralisieren**\n\nAbwasser aus einem Betonwerk ist stark alkalisch. Es wird in einem abgedeckten Becken neutralisiert: Über dem Wasser strömt Abgas aus einem Zementofen, das Kohlendioxid (Stoff A) enthält. A wandert durch eine ruhende Gasschicht zur Wasseroberfläche, löst sich und wird im Wasser chemisch gebunden. Der Rest des Abgases gilt als Stickstoff (N). Die Reaktion läuft im ganzen Becken gleichmäßig nach 1. Ordnung ab, $\\dot\\gamma_A = -k_1c_A$. Zu Beginn ist im Wasser kein CO₂ gelöst.\n\n![Becken mit Abgasstrom, ruhender Gasschicht, Zulauf und Ablauf](img/ey-10-a.svg)\n\n**Annahmen**\n\n- Alle Stoff- und Betriebsdaten sind konstant, überall herrscht dieselbe Temperatur, alle Gase sind ideal.\n- Am oberen Rand der ruhenden Gasschicht hat das Abgas immer den Molanteil $\\tilde x_{A,o}$.\n- Direkt an der Wasseroberfläche wird CO₂ sofort aufgenommen, dort ist der Molanteil im Gas praktisch null.\n- Das Wasser ist mit Stickstoff gesättigt.\n- Das Becken ist ideal durchmischt, der Füllstand ist konstant. Das zulaufende Abwasser enthält kein CO₂.\n\nZuerst wird die Gasschicht im stationären Zustand betrachtet.\n\na) Welcher Transportvorgang findet in der ruhenden Gasschicht statt? Begründe mit den Annahmen. (2 P)\n\nb) Berechne den Stoffmengenstrom $\\dot N_A$ und den Massenstrom $\\dot M_A$, der in das Wasser übergeht. (5 P)\n\n*Zwischeneinstieg: Rechne ab hier mit $\\dot N_A = 0{,}090\\,\\mathrm{mol/s}$ weiter.*\n\nNun wird der zeitliche Verlauf der Konzentration im Wasser betrachtet.\n\nc) Zeichne eine Skizze mit Systemgrenze und allen Stoffströmen und stelle eine Bilanz für das gelöste CO₂ im Becken auf. (3 P)\n\nd) Formuliere die Differentialgleichung für $c_A(t)$ und nenne ein geeignetes Lösungsverfahren. Lösen musst du sie nicht. (2 P)\n\n*Zwischeneinstieg: Gehe von folgender Lösung aus:*\n\n$$c_A(t)=\\frac{\\dot N_A}{\\dot V+k_1V}\\left(1-e^{-\\left(\\frac{\\dot V}{V}+k_1\\right)t}\\right)$$\n\ne) Welche Konzentration herrscht nach 10 Minuten? (1 P)\n\nf) Welcher Anteil des aufgenommenen CO₂ wird im stationären Zustand durch die Reaktion gebunden? Gefordert sind 95 %. Schlage eine geänderte Prozessgröße vor (bei festem $k_1$) und begründe. (3 P)\n\n| Größe | Wert |\n|---|---|\n| Wasseroberfläche | $A=20\\,\\mathrm{m^2}$ |\n| Wasservolumen | $V=30\\,\\mathrm{m^3}$ |\n| Dicke der ruhenden Gasschicht | $\\Delta y=5{,}0\\,\\mathrm{cm}$ |\n| Molanteil CO₂ im Abgas | $\\tilde x_{A,o}=0{,}30$ |\n| Zulauf = Ablauf | $\\dot V=18\\,\\mathrm{m^3/h}$ |\n| Druck, Temperatur | $p=1\\,\\mathrm{bar}$, $\\vartheta=25\\,{}^\\circ\\mathrm C$ |\n| Diffusionskoeffizient im Gas | $D=1{,}6\\cdot10^{-5}\\,\\mathrm{m^2/s}$ |\n| Reaktionskonstante | $k_1=1{,}0\\cdot10^{-3}\\,\\mathrm{1/s}$ |\n| Molmasse CO₂, Wasser | $\\tilde M_A=44$, $\\tilde M_W=18\\,\\mathrm{g/mol}$ |\n| Gaskonstante | $\\tilde R=8{,}314\\,\\mathrm{J/(mol\\,K)}$ |",
+     "ergebnis": "a) einseitige Diffusion (nach unten)\n\nb) $\\dot N_A=0{,}092\\,\\mathrm{mol/s}$, $\\dot M_A=4{,}1\\cdot10^{-3}\\,\\mathrm{kg/s}$\n\nc) $V\\,\\dfrac{dc_A}{dt}=\\dot N_A-\\dot V\\,c_A-k_1c_AV$\n\nd) $\\dfrac{dc_A}{dt}+\\left(\\dfrac{\\dot V}{V}+k_1\\right)c_A=\\dfrac{\\dot N_A}{V}$, z. B. partikulärer Ansatz oder Variation der Konstanten\n\ne) $1{,}29\\,\\mathrm{mol/m^3}$\n\nf) 86 %, also zu wenig; kleinerer Volumenstrom (höchstens 5,7 m³/h) oder größeres Volumen (mindestens 95 m³)",
      "loesung": [
       {
        "titel": "a) Vorgang",
-       "text": "**Einseitige Diffusion** (Stefan-Strom). Acetondampf wandert durch die ruhende Luft nach oben. Die Luft kann insgesamt nicht nach unten wandern, weil das Aceton schon **mit Luft gesättigt** ist und keine mehr aufnimmt. Also $\\dot n_L=0$.\n\nDer zweite Punkt hängt an genau dieser Begründung. Das Stichwort in der Annahme ist „mit Luft gesättigt“."
+       "text": "**Einseitige Diffusion.** CO₂ wandert durch die ruhende Gasschicht nach unten und verschwindet im Wasser. Der Stickstoff kann nicht mit: Das Wasser ist schon **mit Stickstoff gesättigt** und nimmt keinen mehr auf. Also $\\dot n_N=0$.\n\nEs ist derselbe Fall wie bei einer Verdunstung, nur läuft der Strom in die andere Richtung."
       },
       {
        "titel": "b) Ansatz mit Trennung der Variablen",
-       "text": "Aus $\\dot n_A={}^{u}j_A+c_Au$ und $\\dot n_L=0$ folgt $\\dot n_A=\\dfrac{{}^{u}j_A}{1-\\tilde x_A}$, mit Fick:\n\n$$\\dot n_A=-\\frac{cD}{1-\\tilde x_A}\\,\\frac{d\\tilde x_A}{dy}$$\n\n$\\dot n_A$ ist über die Höhe konstant. Trennen und von der Oberfläche (1) bis zum Rand (2) integrieren:\n\n$$\\dot n_A=\\frac{cD}{\\Delta y}\\,\\ln\\frac{1-\\tilde x_{A2}}{1-\\tilde x_{A1}}$$\n\nSteht die fertige Formel auf deinem A4-Blatt, darfst du direkt hier beginnen."
+       "text": "Aus $\\dot n_A={}^{u}j_A+c_Au$ und $\\dot n_N=0$ folgt $\\dot n_A=\\dfrac{{}^{u}j_A}{1-\\tilde x_A}$. Mit Fick, $y$ zeigt vom Abgas zum Wasser:\n\n$$\\dot n_A=-\\frac{cD}{1-\\tilde x_A}\\,\\frac{d\\tilde x_A}{dy}$$\n\n$\\dot n_A$ ist über die Schicht konstant. Trennen und vom oberen Rand (1) bis zum Wasser (2) integrieren:\n\n$$\\dot n_A=\\frac{cD}{\\Delta y}\\,\\ln\\frac{1-\\tilde x_{A2}}{1-\\tilde x_{A1}}$$\n\n1 ist immer der **Start** des wandernden Stoffes. Das ist hier oben. Steht die Formel auf deinem A4-Blatt, darfst du direkt hier beginnen."
       },
       {
        "titel": "b) Randwerte und Gesamtkonzentration",
-       "text": "$$\\tilde x_{A1}=\\frac{p_{A,S}}{p}=\\frac{24\\,600}{100\\,000}=0{,}246$$\n\n$$\\tilde x_{A2}=0$$\n\n$$c=\\frac{p}{\\tilde RT}=\\frac{10^5}{8{,}314\\cdot293{,}15}=41{,}0\\,\\mathrm{mol/m^3}$$\n\nDruck in Pa, Temperatur in K."
+       "text": "Start oben: $\\tilde x_{A1}=0{,}30$. Ziel an der Wasseroberfläche: $\\tilde x_{A2}=0$.\n\n$$c=\\frac{p}{\\tilde RT}=\\frac{10^5}{8{,}314\\cdot298{,}15}=40{,}3\\,\\mathrm{mol/m^3}$$"
       },
       {
        "titel": "b) Zahlen",
-       "text": "$$\\begin{aligned}\\dot n_A&=\\frac{41{,}0\\cdot1{,}1\\cdot10^{-5}}{0{,}10}\\cdot\\ln\\frac1{1-0{,}246}\\\\&=1{,}27\\cdot10^{-3}\\,\\mathrm{mol/(m^2s)}\\end{aligned}$$\n\n$$\\dot N_A=\\dot n_A\\,A=6{,}37\\cdot10^{-4}\\,\\mathrm{mol/s}$$\n\n$$\\begin{aligned}\\dot M_A&=\\tilde M_A\\dot N_A=0{,}058\\cdot6{,}37\\cdot10^{-4}\\\\&=3{,}70\\cdot10^{-5}\\,\\mathrm{kg/s}\\end{aligned}$$\n\n**Vergleich:** Äquimolar gerechnet stünde statt des Logarithmus (0,282) einfach 0,246 da, das wären 13 % zu wenig. Bei diesem Molanteil ist die ln-Formel also nötig."
+       "text": "$$\\begin{aligned}\\dot n_A&=\\frac{40{,}3\\cdot1{,}6\\cdot10^{-5}}{0{,}05}\\cdot\\ln\\frac1{1-0{,}30}\\\\&=4{,}60\\cdot10^{-3}\\,\\mathrm{mol/(m^2s)}\\end{aligned}$$\n\n$$\\begin{aligned}\\dot N_A&=\\dot n_A\\,A=4{,}60\\cdot10^{-3}\\cdot20\\\\&=0{,}092\\,\\mathrm{mol/s}\\end{aligned}$$\n\n$$\\begin{aligned}\\dot M_A&=\\tilde M_A\\dot N_A=0{,}044\\cdot0{,}092\\\\&=4{,}1\\cdot10^{-3}\\,\\mathrm{kg/s}\\end{aligned}$$\n\n**Vergleich:** Äquimolar gerechnet stünde statt des Logarithmus (0,357) einfach 0,30 da, das wären 16 % zu wenig."
       },
       {
        "titel": "c) Bilanzraum und Bilanz",
-       "text": "Bilanziert wird die **Raumluft**, nicht das Becken.\n\n![Systemgrenze um die Raumluft mit drei Strömen](img/ey-10-l.svg)\n\n- hinein: $\\dot N_A$ aus dem Becken. Die Zuluft bringt nichts ($c_A=0$).\n- hinaus: $\\dot V\\,c_A$. Die Luft ist ideal durchmischt, also hat die Abluft dieselbe Konzentration wie der Raum.\n- Wandlung: keine Reaktion, also null.\n- Speicher: $\\dfrac{dN_{A,Raum}}{dt}=V\\,\\dfrac{dc_A}{dt}$\n\n$$V\\,\\frac{dc_A}{dt}=\\dot N_A-\\dot V\\,c_A$$"
+       "text": "Bilanziert wird das **Wasser** im Becken.\n\n![Systemgrenze um das Wasser mit allen Strömen](img/ey-10-l.svg)\n\n- hinein: $\\dot N_A$ durch die Oberfläche. Der Zulauf bringt nichts mit ($c_{A,zu}=0$).\n- hinaus: $\\dot V\\,c_A$ mit dem Ablauf (ideal durchmischt, also dieselbe Konzentration wie im Becken).\n- Wandlung: $\\dot\\gamma_AV=-k_1c_AV$, eine Senke.\n- Speicher: $V\\,\\dfrac{dc_A}{dt}$\n\n$$V\\,\\frac{dc_A}{dt}=\\dot N_A-\\dot V\\,c_A-k_1\\,c_A\\,V$$"
       },
       {
        "titel": "d) Differentialgleichung und Verfahren",
-       "text": "Durch $V$ teilen und ordnen:\n\n$$\\frac{dc_A}{dt}+\\frac{\\dot V}{V}\\,c_A=\\frac{\\dot N_A}{V},\\qquad c_A(0)=0$$\n\nLinear, 1. Ordnung, **inhomogen**, konstante Koeffizienten. Geeignet sind: partikulärer Ansatz (stationäre Lösung + homogene Lösung), Variation der Konstanten oder Trennung der Variablen nach der Substitution $\\theta=c_A-\\dot N_A/\\dot V$. Eines davon genügt."
+       "text": "Durch $V$ teilen und ordnen:\n\n$$\\frac{dc_A}{dt}+\\left(\\frac{\\dot V}{V}+k_1\\right)c_A=\\frac{\\dot N_A}{V}$$\n\n$$c_A(0)=0$$\n\nLinear, 1. Ordnung, **inhomogen**, konstante Koeffizienten. Geeignet sind: partikulärer Ansatz (stationäre Lösung + homogene Lösung), Variation der Konstanten oder Trennung der Variablen nach Abziehen des Endwerts. Eines davon genügt."
       },
       {
-       "titel": "e) Nach einer Stunde",
-       "text": "$\\dot V=72\\,\\mathrm{m^3/h}=0{,}02\\,\\mathrm{m^3/s}$, Zeitkonstante $\\tau=V/\\dot V=7500\\,\\mathrm s$.\n\n$$\\begin{aligned}c_A&=\\frac{6{,}5\\cdot10^{-4}}{0{,}02}\\left(1-e^{-3600/7500}\\right)\\\\&=0{,}0325\\cdot0{,}381=0{,}0124\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nIn Masse: $0{,}0124\\cdot58=0{,}72\\,\\mathrm{g/m^3}$. Noch unter 1,2 g/m³."
+       "titel": "e) Nach 10 Minuten",
+       "text": "$\\dot V=18\\,\\mathrm{m^3/h}=0{,}005\\,\\mathrm{m^3/s}$\n\n$$\\frac{\\dot V}{V}+k_1=\\frac{0{,}005}{30}+0{,}001=1{,}17\\cdot10^{-3}\\,\\mathrm{1/s}$$\n\n$$\\begin{aligned}c_A&=\\frac{0{,}090}{0{,}005+0{,}001\\cdot30}\\left(1-e^{-1{,}17\\cdot10^{-3}\\cdot600}\\right)\\\\&=2{,}57\\cdot0{,}503=1{,}29\\,\\mathrm{mol/m^3}\\end{aligned}$$"
       },
       {
-       "titel": "f) Langzeitwert",
-       "text": "Für $t\\to\\infty$ wird die e-Funktion null (oder in der Bilanz $dc_A/dt=0$ setzen):\n\n$$\\begin{aligned}c_{A,stat}&=\\frac{\\dot N_A}{\\dot V}=\\frac{6{,}5\\cdot10^{-4}}{0{,}02}\\\\&=0{,}0325\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\n$$\\begin{aligned}\\rho_{A,stat}&=\\tilde M_A\\,c_{A,stat}\\\\&=1{,}89\\,\\mathrm{g/m^3}>1{,}2\\,\\mathrm{g/m^3}\\end{aligned}$$\n\nDer Grenzwert wird nach etwa 2,1 Stunden überschritten. Die Messung nach einer Stunde wäre also trügerisch."
+       "titel": "f) Anteil der Reaktion",
+       "text": "Stationär geht alles, was hineinkommt, entweder mit dem Ablauf weg oder wird gebunden:\n\n$$\\dot N_A=\\dot V\\,c_{A,stat}+k_1c_{A,stat}V$$\n\n$$\\begin{aligned}\\text{Anteil}&=\\frac{k_1V}{\\dot V+k_1V}=\\frac{0{,}030}{0{,}005+0{,}030}\\\\&=85{,}7\\,\\%\\end{aligned}$$\n\nDie Konzentration kürzt sich heraus. (Mit Zahlen: $c_{A,stat}=2{,}57\\,\\mathrm{mol/m^3}$, im Ablauf gehen $0{,}005\\cdot2{,}57=0{,}0129\\,\\mathrm{mol/s}$ verloren.)"
       },
       {
-       "titel": "f) Maßnahmen",
-       "text": "Aus $c_{A,stat}=\\dot N_A/\\dot V$ folgen genau zwei Wege:\n\n- **Volumenstrom $\\dot V$ erhöhen**, nötig sind mindestens $\\dot V=\\dfrac{\\dot N_A\\tilde M_A}{\\rho_{A,max}}=0{,}0314\\,\\mathrm{m^3/s}=113\\,\\mathrm{m^3/h}$.\n- **Verdunstungsstrom $\\dot N_A$ senken:** Deckel oder kleinere Öffnung ($A$), Beckenrand höher ($\\Delta y$), Aceton kühlen ($p_{A,S}$).\n\nEin größerer Raum hilft **nicht**: $V$ steht nur in der Zeitkonstante, der Endwert bleibt gleich."
+       "titel": "f) Maßnahme",
+       "text": "Der Anteil wächst, wenn $k_1V/\\dot V$ wächst, also wenn das Wasser **länger im Becken bleibt**:\n\n- $\\dot V$ **kleiner**. Für 95 % muss $k_1V/\\dot V\\ge19$ sein, also $\\dot V\\le0{,}00158\\,\\mathrm{m^3/s}=5{,}7\\,\\mathrm{m^3/h}$.\n- $V$ **größer**, mindestens $19\\cdot0{,}005/0{,}001=95\\,\\mathrm{m^3}$.\n\n**Nicht** wirksam: weniger CO₂ im Abgas oder eine dickere Gasschicht. Das ändert $\\dot N_A$ und damit die Konzentration, aber nicht den Anteil."
       },
       {
-       "titel": "f) Passt die Annahme?",
-       "text": "In b) wurde $\\tilde x_{A2}=0$ am Beckenrand gesetzt, obwohl sich Aceton im Raum ansammelt. Das ist erlaubt: Der Molanteil im Raum ist höchstens $0{,}033/41=7{,}9\\cdot10^{-4}$, gegen 0,246 an der Oberfläche also nichts.\n\n**Typische Fehler:** g nicht in kg umgerechnet; $\\dot V$ in m³/h eingesetzt; in der Bilanz die Beckenoberfläche mit $A\\,dh/dt$ bilanziert; $V$ als Maßnahme genannt."
+       "titel": "f) Typische Fehler",
+       "text": "- In b) die Randwerte vertauscht, dann wird der Logarithmus negativ. Der Betrag stimmt, die Richtung musst du begründen.\n- g nicht in kg oder m³/h nicht in m³/s umgerechnet.\n- In c) einen Zulaufterm $\\dot V c_{A,zu}$ mit einer erfundenen Konzentration angesetzt oder $\\dot N_A$ vergessen, weil der Strom nicht durch ein Rohr kommt.\n- Die Reaktion mit Plus eingesetzt."
       },
       {
        "titel": "Bewertungsschema",
-       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** einseitige Diffusion\n- **a) 1 P:** Begründung: Aceton ist mit Luft gesättigt, $\\dot n_L=0$\n- **b) 1 P:** Ansatz $\\dot n_A={}^{u}j_A/(1-\\tilde x_A)$ bzw. ln-Formel\n- **b) 1 P:** $\\tilde x_{A1}=0{,}246$ und $\\tilde x_{A2}=0$\n- **b) 1 P:** $c$ aus dem idealen Gasgesetz\n- **b) 1 P:** $\\dot n_A$ bzw. $\\dot N_A$\n- **b) 1 P:** $\\dot M_A$ in kg/s\n- **c) 1 P:** Skizze mit Systemgrenze um die Raumluft\n- **c) 1 P:** beide Ströme eingezeichnet und benannt\n- **c) 1 P:** Bilanz mit Speicherterm\n- **d) 1 P:** DGL für $c_A$\n- **d) 1 P:** passendes Verfahren\n- **e) 1 P:** 0,0124 mol/m³ (Einheit für $\\dot V$ beachtet)\n- **f) 1 P:** stationärer Wert $\\dot N_A/\\dot V$\n- **f) 1 P:** Vergleich mit dem Grenzwert in gleicher Einheit\n- **f) 1 P:** Maßnahme mit Begründung aus der Gleichung\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
+       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** einseitige Diffusion\n- **a) 1 P:** Begründung: Wasser ist mit Stickstoff gesättigt, $\\dot n_N=0$\n- **b) 1 P:** Ansatz $\\dot n_A={}^{u}j_A/(1-\\tilde x_A)$ bzw. ln-Formel\n- **b) 1 P:** Randwerte 0,30 (oben) und 0 (Wasser) richtig zugeordnet\n- **b) 1 P:** $c$ aus dem idealen Gasgesetz\n- **b) 1 P:** $\\dot n_A$ bzw. $\\dot N_A$\n- **b) 1 P:** $\\dot M_A$ in kg/s\n- **c) 1 P:** Skizze mit Systemgrenze um das Wasser\n- **c) 1 P:** Strom durch die Oberfläche und Ablauf eingezeichnet, Reaktion im Inneren\n- **c) 1 P:** Bilanz mit Speicherterm und allen Vorzeichen\n- **d) 1 P:** DGL für $c_A$\n- **d) 1 P:** passendes Verfahren\n- **e) 1 P:** 1,29 mol/m³ (Einheit für $\\dot V$ beachtet)\n- **f) 1 P:** stationär: Anteil aus Reaktion und Ablauf gebildet\n- **f) 1 P:** 86 %, Vergleich mit 95 %\n- **f) 1 P:** Maßnahme mit Begründung (längere Verweilzeit)\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -571,7 +571,7 @@
   {
    "id": "EY13",
    "titel": "Generalprobe B, Aufgabe 1.1",
-   "info": "7 P · etwa 10 min",
+   "info": "7 P · etwa 9 min",
    "rezept": "EZ03",
    "nurTest": true,
    "varianten": [
@@ -616,7 +616,7 @@
   {
    "id": "EY14",
    "titel": "Generalprobe B, Aufgabe 1.2",
-   "info": "6 P · etwa 9 min",
+   "info": "6 P · etwa 8 min",
    "rezept": "EZ07",
    "nurTest": true,
    "varianten": [
@@ -743,7 +743,7 @@
   {
    "id": "EY17",
    "titel": "Generalprobe B, Aufgabe 1.5",
-   "info": "6 P · etwa 9 min",
+   "info": "6 P · etwa 8 min",
    "rezept": "EZ01",
    "nurTest": true,
    "varianten": [
@@ -791,32 +791,32 @@
     {
      "stufe": 3,
      "spielart": "Eine Rippe, zwei Umgebungen: Wendepunkt",
-     "aufgabe": "**Löffel im Tee**\n\nEin langer Edelstahllöffel steht seit einiger Zeit in heißem Tee. Der Teil von $z = 0$ bis $z_S$ ist eingetaucht, der Rest bis $z = L$ ragt in die kühle Raumluft. Im Tee ist der Wärmeübergang viel besser als in der Luft. Die Tee- und die Lufttemperatur ($\\vartheta_T$, $\\vartheta_L$) gelten als konstant. Die Temperatur im Löffel hängt nur von $z$ ab, beide Stirnflächen werden vernachlässigt, der Zustand ist stationär.\n\n![Löffel im Tee und leeres Diagramm](img/ey-18-a.svg)\n\na) Skizziere das Temperaturprofil im Löffel. Achte auf beide Enden, auf die Stelle $z_S$ und auf die Krümmung. (3 P)\n\nb) Statt des Edelstahllöffels nimmst du einen gleich geformten Silberlöffel, der die Wärme etwa 25-mal besser leitet. Ist das Griffende wärmer oder kälter? Begründe. (1 P)\n\nc) Kühlt der Tee mit Löffel schneller ab als ohne? Begründe. (1 P)",
-     "ergebnis": "a)\n\n![Musterskizze: Temperaturprofil im Löffel](img/ey-18-l.svg)\n\nb) wärmer\n\nc) ja, etwas schneller: Der Löffel ist eine Rippe, ein zusätzlicher Weg für die Wärme.",
+     "aufgabe": "**Fonduegabel**\n\nEine lange Fonduegabel aus Edelstahl (runder Stab) steht seit einiger Zeit in heißem Öl. Der Teil von $z = 0$ bis $z_S$ ist eingetaucht, der Rest bis $z = L$ ragt in die kühle Raumluft. Im Öl ist der Wärmeübergang viel besser als in der Luft. Die Öl- und die Lufttemperatur ($\\vartheta_{\\text{Öl}}$, $\\vartheta_L$) gelten als konstant. Die Temperatur in der Gabel hängt nur von $z$ ab, beide Stirnflächen werden vernachlässigt, der Zustand ist stationär.\n\n![Gabel im heißen Öl und leeres Diagramm](img/ey-18-a.svg)\n\na) Skizziere das Temperaturprofil in der Gabel. Achte auf beide Enden, auf die Stelle $z_S$ und auf die Krümmung. (3 P)\n\nb) Eine gleich geformte Gabel aus Aluminium leitet die Wärme etwa 16-mal besser. Ist ihr Griffende wärmer oder kälter? Begründe. (1 P)\n\nc) An welcher Stelle ist der Wärmestrom in der Gabel am größten? Begründe ohne Rechnung. (1 P)",
+     "ergebnis": "a)\n\n![Musterskizze: Temperaturprofil in der Gabel](img/ey-18-l.svg)\n\nb) wärmer\n\nc) genau an der Öloberfläche $z_S$",
      "loesung": [
       {
        "titel": "a) Zwei Rippen, die zusammenhängen",
-       "text": "Für beide Teile gilt dieselbe Gleichung wie für jede Rippe, nur mit verschiedener Umgebung:\n\n$$\\vartheta''=m^2\\,(\\vartheta-\\vartheta_{Umgebung})$$\n\n- **Im Tee** ist der Löffel kälter als der Tee: $\\vartheta-\\vartheta_T<0$, also **negative** Krümmung (∩). Der Löffel nimmt Wärme auf.\n- **In der Luft** ist er wärmer als die Luft: $\\vartheta-\\vartheta_L>0$, also **positive** Krümmung (∪). Er gibt Wärme ab.\n\nGenau an der Oberfläche $z_S$ wechselt die Krümmung das Vorzeichen: ein **Wendepunkt**."
+       "text": "Für beide Teile gilt dieselbe Gleichung wie für jede Rippe, nur mit verschiedener Umgebung:\n\n$$\\vartheta''=m^2\\,(\\vartheta-\\vartheta_{Umgebung})$$\n\n- **Im Öl** ist die Gabel kälter als das Öl: $\\vartheta-\\vartheta_{\\text{Öl}}<0$, also **negative** Krümmung (∩). Sie nimmt Wärme auf.\n- **In der Luft** ist sie wärmer als die Luft: $\\vartheta-\\vartheta_L>0$, also **positive** Krümmung (∪). Sie gibt Wärme ab.\n\nGenau an der Oberfläche $z_S$ wechselt die Krümmung das Vorzeichen: ein **Wendepunkt**."
       },
       {
        "titel": "a) Enden und Übergang",
-       "text": "- $z=0$ und $z=L$: keine Wärme über die Stirnflächen, also **waagerechte** Tangenten.\n- $z_S$: derselbe Löffel, dasselbe $\\lambda$, derselbe Querschnitt. Der Wärmestrom muss stetig sein, also auch die Steigung. **Kein Knick**, dort ist das Profil am steilsten.\n- Weil der Übergang im Tee viel besser ist, liegt der eingetauchte Teil nahe an $\\vartheta_T$. Das Griffende liegt noch über $\\vartheta_L$.\n\n![Musterskizze: Temperaturprofil im Löffel](img/ey-18-l.svg)"
+       "text": "- $z=0$ und $z=L$: keine Wärme über die Stirnflächen, also **waagerechte** Tangenten.\n- $z_S$: derselbe Stab, dasselbe $\\lambda$, derselbe Querschnitt. Der Wärmestrom muss stetig sein, also auch die Steigung. **Kein Knick**, dort ist das Profil am steilsten.\n- Weil der Übergang im Öl viel besser ist, liegt der eingetauchte Teil nahe an $\\vartheta_{\\text{Öl}}$. Das Griffende liegt noch über $\\vartheta_L$.\n\n![Musterskizze: Temperaturprofil in der Gabel](img/ey-18-l.svg)"
       },
       {
-       "titel": "b) Silberlöffel",
-       "text": "**Wärmer.** Großes $\\lambda$ macht $m=\\sqrt{\\alpha U/(\\lambda A_q)}$ klein, hier um den Faktor 5. Die Wärme kommt leichter bis ans Ende, das Profil im Griff wird flacher. Deshalb verbrennt man sich am Silberlöffel eher."
+       "titel": "b) Bessere Leitung",
+       "text": "**Wärmer.** Großes $\\lambda$ macht $m=\\sqrt{\\alpha U/(\\lambda A_q)}$ klein, hier um den Faktor 4. Die Wärme kommt leichter bis ans Ende, das Profil im Griff wird flacher. Deshalb haben gute Gabeln einen Holz- oder Kunststoffgriff."
       },
       {
-       "titel": "c) Löffel als Kühlrippe",
-       "text": "**Ja.** Zu den alten Wegen (Wand, Oberfläche) kommt ein weiterer dazu, parallel zu den anderen: Tee → Löffel → Luft. Parallele Wege erhöhen $kA$. Der Effekt ist klein, weil der Griff wenig Fläche hat und in ruhender Luft steht.\n\n**Typische Fehler:** Knick an der Teeoberfläche (den gäbe es nur bei verschiedenem $\\lambda$); ein Ende mit Steigung gezeichnet; im Tee exakt $\\vartheta_T$ bis zur Oberfläche, dann könnte der Löffel gar keine Wärme aufnehmen."
+       "titel": "c) Größter Wärmestrom",
+       "text": "**An der Öloberfläche $z_S$.** Von unten bis $z_S$ nimmt die Gabel überall Wärme auf, der Strom nach oben wächst also an. Ab $z_S$ gibt sie überall Wärme ab, der Strom nimmt wieder ab, bis er am Griffende null ist. Passend dazu ist das Profil bei $z_S$ am steilsten ($\\dot Q=-\\lambda A_q\\vartheta'$), genau am Wendepunkt.\n\n**Typische Fehler:** Knick an der Öloberfläche (den gäbe es nur bei verschiedenem $\\lambda$); ein Ende mit Steigung gezeichnet; im Öl exakt $\\vartheta_{\\text{Öl}}$ bis zur Oberfläche, dann könnte die Gabel gar keine Wärme aufnehmen."
       },
       {
        "titel": "Bewertungsschema",
-       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** beide Enden waagerecht, Werte zwischen $\\vartheta_T$ und $\\vartheta_L$, fallend nach oben\n- **a) 1 P:** im Tee ∩, in der Luft ∪\n- **a) 1 P:** bei $z_S$ stetig ohne Knick, dort am steilsten\n- **b) 1 P:** wärmer, weil $m$ kleiner bzw. Leitung besser\n- **c) 1 P:** ja, zusätzlicher paralleler Weg (Rippe)\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
+       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** beide Enden waagerecht, Werte zwischen Öl- und Lufttemperatur, fallend nach oben\n- **a) 1 P:** im Öl ∩, in der Luft ∪\n- **a) 1 P:** bei $z_S$ stetig ohne Knick, dort am steilsten\n- **b) 1 P:** wärmer, weil $m$ kleiner bzw. Leitung besser\n- **c) 1 P:** bei $z_S$: darunter Aufnahme, darüber Abgabe (oder: dort am steilsten)\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "Such dir nur die Teilaufgabe heraus, bei der du Punkte verloren hast.\n\n- **a):** Aufgabentyp „Rippen: Profile und Wirkung“ (ET23), Rezept „Rippen: Profil und Wirkung“ (EZ43), Karten EK067 (Deck „Skizzenregeln“); EK419 (Deck „Zusammenhänge“); EK138 (Deck „Formeln“)\n- **b):** Aufgabentyp „Rippen: Profile und Wirkung“ (ET23), Rezept „Rippen: Profil und Wirkung“ (EZ43), Karten EK223 (Deck „Vertiefung“)\n- **c):** Aufgabentyp „Ersatzschaltbild, kA, Maßnahmen“ (ET04), Rezept „Ersatzschaltbild und kA“ (EZ04), Karten EK222 (Deck „Vertiefung“); EK016 (Deck „Grundlagen“)"
+       "text": "Such dir nur die Teilaufgabe heraus, bei der du Punkte verloren hast.\n\n- **a):** Aufgabentyp „Rippen: Profile und Wirkung“ (ET23), Rezept „Rippen: Profil und Wirkung“ (EZ43), Karten EK067 (Deck „Skizzenregeln“); EK419 (Deck „Zusammenhänge“); EK138 (Deck „Formeln“)\n- **b):** Aufgabentyp „Rippen: Profile und Wirkung“ (ET23), Rezept „Rippen: Profil und Wirkung“ (EZ43), Karten EK223 (Deck „Vertiefung“)\n- **c):** Aufgabentyp „Momentaufnahme und Verfahren“ (ET22), Rezept „Momentaufnahme und Verfahren“ (EZ42), Karten EK419 (Deck „Zusammenhänge“); EK001 (Deck „Grundlagen“)"
       }
      ]
     }
@@ -825,7 +825,7 @@
   {
    "id": "EY19",
    "titel": "Generalprobe B, Aufgabe 1.7",
-   "info": "8 P · etwa 11 min",
+   "info": "8 P · etwa 10 min",
    "rezept": "EZ41",
    "nurTest": true,
    "varianten": [
@@ -866,7 +866,7 @@
   {
    "id": "EY20",
    "titel": "Generalprobe B, Aufgabe 1.8",
-   "info": "3 P · etwa 5 min",
+   "info": "3 P · etwa 4 min",
    "rezept": "EZ42",
    "nurTest": true,
    "varianten": [
@@ -962,53 +962,49 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Zwei Bilanzen, e-Funktion als Quelle",
-     "aufgabe": "**Reaktor mit Wärmeentwicklung**\n\nIn einem geschlossenen, gekühlten Rührkessel reagiert ein Stoff A in wässriger Lösung nach 1. Ordnung, $\\dot\\gamma_A = -k_1c_A$. Je Mol A wird die Wärme $\\Delta h_R$ frei. Der Kessel wird zur Zeit $t = 0$ mit der Konzentration $c_{A0}$ gefüllt, danach fließt nichts mehr zu oder ab. Ein Kühlmantel mit der konstanten Temperatur $\\vartheta_K$ nimmt Wärme auf. Zu Beginn hat der Inhalt ebenfalls die Temperatur $\\vartheta_K$.\n\n**Annahmen**\n\n- Der Inhalt ist ideal durchmischt, das Volumen bleibt konstant.\n- Alle Stoffwerte sind konstant. $k_1$ hängt nicht von der Temperatur ab.\n- Rührleistung und Wärmekapazität des Kessels werden vernachlässigt.\n\na) Stelle die Stoffbilanz für A auf, löse sie und gib $c_A(t)$ an. (3 P)\n\nb) Wie groß ist der Wärmestrom $\\dot Q_R$, den die Reaktion zu Beginn freisetzt? (1 P)\n\nc) Zeichne einen Bilanzraum mit allen Energieströmen. Leite die Differentialgleichung für die Übertemperatur $\\theta = \\vartheta - \\vartheta_K$ her, in der nur noch $\\theta$, $t$ und Konstanten vorkommen. Nenne ein Lösungsverfahren. (5 P)\n\n*Zwischeneinstieg: Gehe von folgender Lösung aus:*\n\n$$\\theta(t)=33{,}3\\,\\mathrm K\\cdot\\left(e^{-k_1t}-e^{-t/\\tau}\\right)$$\n\n$$\\tau=1000\\,\\mathrm s$$\n\nd) Zu welcher Zeit ist der Inhalt am wärmsten, und welche Temperatur hat er dann? (3 P)\n\ne) Die Kühlung fällt gleich zu Beginn aus. Welche Temperatur erreicht der Inhalt höchstens? Kommentiere das Ergebnis im Vergleich zu d). (2 P)\n\nf) Die Höchsttemperatur aus d) soll kleiner werden, $k_1$ liegt fest. Nenne zwei Größen, die du ändern kannst, und begründe die Richtung. (2 P)\n\n| Größe | Wert |\n|---|---|\n| Volumen | $V=2{,}0\\,\\mathrm{m^3}$ |\n| Masse des Inhalts | $M=2000\\,\\mathrm{kg}$ |\n| Wärmekapazität | $c=4000\\,\\mathrm{J/(kg\\,K)}$ |\n| Anfangskonzentration | $c_{A0}=2000\\,\\mathrm{mol/m^3}$ |\n| Reaktionskonstante | $k_1=4{,}0\\cdot10^{-4}\\,\\mathrm{1/s}$ |\n| Reaktionswärme | $\\Delta h_R=100\\,\\mathrm{kJ/mol}$ |\n| Kühlmantel | $kA=8{,}0\\,\\mathrm{kW/K}$, $\\vartheta_K=20\\,{}^\\circ\\mathrm C$ |\n| Molmasse von A | $\\tilde M_A=46\\,\\mathrm{g/mol}$ |",
-     "ergebnis": "a) $c_A=c_{A0}\\,e^{-k_1t}$\n\nb) $\\dot Q_R(0)=160\\,\\mathrm{kW}$\n\nc) $\\dfrac{d\\theta}{dt}+\\dfrac{\\theta}{\\tau}=S\\,e^{-k_1t}$ mit $\\tau=\\dfrac{Mc}{kA}=1000\\,\\mathrm s$, $S=\\dfrac{k_1c_{A0}V\\Delta h_R}{Mc}=0{,}02\\,\\mathrm{K/s}$\n\nd) $t_{max}=1527\\,\\mathrm s$ (etwa 25 min), $\\vartheta_{max}=30{,}9\\,{}^\\circ\\mathrm C$\n\ne) $\\vartheta_{ad}=70\\,{}^\\circ\\mathrm C$, Erwärmung fast fünfmal so groß\n\nf) z. B. $kA$ größer, $c_{A0}$ kleiner",
+     "spielart": "Zwei Bilanzen nacheinander, Resonanzfall",
+     "aufgabe": "**Schadstoffwelle durch zwei Becken**\n\nDas Regenwasser eines Industriegeländes fließt durch zwei gleich große Becken und dann in einen Fluss. Bei einem Unfall gelangen zur Zeit $t = 0$ plötzlich 20 kg eines löslichen Schadstoffs A in Becken 1 und verteilen sich dort sofort. Becken 2 ist zu diesem Zeitpunkt noch sauber. Das zulaufende Wasser ist immer sauber.\n\n![Zwei Becken hintereinander mit Zulauf und Ablauf](img/ey-22-a.svg)\n\n**Annahmen**\n\n- Beide Becken sind ideal durchmischt, die Füllstände sind konstant.\n- Der Schadstoff reagiert nicht und verdunstet nicht.\n- Gerechnet wird mit der Partialdichte $\\rho_A$ in g/m³.\n\na) Stelle die Massenbilanz für A in Becken 1 auf, löse sie und gib $\\rho_{A1}(t)$ mit Zahlenwert für die Anfangskonzentration an. (3 P)\n\nb) Zeichne Becken 2 als Bilanzraum mit allen Schadstoffströmen. Leite die Differentialgleichung für $\\rho_{A2}(t)$ her, in der nur noch $\\rho_{A2}$, $t$ und Konstanten vorkommen. Nenne ein Lösungsverfahren. (4 P)\n\n*Zwischeneinstieg: Für zwei gleich große Becken lautet die Lösung:*\n\n$$\\rho_{A2}(t)=\\rho_0\\,\\frac t\\tau\\,e^{-t/\\tau},\\qquad\\tau=\\frac{V}{\\dot V}$$\n\nc) Zeige durch Einsetzen, dass diese Funktion die Differentialgleichung und die Anfangsbedingung erfüllt. (2 P)\n\nd) Wann ist die Konzentration im Ablauf zum Fluss am höchsten, und wie hoch ist sie dann? Vergleiche mit dem Grenzwert. (3 P)\n\ne) Wie viel Prozent des Schadstoffs sind zu diesem Zeitpunkt schon im Fluss? (2 P)\n\nf) Wäre **ein** Becken mit $800\\,\\mathrm{m^3}$ bei demselben Unfall besser gewesen? Vergleiche die höchste Konzentration im Ablauf und ihren Zeitpunkt. (2 P)\n\n| Größe | Wert |\n|---|---|\n| Masse des Schadstoffs | $m_A=20\\,\\mathrm{kg}$ |\n| Volumen je Becken | $V=400\\,\\mathrm{m^3}$ |\n| Volumenstrom | $\\dot V=180\\,\\mathrm{m^3/h}$ |\n| Grenzwert im Ablauf | $\\rho_{A,max}=10\\,\\mathrm{g/m^3}$ |\n| Molmasse von A | $\\tilde M_A=94\\,\\mathrm{g/mol}$ |\n| Wassertiefe in den Becken | $h=2{,}5\\,\\mathrm m$ |",
+     "ergebnis": "a) $\\rho_{A1}=\\rho_0\\,e^{-t/\\tau}$ mit $\\rho_0=50\\,\\mathrm{g/m^3}$, $\\tau=8000\\,\\mathrm s$\n\nb) $\\dfrac{d\\rho_{A2}}{dt}+\\dfrac{\\rho_{A2}}{\\tau}=\\dfrac{\\rho_0}{\\tau}\\,e^{-t/\\tau}$, $\\rho_{A2}(0)=0$; Variation der Konstanten\n\nd) bei $t=\\tau=8000\\,\\mathrm s\\approx2{,}2\\,\\mathrm h$; $\\rho_{A2,max}=\\rho_0/e=18{,}4\\,\\mathrm{g/m^3}$, Grenzwert überschritten\n\ne) 26 %\n\nf) Nein: $25\\,\\mathrm{g/m^3}$, und zwar sofort bei $t=0$",
      "loesung": [
       {
-       "titel": "a) Stoffbilanz lösen",
-       "text": "Geschlossen: kein Zu- und Ablauf. Es bleibt nur die Wandlung:\n\n$$V\\,\\frac{dc_A}{dt}=-k_1\\,c_A\\,V\\;\\Rightarrow\\;\\frac{dc_A}{dt}=-k_1\\,c_A$$\n\nTrennung der Variablen, von $c_{A0}$ bis $c_A$:\n\n$$\\int\\frac{dc_A}{c_A}=-k_1\\int dt\\;\\Rightarrow\\;\\ln\\frac{c_A}{c_{A0}}=-k_1t$$\n\n$$c_A(t)=c_{A0}\\,e^{-k_1t}$$"
+       "titel": "a) Becken 1",
+       "text": "Zulauf sauber, Ablauf nimmt A mit, keine Reaktion:\n\n$$V\\,\\frac{d\\rho_{A1}}{dt}=0-\\dot V\\,\\rho_{A1}\\;\\Rightarrow\\;\\frac{d\\rho_{A1}}{dt}=-\\frac{\\rho_{A1}}{\\tau}$$\n\nTrennung der Variablen von $\\rho_0$ bis $\\rho_{A1}$:\n\n$$\\ln\\frac{\\rho_{A1}}{\\rho_0}=-\\frac t\\tau\\;\\Rightarrow\\;\\rho_{A1}=\\rho_0\\,e^{-t/\\tau}$$\n\nZahlen: $\\dot V=180\\,\\mathrm{m^3/h}=0{,}05\\,\\mathrm{m^3/s}$\n\n$$\\rho_0=\\frac{20\\,000\\,\\mathrm g}{400\\,\\mathrm{m^3}}=50\\,\\mathrm{g/m^3}$$\n\n$$\\tau=\\frac{400}{0{,}05}=8000\\,\\mathrm s$$"
       },
       {
-       "titel": "b) Wärmefreisetzung zu Beginn",
-       "text": "Umgesetzte Stoffmenge je Sekunde mal Wärme je Mol:\n\n$$\\begin{aligned}\\dot Q_R(0)&=k_1\\,c_{A0}\\,V\\,\\Delta h_R\\\\&=4\\cdot10^{-4}\\cdot2000\\cdot2\\cdot10^5=160\\,000\\,\\mathrm W\\end{aligned}$$\n\nDas sind 160 kW. $\\dot\\gamma_A$ ist negativ (A verschwindet), die Wärme ist aber eine **Quelle**, also positiv."
+       "titel": "b) Becken 2",
+       "text": "Was aus Becken 1 herausfließt, fließt in Becken 2 hinein. Der Zulauf ist also **zeitabhängig**:\n\n![Bilanzraum um Becken 2 mit Zulauf aus Becken 1](img/ey-22-b.svg)\n\n$$V\\,\\frac{d\\rho_{A2}}{dt}=\\dot V\\,\\rho_{A1}(t)-\\dot V\\,\\rho_{A2}$$\n\nJetzt das Ergebnis aus a) einsetzen und durch $V$ teilen:\n\n$$\\underline{\\frac{d\\rho_{A2}}{dt}+\\frac{\\rho_{A2}}{\\tau}=\\frac{\\rho_0}{\\tau}\\,e^{-t/\\tau}},\\qquad\\rho_{A2}(0)=0$$"
       },
       {
-       "titel": "c) Energiebilanz",
-       "text": "![Bilanzraum um den Kesselinhalt](img/ey-22-b.svg)\n\n- Speicher: $\\dfrac{dU}{dt}=M\\,c\\,\\dfrac{d\\vartheta}{dt}$\n- Stoffströme durch die Grenze: keine\n- Wärme an den Mantel: $kA\\,(\\vartheta-\\vartheta_K)$\n- Quelle: $\\dot Q_R(t)=k_1\\,c_A(t)\\,V\\,\\Delta h_R$\n\n$$M\\,c\\,\\frac{d\\vartheta}{dt}=-kA\\,(\\vartheta-\\vartheta_K)+k_1\\,c_A(t)\\,V\\,\\Delta h_R$$"
+       "titel": "b) Verfahren",
+       "text": "Linear, 1. Ordnung, inhomogen. Geeignet ist die **Variation der Konstanten**.\n\nMit einem partikulären Ansatz musst du aufpassen: Die Störfunktion $e^{-t/\\tau}$ ist selbst schon die homogene Lösung. Der einfache Ansatz $B\\,e^{-t/\\tau}$ gibt links null und scheitert. Man braucht $B\\,t\\,e^{-t/\\tau}$ (Resonanzfall). Daher kommt der Faktor $t$ in der Lösung."
       },
       {
-       "titel": "c) Beide Bilanzen verbinden",
-       "text": "Hier greifen die Bilanzen ineinander: $c_A(t)$ aus a) einsetzen. Mit $\\theta=\\vartheta-\\vartheta_K$ ist $d\\theta/dt=d\\vartheta/dt$. Durch $Mc$ teilen:\n\n$$\\underline{\\frac{d\\theta}{dt}+\\frac{\\theta}{\\tau}=S\\,e^{-k_1t}},\\qquad\\theta(0)=0$$\n\n$$\\tau=\\frac{Mc}{kA}=\\frac{8\\cdot10^6}{8000}=1000\\,\\mathrm s$$\n\n$$S=\\frac{k_1c_{A0}V\\,\\Delta h_R}{Mc}=\\frac{160\\,000}{8\\cdot10^6}=0{,}02\\,\\mathrm{K/s}$$\n\nLinear, 1. Ordnung, **inhomogen**, konstante Koeffizienten. Direkte Trennung der Variablen geht hier nicht, weil sich $\\theta$ und $t$ nicht auf zwei Seiten sortieren lassen. Geeignet: **Variation der Konstanten** oder partikulärer Ansatz $\\theta_p=B\\,e^{-k_1t}$."
+       "titel": "c) Einsetzen",
+       "text": "Ableiten mit der Produktregel:\n\n$$\\frac{d\\rho_{A2}}{dt}=\\frac{\\rho_0}{\\tau}\\,e^{-t/\\tau}-\\frac{\\rho_0}{\\tau}\\,\\frac t\\tau\\,e^{-t/\\tau}$$\n\nDer zweite Term ist genau $-\\rho_{A2}/\\tau$. Also\n\n$$\\frac{d\\rho_{A2}}{dt}+\\frac{\\rho_{A2}}{\\tau}=\\frac{\\rho_0}{\\tau}\\,e^{-t/\\tau}$$\n\nDas ist die Differentialgleichung. **Anfangsbedingung:** Bei $t=0$ steht $\\rho_0\\cdot0\\cdot1=0$. Passt."
       },
       {
-       "titel": "c) Woher die 33,3 K kommen",
-       "text": "Nicht verlangt, aber gut für das Verständnis. Ansatz $\\theta_p=B\\,e^{-k_1t}$ einsetzen:\n\n$$-k_1B+\\frac B\\tau=S$$\n\n$$\\begin{aligned}\\Rightarrow\\;B&=\\frac{S}{1/\\tau-k_1}=\\frac{0{,}02}{0{,}001-0{,}0004}\\\\&=33{,}3\\,\\mathrm K\\end{aligned}$$\n\nDazu die homogene Lösung $C\\,e^{-t/\\tau}$. Aus $\\theta(0)=0$ folgt $C=-B$. Das ist die angegebene Lösung. (Für $k_1=1/\\tau$ würde der Ansatz versagen, dann braucht man $\\theta_p=S\\,t\\,e^{-k_1t}$.)"
+       "titel": "d) Maximum",
+       "text": "Ableitung null setzen. Aus c), mit ausgeklammerter e-Funktion:\n\n$$\\frac{\\rho_0}{\\tau}\\,e^{-t/\\tau}\\left(1-\\frac t\\tau\\right)=0$$\n\n$$\\Rightarrow\\;t_{max}=\\tau=8000\\,\\mathrm s$$\n\nDas sind 2,2 Stunden nach dem Unfall.\n\n$$\\rho_{A2,max}=\\rho_0\\cdot1\\cdot e^{-1}=\\frac{50}{2{,}718}=18{,}4\\,\\mathrm{g/m^3}$$\n\nMehr als 10 g/m³, der Grenzwert wird **überschritten**.\n\n![Verlauf der Konzentrationen in beiden Becken](img/ey-22-l.svg)\n\n**Probe ohne Ableiten:** Am Maximum ändert sich der Inhalt von Becken 2 nicht, also muss Zulauf gleich Ablauf sein: $\\rho_{A1}=\\rho_{A2}$. Und wirklich: $\\rho_{A1}(\\tau)=50/e=18{,}4$. Im Bild schneiden sich die Kurven dort."
       },
       {
-       "titel": "d) Zeitpunkt des Maximums",
-       "text": "Am Maximum ist die Ableitung null:\n\n$$-k_1\\,e^{-k_1t}+\\frac1\\tau\\,e^{-t/\\tau}=0$$\n\n$$\\Rightarrow\\;e^{(1/\\tau-k_1)\\,t}=\\frac{1}{k_1\\tau}$$\n\nLogarithmieren:\n\n$$t_{max}=\\frac{\\ln\\frac1{k_1\\tau}}{1/\\tau-k_1}=\\frac{\\ln2{,}5}{6\\cdot10^{-4}}=1527\\,\\mathrm s$$\n\n$$\\begin{aligned}\\theta_{max}&=33{,}3\\cdot\\left(e^{-0{,}611}-e^{-1{,}527}\\right)\\\\&=33{,}3\\cdot(0{,}543-0{,}217)=10{,}9\\,\\mathrm K\\end{aligned}$$\n\n$$\\vartheta_{max}=20+10{,}9=30{,}9\\,{}^\\circ\\mathrm C$$\n\n![Verlauf der Übertemperatur mit Maximum](img/ey-22-l.svg)"
+       "titel": "e) Was ist schon im Fluss?",
+       "text": "Gesamtbilanz: Was nicht mehr in den Becken ist, ist im Fluss. Bei $t=\\tau$ enthalten beide Becken je $\\rho_0V/e$:\n\n$$\\frac{m_{1}+m_{2}}{m_A}=\\frac1e+\\frac1e=\\frac2e=73{,}6\\,\\%$$\n\nIm Fluss sind also **26 %**, rund 5 kg. Kürzer als das Integral $\\int\\dot V\\rho_{A2}\\,dt$, aber das gibt dasselbe."
       },
       {
-       "titel": "d) Probe ohne Ableiten",
-       "text": "Am Maximum ist $d\\theta/dt=0$, also wird genau so viel abgeführt, wie entsteht:\n\n- abgeführt: $kA\\,\\theta_{max}=8\\cdot10{,}86=86{,}9\\,\\mathrm{kW}$\n- erzeugt: $160\\cdot e^{-0{,}611}=86{,}9\\,\\mathrm{kW}$\n\nPasst."
+       "titel": "f) Ein großes Becken",
+       "text": "Der Schadstoff verteilt sich sofort im ganzen Volumen: $\\rho_0=20\\,000/800=25\\,\\mathrm{g/m^3}$. Ein ideal durchmischtes Becken hat im Ablauf dieselbe Konzentration wie innen, also fließen **sofort** 25 g/m³ in den Fluss, danach wird es weniger.\n\nZwei Becken sind besser: Die Spitze ist nur 18,4 statt 25 g/m³, und der Grenzwert wird erst nach etwa 35 Minuten erreicht (im Bild ablesbar). So lange hat man Zeit, den Ablauf zu schließen."
       },
       {
-       "titel": "e) Ohne Kühlung",
-       "text": "Dann bleibt die ganze Reaktionswärme im Inhalt, wenn alles A umgesetzt ist:\n\n$$\\Delta\\vartheta_{ad}=\\frac{c_{A0}\\,V\\,\\Delta h_R}{M\\,c}=\\frac{4000\\cdot10^5}{8\\cdot10^6}=50\\,\\mathrm K$$\n\nHöchstens **70 °C**. (Aus der DGL mit $kA=0$: $\\theta=50\\,\\mathrm K\\,(1-e^{-k_1t})$, Grenzwert 50 K.)\n\n**Kommentar:** Mit Kühlung sind es nur 11 K, ohne das Fünffache. In Wirklichkeit wäre es noch schlimmer, weil $k_1$ mit der Temperatur steigt und die Reaktion sich selbst beschleunigt. Ausgelegt werden muss der Kessel also für den Ausfall der Kühlung, nicht für den Normalbetrieb."
-      },
-      {
-       "titel": "f) Maßnahmen",
-       "text": "- **$kA$ erhöhen** (größere Kühlfläche, besser rühren): $\\tau$ wird kleiner, die Wärme geht schneller weg.\n- **$c_{A0}$ senken** (verdünnen): $S$ ist proportional zu $c_{A0}$, $\\theta_{max}$ sinkt im gleichen Verhältnis.\n- Auch richtig: $\\vartheta_K$ senken (verschiebt alles nach unten) oder A langsam zudosieren statt auf einmal.\n\n**Typische Fehler:** die Quelle als konstant behandelt; $\\dot\\gamma_A$ mit Minus in die Energiebilanz übernommen; in d) $\\theta$ statt $\\vartheta$ als Endergebnis; die Molmasse eingebaut, obwohl alles in mol gegeben ist."
+       "titel": "f) Typische Fehler",
+       "text": "- In b) für den Zulauf die konstante Anfangskonzentration $\\rho_0$ eingesetzt. Dann steigt $\\rho_{A2}$ immer weiter.\n- $\\tau$ mit dem Gesamtvolumen 800 m³ gebildet.\n- In e) nur Becken 2 betrachtet (63 %).\n- kg nicht in g oder m³/h nicht in m³/s umgerechnet. Die Molmasse brauchst du nicht."
       },
       {
        "titel": "Bewertungsschema",
-       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** Bilanz ohne Zu- und Ablauf\n- **a) 1 P:** Trennung der Variablen\n- **a) 1 P:** $c_A=c_{A0}e^{-k_1t}$\n- **b) 1 P:** 160 kW\n- **c) 1 P:** Bilanzraum mit Abstrom an den Mantel und Quelle\n- **c) 1 P:** Energiebilanz mit Speicherterm und Wärmeabfuhr\n- **c) 1 P:** Quellterm $k_1c_A(t)V\\Delta h_R$ mit Plus\n- **c) 1 P:** $c_A(t)$ eingesetzt, DGL in $\\theta$\n- **c) 1 P:** Verfahren für inhomogene DGL\n- **d) 1 P:** Ableitung null gesetzt\n- **d) 1 P:** $t_{max}$\n- **d) 1 P:** $\\vartheta_{max}$\n- **e) 1 P:** 50 K bzw. 70 °C\n- **e) 1 P:** Kommentar mit Vergleich\n- **f) 2 P:** je 1 P für eine Größe mit Richtung und Begründung\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
+       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** Bilanz für Becken 1\n- **a) 1 P:** Lösung mit $e^{-t/\\tau}$\n- **a) 1 P:** $\\rho_0=50$ g/m³ und $\\tau=8000$ s\n- **b) 1 P:** Bilanzraum mit Zulauf aus Becken 1 und Ablauf\n- **b) 1 P:** Bilanz mit Speicherterm\n- **b) 1 P:** $\\rho_{A1}(t)$ eingesetzt, DGL nur in $\\rho_{A2}$ und $t$\n- **b) 1 P:** Verfahren für inhomogene DGL\n- **c) 1 P:** Produktregel richtig, DGL erfüllt\n- **c) 1 P:** Anfangsbedingung geprüft\n- **d) 1 P:** Ableitung null oder Zulauf = Ablauf angesetzt\n- **d) 1 P:** $t_{max}=\\tau$\n- **d) 1 P:** 18,4 g/m³ und Vergleich mit dem Grenzwert\n- **e) 1 P:** Inhalt beider Becken bestimmt\n- **e) 1 P:** 26 %\n- **f) 1 P:** 25 g/m³ und sofort\n- **f) 1 P:** Urteil mit Begründung\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "Such dir nur die Teilaufgabe heraus, bei der du Punkte verloren hast.\n\n- **a):** Aufgabentyp „Reaktor: Stoffbilanz mit Reaktion“ (ER06), Rezept „Reaktor bilanzieren“ (EZ26), Karten EK134 (Deck „Formeln“); EK012 (Deck „Grundlagen“)\n- **b), c):** Aufgabentyp „Abkühlen und Aufheizen“ (ER03), Rezept „Abkühlen und Aufheizen“ (EZ23), Karten EK107, EK126 (Deck „Formeln“)\n- **c), d):** Aufgabentyp „Reaktor: Stoffbilanz mit Reaktion“ (ER06), Rezept „DGL 1. Ordnung lösen“ (EZ30), Karten EK310 (Deck „Welcher Ansatz?“); EK125 (Deck „Formeln“)\n- **e), f):** Aufgabentyp „Abkühlen und Aufheizen“ (ER03), Rezept „Abkühlen und Aufheizen“ (EZ23), Karten EK315 (Deck „Welcher Ansatz?“); EK411 (Deck „Zusammenhänge“)"
+       "text": "Such dir nur die Teilaufgabe heraus, bei der du Punkte verloren hast.\n\n- **a), b):** Aufgabentyp „Reaktor: Stoffbilanz mit Reaktion“ (ER06), Rezept „Reaktor bilanzieren“ (EZ26), Karten EK127 (Deck „Formeln“); EK044 (Deck „Grundlagen“)\n- **b), c), d):** Aufgabentyp „Reaktor: Stoffbilanz mit Reaktion“ (ER06), Rezept „DGL 1. Ordnung lösen“ (EZ30), Karten EK310 (Deck „Welcher Ansatz?“); EK125 (Deck „Formeln“)\n- **e), f):** Aufgabentyp „Reaktor: Stoffbilanz mit Reaktion“ (ER06), Rezept „Bilanz aufstellen in 5 Schritten“ (EZ11), Karten EK010 (Deck „Grundlagen“); EK427 (Deck „Zusammenhänge“)"
       }
      ]
     }
@@ -1024,24 +1020,24 @@
     {
      "stufe": 3,
      "spielart": "Menge ∝ √t, dann Mittelwert mit D₁",
-     "aufgabe": "**Wirkstoffpflaster**\n\nEin Pflaster besteht aus einer dichten Deckfolie und einer dünnen Polymerschicht der Dicke $\\delta$. Darin ist ein Wirkstoff A überall gleich verteilt ($c_0$). Ab dem Aufkleben diffundiert er durch die Schicht zur Haut. Die Haut nimmt ihn sofort auf, an der Grenze Polymer/Haut ist die Konzentration deshalb immer null.\n\n![Aufbau des Pflasters und leeres Diagramm](img/ey-23-a.svg)\n\n**Annahmen**\n\n- Eindimensionale Diffusion in der Schicht, konstante Stoffwerte, keine Reaktion.\n- Beim Rechnen mit Tabellenwerten genügt der nächstliegende Wert.\n\na) Gib die Anfangsbedingung und beide Randbedingungen an und nenne ihre Art. (2 P)\n\nb) Skizziere die Konzentrationsprofile für $t_0 = 0$, $t_1$ (kurze Zeit), $t_2$ (lange Zeit) und $t \\to \\infty$. (3 P)\n\nc) Wie viel Prozent des Wirkstoffs hat das Pflaster nach der ersten Stunde abgegeben? Begründe die Wahl deiner Lösung und prüfe ihre Gültigkeit. (3 P)\n\nd) Nach welcher Zeit sind 90 % des Wirkstoffs abgegeben? (3 P)\n\ne) Das Pflaster wird doppelt so dick gemacht, die Konzentration bleibt. Wie ändert sich die in der ersten Stunde abgegebene Menge, und wie ändert sich die Zeit aus d)? Begründe. (2 P)\n\n| Größe | Wert |\n|---|---|\n| Dicke der Polymerschicht | $\\delta=0{,}10\\,\\mathrm{mm}$ |\n| Diffusionskoeffizient | $D=4{,}0\\cdot10^{-14}\\,\\mathrm{m^2/s}$ |\n| Anfangskonzentration | $c_0=120\\,\\mathrm{mol/m^3}$ |\n| Fläche | $A=20\\,\\mathrm{cm^2}$ |\n| Molmasse | $\\tilde M=287\\,\\mathrm{g/mol}$ |",
-     "ergebnis": "a) $c_A(x,0)=c_0$; $\\dfrac{\\partial c_A}{\\partial x}\\Big|_0=0$ (2. Art); $c_A(\\delta,t)=0$ (1. Art)\n\nc) 13,5 % (Kurzzeitlösung, an der Folie $\\xi=4{,}2$)\n\nd) $t\\approx212\\,000\\,\\mathrm s\\approx59\\,\\mathrm h$\n\ne) Menge in der ersten Stunde unverändert, Zeit für 90 % viermal so lang",
+     "aufgabe": "**Zeckenhalsband**\n\nEin Zeckenhalsband für Hunde ist ein flaches Kunststoffband der Dicke $\\delta$. Darin ist ein Wirkstoff A überall gleich verteilt ($c_0$). Außen ist das Band mit einer dichten Folie beschichtet, innen liegt es am Fell an. Ab dem Anlegen diffundiert der Wirkstoff zur Innenseite. Das Fell nimmt ihn sofort auf, an der Grenze Band/Fell ist die Konzentration deshalb immer null.\n\n![Querschnitt durch das Band und leeres Diagramm](img/ey-23-a.svg)\n\n**Annahmen**\n\n- Eindimensionale Diffusion über die Banddicke, ebene Schicht, konstante Stoffwerte, keine Reaktion.\n- Beim Rechnen mit Tabellenwerten genügt der nächstliegende Wert.\n\na) Gib die Anfangsbedingung und beide Randbedingungen an und nenne ihre Art. (2 P)\n\nb) Skizziere die Konzentrationsprofile für $t_0 = 0$, $t_1$ (kurze Zeit), $t_2$ (lange Zeit) und $t \\to \\infty$. (3 P)\n\nc) Wie viel Prozent des Wirkstoffs hat das Band nach den ersten 7 Tagen abgegeben? Begründe die Wahl deiner Lösung und prüfe ihre Gültigkeit. (3 P)\n\nd) Nach welcher Zeit sind 90 % des Wirkstoffs abgegeben? (3 P)\n\ne) Das Band wird doppelt so dick gemacht, die Konzentration bleibt. Wie ändert sich die in den ersten 7 Tagen abgegebene Menge, und wie ändert sich die Zeit aus d)? Begründe. (2 P)\n\n| Größe | Wert |\n|---|---|\n| Banddicke | $\\delta=1{,}5\\,\\mathrm{mm}$ |\n| Diffusionskoeffizient | $D=9{,}0\\cdot10^{-14}\\,\\mathrm{m^2/s}$ |\n| Anfangskonzentration | $c_0=120\\,\\mathrm{mol/m^3}$ |\n| Fläche an der Innenseite | $A=80\\,\\mathrm{cm^2}$ |\n| Molmasse | $\\tilde M=287\\,\\mathrm{g/mol}$ |",
+     "ergebnis": "a) $c_A(x,0)=c_0$; $\\dfrac{\\partial c_A}{\\partial x}\\Big|_0=0$ (2. Art); $c_A(\\delta,t)=0$ (1. Art)\n\nc) 17,6 % (Kurzzeitlösung, an der Folie $\\xi=3{,}2$)\n\nd) $t\\approx2{,}1\\cdot10^{7}\\,\\mathrm s\\approx245$ Tage (rund 8 Monate)\n\ne) Menge in den ersten 7 Tagen unverändert, Zeit für 90 % viermal so lang",
      "loesung": [
       {
        "titel": "a) Bedingungen",
-       "text": "- **AB:** $c_A(x,0)=c_0$\n- **RB Folie ($x=0$):** dicht, also $\\dfrac{\\partial c_A}{\\partial x}\\Big|_{0}=0$, **2. Art**\n- **RB Haut ($x=\\delta$):** Die Haut nimmt alles sofort auf, $c_A(\\delta,t)=0$, **1. Art**. Das entspricht $\\beta\\to\\infty$, also $Bi_D\\to\\infty$."
+       "text": "- **AB:** $c_A(x,0)=c_0$\n- **RB Folie ($x=0$):** dicht, also $\\dfrac{\\partial c_A}{\\partial x}\\Big|_{0}=0$, **2. Art**\n- **RB Fell ($x=\\delta$):** Das Fell nimmt alles sofort auf, $c_A(\\delta,t)=0$, **1. Art**. Das entspricht $\\beta\\to\\infty$, also $Bi_D\\to\\infty$."
       },
       {
        "titel": "b) Skizze",
-       "text": "![Konzentrationsprofile im Pflaster](img/ey-23-l.svg)\n\n- $t_0$: waagerecht auf $c_0$.\n- $t_1$: an der Haut sofort null, steiler Abfall, an der Folie noch $c_0$.\n- $t_2$: überall gesunken, an der Folie waagerechte Tangente, an der Haut null.\n- $t\\to\\infty$: überall null. Keine Gerade, weil nichts nachgeliefert wird."
+       "text": "![Konzentrationsprofile im Band](img/ey-23-l.svg)\n\n- $t_0$: waagerecht auf $c_0$.\n- $t_1$: am Fell sofort null, steiler Abfall, an der Folie noch $c_0$.\n- $t_2$: überall gesunken, an der Folie waagerechte Tangente, am Fell null.\n- $t\\to\\infty$: überall null. Keine Gerade, weil nichts nachgeliefert wird."
       },
       {
        "titel": "c) Welche Lösung?",
-       "text": "Nach einer Stunde ist erst eine dünne Randschicht leer, also **Kurzzeitlösung** (halbunendlich, RB 1. Art). Geprüft wird an der anderen Seite, an der Folie ($x=\\delta$ von der Haut aus):\n\n$$\\begin{aligned}\\xi&=\\frac{\\delta}{2\\sqrt{Dt}}=\\frac{10^{-4}}{2\\sqrt{4\\cdot10^{-14}\\cdot3600}}\\\\&=4{,}2>1{,}8\\end{aligned}$$\n\nGrößer als der letzte Wert in Tabelle 1 (2,9), dort ist erfc praktisch null. Die Folie hat noch nichts gemerkt. Gültig."
+       "text": "Nach einer Woche ist erst eine Randschicht leer, also **Kurzzeitlösung** (halbunendlich, RB 1. Art). Geprüft wird an der anderen Seite, an der Folie (Abstand $\\delta$ vom Fell):\n\n$$\\begin{aligned}\\xi&=\\frac{\\delta}{2\\sqrt{Dt}}=\\frac{1{,}5\\cdot10^{-3}}{2\\sqrt{9\\cdot10^{-14}\\cdot604\\,800}}\\\\&=3{,}2>1{,}8\\end{aligned}$$\n\nGrößer als der letzte Wert in Tabelle 1 (2,9), dort ist erfc praktisch null. Die Folie hat noch nichts gemerkt. Gültig."
       },
       {
        "titel": "c) Abgegebene Menge",
-       "text": "Randstrom der Kurzzeitlösung, über die Zeit integriert (gehört aufs A4-Blatt):\n\n$$\\frac{N}{A}=2\\,c_0\\sqrt{\\frac{D\\,t}{\\pi}}$$\n\nDer Vorrat je Fläche war $c_0\\,\\delta$. Für den Anteil braucht man $c_0$ und $A$ gar nicht:\n\n$$\\begin{aligned}\\frac{N}{N_{ges}}&=\\frac2\\delta\\sqrt{\\frac{Dt}\\pi}=\\frac{2}{10^{-4}}\\sqrt{\\frac{4\\cdot10^{-14}\\cdot3600}{\\pi}}\\\\&=0{,}135\\end{aligned}$$\n\nAlso **13,5 %** in der ersten Stunde. Wer die Formel nicht hat, leitet sie aus $\\dot n=c_0\\sqrt{D/(\\pi t)}$ her: $\\int_0^t t^{-1/2}dt=2\\sqrt t$."
+       "text": "Randstrom der Kurzzeitlösung, über die Zeit integriert (gehört aufs A4-Blatt):\n\n$$\\frac{N}{A}=2\\,c_0\\sqrt{\\frac{D\\,t}{\\pi}}$$\n\nDer Vorrat je Fläche war $c_0\\,\\delta$. Für den Anteil braucht man $c_0$ und $A$ gar nicht:\n\n$$\\begin{aligned}\\frac{N}{N_{ges}}&=\\frac2\\delta\\sqrt{\\frac{Dt}\\pi}\\\\&=\\frac{2}{1{,}5\\cdot10^{-3}\\,\\mathrm m}\\cdot\\sqrt{1{,}73\\cdot10^{-8}\\,\\mathrm{m^2}}\\\\&=0{,}176\\end{aligned}$$\n\nAlso **17,6 %** in den ersten 7 Tagen (604 800 s). Wer die Formel nicht hat, leitet sie aus $\\dot n=c_0\\sqrt{D/(\\pi t)}$ her: $\\int_0^t t^{-1/2}dt=2\\sqrt t$."
       },
       {
        "titel": "d) 90 % heißt Mittelwert 10 %",
@@ -1049,19 +1045,19 @@
       },
       {
        "titel": "d) Auflösen",
-       "text": "$$t^+=\\frac{1}{\\mu_1^2}\\ln\\frac{D_1}{0{,}1}=\\frac{\\ln8{,}106}{1{,}5708^2}=0{,}848$$\n\nGrößer als 0,2, das erste Glied genügt.\n\n$$\\begin{aligned}t&=\\frac{t^+\\,\\delta^2}{D}=\\frac{0{,}848\\cdot10^{-8}}{4\\cdot10^{-14}}=212\\,000\\,\\mathrm s\\\\&=59\\,\\mathrm h\\end{aligned}$$\n\nPlausibel: rund zweieinhalb Tage, typisch für solche Pflaster."
+       "text": "$$t^+=\\frac{1}{\\mu_1^2}\\ln\\frac{D_1}{0{,}1}=\\frac{\\ln8{,}106}{1{,}5708^2}=0{,}848$$\n\nGrößer als 0,2, das erste Glied genügt.\n\n$$\\begin{aligned}t&=\\frac{t^+\\,\\delta^2}{D}=\\frac{0{,}848\\cdot(1{,}5\\cdot10^{-3})^2}{9\\cdot10^{-14}}\\\\&=2{,}12\\cdot10^{7}\\,\\mathrm s\\end{aligned}$$\n\nDas sind 245 Tage, rund 8 Monate. Plausibel, so lange wirken solche Bänder."
       },
       {
        "titel": "e) Doppelte Dicke",
-       "text": "**Erste Stunde:** Die abgegebene Menge $2c_0A\\sqrt{Dt/\\pi}$ enthält $\\delta$ nicht. Solange die Folie nichts merkt, weiß die Schicht nicht, wie dick sie ist. Die Menge bleibt **gleich** (der Anteil halbiert sich, weil der Vorrat doppelt so groß ist).\n\n**90 %:** $t^+$ bleibt gleich ($Bi_D$ ist weiterhin unendlich), aber $t=t^+\\delta^2/D$. Doppelte Dicke gibt die **vierfache** Zeit."
+       "text": "**Erste 7 Tage:** Die abgegebene Menge $2c_0A\\sqrt{Dt/\\pi}$ enthält $\\delta$ nicht. Solange die Folie nichts merkt, weiß die Schicht nicht, wie dick sie ist. Die Menge bleibt **gleich** (der Anteil halbiert sich, weil der Vorrat doppelt so groß ist).\n\n**90 %:** $t^+$ bleibt gleich ($Bi_D$ ist weiterhin unendlich), aber $t=t^+\\delta^2/D$. Doppelte Dicke gibt die **vierfache** Zeit."
       },
       {
        "titel": "e) Typische Fehler",
-       "text": "- In c) mit der Langzeitlösung gerechnet: $t^+=0{,}014$ ist viel zu klein.\n- In d) im Anhang den falschen Block (Zylinder, Kugel) oder $C_1$ statt $D_1$ genommen. $C_1$ gibt die Konzentration **an der Folie**, nicht den Mittelwert.\n- $R=\\delta/2$ gesetzt. Halbe Dicke gilt nur, wenn beide Seiten abgeben.\n- „Doppelt so dick, also doppelt so viel Wirkstoff pro Stunde.“"
+       "text": "- In c) mit der Langzeitlösung gerechnet: $t^+=0{,}024$ ist viel zu klein.\n- In d) im Anhang den falschen Block (Zylinder, Kugel) oder $C_1$ statt $D_1$ genommen. $C_1$ gibt die Konzentration **an der Folie**, nicht den Mittelwert.\n- $R=\\delta/2$ gesetzt. Halbe Dicke gilt nur, wenn beide Seiten abgeben.\n- „Doppelt so dick, also doppelt so viel Wirkstoff pro Tag.“"
       },
       {
        "titel": "Bewertungsschema",
-       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** AB und Haut: $c=0$, 1. Art\n- **a) 1 P:** Folie: Gradient null, 2. Art\n- **b) 1 P:** $t_0$ und $t_1$ (an der Folie noch $c_0$)\n- **b) 1 P:** $t_2$ mit waagerechter Tangente an der Folie und null an der Haut\n- **b) 1 P:** Endzustand überall null\n- **c) 1 P:** Kurzzeitlösung begründet und mit $\\xi$ geprüft\n- **c) 1 P:** Menge $\\propto\\sqrt t$ richtig angesetzt\n- **c) 1 P:** Anteil 13 bis 14 %\n- **d) 1 P:** Mittelwert 0,1 mit $D_1$ angesetzt\n- **d) 1 P:** $Bi\\to\\infty$, $\\mu_1$ und $D_1$ richtig, $R=\\delta$\n- **d) 1 P:** Zeit\n- **e) 1 P:** Menge gleich mit Begründung\n- **e) 1 P:** Zeit vierfach mit Begründung\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
+       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** AB und Fell: $c=0$, 1. Art\n- **a) 1 P:** Folie: Gradient null, 2. Art\n- **b) 1 P:** $t_0$ und $t_1$ (an der Folie noch $c_0$)\n- **b) 1 P:** $t_2$ mit waagerechter Tangente an der Folie und null am Fell\n- **b) 1 P:** Endzustand überall null\n- **c) 1 P:** Kurzzeitlösung begründet und mit $\\xi$ geprüft\n- **c) 1 P:** Menge $\\propto\\sqrt t$ richtig angesetzt\n- **c) 1 P:** Anteil 17 bis 18 %\n- **d) 1 P:** Mittelwert 0,1 mit $D_1$ angesetzt\n- **d) 1 P:** $Bi\\to\\infty$, $\\mu_1$ und $D_1$ richtig, $R=\\delta$\n- **d) 1 P:** Zeit\n- **e) 1 P:** Menge gleich mit Begründung\n- **e) 1 P:** Zeit vierfach mit Begründung\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1418,7 +1414,7 @@
   {
    "id": "EY32",
    "titel": "Generalprobe C, Aufgabe 1.8",
-   "info": "8 P · etwa 11 min",
+   "info": "8 P · etwa 10 min",
    "rezept": "EZ41",
    "nurTest": true,
    "varianten": [
@@ -1518,45 +1514,45 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Erst schmelzen, dann e-Funktion",
-     "aufgabe": "**Transportbox für Impfstoff**\n\nImpfstoff muss unter 8 °C bleiben. Er wird in einer Styroporbox zusammen mit Eis transportiert. Beim Verschließen haben Eis und Impfstoff 0 °C. Die Box steht in warmer Luft.\n\n**Annahmen**\n\n- Der Inhalt (Eis, Schmelzwasser, Impfstoff) hat überall dieselbe Temperatur und berührt die Wand, innen gibt es keinen Übergangswiderstand.\n- Die Wand darf als eben gerechnet werden, ihre Wärmekapazität wird vernachlässigt.\n- Alle Seiten der Box sind gleich gut gedämmt, $A$ ist die gesamte Oberfläche.\n- Solange Eis da ist, bleibt der Inhalt bei 0 °C.\n\na) Zeichne das Ersatzschaltbild und berechne $kA$ der Box. (3 P)\n\n*Zwischeneinstieg: Rechne ab hier mit $kA = 0{,}71\\,\\mathrm{W/K}$ weiter.*\n\nb) Warum bleibt die Temperatur beim Schmelzen konstant, obwohl Wärme hineinfließt? Nach welcher Zeit ist alles Eis geschmolzen? (3 P)\n\nc) Danach erwärmt sich der Inhalt. Leite die Differentialgleichung für die Temperatur her, löse sie und berechne, wie lange es von 0 auf 8 °C dauert. (4 P)\n\nd) Skizziere den Temperaturverlauf vom Verschließen an bis weit nach dem Erreichen der 8 °C. (1 P)\n\ne) Wie viel Eis ist nötig, damit die 8 °C erst nach 72 Stunden erreicht werden? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Wandstärke | $\\delta=40\\,\\mathrm{mm}$ |\n| Wärmeleitfähigkeit Styropor | $\\lambda=0{,}035\\,\\mathrm{W/(m\\,K)}$ |\n| Wärmeübergang außen | $\\alpha_a=8\\,\\mathrm{W/(m^2K)}$ |\n| Oberfläche | $A=0{,}90\\,\\mathrm{m^2}$ |\n| Umgebung | $\\vartheta_U=25\\,{}^\\circ\\mathrm C$ |\n| Eis, Impfstoff | $m_E=6{,}0\\,\\mathrm{kg}$, $m_I=4{,}0\\,\\mathrm{kg}$ |\n| Wärmekapazität (Wasser, Impfstoff) | $c=4200\\,\\mathrm{J/(kg\\,K)}$ |\n| Schmelzenthalpie | $\\Delta h_s=334\\,\\mathrm{kJ/kg}$ |\n| Dichte von Eis | $\\rho_E=917\\,\\mathrm{kg/m^3}$ |",
-     "ergebnis": "a) $k=0{,}79\\,\\mathrm{W/(m^2K)}$, $kA=0{,}71\\,\\mathrm{W/K}$\n\nb) Die Wärme wird zum Schmelzen gebraucht. $t_S=113\\,000\\,\\mathrm s=31{,}4\\,\\mathrm h$\n\nc) $\\vartheta=\\vartheta_U\\left(1-e^{-t/\\tau}\\right)$ mit $\\tau=59\\,200\\,\\mathrm s$ und $\\vartheta_U=25\\,{}^\\circ\\mathrm C$; $t=6{,}3\\,\\mathrm h$ (insgesamt 38 h)\n\ne) etwa 11,9 kg",
+     "spielart": "Heizen, abschalten, Schaltzyklus",
+     "aufgabe": "**Trockenschrank mit Thermostat**\n\nEin elektrisch beheizter Trockenschrank im Labor soll 120 °C halten. Seine Wände sind gedämmt, vorn hat er eine Glastür. Ein Thermostat schaltet die Heizung bei 122 °C aus und bei 118 °C wieder ein. Zu Beginn hat alles Raumtemperatur.\n\n![Trockenschrank mit gedämmten Wänden und Glastür](img/ey-34-a.svg)\n\n**Annahmen**\n\n- Der Inhalt (Luft, Innenblech, Einsätze) hat überall dieselbe Temperatur $\\vartheta(t)$. Seine Wärmekapazität ist $M\\,c$.\n- Die Wärmekapazität von Dämmung und Tür wird vernachlässigt, dünne Bleche haben keinen Widerstand.\n- Wände und Tür werden als eben gerechnet, $\\alpha_i$ und $\\alpha_a$ sind überall gleich.\n- Die Heizung gibt eingeschaltet konstant $P$ ab. Strahlung und Undichtigkeiten werden vernachlässigt.\n\na) Zeichne das Ersatzschaltbild für den Wärmeverlust und berechne $kA$ des ganzen Schranks. (3 P)\n\n*Zwischeneinstieg: Rechne ab hier mit $kA = 2{,}3\\,\\mathrm{W/K}$ weiter.*\n\nb) Stelle die Energiebilanz des Inhalts bei eingeschalteter Heizung auf und leite die Differentialgleichung für die Übertemperatur $\\theta = \\vartheta - \\vartheta_U$ her. (3 P)\n\nc) Welche Temperatur würde der Schrank ohne Thermostat erreichen? Nach welcher Zeit ist er von 20 °C auf 120 °C aufgeheizt? (3 P)\n\nd) Wie lange ist die Heizung im Dauerbetrieb je Zyklus aus, und wie lange ist sie an? (3 P)\n\ne) Prüfe dein Ergebnis aus d) mit einer einfachen Energiebilanz über einen ganzen Zyklus. (1 P)\n\n| Größe | Wert |\n|---|---|\n| Heizleistung | $P=500\\,\\mathrm W$ |\n| Wände: Fläche, Dämmdicke | $1{,}2\\,\\mathrm{m^2}$, $30\\,\\mathrm{mm}$ |\n| Dämmung | $\\lambda=0{,}045\\,\\mathrm{W/(m\\,K)}$ |\n| Tür: Fläche, Glasdicke | $0{,}20\\,\\mathrm{m^2}$, $8\\,\\mathrm{mm}$ |\n| Glas | $\\lambda=1{,}0\\,\\mathrm{W/(m\\,K)}$ |\n| Wärmeübergang innen, außen | $\\alpha_i=12$, $\\alpha_a=8\\,\\mathrm{W/(m^2K)}$ |\n| Inhalt | $M=15\\,\\mathrm{kg}$, $c=480\\,\\mathrm{J/(kg\\,K)}$ |\n| Raumluft | $\\vartheta_U=20\\,{}^\\circ\\mathrm C$ |\n| Innenvolumen | $0{,}10\\,\\mathrm{m^3}$ |",
+     "ergebnis": "a) $kA=1{,}37+0{,}92=2{,}30\\,\\mathrm{W/K}$\n\nb) $\\dfrac{d\\theta}{dt}=\\dfrac{P}{Mc}-\\dfrac\\theta\\tau$ mit $\\tau=\\dfrac{Mc}{kA}$\n\nc) 237 °C; 1929 s ≈ 32 min\n\nd) aus: 125 s, an: 107 s\n\ne) Anteil 46 % an, mittlerer Verlust $230\\,\\mathrm W=0{,}46\\cdot500\\,\\mathrm W$",
      "loesung": [
       {
-       "titel": "a) Widerstände der Wand",
-       "text": "Innen berührt der Inhalt die Wand, dort gibt es keinen Widerstand. Es bleiben zwei in Reihe:\n\n![Ersatzschaltbild: Leitung und äußerer Übergang](img/ey-34-s.svg)\n\n$$\\begin{aligned}\\frac1k&=\\frac\\delta\\lambda+\\frac1{\\alpha_a}=\\frac{0{,}04}{0{,}035}+\\frac18=1{,}143+0{,}125\\\\&=1{,}268\\,\\mathrm{m^2K/W}\\end{aligned}$$\n\n$$k=0{,}789\\,\\mathrm{W/(m^2K)}$$\n\n$$kA=0{,}789\\cdot0{,}90=0{,}71\\,\\mathrm{W/K}$$\n\nDas Styropor trägt 90 % des Widerstands. $k$ hat W/(m² K), $kA$ hat W/K."
+       "titel": "a) Zwei Wege nebeneinander",
+       "text": "Die Wärme geht **gleichzeitig** durch Wände und Tür. Jeder Weg hat drei Widerstände in Reihe:\n\n![Ersatzschaltbild: Wand und Tür parallel](img/ey-34-s.svg)\n\n$$\\frac1{k_W}=\\frac1{12}+\\frac{0{,}030}{0{,}045}+\\frac18=0{,}875\\,\\mathrm{m^2K/W}$$\n\n$$\\frac1{k_T}=\\frac1{12}+\\frac{0{,}008}{1{,}0}+\\frac18=0{,}216\\,\\mathrm{m^2K/W}$$\n\nParallel: Leitwerte addieren.\n\n$$\\begin{aligned}kA&=\\frac{1{,}2}{0{,}875}+\\frac{0{,}20}{0{,}216}=1{,}37+0{,}92\\\\&=2{,}30\\,\\mathrm{W/K}\\end{aligned}$$\n\nDie Tür hat ein Siebtel der Fläche und 40 % des Verlusts."
       },
       {
-       "titel": "b) Plateau beim Schmelzen",
-       "text": "Die Energiebilanz um den Inhalt lautet $\\dfrac{dU}{dt}=\\dot Q$. Die innere Energie **steigt** also. Sie steckt aber nicht in einer höheren Temperatur, sondern in der Umwandlung von Eis in Wasser (latente Wärme). Solange beides nebeneinander vorliegt, sind es 0 °C.\n\nWeil die Temperatur konstant ist, ist auch der Wärmestrom konstant:\n\n$$\\dot Q=kA\\,(\\vartheta_U-0)=0{,}71\\cdot25=17{,}75\\,\\mathrm W$$\n\n$$\\begin{aligned}t_S&=\\frac{m_E\\,\\Delta h_s}{\\dot Q}=\\frac{6\\cdot334\\,000}{17{,}75}=113\\,000\\,\\mathrm s\\\\&=31{,}4\\,\\mathrm h\\end{aligned}$$"
+       "titel": "b) Energiebilanz",
+       "text": "Speicher = Zufuhr − Verlust:\n\n$$M\\,c\\,\\frac{d\\vartheta}{dt}=P-kA\\,(\\vartheta-\\vartheta_U)$$\n\nMit $\\theta=\\vartheta-\\vartheta_U$ und durch $Mc$ geteilt:\n\n$$\\frac{d\\theta}{dt}=\\frac{P}{Mc}-\\frac{\\theta}{\\tau}$$\n\n$$\\tau=\\frac{Mc}{kA}=\\frac{15\\cdot480}{2{,}3}=3130\\,\\mathrm s$$\n\nDie Heizung ist ein konstanter Zusatzterm, sonst ist es die bekannte Abkühlgleichung."
       },
       {
-       "titel": "c) Differentialgleichung",
-       "text": "Jetzt ist der Inhalt flüssig, $M=m_E+m_I=10\\,\\mathrm{kg}$. Das Schmelzwasser bleibt in der Box und zählt mit.\n\n$$M\\,c\\,\\frac{d\\vartheta}{dt}=kA\\,(\\vartheta_U-\\vartheta)$$\n\nMit $\\theta=\\vartheta-\\vartheta_U$:\n\n$$\\frac{d\\theta}{dt}=-\\frac{\\theta}{\\tau}$$\n\n$$\\tau=\\frac{Mc}{kA}=\\frac{10\\cdot4200}{0{,}71}=59\\,200\\,\\mathrm s$$"
+       "titel": "c) Endwert und Aufheizzeit",
+       "text": "**Endwert:** $d\\theta/dt=0$, also Verlust = Heizleistung:\n\n$$\\theta_\\infty=\\frac{P}{kA}=\\frac{500}{2{,}3}=217{,}4\\,\\mathrm K$$\n\n$$\\Rightarrow\\;\\vartheta_\\infty=237\\,{}^\\circ\\mathrm C$$\n\n**Verlauf** vom Startwert $\\theta=0$:\n\n$$\\theta(t)=\\theta_\\infty\\left(1-e^{-t/\\tau}\\right)$$\n\nNach $t$ umgestellt, mit $\\theta=120-20=100\\,\\mathrm K$:\n\n$$t=\\tau\\ln\\frac{\\theta_\\infty}{\\theta_\\infty-\\theta}=3130\\cdot\\ln\\frac{217{,}4}{117{,}4}=1929\\,\\mathrm s$$\n\nDas sind 32 Minuten."
       },
       {
-       "titel": "c) Lösen und Zeit berechnen",
-       "text": "Trennung der Variablen, Start bei $\\vartheta=0\\,{}^\\circ\\mathrm C$, also $\\theta_0=-25\\,\\mathrm K$:\n\n$$\\theta=\\theta_0\\,e^{-t/\\tau}\\;\\Rightarrow\\;\\vartheta(t)=\\vartheta_U\\left(1-e^{-t/\\tau}\\right)$$\n\n(nur so kurz, weil der Start genau 0 °C ist). Nach $t$ umgestellt:\n\n$$\\begin{aligned}t&=\\tau\\,\\ln\\frac{\\theta_0}{\\theta}=59\\,200\\cdot\\ln\\frac{-25}{8-25}\\\\&=59\\,200\\cdot0{,}386=22\\,800\\,\\mathrm s\\end{aligned}$$\n\nDas sind 6,3 h. Insgesamt hält die Box $31{,}4+6{,}3=37{,}7\\,\\mathrm h$."
+       "titel": "d) Heizung aus",
+       "text": "Ohne $P$ läuft die Temperatur auf $\\vartheta_U$ zu, also $\\theta=\\theta_0e^{-t/\\tau}$. Von 122 auf 118 °C heißt $\\theta$ von 102 auf 98 K:\n\n$$t_{aus}=\\tau\\ln\\frac{102}{98}=3130\\cdot0{,}0400=125\\,\\mathrm s$$"
       },
       {
-       "titel": "d) Skizze",
-       "text": "![Temperaturverlauf: Plateau bei 0 °C, danach Annäherung an 25 °C](img/ey-34-l.svg)\n\nWaagerecht bei 0 °C, dann ein Knick nach oben (dort am steilsten) und langsam auf 25 °C zu, nie darüber. Die Steigung springt, weil die Wärme plötzlich die Temperatur erhöht statt zu schmelzen."
+       "titel": "d) Heizung an",
+       "text": "Jetzt läuft die Temperatur auf $\\theta_\\infty=217{,}4\\,\\mathrm K$ zu. Der **Abstand zum Endwert** fällt exponentiell, von $217{,}4-98$ auf $217{,}4-102$:\n\n$$t_{an}=\\tau\\ln\\frac{119{,}4}{115{,}4}=3130\\cdot0{,}0341=107\\,\\mathrm s$$\n\nImmer derselbe Gedanke: erst fragen, **wohin** die Temperatur läuft, dann die Abstände zu diesem Endwert in den Logarithmus setzen.\n\n![Temperaturverlauf mit Aufheizen und Schaltzyklen](img/ey-34-l.svg)"
       },
       {
-       "titel": "e) Umkehren",
-       "text": "Die Eismasse steckt in **beiden** Phasen: Sie muss schmelzen, und ihr Wasser muss danach erwärmt werden.\n\n$$t_{ges}=\\frac{m_E\\Delta h_s}{\\dot Q}+\\frac{(m_E+m_I)\\,c}{kA}\\,\\ln\\frac{25}{17}$$\n\nJe kg Eis: Schmelzen $18\\,817\\,\\mathrm s$, Erwärmen $2281\\,\\mathrm s$. Gefordert sind $72\\,\\mathrm h=259\\,200\\,\\mathrm s$:\n\n$$m_E=\\frac{259\\,200-4\\cdot2281}{18\\,817+2281}=11{,}9\\,\\mathrm{kg}$$\n\nNur mit der Schmelzphase gerechnet kämen 13,8 kg heraus. Das liegt auf der sicheren Seite, gibt aber nur einen der zwei Punkte."
+       "titel": "e) Probe",
+       "text": "Im Mittel muss die Heizung den Verlust bei 120 °C decken: $2{,}3\\cdot100=230\\,\\mathrm W$. Das sind $230/500=46\\,\\%$ der Heizleistung.\n\nAus d): $107/(107+125)=46\\,\\%$. Passt."
       },
       {
        "titel": "e) Typische Fehler",
-       "text": "- In c) nur die 4 kg Impfstoff als Masse genommen. Das Schmelzwasser ist noch da.\n- $\\Delta h_s$ in kJ eingesetzt.\n- Während des Schmelzens schon die e-Funktion benutzt.\n- Im ln die Temperaturen statt der Differenzen zur Umgebung."
+       "text": "- Wand und Tür in Reihe gerechnet.\n- In c) $\\theta_0e^{-t/\\tau}$ benutzt, obwohl geheizt wird.\n- In d) für das Einschalten wieder 102/98 genommen. Dann wären beide Zeiten gleich.\n- Im Logarithmus Celsiuswerte statt Differenzen zum Endwert."
       },
       {
        "titel": "Bewertungsschema",
-       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** Ersatzschaltbild mit zwei Widerständen\n- **a) 1 P:** $k$ aus $\\delta/\\lambda+1/\\alpha_a$\n- **a) 1 P:** $kA$ mit Einheit W/K\n- **b) 1 P:** Begründung: latente Wärme, innere Energie steigt trotzdem\n- **b) 1 P:** konstanter Wärmestrom\n- **b) 1 P:** Schmelzzeit\n- **c) 1 P:** Bilanz mit $M=10$ kg\n- **c) 1 P:** DGL, $\\tau$\n- **c) 1 P:** Lösung mit Anfangsbedingung\n- **c) 1 P:** Zeit\n- **d) 1 P:** Plateau, dann abflachende Kurve auf 25 °C\n- **e) 1 P:** Gesamtzeit als Summe beider Phasen angesetzt\n- **e) 1 P:** Eismasse (11,5 bis 12,5 kg). Nur mit der Schmelzphase gerechnet (13,8 kg): insgesamt 1 P\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
+       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** Ersatzschaltbild: Wand und Tür parallel, je drei Widerstände\n- **a) 1 P:** beide $k$-Werte\n- **a) 1 P:** $kA$ als Summe\n- **b) 1 P:** Speicherterm und Verlust\n- **b) 1 P:** Heizleistung als konstanter Term mit Plus\n- **b) 1 P:** DGL in $\\theta$ mit $\\tau$\n- **c) 1 P:** Endtemperatur 237 °C\n- **c) 1 P:** Lösung mit Anfangsbedingung\n- **c) 1 P:** Aufheizzeit (31 bis 33 min)\n- **d) 1 P:** Ausschaltzeit 125 s\n- **d) 1 P:** beim Einschalten Abstand zum neuen Endwert benutzt\n- **d) 1 P:** Einschaltzeit 107 s\n- **e) 1 P:** mittlerer Verlust mit Einschaltanteil verglichen\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "Such dir nur die Teilaufgabe heraus, bei der du Punkte verloren hast.\n\n- **a):** Aufgabentyp „Wärmedurchgang mit Zahlen“ (ER04), Rezept „Wand, Rohr, Kugel rechnen“ (EZ24), Karten EK101 (Deck „Formeln“); EK045 (Deck „Grundlagen“)\n- **b):** Aufgabentyp „Wärmedurchgang mit Zahlen“ (ER04), Rezept „Wand, Rohr, Kugel rechnen“ (EZ24), Karten EK108, EK132 (Deck „Formeln“)\n- **c), d):** Aufgabentyp „Abkühlen und Aufheizen“ (ER03), Rezept „Abkühlen und Aufheizen“ (EZ23), Karten EK304 (Deck „Welcher Ansatz?“); EK125, EK127 (Deck „Formeln“)\n- **e):** Aufgabentyp „Abkühlen und Aufheizen“ (ER03), Rezept „DGL 1. Ordnung lösen“ (EZ30), Karten EK410 (Deck „Zusammenhänge“)"
+       "text": "Such dir nur die Teilaufgabe heraus, bei der du Punkte verloren hast.\n\n- **a):** Aufgabentyp „Wärmedurchgang mit Zahlen“ (ER04), Rezept „Wand, Rohr, Kugel rechnen“ (EZ24), Karten EK101 (Deck „Formeln“); EK022 (Deck „Grundlagen“)\n- **b), c):** Aufgabentyp „Abkühlen und Aufheizen“ (ER03), Rezept „Abkühlen und Aufheizen“ (EZ23), Karten EK107, EK126, EK125 (Deck „Formeln“)\n- **d), e):** Aufgabentyp „Abkühlen und Aufheizen“ (ER03), Rezept „DGL 1. Ordnung lösen“ (EZ30), Karten EK315 (Deck „Welcher Ansatz?“); EK410, EK411 (Deck „Zusammenhänge“)"
       }
      ]
     }
@@ -1660,38 +1656,42 @@
    "id": "EY37",
    "titel": "Generalprobe C, Aufgabe 2.5",
    "info": "6 P · etwa 11 min",
-   "rezept": "EZ50",
+   "rezept": "EZ51",
    "nurTest": true,
    "varianten": [
     {
-     "stufe": 2,
-     "spielart": "Umkehr: Strom bekannt, Fußtemperatur gesucht",
-     "aufgabe": "**Kühlkörper einer LED**\n\nEine LED-Leuchte gibt die Verlustleistung $P$ an die Grundplatte eines Kühlkörpers ab. Auf der Platte sitzen runde Stifte aus wärmeleitfähigem Kunststoff. Platte und Stifte kühlen in ruhender Luft.\n\n**Annahmen**\n\n- Stationär, die Grundplatte hat überall die Temperatur $\\vartheta_0$.\n- Die Temperatur in den Stiften hängt nur von der Längsrichtung ab, die Stirnflächen werden vernachlässigt.\n- $\\alpha$ ist auf Platte und Stiften gleich, die Rückseite der Platte ist gedämmt.\n\na) Berechne $mL$ und den Rippenwirkungsgrad der Stifte. (2 P)\n\nb) Welche Temperatur $\\vartheta_0$ stellt sich ein? (3 P)\n\nc) „Mit doppelt so langen Stiften halbiert sich die Übertemperatur der Platte.“ Stimmt das? Begründe. (1 P)\n\n| Größe | Wert |\n|---|---|\n| Verlustleistung | $P=12\\,\\mathrm W$ |\n| Anzahl der Stifte | $N=50$ |\n| Durchmesser, Länge | $d=4\\,\\mathrm{mm}$, $L=40\\,\\mathrm{mm}$ |\n| Wärmeleitfähigkeit | $\\lambda=20\\,\\mathrm{W/(m\\,K)}$ |\n| Grundplatte | $A_0=60\\,\\mathrm{mm}\\times60\\,\\mathrm{mm}$ |\n| Wärmeübergang, Luft | $\\alpha=15\\,\\mathrm{W/(m^2K)}$, $\\vartheta_U=25\\,{}^\\circ\\mathrm C$ |",
-     "ergebnis": "a) $mL=1{,}10$, $\\eta_R=0{,}73$\n\nb) $\\vartheta_0=63\\,{}^\\circ\\mathrm C$\n\nc) Nein, sie sinkt nur von 38 auf etwa 32 K.",
+     "stufe": 3,
+     "spielart": "Umkehr: größte Schichtdicke gesucht (arcosh)",
+     "aufgabe": "**Zellschicht im Labor**\n\nAuf einem dichten Träger wächst eine Schicht aus lebenden Zellen. Darüber strömt Nährlösung mit der Sauerstoffkonzentration $c_0$. Sauerstoff (A) diffundiert in die Schicht und wird dort nach 1. Ordnung verbraucht, $\\dot\\gamma_A = -k_1c_A$. Überall in der Schicht müssen mindestens 20 % von $c_0$ ankommen, sonst sterben die Zellen.\n\n![Zellschicht auf dichtem Träger unter Nährlösung](img/ey-37-a.svg)\n\n**Annahmen**\n\n- Stationär, konstante Stoffwerte, nur Diffusion senkrecht zur Schicht.\n- An der Oberfläche der Schicht ($y = 0$) herrscht $c_0$, der Übergangswiderstand in der Nährlösung wird vernachlässigt.\n\na) Wie dick darf die Schicht höchstens werden? (3 P)\n\nb) Welche Stoffstromdichte an Sauerstoff nimmt die Schicht mit dieser Dicke auf? (2 P)\n\nc) Die Schicht wird auf ein poröses Netz gesetzt und von **beiden** Seiten mit Nährlösung versorgt. Wie dick darf sie jetzt sein? Begründe. (1 P)\n\n| Größe | Wert |\n|---|---|\n| Diffusionskoeffizient in der Schicht | $D=2{,}0\\cdot10^{-9}\\,\\mathrm{m^2/s}$ |\n| Reaktionskonstante | $k_1=0{,}020\\,\\mathrm{1/s}$ |\n| Konzentration an der Oberfläche | $c_0=0{,}20\\,\\mathrm{mol/m^3}$ |\n| Temperatur | $37\\,{}^\\circ\\mathrm C$ |",
+     "ergebnis": "a) $\\delta_{max}=0{,}725\\,\\mathrm{mm}$ ($Ha=2{,}29$)\n\nb) $\\dot n_A=1{,}24\\cdot10^{-6}\\,\\mathrm{mol/(m^2s)}$\n\nc) doppelt so dick, 1,45 mm",
      "loesung": [
       {
-       "titel": "a) Rippenmodul und Wirkungsgrad",
-       "text": "$$m=\\sqrt{\\frac{4\\alpha}{\\lambda d}}=\\sqrt{\\frac{4\\cdot15}{20\\cdot0{,}004}}=27{,}4\\,\\mathrm{1/m}$$\n\n$$mL=27{,}4\\cdot0{,}040=1{,}095$$\n\n$$\\eta_R=\\frac{\\tanh(mL)}{mL}=\\frac{0{,}799}{1{,}095}=0{,}729$$"
+       "titel": "a) Wo ist es am knappsten?",
+       "text": "Am Träger ($y=\\delta$), am weitesten weg von der Nährlösung. Das Profil in einer Schicht mit Reaktion 1. Ordnung und dichter Rückseite ist dasselbe wie bei einer Rippe:\n\n$$\\frac{c_A(y)}{c_0}=\\frac{\\cosh\\left[Ha\\,(1-y/\\delta)\\right]}{\\cosh(Ha)}$$\n\n$$Ha=\\delta\\,\\sqrt{\\frac{k_1}{D}}$$\n\nAm Träger ist $y=\\delta$, also $\\cosh(0)=1$:\n\n$$\\frac{c_A(\\delta)}{c_0}=\\frac1{\\cosh(Ha)}$$"
       },
       {
-       "titel": "b) Bilanz um die Platte",
-       "text": "Stationär: Die ganze Verlustleistung muss über Stifte **und** freie Platte abgegeben werden.\n\n$$P=\\alpha\\left[(A_0-N A_F)+N\\,\\eta_R\\,A_R\\right](\\vartheta_0-\\vartheta_U)$$\n\n- Mantelfläche eines Stiftes: $A_R=\\pi dL=5{,}03\\cdot10^{-4}\\,\\mathrm{m^2}$\n- Fußfläche eines Stiftes: $A_F=\\pi d^2/4=1{,}26\\cdot10^{-5}\\,\\mathrm{m^2}$\n- freie Platte: $0{,}0036-50\\cdot1{,}26\\cdot10^{-5}=2{,}97\\cdot10^{-3}\\,\\mathrm{m^2}$"
+       "titel": "a) Nach der Dicke auflösen",
+       "text": "Gefordert ist $1/\\cosh(Ha)=0{,}20$, also $\\cosh(Ha)=5$. Die Umkehrfunktion steht nicht auf jedem Rechner:\n\n$$\\begin{aligned}Ha&=\\text{arcosh}(5)=\\ln\\left(5+\\sqrt{5^2-1}\\right)\\\\&=\\ln9{,}90=2{,}292\\end{aligned}$$\n\n$$\\sqrt{\\frac D{k_1}}=\\sqrt{\\frac{2\\cdot10^{-9}}{0{,}020}}=3{,}16\\cdot10^{-4}\\,\\mathrm m$$\n\n$$\\begin{aligned}\\delta_{max}&=Ha\\,\\sqrt{\\frac D{k_1}}=2{,}292\\cdot3{,}16\\cdot10^{-4}\\\\&=7{,}25\\cdot10^{-4}\\,\\mathrm m=0{,}725\\,\\mathrm{mm}\\end{aligned}$$\n\n![Konzentrationsprofil in der Zellschicht](img/ey-37-l.svg)"
       },
       {
-       "titel": "b) Nach der Temperatur auflösen",
-       "text": "Wirksame Fläche: $0{,}00297+50\\cdot0{,}729\\cdot5{,}03\\cdot10^{-4}=0{,}0213\\,\\mathrm{m^2}$\n\n$$\\vartheta_0-\\vartheta_U=\\frac{P}{\\alpha\\,A_{wirk}}=\\frac{12}{15\\cdot0{,}0213}=37{,}6\\,\\mathrm K$$\n\n$$\\vartheta_0=25+37{,}6=62{,}6\\,{}^\\circ\\mathrm C$$\n\nOhne Stifte wären es 222 K Übertemperatur, die LED wäre sofort kaputt."
+       "titel": "b) Sauerstoffaufnahme",
+       "text": "Alles, was verbraucht wird, muss durch die Oberfläche hinein (Fick bei $y=0$):\n\n$$\\begin{aligned}\\dot n_A&=\\frac{D\\,Ha}{\\delta}\\,c_0\\tanh(Ha)\\\\&=c_0\\sqrt{k_1D}\\,\\tanh(Ha)\\end{aligned}$$\n\n$$\\begin{aligned}\\dot n_A&=0{,}20\\cdot\\sqrt{0{,}020\\cdot2\\cdot10^{-9}}\\cdot0{,}980\\\\&=1{,}24\\cdot10^{-6}\\,\\mathrm{mol/(m^2s)}\\end{aligned}$$\n\n$\\tanh(Ha)$ ist fast 1: Noch dickere Schichten würden kaum mehr aufnehmen, die zusätzlichen Zellen bekämen nichts."
       },
       {
-       "titel": "c) Doppelte Länge",
-       "text": "**Nein.** Die Fläche verdoppelt sich, aber $\\eta_R$ sinkt. Der Strom eines Stiftes wächst nur mit $\\tanh(mL)$: von 0,80 auf 0,98, also um 22 %. Die Übertemperatur sinkt von 38 auf etwa 32 K.\n\nAußerdem gibt die freie Platte gleich viel ab wie vorher. Mehr Stifte würden mehr bringen als längere.\n\n**Typische Fehler:** $\\eta_R$ weggelassen (dann 28 K, zu optimistisch); die freie Platte vergessen; $L$ in mm eingesetzt."
+       "titel": "c) Versorgung von beiden Seiten",
+       "text": "**Doppelt so dick, 1,45 mm.** Bei zwei gleichen Seiten ist die Mitte eine Symmetrieebene: Dort ist der Gradient null, genau wie am dichten Träger. Jede Hälfte verhält sich wie die Schicht aus a)."
+      },
+      {
+       "titel": "c) Typische Fehler",
+       "text": "- Mit $e^{-y\\sqrt{k_1/D}}=0{,}2$ gerechnet. Das gilt nur für eine sehr dicke Schicht und gibt hier 0,51 mm, also zu wenig. Die dichte Rückseite staut den Sauerstoff, dort ist mehr als bei einer unendlich dicken Schicht.\n- $k_1/D$ ohne Wurzel oder umgedreht.\n- In b) den Verbrauch als $k_1c_0\\delta$ berechnet, als wäre überall $c_0$."
       },
       {
        "titel": "Bewertungsschema",
-       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** $mL=1{,}10$\n- **a) 1 P:** $\\eta_R=0{,}73$\n- **b) 1 P:** Bilanz: Leistung gleich Wärmeabgabe von Stiften und freier Platte\n- **b) 1 P:** Flächen richtig\n- **b) 1 P:** $\\vartheta_0$ (61 bis 64 °C)\n- **c) 1 P:** nein, weil $\\eta_R$ sinkt (tanh wächst kaum noch)\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
+       "text": "So wird typischerweise bepunktet. Gib dir die Punkte einzeln, auch halbe.\n\n- **a) 1 P:** Bedingung am Träger: $1/\\cosh(Ha)=0{,}2$\n- **a) 1 P:** $Ha=2{,}29$ über arcosh oder Probieren\n- **a) 1 P:** $\\delta_{max}=0{,}72$ bis $0{,}73$ mm\n- **b) 1 P:** Formel mit $\\tanh(Ha)$ oder Fick am Rand\n- **b) 1 P:** Zahlenwert mit Einheit\n- **c) 1 P:** doppelt, weil Symmetrieebene wie dichte Wand\n\n**Folgefehler:** Ein falscher Wert kostet nur dort Punkte, wo er entstanden ist. Rechnest du damit richtig weiter, zählen die späteren Schritte voll. Ansatz und Formel zählen auch ohne Zahlenwert."
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "Such dir nur die Teilaufgabe heraus, bei der du Punkte verloren hast.\n\n- **a), b):** Aufgabentyp „Rippe mit Zahlen“ (ER24), Rezept „Rippe berechnen“ (EZ50), Karten EK140, EK141, EK142 (Deck „Formeln“)\n- **c):** Aufgabentyp „Rippen: Profile und Wirkung“ (ET23), Rezept „Rippen: Profil und Wirkung“ (EZ43), Karten EK420 (Deck „Zusammenhänge“); EK223 (Deck „Vertiefung“)"
+       "text": "Such dir nur die Teilaufgabe heraus, bei der du Punkte verloren hast.\n\n- **a), b):** Aufgabentyp „Diffusion mit Reaktion: Zahlen“ (ER25), Rezept „Diffusion mit Reaktion“ (EZ51), Karten EK143, EK139 (Deck „Formeln“)\n- **Profil und Ha verstehen:** Aufgabentyp „Reaktion und Hatta-Zahl“ (ET26), Rezept „Reaktion in einer Schicht (Ha)“ (EZ46), Karten EK227 (Deck „Vertiefung“); EK422 (Deck „Zusammenhänge“)\n- **c):** Aufgabentyp „Reaktion und Hatta-Zahl“ (ET26), Rezept „Reaktion in einer Schicht (Ha)“ (EZ46), Karten EK204 (Deck „Vertiefung“); EK316 (Deck „Welcher Ansatz?“)"
       }
      ]
     }

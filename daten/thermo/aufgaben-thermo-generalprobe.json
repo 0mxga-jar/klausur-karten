@@ -107,7 +107,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *spezifische Entropie:* Isobar ist $\\Delta s = c_p \\ln(T_2/T_1) > 0$.\n- **Richtig:** *spezifisches Volumen:* $v = RT/p$ wächst mit $T$.\n- **Falsch:** *Dichte:* $\\rho = 1/v$ sinkt.\n- **Richtig:** *spezifische innere Energie:* $u$ hängt beim idealen Gas nur von $T$ ab und steigt mit ihr.\n- **Falsch:** *spezifische Gaskonstante:* $R = R_m/M$ hängt nur vom Gas ab.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Wovon hängen $u$, $h$ und $s$ beim idealen Gas ab?“ (TG11)."
+       "text": "- **Richtig:** *spezifische Entropie:* Isobar ist $\\Delta s = c_p \\ln(T_2/T_1) > 0$.\n- **Richtig:** *spezifisches Volumen:* $v = RT/p$ wächst mit $T$.\n- **Falsch:** *Dichte:* $\\rho = 1/v$ sinkt.\n- **Richtig:** *spezifische innere Energie:* $u$ hängt beim idealen Gas nur von $T$ ab und steigt mit ihr.\n- **Falsch:** *spezifische Gaskonstante:* $R = R_m/M$ hängt nur vom Gas ab.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas“ (TQ02), Karte „Wovon hängen $u$, $h$ und $s$ beim idealen Gas ab?“ (TG11)."
       }
      ]
     }
@@ -127,7 +127,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "$pV = nR_mT$: Druck, Volumen und Temperatur sind gleich, also auch $n$. Welches Gas es ist, spielt keine Rolle. Die Masse ist $m = nM$, und Stickstoff hat mit 28 g/mol die siebenfache Molmasse von Helium (4 g/mol).\n\n**Punkt:** Beide Antworten müssen stimmen. Die Begründung „gleiches p, V, T“ reicht.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Ideales Gas: Aus zwei Größen die dritte bestimmen“ (TF01)."
+       "text": "$pV = nR_mT$: Druck, Volumen und Temperatur sind gleich, also auch $n$. Welches Gas es ist, spielt keine Rolle. Die Masse ist $m = nM$, und Stickstoff hat mit 28 g/mol die siebenfache Molmasse von Helium (4 g/mol).\n\n**Punkt:** Beide Antworten müssen stimmen. Die Begründung „gleiches p, V, T“ reicht.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas“ (TQ02), Karte „Ideales Gas: Aus zwei Größen die dritte bestimmen“ (TF01)."
       }
      ]
     }
@@ -154,7 +154,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "Isotherm ist $p \\sim v^{-1}$, isentrop ist $p \\sim v^{-\\kappa}$ mit $\\kappa > 1$. Anschaulich: Bei der isentropen Expansion kühlt das Gas zusätzlich ab, deshalb fällt der Druck schneller.\n\n**Punkt:** Für die richtige Wahl. Die Begründung war nicht verlangt, sollte dir aber klar sein.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Welche Zustandsänderungen stecken hinter $n=0,\\ 1,\\ \\kappa,\\ \\infty$?“ (TG13)."
+       "text": "Isotherm ist $p \\sim v^{-1}$, isentrop ist $p \\sim v^{-\\kappa}$ mit $\\kappa > 1$. Anschaulich: Bei der isentropen Expansion kühlt das Gas zusätzlich ab, deshalb fällt der Druck schneller.\n\n**Punkt:** Für die richtige Wahl. Die Begründung war nicht verlangt, sollte dir aber klar sein.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas“ (TQ02), Karte „Welche Zustandsänderungen stecken hinter $n=0,\\ 1,\\ \\kappa,\\ \\infty$?“ (TG13)."
       }
      ]
     }
@@ -252,7 +252,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "Die Kugel gibt Wärme bei hoher Temperatur ab und verliert damit wenig Entropie. Das Wasser bekommt **dieselbe** Wärme bei niedriger Temperatur und gewinnt mehr Entropie, denn $\\delta Q/T$ ist bei kleinem $T$ größer. In der Summe bleibt ein Plus: erzeugte Entropie durch Wärmeübertragung bei endlicher Temperaturdifferenz.\n\n**Punkt:** Alle drei Richtungen richtig.\n\n**Wenn das nicht ging:** Kurzfragen „Zweiter Hauptsatz und Entropie“ (TQ04), Karte „Nenne vier Ursachen für Entropieerzeugung“ (TG27), Typ „Entropie und Exergie: WÜ, Mischer“ (TK14, Spielart „Wärmestrom zwischen zwei Temperaturen“)."
+       "text": "Die Kugel gibt Wärme bei hoher Temperatur ab und verliert damit wenig Entropie. Das Wasser bekommt **dieselbe** Wärme bei niedriger Temperatur und gewinnt mehr Entropie, denn $\\delta Q/T$ ist bei kleinem $T$ größer. In der Summe bleibt ein Plus: erzeugte Entropie durch Wärmeübertragung bei endlicher Temperaturdifferenz.\n\n**Punkt:** Alle drei Richtungen richtig.\n\n**Wenn das nicht ging:** Kurzfragen „Zweiter Hauptsatz und Entropie“ (TQ04), Karte „Nenne vier Ursachen für Entropieerzeugung“ (TG27), Typ „Wärmeübertrager, Mischer“ (TK14, Spielart „Wärmestrom zwischen zwei Temperaturen“)."
       }
      ]
     }
@@ -486,7 +486,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "Energiebilanz um den Kühlschrank: Was hineingeht, muss hinaus, also $150 + 50 = 200$ W. Nutzen der **Kälte**maschine ist die Kälteleistung:\n\n$$\\varepsilon_K = \\frac{\\dot Q_0}{P} = \\frac{150}{50} = 3$$\n\nDie 4 wäre die Leistungszahl als Wärmepumpe.\n\n**Punkt:** Beide Zahlen richtig.\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe, Kälte, Leistungszahl“ (TQ10), Karte „Nutzen und Aufwand: Wie lauten $\\varepsilon_{WP}$ und $\\varepsilon_K$, und wie hängen sie zusammen?“ (TZ07), Karte „Wärmepumpe: 6 kW aus der Umgebung, 2 kW Verdichter“ (TX16)."
+       "text": "Energiebilanz um den Kühlschrank: Was hineingeht, muss hinaus, also $150 + 50 = 200$ W. Nutzen der **Kälte**maschine ist die Kälteleistung:\n\n$$\\varepsilon_K = \\frac{\\dot Q_0}{P} = \\frac{150}{50} = 3$$\n\nDie 4 wäre die Leistungszahl als Wärmepumpe.\n\n**Punkt:** Beide Zahlen richtig.\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe und Kälte“ (TQ10), Karte „Nutzen und Aufwand: Wie lauten $\\varepsilon_{WP}$ und $\\varepsilon_K$, und wie hängen sie zusammen?“ (TZ07), Karte „Wärmepumpe: 6 kW aus der Umgebung, 2 kW Verdichter“ (TX16)."
       }
      ]
     }
@@ -606,7 +606,7 @@
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- Rechnung a) bis d): Typ „Geschlossenes System, ideales Gas“ (TK01, Spielart „Standard“) und Typ „Geschlossenes System, ideales Gas“ (TK01, Spielart „Kolbenweg statt Volumen, Kreisprozess“), Rezept „Ideales Gas im Kolben“ (TR03), Rezept „Tabelle W, Q, ΔU, ΔS“ (TR02)\n- p,v-Diagramm: Rezept „Diagramme mit Punkteliste“ (TR15), Karte „Volumenänderungsarbeit und technische Arbeit“ (TG21)\n- Arbeit und Wärme je Schritt: Karte „Volumenänderungsarbeit eines idealen Gases im Kolben“ (TF06), Karte „Wann ist $Q=\\Delta U$, wann ist $Q=\\Delta H$?“ (TG22)\n- Entropie: Karte „Entropieänderung eines idealen Gases von Zustand 1 nach 2?“ (TF08), Karte „Was unterscheidet Zustandsgröße und Prozessgröße?“ (TG02)\n- Teil g): Karte „Gleicher Start, gleiches Endvolumen“ (TG16)"
+       "text": "- Rechnung a) bis d): Typ „Geschlossen, ideales Gas“ (TK01, Spielart „Standard“) und Typ „Geschlossen, ideales Gas“ (TK01, Spielart „Kolbenweg statt Volumen, Kreisprozess“), Rezept „Ideales Gas im Kolben“ (TR03), Rezept „Tabelle W, Q, ΔU, ΔS“ (TR02)\n- p,v-Diagramm: Rezept „Diagramme mit Punkteliste“ (TR15), Karte „Volumenänderungsarbeit und technische Arbeit“ (TG21)\n- Arbeit und Wärme je Schritt: Karte „Volumenänderungsarbeit eines idealen Gases im Kolben“ (TF06), Karte „Wann ist $Q=\\Delta U$, wann ist $Q=\\Delta H$?“ (TG22)\n- Entropie: Karte „Entropieänderung eines idealen Gases von Zustand 1 nach 2?“ (TF08), Karte „Was unterscheidet Zustandsgröße und Prozessgröße?“ (TG02)\n- Teil g): Karte „Gleicher Start, gleiches Endvolumen“ (TG16)"
       }
      ]
     }
@@ -862,7 +862,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "a) Das Gas leistet Arbeit und nimmt sie aus seiner inneren Energie. Auch richtig: Nassdampf hinter einer Drossel. b) Beim Verdampfen geht die Wärme in den Phasenwechsel. Bei der isothermen Expansion geht sie als Arbeit wieder hinaus. Wärme und Temperatur sind zwei verschiedene Dinge.\n\n**Punkt:** Zwei passende Beispiele.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „„Wärme zuführen heißt immer wärmer werden.“ Stimmt das?“ (TG17)."
+       "text": "a) Das Gas leistet Arbeit und nimmt sie aus seiner inneren Energie. Auch richtig: Nassdampf hinter einer Drossel. b) Beim Verdampfen geht die Wärme in den Phasenwechsel. Bei der isothermen Expansion geht sie als Arbeit wieder hinaus. Wärme und Temperatur sind zwei verschiedene Dinge.\n\n**Punkt:** Zwei passende Beispiele.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas“ (TQ02), Karte „„Wärme zuführen heißt immer wärmer werden.“ Stimmt das?“ (TG17)."
       }
      ]
     }
@@ -920,7 +920,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Falsch:** *Isotherm fließt keine Wärme, weil die Temperatur gleich bleibt.* Gerade dort fließt am meisten: $q = -w_t$.\n- **Richtig:** *Isotherm braucht man die kleinste technische Arbeit.* $w_t = \\int v\\,\\mathrm{d}p$, und kaltes Gas hat das kleinste $v$.\n- **Richtig:** *Auf dem polytropen Weg wird Wärme abgeführt.* Verdichtung mit $1 < n < \\kappa$ liegt zwischen isotherm und isentrop, also teilweise gekühlt.\n- **Richtig:** *Isentrop ist die Endtemperatur am höchsten.* Dort wird gar nicht gekühlt.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Warum ist Verdichten mit Kühlung billiger?“ (TV13), Karte „Wie viel Wärme fließt bei einer polytropen Zustandsänderung?“ (TF05)."
+       "text": "- **Falsch:** *Isotherm fließt keine Wärme, weil die Temperatur gleich bleibt.* Gerade dort fließt am meisten: $q = -w_t$.\n- **Richtig:** *Isotherm braucht man die kleinste technische Arbeit.* $w_t = \\int v\\,\\mathrm{d}p$, und kaltes Gas hat das kleinste $v$.\n- **Richtig:** *Auf dem polytropen Weg wird Wärme abgeführt.* Verdichtung mit $1 < n < \\kappa$ liegt zwischen isotherm und isentrop, also teilweise gekühlt.\n- **Richtig:** *Isentrop ist die Endtemperatur am höchsten.* Dort wird gar nicht gekühlt.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas“ (TQ02), Karte „Warum ist Verdichten mit Kühlung billiger?“ (TV13), Karte „Wie viel Wärme fließt bei einer polytropen Zustandsänderung?“ (TF05)."
       }
      ]
     }
@@ -1050,7 +1050,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Der 2. Hauptsatz ist erfüllt.* Erzeugte Entropie: $7/360 - 5/300 = 0{,}0028$ kW/K, das ist positiv.\n- **Falsch:** *Das Gerät ist unmöglich, weil Wärme nicht von kalt nach warm fließen kann.* Von **selbst** kann sie das nicht. Mit Antriebsleistung schon.\n- **Richtig:** *Der 1. Hauptsatz ist erfüllt.* $5 + 2 = 7$ kW.\n- **Richtig:** *Die Leistungszahl als Wärmepumpe ist 3,5.* $7/2 = 3{,}5$. Die Grenze wäre $360/(360 - 300) = 6$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe, Kälte, Leistungszahl“ (TQ10), Typ „Entropie und Exergie: WÜ, Mischer“ (TK14, Spielart „Ist der Prozess möglich?“), Karte „Größte mögliche Leistungszahl“ (TZ08)."
+       "text": "- **Richtig:** *Der 2. Hauptsatz ist erfüllt.* Erzeugte Entropie: $7/360 - 5/300 = 0{,}0028$ kW/K, das ist positiv.\n- **Falsch:** *Das Gerät ist unmöglich, weil Wärme nicht von kalt nach warm fließen kann.* Von **selbst** kann sie das nicht. Mit Antriebsleistung schon.\n- **Richtig:** *Der 1. Hauptsatz ist erfüllt.* $5 + 2 = 7$ kW.\n- **Richtig:** *Die Leistungszahl als Wärmepumpe ist 3,5.* $7/2 = 3{,}5$. Die Grenze wäre $360/(360 - 300) = 6$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe und Kälte“ (TQ10), Typ „Wärmeübertrager, Mischer“ (TK14, Spielart „Ist der Prozess möglich?“), Karte „Größte mögliche Leistungszahl“ (TZ08)."
       }
      ]
     }
@@ -1147,7 +1147,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "Reversibel wäre\n\n$$\\varepsilon_{rev} = \\frac{T_H}{T_H - T_a} = \\frac{330}{60} = 5{,}5$$\n\nDer exergetische Wirkungsgrad sagt, welcher Anteil davon erreicht wird: $\\eta_{ex} = \\varepsilon/\\varepsilon_{rev}$. Das ist dasselbe wie $\\eta_{ex} = (1 - T_a/T_H)\\,\\varepsilon$.\n\n**Punkt:** Zahlenwert 2,75 (2,7 bis 2,8).\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe, Kälte, Leistungszahl“ (TQ10), Karte „Größte mögliche Leistungszahl“ (TZ08), Rezept „Rückwärts aus ε oder Exergie“ (TR19)."
+       "text": "Reversibel wäre\n\n$$\\varepsilon_{rev} = \\frac{T_H}{T_H - T_a} = \\frac{330}{60} = 5{,}5$$\n\nDer exergetische Wirkungsgrad sagt, welcher Anteil davon erreicht wird: $\\eta_{ex} = \\varepsilon/\\varepsilon_{rev}$. Das ist dasselbe wie $\\eta_{ex} = (1 - T_a/T_H)\\,\\varepsilon$.\n\n**Punkt:** Zahlenwert 2,75 (2,7 bis 2,8).\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe und Kälte“ (TQ10), Karte „Größte mögliche Leistungszahl“ (TZ08), Rezept „Rückwärts aus ε oder Exergie“ (TR19)."
       }
      ]
     }
@@ -1333,7 +1333,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Für dieselbe Kälteleistung braucht man weniger Antriebsleistung.* Zwischendurch abgekühltes Gas hat ein kleineres $v$, und der Drosseldampf muss nur noch durch die zweite Stufe.\n- **Richtig:** *Das Gas am Ende der Verdichtung ist weniger heiß.* Die zweite Stufe saugt wieder kalten Sattdampf an.\n- **Falsch:** *Der Kondensator wird überflüssig.* Die Wärme muss weiterhin an die Umgebung.\n- **Richtig:** *Der Dampfgehalt am Eintritt in den Verdampfer wird kleiner.* Der Dampf aus der ersten Drosselung wird im Behälter schon abgetrennt.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Anlagen verbessern, Störungen“ (TQ11), Karte „Zweistufig mit Mitteldruckbehälter“ (TZ17), Rezept „Zweistufig mit Mitteldruckbehälter“ (TR23)."
+       "text": "- **Richtig:** *Für dieselbe Kälteleistung braucht man weniger Antriebsleistung.* Zwischendurch abgekühltes Gas hat ein kleineres $v$, und der Drosseldampf muss nur noch durch die zweite Stufe.\n- **Richtig:** *Das Gas am Ende der Verdichtung ist weniger heiß.* Die zweite Stufe saugt wieder kalten Sattdampf an.\n- **Falsch:** *Der Kondensator wird überflüssig.* Die Wärme muss weiterhin an die Umgebung.\n- **Richtig:** *Der Dampfgehalt am Eintritt in den Verdampfer wird kleiner.* Der Dampf aus der ersten Drosselung wird im Behälter schon abgetrennt.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Anlagen verbessern, Störungen“ (TQ11), Karte „Zweistufig mit Mitteldruckbehälter“ (TZ17), Rezept „Zweistufig mit Behälter“ (TR23)."
       }
      ]
     }
@@ -1351,7 +1351,7 @@
      "stufe": 3,
      "spielart": "Kolben drückt gegen eine Feder",
      "aufgabe": "Ein stehender Zylinder ist oben offen. Ein reibungsfrei beweglicher Kolben (Masse $m_K = 125\\,\\mathrm{kg}$, Querschnitt $A = 250\\,\\mathrm{cm^2}$) schließt Luft ein. Zu Beginn (Zustand 1) steht der Kolben $600\\,\\mathrm{mm}$ über dem Boden, die Luft hat $T_1 = 295\\,\\mathrm{K}$. Über dem Kolben hängt im Abstand von $200\\,\\mathrm{mm}$ eine entspannte Feder mit der Federkonstante $k = 9{,}0\\,\\mathrm{kN/m}$.\n\n![Zylinder mit Kolben, Luft und Feder in Zustand 1](img/TY51-schema.svg)\n\nNun wird die Luft langsam beheizt. In Zustand 2 berührt der Kolben gerade die Feder. Danach wird weiter geheizt, bis die Feder um $x = 240\\,\\mathrm{mm}$ zusammengedrückt ist (Zustand 3). Die Wärme kommt aus einem Ofen mit der konstanten Temperatur $T_R = 900\\,\\mathrm{K}$.\n\n*Gesamt: 15 P*\n\na) Berechnen Sie die Masse der Luft, die Temperatur $T_2$ sowie Druck $p_3$ und Temperatur $T_3$. (4 P)\n\nb) Zeichnen Sie den Verlauf 1→2→3 in ein p,V-Diagramm und tragen Sie die Arbeit des Gases als Fläche ein. Welche Form hat die Linie von 2 nach 3, und warum? (2,5 P)\n\nc) Wie groß ist die gesamte Volumenänderungsarbeit $W_{13}$? Zeigen Sie mit Zahlen, worin diese Arbeit am Ende steckt. (3 P)\n\nd) Welche Wärme $Q_{13}$ hat die Luft insgesamt aufgenommen? (1,5 P)\n\ne) Berechnen Sie die Entropieänderung der Luft $\\Delta S_{13}$, die insgesamt erzeugte Entropie und den Exergieverlust. Wo entsteht diese Entropie? (3 P)\n\nf) Die Luft soll vom selben Zustand 2 zum selben Zustand 3 kommen, aber auf einer Polytropen. Welche der drei Größen $W_{23}$, $Q_{23}$, $\\Delta S_{23}$ bleiben gleich? Begründen Sie. (1 P)\n\n**Hinweise:** Die Feder wirkt mit der Kraft $F = k\\,x$. Reibung ist zu vernachlässigen. Stoffdaten Luft (ideales Gas): $R = 0{,}287\\,\\mathrm{kJ/(kg\\,K)}$, $c_v = 0{,}718\\,\\mathrm{kJ/(kg\\,K)}$. Außendruck $p_U = 1{,}0\\,\\mathrm{bar}$, Umgebungstemperatur $T_a = 295\\,\\mathrm{K}$, $g = 9{,}81\\,\\mathrm{m/s^2}$.\n\n**Ersatzwerte:** Falls Ihnen a) fehlt, rechnen Sie mit $m = 0{,}026\\,\\mathrm{kg}$, $p_2 = 1{,}5\\,\\mathrm{bar}$, $p_3 = 2{,}4\\,\\mathrm{bar}$ und $T_3 = 820\\,\\mathrm{K}$ weiter. Falls Ihnen c) und d) fehlen, mit $Q_{13} = 12\\,\\mathrm{kJ}$.",
-     "ergebnis": "- a) $m = 0{,}02641\\,\\mathrm{kg}$, $T_2 = 393{,}3\\,\\mathrm{K}$, $p_3 = 2{,}3545\\,\\mathrm{bar}$, $T_3 = 807{,}7\\,\\mathrm{K}$\n- b) waagerecht, dann ansteigende Gerade\n- c) $W_{13} = -1898{,}8\\,\\mathrm{J}$ (Außenluft 1100,0 J, Kolben 539,6 J, Feder 259,2 J)\n- d) $Q_{13} = 11{,}62\\,\\mathrm{kJ}$\n- e) $\\Delta S_{13} = 23{,}27\\,\\mathrm{J/K}$, $S_{irr} = 10{,}36\\,\\mathrm{J/K}$, $E_V = 3{,}06\\,\\mathrm{kJ}$, beim Wärmeübergang\n- f) nur $\\Delta S_{23}$ bleibt gleich",
+     "ergebnis": "- a) $m = 0{,}02641\\,\\mathrm{kg}$, $T_2 = 393{,}3\\,\\mathrm{K}$, $p_3 = 2{,}3545\\,\\mathrm{bar}$, $T_3 = 807{,}7\\,\\mathrm{K}$\n- b) waagerecht, dann ansteigende Gerade\n- c) $W_{13} = -1898{,}8\\,\\mathrm{J}$ (Außenluft 1100,0 J, Kolben 539,6 J, Feder 259,2 J)\n- d) $Q_{13} = 11{,}62\\,\\mathrm{kJ}$\n- e) $\\Delta S_{13} = 23{,}27\\,\\mathrm{J/K}$, $S_{irr} = 10{,}36\\,\\mathrm{J/K}$, $E_V = 3{,}056\\,\\mathrm{kJ}$, beim Wärmeübergang\n- f) nur $\\Delta S_{23}$ bleibt gleich",
      "loesung": [
       {
        "titel": "a) Druck aus dem Kräftegleichgewicht",
@@ -1403,7 +1403,7 @@
       },
       {
        "titel": "e) Erzeugte Entropie und Exergieverlust",
-       "text": "Der Ofen gibt die Wärme $Q_{13}$ bei konstant $900\\,\\mathrm{K}$ ab und verliert die Entropie $Q_{13}/T_R$. Bilanz um Luft **und** Ofen:\n\n$$\\begin{aligned}S_{irr} &= \\Delta S_{13} - \\frac{Q_{13}}{T_R} \\\\ &= 23{,}27 - \\frac{11\\,621}{900} \\\\ &= 23{,}27 - 12{,}91 = 10{,}36\\,\\mathrm{J/K}\\end{aligned}$$\n\n$$E_V = T_a\\,S_{irr} = 295\\cdot 10{,}36 = 3060\\,\\mathrm{J}$$\n\nDer Kolben läuft reibungsfrei und langsam, dort entsteht nichts. Die ganze Entropie entsteht beim **Wärmeübergang** vom heißen Ofen (900 K) an die anfangs viel kältere Luft (295 K)."
+       "text": "Der Ofen gibt die Wärme $Q_{13}$ bei konstant $900\\,\\mathrm{K}$ ab und verliert die Entropie $Q_{13}/T_R$. Bilanz um Luft **und** Ofen:\n\n$$\\begin{aligned}S_{irr} &= \\Delta S_{13} - \\frac{Q_{13}}{T_R} \\\\ &= 23{,}27 - \\frac{11\\,621}{900} \\\\ &= 23{,}27 - 12{,}91 = 10{,}36\\,\\mathrm{J/K}\\end{aligned}$$\n\n$$E_V = T_a\\,S_{irr} = 295\\cdot 10{,}36 = 3056\\,\\mathrm{J}$$\n\nDer Kolben läuft reibungsfrei und langsam, dort entsteht nichts. Die ganze Entropie entsteht beim **Wärmeübergang** vom heißen Ofen (900 K) an die anfangs viel kältere Luft (295 K)."
       },
       {
        "titel": "e) Bewertung (3 P)",
@@ -1423,7 +1423,7 @@
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- Druck aus Kräften: Typ „Geschlossenes System, ideales Gas“ (TK01, Spielart „Last auf dem Kolben“), Typ „Kolben, Anschlag, Verbinden“ (TK08, Spielart „Gewicht auf dem Kolben, Anschlag prüfen“), Karte „Druck durch Gewicht, Flüssigkeitssäule oder Höhe“ (TF11)\n- Arbeit als Fläche: Rezept „Ideales Gas im Kolben“ (TR03), Karte „Volumenänderungsarbeit und technische Arbeit“ (TG21), Typ „Geschlossenes System, ideales Gas“ (TK01, Spielart „Nutzarbeit und Exergie im Zylinder“)\n- Entropie und Exergieverlust: Typ „Geschlossenes System, ideales Gas“ (TK01, Spielart „Irreversible Expansion mit Exergieverlust“), Rezept „Entropiebilanz WÜ und Mischer“ (TR09), Karte „Im Wärmeübertrager geht keine Energie verloren“ (TV06), Karte „Wie hängen Exergieverlust und Entropie zusammen?“ (TG31)\n- Teil f): Karte „Was unterscheidet Zustandsgröße und Prozessgröße?“ (TG02), Typ „Geschlossenes System, ideales Gas“ (TK01, Spielart „Zwei Wege, einer irreversibel (rückwärts)“)"
+       "text": "- Druck aus Kräften: Typ „Geschlossen, ideales Gas“ (TK01, Spielart „Last auf dem Kolben“), Typ „Kolben, Anschlag, Verbinden“ (TK08, Spielart „Gewicht auf dem Kolben, Anschlag prüfen“), Karte „Druck durch Gewicht, Flüssigkeitssäule oder Höhe“ (TF11)\n- Arbeit als Fläche: Rezept „Ideales Gas im Kolben“ (TR03), Karte „Volumenänderungsarbeit und technische Arbeit“ (TG21), Typ „Geschlossen, ideales Gas“ (TK01, Spielart „Nutzarbeit und Exergie im Zylinder“)\n- Entropie und Exergieverlust: Typ „Geschlossen, ideales Gas“ (TK01, Spielart „Irreversible Expansion mit Exergieverlust“), Rezept „Entropiebilanz WÜ und Mischer“ (TR09), Karte „Im Wärmeübertrager geht keine Energie verloren“ (TV06), Karte „Wie hängen Exergieverlust und Entropie zusammen?“ (TG31)\n- Teil f): Karte „Was unterscheidet Zustandsgröße und Prozessgröße?“ (TG02), Typ „Geschlossen, ideales Gas“ (TK01, Spielart „Zwei Wege, einer irreversibel (rückwärts)“)"
       }
      ]
     }
@@ -1603,7 +1603,7 @@
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- Beide Kreisläufe einzeln: Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Standard mit Überhitzung“), Typ „ORC, Abhitze und Pinch“ (TK11, Spielart „ORC: Turbine endet überhitzt“), Rezept „Wärmepumpe und Kälte: Fahrplan“ (TR17), Rezept „Dampfkraft mit Zustandstabelle“ (TR20)\n- Zwei Ströme, eine Mischstelle: Typ „Zweistufige Kälte und Wärmepumpe“ (TK13, Spielart „Zwei Verdampfer, eine Mischstelle“), Typ „Dampfkraftprozess“ (TK09, Spielart „Verknüpft: KWK gegen Wärmepumpe“), Rezept „Teilströme und Mischstellen“ (TR21), Karte „Zwei Ströme werden adiabat gemischt“ (TF21)\n- Wirkungsgrad richtig herum: Karte „Definiere $\\eta_{sV}$ und $\\eta_{sT}$“ (TG36), Karte „Isentroper Wirkungsgrad mit Tabellenstoff“ (TF17)\n- Pumpe: Karte „Arbeit einer Pumpe: Formel und Einheitenfalle?“ (TF19), Karte „Warum kostet Wasser auf 100 bar zu pumpen fast nichts, Luft dagegen enorm viel?“ (TV24), Karte „Pumpe: Wasser von 0,1 auf 50 bar, $v=0{,}00101$ m³/kg“ (TX14)\n- Reversible Grenze: Karte „Größte mögliche Leistungszahl“ (TZ08), Karte „Was ist der thermische Wirkungsgrad, und was ist die Obergrenze?“ (TG33), Rezept „Exergie in vier Zeilen“ (TR08)"
+       "text": "- Beide Kreisläufe einzeln: Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Standard mit Überhitzung“), Typ „ORC, Abhitze und Pinch“ (TK11, Spielart „ORC: Turbine endet überhitzt“), Rezept „Wärmepumpe und Kälte: Fahrplan“ (TR17), Rezept „Dampfkraft mit Zustandstabelle“ (TR20)\n- Zwei Ströme, eine Mischstelle: Typ „Zweistufige Anlagen“ (TK13, Spielart „Zwei Verdampfer, eine Mischstelle“), Typ „Dampfkraftprozess“ (TK09, Spielart „Verknüpft: KWK gegen Wärmepumpe“), Rezept „Teilströme und Mischstellen“ (TR21), Karte „Zwei Ströme werden adiabat gemischt“ (TF21)\n- Wirkungsgrad richtig herum: Karte „Definiere $\\eta_{sV}$ und $\\eta_{sT}$“ (TG36), Karte „Isentroper Wirkungsgrad mit Tabellenstoff“ (TF17)\n- Pumpe: Karte „Arbeit einer Pumpe: Formel und Einheitenfalle?“ (TF19), Karte „Warum kostet Wasser auf 100 bar zu pumpen fast nichts, Luft dagegen enorm viel?“ (TV24), Karte „Pumpe: Wasser von 0,1 auf 50 bar, $v=0{,}00101$ m³/kg“ (TX14)\n- Reversible Grenze: Karte „Größte mögliche Leistungszahl“ (TZ08), Karte „Was ist der thermische Wirkungsgrad, und was ist die Obergrenze?“ (TG33), Rezept „Exergie in vier Zeilen“ (TR08)"
       }
      ]
     }
@@ -1653,7 +1653,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "Adiabat bedeutet wärmedicht. Die Verdichtungsarbeit bleibt im Gas, es wird heiß. Isotherm bedeutet gleiche Temperatur. Dafür muss die ganze Verdichtungsarbeit als Wärme hinaus (beim idealen Gas $Q = -W$). Die beiden Wörter beschreiben also fast das Gegenteil voneinander.\n\n**Punkt:** Für beide Fälle Wärme **und** Temperatur richtig.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Warum wird Luft beim schnellen Verdichten heiß, obwohl niemand heizt?“ (TV10), Karte „Adiabat und isentrop: Ist das dasselbe?“ (TG14)."
+       "text": "Adiabat bedeutet wärmedicht. Die Verdichtungsarbeit bleibt im Gas, es wird heiß. Isotherm bedeutet gleiche Temperatur. Dafür muss die ganze Verdichtungsarbeit als Wärme hinaus (beim idealen Gas $Q = -W$). Die beiden Wörter beschreiben also fast das Gegenteil voneinander.\n\n**Punkt:** Für beide Fälle Wärme **und** Temperatur richtig.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas“ (TQ02), Karte „Warum wird Luft beim schnellen Verdichten heiß, obwohl niemand heizt?“ (TV10), Karte „Adiabat und isentrop: Ist das dasselbe?“ (TG14)."
       }
      ]
     }
@@ -1710,7 +1710,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Die Dichte halbiert sich.* Gleiche Masse, doppeltes Volumen.\n- **Falsch:** *Die mittlere Geschwindigkeit der Moleküle verdoppelt sich.* Die kinetische **Energie** verdoppelt sich, sie geht mit $c^2$. Die Geschwindigkeit wächst nur um $\\sqrt2 = 1{,}41$.\n- **Falsch:** *Dabei wird keine Arbeit verrichtet, weil der Druck konstant ist.* Das Gas schiebt seine Umgebung weg: $W = -p\\,\\Delta V$.\n- **Richtig:** *Das Volumen verdoppelt sich.* $V = nR_mT/p$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Helium und Argon haben dieselbe Temperatur“ (TG10)."
+       "text": "- **Richtig:** *Die Dichte halbiert sich.* Gleiche Masse, doppeltes Volumen.\n- **Falsch:** *Die mittlere Geschwindigkeit der Moleküle verdoppelt sich.* Die kinetische **Energie** verdoppelt sich, sie geht mit $c^2$. Die Geschwindigkeit wächst nur um $\\sqrt2 = 1{,}41$.\n- **Falsch:** *Dabei wird keine Arbeit verrichtet, weil der Druck konstant ist.* Das Gas schiebt seine Umgebung weg: $W = -p\\,\\Delta V$.\n- **Richtig:** *Das Volumen verdoppelt sich.* $V = nR_mT/p$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas“ (TQ02), Karte „Helium und Argon haben dieselbe Temperatur“ (TG10)."
       }
      ]
     }
@@ -1730,7 +1730,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "$T_2/T_1 = (p_2/p_1)^{(\\kappa-1)/\\kappa}$. Der Exponent ist für Argon 0,40, für Stickstoff 0,286. Anschaulich: Argon kann die Energie nur in Bewegung der Atome stecken. Stickstoff verteilt sie zusätzlich auf die Drehung, deshalb steigt seine Temperatur weniger.\n\n**Punkt:** „Argon“ mit Hinweis auf das größere κ oder die kleinere Zahl der Freiheitsgrade.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Wie kommst du aus der Molekülform auf $c_v$, $c_p$ und $\\kappa$?“ (TG12)."
+       "text": "$T_2/T_1 = (p_2/p_1)^{(\\kappa-1)/\\kappa}$. Der Exponent ist für Argon 0,40, für Stickstoff 0,286. Anschaulich: Argon kann die Energie nur in Bewegung der Atome stecken. Stickstoff verteilt sie zusätzlich auf die Drehung, deshalb steigt seine Temperatur weniger.\n\n**Punkt:** „Argon“ mit Hinweis auf das größere κ oder die kleinere Zahl der Freiheitsgrade.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas“ (TQ02), Karte „Wie kommst du aus der Molekülform auf $c_v$, $c_p$ und $\\kappa$?“ (TG12)."
       }
      ]
     }
@@ -1757,7 +1757,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "Die freie Expansion ist stark irreversibel. Es gibt keine Arbeit und keine Wärme, also bleibt $U$ und damit $T$ gleich. Dann gilt $p\\,V = $ konstant. Mit $pV^\\kappa$ käme eine viel zu niedrige Temperatur heraus.\n\n**Punkt:** Für die richtige Wahl. Die Begründung war nicht verlangt, sollte dir aber klar sein.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Gas strömt adiabat in einen leeren Teil des Behälters (Vakuum)“ (TG15), Typ „Geschlossenes System, ideales Gas“ (TK01, Spielart „Expansion ins Vakuum“)."
+       "text": "Die freie Expansion ist stark irreversibel. Es gibt keine Arbeit und keine Wärme, also bleibt $U$ und damit $T$ gleich. Dann gilt $p\\,V = $ konstant. Mit $pV^\\kappa$ käme eine viel zu niedrige Temperatur heraus.\n\n**Punkt:** Für die richtige Wahl. Die Begründung war nicht verlangt, sollte dir aber klar sein.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas“ (TQ02), Karte „Gas strömt adiabat in einen leeren Teil des Behälters (Vakuum)“ (TG15), Typ „Geschlossen, ideales Gas“ (TK01, Spielart „Expansion ins Vakuum“)."
       }
      ]
     }
@@ -2090,7 +2090,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "Nutzen durch Aufwand: $P = \\dot Q_0/\\varepsilon_K = 5/2{,}5 = 2$ kW. Energiebilanz um die Maschine: $5 + 2 = 7$ kW gehen am Kondensator hinaus. Als Wärmepumpe betrachtet hätte sie $\\varepsilon_{WP} = 7/2 = 3{,}5 = \\varepsilon_K + 1$.\n\n**Punkt:** Beide Zahlen richtig.\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe, Kälte, Leistungszahl“ (TQ10), Karte „Nutzen und Aufwand: Wie lauten $\\varepsilon_{WP}$ und $\\varepsilon_K$, und wie hängen sie zusammen?“ (TZ07), Karte „Leistungszahl von Wärmepumpe und Kältemaschine, auch rückwärts?“ (TF34)."
+       "text": "Nutzen durch Aufwand: $P = \\dot Q_0/\\varepsilon_K = 5/2{,}5 = 2$ kW. Energiebilanz um die Maschine: $5 + 2 = 7$ kW gehen am Kondensator hinaus. Als Wärmepumpe betrachtet hätte sie $\\varepsilon_{WP} = 7/2 = 3{,}5 = \\varepsilon_K + 1$.\n\n**Punkt:** Beide Zahlen richtig.\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe und Kälte“ (TQ10), Karte „Nutzen und Aufwand: Wie lauten $\\varepsilon_{WP}$ und $\\varepsilon_K$, und wie hängen sie zusammen?“ (TZ07), Karte „Leistungszahl von Wärmepumpe und Kältemaschine, auch rückwärts?“ (TF34)."
       }
      ]
     }
@@ -2202,7 +2202,7 @@
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- Verdichter: Typ „Verdichter, Turbine, Düse, Leitung“ (TK03, Spielart „Standard mit Volumenstrom und Arbeitsfläche“), Rezept „Verdichter und Turbine: η isentrop“ (TR05), Karte „Isentroper Wirkungsgrad beim idealen Gas, auch rückwärts?“ (TF18)\n- Turbine rückwärts: Typ „Verdichter, Turbine, Düse, Leitung“ (TK03, Spielart „Turbine rückwärts: Eintritt gesucht“), Karte „Hinter einer Gasturbine werden 480 °C gemessen“ (TA11)\n- Maschinen auf einer Welle: Typ „Gasturbine, Joule, Luftkreisläufe“ (TK04, Spielart „Rekuperator, Turbineneintritt gesucht“), Rezept „Gasturbine und Joule-Prozess“ (TR06)\n- Kühler und T,s-Diagramm: Typ „Verdichter, Turbine, Düse, Leitung“ (TK03, Spielart „Verdichter, Kühler, Drossel mit Exergie“), Rezept „Diagramme mit Punkteliste“ (TR15)\n- Entropie: Karte „Entropieänderung eines idealen Gases von Zustand 1 nach 2?“ (TF08), Karte „Exergieverlust je Bauteil“ (TF36)"
+       "text": "- Verdichter: Typ „Verdichter, Turbine, Düse“ (TK03, Spielart „Standard mit Volumenstrom und Arbeitsfläche“), Rezept „Verdichter, Turbine: η“ (TR05), Karte „Isentroper Wirkungsgrad beim idealen Gas, auch rückwärts?“ (TF18)\n- Turbine rückwärts: Typ „Verdichter, Turbine, Düse“ (TK03, Spielart „Turbine rückwärts: Eintritt gesucht“), Karte „Hinter einer Gasturbine werden 480 °C gemessen“ (TA11)\n- Maschinen auf einer Welle: Typ „Gasturbine, Joule, Luftkreisläufe“ (TK04, Spielart „Rekuperator, Turbineneintritt gesucht“), Rezept „Gasturbine und Joule-Prozess“ (TR06)\n- Kühler und T,s-Diagramm: Typ „Verdichter, Turbine, Düse“ (TK03, Spielart „Verdichter, Kühler, Drossel mit Exergie“), Rezept „Diagramme mit Punkteliste“ (TR15)\n- Entropie: Karte „Entropieänderung eines idealen Gases von Zustand 1 nach 2?“ (TF08), Karte „Exergieverlust je Bauteil“ (TF36)"
       }
      ]
     }
@@ -2386,7 +2386,7 @@
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- Grundkette a) bis c): Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Gekühlter Verdichter (nicht adiabat)“), Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Standard mit Überhitzung“), Rezept „Wärmepumpe und Kälte: Fahrplan“ (TR17)\n- Zweiter Nutzen: Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Eis und Warmwasser zugleich“), Typ „Zweistufige Kälte und Wärmepumpe“ (TK13, Spielart „Teilstrom nach dem ersten Verdichter“), Karte „Am Wärmeübertrager hängt ein zweiter Strom (Wasser, Luft, Abgas)“ (TF23)\n- Teil f): Karte „Wärmepumpe: 6 kW aus der Umgebung, 2 kW Verdichter“ (TX16), Karte „Nutzen und Aufwand: Wie lauten $\\varepsilon_{WP}$ und $\\varepsilon_K$, und wie hängen sie zusammen?“ (TZ07)\n- Exergie g) und h): Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Exergieverlust in jedem Bauteil“), Rezept „Exergieverlust je Bauteil“ (TR24), Rezept „Exergie in vier Zeilen“ (TR08), Karte „Exergieverlust je Bauteil“ (TF36)\n- Dampfgehalt nach der Drossel: Typ „Tabellentraining“ (TK16, Spielart „Dampfgehalt nach der Drossel“), Karte „Wärmepumpe, Zustand 4 nach der Drossel“ (TX17)\n- log p,h-Diagramm: Karte „Zeichne die Wärmepumpe ins log $p,h$-Diagramm“ (TZ03), Rezept „Diagramme mit Punkteliste“ (TR15)"
+       "text": "- Grundkette a) bis c): Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Gekühlter Verdichter (nicht adiabat)“), Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Standard mit Überhitzung“), Rezept „Wärmepumpe und Kälte: Fahrplan“ (TR17)\n- Zweiter Nutzen: Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Eis und Warmwasser zugleich“), Typ „Zweistufige Anlagen“ (TK13, Spielart „Teilstrom nach dem ersten Verdichter“), Karte „Am Wärmeübertrager hängt ein zweiter Strom (Wasser, Luft, Abgas)“ (TF23)\n- Teil f): Karte „Wärmepumpe: 6 kW aus der Umgebung, 2 kW Verdichter“ (TX16), Karte „Nutzen und Aufwand: Wie lauten $\\varepsilon_{WP}$ und $\\varepsilon_K$, und wie hängen sie zusammen?“ (TZ07)\n- Exergie g) und h): Typ „Wärmepumpe und Kältemaschine“ (TK12, Spielart „Exergieverlust in jedem Bauteil“), Rezept „Exergieverlust je Bauteil“ (TR24), Rezept „Exergie in vier Zeilen“ (TR08), Karte „Exergieverlust je Bauteil“ (TF36)\n- Dampfgehalt nach der Drossel: Typ „Tabellentraining“ (TK16, Spielart „Dampfgehalt nach der Drossel“), Karte „Wärmepumpe, Zustand 4 nach der Drossel“ (TX17)\n- log p,h-Diagramm: Karte „Zeichne die Wärmepumpe ins log $p,h$-Diagramm“ (TZ03), Rezept „Diagramme mit Punkteliste“ (TR15)"
       }
      ]
     }
