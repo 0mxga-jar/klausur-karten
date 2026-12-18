@@ -50,6 +50,7 @@
       .replace(/\*\*(?=\S)([\s\S]+?)\*\*(?!\*)/g, "<strong>$1</strong>")
       .replace(/(^|[^*\wπσ])\*(?![\s*])([^*\n]+?)\*(?![\w*])/g, "$1<em>$2</em>") // π*, σ* sind Orbitale, kein Kursiv
       .replace(/\uE003(\d+)\uE004/g, function (m, i) { return "<code>" + codes[+i] + "</code>"; });
+    h = h.replace(/(\d) (?=(?:P|min|s|h|°C|°|%|K|kg|g|mg|m|cm|mm|µm|nm|km|L|ml|mL|kW|W|MW|kWh|bar|mbar|Pa|kPa|MPa|J|kJ|MJ|Hz|MHz|ppm|mol|V|mV|A|mA)(?![\wäöüÄÖÜß]))/g, "$1\u00a0"); // Zahl und Einheit nicht trennen
     h = h.replace(/\n/g, "<br>");
     h = h.replace(new RegExp("([(„]*)" + A + "(\\d+)" + Z + "([.,;:!?)“%]*)", "g"), function (m, vor, i, nach) {
       return formeln[+i].block ? vor + formelHtml(formeln[+i], o) + nach : formelHtml(formeln[+i], o, vor, nach);
