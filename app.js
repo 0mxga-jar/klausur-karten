@@ -338,6 +338,8 @@
     var ueb = d.rezepte.filter(function (x) { return /^Überblick/i.test(x.name || "") && x.rezepte.length; })[0];
     function bereich(name, ziel, text) { bereiche.push(h("a", { "class": "zeile hoch", href: "#/" + f + "/" + ziel }, h("span", { "class": "haupt" }, h("span", { "class": "titel" }, name), h("span", { "class": "neben" }, text)), h("span", { "class": "pfeil" }, "›"))); }
     if (ueb) bereich("Überblick", "rezept/" + ueb.rezepte[0].id, T.klartext(ueb.rezepte[0].info || "zuerst lesen"));
+    var verst = d.rezepte.filter(function (x) { return /^Das Fach verstehen/i.test(x.name || "") && x.rezepte.length; })[0];
+    if (verst) bereich("Verstehen", "rezept/" + verst.rezepte[0].id, mehr(verst.rezepte.length, "kurzes Kapitel", "kurze Kapitel") + " zum Lesen");
     if (karten.length) {
       var z = faelligText(f, heute);
       bereich("Karten", "karten", mehr(karten.length, "Karte", "Karten") + (z ? " · " + z : ""));

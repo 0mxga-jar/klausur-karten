@@ -1926,7 +1926,7 @@
       },
       {
        "titel": "c) Wasserstoff statt Stickstoff",
-       "text": "![Zwei Kurven: mit H₂ liegt das Minimum weiter rechts und der rechte Ast ist flacher](img/my-c1-9-l.svg)\n\nSchnelle Diffusion wirkt doppelt:\n\n- Der Stoff erreicht die Wand schneller, der Austausch klappt auch bei hohem Tempo: **C wird kleiner**, der rechte Ast wird flacher.\n- Die Rückdiffusion wird größer: **B wird größer**, links steigt die Kurve.\n\nBeides schiebt das Minimum nach rechts ($v_\\mathrm{opt} = \\sqrt{B/C}$). **Vorteil:** Man kann deutlich schneller fahren, ohne Trennleistung zu verlieren, die Analyse dauert kürzer. Nebenbei: H₂ leitet Wärme viel besser als CO₂, das WLD-Signal wird größer."
+       "text": "![Zwei Kurven: mit H₂ liegt das Minimum weiter rechts und der rechte Ast ist flacher](img/my-c1-9-l.svg)\n\nSchnelle Diffusion wirkt doppelt:\n\n- Der Stoff erreicht die Wand schneller, der Austausch klappt auch bei hohem Tempo: **C wird kleiner**, der rechte Ast wird flacher.\n- Die Rückdiffusion wird größer: **B wird größer**, links steigt die Kurve.\n\nBeides schiebt das Minimum nach rechts ($v_\\mathrm{opt} = \\sqrt{B/C}$). Die kleinste Bodenhöhe selbst wird dabei nicht besser (im Bild sind beide Minima gleich tief). **Vorteil:** Man kann deutlich schneller fahren, ohne Trennleistung zu verlieren, die Analyse dauert kürzer. Nebenbei: H₂ leitet Wärme viel besser als CO₂, das WLD-Signal wird größer."
       },
       {
        "titel": "Bewertungsschema (7 P)",
@@ -1964,7 +1964,7 @@
       },
       {
        "titel": "c) MO-Schema",
-       "text": "![MO-Schema der C=O-Gruppe: π, n, π* mit Elektronen, Orbitalformen und den Übergängen n→π* kurz und π→π* lang](img/my-c2-1-l.svg)\n\n- π und n sind mit je **zwei** Elektronen besetzt, π* ist leer.\n- π*: Vorzeichenwechsel zwischen C und O, also eine Knotenebene.\n- n sitzt nur am O."
+       "text": "![MO-Schema der C=O-Gruppe: π, n, π* mit Elektronen, Orbitalformen und den Übergängen n→π* kurz und π→π* lang](img/my-c2-1-l.svg)\n\n- π und n sind mit je **zwei** Elektronen besetzt, π* ist leer.\n- π*: Vorzeichenwechsel zwischen C und O, also eine Knotenebene.\n- n sitzt nur am O.\n- „kurz“ und „lang“ meinen die **Länge der Pfeile**, also die Energie: kurzer Pfeil (n→π*) = wenig Energie = **große** Wellenlänge (320 nm), langer Pfeil (π→π*) = viel Energie = kleine Wellenlänge (225 nm)."
       },
       {
        "titel": "d) Lösungsmittel",
@@ -2265,7 +2265,7 @@
      "loesung": [
       {
        "titel": "a) Molekül-Ionen lesen",
-       "text": "- **A:** 197, **ungerade** → ein N. Verbindung **3** (Amin).\n- **C:** 196/198 **gleich hoch** → ein Br. Verbindung **2**.\n- **B:** 154/156 im Verhältnis **3 : 1** → ein Cl. Verbindung **1**. Auch 139 und 111 tragen das Cl noch."
+       "text": "- **A:** 197, **ungerade** → ein N. Verbindung **3** (Amin).\n- **C:** 196/198 **gleich hoch** → ein Br. Verbindung **2**.\n- **B:** 196/198 im Verhältnis **3 : 1** → ein Cl. Verbindung **1**. Das M•⁺ ist hier klein, deutlicher siehst du dasselbe Muster bei 154/156. Auch 139 und 111 tragen das Cl noch."
       },
       {
        "titel": "b) Reaktionen",
