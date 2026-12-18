@@ -1,0 +1,278 @@
+{
+ "art": "karten",
+ "id": "mam-gehalt-neu",
+ "name": "Teil 1: Könnte neu drankommen",
+ "reihenfolge": 3,
+ "standard": false,
+ "karten": [
+  {
+   "id": "MG201",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Nenne und erkläre kurz, wie man in der Flammen-AAS folgende Störungen unterdrückt: a) Eigenemission der Flamme, b) Schwankungen von HKL, Detektor oder Verstärker, c) Ionisation des Analyten.",
+   "antwort": "**a) Eigenemission der Flamme: Wechsellichtverfahren.** Das HKL-Licht wird moduliert (periodisch ein/aus). Das Flammenlicht ist Gleichlicht. Die Elektronik wertet nur den Wechselanteil aus, also HKL ein minus HKL aus.\n\n**b) Schwankungen von Lampe, Detektor, Verstärker: Zweistrahlverfahren.** Das HKL-Licht geht abwechselnd durch die Flamme und als Vergleichsstrahl an der Flamme vorbei. Man bildet das Verhältnis beider Signale, Schwankungen kürzen sich heraus.\n\n**c) Ionisation: Ionisationspuffer.** Man gibt allen Lösungen einen Überschuss eines leicht ionisierbaren Elements zu (Cs- oder K-Salz). Die vielen Elektronen drängen das Gleichgewicht $\\mathrm{M \\rightleftharpoons M^+ + e^-}$ zum Atom zurück. Alternativ eine kühlere Flamme verwenden.",
+   "pflicht": [
+    "a) Modulation/Wechsellicht",
+    "b) Zweistrahl mit Referenzstrahl",
+    "c) Überschuss leicht ionisierbares Element, Gleichgewicht"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG202",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Wie korrigiert man in der AAS eine breitbandige Untergrundabsorption durch die Matrix mit einer Deuteriumlampe? Skizze und Erklärung.",
+   "antwort": "**Deuterium-Untergrundkompensation**\n\n![HKL und D2-Lampe bei Linienabsorption, Untergrund und beidem](img/g-untergrund.svg)\n\nMoleküle und Partikel aus der Matrix schwächen das Licht über einen **breiten** Bereich. Ein rotierender Sektorspiegel schickt **abwechselnd** Licht der HKL und einer D₂-Lampe (Kontinuum) durch die Flamme. Der Monochromator lässt ca. 0,1 nm durch.\n\n- **HKL** (sehr schmale Linie): wird vom Analyten **und** vom Untergrund geschwächt.\n- **D₂-Lampe** (füllt die ganzen 0,1 nm): Die Analytlinie ist nur etwa 10⁻³ bis 10⁻⁴ nm breit, ihr Anteil ist vernachlässigbar. Gemessen wird nur der **Untergrund**.\n\n$$E(\\mathrm{Analyt}) = E(\\mathrm{HKL}) - E(\\mathrm{D_2})$$",
+   "pflicht": [
+    "abwechselnd HKL und D₂-Lampe",
+    "HKL: Analyt + Untergrund; D₂: nur Untergrund, weil Analytlinie viel schmaler als Bandbreite",
+    "Differenz = Analyt"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG203",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Warum hat die Graphitrohr-AAS bessere Nachweisgrenzen als die Flammen-AAS?",
+   "antwort": "1. **Vollständige Atomisierung:** Die ganze Probe (10–50 µL) kommt ins Rohr. In der Flamme erreicht nur ein kleiner Teil der zerstäubten Lösung den Strahlengang.\n2. **Längere Verweilzeit:** Die Atome bleiben Sekunden im Rohr und damit im Lichtweg, in der Flamme nur Millisekunden.\n3. **Weniger Verdünnung:** Es gibt keinen großen Gasstrom aus Brenngas und Oxidans. Die Atomkonzentration in der Gasphase ist viel größer.\n4. **Matrix wird vorher entfernt:** Trocknen und Veraschen laufen vor der Atomisierung ab. Das inerte Argon verhindert Oxidbildung.\n\nErgebnis: höhere Extinktion bei gleicher Probenkonzentration, die Nachweisgrenze ist etwa 100-mal kleiner.",
+   "pflicht": [
+    "ganze Probe wird genutzt",
+    "lange Verweilzeit im Strahlengang",
+    "kaum Verdünnung durch Flammengase"
+   ],
+   "fehler": [
+    "Mit der Frage „G-AAS gegen ICP-OES“ verwechseln. Dort geht es um Anregung und Gitter, hier um die Atomkonzentration."
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG204",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Warum kombiniert man in modernen ICP-OES-Geräten ein Echelle-Gitter mit einem Prisma, und was heißt das für den Detektor?",
+   "antwort": "Das **Echelle-Gitter** arbeitet in sehr hohen Beugungsordnungen (n ≈ 50–120). Es löst hervorragend auf, aber die Ordnungen **überlappen**: Unter demselben Winkel kommen viele Wellenlängen an ($n_1\\lambda_1 = n_2\\lambda_2$).\n\nDas **Prisma** steht **gekreuzt** (um 90° gedreht) dazu und trennt die Ordnungen nach der Wellenlänge, also in der zweiten Richtung.\n\n![Echelle-Spektrometer mit Prisma und CCD](img/g-echelle-spektrometer.svg)\n\n**Für den Detektor:** Das Spektrum ist **zweidimensional** (Echellogramm), in einer Richtung die Ordnung, in der anderen die Wellenlänge innerhalb der Ordnung. Man braucht einen **flächigen, ortsauflösenden Detektor (CCD-Chip)**. Dafür misst man das ganze Spektrum gleichzeitig.",
+   "pflicht": [
+    "Echelle: hohe Auflösung, aber überlappende Ordnungen",
+    "Prisma gekreuzt, trennt Ordnungen",
+    "2D-Spektrum → CCD-Flächendetektor"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG205",
+   "gruppe": "Allgemein",
+   "frage": "Vergleiche die normale Kalibrierung, die Standardaddition und den internen Standard. Nenne Vor- und Nachteile.",
+   "antwort": "**Externe Kalibrierung:** Reihe von Standards bekannter Konzentration, Gerade, Probe ablesen.\n*Vorteil:* schnell, eine Gerade für viele Proben. *Nachteil:* falsche Werte, wenn die Matrix das Signal beeinflusst.\n\n**Standardaddition:** Man gibt zu gleichen Portionen **der Probe** steigende Mengen Analyt. Verlängert man die Gerade bis Signal = 0, liest man links c(Probe) ab.\n\n![Standardaddition mit Extrapolation](img/g-standardaddition.svg)\n\n*Vorteil:* Matrix ist in allen Lösungen gleich, **Matrixeffekte werden korrigiert**. *Nachteil:* für jede Probe eine eigene Messreihe, viel Aufwand; Signal muss linear sein und der Untergrund null.\n\n**Interner Standard:** Man gibt allen Lösungen die **gleiche Menge** eines ähnlichen Elements zu, das nicht in der Probe vorkommt, und wertet das Verhältnis Signal(Analyt)/Signal(Standard) aus.\n*Vorteil:* gleicht Schwankungen des Geräts und Verluste bei der Vorbereitung aus. *Nachteil:* man muss einen passenden Standard finden und beide **gleichzeitig** messen (simultanes Gerät).",
+   "pflicht": [
+    "Standardaddition korrigiert Matrixeffekte, Achsenabschnitt links = c(Probe)",
+    "interner Standard: gleiche Menge, ähnliches Verhalten, nicht in der Probe, simultan messen",
+    "je ein Vor- und Nachteil"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG206",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Skizziere und beschreibe, wie ein SEV-Detektor arbeitet. Wofür steht SEV?",
+   "antwort": "**SEV = Sekundärelektronenvervielfacher** (Photomultiplier).\n\n![Aufbau eines Sekundärelektronenvervielfachers](img/g-sev.svg)\n\n1. Ein Photon trifft die **Photokatode** und schlägt ein Elektron heraus (äußerer photoelektrischer Effekt).\n2. Das Elektron wird durch eine Spannung zur ersten **Dynode** beschleunigt und schlägt dort mehrere **Sekundärelektronen** heraus.\n3. Das wiederholt sich an jeder weiteren Dynode, die Elektronenzahl wächst **lawinenartig**.\n4. An der **Anode** kommt ein messbarer Strom an. Aus einem Photon werden bis zu 10⁸ Elektronen.\n\nDer Strom ist proportional zur Lichtintensität. Deshalb kann man auch sehr schwaches Licht messen.",
+   "pflicht": [
+    "Sekundärelektronenvervielfacher",
+    "äußerer Photoeffekt an der Photokatode",
+    "Vervielfachung an den Dynoden, Beschleunigungsspannung",
+    "Strom an der Anode ~ Intensität"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG207",
+   "gruppe": "Elektroanalytik",
+   "frage": "Ein Gemisch aus Salzsäure und Essigsäure wird mit NaOH titriert, Endpunkt konduktometrisch. Skizziere die Kurve, gib die Reaktionen in Ionenform an und begründe den Verlauf.",
+   "antwort": "![Kurve fällt steil, steigt leicht, steigt steil](img/g-kond-hcl-hac.svg)\n\n**Bereich 1: HCl (starke Säure) reagiert zuerst**\n\n$$\\begin{aligned} &\\mathrm{H_3O^+ + Cl^- + Na^+ + OH^-} \\\\ &\\to \\mathrm{2\\,H_2O + Na^+ + Cl^-} \\end{aligned}$$\n\nDas extrem gut leitende **H₃O⁺ (350)** wird durch Na⁺ (50) ersetzt: L **fällt steil**.\n\n**Bereich 2: Essigsäure (schwache Säure)**\n\n$$\\mathrm{HAc + Na^+ + OH^- \\to H_2O + Na^+ + Ac^-}$$\n\nAus ungeladener HAc entstehen Ionen (Na⁺ 50, Ac⁻ 41): L **steigt leicht**.\n\n**Bereich 3: NaOH im Überschuss.** Na⁺ und das sehr gut leitende **OH⁻ (197)** bleiben übrig: L **steigt steil**.\n\n**Knick 1** = Äquivalenzpunkt HCl, **Knick 2** = Äquivalenzpunkt Essigsäure. Das Volumen zwischen den Knicken gehört zur Essigsäure.",
+   "pflicht": [
+    "starke Säure zuerst",
+    "steil fallend – leicht steigend – steil steigend",
+    "beide Gleichungen in Ionenform",
+    "Begründung mit H₃O⁺, Ac⁻/Na⁺ und OH⁻"
+   ],
+   "fehler": [
+    "Die Reihenfolge vertauschen oder nur einen Knick zeichnen."
+   ],
+   "info": "noch nie gefragt · steht auf der Vorlesungsfolie · Gegenstück zu NH₃/NaOH (4× gefragt)"
+  },
+  {
+   "id": "MG208",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Welche zwei Arten elektronischer Übergänge machen anorganische Ionen farbig? Eine [Ti(H₂O)₆]³⁺-Lösung ist rötlich-violett: Welcher Übergang, welche Wellenlänge und Energie?",
+   "antwort": "1. **d-d-Übergänge** (Ligandenfeld): Elektron springt zwischen den aufgespaltenen d-Orbitalen. Schwach, oft verboten (kleines ε).\n2. **Charge-Transfer-Übergänge**: Elektron geht vom Liganden zum Metall oder umgekehrt. Sehr intensiv (großes ε), z. B. Permanganat, Chromat.\n\n**Ti³⁺ ist d¹:** Es ist ein **d-d-Übergang** $t_{2g} \\to e_g$. Die Lösung sieht rötlich-violett aus, also wird die **Komplementärfarbe Grün bis Blaugrün** absorbiert, etwa **500 nm**.\n\n$$E = \\frac{N_A\\,h\\,c}{\\lambda} = \\frac{0{,}1196\\,\\mathrm{J\\,m/mol}}{500\\cdot10^{-9}\\,\\mathrm{m}}$$\n\n$$\\underline{E \\approx 239\\,\\mathrm{kJ/mol}}$$",
+   "pflicht": [
+    "d-d und Charge-Transfer",
+    "Ti³⁺ d¹, t₂g → e_g",
+    "ca. 500 nm, ca. 240 kJ/mol"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG209",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Bi³⁺ und Cu²⁺ werden nacheinander mit EDTA titriert (745 nm). Der deutlich stabilere Bi-EDTA-Komplex absorbiert **nicht**, der Cu-EDTA-Komplex sehr stark. Zeichne die Kurve.",
+   "antwort": "![Extinktion null bis zum ersten Endpunkt, dann steil steigend, dann konstant](img/g-photo-cu-neu.svg)\n\n**Bereich 1:** Bi³⁺ reagiert zuerst (stabilerer Komplex). Er absorbiert nicht: E bleibt **null**.\n\n**1. Endpunkt (Bi³⁺):** Hier beginnt die Extinktion zu steigen.\n\n**Bereich 2:** Cu²⁺ reagiert, der stark absorbierende Cu-EDTA-Komplex entsteht: E **steigt steil und linear**.\n\n**2. Endpunkt (Cu²⁺):** Alles Cu²⁺ ist umgesetzt.\n\n**Bereich 3:** Überschüssiges EDTA absorbiert nicht: E bleibt **konstant**.",
+   "pflicht": [
+    "waagerecht bei null – steil steigend – waagerecht oben",
+    "Bi zuerst wegen Stabilität",
+    "beide Endpunkte beschriftet"
+   ],
+   "info": "dieser Fall steht im Übungsblatt · die anderen drei kamen dran"
+  },
+  {
+   "id": "MG210",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Zwei schwache Säuren werden mit NaOH titriert, gemessen bei 500 nm. Säure 2 ist stärker als Säure 1. Nur die deprotonierten Formen absorbieren, die von Säure 1 stärker als die von Säure 2. Zeichne die Kurve.",
+   "antwort": "![Extinktion steigt erst schwach, dann stark, dann konstant](img/g-photo-saeuren.svg)\n\n**Start bei E = 0**, denn die protonierten Formen absorbieren nicht.\n\n**Bereich 1:** Die **stärkere Säure 2** gibt ihr Proton zuerst ab. Ihre Base absorbiert **schwach**: E steigt leicht.\n\n**1. Knick = Endpunkt Säure 2.**\n\n**Bereich 2:** Säure 1 wird deprotoniert, ihre Base absorbiert **stark**: E steigt steil.\n\n**2. Knick = Endpunkt Säure 1.**\n\n**Bereich 3:** Keine weitere Base entsteht, E bleibt konstant.",
+   "pflicht": [
+    "stärkere Säure zuerst",
+    "erst flacher, dann steiler Anstieg, dann konstant",
+    "Endpunkte zugeordnet"
+   ],
+   "fehler": [
+    "Bei Säuren entscheidet die **Säurestärke** über die Reihenfolge, bei Komplexen die Stabilität."
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG211",
+   "gruppe": "Elektroanalytik",
+   "frage": "Essigsäure wird mit NaOH titriert, Endpunkt konduktometrisch. Skizziere die Kurve, gib die Gleichung in Ionenform an und begründe den Verlauf.",
+   "antwort": "![Leitfähigkeit steigt schwach bis zum Äquivalenzpunkt, dann steil](img/g-kond-hac.svg)\n\n$$\\mathrm{HAc + Na^+ + OH^- \\to H_2O + Na^+ + Ac^-}$$\n\n**Start:** Essigsäure ist nur schwach dissoziiert, die Leitfähigkeit ist klein. Ganz am Anfang kann sie kurz sinken, weil die wenigen gut leitenden H₃O⁺-Ionen verbraucht werden.\n\n**Bereich 1:** Aus ungeladener HAc wird **Ac⁻**, dazu kommt **Na⁺**. Es entstehen Ionen mit mittlerer Leitfähigkeit, L **steigt leicht**.\n\n**Bereich 2, nach dem Äquivalenzpunkt:** Na⁺ und die sehr gut leitenden **OH⁻-Ionen** bleiben übrig, L **steigt steil**.\n\n**Endpunkt:** Schnittpunkt der beiden Geraden. Je mol NaOH: Bereich 1 ca. 50 + 41 = 91, Bereich 2 ca. 50 + 197 = 247 S·cm²/mol.",
+   "pflicht": [
+    "Ionengleichung",
+    "niedriger Start, schwacher Anstieg (Na⁺, Ac⁻), steiler Anstieg (OH⁻)",
+    "Äquivalenzpunkt am Knick"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG212",
+   "gruppe": "Elektroanalytik",
+   "frage": "Pb²⁺ wird mit CrO₄²⁻ gefällt, Endpunkt amperometrisch. Die Spannung liegt im Grenzstrombereich von Pb²⁺ **und** CrO₄²⁻. Skizziere die Titrationskurve.",
+   "antwort": "![V-förmige Kurve des Grenzstroms](img/g-amperometrie.svg)\n\n$$\\mathrm{Pb^{2+} + CrO_4^{2-} \\to PbCrO_4\\!\\downarrow}$$\n\nBei der Amperometrie hält man die **Spannung konstant** und misst den **Grenzstrom**. Er ist proportional zur Konzentration der Stoffe, die an der Elektrode reduziert werden.\n\n**Bereich 1:** Pb²⁺ ist der reduzierbare Stoff. Es wird ausgefällt, der Strom **sinkt linear**.\n\n**Äquivalenzpunkt:** Weder Pb²⁺ noch CrO₄²⁻ sind in merklicher Menge gelöst, der Strom ist minimal (nur Reststrom).\n\n**Bereich 2:** Überschüssiges CrO₄²⁻ wird ebenfalls reduziert, der Strom **steigt linear**.\n\nErgebnis: **V-Form**, Endpunkt im Minimum.",
+   "pflicht": [
+    "Achsen Strom gegen Volumen",
+    "V-Form, Minimum = Äquivalenzpunkt",
+    "Strom ~ Konzentration des reduzierbaren Stoffs"
+   ],
+   "fehler": [
+    "Mit der Konduktometrie verwechseln. Hier zählen nicht die Leitfähigkeiten, sondern was an der Elektrode reagiert."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was wäre, wenn nur Pb²⁺ reduziert würde?",
+     "a": "Dann sinkt der Strom bis zum Äquivalenzpunkt und bleibt danach waagerecht niedrig (L-Form)."
+    }
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG213",
+   "gruppe": "Elektroanalytik",
+   "frage": "Strom-Spannungs-Kurve für die Abscheidung von Kupfer (0,1 mol/L Cu²⁺, pH 1) an Platinelektroden: Skizziere, beschreibe und berechne die Zersetzungsspannung.",
+   "antwort": "![Strom-Spannungs-Kurve mit Zersetzungsspannung](img/g-strom-spannung.svg)\n\n**Unterhalb von U_Z:** Es scheiden sich nur Spuren Cu und O₂ ab. Sie bauen eine **Polarisationsspannung** auf, die der angelegten Spannung entgegenwirkt. Es fließt fast kein Strom.\n\n**Oberhalb von U_Z:** Die Elektrolyse läuft, der Strom steigt linear: $I = (U - U_Z)/R$.\n\n**Katode:** $\\mathrm{Cu^{2+} + 2\\,e^- \\to Cu}$\n\n$$E_K = 0{,}34 + \\frac{0{,}059}{2}\\lg(0{,}1) = 0{,}31\\,\\mathrm{V}$$\n\n**Anode:** $\\mathrm{2\\,H_2O \\to O_2 + 4\\,H^+ + 4\\,e^-}$\n\n$$E_A = 1{,}23 - 0{,}059\\cdot\\mathrm{pH} = 1{,}17\\,\\mathrm{V}$$\n\n$$\\underline{U_Z = E_A - E_K \\approx 0{,}86\\,\\mathrm{V}}$$\n\nIn der Praxis kommt die **Überspannung** von O₂ an Platin dazu (ca. 0,4 V), also etwa 1,3 V.",
+   "pflicht": [
+    "Kurve mit Knick bei U_Z",
+    "Katode Cu²⁺/Cu mit Nernst, Anode O₂/H₂O mit pH",
+    "U_Z = E(Anode) – E(Katode), Überspannung erwähnt"
+   ],
+   "nachfragen": [
+    {
+     "f": "In der Vorlesungsfolie steht für 0,1 mol/L Cu²⁺ ein größerer Wert (1,57 V). Warum?",
+     "a": "Dort ist die Überspannung an der Anode schon enthalten. Ohne Überspannung rechnest du nur die Differenz der Nernst-Potentiale. Schreib dazu, ob du sie berücksichtigst."
+    }
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG214",
+   "gruppe": "Elektroanalytik",
+   "frage": "Ordne nach steigender Grenzleitfähigkeit: OH⁻, [Fe(CN)₆]⁴⁻, H₃O⁺, Li⁺, K⁺, Na⁺. Begründe die Reihenfolge Li⁺, Na⁺, K⁺, H₃O⁺.",
+   "antwort": "**Li⁺ (39) < Na⁺ (50) < K⁺ (74) < [Fe(CN)₆]⁴⁻ (ca. 110) < OH⁻ (197) < H₃O⁺ (350)**, in S·cm²/mol (auf eine Ladung bezogen).\n\n**Li⁺ < Na⁺ < K⁺:** Li⁺ ist zwar das kleinste Ion, hat aber die größte Ladungsdichte. Es bindet die **größte Hydrathülle** und ist im Wasser das dickste und langsamste Teilchen. K⁺ hat die kleinste Hydrathülle und wandert am schnellsten.\n\n**H₃O⁺ (und OH⁻):** Das Ion selbst wandert kaum. Das Proton springt über **Wasserstoffbrücken** von einem Wassermolekül zum nächsten (Grotthuß-Mechanismus). Die Ladung wandert dadurch viel schneller.\n\n**[Fe(CN)₆]⁴⁻:** hohe Ladung, große Kraft im elektrischen Feld, große Grenzleitfähigkeit.",
+   "pflicht": [
+    "Hydrathülle: kleines Ion = große Hydrathülle = langsam",
+    "Protonenwanderung über Wasserstoffbrücken"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG215",
+   "gruppe": "Elektroanalytik",
+   "frage": "Zeichne das idealisierte Gleichstrompolarogramm für zwei Stoffe. Der Stoff mit dem kleineren Halbstufenpotential ist doppelt so konzentriert wie der andere. Kennzeichne die Messgrößen.",
+   "antwort": "![Polarogramm mit zwei Stufen, erste doppelt so hoch](img/g-polarogramm2.svg)\n\n- **Zwei Stufen:** Für jeden Stoff steigt der Strom, sobald das Potential zur Reduktion reicht, und läuft dann in ein Plateau.\n- **Halbstufenpotential E½:** Potential bei halber Stufenhöhe. Es ist **stoffspezifisch** (qualitative Analyse) und hängt nicht von der Konzentration ab.\n- **Stufenhöhe h** = Diffusionsgrenzstrom: **proportional zur Konzentration** (quantitative Analyse). Bei gleicher Elektronenzahl und ähnlichem Diffusionskoeffizienten ist die erste Stufe **doppelt so hoch** wie die zweite.\n- Vor der ersten Stufe fließt nur der **Reststrom (Grundstrom)**.\n\nDas Plateau entsteht, weil der Stoff nicht schneller durch die Diffusionsschicht nachkommt.",
+   "pflicht": [
+    "zwei Stufen, erste doppelt so hoch",
+    "E½ bei halber Höhe markiert",
+    "Höhe = Diffusionsgrenzstrom ~ c"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG216",
+   "gruppe": "Elektroanalytik",
+   "frage": "Sb³⁺ wird coulometrisch mit elektrolytisch erzeugtem Br₂ titriert. Reagenzvorstufe und Reaktionen? Wie viel µg Sb bei 5 mA und 240 s (M = 121,75 g/mol)?",
+   "antwort": "**Vorstufe:** KBr im Überschuss.\n\n**Anode (Oxidation):** $\\mathrm{2\\,Br^- \\to Br_2 + 2\\,e^-}$\n\n**Sekundärreaktion:** $\\mathrm{Br_2 + Sb^{3+} \\to 2\\,Br^- + Sb^{5+}}$\n\n**Gesamtreaktion:** $\\mathrm{Sb^{3+} \\to Sb^{5+} + 2\\,e^-}$, also $z = 2$\n\n**Rechnung:**\n\n$$Q = I\\cdot t = 0{,}005\\,\\mathrm{A}\\cdot240\\,\\mathrm{s} = 1{,}2\\,\\mathrm{C}$$\n\n$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{121{,}75\\cdot1{,}2}{2\\cdot96\\,485}\\,\\mathrm{g} \\\\ &= 7{,}57\\cdot10^{-4}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 757\\,\\mathrm{\\mu g}}$$",
+   "pflicht": [
+    "KBr als Vorstufe",
+    "Anode: 2 Br⁻ → Br₂ + 2 e⁻",
+    "z = 2",
+    "Ergebnis mit Einheit"
+   ],
+   "info": "steht so in der Vorlesung und im Übungsblatt · Chromat-Variante kam SoSe 20 dran"
+  },
+  {
+   "id": "MG217",
+   "gruppe": "Thermoanalyse",
+   "frage": "Skizziere und erkläre den Aufbau eines DTA-Geräts und die Kurve für das Schmelzen beim Aufheizen und das Kristallisieren beim Abkühlen. Was ändert eine höhere Heizrate?",
+   "antwort": "![DTA-Aufbau und Thermogramm](img/g-dta.svg)\n\n**Aufbau:** In einem Ofen stehen zwei gleiche Tiegel: die **Probe** und eine **inerte Referenz** (z. B. Al₂O₃). Beide laufen durch dasselbe Temperaturprogramm. Thermoelemente messen die **Temperaturdifferenz ΔT** zwischen Probe und Referenz.\n\n**Schmelzen (endotherm):** Die Probe verbraucht die Wärme zum Schmelzen, ihre Temperatur bleibt stehen, die Referenz wird weiter wärmer. ΔT wird **negativ**: Peak.\n\n**Kristallisieren beim Abkühlen (exotherm):** Die Probe gibt Wärme ab und ist wärmer als die Referenz. ΔT wird **positiv**: Peak in die andere Richtung. Er liegt meist bei **etwas tieferer Temperatur** als das Schmelzen (Unterkühlung).\n\n**Höhere Heizrate:** Peaks werden **höher und breiter**, verschieben sich zu **höherer Temperatur** (die Probe hinkt nach) und dicht liegende Vorgänge werden **schlechter getrennt**.",
+   "pflicht": [
+    "Ofen, Probe, inerte Referenz, ΔT-Messung",
+    "Schmelzen endotherm, Kristallisieren exotherm, entgegengesetzte Peaks",
+    "höhere Heizrate: höhere Peaks, Verschiebung zu höherem T, schlechtere Auflösung"
+   ],
+   "fehler": [
+    "Achse nicht beschriften. Ob „endo“ nach oben oder unten zeigt, ist Absprache. Schreib es dazu."
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG218",
+   "gruppe": "Thermoanalyse",
+   "frage": "TG von CaCO₃ an Luft: Im geschlossenen Tiegel liegt die Zersetzungsstufe bei höherer Temperatur als im offenen. Reaktionsgleichung und Erklärung?",
+   "antwort": "$$\\mathrm{CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)}$$\n\n![Massenverlust im offenen und geschlossenen Tiegel](img/g-caco3.svg)\n\nDie Zersetzung ist ein **Gleichgewicht**, an dem ein Gas beteiligt ist: $K_p = p(\\mathrm{CO_2})$. K steigt mit der Temperatur (endotherme Reaktion).\n\n**Offener Tiegel:** CO₂ wird weggespült, p(CO₂) über der Probe bleibt klein. Die Zersetzung läuft schon bei niedriger Temperatur.\n\n**Geschlossener Tiegel:** CO₂ kann kaum entweichen, der **CO₂-Partialdruck** über der Probe steigt. Nach **Le Chatelier** drückt das Gas das Gleichgewicht auf die Seite von CaCO₃. Erst bei **höherer Temperatur** ist der Gleichgewichtsdruck groß genug, damit die Zersetzung vollständig abläuft.\n\nGenauso wirkt reine CO₂-Atmosphäre (ca. 980 °C) im Vergleich zu Luft (ca. 750 °C) und Vakuum (ca. 500 °C).",
+   "pflicht": [
+    "Reaktionsgleichung mit CO₂(g)",
+    "höherer CO₂-Partialdruck im geschlossenen Tiegel",
+    "Le Chatelier: Gleichgewicht zur CaCO₃-Seite, höhere Temperatur nötig"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG219",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Nenne vier verschiedene Wechselwirkungen bzw. Trennprinzipien, auf denen chromatographische Verfahren beruhen.",
+   "antwort": "1. **Adsorption:** Anlagerung an die Oberfläche eines festen Trägers, umkehrbar (Adsorptionschromatographie).\n2. **Verteilung:** unterschiedliche Löslichkeit/Polarität in einer flüssigen stationären und der mobilen Phase (Verteilungschromatographie).\n3. **Ionenaustausch:** elektrostatische Anziehung zwischen Ionen und geladenen Gruppen des Harzes.\n4. **Größenausschluss:** kleine Moleküle dringen in Poren ein und kommen später, große laufen außen vorbei und kommen zuerst.\n\nDazu noch: **Affinität**, also spezifische Bindung wie Antikörper–Antigen oder Enzym–Substrat.",
+   "pflicht": [
+    "Adsorption",
+    "Verteilung",
+    "Ionenaustausch",
+    "Größenausschluss (oder Affinität)"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG220",
+   "gruppe": "Röntgenfluoreszenz",
+   "frage": "Vergleiche wellenlängendispersive und energiedispersive RFA: Aufbau, je ein Vor- und Nachteil.",
+   "antwort": "**Gemeinsam:** Eine Röntgenröhre regt die Probe an, die Probe sendet charakteristische Röntgenfluoreszenz aus.\n\n**Wellenlängendispersiv (WD-RFA):** Kollimator → **Analysatorkristall** (drehbar, Bragg $n\\lambda = 2d\\sin\\theta$) → Detektor. Für jeden Winkel kommt nur eine Wellenlänge an.\n- *Vorteil:* sehr gute **spektrale Auflösung**, weniger Linienüberlappung, bessere Nachweisgrenzen, auch für leichtere Elemente.\n- *Nachteil:* nacheinander (langsam), große und teure Geräte.\n\n**Energiedispersiv (ED-RFA):** Die Strahlung fällt direkt auf einen **Halbleiterdetektor**, der die **Energie jedes Photons** misst. Kein Kristall nötig.\n- *Vorteil:* **alle Elemente gleichzeitig**, schnell, kompakt, auch als Handgerät.\n- *Nachteil:* schlechtere Auflösung, Linien benachbarter Elemente überlappen.",
+   "pflicht": [
+    "WD: Kristall, Bragg, gute Auflösung, langsam",
+    "ED: Halbleiterdetektor misst Photonenenergie, simultan, schlechtere Auflösung"
+   ],
+   "info": "noch nie gefragt · RFA kam WiSe 25/26 neu dazu"
+  }
+ ]
+}

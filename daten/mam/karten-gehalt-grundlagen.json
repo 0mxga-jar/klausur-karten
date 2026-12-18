@@ -1,0 +1,406 @@
+{
+ "art": "karten",
+ "id": "mam-gehalt-grundlagen",
+ "name": "Teil 1: Grundlagen",
+ "reihenfolge": 2,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MG101",
+   "gruppe": "Allgemein",
+   "frage": "Was bedeuten AAS, ICP-OES, RFA, GC, HPLC, TG, DTA, DSC?",
+   "antwort": "- **AAS**: Atomabsorptionsspektrometrie (F-AAS mit Flamme, G-AAS mit Graphitrohr)\n- **ICP-OES**: optische Emissionsspektrometrie mit induktiv gekoppeltem Plasma\n- **RFA**: Röntgenfluoreszenzanalyse\n- **GC / HPLC**: Gas- / Hochleistungsflüssigkeitschromatographie\n- **TG**: Thermogravimetrie, **DTA**: Differenzthermoanalyse, **DSC**: dynamische Differenzkalorimetrie"
+  },
+  {
+   "id": "MG102",
+   "gruppe": "Allgemein",
+   "frage": "Was ist der Unterschied zwischen Analyt und Matrix?",
+   "antwort": "**Analyt**: der Stoff, den man bestimmen will. **Matrix**: alles andere in der Probe. Matrixeffekte sind Störungen des Messsignals durch diese Begleitstoffe."
+  },
+  {
+   "id": "MG103",
+   "gruppe": "Allgemein",
+   "frage": "Warum muss man instrumentelle Methoden fast immer kalibrieren?",
+   "antwort": "Sie sind **relative** Methoden: Sie liefern ein Signal, keine Stoffmenge. Erst mit Standards bekannter Konzentration (Kalibriergerade) wird aus dem Signal ein Gehalt. Ausnahme: Coulometrie und Gravimetrie sind **absolute** Methoden."
+  },
+  {
+   "id": "MG104",
+   "gruppe": "Allgemein",
+   "frage": "Was beschreibt die Steigung der Kalibriergeraden?",
+   "antwort": "Die **Empfindlichkeit**: Wie stark ändert sich das Signal, wenn sich die Konzentration ändert. Steile Gerade = empfindliche Methode."
+  },
+  {
+   "id": "MG105",
+   "gruppe": "Allgemein",
+   "frage": "Was heißt „linearer Bereich der Kalibriergeraden“?",
+   "antwort": "Der Konzentrationsbereich, in dem Signal und Konzentration proportional sind. Nur dort darf man die Gerade zur Auswertung nutzen. Bei höherer Konzentration knickt die Kurve ab (z. B. durch Selbstabsorption oder Abweichung von Lambert-Beer)."
+  },
+  {
+   "id": "MG106",
+   "gruppe": "Allgemein",
+   "frage": "Was ist das Signal/Rausch-Verhältnis und wie hängt es mit der Nachweisgrenze zusammen?",
+   "antwort": "Signal geteilt durch die zufälligen Schwankungen des Untergrunds (Rauschen). Großes Verhältnis → auch kleine Signale heben sich ab → **kleine (gute) Nachweisgrenze**."
+  },
+  {
+   "id": "MG107",
+   "gruppe": "Allgemein",
+   "frage": "Energie eines Photons: Formel und Zusammenhang mit der Wellenlänge?",
+   "antwort": "$$E = h\\cdot\\nu = \\frac{h\\cdot c}{\\lambda}$$\n\n**Kurze Wellenlänge = hohe Energie.** Beispiel: 500 nm entsprechen rund 2,5 eV oder 239 kJ/mol."
+  },
+  {
+   "id": "MG108",
+   "gruppe": "Atomspektrometrie",
+   "frage": "In welchem Zustand muss der Analyt bei jeder Atomspektrometrie sein?",
+   "antwort": "**Atomar und in der Gasphase.** Nur freie Atome haben scharfe Linien. In Molekülen, Lösungen oder Festkörpern gibt es breite Banden."
+  },
+  {
+   "id": "MG109",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Warum sind Atomspektren Linienspektren, Molekülspektren aber Banden?",
+   "antwort": "Atome haben nur elektronische Zustände mit scharfen Energien. Moleküle haben zusätzlich Schwingungs- und Rotationszustände. Viele dicht liegende Übergänge verschmelzen zu einer breiten Bande."
+  },
+  {
+   "id": "MG110",
+   "gruppe": "Atomspektrometrie",
+   "frage": "AAS, AES, AFS: Was wird jeweils gemessen und wie wird angeregt?",
+   "antwort": "| | gemessen | Anregung |\n|---|---|---|\n| **AAS** (Absorption) | Schwächung des Lichts | Licht der HKL |\n| **AES/OES** (Emission) | ausgesandtes Licht | Temperatur (Plasma, Flamme) |\n| **AFS** (Fluoreszenz) | ausgesandtes Licht nach Lichtanregung | Licht |"
+  },
+  {
+   "id": "MG111",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Aufbau eines AAS-Geräts in der richtigen Reihenfolge?",
+   "antwort": "Strahlungsquelle (Hohlkatodenlampe) → **Atomisator** (Flamme oder Graphitrohr) → Monochromator → Detektor (SEV) → Verstärker und Anzeige."
+  },
+  {
+   "id": "MG112",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Warum hat ein ICP-OES-Gerät keine Lampe?",
+   "antwort": "Das Plasma ist selbst die Lichtquelle. Es verdampft und atomisiert die Probe **und** regt die Atome an. Gemessen wird das Licht, das der Analyt selbst aussendet."
+  },
+  {
+   "id": "MG113",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Was macht der Atomisator?",
+   "antwort": "Er bringt den Analyten in **freie Atome in der Gasphase**: trocknen, verdampfen, Verbindungen spalten. In der F-AAS macht das die Flamme, in der G-AAS das elektrisch geheizte Graphitrohr."
+  },
+  {
+   "id": "MG114",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Temperaturprogramm im Graphitrohr: welche Schritte?",
+   "antwort": "1. **Trocknen** (ca. 100 °C): Lösungsmittel weg\n2. **Veraschen** (einige 100 °C): Matrix weg\n3. **Atomisieren** (ca. 2000 °C und mehr): Messung\n4. **Ausheizen**: Reste entfernen\n\nSchutzgas Argon verhindert, dass der Graphit verbrennt."
+  },
+  {
+   "id": "MG115",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Warum ist die Graphitrohr-AAS empfindlicher als die Flammen-AAS?",
+   "antwort": "Die ganze Probe (wenige µL) wird auf einmal atomisiert und die Atome bleiben **lange** im Rohr (Sekunden statt Millisekunden). In der Flamme geht der größte Teil der Lösung beim Zerstäuben verloren und das Flammengas verdünnt stark. Die Nachweisgrenzen sind im Graphitrohr rund 100-mal kleiner."
+  },
+  {
+   "id": "MG116",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Boltzmann-Verteilung: Formel und Bedeutung der Größen?",
+   "antwort": "$$\\frac{N_i}{N_0} = \\frac{p_i}{p_0}\\cdot e^{-\\frac{\\Delta E}{k\\,T}}$$\n\n- $N_i$, $N_0$: Zahl der Atome im angeregten und im Grundzustand\n- $p_i$, $p_0$: statistische Gewichte (Zahl gleicher Zustände)\n- $\\Delta E = hc/\\lambda$: Anregungsenergie\n- $k = 1{,}38\\cdot10^{-23}$ J/K, $T$ in **Kelvin**\n\nBei der Emission gilt $I \\sim N_i$."
+  },
+  {
+   "id": "MG117",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Lambert-Beer in der AAS: Was bedeuten E, I₀, I, c und d?",
+   "antwort": "$$E(\\lambda) = \\varepsilon(\\lambda)\\cdot c\\cdot d$$\n\nE ist der Logarithmus von $I_0/I$. $I_0$: Intensität **ohne** Analyt in der Flamme, $I$: Intensität **mit** Analyt, $c$: Konzentration der Atome, $d$: Länge der Flamme. Deshalb ist der Brennerschlitz lang (ca. 10 cm)."
+  },
+  {
+   "id": "MG118",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Wodurch werden Spektrallinien breiter?",
+   "antwort": "- **Natürliche Linienbreite**: kurze Lebensdauer des angeregten Zustands (Unschärferelation), sehr klein\n- **Doppler-Verbreiterung**: Atome bewegen sich, wächst mit der **Temperatur**\n- **Druckverbreiterung**: Stöße, wächst mit dem **Druck**\n\nDeshalb sind die Linien der HKL (kühl, niedriger Druck) schmal und die im Plasma breit."
+  },
+  {
+   "id": "MG119",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Wie sieht die ICP-Fackel aus und wie heiß ist das Plasma?",
+   "antwort": "Drei ineinander gesteckte Quarzrohre mit Argon, außen eine Induktionsspule mit Hochfrequenz. Die Spule beschleunigt Elektronen und Ar⁺, Stöße heizen das Gas auf rund **6000–10 000 K**. Die Probe kommt als feiner Nebel (Aerosol) durch das innere Rohr."
+  },
+  {
+   "id": "MG120",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Was ist das Wechsellichtverfahren in der AAS?",
+   "antwort": "Das Licht der HKL wird **periodisch ein- und ausgeschaltet** (moduliert). Bei „aus“ misst der Detektor nur das Eigenleuchten der Flamme, bei „ein“ HKL + Flamme. Die Differenz ist das reine HKL-Signal. So korrigiert man die **Flammenemission**."
+  },
+  {
+   "id": "MG121",
+   "gruppe": "Atomspektrometrie",
+   "frage": "AAS gegen ICP-OES: Vor- und Nachteile im Überblick?",
+   "antwort": "| | F-AAS | G-AAS | ICP-OES |\n|---|---|---|---|\n| Elemente gleichzeitig | 1 | 1 | viele |\n| Nachweisgrenze | mittel | **sehr gut** | gut |\n| linearer Bereich | klein | klein | **groß** |\n| Geschwindigkeit | schnell | langsam | sehr schnell bei vielen Elementen |\n| Kosten | niedrig | mittel | hoch |"
+  },
+  {
+   "id": "MG122",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Was ist der Unterschied zwischen sequentiell und simultan messenden Spektrometern?",
+   "antwort": "**Sequentiell**: eine Wellenlänge nach der anderen, das Gitter wird gedreht (Czerny-Turner). **Simultan**: viele Linien gleichzeitig (Paschen-Runge mit festen Detektoren oder Echelle mit CCD)."
+  },
+  {
+   "id": "MG123",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Was bedeutet Katodenzerstäubung?",
+   "antwort": "Schnelle Ar⁺-Ionen schlagen Metallatome aus der Katode heraus. Das Metall kommt so in die Gasphase, **ohne** dass es verdampft werden muss."
+  },
+  {
+   "id": "MG124",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Lambert-Beersches Gesetz und Zusammenhang mit der Transmission?",
+   "antwort": "$$E = \\lg\\frac{I_0}{I} = \\varepsilon\\cdot c\\cdot d \\qquad T = \\frac{I}{I_0} = 10^{-E}$$\n\nε in L/(mol·cm), c in mol/L, d in cm, E ohne Einheit.",
+   "nachfragen": [
+    {
+     "f": "In den Vorlesungsfolien steht ln statt lg. Was gilt?",
+     "a": "Beide Schreibweisen gibt es, ε hat dann einen anderen Zahlenwert (Faktor 2,303). Für Aufgaben mit T und einem molaren dekadischen Extinktionskoeffizienten rechnest du mit **lg**. Wenn nur E, ε, c und d vorkommen, ist es egal."
+    }
+   ]
+  },
+  {
+   "id": "MG125",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Wann gilt das Lambert-Beersche Gesetz? Nenne vier Bedingungen.",
+   "antwort": "1. **monochromatische** Strahlung\n2. **kleine Konzentration** (c < 10⁻² mol/L)\n3. keine Wechselwirkungen zwischen den Teilchen (keine Dissoziation, Assoziation)\n4. Lichtschwächung **nur durch den Analyten** (keine Streuung, keine andere absorbierende Substanz)"
+  },
+  {
+   "id": "MG126",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Warum addieren sich Extinktionen, Transmissionen aber nicht?",
+   "antwort": "Jeder Stoff schwächt das Licht um einen eigenen **Faktor**. Faktoren multiplizieren sich ($T = T_1\\cdot T_2$), ihre Logarithmen addieren sich: $E = (\\varepsilon_1 c_1 + \\varepsilon_2 c_2)\\cdot d$."
+  },
+  {
+   "id": "MG127",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Welche Lampe nimmt man für UV, welche für den sichtbaren Bereich?",
+   "antwort": "**UV: Deuteriumlampe** (160–375 nm, Kontinuum). **Vis: Wolfram-Halogenlampe** (thermischer Strahler)."
+  },
+  {
+   "id": "MG128",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Welches Küvettenmaterial für welchen Bereich?",
+   "antwort": "**Quarzglas (SiO₂)** für UV und Vis. **Glas oder Kunststoff** nur für Vis, sie absorbieren im UV selbst."
+  },
+  {
+   "id": "MG129",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Was macht ein Monochromator?",
+   "antwort": "Er zerlegt das Licht und lässt nur einen schmalen Wellenlängenbereich durch. Dispergierendes Element: **Gitter** (Beugung/Interferenz) oder **Prisma** (Brechung). Davor und dahinter sitzen Spalte."
+  },
+  {
+   "id": "MG130",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Gitter gegen Prisma: die wichtigsten Unterschiede?",
+   "antwort": "| | Gitter | Prisma |\n|---|---|---|\n| Prinzip | Beugung, Interferenz | Brechung (n hängt von λ ab) |\n| Dispersion | linear | nicht linear, im UV besser |\n| Auflösung | besser | schlechter |\n| mehrere Ordnungen | ja, können überlappen | nein |\n| Preis, Größe | teurer, größer | billig, klein |"
+  },
+  {
+   "id": "MG131",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Was ist ein Blazewinkel?",
+   "antwort": "Die Neigung der reflektierenden Flanken eines Gitters. Er lenkt den größten Teil der Intensität in **eine** gewünschte Beugungsordnung. Klein beim Echelette-, groß beim Echelle-Gitter."
+  },
+  {
+   "id": "MG132",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Was ist ein Diodenarray-Detektor und was bringt er?",
+   "antwort": "Eine Reihe von ca. 1000 Photodioden. Jede misst eine andere Wellenlänge, also wird das **ganze Spektrum gleichzeitig** aufgenommen. Das Licht geht dabei erst durch die Probe und wird **danach** zerlegt (Polychromator)."
+  },
+  {
+   "id": "MG133",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Photometrische Titration: Wie liest du die Kurve?",
+   "antwort": "Man misst E bei einer festen Wellenlänge gegen das Volumen der Maßlösung. Solange ein absorbierender Stoff entsteht oder verschwindet, gibt es eine **Gerade mit Steigung**. Am Äquivalenzpunkt ändert sich die Steigung: **Knick = Endpunkt**."
+  },
+  {
+   "id": "MG134",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Mehrere Metalle, ein Komplexbildner: Welches Metall wird zuerst titriert?",
+   "antwort": "Das mit dem **stabileren Komplex** (größere Stabilitätskonstante). Erst wenn es verbraucht ist, reagiert das nächste."
+  },
+  {
+   "id": "MG135",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Was ist ein isosbestischer Punkt?",
+   "antwort": "Eine Wellenlänge, bei der zwei ineinander übergehende Stoffe **gleich stark absorbieren**. E bleibt dort während der ganzen Umwandlung konstant. Er zeigt, dass nur zwei absorbierende Formen beteiligt sind."
+  },
+  {
+   "id": "MG136",
+   "gruppe": "Elektroanalytik",
+   "frage": "Faradaysches Gesetz: Formel für Stoffmenge und Masse?",
+   "antwort": "$$n = \\frac{Q}{z\\cdot F} \\qquad m = \\frac{M\\cdot Q}{z\\cdot F}$$\n\n$Q = I\\cdot t$ bei konstantem Strom, F = 96 485 C/mol, z = Zahl der übertragenen Elektronen **pro Teilchen des Analyten**."
+  },
+  {
+   "id": "MG137",
+   "gruppe": "Elektroanalytik",
+   "frage": "Potentiostatische gegen galvanostatische Coulometrie?",
+   "antwort": "| | potentiostatisch | galvanostatisch |\n|---|---|---|\n| konstant | **Spannung/Potential** | **Strom** |\n| Strom | fällt exponentiell | bleibt gleich |\n| Ladung | Integral unter I(t) | einfach Q = I·t |\n| Name | direkte Coulometrie | **coulometrische Titration** |\n| Reagenz | Analyt reagiert an der Elektrode | Titrant wird elektrolytisch erzeugt |"
+  },
+  {
+   "id": "MG138",
+   "gruppe": "Elektroanalytik",
+   "frage": "Welche Voraussetzung muss für jede Coulometrie erfüllt sein?",
+   "antwort": "**100 % Stromausbeute**: Jedes Elektron darf nur für die gewünschte Reaktion verbraucht werden. Entsteht nebenbei z. B. Gas, ist die gemessene Ladung zu groß und man findet zu viel (Überbestimmung)."
+  },
+  {
+   "id": "MG139",
+   "gruppe": "Elektroanalytik",
+   "frage": "Was ist eine Reagenzvorstufe? Beispiel?",
+   "antwort": "Ein Hilfsstoff im Überschuss, aus dem an der Elektrode der Titrant entsteht. Beispiele: **KBr → Br₂** (Anode, für Sb³⁺), **Fe³⁺ → Fe²⁺** (Katode, für Chromat)."
+  },
+  {
+   "id": "MG140",
+   "gruppe": "Elektroanalytik",
+   "frage": "Anode oder Katode: Was passiert wo?",
+   "antwort": "**Anode: Oxidation** (Elektronenabgabe), bei der Elektrolyse der Pluspol. **Katode: Reduktion** (Elektronenaufnahme), bei der Elektrolyse der Minuspol. Merkhilfe: A–O und K–R, Vokal zu Vokal, Konsonant zu Konsonant."
+  },
+  {
+   "id": "MG141",
+   "gruppe": "Elektroanalytik",
+   "frage": "Was ist die Nernstsche Diffusionsschicht?",
+   "antwort": "Die dünne, ruhende Flüssigkeitsschicht direkt an der Elektrode (Dicke δ). Der Analyt kommt nur durch **Diffusion** hindurch. Rühren macht sie dünner, der Strom wird größer."
+  },
+  {
+   "id": "MG142",
+   "gruppe": "Elektroanalytik",
+   "frage": "Leitfähigkeit: Was bedeuten L, κ und Λ?",
+   "antwort": "- **L** (Leitwert, in S): $L = 1/R = \\kappa\\cdot A/l$, hängt von der Messzelle ab\n- **κ** (spezifische Leitfähigkeit, S/cm): Stoffeigenschaft der Lösung\n- **Λ** (Äquivalentleitfähigkeit, S·cm²/mol): $\\Lambda = \\kappa/(c\\cdot z)$, auf die Ionenmenge bezogen"
+  },
+  {
+   "id": "MG143",
+   "gruppe": "Elektroanalytik",
+   "frage": "Welche zwei Ionen leiten mit Abstand am besten und warum?",
+   "antwort": "**H₃O⁺ (350)** und **OH⁻ (197)**, in S·cm²/mol. Alle anderen liegen bei etwa 40–80. Grund: Die Ladung springt über Wasserstoffbrücken von Molekül zu Molekül (Grotthuß-Mechanismus), das Ion selbst muss nicht wandern.",
+   "info": "Li⁺ 39 · Na⁺ 50 · K⁺ 74 · NH₄⁺ 74 · Cl⁻ 76 · Ag⁺ 62 · Ba²⁺ 63"
+  },
+  {
+   "id": "MG144",
+   "gruppe": "Elektroanalytik",
+   "frage": "Konduktometrische Titration: Was bestimmt, ob die Leitfähigkeit fällt oder steigt?",
+   "antwort": "![Beispiel: Salzsäure mit Natronlauge](img/g-kond-hcl.svg)\n\nVergleiche, **welches Ion verschwindet** und **welches dazukommt**. Verschwindet das besser leitende Ion → L sinkt. Verschwindet das schlechter leitende → L steigt. Nach dem Äquivalenzpunkt kommen nur noch Ionen dazu → L steigt immer."
+  },
+  {
+   "id": "MG145",
+   "gruppe": "Elektroanalytik",
+   "frage": "Warum misst man Leitfähigkeit mit Wechselspannung?",
+   "antwort": "Damit **keine Elektrolyse** stattfindet. Bei Gleichspannung würden Stoffe umgesetzt und die Elektroden polarisiert. Üblich sind etwa 1 kHz und Pt-Elektroden."
+  },
+  {
+   "id": "MG146",
+   "gruppe": "Elektroanalytik",
+   "frage": "Was ist ein starker, was ein schwacher Elektrolyt?",
+   "antwort": "**Stark**: bei jeder Konzentration vollständig dissoziiert (α = 1), z. B. NaCl, HCl, NaOH. **Schwach**: nur teilweise dissoziiert (α < 1), z. B. Essigsäure, NH₃. α steigt beim Verdünnen."
+  },
+  {
+   "id": "MG147",
+   "gruppe": "Elektroanalytik",
+   "frage": "Was ist Polarographie?",
+   "antwort": "Eine voltammetrische Methode mit **Quecksilbertropfelektrode**: Man ändert die Spannung langsam und misst den Strom. Der Stoffumsatz ist vernachlässigbar klein, die Probe bleibt unverändert."
+  },
+  {
+   "id": "MG148",
+   "gruppe": "Elektroanalytik",
+   "frage": "Polarogramm: Was sagen Halbstufenpotential und Stufenhöhe?",
+   "antwort": "**Halbstufenpotential E½**: welcher Stoff (qualitativ), hängt nicht von der Konzentration ab. **Stufenhöhe** (Diffusionsgrenzstrom): wie viel (quantitativ), proportional zur Konzentration."
+  },
+  {
+   "id": "MG149",
+   "gruppe": "Elektroanalytik",
+   "frage": "Welche Vorteile hat die Quecksilbertropfelektrode?",
+   "antwort": "- **immer frische Oberfläche**, keine Vergiftung\n- **hohe Überspannung für H₂**: auch unedle Metalle (sogar Alkalimetalle) bestimmbar\n- **Amalgambildung** erleichtert die Reduktion\n- kleine Fläche → kleiner Strom → Probe bleibt unverändert"
+  },
+  {
+   "id": "MG150",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Wie funktioniert jede Chromatographie?",
+   "antwort": "Ein Stoffgemisch verteilt sich zwischen einer **stationären (ruhenden)** und einer **mobilen (bewegten) Phase**. Stoffe, die stärker mit der stationären Phase wechselwirken, wandern langsamer. So werden sie getrennt."
+  },
+  {
+   "id": "MG151",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Chromatogramm: Was liest du wo ab?",
+   "antwort": "![Vereinfachtes Chromatogramm](img/g-chromatogramm.svg)\n\n- **Totzeit**: Zeit eines Stoffs ohne Wechselwirkung\n- **Retentionszeit**: welcher Stoff (qualitativ)\n- **Peakfläche**: wie viel (quantitativ)\n- **Peakbreite**: wie gut die Säule trennt"
+  },
+  {
+   "id": "MG152",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Van-Deemter-Gleichung: Wofür stehen A, B und C?",
+   "antwort": "$$H = A + \\frac{B}{v} + C\\cdot v$$\n\n- **A**: Wirbelstromdiffusion (nur gepackte Säulen)\n- **B**: Longitudinaldiffusion (stört bei langsamer Strömung)\n- **C**: Massentransfer (stört bei schneller Strömung)"
+  },
+  {
+   "id": "MG153",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Warum sind H₂ und He gute Trägergase?",
+   "antwort": "Analyten diffundieren in diesen leichten Gasen schnell. Der Stoffaustausch mit der stationären Phase ist schnell, der C-Term klein. Man darf schneller strömen, ohne Trennleistung zu verlieren."
+  },
+  {
+   "id": "MG154",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "GC oder HPLC: Wann nimmt man was?",
+   "antwort": "**GC**: Stoffe, die sich **unzersetzt verdampfen** lassen (leicht flüchtig, thermisch stabil). Mobile Phase Gas. **HPLC**: schwer flüchtige, temperaturempfindliche, große oder ionische Stoffe. Mobile Phase ist eine Flüssigkeit unter hohem Druck."
+  },
+  {
+   "id": "MG155",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Adsorptiv, Adsorbat, Adsorbens: Wer ist wer?",
+   "antwort": "**Adsorptiv**: freies Teilchen in der Gasphase. **Adsorbat**: das Teilchen, das auf der Oberfläche sitzt. **Adsorbens**: der Feststoff, an dem adsorbiert wird."
+  },
+  {
+   "id": "MG156",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Physisorption gegen Chemisorption?",
+   "antwort": "| | Physisorption | Chemisorption |\n|---|---|---|\n| Bindung | schwach (van der Waals) | stark (chemische Bindung) |\n| Schichten | mehrere möglich | nur eine |\n| umkehrbar | ja | meist nicht |\n| Beispiel | N₂ bei 77 K | O₂ an Metall |"
+  },
+  {
+   "id": "MG157",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Langmuir gegen BET: Was ist der Unterschied?",
+   "antwort": "**Langmuir**: nur eine Schicht (Monoschicht), alle Plätze gleich, Kurve läuft in ein Plateau. **BET**: Erweiterung auf mehrere Schichten, die erste ist anders gebunden als die übrigen."
+  },
+  {
+   "id": "MG158",
+   "gruppe": "Thermoanalyse",
+   "frage": "Was misst TG, was DTA, was DSC?",
+   "antwort": "**TG**: Masse der Probe gegen die Temperatur (Thermowaage). **DTA**: Temperaturdifferenz zwischen Probe und Referenz. **DSC**: Wärmestrom, den man braucht, um Probe und Referenz auf gleicher Temperatur zu halten (gibt ΔH direkt)."
+  },
+  {
+   "id": "MG159",
+   "gruppe": "Thermoanalyse",
+   "frage": "Welche Vorgänge sieht man in der DTA, aber nicht in der TG?",
+   "antwort": "Alle ohne Massenänderung: **Schmelzen, Kristallisieren, Phasenumwandlungen, Glasübergang**. TG sieht nur Vorgänge, bei denen Stoff mit der Umgebung ausgetauscht wird (Zersetzung, Trocknung, Oxidation)."
+  },
+  {
+   "id": "MG160",
+   "gruppe": "Thermoanalyse",
+   "frage": "Endotherm oder exotherm: Schmelzen, Kristallisieren, Verdampfen?",
+   "antwort": "**Endotherm** (Probe wird kälter als die Referenz): Schmelzen, Verdampfen, meist Zersetzung. **Exotherm** (Probe wärmer): Kristallisieren, Oxidation/Verbrennung."
+  },
+  {
+   "id": "MG161",
+   "gruppe": "Thermoanalyse",
+   "frage": "Was ist die DTG-Kurve und wofür ist sie gut?",
+   "antwort": "Die **erste Ableitung** der TG-Kurve (Massenänderung pro Zeit). Aus jeder Stufe wird ein Peak. So erkennt man überlappende Stufen und liest die Temperatur der schnellsten Zersetzung ab."
+  },
+  {
+   "id": "MG162",
+   "gruppe": "Röntgenfluoreszenz",
+   "frage": "Wie entsteht Röntgenfluoreszenz?",
+   "antwort": "1. Ein Röntgenphoton schlägt ein Elektron aus einer **inneren Schale** (K).\n2. Ein Elektron aus einer höheren Schale (L) füllt die Lücke.\n3. Die Energiedifferenz wird als **charakteristisches Röntgenphoton** abgegeben (z. B. Kα). Ihre Energie verrät das Element, die Intensität die Menge."
+  },
+  {
+   "id": "MG163",
+   "gruppe": "Röntgenfluoreszenz",
+   "frage": "Warum ist die Fluoreszenzenergie kleiner als die Anregungsenergie (Cu: Kα 8 keV, K-Kante 9 keV)?",
+   "antwort": "Zum Anregen muss das K-Elektron den Atomverband ganz verlassen (K-Kante). Beim Auffüllen fällt nur ein Elektron aus der L-Schale in die K-Schale. Diese Differenz L–K ist kleiner."
+  },
+  {
+   "id": "MG164",
+   "gruppe": "Röntgenfluoreszenz",
+   "frage": "Wellenlängendispersive gegen energiedispersive RFA?",
+   "antwort": "| | WD-RFA | ED-RFA |\n|---|---|---|\n| Trennung | **Analysatorkristall** (Bragg) | **Halbleiterdetektor** misst die Photonenenergie |\n| Auflösung | besser | schlechter |\n| Messung | nacheinander, große Geräte | alle Elemente zugleich, klein, auch tragbar |"
+  },
+  {
+   "id": "MG165",
+   "gruppe": "Röntgenfluoreszenz",
+   "frage": "Wie trennt ein Kristall Röntgenwellenlängen?",
+   "antwort": "Bragg-Gleichung: $n\\lambda = 2d\\sin\\theta$. Bei einem festen Netzebenenabstand d wird unter jedem Winkel θ nur **eine** Wellenlänge verstärkt (konstruktive Interferenz). Dreht man den Kristall, fährt man das Spektrum ab."
+  }
+ ]
+}

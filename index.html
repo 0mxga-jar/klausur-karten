@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Karten, Aufgaben, Rezepte und Probetests für die Klausuren im WiSe 26/27">
+<title>Klausur-Karten</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="lib/katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app"><p class="grau">Lädt …</p></main>
+<div id="vollbild" hidden>
+  <div class="vb-leiste">
+    <button id="vb-kleiner" aria-label="Verkleinern">−</button>
+    <button id="vb-groesser" aria-label="Vergrößern">+</button>
+    <button id="vb-zu">Schließen</button>
+  </div>
+  <div id="vb-inhalt"><img alt=""></div>
+</div>
+<script src="lib/katex/katex.min.js"></script>
+<script src="text.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

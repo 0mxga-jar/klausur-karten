@@ -1,0 +1,271 @@
+{
+ "art": "karten",
+ "id": "mam-gehalt-ganz",
+ "name": "Teil 1: Ganze Klausuraufgaben",
+ "reihenfolge": 4,
+ "standard": false,
+ "karten": [
+  {
+   "id": "MG301",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Flammen-AAS und Ionisation: a) Warum führt die teilweise Ionisation des Analyten in der Flamme zu einer Minderbestimmung? (Skizze) b) Nenne zwei Gründe, warum die Ionisation bei der ICP-OES kaum stört.",
+   "antwort": "**a)**\n\n![Linien von HKL, Flamme und Detektor ohne und mit Ionisation](img/g-ionisation.svg)\n\nIn der Flamme stellt sich ein Gleichgewicht ein: $\\mathrm{M \\rightleftharpoons M^+ + e^-}$. Ein Teil der Atome liegt dann als Ion vor.\n\nIm Ion ist die **effektive Kernladung** höher, die Elektronen sind stärker gebunden. Die Übergänge brauchen mehr Energie ($E = h\\cdot c/\\lambda$), die Absorptionslinien der Ionen liegen deshalb bei **anderen, kürzeren Wellenlängen** als die Linien der Atome.\n\nDie Hohlkatodenlampe (HKL) sendet aber nur die Linien des **ungeladenen Atoms** aus. Die Ionenlinie hat **keine Überlappung mit der HKL-Linie**. Die Ionen tragen also **nicht zur Lichtschwächung** bei.\n\nFolge: Weniger Atome absorbieren, die gemessene Extinktion ist zu klein. Über die Kalibriergerade folgt eine zu kleine Konzentration: **Minderbestimmung**.\n\n**b)**\n\n1. **Gleichgewicht:** Im Argon-Plasma gibt es sehr viele freie Elektronen (aus der Ionisation des Argons). Nach dem Massenwirkungsgesetz (Le Chatelier) verschiebt die hohe Elektronendichte das Gleichgewicht $\\mathrm{M \\rightleftharpoons M^+ + e^-}$ auf die Seite der **ungeladenen Atome**. Außerdem bleibt der Ionisationsgrad dadurch konstant, egal was sonst in der Probe ist.\n\n2. **Ionenlinien sind auswertbar:** Bei der Emission leuchten die angeregten Ionen selbst. Das Spektrometer misst den ganzen Wellenlängenbereich, man kann also **auch die Ionenemissionslinien messen und für die Gehaltsbestimmung auswerten**. Man ist nicht wie bei der AAS auf die Atomlinie der HKL angewiesen.",
+   "pflicht": [
+    "Ionen: höhere effektive Kernladung → Absorption bei kürzerer Wellenlänge",
+    "keine Überlappung mit der HKL-Linie",
+    "kein Beitrag der Ionen zur Lichtschwächung → E zu klein → Minderbestimmung",
+    "hohe Elektronendichte im Plasma verschiebt Ionisationsgleichgewicht zur Atomseite",
+    "Ionenemissionslinien werden gemessen und ausgewertet"
+   ],
+   "fehler": [
+    "Nur schreiben, dass die Wellenlängen nicht übereinstimmen: Es fehlte „keine Überlappung mit der HKL-Linie“ und „kein Beitrag zur Lichtschwächung“ (Punktabzug).",
+    "„Im Plasma ist es so heiß, dass kaum Ionisation stattfindet“: falsch, mit f angestrichen. Im Plasma wird sogar stark ionisiert.",
+    "Nur „Übergänge der Ionen können gemessen werden“: Es fehlte die **Auswertung der Ionenemissionslinien**.",
+    "Schreibe nicht, dass man Ionen- und Atomlinie „addiert“. Man kalibriert und wertet direkt auf der gewählten Linie aus."
+   ],
+   "info": "4× gefragt · 4–6 P"
+  },
+  {
+   "id": "MG302",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Die Graphitrohr-AAS hat eine viel bessere Nachweisgrenze als die ICP-OES. a) Definiere „Nachweisgrenze“ und nenne zwei Gründe für das bessere Signal/Rausch-Verhältnis bei gleicher Analytkonzentration in der Gasphase. b) Welchen Vorteil bringt die Plattform im Graphitrohr?",
+   "antwort": "**a)** Die Nachweisgrenze (NWG) ist die **kleinste Konzentration** (oder Menge) des Analyten, deren Messsignal sich noch **statistisch signifikant vom Untergrundrauschen** (Signal der Blindprobe) unterscheiden lässt.\n\n$$I_\\mathrm{NWG} = I_0 + 3\\,\\sigma$$\n\n- $I_0$: mittleres Signal des Untergrunds (Blindwert)\n- $\\sigma$: Standardabweichung des Untergrundsignals\n\nMit der Steigung $m$ der Kalibriergeraden wird daraus die Konzentration: $c_\\mathrm{NWG} = 3\\,\\sigma/m$.\n\nEine **gute** NWG ist also eine **kleine** Konzentration. Sie braucht ein großes Signal und wenig Rauschen (großes Signal/Rausch-Verhältnis).\n\n**1. Rauschen: Art der Anregung**\nBei der ICP-OES werden die Atome **thermisch** angeregt. Die Emissionsintensität hängt über die Boltzmann-Verteilung **exponentiell** von der Temperatur ab:\n\n$$I \\sim \\frac{N_i}{N_0} = \\frac{p_i}{p_0}\\cdot e^{-\\frac{\\Delta E}{k\\,T}}$$\n\nKleine Temperaturschwankungen im Plasma ergeben große Signalschwankungen, also starkes Rauschen. Bei der G-AAS misst man die Absorption durch Atome im **Grundzustand**. Das sind praktisch alle Atome, ihre Zahl ändert sich mit der Temperatur kaum. Angeregt wird mit dem Licht der Hohlkatodenlampe. Das Rauschen ist klein.\n\n**2. Signal: Art des Gitters**\nDie ICP-OES hat ein sehr linienreiches Spektrum und braucht deshalb ein **Echelle-Gitter** mit hoher Auflösung. Es liefert aber nur **geringe Lichtintensität** am Detektor. Bei der G-AAS stammt das Licht schon aus einer Linienquelle. Es reicht ein **Echelette-Gitter** mit kleinerer Auflösung, aber **höherer Intensität**.\n\nKleineres Signal und größeres Rauschen bei der ICP-OES: Signal/Rausch-Verhältnis und Nachweisgrenze sind schlechter.\n\n**b)**\n\n![Temperatur von Rohrwand, Gasphase und Plattform gegen die Zeit](img/g-plattform.svg)\n\n**Ohne Plattform** sitzt die Probe direkt auf der Rohrwand. Die Wand wird durch den Strom zuerst heiß, die Gasphase im Rohr ist zu diesem Zeitpunkt (t₁) noch **kälter**. Der Analyt verdampft in das kältere Gas, **kondensiert** teilweise oder bildet Moleküle. Er liegt dann nicht vollständig atomar vor.\n\n**Mit L'vov-Plattform** liegt die Probe auf einem Graphitplättchen, das kaum Kontakt zur Wand hat. Es wird nicht direkt durch den Strom, sondern durch die Strahlung der Wand und das heiße Gas erwärmt. Die Plattform erreicht die Atomisierungstemperatur **später** (t₃). Dann ist die **Gasphase schon heißer als die Plattform** und hat eine gleichmäßige, konstante Temperatur.\n\n**Vorteil:** Der Analyt verdampft in eine heißere Gasphase. Er kondensiert nicht und bleibt vollständig **atomar in der Gasphase**. Das ist die Voraussetzung für das Lambert-Beersche Gesetz. Ergebnis: höhere Empfindlichkeit, weniger Matrixstörungen, besser reproduzierbar.",
+   "pflicht": [
+    "kleinste Konzentration",
+    "statistisch signifikant vom Untergrund(rauschen) unterscheidbar",
+    "I₀ + 3σ, beide Größen benannt",
+    "ICP-OES: thermische Anregung, Boltzmann, Temperaturschwankung → Rauschen",
+    "G-AAS: Grundzustandsatome, Anregung durch Licht, kaum temperaturabhängig",
+    "Echelle: hohe Auflösung, geringe Intensität; Echelette: höhere Intensität",
+    "Plattform wird verzögert (durch Strahlung/Gasphase) geheizt",
+    "Verdampfen in eine heißere, gleichmäßig temperierte Gasphase",
+    "keine Kondensation, Analyt bleibt atomar in der Gasphase"
+   ],
+   "fehler": [
+    "„Kleinste messbare Konzentration“ ohne Statistik und ohne Formel reicht nicht.",
+    "Gründe nennen, die mit der Konzentration im Rohr zu tun haben (z. B. „Analyt verweilt länger“). Die Frage schließt das mit „gleiche Konzentration in der Gasphase“ aus.",
+    "Nur „Temperaturschwankungen“ ohne den Bezug zu Signal und Rauschen.",
+    "Wand und Plattform vertauschen: „ohne Plattform weniger Rückkondensation“ wurde mit Fragezeichen angestrichen.",
+    "Nur „Matrix wird vorher entfernt“: Das macht schon das Temperaturprogramm, auch ohne Plattform."
+   ],
+   "info": "3× gefragt · 5–7 P"
+  },
+  {
+   "id": "MG303",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Warum taugen a) eine Methan/Luft-Flamme bei 1800 °C und b) ein Plasma bei 7000 °C nicht als Strahlungsquelle für die AAS?",
+   "antwort": "**a)**\n\nIn der Flamme würde der Analyt **thermisch** angeregt. Die Temperatur von ca. 1800 °C ist dafür **zu niedrig**. Nach der **Boltzmann-Verteilung**\n\n$$\\frac{N_i}{N_0} = \\frac{p_i}{p_0}\\cdot e^{-\\frac{\\Delta E}{k\\,T}}$$\n\nbefinden sich fast alle Atome im Grundzustand, nur ein winziger Bruchteil ist angeregt (bei Natrium etwa 1 von 60 000 Atomen, bei Zink noch viel weniger).\n\nFolge: **kaum Emission, die Intensität der Strahlung ist viel zu gering** für eine AAS-Messung. Zusätzlich schwankt sie stark, weil N(i) exponentiell von der Temperatur abhängt und eine Flamme nie ganz ruhig brennt.\n\n**b)**\n\n![Schmale HKL-Linie und breite Plasmalinie im Vergleich zur Absorptionslinie](img/g-linienbreite.svg)\n\nDie Temperatur ist **sehr hoch**. Es werden zwar viele Atome angeregt, die Intensität reicht aus. Aber: Die Atome bewegen sich schnell und stoßen häufig. Dadurch werden die Emissionslinien stark **verbreitert** (Doppler- und Druckverbreiterung).\n\nDer Analyt im Atomisator ist deutlich kälter (ca. 2300 °C), seine Absorptionslinie ist schmaler. Die **Emissionslinie der Quelle wäre also breiter als die Absorptionslinie** des Analyten.\n\nEin großer Teil des Lichts läge außerhalb der Absorptionslinie und könnte gar nicht absorbiert werden. Dieser Teil trifft immer den Detektor. Die Strahlung ist dann nicht mehr monochromatisch genug: **Abweichung vom Lambert-Beerschen Gesetz**, E ist nicht mehr proportional zu c.\n\n(Außerdem sendet ein Plasma sehr viele Linien aus, auch die des Argons, und einen Untergrund.)",
+   "pflicht": [
+    "Temperatur zu niedrig",
+    "Boltzmann-Verteilung: kaum Atome im angeregten Zustand",
+    "geringe Emission, zu geringe Intensität",
+    "Temperatur hoch → Linienverbreiterung",
+    "Emissionslinie breiter als die Absorptionslinie des Analyten",
+    "Abweichung vom Lambert-Beerschen Gesetz (E nicht ~ c)"
+   ],
+   "fehler": [
+    "Nur „Temperatur zu niedrig“: Es fehlten Boltzmann-Verteilung und der Schluss auf die **Intensität** (Abzug).",
+    "Bei „Bedingungen für die AAS nicht erfüllt“ aufhören: Es fehlte die **Abweichung vom Lambert-Beerschen Gesetz** (Abzug).",
+    "Nur mit Temperaturschwankungen argumentieren. Der Kern ist die Linienbreite."
+   ],
+   "info": "4× gefragt · 4–5 P"
+  },
+  {
+   "id": "MG304",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Hohlkatodenlampe: a) Erkläre mit Skizze, wie die charakteristische Strahlung entsteht. b) Welche Anregung ist das, warum wählt man sie, und welche zwei Anforderungen an die Strahlung sind damit erfüllt?",
+   "antwort": "**a)**\n\n![Aufbau und Vorgänge in der Hohlkatodenlampe](img/g-hkl.svg)\n\nDie Lampe ist mit einem Edelgas (Argon) bei niedrigem Druck gefüllt. Die **Katode besteht aus dem Metall, das bestimmt werden soll** (z. B. Cu).\n\n1. Zwischen Katode und Anode liegt eine hohe Spannung. Argon wird zu **Ar⁺** ionisiert und im elektrischen Feld **zur Katode beschleunigt**.\n2. **Katodenzerstäubung:** Beim Aufprall schlagen die Ar⁺-Ionen Metallatome aus der Katode. Das Metall ist jetzt atomar in der Gasphase.\n3. **Stoßanregung:** Weitere Ar⁺-Ionen (und Elektronen) stoßen mit den Metallatomen zusammen und heben sie in einen angeregten Zustand, M → M*.\n4. **Emission:** Beim Rückfall in den Grundzustand gibt das Atom die Energie als Licht ab, M* → M + hν. Das ist das **charakteristische Emissionslinienspektrum des Analyten**.\n\n**b)**\n\n**Art der Anregung:** **Stoßanregung** durch Ar⁺-Ionen (nicht thermisch). Der Analyt muss dafür nicht stark erhitzt werden. Temperatur und Druck in der Lampe bleiben **niedrig**, die Emissionslinien werden kaum verbreitert (wenig Doppler- und Druckverbreiterung). Bei thermischer Anregung, z. B. im Plasma, wären die Linien zu breit. Außerdem gibt es bei Stoßanregung keine Auswahlregeln, man erhält das volle Emissionsspektrum.\n\n**Anforderung 1: richtige Wellenlänge.** Die Lampe sendet genau die charakteristischen Linien des Analyten aus, weil die Katode aus demselben Element besteht. Die Emissionslinie liegt genau auf der Absorptionslinie des Analyten im Atomisator.\n\n**Anforderung 2: schmale Linie.** Die **Emissionslinie ist schmaler als die Absorptionslinie** des Analyten. Nur dann kann das gesamte Licht der Linie absorbiert werden, die Strahlung ist praktisch monochromatisch und das **Lambert-Beersche Gesetz** gilt (E proportional zu c).",
+   "pflicht": [
+    "Katode aus dem Analytmetall",
+    "Ar → Ar⁺, Beschleunigung zur Katode",
+    "Katodenzerstäubung: Metallatome in die Gasphase",
+    "Stoßanregung durch Ar⁺",
+    "Rückkehr in den Grundzustand, Emission der charakteristischen Linien",
+    "Stoßanregung (nicht thermisch)",
+    "niedrige Temperatur/Druck → geringe Linienbreite",
+    "Emissionslinie = Wellenlänge der Absorptionslinie des Analyten",
+    "Emissionslinie **schmaler als die Absorptionslinie** → Lambert-Beer gültig"
+   ],
+   "fehler": [
+    "Skizze ohne Beschriftung oder ohne Anode.",
+    "Zerstäubung und Anregung nicht trennen: Es sind zwei verschiedene Stöße.",
+    "„Schmale Emissionslinien“ ohne Vergleich: Korrekturkommentar „als was?“. Schreibe immer „schmaler **als die Absorptionslinie des Analyten**“.",
+    "„Die Emissionslinie muss kleiner sein“: Fragezeichen. Richtig ist **schmaler** (geringere Linienbreite)."
+   ],
+   "info": "3× gefragt · 5–6 P"
+  },
+  {
+   "id": "MG305",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Physisorptionsisotherme mit Hysterese: a) Wo liest man das Volumen für die Oberflächenberechnung ab (einzeichnen, begründen, Rechnung)? b) Was sagt die Hysterese über das Adsorbens aus?",
+   "antwort": "**a)**\n\n![Isotherme mit Punkt B und BET-Bereich](img/g-bet-isotherme.svg)\n\n**Punkt:** am Ende des ersten steilen Anstiegs, wo der flache, fast lineare Teil beginnt (Punkt B, ungefähr bei p/p₀ ≈ 0,1).\n\n**Begründung:** Dort ist die Oberfläche gerade mit einer **Monoschicht** (einer Moleküllage) bedeckt. Bei größerem Druck bilden sich mehrere Schichten, danach füllen sich Poren (Kapillarkondensation).\n\n**Rechnung nach BET** (Brunauer, Emmett, Teller): Man misst V(ads) bei mehreren Drücken im **linearen Bereich 0,05 < p/p₀ < 0,35** und trägt die linearisierte BET-Gleichung auf:\n\n$$\\frac{p}{V_\\mathrm{ads}(p_0-p)} = \\frac{C-1}{C\\,V_m}\\cdot\\frac{p}{p_0} + \\frac{1}{C\\,V_m}$$\n\n![BET-Gerade mit Steigung und Achsenabschnitt](img/g-bet-gerade.svg)\n\nAus Steigung $a$ und Achsenabschnitt $b$ folgt das Monoschichtvolumen:\n\n$$V_m = \\frac{1}{a+b}$$\n\nUmrechnen in Stoffmenge und Oberfläche:\n\n$$n_m = \\frac{p\\,V_m}{R\\,T} \\qquad A = n_m\\cdot N_A\\cdot\\sigma$$\n\nσ ist der Platzbedarf eines Moleküls, für N₂ etwa 16,4 Å² = 1,64·10⁻¹⁹ m². Geteilt durch die Einwaage erhält man die spezifische Oberfläche in m²/g.\n\n**b)**\n\nDie Hysterese zeigt, dass das Adsorbens **Mesoporen** hat (Durchmesser **2 bis 50 nm**). Aus ihr erhält man **Porengröße, Porengrößenverteilung, Porenform** und das Porenvolumen.\n\n**Ursache: Kapillarkondensation.**\n- **Adsorption:** Die Schicht an der Porenwand wird immer dicker, bis sich die Pore bei einem bestimmten p/p₀ schlagartig mit flüssigem Adsorbat füllt.\n- **Desorption:** Die gefüllte Pore leert sich über einen **gekrümmten Meniskus**. Über ihm ist der Dampfdruck kleiner, deshalb verdampft das Adsorbat erst bei **niedrigerem** p/p₀. Beide Äste liegen also auseinander.\n\n**Auswertung:** Je kleiner die Pore, desto kleiner der Druck p/p₀, bei dem sie sich leert (Kelvin-Gleichung). Aus der Lage des Desorptionsastes folgt deshalb die Porengröße, aus seiner Steilheit die Breite der Verteilung (steil: einheitliche Poren). Die Form der Schleife gibt die Porenform an (z. B. Zylinder oder Flaschenhals).",
+   "pflicht": [
+    "Punkt am Ende des ersten Anstiegs (Monoschicht) eingezeichnet",
+    "Begründung: Monoschicht vollständig",
+    "BET-Gerade im Bereich 0,05–0,35, V(m) = 1/(Steigung + Achsenabschnitt)",
+    "A = n·N(A)·σ, σ = Platzbedarf des Gasmoleküls",
+    "Mesoporen (2–50 nm)",
+    "Kapillarkondensation",
+    "Porengröße bzw. -verteilung und Porenform"
+   ],
+   "fehler": [
+    "Das Plateau ganz oben oder die Hysterese markieren. Dort sind schon alle Poren gefüllt.",
+    "Nur „nach BET“ schreiben, ohne die Rechnung bis zur Fläche zu erklären.",
+    "Nur „Poren vorhanden“ ohne Größe und Form."
+   ],
+   "info": "3× gefragt · 5–6 P"
+  },
+  {
+   "id": "MG306",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Optimale Fließgeschwindigkeit einer GC-Kapillarsäule: a) Welche Größe ist das Maß für die Trennleistung? b) Wie hängt sie von der Fließgeschwindigkeit ab (Diagramm, Worte)? c) Wie liest man die beste Geschwindigkeit ab?",
+   "antwort": "**a)**\n\nDie **theoretische Bodenhöhe H** (Höhenäquivalent eines theoretischen Bodens).\n\nMan denkt sich die Säule aus vielen Böden zusammengesetzt. Auf jedem Boden stellt sich einmal das Gleichgewicht zwischen mobiler und stationärer Phase ein. **Je kleiner H, desto mehr Böden passen in die Säule** ($N = L/H$) und **desto besser ist die Trennleistung**.\n\n**b)**\n\n![Van-Deemter-Kurve mit B-Term, C-Term und Summe](img/g-vandeemter.svg)\n\nVan-Deemter-Gleichung: $H = A + \\frac{B}{v} + C\\cdot v$\n\n- **B/v, Longitudinaldiffusion:** Bei kleiner Geschwindigkeit bleibt der Stoff lange in der Säule und diffundiert vor und zurück (Rückdiffusion). Die Zone wird breit, H ist groß. Mit **steigender** Geschwindigkeit wird der Beitrag **kleiner**.\n- **C·v, Massentransfer:** Der Austausch zwischen mobiler und stationärer Phase braucht Zeit. Strömt das Gas zu schnell, stellt sich das Gleichgewicht nicht mehr ein, es gibt zu wenig Wechselwirkung mit der stationären Phase. Der Beitrag **steigt linear** mit der Geschwindigkeit.\n- **A, Wirbelstromdiffusion:** verschieden lange Wege um die Körner. Das gibt es **nur bei gepackten Säulen**. Bei der Kapillarsäule ist **A = 0**.\n\nDie Summe der Beiträge hat ein **Minimum**: erst fällt H steil ab, dann steigt es langsam und fast linear.\n\n**c)**\n\nMan nimmt die **Summenkurve** H(v), also die Summe aus Longitudinaldiffusion (B/v) und Massentransfer (C·v). Die optimale Geschwindigkeit $v_\\mathrm{opt}$ liegt am **Minimum dieser Summenkurve**. Dort ist die Bodenhöhe am kleinsten, die Zahl der Böden am größten und damit die Trennleistung am besten.\n\n- links vom Minimum: zu langsam, Rückdiffusion\n- rechts vom Minimum: zu schnell, zu wenig Wechselwirkung\n\nRechnerisch für die Kapillarsäule: $v_\\mathrm{opt} = \\sqrt{B/C}$.",
+   "pflicht": [
+    "theoretische Bodenhöhe H",
+    "kleines H = gute Trennleistung",
+    "Diagramm H gegen v mit Einzelbeiträgen und Summenkurve",
+    "B/v: Longitudinaldiffusion, nimmt mit v ab",
+    "C·v: Massentransfer, nimmt mit v **zu**",
+    "A entfällt bei Kapillarsäulen",
+    "Minimum der **Summenkurve** (nicht eines einzelnen Terms)",
+    "dort kleinste Bodenhöhe = beste Trennleistung"
+   ],
+   "fehler": [
+    "Nur „Trennstufen“ ohne zu sagen, dass H **klein** sein muss.",
+    "„Massentransfer nimmt mit höherer Geschwindigkeit ab“: halber Punkt. Der Beitrag C·v nimmt **zu**.",
+    "A-Term als Beitrag bei der Kapillarsäule aufgezählt: brachte keinen Punkt. In der Frage steht ausdrücklich **Kapillarsäule**.",
+    "Nur „Minimum der Kurve“, ohne zu sagen, welche Kurve gemeint ist."
+   ],
+   "info": "2× gefragt · 5–6 P"
+  },
+  {
+   "id": "MG307",
+   "gruppe": "Chromatographie und Adsorption",
+   "frage": "Gaschromatographie: a) Funktion von mobiler und stationärer Phase. b) Gepackte Säule gegen Kapillarsäule. c) WLD und FID: Bedeutung der Abkürzung und Funktionsweise.",
+   "antwort": "**a)**\n\n**Mobile Phase:** das strömende **Trägergas** (H₂, He oder N₂). Es **transportiert** den verdampften Analyten durch die Säule zum Detektor. Es muss **chemisch inert** sein, darf also nicht mit Analyt oder Säule reagieren.\n\n**Stationäre Phase:** ruht in der Säule. Sie ist ein **Feststoff** (gepackte Säule) oder ein **Flüssigkeitsfilm** auf der Innenwand (Kapillarsäule). Sie tritt mit den Bestandteilen der Probe unterschiedlich stark in **Wechselwirkung** (Adsorption an der Oberfläche oder Verteilung/Lösen im Film).\n\n**Trennung:** Stoffe, die stärker mit der stationären Phase wechselwirken, werden länger zurückgehalten (Retention). Sie kommen später am Detektor an und haben eine größere Retentionszeit.\n\n**b)**\n\n| | gepackte Säule | Kapillarsäule |\n|---|---|---|\n| Form | **kurz und dick**: 2–4 m, Ø 1–5 mm | **lang und dünn**: 25–50 m, Ø ca. 0,25 mm |\n| stationäre Phase | poröser **Feststoff** (oder belegte Körnchen) füllt das ganze Rohr | dünner **Film** (Flüssigkeit/Polymer) nur auf der Innenwand, Mitte ist frei |\n| Trennprinzip | vor allem Adsorption/Desorption | vor allem Verteilung (Löslichkeit, Polarität) |\n| Trennleistung | **schlechter** | **deutlich besser** (viele theoretische Böden) |\n| Wirbelstromdiffusion (A-Term) | vorhanden | entfällt |\n| Probenmenge | größer | sehr klein |\n\nKapillarsäulen sind aus Quarzglas mit einer Kunststoffschicht außen. Dadurch sind sie biegsam und wenig spröde.\n\n**c)** **WLD = Wärmeleitfähigkeitsdetektor** (englisch TCD).\n\nIn einem temperierten Block sitzen elektrisch geheizte **Heizdrähte**: in der **Messzelle** (Trägergas + Probe) und in der **Referenzzelle** (nur Trägergas). Das vorbeiströmende Gas kühlt die Drähte.\n\nKommt ein Analyt, **ändert sich die Wärmeleitfähigkeit** des Gases. Damit ändert sich die Temperatur des Drahtes und so sein **elektrischer Widerstand**. Der Unterschied zur Referenz wird mit einer **Wheatstone-Brücke** gemessen.\n\n- Beispiel He mit CO: CO leitet Wärme schlechter als He → Draht wird heißer → Widerstand **steigt**.\n- Beispiel Ar mit H₂: H₂ leitet besser → Draht wird kälter → Widerstand **sinkt**.\n\n**Eigenschaften:** universell (erkennt alle Gase, auch H₂, N₂, CO₂), zerstörungsfrei, aber weniger empfindlich als der FID.\n\n**FID = Flammenionisationsdetektor.**\n\nDas Gas aus der Säule strömt in eine kleine **H₂/Luft-Flamme**. Kohlenwasserstoffe werden dort zu CH₄ reduziert, bilden **CH-Radikale** und reagieren bei der Oxidation weiter zu Ionen:\n\n$$\\mathrm{CH^\\bullet + O \\to CHO^+ + e^-}$$\n\nZwischen Flammendüse und Sammelelektrode liegt eine Spannung. Die gebildeten **Ionen und Elektronen** ergeben einen kleinen **Strom**, der verstärkt und gemessen wird. Die **Peakfläche ist proportional zur Kohlenstoffmenge** im Analyten.\n\n**Eigenschaften:** sehr empfindlich, großer linearer Bereich, aber nur für brennbare organische Verbindungen (nicht für H₂O, CO₂, N₂, Edelgase). Die Probe wird zerstört.",
+   "pflicht": [
+    "Trägergas H₂/He/N₂, inert, Transport",
+    "stationäre Phase: Feststoff oder Flüssigkeitsfilm, unterschiedlich starke Wechselwirkung",
+    "dadurch unterschiedliche Retentionszeit",
+    "kurz/dick gegen lang/dünn",
+    "Feststofffüllung gegen Film auf der Innenwand",
+    "Kapillarsäule hat die bessere Trennleistung",
+    "Wärmeleitfähigkeitsdetektor",
+    "Messzelle und Referenzzelle mit Heizdraht",
+    "Wärmeleitfähigkeit → Temperatur → Widerstand, Wheatstone-Brücke",
+    "Flammenionisationsdetektor",
+    "Verbrennung in H₂-Flamme, Bildung von CHO⁺ und e⁻",
+    "gemessener Strom ~ Kohlenstoffmenge"
+   ],
+   "fehler": [
+    "Wechselwirkung nicht genannt, nur „trennt die Stoffe“.",
+    "Im Satz beide Male dieselbe Säule nennen. Kontrolliere am Ende, dass beim Vergleich wirklich beide vorkommen.",
+    "„Massendifferenz zwischen Probe und Gas“: falsch. Es geht nur um die **Wärmeleitfähigkeit**. Die Funktionsweise gab dafür keinen Punkt.",
+    "Nur die Abkürzung ausschreiben."
+   ],
+   "info": "2× gefragt · 6 P"
+  },
+  {
+   "id": "MG308",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "frage": "Echelle- und Echelette-Gitter: Nenne und skizziere die Unterschiede. Definiere „Auflösung“ (Worte und Formel) und erkläre, warum sie so verschieden ist.",
+   "antwort": "![Profil von Echelette- und Echelle-Gitter](img/g-gitter.svg)\n\n| | Echelette | Echelle |\n|---|---|---|\n| Striche | **viele**, z. B. 1200/mm (kleines d) | **wenige**, z. B. 79/mm (großes d) |\n| Blazewinkel | **klein**, ca. 10° | **groß**, ca. 63° |\n| genutzte Flanke | lange, flache Seite | kurze, steile Seite |\n| Beugungsordnung | **niedrig**, n = 1 | **sehr hoch**, z. B. n = 75 bei 300 nm |\n| Auflösung λ/Δλ bei 300 nm | ca. 62 000 | ca. 760 000 |\n| Besonderheit | Ordnungen überlappen kaum, ein Gitter reicht | Ordnungen überlappen, man braucht ein **zweites dispergierendes Element** (Prisma) und einen 2D-Detektor |\n| Intensität | höher | geringer |\n\nBedingung für konstruktive Interferenz: Echelette $n\\lambda = d(\\sin i + \\sin r)$, Echelle (mit $i \\approx r \\approx \\alpha$) $n\\lambda = 2d\\sin\\alpha$.\n\n**In Worten:** Die Auflösung (das Auflösungsvermögen) gibt an, welchen kleinsten Wellenlängenunterschied Δλ zwei benachbarte Linien haben dürfen, damit man sie noch als **zwei getrennte Linien** erkennt.\n\n**Formel:**\n\n$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N$$\n\n- $n$: Beugungsordnung\n- $N$: Zahl der beleuchteten Gitterstriche\n\n**Erklärung:** Das Echelle-Gitter hat zwar weniger Striche (kleineres N), es arbeitet aber in einer **sehr hohen Ordnung** n. Durch den großen Blazewinkel und das große d ist der Gangunterschied zwischen benachbarten Strahlen viele Wellenlängen groß ($n\\lambda = 2d\\sin\\alpha$). Eine kleine Änderung von λ ergibt dann eine große Änderung des Gangunterschieds, die Linien werden weit aufgespalten.\n\nDas große n überwiegt das kleinere N, das Produkt $n\\cdot N$ ist etwa zehnmal so groß (763 000 gegen 62 400 bei 300 nm).",
+   "pflicht": [
+    "Strichzahl, Blazewinkel und Ordnung im Vergleich",
+    "beide Profile skizziert",
+    "Echelle braucht zusätzliche Trennung der Ordnungen (Prisma)",
+    "kleinster noch trennbarer Wellenlängenunterschied zweier Linien",
+    "R = λ/Δλ = n·N mit benannten Größen",
+    "Echelle: hohe Beugungsordnung durch großen Blazewinkel überwiegt die kleinere Strichzahl"
+   ],
+   "fehler": [
+    "Strichzahlen vertauschen: Echelle hat **weniger** Striche und trotzdem die bessere Auflösung.",
+    "Auflösung mit Dispersion verwechseln. Dispersion = wie weit das Licht räumlich aufgefächert wird."
+   ],
+   "info": "1× gefragt, WiSe 25/26 · 8 P"
+  },
+  {
+   "id": "MG309",
+   "gruppe": "Röntgenfluoreszenz",
+   "frage": "Röntgenfluoreszenz: a) Material der Monochromatoren und Begründung. b) Warum passt die µ-RFA zur Archäometrie? c) Zwei Gründe für die Einschränkung auf Z > 10.",
+   "antwort": "**a)**\n\nAus **Einkristallen**, meistens aus hochreinem **Silicium** (Si).\n\n**Warum ein Kristall?** Beugung funktioniert nur, wenn der Gitterabstand in der Größenordnung der Wellenlänge liegt. Röntgenstrahlung hat Wellenlängen um 0,1 nm (1 Å). Ein mechanisch geritztes Gitter ist dafür viel zu grob. Die **Netzebenen** eines Kristalls haben Abstände d von etwa 2 Å und mehr, sie wirken als natürliches Gitter. Es gilt die **Bragg-Gleichung** $n\\lambda = 2d\\sin\\theta$. Durch Drehen des Kristalls wählt man die Wellenlänge.\n\n**Warum Silicium?**\n- Es lässt sich in **großen, fast fehlerfreien Einkristallen** herstellen.\n- Es ist **günstig** und in sehr guter Qualität verfügbar, weil die Halbleiterindustrie es massenhaft braucht.\n\n**b)**\n\n- **Zerstörungsfrei:** Das Objekt wird nur mit Röntgenlicht bestrahlt. Man muss **keine Probe entnehmen**, nichts auflösen und nichts vorbereiten. Bei einmaligen Objekten ist das entscheidend.\n- **Ortsaufgelöst:** Eine **Kapillaroptik** bündelt den Röntgenstrahl auf einen Fleck im µm-Bereich. Man kann gezielt einzelne kleine Stellen messen (ein Pigment, eine Verzierung) oder Elementverteilungen abrastern (Verteilungsanalytik).\n- **Vor Ort:** Es gibt **mobile Geräte**, die im Museum oder an der Fundstelle an Luft messen.\n- **Viele Elemente gleichzeitig:** In einer Messung erkennt man z. B. Schwermetalle in Pigmenten oder Legierungen und kann so auf Herkunft, Alter oder Echtheit schließen.\n\n**c)**\n\n**1. Geringe Fluoreszenzausbeute.** Nach dem Herausschlagen eines K-Elektrons füllt ein L-Elektron die Lücke. Die Energie wird entweder als **Röntgenfluoreszenz** abgegeben oder auf ein weiteres Elektron übertragen, das den Atomverband verlässt (**Auger-Elektron**). Bei leichten Elementen überwiegt der **Auger-Effekt** fast vollständig, es entsteht kaum Fluoreszenz. Die Ausbeute steigt erst mit der Ordnungszahl.\n\n**2. Geringe Energie der Fluoreszenzstrahlung, kleine Austrittstiefe.** Die K-Linien leichter Elemente haben sehr wenig Energie (Kohlenstoff ca. 0,3 keV, Kupfer dagegen ca. 8 keV). Diese weiche Strahlung wird **stark absorbiert**: in der Probe selbst, in Luft und im Detektorfenster. Nur Strahlung aus weniger als etwa 0,3 µm Tiefe kommt heraus. Man misst nur die äußerste Oberfläche, das Ergebnis ist nicht repräsentativ und hängt von der Korngröße ab.",
+   "pflicht": [
+    "Einkristall aus Silicium",
+    "Netzebenenabstand in der Größenordnung der Röntgenwellenlänge, Bragg-Gleichung",
+    "große, perfekte Einkristalle, günstig (Halbleiterindustrie)",
+    "zerstörungsfrei, keine Probenahme/-vorbereitung",
+    "kleiner Messfleck (Kapillaroptik), Ortsauflösung",
+    "mobil, Messung vor Ort",
+    "Auger-Effekt überwiegt, geringe Fluoreszenzausbeute",
+    "niedrige Energie der Fluoreszenz → starke Absorption, geringe Austrittstiefe"
+   ],
+   "fehler": [
+    "Nur „Silicium“ ohne Begründung.",
+    "Nur ein Stichwort wie „klein“: 0 Punkte.",
+    "Zwei Gründe nennen, aber nicht erklären."
+   ],
+   "info": "1× gefragt, WiSe 25/26 · 6 P"
+  },
+  {
+   "id": "MG310",
+   "gruppe": "Elektroanalytik",
+   "frage": "Gleichstrompolarographie: Skizziere den typischen Strom-Zeit-Verlauf, erkläre die Ursache und nenne eine einfache Änderung der Messung, die das Signal glättet und empfindlicher macht.",
+   "antwort": "![Periodischer Stromverlauf durch den wachsenden Tropfen und Pulspolarographie](img/g-polaro-it.svg)\n\nMan arbeitet mit einer **Quecksilbertropfelektrode**. Aus einer Kapillare wächst ein Tropfen (Lebensdauer ca. 2–4 s), fällt ab, dann beginnt der nächste.\n\n- Während der Tropfen **wächst**, wird seine **Oberfläche größer**. Es kann mehr Analyt umgesetzt werden, der **Strom steigt** (erst schnell, dann langsamer).\n- **Fällt der Tropfen ab**, ist die Elektrodenfläche plötzlich fast null und der **Strom bricht ein**. Mit dem nächsten Tropfen beginnt alles von vorn.\n\nDas ergibt einen **periodischen, gezackten** Verlauf. Er hängt nur vom Tropfen ab, nicht vom Analyten oder seiner Konzentration. Im Polarogramm (Strom gegen Spannung) sieht man deshalb starke Zacken auf der Stufe, die das Ablesen des Diffusionsgrenzstroms erschweren.\n\nMit der **Pulspolarographie**.\n\nStatt die Spannung ständig anzulegen, gibt man bei jedem Tropfen nur einen kurzen **Spannungspuls** und misst den Strom nur **am Ende der Tropfenlebenszeit**, kurz bevor der Tropfen abfällt. Tropfen und Messung werden dazu synchronisiert.\n\n**Warum das hilft**\n- Am Ende ändert sich die **Tropfenoberfläche kaum noch**, der Strom ist nahezu konstant. Man bekommt pro Tropfen genau einen Messwert bei gleicher Oberfläche: glatte Stufe ohne Zacken.\n- Der störende **kapazitive Strom** (Aufladen der Doppelschicht) ist am Pulsende schon abgeklungen. Man misst fast nur den Faradayschen Strom des Analyten. Das Signal/Rausch-Verhältnis und damit die **Empfindlichkeit** werden besser.",
+   "pflicht": [
+    "Skizze I gegen t mit periodischem Anstieg und Abfall",
+    "Quecksilbertropfen wächst → Oberfläche größer → Strom steigt",
+    "Tropfen fällt ab → Strom sinkt auf fast null",
+    "Pulspolarographie",
+    "kurzer Spannungspuls, Messung am Ende der Tropfenlebenszeit",
+    "Oberfläche dann fast konstant; kapazitiver Strom abgeklungen → bessere Empfindlichkeit"
+   ],
+   "fehler": [
+    "Im Diagramm I gegen U statt I gegen t zeichnen.",
+    "Nur den Namen nennen, ohne zu erklären, wann gemessen wird."
+   ],
+   "info": "1× gefragt, WiSe 23/24 · 6 P"
+  },
+  {
+   "id": "MG311",
+   "gruppe": "Elektroanalytik",
+   "frage": "Potentiostatische Coulometrie: a) I(t)-Kurve und Formel mit allen Parametern. b) Zeit bis 0,1 % von I₀ für A = 4 cm², V = 5 cm³, D = 5,0·10⁻⁵ cm²/s, δ = 10⁻⁵ m, I₀ = 0,2 A.",
+   "antwort": "**a)**\n\n![Exponentiell abfallender Strom, Fläche ist die Ladung](img/g-coulometrie.svg)\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\cdot D}{\\delta\\cdot V}\\cdot t}$$\n\n- $I_0$: Anfangsstrom (A)\n- $A$: Elektrodenfläche (cm²)\n- $D$: Diffusionskoeffizient des Analyten (cm²/s)\n- $\\delta$: Dicke der Nernstschen Diffusionsschicht (cm)\n- $V$: Volumen der Lösung (cm³)\n- $t$: Zeit (s)\n\n**Warum exponentiell?** Das Potential ist konstant, es wird nur der Analyt umgesetzt. Der Strom hängt davon ab, wie schnell der Analyt durch die Diffusionsschicht zur Elektrode kommt, also von seiner Konzentration. Diese nimmt während der Elektrolyse ab, damit sinkt auch der Strom.\n\nDie Fläche unter der Kurve ist die Ladung $Q = \\int I\\,dt$. Daraus folgt mit dem Faradayschen Gesetz die Stoffmenge $n = Q/(z\\cdot F)$.\n\n**b)**\n\n**1. Einheiten angleichen** (alles in cm): $\\delta = 10^{-5}\\,\\mathrm{m} = 10^{-3}\\,\\mathrm{cm}$\n\n**2. Ansatz:** „annähernd vollständig (0,1 %)“ heißt $I(t) = 0{,}001\\cdot I_0$\n\n$$0{,}001 = e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n**3. Nach t umstellen** (ln auf beiden Seiten):\n\n$$t = -\\ln(0{,}001)\\cdot\\frac{\\delta\\cdot V}{A\\cdot D}$$\n\n**4. Einsetzen:**\n\n$$\\begin{aligned} t &= 6{,}908\\cdot\\frac{10^{-3}\\,\\mathrm{cm}\\cdot 5\\,\\mathrm{cm^3}}{4\\,\\mathrm{cm^2}\\cdot 5{,}0\\cdot10^{-5}\\,\\mathrm{cm^2\\,s^{-1}}} \\\\ &= 6{,}908\\cdot 25\\,\\mathrm{s} \\end{aligned}$$\n\n$$\\underline{t \\approx 173\\,\\mathrm{s}}$$\n\n**I₀ kürzt sich raus**, die Angabe brauchst du hier nicht.\n\nAndere Zahlen aus alten Klausuren: mit A = 2 cm² sind es 345 s. Mit A = 1 cm², V = 2 cm³, D = 1,25·10⁻⁵ cm²/s und δ = 10⁻⁴ m sind es 11 052 s (rund 3,1 h).",
+   "pflicht": [
+    "Achsen I und t, Start bei I₀, exponentieller Abfall gegen 0",
+    "I(t) = I₀·exp(–A·D·t/(δ·V))",
+    "alle Parameter benannt",
+    "δ von m in cm umgerechnet",
+    "I/I₀ = 0,001 angesetzt",
+    "Rechenweg sichtbar, Ergebnis mit Einheit unterstrichen"
+   ],
+   "fehler": [
+    "Parameter nicht benannt.",
+    "A·D in den Nenner geschrieben. Merkhilfe: große Fläche und schnelle Diffusion machen die Messung **schneller**, also in den Zähler.",
+    "δ in Metern lassen: Ergebnis um den Faktor 100 falsch.",
+    "0,1 % als 0,1 einsetzen. Richtig ist 0,001, ln(0,001) = –6,908."
+   ],
+   "info": "4× gefragt · 3–4 P"
+  },
+  {
+   "id": "MG312",
+   "gruppe": "Elektroanalytik",
+   "frage": "Chromat wird coulometrisch mit elektrolytisch erzeugtem Fe²⁺ titriert. a) Vorstufe und alle Reaktionsgleichungen. b) Masse Cr in µg für 25 mA und 300 s (M = 52,00 g/mol).",
+   "antwort": "**a)**\n\n**Reagenzvorstufe:** ein **Fe³⁺-Salz** im Überschuss, z. B. Eisen(III)-sulfat oder FeCl₃.\n\n**Elektrodenreaktion** (an der **Katode**, Reduktion):\n\n$$\\mathrm{Fe^{3+} + e^- \\to Fe^{2+}}$$\n\n**Sekundärreaktion** (in der Lösung):\n\n$$\\begin{aligned} &\\mathrm{CrO_4^{2-} + 3\\,Fe^{2+} + 8\\,H^+} \\\\ &\\to \\mathrm{Cr^{3+} + 3\\,Fe^{3+} + 4\\,H_2O} \\end{aligned}$$\n\n**Gesamtreaktion** (Summe, Fe³⁺ fällt heraus):\n\n$$\\mathrm{CrO_4^{2-} + 8\\,H^+ + 3\\,e^- \\to Cr^{3+} + 4\\,H_2O}$$\n\nPro Chrom fließen **3 Elektronen**, also $z = 3$. Fe³⁺ wird nicht verbraucht, es überträgt nur die Elektronen. Das Fe²⁺ entsteht direkt in der Lösung, man braucht keine Maßlösung und keinen Titer.\n\n**b)**\n\n**1. Ladung:** $Q = I\\cdot t = 0{,}025\\,\\mathrm{A}\\cdot300\\,\\mathrm{s} = 7{,}5\\,\\mathrm{C}$\n\n**2. Stoffmenge (Faraday):** Cr(VI) → Cr(III), also $z = 3$\n\n$$\\begin{aligned} n &= \\frac{Q}{z\\cdot F} \\\\ &= \\frac{7{,}5\\,\\mathrm{C}}{3\\cdot96\\,485\\,\\mathrm{C/mol}} \\\\ &= 2{,}591\\cdot10^{-5}\\,\\mathrm{mol} \\end{aligned}$$\n\n**3. Masse:**\n\n$$\\begin{aligned} m &= n\\cdot M \\\\ &= 2{,}591\\cdot10^{-5}\\,\\mathrm{mol}\\cdot52{,}00\\,\\mathrm{g/mol} \\\\ &= 1{,}347\\cdot10^{-3}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 1347\\,\\mathrm{\\mu g}}$$",
+   "pflicht": [
+    "Fe³⁺ als Vorstufe",
+    "Reduktion an der Katode",
+    "Sekundärreaktion mit 3 Fe²⁺ und 8 H⁺",
+    "Gesamtreaktion mit 3 Elektronen",
+    "Q = I·t in Coulomb",
+    "z = 3 begründet",
+    "Umrechnung in µg, Ergebnis unterstrichen"
+   ],
+   "fehler": [
+    "Anode statt Katode nennen. Fe³⁺ → Fe²⁺ ist eine **Reduktion**, die läuft an der Katode.",
+    "mA nicht in A umrechnen.",
+    "z = 1 nehmen (gehört zu Fe³⁺/Fe²⁺). Für Chrom zählt z = 3."
+   ],
+   "info": "1× gefragt, SoSe 20 · 4 P"
+  }
+ ]
+}

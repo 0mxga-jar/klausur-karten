@@ -1,0 +1,183 @@
+{
+ "art": "tests",
+ "id": "mam-gehalt-tests",
+ "name": "Teil 1: Probeklausuren",
+ "reihenfolge": 1,
+ "tests": [
+  {
+   "id": "MGT1",
+   "titel": "Probeklausur Gehaltsanalytik A",
+   "minuten": 90,
+   "hinweis": "Nur nicht programmierbarer Taschenrechner, kein Formelblatt. Bestanden ab 25 Punkten. Rechenweg zeigen, Ergebnisse unterstreichen, Skizzen beschriften.",
+   "slots": [
+    {
+     "karten": [
+      "MG301"
+     ],
+     "punkte": 6
+    },
+    {
+     "karten": [
+      "MG302"
+     ],
+     "punkte": 6
+    },
+    {
+     "karten": [
+      "MG303",
+      "MG304"
+     ],
+     "punkte": 5
+    },
+    {
+     "karten": [
+      "MG09",
+      "MG21"
+     ],
+     "punkte": 5
+    },
+    {
+     "karten": [
+      "MG01"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MGA01"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "MG16",
+      "MG18",
+      "MG19",
+      "MG20"
+     ],
+     "punkte": 4
+    },
+    {
+     "karten": [
+      "MG305"
+     ],
+     "punkte": 5
+    },
+    {
+     "karten": [
+      "MG29",
+      "MG306"
+     ],
+     "punkte": 5
+    },
+    {
+     "karten": [
+      "MG201",
+      "MG202",
+      "MG204",
+      "MG206",
+      "MG211",
+      "MG212",
+      "MG215",
+      "MG218"
+     ],
+     "punkte": 4
+    }
+   ]
+  },
+  {
+   "id": "MGT2",
+   "titel": "Probeklausur Gehaltsanalytik B",
+   "minuten": 90,
+   "hinweis": "Nur nicht programmierbarer Taschenrechner, kein Formelblatt. Bestanden ab 25 Punkten. Rechenweg zeigen, Ergebnisse unterstreichen, Skizzen beschriften.",
+   "slots": [
+    {
+     "karten": [
+      "MG308",
+      "MG41"
+     ],
+     "punkte": 7
+    },
+    {
+     "karten": [
+      "MG17"
+     ],
+     "punkte": 4
+    },
+    {
+     "karten": [
+      "MG304",
+      "MG29"
+     ],
+     "punkte": 5
+    },
+    {
+     "karten": [
+      "MG307"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MGA07"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MGA06"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "MG309",
+      "MG310"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MGA03"
+     ],
+     "punkte": 5,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "MG303",
+      "MG312"
+     ],
+     "punkte": 4
+    },
+    {
+     "karten": [
+      "MG203",
+      "MG205",
+      "MG207",
+      "MG213",
+      "MG214",
+      "MG217",
+      "MG220"
+     ],
+     "punkte": 5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "faecher": [
+    {"id": "mam", "kurz": "MAM", "name": "Moderne Analysemethoden", "termine": [
+      {"was": "Klausur", "datum": "2027-02-16"},
+      {"was": "Ersatztermin", "datum": "2027-03-16", "optional": true}]},
+    {"id": "dgl", "kurz": "DGL", "name": "Differentialgleichungen", "termine": [
+      {"was": "Zwischentest", "datum": "2027-01-30"},
+      {"was": "Klausur", "datum": "2027-04-07"},
+      {"was": "Klausur, früher Termin", "datum": "2027-02-18", "optional": true}]},
+    {"id": "thermo", "kurz": "Thermo I", "name": "Thermodynamik I", "termine": [
+      {"was": "Klausur", "datum": "2027-02-24"},
+      {"was": "Ersatztermin", "datum": "2027-04-01", "optional": true}]},
+    {"id": "eis", "kurz": "EIS I D", "name": "Energie-, Impuls- und Stofftransport I D", "termine": [
+      {"was": "Klausur", "datum": "2027-03-09"},
+      {"was": "Ersatztermin", "datum": "2027-04-05", "optional": true}]}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "art": "weglassen",
+ "id": "mam-gehalt-weglassen",
+ "name": "Teil 1: Kannst du weglassen",
+ "punkte": [
+  {
+   "was": "Geschichte der Spektroskopie (Kirchhoff und Bunsen, Erfinder der AAS)",
+   "warum": "Kam in keiner Klausur vor."
+  },
+  {
+   "was": "Einteilung der Analytik (Struktur-, Prozess-, Speziations-, Verteilungsanalytik) und Liste der Abkürzungen wie LIBS, XPS, NEXAFS, TEM",
+   "warum": "Nur Übersichtsfolien. Nie gefragt."
+  },
+  {
+   "was": "Daniell-Element, Spannungsreihe auswendig, EMK und Gleichgewichtskonstante",
+   "warum": "Nie gefragt. Die Nernst-Gleichung reicht für die eine Übungsaufgabe zur Zersetzungsspannung."
+  },
+  {
+   "was": "Elektrogravimetrie (Trennung von Cu und Ag, Abscheidung unedler Metalle, Tabelle der Überspannungen)",
+   "warum": "Nie gefragt, auch im Übungsblatt nicht."
+  },
+  {
+   "was": "Brennertypen und Tabelle der Flammentemperaturen",
+   "warum": "Nie gefragt. Es genügt: Luft/Acetylen ca. 2300 °C, Methan/Luft ca. 1800 °C, Plasma ca. 7000 °C."
+  },
+  {
+   "was": "Tabellen mit Nachweisgrenzen, Investitionskosten, Elementzahlen und Salzfrachten der Geräte",
+   "warum": "Nie gefragt. Merke nur die Reihenfolge der Nachweisgrenzen."
+  },
+  {
+   "was": "Halogenkreislauf der Wolframlampe, Küvettenformen, Photodiodenarray-Daten",
+   "warum": "Nie gefragt. Gefragt war nur die Deuteriumlampe (dafür 4-mal)."
+  },
+  {
+   "was": "UV-Vis an Feststoffen (MoO₃, Bandlücke, IVCT) und Kolorimetrie mit Teststreifen",
+   "warum": "Nie gefragt."
+  },
+  {
+   "was": "Papier- und Dünnschichtchromatographie, Affinitäts- und Ausschlusschromatographie im Detail",
+   "warum": "Nie gefragt. Es reicht, vier Trennprinzipien aufzählen zu können."
+  },
+  {
+   "was": "HPLC-Geräte, Pumpen, Säulenmaterialien",
+   "warum": "Alle Chromatographie-Fragen waren bisher zur Gaschromatographie."
+  },
+  {
+   "was": "Thermoanalyse: Bauformen der Waagen, Tiegelmaterialien, Temperaturkalibrierung, Normauswertung der Stufen",
+   "warum": "Aus der Thermoanalyse kam nur die Frage nach den Heizraten (2 P)."
+  },
+  {
+   "was": "RFA: Röntgenröhren, Detektortypen, Absorptionskanten, Compton- und Rayleigh-Streuung",
+   "warum": "Gefragt waren nur Monochromatormaterial, µ-RFA und leichte Elemente."
+  },
+  {
+   "was": "Umrechnung von Wellenlänge, Frequenz, Wellenzahl und Energie (Zusatzaufgaben im Übungsblatt)",
+   "warum": "Stand noch in keiner Klausur. Eine Formel genügt: E = h·c/λ."
+  },
+  {
+   "was": "SBA-15 und andere Trägermaterialien für Katalysatoren",
+   "warum": "Nur Anwendungsbeispiel zur Isotherme."
+  }
+ ]
+}

@@ -1,0 +1,2774 @@
+{
+ "art": "aufgaben",
+ "id": "mam-gehalt-aufgaben",
+ "name": "Teil 1: Rechnen und Skizzieren",
+ "reihenfolge": 1,
+ "typen": [
+  {
+   "id": "MGA01",
+   "titel": "Coulometrie: Dauer der Analyse",
+   "gruppe": "Elektroanalytik",
+   "info": "4× in Klausuren · 3–4 P",
+   "rezept": "MGR01",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Potentiostatische Coulometrie: I₀ = 0,10 A, Elektrodenfläche A = 2,0 cm², Volumen V = 4,0 cm³, D = 2,00·10⁻⁵ cm²/s, δ = 2,0·10⁻³ cm.\n\nNach welcher Zeit (in s) ist die Reaktion annähernd vollständig, also der Strom auf 0,10 % von I₀ gefallen?",
+     "ergebnis": "t ≈ 1382 s",
+     "loesung": [
+      {
+       "titel": "Einheiten angleichen",
+       "text": "δ ist schon in cm gegeben: $\\delta = 2{,}0\\cdot10^{-3}$ cm. Alles andere steht auch in cm und s, du musst nichts umrechnen."
+      },
+      {
+       "titel": "Gleichung aufstellen",
+       "text": "Bei konstantem Potential fällt der Strom exponentiell:\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n0,10 % bedeutet $I/I_0 = 0{,}001$."
+      },
+      {
+       "titel": "Nach t umstellen",
+       "text": "Auf beiden Seiten durch $I_0$ teilen (I₀ kürzt sich weg, der Zahlenwert ist also egal) und den natürlichen Logarithmus nehmen:\n\n$$t = -\\ln\\!\\left(\\frac{I}{I_0}\\right)\\cdot\\frac{\\delta\\,V}{A\\,D}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{2{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 4{,}0\\,\\mathrm{cm^3}}{2{,}0\\,\\mathrm{cm^2}\\cdot 2{,}00\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 200{,}0\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 200{,}0\\,\\mathrm{s} = \\underline{1382\\,\\mathrm{s}}$$\n\nDas sind rund 23 Minuten."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Potentiostatische Coulometrie: I₀ = 0,15 A, Elektrodenfläche A = 5,0 cm², Volumen V = 12 cm³, D = 1,50·10⁻⁵ cm²/s, δ = 1,0·10⁻³ cm.\n\nNach welcher Zeit (in s) ist die Reaktion annähernd vollständig, also der Strom auf 0,10 % von I₀ gefallen?",
+     "ergebnis": "t ≈ 1105 s",
+     "loesung": [
+      {
+       "titel": "Einheiten angleichen",
+       "text": "δ ist schon in cm gegeben: $\\delta = 1{,}0\\cdot10^{-3}$ cm. Alles andere steht auch in cm und s, du musst nichts umrechnen."
+      },
+      {
+       "titel": "Gleichung aufstellen",
+       "text": "Bei konstantem Potential fällt der Strom exponentiell:\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n0,10 % bedeutet $I/I_0 = 0{,}001$."
+      },
+      {
+       "titel": "Nach t umstellen",
+       "text": "Auf beiden Seiten durch $I_0$ teilen (I₀ kürzt sich weg, der Zahlenwert ist also egal) und den natürlichen Logarithmus nehmen:\n\n$$t = -\\ln\\!\\left(\\frac{I}{I_0}\\right)\\cdot\\frac{\\delta\\,V}{A\\,D}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{1{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 12\\,\\mathrm{cm^3}}{5{,}0\\,\\mathrm{cm^2}\\cdot 1{,}50\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 160{,}0\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 160{,}0\\,\\mathrm{s} = \\underline{1105\\,\\mathrm{s}}$$\n\nDas sind rund 18 Minuten."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Potentiostatische Coulometrie: I₀ = 0,050 A, Elektrodenfläche A = 1,0 cm², Volumen V = 2,0 cm³, D = 1,00·10⁻⁵ cm²/s, δ = 1,0·10⁻³ cm.\n\nNach welcher Zeit (in s) ist die Reaktion annähernd vollständig, also der Strom auf 1,0 % von I₀ gefallen?",
+     "ergebnis": "t ≈ 921,0 s",
+     "loesung": [
+      {
+       "titel": "Einheiten angleichen",
+       "text": "δ ist schon in cm gegeben: $\\delta = 1{,}0\\cdot10^{-3}$ cm. Alles andere steht auch in cm und s, du musst nichts umrechnen."
+      },
+      {
+       "titel": "Gleichung aufstellen",
+       "text": "Bei konstantem Potential fällt der Strom exponentiell:\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n1,0 % bedeutet $I/I_0 = 0{,}01$."
+      },
+      {
+       "titel": "Nach t umstellen",
+       "text": "Auf beiden Seiten durch $I_0$ teilen (I₀ kürzt sich weg, der Zahlenwert ist also egal) und den natürlichen Logarithmus nehmen:\n\n$$t = -\\ln\\!\\left(\\frac{I}{I_0}\\right)\\cdot\\frac{\\delta\\,V}{A\\,D}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{1{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 2{,}0\\,\\mathrm{cm^3}}{1{,}0\\,\\mathrm{cm^2}\\cdot 1{,}00\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 200{,}0\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 4{,}605\\cdot 200{,}0\\,\\mathrm{s} = \\underline{921{,}0\\,\\mathrm{s}}$$\n\nDas sind rund 15 Minuten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Potentiostatische Coulometrie: I₀ = 0,20 A, Elektrodenfläche A = 4,0 cm², Volumen V = 5,0 cm³, D = 5,00·10⁻⁵ cm²/s, δ = 1,0·10⁻⁵ m.\n\nNach welcher Zeit (in s) ist die Reaktion annähernd vollständig, also der Strom auf 0,10 % von I₀ gefallen?",
+     "ergebnis": "t ≈ 172,7 s",
+     "loesung": [
+      {
+       "titel": "Einheiten angleichen",
+       "text": "A, V und D sind in cm angegeben, δ nicht. Deshalb δ in cm umrechnen (1 m = 100 cm):\n\n$$\\delta = 1{,}0\\cdot10^{-3}\\,\\mathrm{cm}$$\n\nWer das vergisst, liegt um Zehnerpotenzen daneben."
+      },
+      {
+       "titel": "Gleichung aufstellen",
+       "text": "Bei konstantem Potential fällt der Strom exponentiell:\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n0,10 % bedeutet $I/I_0 = 0{,}001$."
+      },
+      {
+       "titel": "Nach t umstellen",
+       "text": "Auf beiden Seiten durch $I_0$ teilen (I₀ kürzt sich weg, der Zahlenwert ist also egal) und den natürlichen Logarithmus nehmen:\n\n$$t = -\\ln\\!\\left(\\frac{I}{I_0}\\right)\\cdot\\frac{\\delta\\,V}{A\\,D}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{1{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 5{,}0\\,\\mathrm{cm^3}}{4{,}0\\,\\mathrm{cm^2}\\cdot 5{,}00\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 25{,}00\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 25{,}00\\,\\mathrm{s} = \\underline{172{,}7\\,\\mathrm{s}}$$\n\nDas sind rund 2,9 Minuten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Potentiostatische Coulometrie: I₀ = 0,10 A, Elektrodenfläche A = 1,0 cm², Volumen V = 2,0 cm³, D = 1,25·10⁻⁵ cm²/s, δ = 1,0·10⁻⁴ m.\n\nNach welcher Zeit (in s) ist die Reaktion annähernd vollständig, also der Strom auf 0,10 % von I₀ gefallen?",
+     "ergebnis": "t ≈ 11 050 s",
+     "loesung": [
+      {
+       "titel": "Einheiten angleichen",
+       "text": "A, V und D sind in cm angegeben, δ nicht. Deshalb δ in cm umrechnen (1 m = 100 cm):\n\n$$\\delta = 1{,}0\\cdot10^{-2}\\,\\mathrm{cm}$$\n\nWer das vergisst, liegt um Zehnerpotenzen daneben."
+      },
+      {
+       "titel": "Gleichung aufstellen",
+       "text": "Bei konstantem Potential fällt der Strom exponentiell:\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n0,10 % bedeutet $I/I_0 = 0{,}001$."
+      },
+      {
+       "titel": "Nach t umstellen",
+       "text": "Auf beiden Seiten durch $I_0$ teilen (I₀ kürzt sich weg, der Zahlenwert ist also egal) und den natürlichen Logarithmus nehmen:\n\n$$t = -\\ln\\!\\left(\\frac{I}{I_0}\\right)\\cdot\\frac{\\delta\\,V}{A\\,D}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{1{,}0\\cdot10^{-2}\\,\\mathrm{cm}\\cdot 2{,}0\\,\\mathrm{cm^3}}{1{,}0\\,\\mathrm{cm^2}\\cdot 1{,}25\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 1600\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 1600\\,\\mathrm{s} = \\underline{11\\,050\\,\\mathrm{s}}$$\n\nDas sind rund 3,1 Stunden."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Potentiostatische Coulometrie: I₀ = 0,30 A, Elektrodenfläche A = 6,0 cm², Volumen V = 10 cm³, D = 2,50·10⁻⁵ cm²/s, δ = 2,0·10⁻⁵ m.\n\nNach welcher Zeit (in s) ist die Reaktion annähernd vollständig, also der Strom auf 0,10 % von I₀ gefallen?",
+     "ergebnis": "t ≈ 921,0 s",
+     "loesung": [
+      {
+       "titel": "Einheiten angleichen",
+       "text": "A, V und D sind in cm angegeben, δ nicht. Deshalb δ in cm umrechnen (1 m = 100 cm):\n\n$$\\delta = 2{,}0\\cdot10^{-3}\\,\\mathrm{cm}$$\n\nWer das vergisst, liegt um Zehnerpotenzen daneben."
+      },
+      {
+       "titel": "Gleichung aufstellen",
+       "text": "Bei konstantem Potential fällt der Strom exponentiell:\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n0,10 % bedeutet $I/I_0 = 0{,}001$."
+      },
+      {
+       "titel": "Nach t umstellen",
+       "text": "Auf beiden Seiten durch $I_0$ teilen (I₀ kürzt sich weg, der Zahlenwert ist also egal) und den natürlichen Logarithmus nehmen:\n\n$$t = -\\ln\\!\\left(\\frac{I}{I_0}\\right)\\cdot\\frac{\\delta\\,V}{A\\,D}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{2{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 10\\,\\mathrm{cm^3}}{6{,}0\\,\\mathrm{cm^2}\\cdot 2{,}50\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 133{,}3\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 133{,}3\\,\\mathrm{s} = \\underline{921{,}0\\,\\mathrm{s}}$$\n\nDas sind rund 15 Minuten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Potentiostatische Coulometrie: I₀ = 0,25 A, Elektrodenfläche A = 8,0 cm², Volumen V = 20 cm³, D = 4,00·10⁻⁵ cm²/s, δ = 5,0·10⁻⁵ m.\n\nNach welcher Zeit (in s) ist die Reaktion annähernd vollständig, also der Strom auf 0,10 % von I₀ gefallen?",
+     "ergebnis": "t ≈ 2159 s",
+     "loesung": [
+      {
+       "titel": "Einheiten angleichen",
+       "text": "A, V und D sind in cm angegeben, δ nicht. Deshalb δ in cm umrechnen (1 m = 100 cm):\n\n$$\\delta = 5{,}0\\cdot10^{-3}\\,\\mathrm{cm}$$\n\nWer das vergisst, liegt um Zehnerpotenzen daneben."
+      },
+      {
+       "titel": "Gleichung aufstellen",
+       "text": "Bei konstantem Potential fällt der Strom exponentiell:\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n0,10 % bedeutet $I/I_0 = 0{,}001$."
+      },
+      {
+       "titel": "Nach t umstellen",
+       "text": "Auf beiden Seiten durch $I_0$ teilen (I₀ kürzt sich weg, der Zahlenwert ist also egal) und den natürlichen Logarithmus nehmen:\n\n$$t = -\\ln\\!\\left(\\frac{I}{I_0}\\right)\\cdot\\frac{\\delta\\,V}{A\\,D}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{5{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 20\\,\\mathrm{cm^3}}{8{,}0\\,\\mathrm{cm^2}\\cdot 4{,}00\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 312{,}5\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 312{,}5\\,\\mathrm{s} = \\underline{2159\\,\\mathrm{s}}$$\n\nDas sind rund 36 Minuten."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Potentiostatische Coulometrie: I₀ = 0,20 A, Elektrodenfläche A = 4,0 cm², Volumen V = 5,0 cm³, D = 5,00·10⁻⁵ cm²/s, δ = 1,0·10⁻⁵ m.\n\na) Nach welcher Zeit (in s) ist die Reaktion annähernd vollständig, also der Strom auf 0,10 % von I₀ gefallen?\n\nb) Welche Ladung ist bis dahin geflossen?\n\nc) Wie viel mg Cu²⁺ wurden abgeschieden (z = 2, M = 63,550 g/mol) und wie groß war die Anfangskonzentration?",
+     "ergebnis": "a) 172,7 s, b) 5,00 C, c) 1,64 mg, 5,18·10⁻³ mol/L",
+     "loesung": [
+      {
+       "titel": "Einheiten angleichen",
+       "text": "A, V und D sind in cm angegeben, δ nicht. Deshalb δ in cm umrechnen (1 m = 100 cm):\n\n$$\\delta = 1{,}0\\cdot10^{-3}\\,\\mathrm{cm}$$\n\nWer das vergisst, liegt um Zehnerpotenzen daneben."
+      },
+      {
+       "titel": "Gleichung aufstellen",
+       "text": "Bei konstantem Potential fällt der Strom exponentiell:\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n0,10 % bedeutet $I/I_0 = 0{,}001$."
+      },
+      {
+       "titel": "Nach t umstellen",
+       "text": "Auf beiden Seiten durch $I_0$ teilen (I₀ kürzt sich weg, der Zahlenwert ist also egal) und den natürlichen Logarithmus nehmen:\n\n$$t = -\\ln\\!\\left(\\frac{I}{I_0}\\right)\\cdot\\frac{\\delta\\,V}{A\\,D}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{1{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 5{,}0\\,\\mathrm{cm^3}}{4{,}0\\,\\mathrm{cm^2}\\cdot 5{,}00\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 25{,}00\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 25{,}00\\,\\mathrm{s} = \\underline{172{,}7\\,\\mathrm{s}}$$\n\nDas sind rund 2,9 Minuten."
+      },
+      {
+       "titel": "b) Ladung durch Integrieren",
+       "text": "Die Ladung ist die Fläche unter der I(t)-Kurve:\n\n$$Q = \\int_0^{t} I_0\\,e^{-t/\\tau}\\,dt = I_0\\cdot\\tau\\cdot\\left(1-e^{-t/\\tau}\\right)$$\n\nmit $\\tau = \\frac{\\delta V}{A D} = 25{,}00$ s und $1 - 0{,}001 = 0{,}999$:\n\n$$Q = 0{,}20\\,\\mathrm{A}\\cdot 25{,}00\\,\\mathrm{s}\\cdot 0{,}999 = \\underline{5{,}00\\,\\mathrm{C}}$$\n\nHier brauchst du I₀ doch."
+      },
+      {
+       "titel": "c) Faradaysches Gesetz",
+       "text": "$$\\begin{aligned} n &= \\frac{Q}{z F} \\\\ &= \\frac{5{,}00}{2\\cdot 96\\,485}\\,\\mathrm{mol} \\\\ &= 2{,}59\\cdot10^{-5}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$m = n\\cdot M = \\underline{1{,}64\\,\\mathrm{mg}}$$\n\nKonzentration: $c = n/V = 2{,}59\\cdot10^{-5}\\,\\mathrm{mol} / 0{,}0050\\,\\mathrm{L} = 5{,}18\\cdot10^{-3}$ mol/L."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Potentiostatische Coulometrie: I₀ = 0,12 A, Elektrodenfläche A = 10 cm², Volumen V = 25 cm³, D = 1,20·10⁻⁵ cm²/s, δ = 2,0·10⁻⁵ m.\n\na) Nach welcher Zeit (in s) ist die Reaktion annähernd vollständig, also der Strom auf 0,10 % von I₀ gefallen?\n\nb) Welche Ladung ist bis dahin geflossen?\n\nc) Wie viel mg Ag⁺ wurden abgeschieden (z = 1, M = 107,87 g/mol) und wie groß war die Anfangskonzentration?",
+     "ergebnis": "a) 2878 s, b) 50,0 C, c) 55,8 mg, 2,07·10⁻² mol/L",
+     "loesung": [
+      {
+       "titel": "Einheiten angleichen",
+       "text": "A, V und D sind in cm angegeben, δ nicht. Deshalb δ in cm umrechnen (1 m = 100 cm):\n\n$$\\delta = 2{,}0\\cdot10^{-3}\\,\\mathrm{cm}$$\n\nWer das vergisst, liegt um Zehnerpotenzen daneben."
+      },
+      {
+       "titel": "Gleichung aufstellen",
+       "text": "Bei konstantem Potential fällt der Strom exponentiell:\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n0,10 % bedeutet $I/I_0 = 0{,}001$."
+      },
+      {
+       "titel": "Nach t umstellen",
+       "text": "Auf beiden Seiten durch $I_0$ teilen (I₀ kürzt sich weg, der Zahlenwert ist also egal) und den natürlichen Logarithmus nehmen:\n\n$$t = -\\ln\\!\\left(\\frac{I}{I_0}\\right)\\cdot\\frac{\\delta\\,V}{A\\,D}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{2{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 25\\,\\mathrm{cm^3}}{10\\,\\mathrm{cm^2}\\cdot 1{,}20\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 416{,}7\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 416{,}7\\,\\mathrm{s} = \\underline{2878\\,\\mathrm{s}}$$\n\nDas sind rund 48 Minuten."
+      },
+      {
+       "titel": "b) Ladung durch Integrieren",
+       "text": "Die Ladung ist die Fläche unter der I(t)-Kurve:\n\n$$Q = \\int_0^{t} I_0\\,e^{-t/\\tau}\\,dt = I_0\\cdot\\tau\\cdot\\left(1-e^{-t/\\tau}\\right)$$\n\nmit $\\tau = \\frac{\\delta V}{A D} = 416{,}7$ s und $1 - 0{,}001 = 0{,}999$:\n\n$$Q = 0{,}12\\,\\mathrm{A}\\cdot 416{,}7\\,\\mathrm{s}\\cdot 0{,}999 = \\underline{50{,}0\\,\\mathrm{C}}$$\n\nHier brauchst du I₀ doch."
+      },
+      {
+       "titel": "c) Faradaysches Gesetz",
+       "text": "$$\\begin{aligned} n &= \\frac{Q}{z F} \\\\ &= \\frac{50{,}0}{1\\cdot 96\\,485}\\,\\mathrm{mol} \\\\ &= 5{,}18\\cdot10^{-4}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$m = n\\cdot M = \\underline{55{,}8\\,\\mathrm{mg}}$$\n\nKonzentration: $c = n/V = 5{,}18\\cdot10^{-4}\\,\\mathrm{mol} / 0{,}025\\,\\mathrm{L} = 2{,}07\\cdot10^{-2}$ mol/L."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine potentiostatische Coulometrie soll in höchstens 300 s zu 99,9 % abgelaufen sein (I = 0,1 % von I₀). V = 10 cm³, D = 2,0·10⁻⁵ cm²/s, δ = 2,0·10⁻⁵ m.\n\na) Wie groß muss die Elektrodenfläche mindestens sein?\n\nb) Nenne zwei weitere Möglichkeiten, die Analyse zu beschleunigen.",
+     "ergebnis": "a) A ≈ 23,0 cm², b) z. B. stärker rühren, kleineres Volumen, höhere Temperatur",
+     "loesung": [
+      {
+       "titel": "Einheiten",
+       "text": "$\\delta = 2{,}0\\cdot10^{-5}$ m $= 2{,}0\\cdot10^{-3}$ cm"
+      },
+      {
+       "titel": "Gleichung nach A umstellen",
+       "text": "Aus $0{,}001 = e^{-\\frac{A D}{\\delta V}t}$ folgt $\\frac{A D}{\\delta V}\\,t = \\ln 1000 = 6{,}908$, also\n\n$$A = \\frac{6{,}908\\cdot\\delta\\cdot V}{D\\cdot t}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} A &= \\frac{6{,}908\\cdot 2{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 10\\,\\mathrm{cm^3}}{2{,}0\\cdot10^{-5}\\,\\mathrm{cm^2/s}\\cdot 300\\,\\mathrm{s}} \\\\ &= \\underline{23{,}0\\,\\mathrm{cm^2}} \\end{aligned}$$\n\nSo große Flächen erreicht man mit **Netzelektroden**."
+      },
+      {
+       "titel": "b) Beschleunigen",
+       "text": "Schau auf den Exponenten $\\frac{A D}{\\delta V}$: Er muss groß werden.\n\n- **stärker rühren** → δ kleiner\n- **kleineres Volumen** V\n- **höhere Temperatur** → D größer"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine potentiostatische Coulometrie soll in höchstens 600 s zu 99,9 % abgelaufen sein (I = 0,1 % von I₀). V = 25 cm³, D = 1,0·10⁻⁵ cm²/s, δ = 1,0·10⁻⁵ m.\n\na) Wie groß muss die Elektrodenfläche mindestens sein?\n\nb) Nenne zwei weitere Möglichkeiten, die Analyse zu beschleunigen.",
+     "ergebnis": "a) A ≈ 28,8 cm², b) z. B. stärker rühren, kleineres Volumen, höhere Temperatur",
+     "loesung": [
+      {
+       "titel": "Einheiten",
+       "text": "$\\delta = 1{,}0\\cdot10^{-5}$ m $= 1{,}0\\cdot10^{-3}$ cm"
+      },
+      {
+       "titel": "Gleichung nach A umstellen",
+       "text": "Aus $0{,}001 = e^{-\\frac{A D}{\\delta V}t}$ folgt $\\frac{A D}{\\delta V}\\,t = \\ln 1000 = 6{,}908$, also\n\n$$A = \\frac{6{,}908\\cdot\\delta\\cdot V}{D\\cdot t}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} A &= \\frac{6{,}908\\cdot 1{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 25\\,\\mathrm{cm^3}}{1{,}0\\cdot10^{-5}\\,\\mathrm{cm^2/s}\\cdot 600\\,\\mathrm{s}} \\\\ &= \\underline{28{,}8\\,\\mathrm{cm^2}} \\end{aligned}$$\n\nSo große Flächen erreicht man mit **Netzelektroden**."
+      },
+      {
+       "titel": "b) Beschleunigen",
+       "text": "Schau auf den Exponenten $\\frac{A D}{\\delta V}$: Er muss groß werden.\n\n- **stärker rühren** → δ kleiner\n- **kleineres Volumen** V\n- **höhere Temperatur** → D größer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA02",
+   "titel": "Coulometrische Titration (Faraday)",
+   "gruppe": "Elektroanalytik",
+   "info": "1× in Klausuren (SoSe 20) · 4 P · Übungsblatt",
+   "rezept": "MGR02",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Coulometrische Titration mit konstantem Strom: Antimon (als Sb³⁺) wird mit elektrolytisch erzeugtem Br₂ bestimmt. Pro Teilchen werden z = 2 Elektronen übertragen. Bei I = 10,0 mA ist der Endpunkt nach 180 s erreicht. Wie viel µg Sb sind in der Probe (M = 121,75 g/mol)?",
+     "ergebnis": "m ≈ 1136 µg Sb",
+     "loesung": [
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "Sb³⁺ → Sb⁵⁺: Die Oxidationszahl ändert sich um 2, also **z = 2**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Ladung",
+       "text": "Der Strom ist konstant, deshalb einfach Strom mal Zeit (mA in A umrechnen):\n\n$$Q = I\\cdot t = 0{,}0100\\,\\mathrm{A}\\cdot 180\\,\\mathrm{s} = 1{,}800\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Masse nach Faraday",
+       "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{121{,}75\\cdot 1{,}800}{2\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 1{,}14\\cdot10^{-3}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 1136\\,\\mathrm{\\mu g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Coulometrische Titration mit konstantem Strom: Chrom (als CrO₄²⁻) wird mit elektrolytisch erzeugtem Fe²⁺ bestimmt. Pro Teilchen werden z = 3 Elektronen übertragen. Bei I = 20,0 mA ist der Endpunkt nach 150 s erreicht. Wie viel µg Cr sind in der Probe (M = 52,00 g/mol)?",
+     "ergebnis": "m ≈ 539 µg Cr",
+     "loesung": [
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "Cr(VI) → Cr(III): Die Oxidationszahl ändert sich um 3, also **z = 3**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Ladung",
+       "text": "Der Strom ist konstant, deshalb einfach Strom mal Zeit (mA in A umrechnen):\n\n$$Q = I\\cdot t = 0{,}0200\\,\\mathrm{A}\\cdot 150\\,\\mathrm{s} = 3{,}000\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Masse nach Faraday",
+       "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{52{,}00\\cdot 3{,}000}{3\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 5{,}39\\cdot10^{-4}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 539\\,\\mathrm{\\mu g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Coulometrische Titration mit konstantem Strom: Eisen (als Fe²⁺) wird mit elektrolytisch erzeugtem Ce⁴⁺ bestimmt. Pro Teilchen werden z = 1 Elektronen übertragen. Bei I = 5,00 mA ist der Endpunkt nach 400 s erreicht. Wie viel µg Fe sind in der Probe (M = 55,85 g/mol)?",
+     "ergebnis": "m ≈ 1158 µg Fe",
+     "loesung": [
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "Fe²⁺ → Fe³⁺: Die Oxidationszahl ändert sich um 1, also **z = 1**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Ladung",
+       "text": "Der Strom ist konstant, deshalb einfach Strom mal Zeit (mA in A umrechnen):\n\n$$Q = I\\cdot t = 0{,}00500\\,\\mathrm{A}\\cdot 400\\,\\mathrm{s} = 2{,}000\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Masse nach Faraday",
+       "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{55{,}85\\cdot 2{,}000}{1\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 1{,}16\\cdot10^{-3}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 1158\\,\\mathrm{\\mu g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Coulometrische Titration mit konstantem Strom: Chrom (als CrO₄²⁻) wird mit elektrolytisch erzeugtem Fe²⁺ bestimmt.\n\na) Welche Reagenzvorstufe nimmt man? Gib Elektroden- und Sekundärreaktion an.\n\nb) Bei I = 25,0 mA ist der Endpunkt nach 300 s erreicht. Wie viel µg Cr sind in der Probe (M = 52,00 g/mol)?",
+     "ergebnis": "m ≈ 1347 µg Cr",
+     "loesung": [
+      {
+       "titel": "Reagenzvorstufe und Reaktionen",
+       "text": "Titrant ist Fe²⁺. Er wird aus der **Vorstufe** im Überschuss erzeugt: **ein Fe³⁺-Salz**.\n\nElektrode (Katode, Reduktion):\n\n$$\\mathrm{Fe^{3+} + e^- \\to Fe^{2+}}$$\n\nSekundärreaktion in der Lösung:\n\n$$\\begin{aligned} &\\mathrm{CrO_4^{2-} + 3\\,Fe^{2+} + 8\\,H^+} \\\\ &\\to \\mathrm{Cr^{3+} + 3\\,Fe^{3+} + 4\\,H_2O} \\end{aligned}$$"
+      },
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "Cr(VI) → Cr(III): Die Oxidationszahl ändert sich um 3, also **z = 3**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Ladung",
+       "text": "Der Strom ist konstant, deshalb einfach Strom mal Zeit (mA in A umrechnen):\n\n$$Q = I\\cdot t = 0{,}0250\\,\\mathrm{A}\\cdot 300\\,\\mathrm{s} = 7{,}500\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Masse nach Faraday",
+       "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{52{,}00\\cdot 7{,}500}{3\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 1{,}35\\cdot10^{-3}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 1347\\,\\mathrm{\\mu g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Coulometrische Titration mit konstantem Strom: Antimon (als Sb³⁺) wird mit elektrolytisch erzeugtem Br₂ bestimmt.\n\na) Welche Reagenzvorstufe nimmt man? Gib Elektroden- und Sekundärreaktion an.\n\nb) Bei I = 5,00 mA ist der Endpunkt nach 240 s erreicht. Wie viel µg Sb sind in der Probe (M = 121,75 g/mol)?",
+     "ergebnis": "m ≈ 757 µg Sb",
+     "loesung": [
+      {
+       "titel": "Reagenzvorstufe und Reaktionen",
+       "text": "Titrant ist Br₂. Er wird aus der **Vorstufe** im Überschuss erzeugt: **KBr**.\n\nElektrode (Anode, Oxidation):\n\n$$\\mathrm{2\\,Br^- \\to Br_2 + 2\\,e^-}$$\n\nSekundärreaktion in der Lösung:\n\n$$\\mathrm{Br_2 + Sb^{3+} \\to 2\\,Br^- + Sb^{5+}}$$"
+      },
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "Sb³⁺ → Sb⁵⁺: Die Oxidationszahl ändert sich um 2, also **z = 2**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Ladung",
+       "text": "Der Strom ist konstant, deshalb einfach Strom mal Zeit (mA in A umrechnen):\n\n$$Q = I\\cdot t = 0{,}00500\\,\\mathrm{A}\\cdot 240\\,\\mathrm{s} = 1{,}200\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Masse nach Faraday",
+       "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{121{,}75\\cdot 1{,}200}{2\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 7{,}57\\cdot10^{-4}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 757\\,\\mathrm{\\mu g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Coulometrische Titration mit konstantem Strom: Arsen (als As(III)) wird mit elektrolytisch erzeugtem I₂ bestimmt.\n\na) Welche Reagenzvorstufe nimmt man? Gib Elektroden- und Sekundärreaktion an.\n\nb) Bei I = 12,0 mA ist der Endpunkt nach 210 s erreicht. Wie viel µg As sind in der Probe (M = 74,92 g/mol)?",
+     "ergebnis": "m ≈ 978 µg As",
+     "loesung": [
+      {
+       "titel": "Reagenzvorstufe und Reaktionen",
+       "text": "Titrant ist I₂. Er wird aus der **Vorstufe** im Überschuss erzeugt: **KI**.\n\nElektrode (Anode, Oxidation):\n\n$$\\mathrm{2\\,I^- \\to I_2 + 2\\,e^-}$$\n\nSekundärreaktion in der Lösung:\n\n$$\\begin{aligned} &\\mathrm{I_2 + H_3AsO_3 + H_2O} \\\\ &\\to \\mathrm{2\\,I^- + H_3AsO_4 + 2\\,H^+} \\end{aligned}$$"
+      },
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "As(III) → As(V): Die Oxidationszahl ändert sich um 2, also **z = 2**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Ladung",
+       "text": "Der Strom ist konstant, deshalb einfach Strom mal Zeit (mA in A umrechnen):\n\n$$Q = I\\cdot t = 0{,}0120\\,\\mathrm{A}\\cdot 210\\,\\mathrm{s} = 2{,}520\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Masse nach Faraday",
+       "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{74{,}92\\cdot 2{,}520}{2\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 9{,}78\\cdot10^{-4}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 978\\,\\mathrm{\\mu g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Coulometrische Titration mit konstantem Strom: Mangan (als MnO₄⁻) wird mit elektrolytisch erzeugtem Fe²⁺ bestimmt.\n\na) Welche Reagenzvorstufe nimmt man? Gib Elektroden- und Sekundärreaktion an.\n\nb) Bei I = 30,0 mA ist der Endpunkt nach 260 s erreicht. Wie viel µg Mn sind in der Probe (M = 54,94 g/mol)?",
+     "ergebnis": "m ≈ 888 µg Mn",
+     "loesung": [
+      {
+       "titel": "Reagenzvorstufe und Reaktionen",
+       "text": "Titrant ist Fe²⁺. Er wird aus der **Vorstufe** im Überschuss erzeugt: **ein Fe³⁺-Salz**.\n\nElektrode (Katode, Reduktion):\n\n$$\\mathrm{Fe^{3+} + e^- \\to Fe^{2+}}$$\n\nSekundärreaktion in der Lösung:\n\n$$\\begin{aligned} &\\mathrm{MnO_4^- + 5\\,Fe^{2+} + 8\\,H^+} \\\\ &\\to \\mathrm{Mn^{2+} + 5\\,Fe^{3+} + 4\\,H_2O} \\end{aligned}$$"
+      },
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "Mn(VII) → Mn(II): Die Oxidationszahl ändert sich um 5, also **z = 5**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Ladung",
+       "text": "Der Strom ist konstant, deshalb einfach Strom mal Zeit (mA in A umrechnen):\n\n$$Q = I\\cdot t = 0{,}0300\\,\\mathrm{A}\\cdot 260\\,\\mathrm{s} = 7{,}800\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Masse nach Faraday",
+       "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{54{,}94\\cdot 7{,}800}{5\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 8{,}88\\cdot10^{-4}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 888\\,\\mathrm{\\mu g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "250 mL einer Wasserprobe enthalten Chrom (als CrO₄²⁻). Davon werden 25,0 mL coulometrisch mit elektrolytisch erzeugtem Fe²⁺ titriert: I = 15,0 mA, Endpunkt nach 420 s. Die Stromausbeute beträgt nur 98,0 %.\n\na) Reagenzvorstufe und Reaktionsgleichungen?\n\nb) Konzentration von Cr in mg/L und Masse Cr in der gesamten Probe (M = 52,00 g/mol)?",
+     "ergebnis": "c ≈ 44,4 mg/L, gesamt 11,1 mg Cr",
+     "loesung": [
+      {
+       "titel": "Reagenzvorstufe und Reaktionen",
+       "text": "Titrant ist Fe²⁺. Er wird aus der **Vorstufe** im Überschuss erzeugt: **ein Fe³⁺-Salz**.\n\nElektrode (Katode, Reduktion):\n\n$$\\mathrm{Fe^{3+} + e^- \\to Fe^{2+}}$$\n\nSekundärreaktion in der Lösung:\n\n$$\\begin{aligned} &\\mathrm{CrO_4^{2-} + 3\\,Fe^{2+} + 8\\,H^+} \\\\ &\\to \\mathrm{Cr^{3+} + 3\\,Fe^{3+} + 4\\,H_2O} \\end{aligned}$$"
+      },
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "Cr(VI) → Cr(III): Die Oxidationszahl ändert sich um 3, also **z = 3**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Ladung",
+       "text": "Der Strom ist konstant, deshalb einfach Strom mal Zeit (mA in A umrechnen):\n\n$$Q = I\\cdot t = 0{,}0150\\,\\mathrm{A}\\cdot 420\\,\\mathrm{s} = 6{,}300\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Stromausbeute berücksichtigen",
+       "text": "Nur 98,0 % der Ladung erzeugen wirklich den Titranten, der Rest geht in Nebenreaktionen. Ohne Korrektur fände man zu viel.\n\n$$Q_\\mathrm{eff} = 0{,}980\\cdot 6{,}300\\,\\mathrm{C} = 6{,}174\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Masse in der titrierten Portion",
+       "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q_\\mathrm{eff}}{z\\cdot F} \\\\ &= \\frac{52{,}00\\cdot 6{,}174}{3\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 1{,}109\\,\\mathrm{mg} \\end{aligned}$$"
+      },
+      {
+       "titel": "Konzentration und Gesamtmasse",
+       "text": "$$c = \\frac{1{,}109\\,\\mathrm{mg}}{0{,}0250\\,\\mathrm{L}} = \\underline{44{,}4\\,\\mathrm{mg/L}}$$\n\nIn 250 mL: $m = 44{,}4\\,\\mathrm{mg/L}\\cdot 0{,}250\\,\\mathrm{L} = \\underline{11{,}1\\,\\mathrm{mg}}$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "500 mL einer Wasserprobe enthalten Arsen (als As(III)). Davon werden 50,0 mL coulometrisch mit elektrolytisch erzeugtem I₂ titriert: I = 8,00 mA, Endpunkt nach 350 s. Die Stromausbeute beträgt nur 97,0 %.\n\na) Reagenzvorstufe und Reaktionsgleichungen?\n\nb) Konzentration von As in mg/L und Masse As in der gesamten Probe (M = 74,92 g/mol)?",
+     "ergebnis": "c ≈ 21,1 mg/L, gesamt 10,5 mg As",
+     "loesung": [
+      {
+       "titel": "Reagenzvorstufe und Reaktionen",
+       "text": "Titrant ist I₂. Er wird aus der **Vorstufe** im Überschuss erzeugt: **KI**.\n\nElektrode (Anode, Oxidation):\n\n$$\\mathrm{2\\,I^- \\to I_2 + 2\\,e^-}$$\n\nSekundärreaktion in der Lösung:\n\n$$\\begin{aligned} &\\mathrm{I_2 + H_3AsO_3 + H_2O} \\\\ &\\to \\mathrm{2\\,I^- + H_3AsO_4 + 2\\,H^+} \\end{aligned}$$"
+      },
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "As(III) → As(V): Die Oxidationszahl ändert sich um 2, also **z = 2**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Ladung",
+       "text": "Der Strom ist konstant, deshalb einfach Strom mal Zeit (mA in A umrechnen):\n\n$$Q = I\\cdot t = 0{,}00800\\,\\mathrm{A}\\cdot 350\\,\\mathrm{s} = 2{,}800\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Stromausbeute berücksichtigen",
+       "text": "Nur 97,0 % der Ladung erzeugen wirklich den Titranten, der Rest geht in Nebenreaktionen. Ohne Korrektur fände man zu viel.\n\n$$Q_\\mathrm{eff} = 0{,}970\\cdot 2{,}800\\,\\mathrm{C} = 2{,}716\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Masse in der titrierten Portion",
+       "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q_\\mathrm{eff}}{z\\cdot F} \\\\ &= \\frac{74{,}92\\cdot 2{,}716}{2\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 1{,}054\\,\\mathrm{mg} \\end{aligned}$$"
+      },
+      {
+       "titel": "Konzentration und Gesamtmasse",
+       "text": "$$c = \\frac{1{,}054\\,\\mathrm{mg}}{0{,}0500\\,\\mathrm{L}} = \\underline{21{,}1\\,\\mathrm{mg/L}}$$\n\nIn 500 mL: $m = 21{,}1\\,\\mathrm{mg/L}\\cdot 0{,}500\\,\\mathrm{L} = \\underline{10{,}5\\,\\mathrm{mg}}$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Probe enthält ungefähr 800 µg Mn (als MnO₄⁻). Sie soll coulometrisch mit elektrolytisch erzeugtem Fe²⁺ titriert werden. Wie lange dauert das bei I = 20,0 mA (M = 54,94 g/mol)? Gib auch Vorstufe und Reaktionen an.",
+     "ergebnis": "t ≈ 351 s",
+     "loesung": [
+      {
+       "titel": "Reagenzvorstufe und Reaktionen",
+       "text": "Titrant ist Fe²⁺. Er wird aus der **Vorstufe** im Überschuss erzeugt: **ein Fe³⁺-Salz**.\n\nElektrode (Katode, Reduktion):\n\n$$\\mathrm{Fe^{3+} + e^- \\to Fe^{2+}}$$\n\nSekundärreaktion in der Lösung:\n\n$$\\begin{aligned} &\\mathrm{MnO_4^- + 5\\,Fe^{2+} + 8\\,H^+} \\\\ &\\to \\mathrm{Mn^{2+} + 5\\,Fe^{3+} + 4\\,H_2O} \\end{aligned}$$"
+      },
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "Mn(VII) → Mn(II): Die Oxidationszahl ändert sich um 5, also **z = 5**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Benötigte Ladung",
+       "text": "Faraday nach Q umstellen:\n\n$$n = \\frac{m}{M} = \\frac{8{,}00\\cdot10^{-4}\\,\\mathrm{g}}{54{,}94\\,\\mathrm{g/mol}} = 1{,}46\\cdot10^{-5}\\,\\mathrm{mol}$$\n\n$$\\begin{aligned} Q &= n\\cdot z\\cdot F \\\\ &= 1{,}46\\cdot10^{-5}\\cdot 5\\cdot 96\\,485\\,\\mathrm{C} \\\\ &= 7{,}02\\,\\mathrm{C} \\end{aligned}$$"
+      },
+      {
+       "titel": "Zeit",
+       "text": "$$t = \\frac{Q}{I} = \\frac{7{,}02\\,\\mathrm{C}}{0{,}0200\\,\\mathrm{A}} = \\underline{351\\,\\mathrm{s}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Probe enthält ungefähr 1500 µg Sb (als Sb³⁺). Sie soll coulometrisch mit elektrolytisch erzeugtem Br₂ titriert werden. Wie lange dauert das bei I = 10,0 mA (M = 121,75 g/mol)? Gib auch Vorstufe und Reaktionen an.",
+     "ergebnis": "t ≈ 238 s",
+     "loesung": [
+      {
+       "titel": "Reagenzvorstufe und Reaktionen",
+       "text": "Titrant ist Br₂. Er wird aus der **Vorstufe** im Überschuss erzeugt: **KBr**.\n\nElektrode (Anode, Oxidation):\n\n$$\\mathrm{2\\,Br^- \\to Br_2 + 2\\,e^-}$$\n\nSekundärreaktion in der Lösung:\n\n$$\\mathrm{Br_2 + Sb^{3+} \\to 2\\,Br^- + Sb^{5+}}$$"
+      },
+      {
+       "titel": "Wie viele Elektronen pro Analyt?",
+       "text": "Sb³⁺ → Sb⁵⁺: Die Oxidationszahl ändert sich um 2, also **z = 2**. Es zählt der Analyt, nicht die Vorstufe."
+      },
+      {
+       "titel": "Benötigte Ladung",
+       "text": "Faraday nach Q umstellen:\n\n$$n = \\frac{m}{M} = \\frac{1{,}50\\cdot10^{-3}\\,\\mathrm{g}}{121{,}8\\,\\mathrm{g/mol}} = 1{,}23\\cdot10^{-5}\\,\\mathrm{mol}$$\n\n$$\\begin{aligned} Q &= n\\cdot z\\cdot F \\\\ &= 1{,}23\\cdot10^{-5}\\cdot 2\\cdot 96\\,485\\,\\mathrm{C} \\\\ &= 2{,}38\\,\\mathrm{C} \\end{aligned}$$"
+      },
+      {
+       "titel": "Zeit",
+       "text": "$$t = \\frac{Q}{I} = \\frac{2{,}38\\,\\mathrm{C}}{0{,}0100\\,\\mathrm{A}} = \\underline{238\\,\\mathrm{s}}$$"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA03",
+   "titel": "Gleichgewicht Chromat/Dichromat aus der Extinktion",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "info": "1× in Klausuren (SoSe 20) · 6 P · Übungsblatt",
+   "rezept": "MGR03",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "In einer Lösung sind [CrO₄²⁻] = 2,0·10⁻⁴ mol/L und [Cr₂O₇²⁻] = 1,0·10⁻⁴ mol/L. Bei 400 nm ist ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm). Welche Extinktion misst man bei d = 1,0 cm?",
+     "ergebnis": "E ≈ 0,395",
+     "loesung": [
+      {
+       "titel": "Extinktionen addieren",
+       "text": "Jeder Stoff schwächt das Licht unabhängig, die Extinktionen addieren sich:\n\n$$E = (\\varepsilon_1 c_1 + \\varepsilon_2 c_2)\\cdot d$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{E}{d} &= 1880\\cdot 2{,}0\\cdot10^{-4} + 189\\cdot 1{,}0\\cdot10^{-4} \\\\ &= 0{,}376 + 0{,}0189 \\end{aligned}$$\n\n$$E = 0{,}395\\cdot 1{,}0 = \\underline{0{,}395}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "In einer Lösung sind [CrO₄²⁻] = 3,0·10⁻⁴ mol/L und [Cr₂O₇²⁻] = 5,0·10⁻⁵ mol/L. Bei 400 nm ist ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm). Welche Extinktion misst man bei d = 2,0 cm?",
+     "ergebnis": "E ≈ 1,15",
+     "loesung": [
+      {
+       "titel": "Extinktionen addieren",
+       "text": "Jeder Stoff schwächt das Licht unabhängig, die Extinktionen addieren sich:\n\n$$E = (\\varepsilon_1 c_1 + \\varepsilon_2 c_2)\\cdot d$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{E}{d} &= 1880\\cdot 3{,}0\\cdot10^{-4} + 189\\cdot 5{,}0\\cdot10^{-5} \\\\ &= 0{,}564 + 0{,}00945 \\end{aligned}$$\n\n$$E = 0{,}573\\cdot 2{,}0 = \\underline{1{,}15}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung von 3,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,6) hat in einer 1,5-cm-Küvette die Extinktion E = 0,768. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 3{,}0\\cdot10^{-4} = 6{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 6{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}768}{1{,}5} = 0{,}5120$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 6{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 6{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}5120 \\end{aligned}$$\n\n$$y = \\frac{1{,}128 - 0{,}5120}{3571} = 1{,}725\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$x = 6{,}00\\cdot10^{-4} - 2y = 2{,}550\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}6} = 2{,}51\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}725\\cdot10^{-4}}{(2{,}550\\cdot10^{-4})^2\\cdot(2{,}51\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung von 2,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,4) hat in einer 1,0-cm-Küvette die Extinktion E = 0,287. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 2{,}0\\cdot10^{-4} = 4{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 4{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}287}{1{,}0} = 0{,}2870$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 4{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 4{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}2870 \\end{aligned}$$\n\n$$\\begin{aligned} y &= \\frac{0{,}7520 - 0{,}2870}{3571} \\\\ &= 1{,}302\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 4{,}00\\cdot10^{-4} - 2y = 1{,}396\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}4} = 3{,}98\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}302\\cdot10^{-4}}{(1{,}396\\cdot10^{-4})^2\\cdot(3{,}98\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung von 4,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,8) hat in einer 1,0-cm-Küvette die Extinktion E = 0,831. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 4{,}0\\cdot10^{-4} = 8{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 8{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}831}{1{,}0} = 0{,}8310$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 8{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 8{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}8310 \\end{aligned}$$\n\n$$y = \\frac{1{,}504 - 0{,}8310}{3571} = 1{,}885\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$x = 8{,}00\\cdot10^{-4} - 2y = 4{,}231\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}8} = 1{,}58\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}885\\cdot10^{-4}}{(4{,}231\\cdot10^{-4})^2\\cdot(1{,}58\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung von 2,5·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,5) hat in einer 2,0-cm-Küvette die Extinktion E = 0,779. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 2{,}5\\cdot10^{-4} = 5{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 5{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}779}{2{,}0} = 0{,}3895$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 5{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 5{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}3895 \\end{aligned}$$\n\n$$\\begin{aligned} y &= \\frac{0{,}9400 - 0{,}3895}{3571} \\\\ &= 1{,}542\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 5{,}00\\cdot10^{-4} - 2y = 1{,}917\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}5} = 3{,}16\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}542\\cdot10^{-4}}{(1{,}917\\cdot10^{-4})^2\\cdot(3{,}16\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "3,0·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Wasser bei pH 5,6 (Puffer) gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelche Extinktion misst man in einer 1,0-cm-Küvette?",
+     "ergebnis": "E ≈ 0,512",
+     "loesung": [
+      {
+       "titel": "Zwei Gleichungen",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$\n\nCr-Bilanz: $x + 2y = 6{,}00\\cdot10^{-4}$\n\nMassenwirkungsgesetz mit $[\\mathrm{H_3O^+}] = 2{,}51\\cdot10^{-6}$ mol/L:\n\n$$y = K\\,[\\mathrm{H_3O^+}]^2\\,x^2 = 2650\\,x^2$$"
+      },
+      {
+       "titel": "Quadratische Gleichung",
+       "text": "y in die Bilanz einsetzen:\n\n$$5300\\,x^2 + x - 6{,}00\\cdot10^{-4} = 0$$\n\nMitternachtsformel, nur die positive Lösung ist sinnvoll (Konzentration > 0):\n\n$$\\begin{aligned} x &= \\frac{-1 + \\sqrt{1 + 4\\cdot 5300\\cdot 6{,}00\\cdot10^{-4}}}{2\\cdot 5300} \\\\ &= 2{,}551\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$y = \\frac{6{,}00\\cdot10^{-4} - x}{2} = 1{,}725\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} &\\frac{E}{d} \\\\ &\\quad = 1880\\cdot 2{,}551\\cdot10^{-4} + 189\\cdot 1{,}725\\cdot10^{-4} \\\\ &\\quad = 0{,}5122 \\end{aligned}$$\n\n$$E = 0{,}5122\\cdot 1{,}0 = \\underline{0{,}512}$$\n\nDer Beitrag von Chromat überwiegt, weil sein ε zehnmal so groß ist."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "2,0·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Wasser bei pH 5,3 (Puffer) gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelche Extinktion misst man in einer 2,0-cm-Küvette?",
+     "ergebnis": "E ≈ 0,490",
+     "loesung": [
+      {
+       "titel": "Zwei Gleichungen",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$\n\nCr-Bilanz: $x + 2y = 4{,}00\\cdot10^{-4}$\n\nMassenwirkungsgesetz mit $[\\mathrm{H_3O^+}] = 5{,}01\\cdot10^{-6}$ mol/L:\n\n$$y = K\\,[\\mathrm{H_3O^+}]^2\\,x^2 = 10\\,550\\,x^2$$"
+      },
+      {
+       "titel": "Quadratische Gleichung",
+       "text": "y in die Bilanz einsetzen:\n\n$$21\\,100\\,x^2 + x - 4{,}00\\cdot10^{-4} = 0$$\n\nMitternachtsformel, nur die positive Lösung ist sinnvoll (Konzentration > 0):\n\n$$\\begin{aligned} x &= \\frac{-1 + \\sqrt{1 + 4\\cdot 21\\,100\\cdot 4{,}00\\cdot10^{-4}}}{2\\cdot 21\\,100} \\\\ &= 1{,}160\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$y = \\frac{4{,}00\\cdot10^{-4} - x}{2} = 1{,}420\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} &\\frac{E}{d} \\\\ &\\quad = 1880\\cdot 1{,}160\\cdot10^{-4} + 189\\cdot 1{,}420\\cdot10^{-4} \\\\ &\\quad = 0{,}2449 \\end{aligned}$$\n\n$$E = 0{,}2449\\cdot 2{,}0 = \\underline{0{,}490}$$\n\nDer Beitrag von Chromat überwiegt, weil sein ε zehnmal so groß ist."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung von 3,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L gepuffertem Wasser hat in einer 1,5-cm-Küvette E = 0,888. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelchen pH-Wert hat die Lösung?",
+     "ergebnis": "pH ≈ 5,70",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 3{,}0\\cdot10^{-4} = 6{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 6{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}888}{1{,}5} = 0{,}5920$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 6{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 6{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}5920 \\end{aligned}$$\n\n$$y = \\frac{1{,}128 - 0{,}5920}{3571} = 1{,}501\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$x = 6{,}00\\cdot10^{-4} - 2y = 2{,}998\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "pH aus dem Massenwirkungsgesetz",
+       "text": "K ist gegeben, gesucht ist $[\\mathrm{H_3O^+}]$:\n\n$$\\begin{aligned} [\\mathrm{H_3O^+}] &= \\sqrt{\\frac{y}{K\\,x^2}} \\\\ &= \\sqrt{\\frac{1{,}501\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(2{,}998\\cdot10^{-4})^2}} \\\\ &= 1{,}99\\cdot10^{-6}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$\\mathrm{pH} = -\\lg[\\mathrm{H_3O^+}] = \\underline{5{,}70}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung von 2,5·10⁻⁴ mol K₂Cr₂O₇ in 1 L gepuffertem Wasser hat in einer 2,0-cm-Küvette E = 0,481. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelchen pH-Wert hat die Lösung?",
+     "ergebnis": "pH ≈ 5,20",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 2{,}5\\cdot10^{-4} = 5{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 5{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}481}{2{,}0} = 0{,}2405$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 5{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 5{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}2405 \\end{aligned}$$\n\n$$\\begin{aligned} y &= \\frac{0{,}9400 - 0{,}2405}{3571} \\\\ &= 1{,}959\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 5{,}00\\cdot10^{-4} - 2y = 1{,}082\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "pH aus dem Massenwirkungsgesetz",
+       "text": "K ist gegeben, gesucht ist $[\\mathrm{H_3O^+}]$:\n\n$$\\begin{aligned} [\\mathrm{H_3O^+}] &= \\sqrt{\\frac{y}{K\\,x^2}} \\\\ &= \\sqrt{\\frac{1{,}959\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(1{,}082\\cdot10^{-4})^2}} \\\\ &= 6{,}31\\cdot10^{-6}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$\\mathrm{pH} = -\\lg[\\mathrm{H_3O^+}] = \\underline{5{,}20}$$"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA04",
+   "titel": "Lambert-Beer: Extinktion, Transmission, Konzentration",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "info": "steckt in der Chromat-Aufgabe (SoSe 20) · Übungsblatt",
+   "rezept": "MGR04",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Farbstoff hat ε = 3500 L/(mol·cm). Berechne Extinktion und Transmission einer Lösung mit c = 2,00·10⁻⁴ mol/L in einer 1,00-cm-Küvette.",
+     "ergebnis": "E ≈ 0,700, T ≈ 20,0 %",
+     "loesung": [
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} E &= \\varepsilon\\cdot c\\cdot d \\\\ &= 3500\\cdot 2{,}00\\cdot10^{-4}\\cdot 1{,}00 \\\\ &= \\underline{0{,}700} \\end{aligned}$$\n\nDie Einheiten kürzen sich, E hat keine Einheit."
+      },
+      {
+       "titel": "Transmission",
+       "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-0{,}700} = 0{,}200$$\n\nEs kommen also **20,0 %** des Lichts durch."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Farbstoff hat ε = 12 000 L/(mol·cm). Berechne Extinktion und Transmission einer Lösung mit c = 5,00·10⁻⁵ mol/L in einer 1,00-cm-Küvette.",
+     "ergebnis": "E ≈ 0,600, T ≈ 25,1 %",
+     "loesung": [
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} E &= \\varepsilon\\cdot c\\cdot d \\\\ &= 12\\,000\\cdot 5{,}00\\cdot10^{-5}\\cdot 1{,}00 \\\\ &= \\underline{0{,}600} \\end{aligned}$$\n\nDie Einheiten kürzen sich, E hat keine Einheit."
+      },
+      {
+       "titel": "Transmission",
+       "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-0{,}600} = 0{,}251$$\n\nEs kommen also **25,1 %** des Lichts durch."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Farbstoff hat ε = 7000 L/(mol·cm). Berechne Extinktion und Transmission einer Lösung mit c = 2,22·10⁻⁴ mol/L in einer 1,25-cm-Küvette.",
+     "ergebnis": "E ≈ 1,94, T ≈ 1,14 %",
+     "loesung": [
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} E &= \\varepsilon\\cdot c\\cdot d \\\\ &= 7000\\cdot 2{,}22\\cdot10^{-4}\\cdot 1{,}25 \\\\ &= \\underline{1{,}94} \\end{aligned}$$\n\nDie Einheiten kürzen sich, E hat keine Einheit."
+      },
+      {
+       "titel": "Transmission",
+       "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-1{,}94} = 0{,}0114$$\n\nEs kommen also **1,14 %** des Lichts durch."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Ein Analyt hat ε = 2750 L/(mol·cm). Man misst in einer 2,0-cm-Küvette. Die Transmission soll zwischen 0,25 und 0,75 liegen, weil das Gerät dort am genauesten ist. In welchem Konzentrationsbereich (µmol/L) kann man messen?",
+     "ergebnis": "22,7 bis 109 µmol/L",
+     "loesung": [
+      {
+       "titel": "Transmission in Extinktion umrechnen",
+       "text": "Nur E ist proportional zu c, nicht T. Deshalb zuerst umrechnen mit $E = -\\lg T$:\n\n- $T = 0{,}75$: $E = 0{,}125$\n- $T = 0{,}25$: $E = 0{,}602$\n\nAchtung: große Transmission = kleine Konzentration."
+      },
+      {
+       "titel": "Lambert-Beer nach c umstellen",
+       "text": "$$c = \\frac{E}{\\varepsilon\\cdot d} = \\frac{E}{2750\\cdot 2{,}0}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}125}{5500} \\\\ &= 2{,}27\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 22{,}7\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{0{,}602}{5500} \\\\ &= 1{,}09\\cdot10^{-4}\\,\\mathrm{mol/L} \\\\ &= 109\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Ein Analyt hat ε = 8400 L/(mol·cm). Man misst in einer 1,0-cm-Küvette. Die Transmission soll zwischen 0,20 und 0,80 liegen, weil das Gerät dort am genauesten ist. In welchem Konzentrationsbereich (µmol/L) kann man messen?",
+     "ergebnis": "11,5 bis 83,2 µmol/L",
+     "loesung": [
+      {
+       "titel": "Transmission in Extinktion umrechnen",
+       "text": "Nur E ist proportional zu c, nicht T. Deshalb zuerst umrechnen mit $E = -\\lg T$:\n\n- $T = 0{,}80$: $E = 0{,}0969$\n- $T = 0{,}20$: $E = 0{,}699$\n\nAchtung: große Transmission = kleine Konzentration."
+      },
+      {
+       "titel": "Lambert-Beer nach c umstellen",
+       "text": "$$c = \\frac{E}{\\varepsilon\\cdot d} = \\frac{E}{8400\\cdot 1{,}0}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}0969}{8400} \\\\ &= 1{,}15\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 11{,}5\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{0{,}699}{8400} \\\\ &= 8{,}32\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 83{,}2\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Ein Analyt hat ε = 1560 L/(mol·cm). Man misst in einer 5,0-cm-Küvette. Die Transmission soll zwischen 0,10 und 0,60 liegen, weil das Gerät dort am genauesten ist. In welchem Konzentrationsbereich (µmol/L) kann man messen?",
+     "ergebnis": "28,4 bis 128 µmol/L",
+     "loesung": [
+      {
+       "titel": "Transmission in Extinktion umrechnen",
+       "text": "Nur E ist proportional zu c, nicht T. Deshalb zuerst umrechnen mit $E = -\\lg T$:\n\n- $T = 0{,}60$: $E = 0{,}222$\n- $T = 0{,}10$: $E = 1{,}00$\n\nAchtung: große Transmission = kleine Konzentration."
+      },
+      {
+       "titel": "Lambert-Beer nach c umstellen",
+       "text": "$$c = \\frac{E}{\\varepsilon\\cdot d} = \\frac{E}{1560\\cdot 5{,}0}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}222}{7800} \\\\ &= 2{,}84\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 28{,}4\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{1{,}00}{7800} \\\\ &= 1{,}28\\cdot10^{-4}\\,\\mathrm{mol/L} \\\\ &= 128\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung (c = 2,22·10⁻⁴ mol/L, ε = 7000 L/(mol·cm), d = 1,25 cm) wird gemessen.\n\na) Welche Extinktion hat sie?\n\nb) Welche Extinktion hat eine Lösung, die nur **halb so viel** Licht durchlässt, und welche Konzentration hat sie?",
+     "ergebnis": "a) E = 1,94, b) E = 2,24, c = 2,56·10⁻⁴ mol/L",
+     "loesung": [
+      {
+       "titel": "a) Extinktion",
+       "text": "$$E = 7000\\cdot 2{,}22\\cdot10^{-4}\\cdot 1{,}25 = \\underline{1{,}94}$$"
+      },
+      {
+       "titel": "b) Halbe Transmission",
+       "text": "Halbe Transmission heißt **nicht** doppelte Extinktion. Logarithmus ausrechnen:\n\n$$\\begin{aligned} E_2 &= -\\lg\\frac{T}{2} \\\\ &= -\\lg T + \\lg 2 \\\\ &= 1{,}94 + 0{,}301 \\\\ &= \\underline{2{,}24} \\end{aligned}$$"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{E_2}{\\varepsilon d} = \\frac{2{,}24}{8750} = \\underline{2{,}56\\cdot10^{-4}\\,\\mathrm{mol/L}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung (c = 1,50·10⁻⁴ mol/L, ε = 4200 L/(mol·cm), d = 1,00 cm) wird gemessen.\n\na) Welche Extinktion hat sie?\n\nb) Welche Extinktion hat eine Lösung, die nur **halb so viel** Licht durchlässt, und welche Konzentration hat sie?",
+     "ergebnis": "a) E = 0,630, b) E = 0,931, c = 2,22·10⁻⁴ mol/L",
+     "loesung": [
+      {
+       "titel": "a) Extinktion",
+       "text": "$$E = 4200\\cdot 1{,}50\\cdot10^{-4}\\cdot 1{,}00 = \\underline{0{,}630}$$"
+      },
+      {
+       "titel": "b) Halbe Transmission",
+       "text": "Halbe Transmission heißt **nicht** doppelte Extinktion. Logarithmus ausrechnen:\n\n$$\\begin{aligned} E_2 &= -\\lg\\frac{T}{2} \\\\ &= -\\lg T + \\lg 2 \\\\ &= 0{,}630 + 0{,}301 \\\\ &= \\underline{0{,}931} \\end{aligned}$$"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{E_2}{\\varepsilon d} = \\frac{0{,}931}{4200} = \\underline{2{,}22\\cdot10^{-4}\\,\\mathrm{mol/L}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung enthält zwei Farbstoffe A und B (d = 1 cm).\n\n| | ε(A) | ε(B) | E gemessen |\n|---|---|---|---|\n| λ₁ | 5200 | 800 | 0,344 |\n| λ₂ | 1100 | 6400 | 0,322 |\n\n(ε in L/(mol·cm)) Berechne c(A) und c(B).",
+     "ergebnis": "c(A) ≈ 6,00·10⁻⁵ mol/L, c(B) ≈ 4,00·10⁻⁵ mol/L",
+     "loesung": [
+      {
+       "titel": "Zwei Gleichungen aufstellen",
+       "text": "Bei jeder Wellenlänge addieren sich die Extinktionen. Zwei Unbekannte brauchen zwei Wellenlängen:\n\n$$5200\\,c_A + 800\\,c_B = 0{,}344$$\n\n$$1100\\,c_A + 6400\\,c_B = 0{,}322$$"
+      },
+      {
+       "titel": "Nach c(A) auflösen",
+       "text": "Erste Gleichung mal 6400, zweite mal 800, dann abziehen. c(B) fällt weg:\n\n$$\\begin{aligned} c_A &= \\frac{0{,}344\\cdot 6400 - 0{,}322\\cdot 800}{5200\\cdot 6400 - 800\\cdot 1100} \\\\ &= \\underline{6{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$"
+      },
+      {
+       "titel": "c(B) einsetzen",
+       "text": "$$\\begin{aligned} c_B &= \\frac{0{,}322 - 1100\\cdot 6{,}00\\cdot10^{-5}}{6400} \\\\ &= \\underline{4{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$\n\nProbe: $ 5200\\cdot 6{,}00\\cdot10^{-5} + 800\\cdot 4{,}00\\cdot10^{-5} = 0{,}344$, passt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung enthält zwei Farbstoffe A und B (d = 1 cm).\n\n| | ε(A) | ε(B) | E gemessen |\n|---|---|---|---|\n| λ₁ | 3000 | 1500 | 0,480 |\n| λ₂ | 600 | 4200 | 0,408 |\n\n(ε in L/(mol·cm)) Berechne c(A) und c(B).",
+     "ergebnis": "c(A) ≈ 1,20·10⁻⁴ mol/L, c(B) ≈ 8,00·10⁻⁵ mol/L",
+     "loesung": [
+      {
+       "titel": "Zwei Gleichungen aufstellen",
+       "text": "Bei jeder Wellenlänge addieren sich die Extinktionen. Zwei Unbekannte brauchen zwei Wellenlängen:\n\n$$3000\\,c_A + 1500\\,c_B = 0{,}480$$\n\n$$600\\,c_A + 4200\\,c_B = 0{,}408$$"
+      },
+      {
+       "titel": "Nach c(A) auflösen",
+       "text": "Erste Gleichung mal 4200, zweite mal 1500, dann abziehen. c(B) fällt weg:\n\n$$\\begin{aligned} c_A &= \\frac{0{,}480\\cdot 4200 - 0{,}408\\cdot 1500}{3000\\cdot 4200 - 1500\\cdot 600} \\\\ &= \\underline{1{,}20\\cdot10^{-4}\\,\\mathrm{mol/L}} \\end{aligned}$$"
+      },
+      {
+       "titel": "c(B) einsetzen",
+       "text": "$$\\begin{aligned} c_B &= \\frac{0{,}408 - 600\\cdot 1{,}20\\cdot10^{-4}}{4200} \\\\ &= \\underline{8{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$\n\nProbe: $ 3000\\cdot 1{,}20\\cdot10^{-4} + 1500\\cdot 8{,}00\\cdot10^{-5} = 0{,}480$, passt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA05",
+   "titel": "Kalibrierung, Standardaddition, interner Standard",
+   "gruppe": "Allgemein",
+   "info": "noch nie gefragt · Vorlesung und Übungsblatt",
+   "rezept": "MGR05",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Kalibriergerade: E = 0,0452·c + 0,0030 (c in mg/L). Die Probe ergibt E = 0,312. Wie groß ist die Konzentration in der Probe?",
+     "ergebnis": "c ≈ 6,84 mg/L",
+     "loesung": [
+      {
+       "titel": "Gerade nach c umstellen",
+       "text": "b ist der Achsenabschnitt (Blindwert), m die Steigung (Empfindlichkeit):\n\n$$\\begin{aligned} c &= \\frac{E - b}{m} \\\\ &= \\frac{0{,}312 - 0{,}0030}{0{,}0452} \\\\ &= 6{,}84\\,\\mathrm{mg/L} \\end{aligned}$$"
+      },
+      {
+       "titel": "Ergebnis",
+       "text": "Die Probe enthält **6,84 mg/L**. Prüfe immer, ob der Wert im Bereich der Standards liegt. Außerhalb darf man die Gerade nicht benutzen."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Kalibriergerade: E = 0,0187·c + 0,0050 (c in µg/L). Die Probe ergibt E = 0,274. Wie groß ist die Konzentration in der Probe?",
+     "ergebnis": "c ≈ 14,4 µg/L",
+     "loesung": [
+      {
+       "titel": "Gerade nach c umstellen",
+       "text": "b ist der Achsenabschnitt (Blindwert), m die Steigung (Empfindlichkeit):\n\n$$c = \\frac{E - b}{m} = \\frac{0{,}274 - 0{,}0050}{0{,}0187} = 14{,}4\\,\\mathrm{\\mu g/L}$$"
+      },
+      {
+       "titel": "Ergebnis",
+       "text": "Die Probe enthält **14,4 µg/L**. Prüfe immer, ob der Wert im Bereich der Standards liegt. Außerhalb darf man die Gerade nicht benutzen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Kalibriergerade: E = 0,126·c + 0,011 (c in mg/L). Die Probe wurde 5-fach verdünnt und ergibt E = 0,498. Wie groß ist die Konzentration in der unverdünnten Probe?",
+     "ergebnis": "c ≈ 19,3 mg/L",
+     "loesung": [
+      {
+       "titel": "Gerade nach c umstellen",
+       "text": "b ist der Achsenabschnitt (Blindwert), m die Steigung (Empfindlichkeit):\n\n$$c = \\frac{E - b}{m} = \\frac{0{,}498 - 0{,}011}{0{,}126} = 3{,}87\\,\\mathrm{mg/L}$$"
+      },
+      {
+       "titel": "Verdünnung",
+       "text": "Gemessen wurde die verdünnte Lösung. Die Originalprobe ist 5-mal so konzentriert:\n\n$$c = 5\\cdot 3{,}87 = \\underline{19{,}3}\\ \\mathrm{mg/L}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Standardaddition (Volumen bleibt gleich): Die Probe ergibt das Signal 0,186. Nach Zugabe von Analyt, der die Konzentration um 2,0 mg/L erhöht, ist das Signal 0,318. Wie groß ist die Konzentration in der Messlösung?",
+     "ergebnis": "c ≈ 2,82 mg/L",
+     "loesung": [
+      {
+       "titel": "Idee",
+       "text": "Das Signal ist proportional zur Konzentration: $S = m\\cdot c$. Die Steigung m gilt für **diese** Matrix, weil Probe und Zusatz in derselben Lösung gemessen werden."
+      },
+      {
+       "titel": "Steigung aus dem Zusatz",
+       "text": "$$m = \\frac{0{,}318 - 0{,}186}{2{,}0} = 0{,}0660$$\n\npro mg/L"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}186}{0{,}0660} = \\underline{2{,}82}\\ \\mathrm{mg/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Standardaddition (Volumen bleibt gleich): Die Probe ergibt das Signal 0,242. Nach Zugabe von Analyt, der die Konzentration um 5,0 µg/L erhöht, ist das Signal 0,405. Wie groß ist die Konzentration in der Messlösung?",
+     "ergebnis": "c ≈ 7,42 µg/L",
+     "loesung": [
+      {
+       "titel": "Idee",
+       "text": "Das Signal ist proportional zur Konzentration: $S = m\\cdot c$. Die Steigung m gilt für **diese** Matrix, weil Probe und Zusatz in derselben Lösung gemessen werden."
+      },
+      {
+       "titel": "Steigung aus dem Zusatz",
+       "text": "$$m = \\frac{0{,}405 - 0{,}242}{5{,}0} = 0{,}0326$$\n\npro µg/L"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}242}{0{,}0326} = \\underline{7{,}42}\\ \\mathrm{\\mu g/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Standardaddition (Volumen bleibt gleich): Die Probe ergibt das Signal 0,0950. Nach Zugabe von Analyt, der die Konzentration um 1,5 mg/L erhöht, ist das Signal 0,251. Wie groß ist die Konzentration in der Messlösung?",
+     "ergebnis": "c ≈ 0,913 mg/L",
+     "loesung": [
+      {
+       "titel": "Idee",
+       "text": "Das Signal ist proportional zur Konzentration: $S = m\\cdot c$. Die Steigung m gilt für **diese** Matrix, weil Probe und Zusatz in derselben Lösung gemessen werden."
+      },
+      {
+       "titel": "Steigung aus dem Zusatz",
+       "text": "$$m = \\frac{0{,}251 - 0{,}0950}{1{,}5} = 0{,}104$$\n\npro mg/L"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}0950}{0{,}104} = \\underline{0{,}913}\\ \\mathrm{mg/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Standardaddition: In vier 50-mL-Kolben kommen je 10 mL Probe und 0, 2, 4, 6 mL Standard (20 mg/L). Dann wird auf 50 mL aufgefüllt. Signale: 0,152; 0,228; 0,304; 0,380.\n\nBerechne die Konzentration in der Originalprobe. Warum nimmt man hier keine normale Kalibriergerade?",
+     "ergebnis": "c ≈ 8,00 mg/L",
+     "loesung": [
+      {
+       "titel": "Zugesetzte Konzentration im Kolben",
+       "text": "Jeder Zusatz wird auf das Kolbenvolumen verdünnt: $c_\\mathrm{zu} = c_S\\cdot V_S/V_K$\n\n| V(Standard) in mL | c(zu) in mg/L | Signal |\n|---|---|---|\n| 0 | 0 | 0,152 |\n| 2 | 0,80 | 0,228 |\n| 4 | 1,6 | 0,304 |\n| 6 | 2,4 | 0,380 |"
+      },
+      {
+       "titel": "Steigung",
+       "text": "Die Punkte liegen auf einer Geraden, also genügen Anfang und Ende:\n\n$$m = \\frac{0{,}380 - 0{,}152}{2{,}4\\,\\mathrm{mg/L}} = 0{,}0950\\,\\mathrm{L/mg}$$"
+      },
+      {
+       "titel": "Konzentration im Kolben",
+       "text": "Bis zum Signal null verlängern:\n\n$$c_K = \\frac{0{,}152}{0{,}0950} = 1{,}60\\,\\mathrm{mg/L}$$"
+      },
+      {
+       "titel": "Zurück zur Originalprobe",
+       "text": "10 mL Probe wurden auf 50 mL verdünnt, Faktor 5,0:\n\n$$c = 5{,}0\\cdot 1{,}60 = \\underline{8{,}00\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "Warum Standardaddition?",
+       "text": "Wenn die **Matrix** das Signal verändert (Steigung anders als bei reinen Standards), gibt die externe Kalibrierung falsche Werte. Bei der Standardaddition steckt die gleiche Matrix in allen Lösungen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Standardaddition: In vier 25-mL-Kolben kommen je 5 mL Probe und 0, 1, 2, 3 mL Standard (10 mg/L). Dann wird auf 25 mL aufgefüllt. Signale: 0,210; 0,301; 0,392; 0,483.\n\nBerechne die Konzentration in der Originalprobe. Warum nimmt man hier keine normale Kalibriergerade?",
+     "ergebnis": "c ≈ 4,62 mg/L",
+     "loesung": [
+      {
+       "titel": "Zugesetzte Konzentration im Kolben",
+       "text": "Jeder Zusatz wird auf das Kolbenvolumen verdünnt: $c_\\mathrm{zu} = c_S\\cdot V_S/V_K$\n\n| V(Standard) in mL | c(zu) in mg/L | Signal |\n|---|---|---|\n| 0 | 0 | 0,210 |\n| 1 | 0,40 | 0,301 |\n| 2 | 0,80 | 0,392 |\n| 3 | 1,2 | 0,483 |"
+      },
+      {
+       "titel": "Steigung",
+       "text": "Die Punkte liegen auf einer Geraden, also genügen Anfang und Ende:\n\n$$m = \\frac{0{,}483 - 0{,}210}{1{,}2\\,\\mathrm{mg/L}} = 0{,}228\\,\\mathrm{L/mg}$$"
+      },
+      {
+       "titel": "Konzentration im Kolben",
+       "text": "Bis zum Signal null verlängern:\n\n$$c_K = \\frac{0{,}210}{0{,}228} = 0{,}923\\,\\mathrm{mg/L}$$"
+      },
+      {
+       "titel": "Zurück zur Originalprobe",
+       "text": "5 mL Probe wurden auf 25 mL verdünnt, Faktor 5,0:\n\n$$c = 5{,}0\\cdot 0{,}923 = \\underline{4{,}62\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "Warum Standardaddition?",
+       "text": "Wenn die **Matrix** das Signal verändert (Steigung anders als bei reinen Standards), gibt die externe Kalibrierung falsche Werte. Bei der Standardaddition steckt die gleiche Matrix in allen Lösungen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Kalibrierung mit internem Standard (IS). Kalibrierlösung: c(A) = 5,0 mg/L, S(A) = 1,20; c(IS) = 2,0 mg/L, S(IS) = 0,800.\n\nProbe, ebenfalls mit c(IS) = 2,0 mg/L: S(A) = 0,960, S(IS) = 0,640. Berechne c(A) in der Probe.",
+     "ergebnis": "c(A) ≈ 5,00 mg/L",
+     "loesung": [
+      {
+       "titel": "Responsefaktor aus der Kalibrierlösung",
+       "text": "Er vergleicht, wie stark beide Stoffe pro Konzentration antworten:\n\n$$R_f = \\frac{S_\\mathrm{IS}/c_\\mathrm{IS}}{S_A/c_A} = \\frac{0{,}800/2{,}0}{1{,}20/5{,}0} = 1{,}67$$"
+      },
+      {
+       "titel": "Probe auswerten",
+       "text": "$$\\begin{aligned} c_A &= R_f\\cdot c_\\mathrm{IS}\\cdot\\frac{S_A}{S_\\mathrm{IS}} \\\\ &= 1{,}67\\cdot 2{,}0\\cdot\\frac{0{,}960}{0{,}640} \\\\ &= \\underline{5{,}00\\,\\mathrm{mg/L}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Was bringt das?",
+       "text": "Das Signal des Standards ist in der Probe auf 80,0 % gefallen (z. B. durch schlechteres Zerstäuben oder Verluste). Der Analyt ist im gleichen Maß betroffen. Im **Verhältnis** kürzt sich der Fehler heraus."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Kalibrierung mit internem Standard (IS). Kalibrierlösung: c(A) = 10 mg/L, S(A) = 2,50; c(IS) = 4,0 mg/L, S(IS) = 1,60.\n\nProbe, ebenfalls mit c(IS) = 4,0 mg/L: S(A) = 1,75, S(IS) = 1,52. Berechne c(A) in der Probe.",
+     "ergebnis": "c(A) ≈ 7,37 mg/L",
+     "loesung": [
+      {
+       "titel": "Responsefaktor aus der Kalibrierlösung",
+       "text": "Er vergleicht, wie stark beide Stoffe pro Konzentration antworten:\n\n$$R_f = \\frac{S_\\mathrm{IS}/c_\\mathrm{IS}}{S_A/c_A} = \\frac{1{,}60/4{,}0}{2{,}50/10} = 1{,}60$$"
+      },
+      {
+       "titel": "Probe auswerten",
+       "text": "$$\\begin{aligned} c_A &= R_f\\cdot c_\\mathrm{IS}\\cdot\\frac{S_A}{S_\\mathrm{IS}} \\\\ &= 1{,}60\\cdot 4{,}0\\cdot\\frac{1{,}75}{1{,}52} \\\\ &= \\underline{7{,}37\\,\\mathrm{mg/L}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Was bringt das?",
+       "text": "Das Signal des Standards ist in der Probe auf 95,0 % gefallen (z. B. durch schlechteres Zerstäuben oder Verluste). Der Analyt ist im gleichen Maß betroffen. Im **Verhältnis** kürzt sich der Fehler heraus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA06",
+   "titel": "Konduktometrische Titrationskurve vorhersagen",
+   "gruppe": "Elektroanalytik",
+   "info": "8× in Klausuren (NH₃/NaOH und Pb²⁺/CrO₄²⁻) · 3–4 P",
+   "rezept": "MGR06",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Salzsäure wird mit Natronlauge titriert.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): H₃O⁺ 350, Na⁺ 50, OH⁻ 197",
+     "ergebnis": "1: fällt steil → 2: steigt steil (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (Neutralisation):\n\n$$\\begin{aligned} &\\mathrm{H_3O^+ + Cl^- + Na^+ + OH^-} \\\\ &\\to \\mathrm{2\\,H_2O + Na^+ + Cl^-} \\end{aligned}$$\n\n**Bereich 2** (Maßlösung im Überschuss):\n\n$$\\mathrm{Na^+ + OH^-\\ \\text{bleiben übrig}}$$"
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | H₃O⁺ (350) | Na⁺ (50) | –300 |\n| 2 | – | Na⁺ (50), OH⁻ (197) | +247 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-01.svg)\n\n- **Bereich 1:** L fällt steil. Das extrem gut leitende H₃O⁺ wird durch Na⁺ ersetzt.\n- **Bereich 2:** L steigt steil. Überschüssiges OH⁻ leitet sehr gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "AgNO₃-Lösung wird mit NaCl gefällt.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): Ag⁺ 62, Na⁺ 50, Cl⁻ 76",
+     "ergebnis": "1: fällt leicht → 2: steigt steil (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (Fällung):\n\n$$\\begin{aligned} &\\mathrm{Ag^+ + NO_3^- + Na^+ + Cl^-} \\\\ &\\to \\mathrm{AgCl\\!\\downarrow + Na^+ + NO_3^-} \\end{aligned}$$\n\n**Bereich 2** (Maßlösung im Überschuss):\n\n$$\\mathrm{Na^+ + Cl^-\\ \\text{bleiben übrig}}$$"
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | Ag⁺ (62) | Na⁺ (50) | –12 |\n| 2 | – | Na⁺ (50), Cl⁻ (76) | +126 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-02.svg)\n\n- **Bereich 1:** L fällt leicht. Ag⁺ wird durch das schlechter leitende Na⁺ ersetzt.\n- **Bereich 2:** L steigt steil. Es fällt nichts mehr aus, beide Ionen bleiben in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "AgNO₃-Lösung wird mit KCl gefällt.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): Ag⁺ 62, K⁺ 74, Cl⁻ 76",
+     "ergebnis": "1: steigt leicht → 2: steigt steil (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (Fällung):\n\n$$\\begin{aligned} &\\mathrm{Ag^+ + NO_3^- + K^+ + Cl^-} \\\\ &\\to \\mathrm{AgCl\\!\\downarrow + K^+ + NO_3^-} \\end{aligned}$$\n\n**Bereich 2** (Maßlösung im Überschuss):\n\n$$\\mathrm{K^+ + Cl^-\\ \\text{bleiben übrig}}$$"
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | Ag⁺ (62) | K⁺ (74) | +12 |\n| 2 | – | K⁺ (74), Cl⁻ (76) | +150 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-03.svg)\n\n- **Bereich 1:** L steigt leicht. Ag⁺ wird durch das besser leitende K⁺ ersetzt.\n- **Bereich 2:** L steigt steil. Es fällt nichts mehr aus, beide Ionen bleiben in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Ein Gemisch aus NaOH und NH₃ (ähnliche Konzentration) wird mit Salzsäure titriert.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): OH⁻ 197, Cl⁻ 76, NH₄⁺ 74, H₃O⁺ 350",
+     "ergebnis": "1: fällt deutlich → 2: steigt mäßig → 3: steigt steil (2 Knicke)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (NaOH, starke Base):\n\n$$\\mathrm{OH^- + H_3O^+ + Cl^- \\to 2\\,H_2O + Cl^-}$$\n\n**Bereich 2** (NH₃, schwache Base):\n\n$$\\begin{aligned} &\\mathrm{NH_3 + H_3O^+ + Cl^-} \\\\ &\\to \\mathrm{NH_4^+ + Cl^- + H_2O} \\end{aligned}$$\n\n**Bereich 3** (Maßlösung im Überschuss):\n\n$$\\mathrm{H_3O^+ + Cl^-\\ \\text{bleiben übrig}}$$\n\nDie **starke** Base reagiert zuerst, weil OH⁻ das Proton viel stärker bindet als NH₃."
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | OH⁻ (197) | Cl⁻ (76) | –121 |\n| 2 | – | NH₄⁺ (74), Cl⁻ (76) | +150 |\n| 3 | – | H₃O⁺ (350), Cl⁻ (76) | +426 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-04.svg)\n\n- **Bereich 1:** L fällt deutlich. Das sehr gut leitende OH⁻ wird durch Cl⁻ ersetzt.\n- **Bereich 2:** L steigt mäßig. Aus ungeladenem NH₃ werden Ionen.\n- **Bereich 3:** L steigt steil. H₃O⁺ leitet extrem gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "PbCl₂-Lösung wird mit CaCrO₄ gefällt. Gegeben sind Λ∞(Pb²⁺) = 74 und Λ∞(Ca²⁺) = 52 S·cm²/mol.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): Pb²⁺ 74, Ca²⁺ 52, CrO₄²⁻ 85",
+     "ergebnis": "1: fällt leicht → 2: steigt steil (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (Fällung):\n\n$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,Cl^- + Ca^{2+} + CrO_4^{2-}} \\\\ &\\to \\mathrm{PbCrO_4\\!\\downarrow + Ca^{2+} + 2\\,Cl^-} \\end{aligned}$$\n\n**Bereich 2** (Maßlösung im Überschuss):\n\n$$\\mathrm{Ca^{2+} + CrO_4^{2-}\\ \\text{bleiben übrig}}$$"
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | Pb²⁺ (74) | Ca²⁺ (52) | –22 |\n| 2 | – | Ca²⁺ (52), CrO₄²⁻ (85) | +137 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-05.svg)\n\n- **Bereich 1:** L fällt leicht. Pb²⁺ wird durch das schlechter leitende Ca²⁺ ersetzt.\n- **Bereich 2:** L steigt steil. Beide Ionen kommen zusätzlich in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "PbCl₂-Lösung wird mit CaCrO₄ gefällt. Gegeben sind Λ∞(Pb²⁺) = 52 und Λ∞(Ca²⁺) = 74 S·cm²/mol.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): Pb²⁺ 52, Ca²⁺ 74, CrO₄²⁻ 85",
+     "ergebnis": "1: steigt leicht → 2: steigt steil (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (Fällung):\n\n$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,Cl^- + Ca^{2+} + CrO_4^{2-}} \\\\ &\\to \\mathrm{PbCrO_4\\!\\downarrow + Ca^{2+} + 2\\,Cl^-} \\end{aligned}$$\n\n**Bereich 2** (Maßlösung im Überschuss):\n\n$$\\mathrm{Ca^{2+} + CrO_4^{2-}\\ \\text{bleiben übrig}}$$"
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | Pb²⁺ (52) | Ca²⁺ (74) | +22 |\n| 2 | – | Ca²⁺ (74), CrO₄²⁻ (85) | +159 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-06.svg)\n\n- **Bereich 1:** L steigt leicht. Pb²⁺ wird durch das besser leitende Ca²⁺ ersetzt. Es gibt kein Minimum.\n- **Bereich 2:** L steigt steil. Beide Ionen kommen zusätzlich in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Essigsäure (HAc) wird mit Natronlauge titriert.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): Na⁺ 50, Ac⁻ 41, OH⁻ 197",
+     "ergebnis": "1: steigt leicht → 2: steigt steil (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (Neutralisation):\n\n$$\\mathrm{HAc + Na^+ + OH^- \\to H_2O + Na^+ + Ac^-}$$\n\n**Bereich 2** (Maßlösung im Überschuss):\n\n$$\\mathrm{Na^+ + OH^-\\ \\text{bleiben übrig}}$$\n\nDer Startwert ist klein, weil Essigsäure ein schwacher Elektrolyt ist. Ganz am Anfang kann L kurz sinken (die wenigen H₃O⁺ verschwinden)."
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | – | Na⁺ (50), Ac⁻ (41) | +91 |\n| 2 | – | Na⁺ (50), OH⁻ (197) | +247 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-07.svg)\n\n- **Bereich 1:** L steigt leicht. Aus der kaum dissoziierten Säure entsteht ein vollständig dissoziiertes Salz.\n- **Bereich 2:** L steigt steil. OH⁻ leitet sehr gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Ein Gemisch aus Salzsäure und Essigsäure (HAc, ähnliche Konzentration) wird mit Natronlauge titriert.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): H₃O⁺ 350, Na⁺ 50, Ac⁻ 41, OH⁻ 197",
+     "ergebnis": "1: fällt steil → 2: steigt leicht → 3: steigt steil (2 Knicke)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (HCl, starke Säure):\n\n$$\\mathrm{H_3O^+ + Na^+ + OH^- \\to 2\\,H_2O + Na^+}$$\n\n**Bereich 2** (HAc, schwache Säure):\n\n$$\\mathrm{HAc + Na^+ + OH^- \\to H_2O + Na^+ + Ac^-}$$\n\n**Bereich 3** (Maßlösung im Überschuss):\n\n$$\\mathrm{Na^+ + OH^-\\ \\text{bleiben übrig}}$$\n\nDie **starke** Säure reagiert zuerst. Solange viel H₃O⁺ da ist, bleibt HAc undissoziiert."
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | H₃O⁺ (350) | Na⁺ (50) | –300 |\n| 2 | – | Na⁺ (50), Ac⁻ (41) | +91 |\n| 3 | – | Na⁺ (50), OH⁻ (197) | +247 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-08.svg)\n\n- **Bereich 1:** L fällt steil. H₃O⁺ wird durch Na⁺ ersetzt.\n- **Bereich 2:** L steigt leicht. Aus ungeladener HAc entstehen Ionen mit mittlerer Leitfähigkeit.\n- **Bereich 3:** L steigt steil. OH⁻ leitet sehr gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "BaCl₂-Lösung wird mit Na₂SO₄ gefällt.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): Ba²⁺ 63, Na⁺ 50, SO₄²⁻ 81",
+     "ergebnis": "1: fällt leicht → 2: steigt steil (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (Fällung):\n\n$$\\begin{aligned} &\\mathrm{Ba^{2+} + 2\\,Cl^- + 2\\,Na^+ + SO_4^{2-}} \\\\ &\\to \\mathrm{BaSO_4\\!\\downarrow + 2\\,Na^+ + 2\\,Cl^-} \\end{aligned}$$\n\n**Bereich 2** (Maßlösung im Überschuss):\n\n$$\\mathrm{2\\,Na^+ + SO_4^{2-}\\ \\text{bleiben übrig}}$$\n\nDie Werte gelten je Ladung. Ein Ba²⁺ wird durch zwei Na⁺ ersetzt, die Ladung ist gleich. Deshalb darfst du 63 direkt mit 50 vergleichen."
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | Ba²⁺ (63) | Na⁺ (50) | –13 |\n| 2 | – | Na⁺ (50), SO₄²⁻ (81) | +131 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-09.svg)\n\n- **Bereich 1:** L fällt leicht. Ba²⁺ (je Ladung 63) wird durch zwei Na⁺ (je 50) ersetzt.\n- **Bereich 2:** L steigt steil. Beide Ionen kommen zusätzlich in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Barytwasser (Ba(OH)₂) wird mit Schwefelsäure titriert.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): Ba²⁺ 63, OH⁻ 197, H₃O⁺ 350, SO₄²⁻ 81",
+     "ergebnis": "1: fällt steil → 2: steigt steil (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (Neutralisation und Fällung):\n\n$$\\begin{aligned} &\\mathrm{Ba^{2+} + 2\\,OH^- + 2\\,H_3O^+ + SO_4^{2-}} \\\\ &\\to \\mathrm{BaSO_4\\!\\downarrow + 4\\,H_2O} \\end{aligned}$$\n\n**Bereich 2** (Maßlösung im Überschuss):\n\n$$\\mathrm{2\\,H_3O^+ + SO_4^{2-}\\ \\text{bleiben übrig}}$$\n\nHier laufen Fällung und Neutralisation gleichzeitig. Das gibt den schärfsten Knick von allen."
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | Ba²⁺ (63), OH⁻ (197) | – | –260 |\n| 2 | – | H₃O⁺ (350), SO₄²⁻ (81) | +431 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-10.svg)\n\n- **Bereich 1:** L fällt steil. Beide Ionen verschwinden, es kommt nichts dafür in Lösung. Am Äquivalenzpunkt ist L fast null.\n- **Bereich 2:** L steigt steil. H₃O⁺ leitet extrem gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Ammoniaklösung wird mit Essigsäure (HAc) titriert.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): NH₄⁺ 74, Ac⁻ 41",
+     "ergebnis": "1: steigt mäßig → 2: bleibt fast gleich (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "**Bereich 1** (Neutralisation):\n\n$$\\mathrm{NH_3 + HAc \\to NH_4^+ + Ac^-}$$\n\n**Bereich 2** (Maßlösung im Überschuss):\n\n$$\\mathrm{HAc\\ \\text{bleibt fast undissoziiert}}$$\n\nSchwache Säure und schwache Base: Mit einem Indikator wäre der Endpunkt kaum zu sehen, konduktometrisch geht es gut."
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "Frag dich immer: Welches Ion verschwindet, welches kommt dazu? (Λ∞ in S·cm²/mol, je Ladung)\n\n| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | – | NH₄⁺ (74), Ac⁻ (41) | +115 |\n| 2 | – | – | 0 |"
+      },
+      {
+       "titel": "Kurve zeichnen",
+       "text": "![Titrationskurve](img/g-auf-kond-11.svg)\n\n- **Bereich 1:** L steigt mäßig. Aus zwei ungeladenen Stoffen entstehen Ionen.\n- **Bereich 2:** L bleibt fast gleich. Überschüssige Essigsäure bildet kaum Ionen, im Puffer mit Ac⁻ erst recht nicht.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA07",
+   "titel": "Photometrische Titration zeichnen",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "info": "3× in Klausuren, immer andere Angaben · 4 P",
+   "rezept": "MGR07",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Eine Lösung enthält ähnliche Konzentrationen an Cu(II)- und Bi(III)-Komplexen. Sie wird mit einem stärkeren Komplexbildner titriert und bei 745 nm photometrisch verfolgt. Der entstehende Bi(III)-Komplex ist stabiler als der entstehende Cu(II)-Komplex.\n\n- Bi(III): der vorliegende Komplex absorbiert gar nicht, der entstehende gar nicht.\n- Cu(II): der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark.\n\nZeichne die Titrationskurve und kennzeichne beide Endpunkte.",
+     "ergebnis": "Erst Bi(III): E bleibt gleich. Dann Cu(II): E steigt steil. Danach konstant.",
+     "loesung": [
+      {
+       "titel": "Wer reagiert zuerst?",
+       "text": "Der Komplexbildner reagiert zuerst mit dem Metall, das den **stabileren** Komplex bildet: **Bi(III)**. Erst wenn es verbraucht ist, reagiert Cu(II). Der erste Knick gehört also zu Bi(III), der zweite zu Cu(II)."
+      },
+      {
+       "titel": "Startwert",
+       "text": "Am Anfang liegen nur die ursprünglichen Komplexe vor. Keiner absorbiert: **E = 0**."
+      },
+      {
+       "titel": "Steigungen",
+       "text": "In jedem Bereich zählt: Absorption des Produkts minus Absorption des verschwindenden Stoffs.\n\n- **Bereich 1 (Bi(III)):** der vorliegende Komplex absorbiert gar nicht, der entstehende gar nicht. E bleibt gleich.\n- **Bereich 2 (Cu(II)):** der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark. E steigt steil.\n- **Bereich 3:** Es reagiert nichts mehr, der Komplexbildner selbst absorbiert nicht. E bleibt **konstant**."
+      },
+      {
+       "titel": "Zeichnung",
+       "text": "![Photometrische Titrationskurve](img/g-auf-photo-01.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Eine Lösung enthält ähnliche Konzentrationen an Cu(II)- und Bi(III)-Komplexen. Sie wird mit einem stärkeren Komplexbildner titriert und bei 745 nm photometrisch verfolgt. Der entstehende Bi(III)-Komplex ist stabiler als der entstehende Cu(II)-Komplex.\n\n- Bi(III): der vorliegende Komplex absorbiert gar nicht, der entstehende gar nicht.\n- Cu(II): der vorliegende Komplex absorbiert sehr stark, der entstehende gar nicht.\n\nZeichne die Titrationskurve und kennzeichne beide Endpunkte.",
+     "ergebnis": "Erst Bi(III): E bleibt gleich. Dann Cu(II): E fällt steil. Danach konstant.",
+     "loesung": [
+      {
+       "titel": "Wer reagiert zuerst?",
+       "text": "Der Komplexbildner reagiert zuerst mit dem Metall, das den **stabileren** Komplex bildet: **Bi(III)**. Erst wenn es verbraucht ist, reagiert Cu(II). Der erste Knick gehört also zu Bi(III), der zweite zu Cu(II)."
+      },
+      {
+       "titel": "Startwert",
+       "text": "Am Anfang liegen nur die ursprünglichen Komplexe vor. Mindestens einer absorbiert: Die Kurve beginnt **über null**."
+      },
+      {
+       "titel": "Steigungen",
+       "text": "In jedem Bereich zählt: Absorption des Produkts minus Absorption des verschwindenden Stoffs.\n\n- **Bereich 1 (Bi(III)):** der vorliegende Komplex absorbiert gar nicht, der entstehende gar nicht. E bleibt gleich.\n- **Bereich 2 (Cu(II)):** der vorliegende Komplex absorbiert sehr stark, der entstehende gar nicht. E fällt steil.\n- **Bereich 3:** Es reagiert nichts mehr, der Komplexbildner selbst absorbiert nicht. E bleibt **konstant** bei etwa null."
+      },
+      {
+       "titel": "Zeichnung",
+       "text": "![Photometrische Titrationskurve](img/g-auf-photo-02.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung enthält ähnliche Konzentrationen an Cu(II)- und Bi(III)-Komplexen. Sie wird mit einem stärkeren Komplexbildner titriert und bei 745 nm photometrisch verfolgt. Der entstehende Bi(III)-Komplex ist stabiler als der entstehende Cu(II)-Komplex.\n\n- Bi(III): der vorliegende Komplex absorbiert schwach, der entstehende gar nicht.\n- Cu(II): der vorliegende Komplex absorbiert sehr stark, der entstehende gar nicht.\n\nZeichne die Titrationskurve und kennzeichne beide Endpunkte.",
+     "ergebnis": "Erst Bi(III): E fällt leicht. Dann Cu(II): E fällt steil. Danach konstant.",
+     "loesung": [
+      {
+       "titel": "Wer reagiert zuerst?",
+       "text": "Der Komplexbildner reagiert zuerst mit dem Metall, das den **stabileren** Komplex bildet: **Bi(III)**. Erst wenn es verbraucht ist, reagiert Cu(II). Der erste Knick gehört also zu Bi(III), der zweite zu Cu(II)."
+      },
+      {
+       "titel": "Startwert",
+       "text": "Am Anfang liegen nur die ursprünglichen Komplexe vor. Mindestens einer absorbiert: Die Kurve beginnt **über null**."
+      },
+      {
+       "titel": "Steigungen",
+       "text": "In jedem Bereich zählt: Absorption des Produkts minus Absorption des verschwindenden Stoffs.\n\n- **Bereich 1 (Bi(III)):** der vorliegende Komplex absorbiert schwach, der entstehende gar nicht. E fällt leicht.\n- **Bereich 2 (Cu(II)):** der vorliegende Komplex absorbiert sehr stark, der entstehende gar nicht. E fällt steil.\n- **Bereich 3:** Es reagiert nichts mehr, der Komplexbildner selbst absorbiert nicht. E bleibt **konstant** bei etwa null."
+      },
+      {
+       "titel": "Zeichnung",
+       "text": "![Photometrische Titrationskurve](img/g-auf-photo-03.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung enthält ähnliche Konzentrationen an Cu(II)- und Bi(III)-Komplexen. Sie wird mit einem stärkeren Komplexbildner titriert und bei 745 nm photometrisch verfolgt. Der entstehende Bi(III)-Komplex ist stabiler als der entstehende Cu(II)-Komplex.\n\n- Bi(III): der vorliegende Komplex absorbiert sehr stark, der entstehende gar nicht.\n- Cu(II): der vorliegende Komplex absorbiert schwach, der entstehende gar nicht.\n\nZeichne die Titrationskurve und kennzeichne beide Endpunkte.",
+     "ergebnis": "Erst Bi(III): E fällt steil. Dann Cu(II): E fällt leicht. Danach konstant.",
+     "loesung": [
+      {
+       "titel": "Wer reagiert zuerst?",
+       "text": "Der Komplexbildner reagiert zuerst mit dem Metall, das den **stabileren** Komplex bildet: **Bi(III)**. Erst wenn es verbraucht ist, reagiert Cu(II). Der erste Knick gehört also zu Bi(III), der zweite zu Cu(II)."
+      },
+      {
+       "titel": "Startwert",
+       "text": "Am Anfang liegen nur die ursprünglichen Komplexe vor. Mindestens einer absorbiert: Die Kurve beginnt **über null**."
+      },
+      {
+       "titel": "Steigungen",
+       "text": "In jedem Bereich zählt: Absorption des Produkts minus Absorption des verschwindenden Stoffs.\n\n- **Bereich 1 (Bi(III)):** der vorliegende Komplex absorbiert sehr stark, der entstehende gar nicht. E fällt steil.\n- **Bereich 2 (Cu(II)):** der vorliegende Komplex absorbiert schwach, der entstehende gar nicht. E fällt leicht.\n- **Bereich 3:** Es reagiert nichts mehr, der Komplexbildner selbst absorbiert nicht. E bleibt **konstant** bei etwa null."
+      },
+      {
+       "titel": "Zeichnung",
+       "text": "![Photometrische Titrationskurve](img/g-auf-photo-04.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung enthält ähnliche Konzentrationen an Cu(II)- und Bi(III)-Komplexen. Sie wird mit einem stärkeren Komplexbildner titriert und bei 745 nm photometrisch verfolgt. Der entstehende Bi(III)-Komplex ist stabiler als der entstehende Cu(II)-Komplex.\n\n- Bi(III): der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark.\n- Cu(II): der vorliegende Komplex absorbiert gar nicht, der entstehende schwach.\n\nZeichne die Titrationskurve und kennzeichne beide Endpunkte.",
+     "ergebnis": "Erst Bi(III): E steigt steil. Dann Cu(II): E steigt leicht. Danach konstant.",
+     "loesung": [
+      {
+       "titel": "Wer reagiert zuerst?",
+       "text": "Der Komplexbildner reagiert zuerst mit dem Metall, das den **stabileren** Komplex bildet: **Bi(III)**. Erst wenn es verbraucht ist, reagiert Cu(II). Der erste Knick gehört also zu Bi(III), der zweite zu Cu(II)."
+      },
+      {
+       "titel": "Startwert",
+       "text": "Am Anfang liegen nur die ursprünglichen Komplexe vor. Keiner absorbiert: **E = 0**."
+      },
+      {
+       "titel": "Steigungen",
+       "text": "In jedem Bereich zählt: Absorption des Produkts minus Absorption des verschwindenden Stoffs.\n\n- **Bereich 1 (Bi(III)):** der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark. E steigt steil.\n- **Bereich 2 (Cu(II)):** der vorliegende Komplex absorbiert gar nicht, der entstehende schwach. E steigt leicht.\n- **Bereich 3:** Es reagiert nichts mehr, der Komplexbildner selbst absorbiert nicht. E bleibt **konstant**."
+      },
+      {
+       "titel": "Zeichnung",
+       "text": "![Photometrische Titrationskurve](img/g-auf-photo-05.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung enthält ähnliche Konzentrationen an Cu(II)- und Bi(III)-Komplexen. Sie wird mit einem stärkeren Komplexbildner titriert und bei 745 nm photometrisch verfolgt. Der entstehende Bi(III)-Komplex ist stabiler als der entstehende Cu(II)-Komplex.\n\n- Bi(III): der vorliegende Komplex absorbiert gar nicht, der entstehende schwach.\n- Cu(II): der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark.\n\nZeichne die Titrationskurve und kennzeichne beide Endpunkte.",
+     "ergebnis": "Erst Bi(III): E steigt leicht. Dann Cu(II): E steigt steil. Danach konstant.",
+     "loesung": [
+      {
+       "titel": "Wer reagiert zuerst?",
+       "text": "Der Komplexbildner reagiert zuerst mit dem Metall, das den **stabileren** Komplex bildet: **Bi(III)**. Erst wenn es verbraucht ist, reagiert Cu(II). Der erste Knick gehört also zu Bi(III), der zweite zu Cu(II)."
+      },
+      {
+       "titel": "Startwert",
+       "text": "Am Anfang liegen nur die ursprünglichen Komplexe vor. Keiner absorbiert: **E = 0**."
+      },
+      {
+       "titel": "Steigungen",
+       "text": "In jedem Bereich zählt: Absorption des Produkts minus Absorption des verschwindenden Stoffs.\n\n- **Bereich 1 (Bi(III)):** der vorliegende Komplex absorbiert gar nicht, der entstehende schwach. E steigt leicht.\n- **Bereich 2 (Cu(II)):** der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark. E steigt steil.\n- **Bereich 3:** Es reagiert nichts mehr, der Komplexbildner selbst absorbiert nicht. E bleibt **konstant**."
+      },
+      {
+       "titel": "Zeichnung",
+       "text": "![Photometrische Titrationskurve](img/g-auf-photo-06.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung enthält ähnliche Konzentrationen an Cu(II)- und Fe(III)-Komplexen. Sie wird mit einem stärkeren Komplexbildner titriert und bei 520 nm photometrisch verfolgt. Der entstehende Fe(III)-Komplex ist stabiler als der entstehende Cu(II)-Komplex.\n\n- Fe(III): der vorliegende Komplex absorbiert sehr stark, der entstehende gar nicht.\n- Cu(II): der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark.\n\nZeichne die Titrationskurve und kennzeichne beide Endpunkte.",
+     "ergebnis": "Erst Fe(III): E fällt steil. Dann Cu(II): E steigt steil. Danach konstant.",
+     "loesung": [
+      {
+       "titel": "Wer reagiert zuerst?",
+       "text": "Der Komplexbildner reagiert zuerst mit dem Metall, das den **stabileren** Komplex bildet: **Fe(III)**. Erst wenn es verbraucht ist, reagiert Cu(II). Der erste Knick gehört also zu Fe(III), der zweite zu Cu(II)."
+      },
+      {
+       "titel": "Startwert",
+       "text": "Am Anfang liegen nur die ursprünglichen Komplexe vor. Mindestens einer absorbiert: Die Kurve beginnt **über null**."
+      },
+      {
+       "titel": "Steigungen",
+       "text": "In jedem Bereich zählt: Absorption des Produkts minus Absorption des verschwindenden Stoffs.\n\n- **Bereich 1 (Fe(III)):** der vorliegende Komplex absorbiert sehr stark, der entstehende gar nicht. E fällt steil.\n- **Bereich 2 (Cu(II)):** der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark. E steigt steil.\n- **Bereich 3:** Es reagiert nichts mehr, der Komplexbildner selbst absorbiert nicht. E bleibt **konstant**."
+      },
+      {
+       "titel": "Zeichnung",
+       "text": "![Photometrische Titrationskurve](img/g-auf-photo-07.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung enthält ähnliche Konzentrationen an Co(II)- und Ni(II)-Komplexen. Sie wird mit einem stärkeren Komplexbildner titriert und bei 600 nm photometrisch verfolgt. Der entstehende Ni(II)-Komplex ist stabiler als der entstehende Co(II)-Komplex.\n\n- Ni(II): der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark.\n- Co(II): der vorliegende Komplex absorbiert sehr stark, der entstehende schwach.\n\nZeichne die Titrationskurve und kennzeichne beide Endpunkte.",
+     "ergebnis": "Erst Ni(II): E steigt steil. Dann Co(II): E fällt steil. Danach konstant.",
+     "loesung": [
+      {
+       "titel": "Wer reagiert zuerst?",
+       "text": "Der Komplexbildner reagiert zuerst mit dem Metall, das den **stabileren** Komplex bildet: **Ni(II)**. Erst wenn es verbraucht ist, reagiert Co(II). Der erste Knick gehört also zu Ni(II), der zweite zu Co(II)."
+      },
+      {
+       "titel": "Startwert",
+       "text": "Am Anfang liegen nur die ursprünglichen Komplexe vor. Mindestens einer absorbiert: Die Kurve beginnt **über null**."
+      },
+      {
+       "titel": "Steigungen",
+       "text": "In jedem Bereich zählt: Absorption des Produkts minus Absorption des verschwindenden Stoffs.\n\n- **Bereich 1 (Ni(II)):** der vorliegende Komplex absorbiert gar nicht, der entstehende sehr stark. E steigt steil.\n- **Bereich 2 (Co(II)):** der vorliegende Komplex absorbiert sehr stark, der entstehende schwach. E fällt steil.\n- **Bereich 3:** Es reagiert nichts mehr, der Komplexbildner selbst absorbiert nicht. E bleibt **konstant**."
+      },
+      {
+       "titel": "Zeichnung",
+       "text": "![Photometrische Titrationskurve](img/g-auf-photo-08.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "25,0 mL einer Lösung mit Bi³⁺ und Cu²⁺ werden mit EDTA (c = 0,0100 mol/L) titriert, photometrisch bei 745 nm. Der Bi-EDTA-Komplex ist stabiler und absorbiert nicht, der Cu-EDTA-Komplex absorbiert stark. Die Extinktion bleibt bis 6,20 mL null, steigt dann linear und ist ab 14,80 mL konstant.\n\nBerechne die Massenkonzentrationen in mg/L (M(Bi) = 208,98, M(Cu) = 63,55 g/mol).",
+     "ergebnis": "Bi: 518 mg/L, Cu: 219 mg/L",
+     "loesung": [
+      {
+       "titel": "Endpunkte zuordnen",
+       "text": "Bi³⁺ reagiert zuerst (stabilerer Komplex), sein Komplex ist bei 745 nm unsichtbar. Solange E = 0 ist, wird Bi³⁺ titriert: $V_1 = 6{,}20$ mL.\n\nDer Anstieg gehört zu Cu²⁺. Er verbraucht nur die **Differenz**: $V_2 - V_1 = 8{,}60$ mL."
+      },
+      {
+       "titel": "Stoffmengen",
+       "text": "EDTA bindet Metallionen immer 1:1.\n\n$$\\begin{aligned} n(\\mathrm{Bi}) &= 6{,}20\\,\\mathrm{mL}\\cdot 0{,}0100\\,\\mathrm{mol/L} \\\\ &= 0{,}0620\\,\\mathrm{mmol} \\end{aligned}$$\n\n$$n(\\mathrm{Cu}) = 8{,}60\\cdot 0{,}0100 = 0{,}0860\\,\\mathrm{mmol}$$"
+      },
+      {
+       "titel": "Massenkonzentration",
+       "text": "$$\\begin{aligned} \\beta(\\mathrm{Bi}) &= \\frac{0{,}0620\\,\\mathrm{mmol}\\cdot 208{,}98\\,\\mathrm{mg/mmol}}{0{,}0250\\,\\mathrm{L}} \\\\ &= \\underline{518\\,\\mathrm{mg/L}} \\end{aligned}$$\n\n$$\\beta(\\mathrm{Cu}) = \\frac{0{,}0860\\cdot 63{,}55}{0{,}0250} = \\underline{219\\,\\mathrm{mg/L}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "50,0 mL einer Lösung mit Bi³⁺ und Cu²⁺ werden mit EDTA (c = 0,0200 mol/L) titriert, photometrisch bei 745 nm. Der Bi-EDTA-Komplex ist stabiler und absorbiert nicht, der Cu-EDTA-Komplex absorbiert stark. Die Extinktion bleibt bis 4,35 mL null, steigt dann linear und ist ab 12,10 mL konstant.\n\nBerechne die Massenkonzentrationen in mg/L (M(Bi) = 208,98, M(Cu) = 63,55 g/mol).",
+     "ergebnis": "Bi: 364 mg/L, Cu: 197 mg/L",
+     "loesung": [
+      {
+       "titel": "Endpunkte zuordnen",
+       "text": "Bi³⁺ reagiert zuerst (stabilerer Komplex), sein Komplex ist bei 745 nm unsichtbar. Solange E = 0 ist, wird Bi³⁺ titriert: $V_1 = 4{,}35$ mL.\n\nDer Anstieg gehört zu Cu²⁺. Er verbraucht nur die **Differenz**: $V_2 - V_1 = 7{,}75$ mL."
+      },
+      {
+       "titel": "Stoffmengen",
+       "text": "EDTA bindet Metallionen immer 1:1.\n\n$$\\begin{aligned} n(\\mathrm{Bi}) &= 4{,}35\\,\\mathrm{mL}\\cdot 0{,}0200\\,\\mathrm{mol/L} \\\\ &= 0{,}0870\\,\\mathrm{mmol} \\end{aligned}$$\n\n$$n(\\mathrm{Cu}) = 7{,}75\\cdot 0{,}0200 = 0{,}155\\,\\mathrm{mmol}$$"
+      },
+      {
+       "titel": "Massenkonzentration",
+       "text": "$$\\begin{aligned} \\beta(\\mathrm{Bi}) &= \\frac{0{,}0870\\,\\mathrm{mmol}\\cdot 208{,}98\\,\\mathrm{mg/mmol}}{0{,}0500\\,\\mathrm{L}} \\\\ &= \\underline{364\\,\\mathrm{mg/L}} \\end{aligned}$$\n\n$$\\beta(\\mathrm{Cu}) = \\frac{0{,}155\\cdot 63{,}55}{0{,}0500} = \\underline{197\\,\\mathrm{mg/L}}$$"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA08",
+   "titel": "BET: Oberfläche aus der Isotherme",
+   "gruppe": "Chromatographie und Adsorption",
+   "info": "3× in Klausuren (Rechnung erläutern) · 5–6 P",
+   "rezept": "MGR08",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Aus der N₂-Isotherme eines Katalysators (0,500 g) liest man am Punkt B ein Monoschichtvolumen von 25,0 cm³ ab. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBerechne die spezifische Oberfläche in m²/g.",
+     "ergebnis": "ca. 220 m²/g",
+     "loesung": [
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{25{,}00\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 1{,}12\\cdot10^{-3}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 1{,}12\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 110\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{110\\,\\mathrm{m^2}}{0{,}500\\,\\mathrm{g}} = \\underline{220\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Aus der N₂-Isotherme eines Katalysators (0,400 g) liest man am Punkt B ein Monoschichtvolumen von 62,0 cm³ ab. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBerechne die spezifische Oberfläche in m²/g.",
+     "ergebnis": "ca. 683 m²/g",
+     "loesung": [
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{62{,}00\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 2{,}77\\cdot10^{-3}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 2{,}77\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 273\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{273\\,\\mathrm{m^2}}{0{,}400\\,\\mathrm{g}} = \\underline{683\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Aus der N₂-Isotherme eines Katalysators (1,20 g) liest man am Punkt B ein Monoschichtvolumen von 9,40 cm³ ab. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBerechne die spezifische Oberfläche in m²/g.",
+     "ergebnis": "ca. 34,5 m²/g",
+     "loesung": [
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{9{,}400\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 4{,}19\\cdot10^{-4}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 4{,}19\\cdot10^{-4}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 41{,}4\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{41{,}4\\,\\mathrm{m^2}}{1{,}20\\,\\mathrm{g}} = \\underline{34{,}5\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Die BET-Auftragung p/[V(ads)·(p₀–p)] gegen p/p₀ für 0,250 g Probe ergibt eine Gerade mit Steigung a = 0,02950 cm⁻³ und Achsenabschnitt b = 0,00030 cm⁻³. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBerechne das Monoschichtvolumen, die BET-Konstante C und die spezifische Oberfläche.",
+     "ergebnis": "V(m) ≈ 33,6 cm³, C ≈ 99, A ≈ 591 m²/g",
+     "loesung": [
+      {
+       "titel": "Monoschichtvolumen und C",
+       "text": "Steigung $a = \\frac{C-1}{C V_m}$, Achsenabschnitt $b = \\frac{1}{C V_m}$. Addiert man beide, kürzt sich C heraus:\n\n$$\\begin{aligned} &a + b \\\\ &\\quad = \\frac{1}{V_m}\\ \\\\ &\\quad \\Rightarrow\\ V_m = \\frac{1}{2{,}980\\cdot10^{-2}\\,\\mathrm{cm^{-3}}} = 33{,}6\\,\\mathrm{cm^3} \\end{aligned}$$\n\n$$C = \\frac{a}{b} + 1 = 99$$\n\nGroßes C: Die erste Schicht ist viel fester gebunden als die weiteren."
+      },
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{33{,}56\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 1{,}50\\cdot10^{-3}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 1{,}50\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 148\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{148\\,\\mathrm{m^2}}{0{,}250\\,\\mathrm{g}} = \\underline{591\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Die BET-Auftragung p/[V(ads)·(p₀–p)] gegen p/p₀ für 0,600 g Probe ergibt eine Gerade mit Steigung a = 0,00860 cm⁻³ und Achsenabschnitt b = 0,00009 cm⁻³. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBerechne das Monoschichtvolumen, die BET-Konstante C und die spezifische Oberfläche.",
+     "ergebnis": "V(m) ≈ 115 cm³, C ≈ 97, A ≈ 845 m²/g",
+     "loesung": [
+      {
+       "titel": "Monoschichtvolumen und C",
+       "text": "Steigung $a = \\frac{C-1}{C V_m}$, Achsenabschnitt $b = \\frac{1}{C V_m}$. Addiert man beide, kürzt sich C heraus:\n\n$$\\begin{aligned} &a + b \\\\ &\\quad = \\frac{1}{V_m}\\ \\\\ &\\quad \\Rightarrow\\ V_m = \\frac{1}{8{,}690\\cdot10^{-3}\\,\\mathrm{cm^{-3}}} = 115\\,\\mathrm{cm^3} \\end{aligned}$$\n\n$$C = \\frac{a}{b} + 1 = 97$$\n\nGroßes C: Die erste Schicht ist viel fester gebunden als die weiteren."
+      },
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{115{,}1\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 5{,}13\\cdot10^{-3}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 5{,}13\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 507\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{507\\,\\mathrm{m^2}}{0{,}600\\,\\mathrm{g}} = \\underline{845\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Die BET-Auftragung p/[V(ads)·(p₀–p)] gegen p/p₀ für 0,800 g Probe ergibt eine Gerade mit Steigung a = 0,11200 cm⁻³ und Achsenabschnitt b = 0,00140 cm⁻³. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBerechne das Monoschichtvolumen, die BET-Konstante C und die spezifische Oberfläche.",
+     "ergebnis": "V(m) ≈ 8,82 cm³, C ≈ 81, A ≈ 48,6 m²/g",
+     "loesung": [
+      {
+       "titel": "Monoschichtvolumen und C",
+       "text": "Steigung $a = \\frac{C-1}{C V_m}$, Achsenabschnitt $b = \\frac{1}{C V_m}$. Addiert man beide, kürzt sich C heraus:\n\n$$\\begin{aligned} &a + b \\\\ &\\quad = \\frac{1}{V_m}\\ \\\\ &\\quad \\Rightarrow\\ V_m = \\frac{1}{1{,}134\\cdot10^{-1}\\,\\mathrm{cm^{-3}}} = 8{,}82\\,\\mathrm{cm^3} \\end{aligned}$$\n\n$$C = \\frac{a}{b} + 1 = 81$$\n\nGroßes C: Die erste Schicht ist viel fester gebunden als die weiteren."
+      },
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{8{,}818\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 3{,}93\\cdot10^{-4}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 3{,}93\\cdot10^{-4}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 38{,}9\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{38{,}9\\,\\mathrm{m^2}}{0{,}800\\,\\mathrm{g}} = \\underline{48{,}6\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Die BET-Auftragung p/[V(ads)·(p₀–p)] gegen p/p₀ für 1,10 g Probe ergibt eine Gerade mit Steigung a = 0,00545 cm⁻³ und Achsenabschnitt b = 0,00006 cm⁻³. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBerechne das Monoschichtvolumen, die BET-Konstante C und die spezifische Oberfläche.",
+     "ergebnis": "V(m) ≈ 181 cm³, C ≈ 92, A ≈ 727 m²/g",
+     "loesung": [
+      {
+       "titel": "Monoschichtvolumen und C",
+       "text": "Steigung $a = \\frac{C-1}{C V_m}$, Achsenabschnitt $b = \\frac{1}{C V_m}$. Addiert man beide, kürzt sich C heraus:\n\n$$\\begin{aligned} &a + b \\\\ &\\quad = \\frac{1}{V_m}\\ \\\\ &\\quad \\Rightarrow\\ V_m = \\frac{1}{5{,}510\\cdot10^{-3}\\,\\mathrm{cm^{-3}}} = 181\\,\\mathrm{cm^3} \\end{aligned}$$\n\n$$C = \\frac{a}{b} + 1 = 92$$\n\nGroßes C: Die erste Schicht ist viel fester gebunden als die weiteren."
+      },
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{181{,}5\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 8{,}10\\cdot10^{-3}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 8{,}10\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 800\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{800\\,\\mathrm{m^2}}{1{,}10\\,\\mathrm{g}} = \\underline{727\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "N₂-Physisorption an 0,400 g Probe. Gemessen: V(ads) = 45,70 cm³ bei p/p₀ = 0,10 und V(ads) = 62,70 cm³ bei p/p₀ = 0,30. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBestimme mit der BET-Gleichung V(m), C und die spezifische Oberfläche.",
+     "ergebnis": "V(m) ≈ 44,9 cm³, C ≈ 97, A ≈ 495 m²/g",
+     "loesung": [
+      {
+       "titel": "Werte in die BET-Form umrechnen",
+       "text": "Zähler und Nenner durch $p_0$ teilen, dann braucht man nur $x = p/p_0$:\n\n$$y = \\frac{p}{V_\\mathrm{ads}(p_0-p)} = \\frac{x}{V_\\mathrm{ads}(1-x)}$$\n\n$$y_1 = \\frac{0{,}10}{45{,}70\\cdot 0{,}90} = 2{,}431\\cdot10^{-3}\\,\\mathrm{cm^{-3}}$$\n\n$$y_2 = \\frac{0{,}30}{62{,}70\\cdot 0{,}70} = 6{,}835\\cdot10^{-3}\\,\\mathrm{cm^{-3}}$$\n\nBeide Punkte liegen im linearen Bereich 0,05 bis 0,35."
+      },
+      {
+       "titel": "Steigung und Achsenabschnitt",
+       "text": "$$a = \\frac{y_2-y_1}{x_2-x_1} = 2{,}202\\cdot10^{-2}\\,\\mathrm{cm^{-3}}$$\n\n$$b = y_1 - a\\cdot x_1 = 2{,}29\\cdot10^{-4}\\,\\mathrm{cm^{-3}}$$"
+      },
+      {
+       "titel": "Monoschichtvolumen und C",
+       "text": "Steigung $a = \\frac{C-1}{C V_m}$, Achsenabschnitt $b = \\frac{1}{C V_m}$. Addiert man beide, kürzt sich C heraus:\n\n$$\\begin{aligned} &a + b \\\\ &\\quad = \\frac{1}{V_m}\\ \\\\ &\\quad \\Rightarrow\\ V_m = \\frac{1}{2{,}225\\cdot10^{-2}\\,\\mathrm{cm^{-3}}} = 44{,}9\\,\\mathrm{cm^3} \\end{aligned}$$\n\n$$C = \\frac{a}{b} + 1 = 97$$\n\nGroßes C: Die erste Schicht ist viel fester gebunden als die weiteren."
+      },
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{44{,}95\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 2{,}01\\cdot10^{-3}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 2{,}01\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 198\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{198\\,\\mathrm{m^2}}{0{,}400\\,\\mathrm{g}} = \\underline{495\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "N₂-Physisorption an 0,350 g Probe. Gemessen: V(ads) = 16,40 cm³ bei p/p₀ = 0,080 und V(ads) = 22,90 cm³ bei p/p₀ = 0,25. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBestimme mit der BET-Gleichung V(m), C und die spezifische Oberfläche.",
+     "ergebnis": "V(m) ≈ 18,1 cm³, C ≈ 58, A ≈ 227 m²/g",
+     "loesung": [
+      {
+       "titel": "Werte in die BET-Form umrechnen",
+       "text": "Zähler und Nenner durch $p_0$ teilen, dann braucht man nur $x = p/p_0$:\n\n$$y = \\frac{p}{V_\\mathrm{ads}(p_0-p)} = \\frac{x}{V_\\mathrm{ads}(1-x)}$$\n\n$$y_1 = \\frac{0{,}080}{16{,}40\\cdot 0{,}92} = 5{,}302\\cdot10^{-3}\\,\\mathrm{cm^{-3}}$$\n\n$$y_2 = \\frac{0{,}25}{22{,}90\\cdot 0{,}75} = 1{,}456\\cdot10^{-2}\\,\\mathrm{cm^{-3}}$$\n\nBeide Punkte liegen im linearen Bereich 0,05 bis 0,35."
+      },
+      {
+       "titel": "Steigung und Achsenabschnitt",
+       "text": "$$a = \\frac{y_2-y_1}{x_2-x_1} = 5{,}443\\cdot10^{-2}\\,\\mathrm{cm^{-3}}$$\n\n$$b = y_1 - a\\cdot x_1 = 9{,}47\\cdot10^{-4}\\,\\mathrm{cm^{-3}}$$"
+      },
+      {
+       "titel": "Monoschichtvolumen und C",
+       "text": "Steigung $a = \\frac{C-1}{C V_m}$, Achsenabschnitt $b = \\frac{1}{C V_m}$. Addiert man beide, kürzt sich C heraus:\n\n$$\\begin{aligned} &a + b \\\\ &\\quad = \\frac{1}{V_m}\\ \\\\ &\\quad \\Rightarrow\\ V_m = \\frac{1}{5{,}538\\cdot10^{-2}\\,\\mathrm{cm^{-3}}} = 18{,}1\\,\\mathrm{cm^3} \\end{aligned}$$\n\n$$C = \\frac{a}{b} + 1 = 58$$\n\nGroßes C: Die erste Schicht ist viel fester gebunden als die weiteren."
+      },
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{18{,}06\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 8{,}06\\cdot10^{-4}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 8{,}06\\cdot10^{-4}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 79{,}6\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{79{,}6\\,\\mathrm{m^2}}{0{,}350\\,\\mathrm{g}} = \\underline{227\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "N₂-Physisorption an 0,600 g Probe. Gemessen: V(ads) = 114,8 cm³ bei p/p₀ = 0,060 und V(ads) = 163,7 cm³ bei p/p₀ = 0,28. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBestimme mit der BET-Gleichung V(m), C und die spezifische Oberfläche.",
+     "ergebnis": "V(m) ≈ 120 cm³, C ≈ 140, A ≈ 882 m²/g",
+     "loesung": [
+      {
+       "titel": "Werte in die BET-Form umrechnen",
+       "text": "Zähler und Nenner durch $p_0$ teilen, dann braucht man nur $x = p/p_0$:\n\n$$y = \\frac{p}{V_\\mathrm{ads}(p_0-p)} = \\frac{x}{V_\\mathrm{ads}(1-x)}$$\n\n$$y_1 = \\frac{0{,}060}{114{,}8\\cdot 0{,}94} = 5{,}560\\cdot10^{-4}\\,\\mathrm{cm^{-3}}$$\n\n$$y_2 = \\frac{0{,}28}{163{,}7\\cdot 0{,}72} = 2{,}376\\cdot10^{-3}\\,\\mathrm{cm^{-3}}$$\n\nBeide Punkte liegen im linearen Bereich 0,05 bis 0,35."
+      },
+      {
+       "titel": "Steigung und Achsenabschnitt",
+       "text": "$$a = \\frac{y_2-y_1}{x_2-x_1} = 8{,}271\\cdot10^{-3}\\,\\mathrm{cm^{-3}}$$\n\n$$b = y_1 - a\\cdot x_1 = 5{,}98\\cdot10^{-5}\\,\\mathrm{cm^{-3}}$$"
+      },
+      {
+       "titel": "Monoschichtvolumen und C",
+       "text": "Steigung $a = \\frac{C-1}{C V_m}$, Achsenabschnitt $b = \\frac{1}{C V_m}$. Addiert man beide, kürzt sich C heraus:\n\n$$\\begin{aligned} &a + b \\\\ &\\quad = \\frac{1}{V_m}\\ \\\\ &\\quad \\Rightarrow\\ V_m = \\frac{1}{8{,}331\\cdot10^{-3}\\,\\mathrm{cm^{-3}}} = 120\\,\\mathrm{cm^3} \\end{aligned}$$\n\n$$C = \\frac{a}{b} + 1 = 140$$\n\nGroßes C: Die erste Schicht ist viel fester gebunden als die weiteren."
+      },
+      {
+       "titel": "Stoffmenge der Monoschicht",
+       "text": "$V_m$ ist auf Normbedingungen bezogen (0 °C, 1,013 bar), dort hat 1 mol Gas 22 414 cm³:\n\n$$n_m = \\frac{120{,}0\\,\\mathrm{cm^3}}{22\\,414\\,\\mathrm{cm^3/mol}} = 5{,}36\\cdot10^{-3}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 5{,}36\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 529\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{529\\,\\mathrm{m^2}}{0{,}600\\,\\mathrm{g}} = \\underline{882\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA09",
+   "titel": "Adsorbierte Gasmenge aus zwei Drücken",
+   "gruppe": "Chromatographie und Adsorption",
+   "info": "1× in Klausuren (WiSe 21/22) · 6 P",
+   "rezept": "MGR08",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Volumetrische Adsorptionsmessung bei 298 K: In V(II) = 100 cm³ wird Gas bis p₁ = 50,0 kPa dosiert. Nach dem Öffnen von Hahn 1 verteilt es sich auch auf V(I) = 60 cm³ mit dem Adsorbens. Im Gleichgewicht ist p₂ = 12,0 kPa.\n\nWie viel mol Gas sind adsorbiert?",
+     "ergebnis": "n(ads) ≈ 1,24·10⁻³ mol",
+     "loesung": [
+      {
+       "titel": "Gesamte Gasmenge (vor dem Öffnen)",
+       "text": "Das Gas ist nur in V(II). Ideales Gasgesetz mit Pa und m³:\n\n$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{p_1 V_\\mathrm{II}}{R T} \\\\ &= \\frac{50\\,000\\,\\mathrm{Pa}\\cdot 1{,}00\\cdot10^{-4}\\,\\mathrm{m^3}}{8{,}314\\cdot 298\\,\\mathrm{J/mol}} \\\\ &= 2{,}018\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Rest in der Gasphase (nach Gleichgewicht)",
+       "text": "Jetzt steht das Gas in **beiden** Volumina, zusammen 160 cm³:\n\n$$\\begin{aligned} n_\\mathrm{Gas} &= \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T} \\\\ &= \\frac{12\\,000\\cdot 1{,}60\\cdot10^{-4}}{8{,}314\\cdot 298}\\,\\mathrm{mol} \\\\ &= 7{,}750\\cdot10^{-4}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Adsorbierte Menge",
+       "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{1{,}24\\cdot10^{-3}\\,\\mathrm{mol}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Volumetrische Adsorptionsmessung bei 300 K: In V(II) = 120 cm³ wird Gas bis p₁ = 80,0 kPa dosiert. Nach dem Öffnen von Hahn 1 verteilt es sich auch auf V(I) = 40 cm³ mit dem Adsorbens. Im Gleichgewicht ist p₂ = 25,0 kPa.\n\nWie viel mol Gas sind adsorbiert?",
+     "ergebnis": "n(ads) ≈ 2,25·10⁻³ mol",
+     "loesung": [
+      {
+       "titel": "Gesamte Gasmenge (vor dem Öffnen)",
+       "text": "Das Gas ist nur in V(II). Ideales Gasgesetz mit Pa und m³:\n\n$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{p_1 V_\\mathrm{II}}{R T} \\\\ &= \\frac{80\\,000\\,\\mathrm{Pa}\\cdot 1{,}20\\cdot10^{-4}\\,\\mathrm{m^3}}{8{,}314\\cdot 300\\,\\mathrm{J/mol}} \\\\ &= 3{,}849\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Rest in der Gasphase (nach Gleichgewicht)",
+       "text": "Jetzt steht das Gas in **beiden** Volumina, zusammen 160 cm³:\n\n$$\\begin{aligned} n_\\mathrm{Gas} &= \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T} \\\\ &= \\frac{25\\,000\\cdot 1{,}60\\cdot10^{-4}}{8{,}314\\cdot 300}\\,\\mathrm{mol} \\\\ &= 1{,}604\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Adsorbierte Menge",
+       "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{2{,}25\\cdot10^{-3}\\,\\mathrm{mol}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Volumetrische Adsorptionsmessung bei 298 K: In V(II) = 100 cm³ wird Gas bis p₁ = 60,0 kPa dosiert. Nach dem Öffnen von Hahn 1 verteilt es sich auch auf V(I) = 50 cm³ mit dem Adsorbens. Im Gleichgewicht ist p₂ = 15,0 kPa.\n\nBerechne die adsorbierte Stoffmenge, auch bezogen auf 0,800 g Adsorbens.",
+     "ergebnis": "n(ads) ≈ 1,51·10⁻³ mol, 1,89 mmol/g",
+     "loesung": [
+      {
+       "titel": "Gesamte Gasmenge (vor dem Öffnen)",
+       "text": "Das Gas ist nur in V(II). Ideales Gasgesetz mit Pa und m³:\n\n$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{p_1 V_\\mathrm{II}}{R T} \\\\ &= \\frac{60\\,000\\,\\mathrm{Pa}\\cdot 1{,}00\\cdot10^{-4}\\,\\mathrm{m^3}}{8{,}314\\cdot 298\\,\\mathrm{J/mol}} \\\\ &= 2{,}422\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Rest in der Gasphase (nach Gleichgewicht)",
+       "text": "Jetzt steht das Gas in **beiden** Volumina, zusammen 150 cm³:\n\n$$\\begin{aligned} n_\\mathrm{Gas} &= \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T} \\\\ &= \\frac{15\\,000\\cdot 1{,}50\\cdot10^{-4}}{8{,}314\\cdot 298}\\,\\mathrm{mol} \\\\ &= 9{,}081\\cdot10^{-4}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Adsorbierte Menge",
+       "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{1{,}51\\cdot10^{-3}\\,\\mathrm{mol}}$$"
+      },
+      {
+       "titel": "Auf die Masse beziehen",
+       "text": "$$\\frac{n_\\mathrm{ads}}{m} = \\frac{1{,}51\\cdot10^{-3}}{0{,}800} = \\underline{1{,}89\\,\\mathrm{mmol/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Volumetrische Adsorptionsmessung bei 303 K: In V(II) = 120 cm³ wird Gas bis p₁ = 40,0 kPa dosiert. Nach dem Öffnen von Hahn 1 verteilt es sich auch auf V(I) = 80 cm³ mit dem Adsorbens. Im Gleichgewicht ist p₂ = 9,00 kPa.\n\nBerechne die adsorbierte Stoffmenge, auch bezogen auf 1,50 g Adsorbens.",
+     "ergebnis": "n(ads) ≈ 1,19·10⁻³ mol, 0,794 mmol/g",
+     "loesung": [
+      {
+       "titel": "Gesamte Gasmenge (vor dem Öffnen)",
+       "text": "Das Gas ist nur in V(II). Ideales Gasgesetz mit Pa und m³:\n\n$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{p_1 V_\\mathrm{II}}{R T} \\\\ &= \\frac{40\\,000\\,\\mathrm{Pa}\\cdot 1{,}20\\cdot10^{-4}\\,\\mathrm{m^3}}{8{,}314\\cdot 303\\,\\mathrm{J/mol}} \\\\ &= 1{,}905\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Rest in der Gasphase (nach Gleichgewicht)",
+       "text": "Jetzt steht das Gas in **beiden** Volumina, zusammen 200 cm³:\n\n$$\\begin{aligned} n_\\mathrm{Gas} &= \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T} \\\\ &= \\frac{9000\\cdot 2{,}00\\cdot10^{-4}}{8{,}314\\cdot 303}\\,\\mathrm{mol} \\\\ &= 7{,}145\\cdot10^{-4}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Adsorbierte Menge",
+       "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{1{,}19\\cdot10^{-3}\\,\\mathrm{mol}}$$"
+      },
+      {
+       "titel": "Auf die Masse beziehen",
+       "text": "$$\\frac{n_\\mathrm{ads}}{m} = \\frac{1{,}19\\cdot10^{-3}}{1{,}50} = \\underline{0{,}794\\,\\mathrm{mmol/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Volumetrische Adsorptionsmessung bei 298 K: In V(II) = 150 cm³ wird Gas bis p₁ = 95,0 kPa dosiert. Nach dem Öffnen von Hahn 1 verteilt es sich auch auf V(I) = 75 cm³ mit dem Adsorbens. Im Gleichgewicht ist p₂ = 30,0 kPa.\n\nBerechne die adsorbierte Stoffmenge, auch bezogen auf 2,00 g Adsorbens.",
+     "ergebnis": "n(ads) ≈ 3,03·10⁻³ mol, 1,51 mmol/g",
+     "loesung": [
+      {
+       "titel": "Gesamte Gasmenge (vor dem Öffnen)",
+       "text": "Das Gas ist nur in V(II). Ideales Gasgesetz mit Pa und m³:\n\n$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{p_1 V_\\mathrm{II}}{R T} \\\\ &= \\frac{95\\,000\\,\\mathrm{Pa}\\cdot 1{,}50\\cdot10^{-4}\\,\\mathrm{m^3}}{8{,}314\\cdot 298\\,\\mathrm{J/mol}} \\\\ &= 5{,}752\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Rest in der Gasphase (nach Gleichgewicht)",
+       "text": "Jetzt steht das Gas in **beiden** Volumina, zusammen 225 cm³:\n\n$$\\begin{aligned} n_\\mathrm{Gas} &= \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T} \\\\ &= \\frac{30\\,000\\cdot 2{,}25\\cdot10^{-4}}{8{,}314\\cdot 298}\\,\\mathrm{mol} \\\\ &= 2{,}724\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Adsorbierte Menge",
+       "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{3{,}03\\cdot10^{-3}\\,\\mathrm{mol}}$$"
+      },
+      {
+       "titel": "Auf die Masse beziehen",
+       "text": "$$\\frac{n_\\mathrm{ads}}{m} = \\frac{3{,}03\\cdot10^{-3}}{2{,}00} = \\underline{1{,}51\\,\\mathrm{mmol/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Volumetrische Adsorptionsmessung bei 77 K: In V(II) = 100 cm³ wird Gas bis p₁ = 30,0 kPa dosiert. Nach dem Öffnen von Hahn 1 verteilt es sich auch auf V(I) = 50 cm³ mit dem Adsorbens. Im Gleichgewicht ist p₂ = 4,00 kPa.\n\nDie Monoschicht ist dabei gerade vollständig (Gas: N₂, σ = 16,4 Å², Einwaage 0,500 g). Berechne n(ads) und die spezifische Oberfläche.",
+     "ergebnis": "n(ads) ≈ 3,75·10⁻³ mol, 741 m²/g",
+     "loesung": [
+      {
+       "titel": "Gesamte Gasmenge (vor dem Öffnen)",
+       "text": "Das Gas ist nur in V(II). Ideales Gasgesetz mit Pa und m³:\n\n$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{p_1 V_\\mathrm{II}}{R T} \\\\ &= \\frac{30\\,000\\,\\mathrm{Pa}\\cdot 1{,}00\\cdot10^{-4}\\,\\mathrm{m^3}}{8{,}314\\cdot 77\\,\\mathrm{J/mol}} \\\\ &= 4{,}686\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Rest in der Gasphase (nach Gleichgewicht)",
+       "text": "Jetzt steht das Gas in **beiden** Volumina, zusammen 150 cm³:\n\n$$\\begin{aligned} n_\\mathrm{Gas} &= \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T} \\\\ &= \\frac{4000\\cdot 1{,}50\\cdot10^{-4}}{8{,}314\\cdot 77}\\,\\mathrm{mol} \\\\ &= 9{,}372\\cdot10^{-4}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Adsorbierte Menge",
+       "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{3{,}75\\cdot10^{-3}\\,\\mathrm{mol}}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "$$\\begin{aligned} A &= n\\cdot N_A\\cdot\\sigma \\\\ &= 3{,}75\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 370\\,\\mathrm{m^2} \\end{aligned}$$\n\n$$\\frac{A}{m} = \\underline{741\\,\\mathrm{m^2/g}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Volumetrische Adsorptionsmessung bei 298 K: In V(II) = 100 cm³ wird Gas bis p₁ = 60,0 kPa dosiert. Nach dem Öffnen von Hahn 1 verteilt es sich auch auf V(I) = 50 cm³ mit dem Adsorbens. Im Gleichgewicht ist p₂ = 18,0 kPa.\n\na) Wie viel ist adsorbiert?\n\nb) Hahn 1 wird geschlossen, V(II) neu mit Gas bei 80,0 kPa gefüllt (vorher evakuiert) und Hahn 1 wieder geöffnet. Neuer Gleichgewichtsdruck: 35,0 kPa. Wie viel ist jetzt insgesamt adsorbiert?",
+     "ergebnis": "a) 1,33·10⁻³ mol, b) 2,81·10⁻³ mol",
+     "loesung": [
+      {
+       "titel": "Gesamte Gasmenge (vor dem Öffnen)",
+       "text": "Das Gas ist nur in V(II). Ideales Gasgesetz mit Pa und m³:\n\n$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{p_1 V_\\mathrm{II}}{R T} \\\\ &= \\frac{60\\,000\\,\\mathrm{Pa}\\cdot 1{,}00\\cdot10^{-4}\\,\\mathrm{m^3}}{8{,}314\\cdot 298\\,\\mathrm{J/mol}} \\\\ &= 2{,}422\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Rest in der Gasphase (nach Gleichgewicht)",
+       "text": "Jetzt steht das Gas in **beiden** Volumina, zusammen 150 cm³:\n\n$$\\begin{aligned} n_\\mathrm{Gas} &= \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T} \\\\ &= \\frac{18\\,000\\cdot 1{,}50\\cdot10^{-4}}{8{,}314\\cdot 298}\\,\\mathrm{mol} \\\\ &= 1{,}090\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Adsorbierte Menge",
+       "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{1{,}33\\cdot10^{-3}\\,\\mathrm{mol}}$$"
+      },
+      {
+       "titel": "Zweite Dosis: was ist schon da?",
+       "text": "Hahn 1 wird geschlossen. In V(I) bleiben das Adsorbat ($n_\\mathrm{ads}$) und das Restgas bei p₂:\n\n$$n_\\mathrm{I} = \\frac{18\\,000\\cdot 5{,}00\\cdot10^{-5}}{8{,}314\\cdot 298} = 3{,}63\\cdot10^{-4}\\,\\mathrm{mol}$$\n\nNeu in V(II) bei 80,0 kPa:\n\n$$n_\\mathrm{neu} = 3{,}229\\cdot10^{-3}\\,\\mathrm{mol}$$\n\nZusammen: $n_\\mathrm{ges,2} = 4{,}924\\cdot10^{-3}$ mol"
+      },
+      {
+       "titel": "Zweites Gleichgewicht",
+       "text": "$$\\begin{aligned} n_\\mathrm{Gas,2} &= \\frac{35\\,000\\cdot 1{,}50\\cdot10^{-4}}{8{,}314\\cdot 298} \\\\ &= 2{,}119\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$\\begin{aligned} n_\\mathrm{ads,2} &= 4{,}924\\cdot10^{-3} - 2{,}119\\cdot10^{-3} \\\\ &= \\underline{2{,}81\\cdot10^{-3}\\,\\mathrm{mol}} \\end{aligned}$$\n\nDas ist die **gesamte** adsorbierte Menge beim Druck 35,0 kPa, der zweite Punkt der Isotherme."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Volumetrische Adsorptionsmessung bei 298 K: In V(II) = 120 cm³ wird Gas bis p₁ = 45,0 kPa dosiert. Nach dem Öffnen von Hahn 1 verteilt es sich auch auf V(I) = 60 cm³ mit dem Adsorbens. Im Gleichgewicht ist p₂ = 10,0 kPa.\n\na) Wie viel ist adsorbiert?\n\nb) Hahn 1 wird geschlossen, V(II) neu mit Gas bei 60,0 kPa gefüllt (vorher evakuiert) und Hahn 1 wieder geöffnet. Neuer Gleichgewichtsdruck: 24,0 kPa. Wie viel ist jetzt insgesamt adsorbiert?",
+     "ergebnis": "a) 1,45·10⁻³ mol, b) 2,86·10⁻³ mol",
+     "loesung": [
+      {
+       "titel": "Gesamte Gasmenge (vor dem Öffnen)",
+       "text": "Das Gas ist nur in V(II). Ideales Gasgesetz mit Pa und m³:\n\n$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{p_1 V_\\mathrm{II}}{R T} \\\\ &= \\frac{45\\,000\\,\\mathrm{Pa}\\cdot 1{,}20\\cdot10^{-4}\\,\\mathrm{m^3}}{8{,}314\\cdot 298\\,\\mathrm{J/mol}} \\\\ &= 2{,}180\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Rest in der Gasphase (nach Gleichgewicht)",
+       "text": "Jetzt steht das Gas in **beiden** Volumina, zusammen 180 cm³:\n\n$$\\begin{aligned} n_\\mathrm{Gas} &= \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T} \\\\ &= \\frac{10\\,000\\cdot 1{,}80\\cdot10^{-4}}{8{,}314\\cdot 298}\\,\\mathrm{mol} \\\\ &= 7{,}265\\cdot10^{-4}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Adsorbierte Menge",
+       "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{1{,}45\\cdot10^{-3}\\,\\mathrm{mol}}$$"
+      },
+      {
+       "titel": "Zweite Dosis: was ist schon da?",
+       "text": "Hahn 1 wird geschlossen. In V(I) bleiben das Adsorbat ($n_\\mathrm{ads}$) und das Restgas bei p₂:\n\n$$n_\\mathrm{I} = \\frac{10\\,000\\cdot 6{,}00\\cdot10^{-5}}{8{,}314\\cdot 298} = 2{,}42\\cdot10^{-4}\\,\\mathrm{mol}$$\n\nNeu in V(II) bei 60,0 kPa:\n\n$$n_\\mathrm{neu} = 2{,}906\\cdot10^{-3}\\,\\mathrm{mol}$$\n\nZusammen: $n_\\mathrm{ges,2} = 4{,}601\\cdot10^{-3}$ mol"
+      },
+      {
+       "titel": "Zweites Gleichgewicht",
+       "text": "$$\\begin{aligned} n_\\mathrm{Gas,2} &= \\frac{24\\,000\\cdot 1{,}80\\cdot10^{-4}}{8{,}314\\cdot 298} \\\\ &= 1{,}744\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$\\begin{aligned} n_\\mathrm{ads,2} &= 4{,}601\\cdot10^{-3} - 1{,}744\\cdot10^{-3} \\\\ &= \\underline{2{,}86\\cdot10^{-3}\\,\\mathrm{mol}} \\end{aligned}$$\n\nDas ist die **gesamte** adsorbierte Menge beim Druck 24,0 kPa, der zweite Punkt der Isotherme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA10",
+   "titel": "Nachweisgrenze berechnen",
+   "gruppe": "Atomspektrometrie",
+   "info": "Definition 3× in Klausuren · Rechnung noch nicht",
+   "rezept": "MGR09",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Der Blindwert einer Methode ist I₀ = 0,012 mit der Standardabweichung σ = 0,0015. Die Kalibriergerade hat die Steigung 0,0450 pro mg/L. Berechne das Signal und die Konzentration an der Nachweisgrenze.",
+     "ergebnis": "Signal 0,0165, c(NWG) ≈ 0,10 mg/L",
+     "loesung": [
+      {
+       "titel": "Signal an der Nachweisgrenze",
+       "text": "Das Signal muss sich mit $3\\sigma$ vom Untergrund abheben:\n\n$$\\begin{aligned} I_\\mathrm{NWG} &= I_0 + 3\\sigma \\\\ &= 0{,}012 + 3\\cdot 0{,}0015 \\\\ &= 0{,}0165 \\end{aligned}$$"
+      },
+      {
+       "titel": "In Konzentration umrechnen",
+       "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 0{,}0015}{0{,}0450} = \\underline{0{,}10}\\ \\mathrm{mg/L}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Der Blindwert einer Methode ist I₀ = 120 mit der Standardabweichung σ = 8,0. Die Kalibriergerade hat die Steigung 450 pro µg/L. Berechne das Signal und die Konzentration an der Nachweisgrenze.",
+     "ergebnis": "Signal 144, c(NWG) ≈ 0,053 µg/L",
+     "loesung": [
+      {
+       "titel": "Signal an der Nachweisgrenze",
+       "text": "Das Signal muss sich mit $3\\sigma$ vom Untergrund abheben:\n\n$$I_\\mathrm{NWG} = I_0 + 3\\sigma = 120 + 3\\cdot 8{,}0 = 144$$"
+      },
+      {
+       "titel": "In Konzentration umrechnen",
+       "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 8{,}0}{450} = \\underline{0{,}053}\\ \\mathrm{\\mu g/L}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Der Blindwert einer Methode ist I₀ = 0,0040 mit der Standardabweichung σ = 0,00060. Die Kalibriergerade hat die Steigung 0,0120 pro µg/L. Berechne das Signal und die Konzentration an der Nachweisgrenze.",
+     "ergebnis": "Signal 0,00580, c(NWG) ≈ 0,15 µg/L",
+     "loesung": [
+      {
+       "titel": "Signal an der Nachweisgrenze",
+       "text": "Das Signal muss sich mit $3\\sigma$ vom Untergrund abheben:\n\n$$\\begin{aligned} I_\\mathrm{NWG} &= I_0 + 3\\sigma \\\\ &= 0{,}0040 + 3\\cdot 0{,}00060 \\\\ &= 0{,}00580 \\end{aligned}$$"
+      },
+      {
+       "titel": "In Konzentration umrechnen",
+       "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 0{,}00060}{0{,}0120} = \\underline{0{,}15}\\ \\mathrm{\\mu g/L}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "5 Messungen der Blindprobe: 0,011; 0,014; 0,012; 0,01; 0,013. Steigung der Kalibriergeraden: 0,0385 pro µg/L.\n\nDefiniere die Nachweisgrenze und berechne sie.",
+     "ergebnis": "c(NWG) ≈ 0,12 µg/L",
+     "loesung": [
+      {
+       "titel": "Definition",
+       "text": "Kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet: $I_\\mathrm{NWG} = I_0 + 3\\sigma$."
+      },
+      {
+       "titel": "Mittelwert des Blindwerts",
+       "text": "$$I_0 = \\frac{1}{5}\\sum I_i = 0{,}01200$$"
+      },
+      {
+       "titel": "Standardabweichung",
+       "text": "$$\\sigma = \\sqrt{\\frac{\\sum (I_i - I_0)^2}{5-1}} = 0{,}00158$$\n\nAm Taschenrechner die Taste $s_x$ bzw. $\\sigma_{n-1}$ (Stichprobe, durch n – 1 geteilt)."
+      },
+      {
+       "titel": "Nachweisgrenze",
+       "text": "$$I_\\mathrm{NWG} = 0{,}01200 + 3\\cdot 0{,}00158 = 0{,}01674$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 0{,}00158}{0{,}0385} = \\underline{0{,}12}\\ \\mathrm{\\mu g/L}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "6 Messungen der Blindprobe: 102; 98; 105; 95; 100; 106. Steigung der Kalibriergeraden: 215 pro µg/L.\n\nDefiniere die Nachweisgrenze und berechne sie.",
+     "ergebnis": "c(NWG) ≈ 0,059 µg/L",
+     "loesung": [
+      {
+       "titel": "Definition",
+       "text": "Kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet: $I_\\mathrm{NWG} = I_0 + 3\\sigma$."
+      },
+      {
+       "titel": "Mittelwert des Blindwerts",
+       "text": "$$I_0 = \\frac{1}{6}\\sum I_i = 101{,}0$$"
+      },
+      {
+       "titel": "Standardabweichung",
+       "text": "$$\\sigma = \\sqrt{\\frac{\\sum (I_i - I_0)^2}{6-1}} = 4{,}20$$\n\nAm Taschenrechner die Taste $s_x$ bzw. $\\sigma_{n-1}$ (Stichprobe, durch n – 1 geteilt)."
+      },
+      {
+       "titel": "Nachweisgrenze",
+       "text": "$$I_\\mathrm{NWG} = 101{,}0 + 3\\cdot 4{,}20 = 113{,}6$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 4{,}20}{215} = \\underline{0{,}059}\\ \\mathrm{\\mu g/L}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "5 Messungen der Blindprobe: 0,0052; 0,0047; 0,0055; 0,0049; 0,0052. Steigung der Kalibriergeraden: 0,00920 pro ng/mL.\n\nDefiniere die Nachweisgrenze und berechne sie.",
+     "ergebnis": "c(NWG) ≈ 0,10 ng/mL",
+     "loesung": [
+      {
+       "titel": "Definition",
+       "text": "Kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet: $I_\\mathrm{NWG} = I_0 + 3\\sigma$."
+      },
+      {
+       "titel": "Mittelwert des Blindwerts",
+       "text": "$$I_0 = \\frac{1}{5}\\sum I_i = 0{,}005100$$"
+      },
+      {
+       "titel": "Standardabweichung",
+       "text": "$$\\sigma = \\sqrt{\\frac{\\sum (I_i - I_0)^2}{5-1}} = 0{,}000308$$\n\nAm Taschenrechner die Taste $s_x$ bzw. $\\sigma_{n-1}$ (Stichprobe, durch n – 1 geteilt)."
+      },
+      {
+       "titel": "Nachweisgrenze",
+       "text": "$$\\begin{aligned} I_\\mathrm{NWG} &= 0{,}005100 + 3\\cdot 0{,}000308 \\\\ &= 0{,}006025 \\end{aligned}$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 0{,}000308}{0{,}00920} = \\underline{0{,}10}\\ \\mathrm{ng/mL}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Ein Element soll in Trinkwasser bei etwa 0,04 µg/L nachgewiesen werden.\n\n| | σ(Blindwert) | Steigung je µg/L |\n|---|---|---|\n| Graphitrohr-AAS | 0,00080 | 0,0950 |\n| ICP-OES | 6,0 | 320 |\n\na) Berechne beide Nachweisgrenzen.\n\nb) Welche Methode ist geeignet?\n\nc) Nenne zwei Gründe für den Unterschied.",
+     "ergebnis": "G-AAS 0,025 µg/L, ICP-OES 0,056 µg/L; nur die G-AAS reicht",
+     "loesung": [
+      {
+       "titel": "a) Nachweisgrenzen",
+       "text": "Die Signale haben verschiedene Einheiten, σ allein darf man nicht vergleichen. Erst $3\\sigma/m$ ist vergleichbar:\n\n$$c_\\mathrm{G-AAS} = \\frac{3\\cdot 0{,}00080}{0{,}0950} = 0{,}025\\,\\mathrm{\\mu g/L}$$\n\n$$c_\\mathrm{ICP} = \\frac{3\\cdot 6{,}0}{320} = 0{,}056\\,\\mathrm{\\mu g/L}$$"
+      },
+      {
+       "titel": "b) Entscheidung",
+       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,04 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}084$ µg/L), der hier knapp wird."
+      },
+      {
+       "titel": "c) Gründe",
+       "text": "- **Rauschen:** ICP-OES regt thermisch an. Die Zahl angeregter Atome hängt exponentiell von T ab (Boltzmann), Temperaturschwankungen geben starkes Rauschen. Die G-AAS misst Grundzustandsatome.\n- **Signal:** Das Echelle-Gitter der ICP-OES löst gut auf, liefert aber wenig Intensität. Das Echelette-Gitter der AAS liefert mehr."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Ein Element soll in Trinkwasser bei etwa 0,05 µg/L nachgewiesen werden.\n\n| | σ(Blindwert) | Steigung je µg/L |\n|---|---|---|\n| Graphitrohr-AAS | 0,0012 | 0,210 |\n| ICP-OES | 15 | 600 |\n\na) Berechne beide Nachweisgrenzen.\n\nb) Welche Methode ist geeignet?\n\nc) Nenne zwei Gründe für den Unterschied.",
+     "ergebnis": "G-AAS 0,017 µg/L, ICP-OES 0,075 µg/L; nur die G-AAS reicht",
+     "loesung": [
+      {
+       "titel": "a) Nachweisgrenzen",
+       "text": "Die Signale haben verschiedene Einheiten, σ allein darf man nicht vergleichen. Erst $3\\sigma/m$ ist vergleichbar:\n\n$$c_\\mathrm{G-AAS} = \\frac{3\\cdot 0{,}0012}{0{,}210} = 0{,}017\\,\\mathrm{\\mu g/L}$$\n\n$$c_\\mathrm{ICP} = \\frac{3\\cdot 15}{600} = 0{,}075\\,\\mathrm{\\mu g/L}$$"
+      },
+      {
+       "titel": "b) Entscheidung",
+       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,05 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}057$ µg/L), der hier knapp wird."
+      },
+      {
+       "titel": "c) Gründe",
+       "text": "- **Rauschen:** ICP-OES regt thermisch an. Die Zahl angeregter Atome hängt exponentiell von T ab (Boltzmann), Temperaturschwankungen geben starkes Rauschen. Die G-AAS misst Grundzustandsatome.\n- **Signal:** Das Echelle-Gitter der ICP-OES löst gut auf, liefert aber wenig Intensität. Das Echelette-Gitter der AAS liefert mehr."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA11",
+   "titel": "Van Deemter: optimale Geschwindigkeit und Bodenzahl",
+   "gruppe": "Chromatographie und Adsorption",
+   "info": "2× in Klausuren (Diagramm) · 5–6 P · Rechnung noch nicht",
+   "rezept": "MGR10",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Eine Kapillarsäule ist 30 m lang und hat eine Bodenhöhe von 0,25 mm. Wie viele theoretische Böden hat sie?",
+     "ergebnis": "N ≈ 120 000",
+     "loesung": [
+      {
+       "titel": "Formel",
+       "text": "Die Säule wird gedanklich in Böden der Höhe H geteilt. Auf jedem stellt sich einmal das Gleichgewicht ein:\n\n$$N = \\frac{L}{H}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "Beide Längen in mm:\n\n$$N = \\frac{30\\,000\\,\\mathrm{mm}}{0{,}25\\,\\mathrm{mm}} = \\underline{120\\,000}$$\n\nJe mehr Böden, desto besser die Trennung."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Eine gepackte Säule ist 2,5 m lang und hat eine Bodenhöhe von 1,6 mm. Wie viele theoretische Böden hat sie?",
+     "ergebnis": "N ≈ 1560",
+     "loesung": [
+      {
+       "titel": "Formel",
+       "text": "Die Säule wird gedanklich in Böden der Höhe H geteilt. Auf jedem stellt sich einmal das Gleichgewicht ein:\n\n$$N = \\frac{L}{H}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "Beide Längen in mm:\n\n$$N = \\frac{2500\\,\\mathrm{mm}}{1{,}6\\,\\mathrm{mm}} = \\underline{1560}$$\n\nJe mehr Böden, desto besser die Trennung."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Eine Kapillarsäule ist 50 m lang und hat eine Bodenhöhe von 0,40 mm. Wie viele theoretische Böden hat sie?",
+     "ergebnis": "N ≈ 125 000",
+     "loesung": [
+      {
+       "titel": "Formel",
+       "text": "Die Säule wird gedanklich in Böden der Höhe H geteilt. Auf jedem stellt sich einmal das Gleichgewicht ein:\n\n$$N = \\frac{L}{H}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "Beide Längen in mm:\n\n$$N = \\frac{50\\,000\\,\\mathrm{mm}}{0{,}40\\,\\mathrm{mm}} = \\underline{125\\,000}$$\n\nJe mehr Böden, desto besser die Trennung."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Für eine Kapillarsäule (L = 30 m) gilt die van-Deemter-Gleichung mit B = 3,0 mm·cm/s und C = 0,0030 mm·s/cm.\n\na) Berechne die optimale Fließgeschwindigkeit.\n\nb) Wie groß sind dort Bodenhöhe und Bodenzahl?",
+     "ergebnis": "v(opt) ≈ 31,6 cm/s, H ≈ 0,190 mm, N ≈ 158 000",
+     "loesung": [
+      {
+       "titel": "Ansatz",
+       "text": "Bei einer Kapillarsäule gibt es keine Füllung, also keine Wirbelstromdiffusion: **A = 0**.\n\n$$H = \\frac{B}{v} + C\\cdot v$$"
+      },
+      {
+       "titel": "a) Minimum suchen",
+       "text": "Beste Trennleistung = kleinste Bodenhöhe. Also ableiten und null setzen:\n\n$$\\frac{dH}{dv} = -\\frac{B}{v^2} + C = 0 \\ \\Rightarrow\\ v_\\mathrm{opt} = \\sqrt{\\frac{B}{C}}$$\n\n$$v_\\mathrm{opt} = \\sqrt{\\frac{3{,}0}{0{,}0030}}\\,\\mathrm{cm/s} = \\underline{31{,}6\\,\\mathrm{cm/s}}$$"
+      },
+      {
+       "titel": "b) Bodenhöhe und Bodenzahl",
+       "text": "$$H_\\mathrm{min} = \\frac{3{,}0}{31{,}6} + 0{,}0030\\cdot 31{,}6 = \\underline{0{,}190\\,\\mathrm{mm}}$$\n\n$$N = \\frac{L}{H} = \\frac{30\\,000}{0{,}190} = \\underline{158\\,000}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Für eine Kapillarsäule (L = 25 m) gilt die van-Deemter-Gleichung mit B = 5,0 mm·cm/s und C = 0,0020 mm·s/cm.\n\na) Berechne die optimale Fließgeschwindigkeit.\n\nb) Wie groß sind dort Bodenhöhe und Bodenzahl?",
+     "ergebnis": "v(opt) ≈ 50,0 cm/s, H ≈ 0,200 mm, N ≈ 125 000",
+     "loesung": [
+      {
+       "titel": "Ansatz",
+       "text": "Bei einer Kapillarsäule gibt es keine Füllung, also keine Wirbelstromdiffusion: **A = 0**.\n\n$$H = \\frac{B}{v} + C\\cdot v$$"
+      },
+      {
+       "titel": "a) Minimum suchen",
+       "text": "Beste Trennleistung = kleinste Bodenhöhe. Also ableiten und null setzen:\n\n$$\\frac{dH}{dv} = -\\frac{B}{v^2} + C = 0 \\ \\Rightarrow\\ v_\\mathrm{opt} = \\sqrt{\\frac{B}{C}}$$\n\n$$v_\\mathrm{opt} = \\sqrt{\\frac{5{,}0}{0{,}0020}}\\,\\mathrm{cm/s} = \\underline{50{,}0\\,\\mathrm{cm/s}}$$"
+      },
+      {
+       "titel": "b) Bodenhöhe und Bodenzahl",
+       "text": "$$H_\\mathrm{min} = \\frac{5{,}0}{50{,}0} + 0{,}0020\\cdot 50{,}0 = \\underline{0{,}200\\,\\mathrm{mm}}$$\n\n$$N = \\frac{L}{H} = \\frac{25\\,000}{0{,}200} = \\underline{125\\,000}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Für eine Kapillarsäule (L = 50 m) gilt die van-Deemter-Gleichung mit B = 4,0 mm·cm/s und C = 0,0045 mm·s/cm.\n\na) Berechne die optimale Fließgeschwindigkeit.\n\nb) Wie groß sind dort Bodenhöhe und Bodenzahl?",
+     "ergebnis": "v(opt) ≈ 29,8 cm/s, H ≈ 0,268 mm, N ≈ 186 000",
+     "loesung": [
+      {
+       "titel": "Ansatz",
+       "text": "Bei einer Kapillarsäule gibt es keine Füllung, also keine Wirbelstromdiffusion: **A = 0**.\n\n$$H = \\frac{B}{v} + C\\cdot v$$"
+      },
+      {
+       "titel": "a) Minimum suchen",
+       "text": "Beste Trennleistung = kleinste Bodenhöhe. Also ableiten und null setzen:\n\n$$\\frac{dH}{dv} = -\\frac{B}{v^2} + C = 0 \\ \\Rightarrow\\ v_\\mathrm{opt} = \\sqrt{\\frac{B}{C}}$$\n\n$$v_\\mathrm{opt} = \\sqrt{\\frac{4{,}0}{0{,}0045}}\\,\\mathrm{cm/s} = \\underline{29{,}8\\,\\mathrm{cm/s}}$$"
+      },
+      {
+       "titel": "b) Bodenhöhe und Bodenzahl",
+       "text": "$$H_\\mathrm{min} = \\frac{4{,}0}{29{,}8} + 0{,}0045\\cdot 29{,}8 = \\underline{0{,}268\\,\\mathrm{mm}}$$\n\n$$N = \\frac{L}{H} = \\frac{50\\,000}{0{,}268} = \\underline{186\\,000}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Für eine gepackte Säule (L = 3,0 m) gilt die van-Deemter-Gleichung mit A = 0,50 mm, B = 8,0 mm·cm/s und C = 0,020 mm·s/cm.\n\na) Berechne die optimale Fließgeschwindigkeit.\n\nb) Wie groß sind dort Bodenhöhe und Bodenzahl?",
+     "ergebnis": "v(opt) ≈ 20,0 cm/s, H ≈ 1,30 mm, N ≈ 2310",
+     "loesung": [
+      {
+       "titel": "Ansatz",
+       "text": "Bei der gepackten Säule gehört der A-Term (Wirbelstromdiffusion) dazu. Er ist unabhängig von v:\n\n$$H = A + \\frac{B}{v} + C\\cdot v$$"
+      },
+      {
+       "titel": "a) Minimum suchen",
+       "text": "Beste Trennleistung = kleinste Bodenhöhe. Also ableiten und null setzen:\n\n$$\\frac{dH}{dv} = -\\frac{B}{v^2} + C = 0 \\ \\Rightarrow\\ v_\\mathrm{opt} = \\sqrt{\\frac{B}{C}}$$\n\n$$v_\\mathrm{opt} = \\sqrt{\\frac{8{,}0}{0{,}020}}\\,\\mathrm{cm/s} = \\underline{20{,}0\\,\\mathrm{cm/s}}$$\n\nDer A-Term verschiebt nur die Kurve nach oben, nicht das Minimum."
+      },
+      {
+       "titel": "b) Bodenhöhe und Bodenzahl",
+       "text": "$$\\begin{aligned} H_\\mathrm{min} &= 0{,}50 + \\frac{8{,}0}{20{,}0} + 0{,}020\\cdot 20{,}0 \\\\ &= \\underline{1{,}30\\,\\mathrm{mm}} \\end{aligned}$$\n\n$$N = \\frac{L}{H} = \\frac{3000}{1{,}30} = \\underline{2310}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Für eine Kapillarsäule (L = 30 m) gilt die van-Deemter-Gleichung mit B = 4,0 mm·cm/s und C = 0,0025 mm·s/cm.\n\na) Berechne die optimale Fließgeschwindigkeit.\n\nb) Wie groß sind dort Bodenhöhe und Bodenzahl?\n\nc) Aus Zeitgründen wird mit 80 cm/s gearbeitet. Wie viel Prozent der Böden gehen verloren, und wie viel kürzer ist die Totzeit?",
+     "ergebnis": "v(opt) ≈ 40,0 cm/s, H ≈ 0,200 mm, N ≈ 150 000; c) 20 % weniger Böden, 50 % kürzer",
+     "loesung": [
+      {
+       "titel": "Ansatz",
+       "text": "Bei einer Kapillarsäule gibt es keine Füllung, also keine Wirbelstromdiffusion: **A = 0**.\n\n$$H = \\frac{B}{v} + C\\cdot v$$"
+      },
+      {
+       "titel": "a) Minimum suchen",
+       "text": "Beste Trennleistung = kleinste Bodenhöhe. Also ableiten und null setzen:\n\n$$\\frac{dH}{dv} = -\\frac{B}{v^2} + C = 0 \\ \\Rightarrow\\ v_\\mathrm{opt} = \\sqrt{\\frac{B}{C}}$$\n\n$$v_\\mathrm{opt} = \\sqrt{\\frac{4{,}0}{0{,}0025}}\\,\\mathrm{cm/s} = \\underline{40{,}0\\,\\mathrm{cm/s}}$$"
+      },
+      {
+       "titel": "b) Bodenhöhe und Bodenzahl",
+       "text": "$$H_\\mathrm{min} = \\frac{4{,}0}{40{,}0} + 0{,}0025\\cdot 40{,}0 = \\underline{0{,}200\\,\\mathrm{mm}}$$\n\n$$N = \\frac{L}{H} = \\frac{30\\,000}{0{,}200} = \\underline{150\\,000}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
+      },
+      {
+       "titel": "c) Schneller als optimal",
+       "text": "$$\\begin{aligned} H &= \\frac{4{,}0}{80} + 0{,}0025\\cdot 80 \\\\ &= 0{,}250\\,\\mathrm{mm}\\ \\\\ &\\Rightarrow\\ N = 120\\,000 \\end{aligned}$$\n\nVerlust: $1 - N/N_\\mathrm{max} = 20\\,\\%$\n\nTotzeit $t_0 = L/v$: 75,0 s am Optimum, 37,5 s jetzt, also 50 % kürzer.\n\nRechts vom Minimum steigt die Kurve flach. Deshalb arbeitet man in der Praxis oft etwas schneller als optimal."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Für eine gepackte Säule (L = 2,5 m) gilt die van-Deemter-Gleichung mit A = 0,80 mm, B = 10 mm·cm/s und C = 0,025 mm·s/cm.\n\na) Berechne die optimale Fließgeschwindigkeit.\n\nb) Wie groß sind dort Bodenhöhe und Bodenzahl?\n\nc) Aus Zeitgründen wird mit 40 cm/s gearbeitet. Wie viel Prozent der Böden gehen verloren, und wie viel kürzer ist die Totzeit?",
+     "ergebnis": "v(opt) ≈ 20,0 cm/s, H ≈ 1,80 mm, N ≈ 1390; c) 12 % weniger Böden, 50 % kürzer",
+     "loesung": [
+      {
+       "titel": "Ansatz",
+       "text": "Bei der gepackten Säule gehört der A-Term (Wirbelstromdiffusion) dazu. Er ist unabhängig von v:\n\n$$H = A + \\frac{B}{v} + C\\cdot v$$"
+      },
+      {
+       "titel": "a) Minimum suchen",
+       "text": "Beste Trennleistung = kleinste Bodenhöhe. Also ableiten und null setzen:\n\n$$\\frac{dH}{dv} = -\\frac{B}{v^2} + C = 0 \\ \\Rightarrow\\ v_\\mathrm{opt} = \\sqrt{\\frac{B}{C}}$$\n\n$$v_\\mathrm{opt} = \\sqrt{\\frac{10}{0{,}025}}\\,\\mathrm{cm/s} = \\underline{20{,}0\\,\\mathrm{cm/s}}$$\n\nDer A-Term verschiebt nur die Kurve nach oben, nicht das Minimum."
+      },
+      {
+       "titel": "b) Bodenhöhe und Bodenzahl",
+       "text": "$$\\begin{aligned} H_\\mathrm{min} &= 0{,}80 + \\frac{10}{20{,}0} + 0{,}025\\cdot 20{,}0 \\\\ &= \\underline{1{,}80\\,\\mathrm{mm}} \\end{aligned}$$\n\n$$N = \\frac{L}{H} = \\frac{2500}{1{,}80} = \\underline{1390}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
+      },
+      {
+       "titel": "c) Schneller als optimal",
+       "text": "$$\\begin{aligned} H &= 0{,}80 + \\frac{10}{40} + 0{,}025\\cdot 40 \\\\ &= 2{,}05\\,\\mathrm{mm}\\ \\\\ &\\Rightarrow\\ N = 1220 \\end{aligned}$$\n\nVerlust: $1 - N/N_\\mathrm{max} = 12\\,\\%$\n\nTotzeit $t_0 = L/v$: 12,5 s am Optimum, 6,25 s jetzt, also 50 % kürzer.\n\nRechts vom Minimum steigt die Kurve flach. Deshalb arbeitet man in der Praxis oft etwas schneller als optimal."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "An einer Kapillarsäule (L = 30 m) misst man H = 0,250 mm bei v = 10 cm/s und H = 0,230 mm bei v = 50 cm/s.\n\nBestimme B und C, die optimale Geschwindigkeit und die größte erreichbare Bodenzahl.",
+     "ergebnis": "B ≈ 2,12 mm·cm/s, C ≈ 0,00375 mm·s/cm, v(opt) ≈ 23,8 cm/s, N ≈ 168 000",
+     "loesung": [
+      {
+       "titel": "Linear machen",
+       "text": "Kapillarsäule, also A = 0. Die Gleichung $H = B/v + C v$ mit v multiplizieren:\n\n$$H\\cdot v = B + C\\cdot v^2$$\n\nDas ist eine Gerade in $v^2$ mit zwei Unbekannten. Zwei Messpunkte reichen."
+      },
+      {
+       "titel": "C und B",
+       "text": "$$\\begin{aligned} C &= \\frac{H_2v_2 - H_1v_1}{v_2^2 - v_1^2} \\\\ &= \\frac{11{,}50 - 2{,}500}{2500 - 100} \\\\ &= 3{,}75\\cdot10^{-3}\\,\\mathrm{mm\\,s/cm} \\end{aligned}$$\n\n$$B = H_1v_1 - C v_1^2 = 2{,}12\\,\\mathrm{mm\\,cm/s}$$"
+      },
+      {
+       "titel": "Optimum",
+       "text": "$$v_\\mathrm{opt} = \\sqrt{B/C} = \\underline{23{,}8\\,\\mathrm{cm/s}}$$\n\n$$H_\\mathrm{min} = 2\\sqrt{B\\,C} = 0{,}179\\,\\mathrm{mm}$$\n\n$$N_\\mathrm{max} = \\frac{30000}{0{,}179} = \\underline{168\\,000}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "An einer Kapillarsäule (L = 25 m) misst man H = 0,310 mm bei v = 10 cm/s und H = 0,222 mm bei v = 40 cm/s.\n\nBestimme B und C, die optimale Geschwindigkeit und die größte erreichbare Bodenzahl.",
+     "ergebnis": "B ≈ 2,71 mm·cm/s, C ≈ 0,00385 mm·s/cm, v(opt) ≈ 26,5 cm/s, N ≈ 122 000",
+     "loesung": [
+      {
+       "titel": "Linear machen",
+       "text": "Kapillarsäule, also A = 0. Die Gleichung $H = B/v + C v$ mit v multiplizieren:\n\n$$H\\cdot v = B + C\\cdot v^2$$\n\nDas ist eine Gerade in $v^2$ mit zwei Unbekannten. Zwei Messpunkte reichen."
+      },
+      {
+       "titel": "C und B",
+       "text": "$$\\begin{aligned} C &= \\frac{H_2v_2 - H_1v_1}{v_2^2 - v_1^2} \\\\ &= \\frac{8{,}880 - 3{,}100}{1600 - 100} \\\\ &= 3{,}85\\cdot10^{-3}\\,\\mathrm{mm\\,s/cm} \\end{aligned}$$\n\n$$B = H_1v_1 - C v_1^2 = 2{,}71\\,\\mathrm{mm\\,cm/s}$$"
+      },
+      {
+       "titel": "Optimum",
+       "text": "$$v_\\mathrm{opt} = \\sqrt{B/C} = \\underline{26{,}5\\,\\mathrm{cm/s}}$$\n\n$$H_\\mathrm{min} = 2\\sqrt{B\\,C} = 0{,}205\\,\\mathrm{mm}$$\n\n$$N_\\mathrm{max} = \\frac{25000}{0{,}205} = \\underline{122\\,000}$$"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA12",
+   "titel": "Boltzmann: angeregte Atome",
+   "gruppe": "Atomspektrometrie",
+   "info": "Formel als Begründung in 4 Themen · Rechnung im Übungsblatt",
+   "rezept": "MGR11",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Welcher Anteil der Natriumatome ist bei 2500 K angeregt? Resonanzlinie 589,0 nm, p(i)/p(0) = 2, k = 1,381·10⁻²³ J/K.",
+     "ergebnis": "N(i)/N(0) ≈ 1,1·10⁻⁴",
+     "loesung": [
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{h\\,c}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot 2{,}998\\cdot10^8}{589{,}0\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 3{,}373\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "Boltzmann-Verteilung",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 2\\cdot e^{-\\frac{3{,}373\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 2500{,}0}} \\\\ &= 2\\cdot e^{-9{,}771} \\\\ &= \\underline{1{,}1\\cdot10^{-4}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Einordnen",
+       "text": "Nur etwa 1 von 8800 Atomen ist angeregt. Praktisch alle sind im Grundzustand. Deshalb ist die AAS so empfindlich."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Welcher Anteil der Cäsiumatome ist bei 2000 K angeregt? Resonanzlinie 852,1 nm, p(i)/p(0) = 2, k = 1,381·10⁻²³ J/K.",
+     "ergebnis": "N(i)/N(0) ≈ 4,3·10⁻⁴",
+     "loesung": [
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{h\\,c}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot 2{,}998\\cdot10^8}{852{,}1\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 2{,}331\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "Boltzmann-Verteilung",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 2\\cdot e^{-\\frac{2{,}331\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 2000{,}0}} \\\\ &= 2\\cdot e^{-8{,}443} \\\\ &= \\underline{4{,}3\\cdot10^{-4}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Einordnen",
+       "text": "Nur etwa 1 von 2300 Atomen ist angeregt. Praktisch alle sind im Grundzustand. Deshalb ist die AAS so empfindlich."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Welcher Anteil der Calciumatome ist bei 3000 K angeregt? Resonanzlinie 422,7 nm, p(i)/p(0) = 3, k = 1,381·10⁻²³ J/K.",
+     "ergebnis": "N(i)/N(0) ≈ 3,5·10⁻⁵",
+     "loesung": [
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{h\\,c}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot 2{,}998\\cdot10^8}{422{,}7\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 4{,}699\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "Boltzmann-Verteilung",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{4{,}699\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 3000{,}0}} \\\\ &= 3\\cdot e^{-11{,}35} \\\\ &= \\underline{3{,}5\\cdot10^{-5}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Einordnen",
+       "text": "Nur etwa 1 von 28 000 Atomen ist angeregt. Praktisch alle sind im Grundzustand. Deshalb ist die AAS so empfindlich."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Natrium (Linie 350 nm), p(i)/p(0) = 3. Berechne das Verhältnis angeregter Atome zu Grundzustandsatomen\n\na) in einer Flamme bei 2500 °C,\n\nb) in einem Plasma bei 6000 °C.\n\nc) Was folgt daraus für eine Flamme als Strahlungsquelle?",
+     "ergebnis": "a) 1,1·10⁻⁶, b) 4,3·10⁻³",
+     "loesung": [
+      {
+       "titel": "Temperatur in Kelvin",
+       "text": "In der Boltzmann-Formel steht immer T in Kelvin:\n\n$T_1 = 2773$ K, $T_2 = 6273$ K"
+      },
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{h\\,c}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot 2{,}998\\cdot10^8}{350{,}0\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 5{,}676\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "a) Flamme",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{5{,}676\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 2773{,}2}} \\\\ &= 3\\cdot e^{-14{,}82} \\\\ &= \\underline{1{,}1\\cdot10^{-6}} \\end{aligned}$$"
+      },
+      {
+       "titel": "b) Plasma",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{5{,}676\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 6273{,}1}} \\\\ &= 3\\cdot e^{-6{,}553} \\\\ &= \\underline{4{,}3\\cdot10^{-3}} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Bedeutung",
+       "text": "Im Plasma sind rund 4·10³-mal so viele Atome angeregt. In der Flamme gibt es kaum angeregte Atome, die Emission ist viel zu schwach für eine Strahlungsquelle. Das Plasma ist hell genug, hat aber zu **breite** Linien."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Zink (213,9 nm), p(i)/p(0) = 3. Berechne das Verhältnis angeregter Atome zu Grundzustandsatomen\n\na) in einer Flamme bei 1800 °C,\n\nb) in einem Plasma bei 7000 °C.\n\nc) Was folgt daraus für eine Flamme als Strahlungsquelle?",
+     "ergebnis": "a) 2,4·10⁻¹⁴, b) 2,9·10⁻⁴",
+     "loesung": [
+      {
+       "titel": "Temperatur in Kelvin",
+       "text": "In der Boltzmann-Formel steht immer T in Kelvin:\n\n$T_1 = 2073$ K, $T_2 = 7273$ K"
+      },
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{h\\,c}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot 2{,}998\\cdot10^8}{213{,}9\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 9{,}287\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "a) Flamme",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{9{,}287\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 2073{,}2}} \\\\ &= 3\\cdot e^{-32{,}45} \\\\ &= \\underline{2{,}4\\cdot10^{-14}} \\end{aligned}$$"
+      },
+      {
+       "titel": "b) Plasma",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{9{,}287\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 7273{,}1}} \\\\ &= 3\\cdot e^{-9{,}248} \\\\ &= \\underline{2{,}9\\cdot10^{-4}} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Bedeutung",
+       "text": "Im Plasma sind rund 1·10¹⁰-mal so viele Atome angeregt. In der Flamme gibt es kaum angeregte Atome, die Emission ist viel zu schwach für eine Strahlungsquelle. Das Plasma ist hell genug, hat aber zu **breite** Linien."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Magnesium (285,2 nm), p(i)/p(0) = 3. Berechne das Verhältnis angeregter Atome zu Grundzustandsatomen\n\na) in einer Flamme bei 1800 °C,\n\nb) in einem Plasma bei 7000 °C.\n\nc) Was folgt daraus für eine Flamme als Strahlungsquelle?",
+     "ergebnis": "a) 8,1·10⁻¹¹, b) 2,9·10⁻³",
+     "loesung": [
+      {
+       "titel": "Temperatur in Kelvin",
+       "text": "In der Boltzmann-Formel steht immer T in Kelvin:\n\n$T_1 = 2073$ K, $T_2 = 7273$ K"
+      },
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{h\\,c}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot 2{,}998\\cdot10^8}{285{,}2\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 6{,}965\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "a) Flamme",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{6{,}965\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 2073{,}2}} \\\\ &= 3\\cdot e^{-24{,}33} \\\\ &= \\underline{8{,}1\\cdot10^{-11}} \\end{aligned}$$"
+      },
+      {
+       "titel": "b) Plasma",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{6{,}965\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 7273{,}1}} \\\\ &= 3\\cdot e^{-6{,}936} \\\\ &= \\underline{2{,}9\\cdot10^{-3}} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Bedeutung",
+       "text": "Im Plasma sind rund 4·10⁷-mal so viele Atome angeregt. In der Flamme gibt es kaum angeregte Atome, die Emission ist viel zu schwach für eine Strahlungsquelle. Das Plasma ist hell genug, hat aber zu **breite** Linien."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Die Temperatur einer Flamme schwankt von 2500 K auf 2510 K. Um wie viel Prozent ändert sich bei Natrium (589,0 nm, p(i)/p(0) = 2)\n\na) die Zahl der angeregten Atome,\n\nb) die Zahl der Grundzustandsatome?\n\nc) Was heißt das für Emission, Absorption und Fluoreszenz?",
+     "ergebnis": "a) +4,0 %, b) praktisch 0 % (5·10⁻⁴ %)",
+     "loesung": [
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{h\\,c}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot 2{,}998\\cdot10^8}{589{,}0\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 3{,}373\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "Anteil bei 2500 K",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 2\\cdot e^{-\\frac{3{,}373\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 2500{,}0}} \\\\ &= 2\\cdot e^{-9{,}771} \\\\ &= \\underline{1{,}1\\cdot10^{-4}} \\end{aligned}$$"
+      },
+      {
+       "titel": "a) Änderung der angeregten Atome",
+       "text": "Am genauesten direkt das Verhältnis bilden, der Vorfaktor kürzt sich:\n\n$$\\begin{aligned} \\frac{N_i(T_2)}{N_i(T_1)} &= e^{\\frac{\\Delta E}{k}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)} \\\\ &= e^{24\\,427\\,\\mathrm{K}\\cdot\\left(\\frac{1}{2500}-\\frac{1}{2510}\\right)} \\\\ &= 1{,}040 \\end{aligned}$$\n\nAlso **+4,0 %**, bei nur 0,40 % Temperaturänderung."
+      },
+      {
+       "titel": "b) Grundzustand",
+       "text": "N(0) ist Gesamtzahl minus angeregte Atome. Da nur ein Anteil von 1·10⁻⁴ angeregt ist, ändert sich N(0) um etwa 5·10⁻⁴ %, also **praktisch gar nicht**."
+      },
+      {
+       "titel": "c) Folge",
+       "text": "- **Emission** ~ N(i): stark temperaturabhängig, empfindlich gegen Flammeninstabilität\n- **Absorption und Fluoreszenz** ~ N(0) (Anregung mit Licht): fast unabhängig von kleinen Temperaturschwankungen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Die Temperatur einer Flamme schwankt von 2500 K auf 2520 K. Um wie viel Prozent ändert sich bei Zink (213,9 nm, p(i)/p(0) = 3)\n\na) die Zahl der angeregten Atome,\n\nb) die Zahl der Grundzustandsatome?\n\nc) Was heißt das für Emission, Absorption und Fluoreszenz?",
+     "ergebnis": "a) +24 %, b) praktisch 0 % (1·10⁻¹⁰ %)",
+     "loesung": [
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{h\\,c}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot 2{,}998\\cdot10^8}{213{,}9\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 9{,}287\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "Anteil bei 2500 K",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{9{,}287\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 2500{,}0}} \\\\ &= 3\\cdot e^{-26{,}91} \\\\ &= \\underline{6{,}2\\cdot10^{-12}} \\end{aligned}$$"
+      },
+      {
+       "titel": "a) Änderung der angeregten Atome",
+       "text": "Am genauesten direkt das Verhältnis bilden, der Vorfaktor kürzt sich:\n\n$$\\begin{aligned} \\frac{N_i(T_2)}{N_i(T_1)} &= e^{\\frac{\\Delta E}{k}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)} \\\\ &= e^{67\\,264\\,\\mathrm{K}\\cdot\\left(\\frac{1}{2500}-\\frac{1}{2520}\\right)} \\\\ &= 1{,}238 \\end{aligned}$$\n\nAlso **+24 %**, bei nur 0,80 % Temperaturänderung."
+      },
+      {
+       "titel": "b) Grundzustand",
+       "text": "N(0) ist Gesamtzahl minus angeregte Atome. Da nur ein Anteil von 6·10⁻¹² angeregt ist, ändert sich N(0) um etwa 1·10⁻¹⁰ %, also **praktisch gar nicht**."
+      },
+      {
+       "titel": "c) Folge",
+       "text": "- **Emission** ~ N(i): stark temperaturabhängig, empfindlich gegen Flammeninstabilität\n- **Absorption und Fluoreszenz** ~ N(0) (Anregung mit Licht): fast unabhängig von kleinen Temperaturschwankungen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Die Temperatur einer Flamme schwankt von 2800 K auf 2815 K. Um wie viel Prozent ändert sich bei Calcium (422,7 nm, p(i)/p(0) = 3)\n\na) die Zahl der angeregten Atome,\n\nb) die Zahl der Grundzustandsatome?\n\nc) Was heißt das für Emission, Absorption und Fluoreszenz?",
+     "ergebnis": "a) +6,7 %, b) praktisch 0 % (1·10⁻⁴ %)",
+     "loesung": [
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{h\\,c}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot 2{,}998\\cdot10^8}{422{,}7\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 4{,}699\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "Anteil bei 2800 K",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{4{,}699\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot 2800{,}0}} \\\\ &= 3\\cdot e^{-12{,}16} \\\\ &= \\underline{1{,}6\\cdot10^{-5}} \\end{aligned}$$"
+      },
+      {
+       "titel": "a) Änderung der angeregten Atome",
+       "text": "Am genauesten direkt das Verhältnis bilden, der Vorfaktor kürzt sich:\n\n$$\\begin{aligned} \\frac{N_i(T_2)}{N_i(T_1)} &= e^{\\frac{\\Delta E}{k}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)} \\\\ &= e^{34\\,038\\,\\mathrm{K}\\cdot\\left(\\frac{1}{2800}-\\frac{1}{2815}\\right)} \\\\ &= 1{,}067 \\end{aligned}$$\n\nAlso **+6,7 %**, bei nur 0,54 % Temperaturänderung."
+      },
+      {
+       "titel": "b) Grundzustand",
+       "text": "N(0) ist Gesamtzahl minus angeregte Atome. Da nur ein Anteil von 2·10⁻⁵ angeregt ist, ändert sich N(0) um etwa 1·10⁻⁴ %, also **praktisch gar nicht**."
+      },
+      {
+       "titel": "c) Folge",
+       "text": "- **Emission** ~ N(i): stark temperaturabhängig, empfindlich gegen Flammeninstabilität\n- **Absorption und Fluoreszenz** ~ N(0) (Anregung mit Licht): fast unabhängig von kleinen Temperaturschwankungen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA13",
+   "titel": "Auflösung von Gittern",
+   "gruppe": "UV-Vis und Monochromatoren",
+   "info": "1× in Klausuren (WiSe 25/26, 8 P) · Rechnung naheliegend",
+   "rezept": "MGR12",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Echelette-Gitter hat 1200 Striche/mm und wird auf 50 mm Breite beleuchtet. Es arbeitet in 1. Ordnung. Berechne das Auflösungsvermögen und den kleinsten trennbaren Wellenlängenunterschied bei 300 nm.",
+     "ergebnis": "R = 60 000, Δλ ≈ 0,0050 nm",
+     "loesung": [
+      {
+       "titel": "Beleuchtete Striche",
+       "text": "$$N = 1200\\,\\mathrm{mm^{-1}}\\cdot 50\\,\\mathrm{mm} = 60\\,000$$"
+      },
+      {
+       "titel": "Auflösungsvermögen",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N = 1\\cdot 60\\,000 = \\underline{60\\,000}$$"
+      },
+      {
+       "titel": "Kleinster Abstand",
+       "text": "$$\\Delta\\lambda = \\frac{\\lambda}{R} = \\frac{300\\,\\mathrm{nm}}{60\\,000} = \\underline{0{,}0050\\,\\mathrm{nm}}$$\n\nZwei Linien, die enger liegen, sieht man als eine."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Echelette-Gitter hat 600 Striche/mm und wird auf 40 mm Breite beleuchtet. Es arbeitet in 2. Ordnung. Berechne das Auflösungsvermögen und den kleinsten trennbaren Wellenlängenunterschied bei 300 nm.",
+     "ergebnis": "R = 48 000, Δλ ≈ 0,0063 nm",
+     "loesung": [
+      {
+       "titel": "Beleuchtete Striche",
+       "text": "$$N = 600\\,\\mathrm{mm^{-1}}\\cdot 40\\,\\mathrm{mm} = 24\\,000$$"
+      },
+      {
+       "titel": "Auflösungsvermögen",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N = 2\\cdot 24\\,000 = \\underline{48\\,000}$$"
+      },
+      {
+       "titel": "Kleinster Abstand",
+       "text": "$$\\Delta\\lambda = \\frac{\\lambda}{R} = \\frac{300\\,\\mathrm{nm}}{48\\,000} = \\underline{0{,}0063\\,\\mathrm{nm}}$$\n\nZwei Linien, die enger liegen, sieht man als eine."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Getrennt werden sollen die beiden Natrium-D-Linien bei 589,00 nm und 589,59 nm.\n\na) Definiere „Auflösung“ in Worten.\n\nb) Welches Auflösungsvermögen ist nötig?\n\nc) Reicht ein Echelette-Gitter mit 1200 Strichen/mm, 10 mm beleuchtet, in 1. Ordnung?",
+     "ergebnis": "nötig R ≈ 999, vorhanden 12 000: reicht",
+     "loesung": [
+      {
+       "titel": "a) Definition",
+       "text": "Das Auflösungsvermögen gibt an, welcher kleinste Wellenlängenunterschied Δλ zweier benachbarter Linien noch als **zwei getrennte Linien** erkannt wird: $R = \\lambda/\\Delta\\lambda$."
+      },
+      {
+       "titel": "b) Nötige Auflösung",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{589{,}30}{0{,}59} = \\underline{999}$$"
+      },
+      {
+       "titel": "c) Vorhandene Auflösung",
+       "text": "$$R = n\\cdot N = 1\\cdot 1200\\cdot 10 = 12\\,000$$\n\n12 000 ist größer als 999. Das Gitter **reicht**."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Getrennt werden sollen eine Zn- und eine Cu-Linie bei 213,86 nm und 213,60 nm.\n\na) Definiere „Auflösung“ in Worten.\n\nb) Welches Auflösungsvermögen ist nötig?\n\nc) Reicht ein Echelette-Gitter mit 600 Strichen/mm, 50 mm beleuchtet, in 1. Ordnung?",
+     "ergebnis": "nötig R ≈ 822, vorhanden 30 000: reicht",
+     "loesung": [
+      {
+       "titel": "a) Definition",
+       "text": "Das Auflösungsvermögen gibt an, welcher kleinste Wellenlängenunterschied Δλ zweier benachbarter Linien noch als **zwei getrennte Linien** erkannt wird: $R = \\lambda/\\Delta\\lambda$."
+      },
+      {
+       "titel": "b) Nötige Auflösung",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{213{,}73}{0{,}26} = \\underline{822}$$"
+      },
+      {
+       "titel": "c) Vorhandene Auflösung",
+       "text": "$$R = n\\cdot N = 1\\cdot 600\\cdot 50 = 30\\,000$$\n\n30 000 ist größer als 822. Das Gitter **reicht**."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Getrennt werden sollen eine Cd- und eine As-Linie bei 228,80 nm und 228,81 nm.\n\na) Definiere „Auflösung“ in Worten.\n\nb) Welches Auflösungsvermögen ist nötig?\n\nc) Reicht ein Echelette-Gitter mit 1200 Strichen/mm, 52 mm beleuchtet, in 1. Ordnung?",
+     "ergebnis": "nötig R ≈ 22 900, vorhanden 62 400: reicht",
+     "loesung": [
+      {
+       "titel": "a) Definition",
+       "text": "Das Auflösungsvermögen gibt an, welcher kleinste Wellenlängenunterschied Δλ zweier benachbarter Linien noch als **zwei getrennte Linien** erkannt wird: $R = \\lambda/\\Delta\\lambda$."
+      },
+      {
+       "titel": "b) Nötige Auflösung",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{228{,}81}{0{,}0100} = \\underline{22\\,900}$$"
+      },
+      {
+       "titel": "c) Vorhandene Auflösung",
+       "text": "$$R = n\\cdot N = 1\\cdot 1200\\cdot 52 = 62\\,400$$\n\n62 400 ist größer als 22 900. Das Gitter **reicht**."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Vergleich bei 300 nm: Echelette mit 1200 Strichen/mm in 1. Ordnung, Echelle mit 79 Strichen/mm in 75. Ordnung. Beide sind auf 50 mm beleuchtet.\n\nBerechne beide Auflösungsvermögen. Warum ist das Echelle-Gitter trotz weniger Striche besser, und was braucht es zusätzlich?",
+     "ergebnis": "Echelette R = 60 000, Echelle R = 296 000, Faktor 4,9",
+     "loesung": [
+      {
+       "titel": "Beide Werte",
+       "text": "$$R_\\mathrm{Echelette} = 1\\cdot 1200\\cdot 50 = 60\\,000$$\n\n$$R_\\mathrm{Echelle} = 75\\cdot 79\\cdot 50 = 296\\,200$$"
+      },
+      {
+       "titel": "Warum?",
+       "text": "R ist das Produkt aus Ordnung n und Strichzahl N. Das Echelle-Gitter hat 15-mal weniger Striche, aber eine 75-mal höhere Ordnung. Die hohe Ordnung entsteht durch das große d und den großen Blazewinkel: Der Gangunterschied $2d\\sin\\alpha$ beträgt viele Wellenlängen."
+      },
+      {
+       "titel": "Was braucht es zusätzlich?",
+       "text": "In hohen Ordnungen **überlappen** die Spektren. Ein gekreuztes **Prisma** trennt die Ordnungen, dazu gehört ein zweidimensionaler Detektor (CCD)."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Ein Echelle-Gitter hat 79 Striche/mm und einen Blazewinkel von 63,43°. Es gilt i ≈ r ≈ α.\n\na) In welcher Ordnung erscheint Licht um 300 nm?\n\nb) Wie groß ist das Auflösungsvermögen bei 50 mm beleuchteter Breite?\n\nc) Welche Wellenlänge der nächsthöheren Ordnung fällt auf dieselbe Stelle wie 300 nm?",
+     "ergebnis": "n ≈ 75, R ≈ 296 000, 296,1 nm",
+     "loesung": [
+      {
+       "titel": "a) Ordnung",
+       "text": "Gitterkonstante: $d = 1/79{,}00\\,\\mathrm{mm} = 12\\,660$ nm\n\n$$\\begin{aligned} n\\lambda &= 2d\\sin\\alpha \\\\ &= 2\\cdot 12\\,660\\cdot\\sin(63{,}43°) \\\\ &= 22\\,640\\,\\mathrm{nm} \\end{aligned}$$\n\n$$n = \\frac{22\\,640}{300} = 75{,}5\\ \\Rightarrow\\ \\underline{n \\approx 75}$$\n\nDie Ordnung ist immer eine ganze Zahl."
+      },
+      {
+       "titel": "b) Auflösungsvermögen",
+       "text": "$$R = n\\cdot N = 75\\cdot 79{,}00\\cdot 50 = \\underline{296\\,000}$$\n\nDas entspricht $\\Delta\\lambda = 300/R \\approx 0{,}0010$ nm."
+      },
+      {
+       "titel": "c) Überlappung",
+       "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{75\\cdot 300}{76} = \\underline{296{,}1\\,\\mathrm{nm}}$$\n\nNur 3,9 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Ein Echelle-Gitter hat 52,67 Striche/mm und einen Blazewinkel von 63,43°. Es gilt i ≈ r ≈ α.\n\na) In welcher Ordnung erscheint Licht um 400 nm?\n\nb) Wie groß ist das Auflösungsvermögen bei 60 mm beleuchteter Breite?\n\nc) Welche Wellenlänge der nächsthöheren Ordnung fällt auf dieselbe Stelle wie 400 nm?",
+     "ergebnis": "n ≈ 84, R ≈ 265 000, 395,3 nm",
+     "loesung": [
+      {
+       "titel": "a) Ordnung",
+       "text": "Gitterkonstante: $d = 1/52{,}67\\,\\mathrm{mm} = 18\\,990$ nm\n\n$$\\begin{aligned} n\\lambda &= 2d\\sin\\alpha \\\\ &= 2\\cdot 18\\,990\\cdot\\sin(63{,}43°) \\\\ &= 33\\,960\\,\\mathrm{nm} \\end{aligned}$$\n\n$$n = \\frac{33\\,960}{400} = 84{,}9\\ \\Rightarrow\\ \\underline{n \\approx 84}$$\n\nDie Ordnung ist immer eine ganze Zahl."
+      },
+      {
+       "titel": "b) Auflösungsvermögen",
+       "text": "$$R = n\\cdot N = 84\\cdot 52{,}67\\cdot 60 = \\underline{265\\,000}$$\n\nDas entspricht $\\Delta\\lambda = 400/R \\approx 0{,}0015$ nm."
+      },
+      {
+       "titel": "c) Überlappung",
+       "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{84\\cdot 400}{85} = \\underline{395{,}3\\,\\mathrm{nm}}$$\n\nNur 4,7 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
