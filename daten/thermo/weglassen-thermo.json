@@ -1,0 +1,48 @@
+{
+ "art": "weglassen",
+ "id": "thermo-weglassen",
+ "name": "Kannst du weglassen",
+ "reihenfolge": 1,
+ "punkte": [
+  {
+   "was": "Feuchte Luft und h₁₊ₓ,x-Diagramm",
+   "warum": "Gehört nur zur 9-LP-Fassung (Vorlesung 8.4, Übungen 18–20). Im ISIS ist es für 6 LP ausgenommen."
+  },
+  {
+   "was": "Kapitel 7 der Vorlesung",
+   "warum": "Nicht Teil der 6-LP-Klausur."
+  },
+  {
+   "was": "Verbrennung und Reaktionsgleichungen",
+   "warum": "Kam 2019 einmal in der alten 9-LP-Fassung vor, steht nicht mehr im Stoff. Den Heizwert als gegebene Zahl ($\\dot Q=\\dot m H_u$) solltest du benutzen können."
+  },
+  {
+   "was": "Herleitung kubischer Zustandsgleichungen, Maxwell-Kriterium",
+   "warum": "Nie gefragt. Für Kurzfragen reicht: Was bedeuten $a$ und $b$, was $B$ und $C$?"
+  },
+  {
+   "was": "Multiparameter-Zustandsgleichungen",
+   "warum": "Nie gefragt. In der Klausur gibt es Stofftabellen."
+  },
+  {
+   "was": "Temperaturskalen und Thermometerbauarten",
+   "warum": "Nie gerechnet, höchstens eine Kurzfrage. Kelvin und °C reichen."
+  },
+  {
+   "was": "Wärmedurchgang durch mehrere Schichten",
+   "warum": "Der k-Wert kam nur einmal in Paderborn vor (2010, Teil 2), die Formel war angegeben. Mehrschicht-Wände gehören zu EIS."
+  },
+  {
+   "was": "Werte aus dem h,s-Diagramm ablesen",
+   "warum": "Kam nur bei einem anderen Lehrstuhl vor. Hier gibt es Tabellen. Zeichnen können solltest du $T,s$, log $p,h$, $p,v$ und $T,\\rho$."
+  },
+  {
+   "was": "Mindesttrennarbeit berechnen",
+   "warum": "Nie gefragt. Die Mischungsentropie als Kurzfrage reicht."
+  },
+  {
+   "was": "Höhenformel, Ballon, Auftrieb",
+   "warum": "Nur dreimal in Paderborn (2009, 2015, 2018), an der TUB nie. Wenn am Ende Zeit ist, reicht die Formelkarte."
+  }
+ ]
+}

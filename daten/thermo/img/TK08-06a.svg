@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 248" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#000">
+<rect width="360" height="248" fill="#fff"/>
+<rect x="130" y="185.0" width="92" height="15.0" fill="#dcdcdc"/>
+<line x1="130.0" y1="185.0" x2="222.0" y2="185.0" stroke="#000" stroke-width="1.3"/>
+<line x1="130.0" y1="36.0" x2="130.0" y2="200.0" stroke="#000" stroke-width="2"/>
+<line x1="222.0" y1="36.0" x2="222.0" y2="200.0" stroke="#000" stroke-width="2"/>
+<line x1="130.0" y1="200.0" x2="222.0" y2="200.0" stroke="#000" stroke-width="2"/>
+<rect x="131" y="142" width="90" height="10" fill="#999" stroke="#000" stroke-width="1.2"/>
+<rect x="154" y="114" width="44" height="28" fill="#eee" stroke="#000" stroke-width="1.4"/>
+<text x="176.0" y="133.0" text-anchor="middle" font-size="14" fill="#000">m<tspan dy="4" font-size="11.5">K</tspan><tspan dy="-4" font-size="14">&#8203;</tspan></text>
+<rect x="222" y="143" width="26" height="8" fill="#000"/>
+<text x="254.0" y="152.0" text-anchor="start" font-size="14" fill="#000">Stift</text>
+<line x1="130.0" y1="212.0" x2="222.0" y2="212.0" stroke="#000" stroke-width="1"/>
+<polygon points="222.2,212.0 214.5,215.2 214.5,208.8" fill="#000"/>
+<polygon points="129.8,212.0 137.5,208.8 137.5,215.2" fill="#000"/>
+<text x="176.0" y="229.0" text-anchor="middle" font-size="14" fill="#000">d</text>
+<text x="176.0" y="26.0" text-anchor="middle" font-size="14" fill="#000">p<tspan dy="4" font-size="11.5">a</tspan><tspan dy="-4" font-size="14">&#8203;</tspan></text>
+</svg>

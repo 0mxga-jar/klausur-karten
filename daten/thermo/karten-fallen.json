@@ -1,0 +1,212 @@
+{
+ "art": "karten",
+ "id": "thermo-fallen",
+ "name": "Fallen: Finde den Fehler",
+ "reihenfolge": 6,
+ "standard": true,
+ "karten": [
+  {
+   "id": "TX01",
+   "gruppe": "Einheiten und Vorzeichen",
+   "frage": "Luft wird isentrop von 1 auf 8 bar verdichtet, Start 20 °C. Rechnung: $T_2=20\\cdot8^{0{,}286}=36$ °C.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**°C in einer Isentropengleichung.** Die Formel rechnet mit einem Verhältnis von Temperaturen, und das geht nur ab dem absoluten Nullpunkt.\n\n$$T_2=293{,}15\\cdot8^{0{,}2857}=531{,}0\\ \\mathrm K=258\\,°\\mathrm C$$\n\n**Plausibel?** Eine Verdichtung auf 8 bar macht Luft heiß, deutlich über 200 °C. 36 °C wäre fast kalt.\n\n**Regel:** Steht $T$ allein, im Bruch, im $\\ln$ oder unter einem Exponenten, dann Kelvin. Nur bei $T_2-T_1$ ist es egal.",
+   "info": "häufigster Rechenfehler"
+  },
+  {
+   "id": "TX14",
+   "gruppe": "Einheiten und Vorzeichen",
+   "frage": "Pumpe: Wasser von 0,1 auf 50 bar, $v=0{,}00101$ m³/kg. Rechnung: $w_t=0{,}00101\\cdot49{,}9=0{,}05$ kJ/kg.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Bar statt Kilopascal.** $\\mathrm{m^3\\cdot kPa}$ gibt kJ, $\\mathrm{m^3\\cdot bar}$ gibt das Hundertfache.\n\n$$w_t=0{,}00101\\cdot4990=5{,}04\\ \\mathrm{kJ/kg}$$\n\n**Merkzahlen:**\n\n- $1\\ \\mathrm{m^3}\\cdot1\\ \\mathrm{bar}=100\\ \\mathrm{kJ}$\n- $1\\ \\mathrm{dm^3/kg}\\cdot1\\ \\mathrm{bar}=0{,}1\\ \\mathrm{kJ/kg}$\n\n**Grobe Probe:** Wasser pumpen kostet rund 1 kJ/kg je 10 bar. Alles unter 0,1 oder über 100 kJ/kg ist verdächtig."
+  },
+  {
+   "id": "TX18",
+   "gruppe": "Einheiten und Vorzeichen",
+   "frage": "Düse: $h_1-h_2=98$ kJ/kg. Rechnung: $c_2=\\sqrt{2\\cdot98}=14$ m/s.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Kilojoule in der Wurzel.** $\\frac{\\mathrm{m^2}}{\\mathrm{s^2}}$ ist $\\frac{\\mathrm J}{\\mathrm{kg}}$, nicht $\\frac{\\mathrm{kJ}}{\\mathrm{kg}}$.\n\n$$c_2=\\sqrt{2\\cdot98\\,000}=443\\ \\mathrm{m/s}$$\n\n**Gleiche Stelle, andere Richtung:** $\\frac12c^2$ mit $c$ in m/s gibt J/kg. Für die Bilanz mit $h$ in kJ/kg durch 1000 teilen.\n\n**Plausibel:** Ausströmen aus einem Druckbehälter liegt bei einigen hundert m/s. 14 m/s schafft ein Fahrrad."
+  },
+  {
+   "id": "TX30",
+   "gruppe": "Einheiten und Vorzeichen",
+   "frage": "Viertaktmotor: $m=2{,}3$ g, $|w|=600$ kJ/kg, 3000 U/min. Rechnung: $P=2{,}3\\cdot600\\cdot3000=4{,}1$ Millionen kW.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Drei Fehler auf einmal:**\n\n1. Gramm statt Kilogramm: $m=0{,}0023$ kg\n2. Umdrehungen pro Minute statt pro Sekunde: $3000/60=50$\n3. Viertakt: nur jede zweite Umdrehung arbeitet, also $\\frac{50}2=25$\n\n$$P=0{,}0023\\cdot600\\cdot25=34{,}5\\ \\mathrm{kW}$$\n\n**Plausibel** für einen kleinen Automotor.\n\n**Schreib Einheiten immer mit:** $\\mathrm{kg}\\cdot\\frac{\\mathrm{kJ}}{\\mathrm{kg}}\\cdot\\frac1{\\mathrm s}=\\mathrm{kW}$. Dann fällt jeder der ersten beiden Fehler sofort auf. Den Faktor 2 musst du wissen.\n\n**Ähnliche Stellen:** L/h durch 3600, kWh mal 3600, mm² durch 10⁶."
+  },
+  {
+   "id": "TX02",
+   "gruppe": "Ideales Gas",
+   "frage": "Ein realer, adiabater Verdichter ($\\eta_{sV}=0{,}8$) bringt Luft von 293 K, 1 bar auf 6 bar. Rechnung: $T_2=293\\cdot6^{0{,}286}=489$ K, Verdichter fertig.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Adiabat heißt nicht isentrop.** Das ist nur $T_{2s}$, der ideale Vergleichswert.\n\n$$T_2=293+\\frac{489-293}{0{,}8}=538\\ \\mathrm K$$\n\n**Warum heißer?** Die Reibung macht aus zusätzlicher Arbeit innere Energie.\n\n**Erkennen:** Steht ein Wirkungsgrad, „real“, „irreversibel“ oder „Verluste“ in der Aufgabe, ist die Isentropengleichung nur ein Zwischenschritt.",
+   "info": "2 TUB-Klausuren mit dieser Falle"
+  },
+  {
+   "id": "TX19",
+   "gruppe": "Ideales Gas",
+   "frage": "Luft wird **im Zylinder** adiabat von 300 auf 700 K verdichtet. Rechnung: $w=c_p\\,(700-300)=402$ kJ/kg.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Der Zylinder ist geschlossen. Es zählt $\\Delta u$, nicht $\\Delta h$.**\n\n$$w=c_v\\,(T_2-T_1)=0{,}718\\cdot400=287\\ \\mathrm{kJ/kg}$$\n\n402 kJ/kg wäre richtig für einen Turboverdichter (offen), denn der schiebt zusätzlich Gas hinein und hinaus.\n\n**Eselsbrücke:** Erst das System hinschreiben, dann die Formel.\n\n- geschlossen: $u$, $c_v$, $-\\int p\\,dv$\n- offen: $h$, $c_p$, $\\int v\\,dp$\n\nDas gilt auch für den isentropen Wirkungsgrad im Kolben: mit $c_v$ und gleichem Endvolumen.",
+   "info": "Falle in TUB 2019"
+  },
+  {
+   "id": "TX21",
+   "gruppe": "Ideales Gas",
+   "frage": "Ein leerer, isolierter Behälter füllt sich mit Luft aus der Umgebung (20 °C). Jemand sagt: „Keine Wärme, keine Arbeit, also bleibt es bei 20 °C.“\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Es kommt Arbeit dazu: Die Umgebungsluft schiebt von hinten nach.**\n\nEinströmendes bringt $h=u+pv$ mit, im Behälter zählt nur noch $u$:\n\n$$c_vT_2=c_pT_a\\;\\Rightarrow\\;T_2=1{,}4\\cdot293=410\\ \\mathrm K$$\n\nDas sind **137 °C**.\n\n**Kennst du:** Ein Fahrradreifen oder eine Druckluftflasche wird beim Füllen warm.\n\n**In einer alten Musterlösung** wurden hier Enthalpien auf beiden Seiten addiert. Das Ergebnis war kälter als die Umgebung. Daran erkennst du: falsch."
+  },
+  {
+   "id": "TX03",
+   "gruppe": "Wirkungsgrad, Drossel, Düse",
+   "frage": "Eine Turbine hat $\\eta_{sT}=0{,}85$. Jemand schreibt: „Sie leistet weniger als ideal, also ist das Gas am Austritt kälter als im Idealfall.“\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Genau andersherum: Es ist wärmer.**\n\nDie Energie, die nicht an die Welle geht, bleibt im Gas. Weniger Arbeit heraus heißt mehr Enthalpie übrig.\n\n**Zahlen:** Luft 1200 K, 10 bar auf 1 bar. Ideal $T_{4s}=622$ K, real $T_4=1200-0{,}85\\cdot(1200-622)=709$ K.\n\n**Merksatz für Verdichter und Turbine:** Reibung macht warm. Zustand 2 liegt im $T,s$- und $h,s$-Diagramm immer **rechts** und (außerhalb des Nassdampfs) **über** 2s.\n\n**Im Nassdampf** bleibt $T$ gleich, dafür ist $x$ größer."
+  },
+  {
+   "id": "TX04",
+   "gruppe": "Wirkungsgrad, Drossel, Düse",
+   "frage": "Verdichter, $h_1=578$, $h_{2s}=642$ kJ/kg, $\\eta_{sV}=0{,}75$. Rechnung: $h_2=578+0{,}75\\cdot(642-578)=626$ kJ/kg.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Malgenommen statt geteilt.** Damit wäre der reale Verdichter sparsamer als der ideale.\n\n$$h_2=578+\\frac{642-578}{0{,}75}=663{,}3\\ \\mathrm{kJ/kg}$$\n\n**Kontrolle in einer Sekunde:** Liegt $h_2$ über $h_{2s}$? Wenn nicht, ist der Bruch verdreht.\n\n**Merke:** Verdichter real **teurer** (teilen), Turbine real **schwächer** (malnehmen). In beiden Fällen gilt $h_2>h_{2s}$.",
+   "info": "Wirkungsgrad in 35 von 83 Aufgaben"
+  },
+  {
+   "id": "TX11",
+   "gruppe": "Wirkungsgrad, Drossel, Düse",
+   "frage": "Siedendes Propan (45 °C) wird auf 4,06 bar gedrosselt. Jemand rechnet isentrop, ein anderer isotherm.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Beides falsch. Eine Drossel ist isenthalp: $h_4=h_3$.**\n\n- **Isentrop** wäre eine ideale Turbine. Bei der Drossel holt niemand Arbeit heraus, $s$ steigt.\n- **Isotherm** gilt nur beim idealen Gas. Hier landet man im Nassdampf, dort gehört zu 4,06 bar die Temperatur −5 °C.\n\n**Richtig:** $h_4=h_3=321{,}8$ kJ/kg und daraus\n\n$$x_4=\\frac{321{,}8-187{,}6}{569{,}3-187{,}6}=0{,}352$$\n\n**$T$ fällt um 50 K,** obwohl keine Wärme abfließt: Ein Drittel der Flüssigkeit verdampft und holt sich die Wärme aus dem Rest.",
+   "info": "Drossel in 25 von 83 Aufgaben"
+  },
+  {
+   "id": "TX27",
+   "gruppe": "Wirkungsgrad, Drossel, Düse",
+   "frage": "Sattdampf (100 °C, 1 kg) wird mit Wasser (20 °C, 9 kg) gemischt. Rechnung: $T_M=\\frac{1\\cdot100+9\\cdot20}{10}=28$ °C.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Die Verdampfungswärme fehlt.** Temperaturen mitteln geht nur, wenn alles dasselbe $c_p$ hat und nichts die Phase wechselt.\n\n**Über Enthalpien:**\n\n$$h_M=\\frac{1\\cdot2676+9\\cdot84}{10}=343\\ \\mathrm{kJ/kg}$$\n\nDas gehört zu Wasser von **82 °C**.\n\n**Warum so viel mehr?** Ein Kilogramm Dampf bringt beim Kondensieren rund 2257 kJ mit. Das reicht, um 9 kg Wasser um 60 K zu erwärmen. Deshalb verbrennt Dampf schlimmer als kochendes Wasser."
+  },
+  {
+   "id": "TX05",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Starrer Tank, $V=2$ m³, Propan kühlt von 20 auf 0 °C ab. Rechnung: $Q=m\\,(h_2-h_1)$.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Im starren Tank gilt $Q=\\Delta U$, nicht $\\Delta H$.** Es fehlt $-V\\,\\Delta p$.\n\n$$Q=m\\,(h_2-h_1)-V\\,(p_2-p_1)$$\n\n**Wie groß ist der Fehler?** Der Druck fällt von 8,37 auf 4,75 bar:\n\n$$-V\\Delta p=2\\cdot3{,}62\\cdot100=+724\\ \\mathrm{kJ}$$\n\nBei $\\rho=200$ kg/m³ sind das rund 3 % der Wärme, bei einem fast leeren Tank (40 kg/m³) schon 9 %. Steigt der Druck stärker, wird der Fehler schnell viel größer.\n\n**Merke:** $h$ in der Tabelle ist keine Einladung, $\\Delta h$ zu rechnen. Erst fragen: Was ist konstant, $V$ oder $p$?",
+   "info": "7-P-Teilaufgabe in SoSe 2024"
+  },
+  {
+   "id": "TX06",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Propantank bei 20 °C, $\\rho=250$ kg/m³, $\\rho'=500{,}1$, $\\rho''=18{,}1$. Rechnung: $x=\\frac{\\rho'-\\rho}{\\rho'-\\rho''}=0{,}52$.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Das ist $\\omega$, der Volumenanteil, nicht $x$.** Über die Dichte mittelt man Volumen, über das spezifische Volumen Massen.\n\n$$x=\\frac{\\frac1{250}-\\frac1{500{,}1}}{\\frac1{18{,}1}-\\frac1{500{,}1}}=0{,}0376$$\n\n**Beide Zahlen stimmen, sie sagen nur etwas anderes:** Gut die Hälfte des Tanks sieht leer aus, aber nur rund 4 % der Masse sind Dampf.\n\n**Merke:** $x$ gehört zu allem „pro Kilogramm“ ($v,h,s,u$), $\\omega$ zur Dichte.",
+   "info": "x in 42 von 83 Aufgaben"
+  },
+  {
+   "id": "TX07",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Stehender Tank, 2 m hoch, $x=0{,}05$. Rechnung: Die Flüssigkeit steht $0{,}95\\cdot2=1{,}90$ m hoch.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**5 % der Masse sind nicht 5 % des Volumens.** Dampf braucht bei Propan und 20 °C rund 28-mal so viel Platz.\n\nRechne über Volumen (Propan, 20 °C, für 1 kg):\n\n- flüssig: $\\frac{0{,}95}{500{,}1}=1{,}90$ L\n- Dampf: $\\frac{0{,}05}{18{,}1}=2{,}76$ L\n\n$$h=\\frac{1{,}90}{1{,}90+2{,}76}\\cdot2=0{,}81\\ \\mathrm m$$\n\nAlso nicht einmal die Hälfte.\n\n**Richtig ist** $h=(1-\\omega)\\,H$ oder $h=\\frac{(1-x)\\,m}{\\rho'A}$."
+  },
+  {
+   "id": "TX08",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Ein geschlossener Tank bei 20 °C hat $x_1=0{,}05$. Er wird auf 0 °C gekühlt. Rechnung: $h_2=h_2'+0{,}05\\,(h_2''-h_2')$.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**$x$ bleibt nicht gleich. Konstant ist die Dichte.**\n\nBeim Abkühlen kondensiert Dampf, $x$ sinkt:\n\n- $v=\\frac{0{,}95}{500{,}1}+\\frac{0{,}05}{18{,}08}=0{,}004665$ m³/kg bleibt\n- bei 0 °C: $x_2=0{,}0293$\n\n**So gehst du vor:** $v$ (oder $\\rho$) aus Zustand 1 mitnehmen, in der neuen Zeile $\\rho'$ und $\\rho''$ ablesen, $x_2$ neu ausrechnen. Erst dann $h_2$.\n\n**Anschaulich:** Der Druck fällt. Dafür muss Dampf verschwinden, sonst würde er dichter gepackt bleiben."
+  },
+  {
+   "id": "TX09",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Aus einem Tank werden 100 kg **flüssiges** Propan entnommen, $T$ bleibt 20 °C. Rechnung: $Q=100\\cdot\\Delta h_v=34$ MJ.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Die 100 kg fließen flüssig heraus. Verdampfen muss nur, was den frei gewordenen Platz füllt.**\n\n- Frei werden $\\frac{100}{\\rho'}=200$ L.\n- Dampf dafür: grob $0{,}20\\ \\mathrm{m^3}\\cdot18{,}1=3{,}6$ kg\n\nGenau gerechnet sind es $100\\cdot\\frac{\\rho''}{\\rho'-\\rho''}=3{,}75$ kg und damit\n\n$$Q=3{,}75\\cdot344{,}3=1{,}29\\ \\mathrm{MJ}$$\n\nDas ist rund 27-mal weniger als die falsche Antwort.\n\n**Merke:** Frag immer „Wie viel verdampft **im Tank**?“",
+   "info": "Kern von 6 Klausuraufgaben"
+  },
+  {
+   "id": "TX10",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Aus einer Propanflasche (30 °C) strömen 2 kg/h **Dampf** ab. Rechnung: Es verdampfen genau 2 kg/h.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Es verdampft etwas mehr.** Die verdampfte Flüssigkeit hinterlässt Platz, den auch noch Dampf füllen muss.\n\n$$\\dot m_{verd}=2\\cdot\\frac{\\rho'}{\\rho'-\\rho''}$$\n\nBei 30 °C ($\\rho'=484$, $\\rho''=23{,}5$): $2{,}102$ kg/h, also rund 5 % mehr.\n\n**Wann zählt das?** Nahe am kritischen Punkt, also bei CO₂ im Sommer. Dort sind $\\rho'$ und $\\rho''$ ähnlich, der Unterschied wird riesig.\n\n**Immer richtig** ist die Massenrechnung $m_1'-m_2'$."
+  },
+  {
+   "id": "TX20",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Propantank, 20 °C, 400 kg in 2 m³. Rechnung: $p=\\frac{mRT}V$ mit $R=0{,}1885$ gibt $111$ bar.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Das Gasgesetz gilt nicht, wenn Flüssigkeit im Spiel ist.**\n\n**Prüfen:** $\\rho=\\frac{400}2=200$ kg/m³ liegt zwischen $\\rho''=18$ und $\\rho'=500$. Also Nassdampf.\n\nDann steht der Druck schlicht in der Tabelle bei 20 °C: **8,37 bar**. Er hängt nur von $T$ ab, nicht von der Füllmenge.\n\n**Deshalb** zeigt das Manometer einer Gasflasche fast bis zum Schluss denselben Druck. Den Füllstand erkennst du nur am Gewicht."
+  },
+  {
+   "id": "TX22",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Zwei isolierte, starre Behälter mit Dampf (10 bar und 2 bar) werden verbunden. Ansatz: $H_1=H_2$.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Starr und isoliert heißt: $U$ ist konstant.** $Q=0$ und $W=0$.\n\n$H$ wäre nur konstant, wenn der Druck gleich bliebe (adiabate Mischung unter einem frei beweglichen Kolben) oder im stationären Strom.\n\n**Richtig:** Zwei Dinge bleiben gleich, $U$ und $V$:\n\n$$u_2=\\frac{U}{m}\\qquad v_2=\\frac{V}{m}$$\n\nDann Druck raten: $x=\\frac{v_2-v'}{v''-v'}$, $u$ berechnen, vergleichen, interpolieren.\n\n**Mischregel zum Merken:**\n\n- starr: $u$ mitteln\n- konstanter Druck oder Ströme: $h$ mitteln",
+   "fehler": [
+    "In einer alten Musterlösung steht $H$ = konstant. Nachgerechnet kommt ein um 4 % zu hoher Druck heraus."
+   ]
+  },
+  {
+   "id": "TX23",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "$\\rho=205$ kg/m³ gesucht. Tabelle: 60 °C → 212, 70 °C → 198 kg/m³. Rechnung: $T=60+\\frac{205-198}{212-198}\\cdot10=65$ °C.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Ergebnis zufällig richtig, Weg falsch.** Hier liegt der Wert genau in der Mitte. Bei $\\rho=209$ käme 67,9 °C heraus, richtig sind 62,1 °C.\n\n**Der Fehler:** Start bei A = 60 °C, aber der Abstand wurde von B aus gemessen.\n\n$$\\alpha=\\frac{\\rho-\\rho_A}{\\rho_B-\\rho_A}=\\frac{209-212}{198-212}=0{,}214$$\n\n$$T=60+0{,}214\\cdot10=62{,}1\\,°\\mathrm C$$\n\n**Regel:** Zähler und Nenner fangen beide mit „minus A“ an. Fällt die Größe, sind beide negativ, das Minus kürzt sich.\n\n**Probe:** 209 liegt nahe an 212, also muss $T$ nahe an 60 °C liegen.",
+   "info": "Interpolation in 41 von 83 Aufgaben"
+  },
+  {
+   "id": "TX24",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Propan: Zustand mit $s=2{,}390$ bei 15,3 bar gesucht. Heißdampftabelle: 50 °C → 2,373 und 60 °C → 2,442. Darüber steht Sattdampf, 45 °C → 2,336. Jemand nimmt 45 und 50 °C.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Falsches Intervall.** 2,390 liegt zwischen 2,373 (50 °C) und 2,442 (60 °C). Mit den falschen Zeilen wird $\\alpha=1{,}5$, also größer als 1. Das ist die Warnung.\n\n**Ist $s$ kleiner als in der ersten Heißdampfzeile,** gilt dagegen: A ist die Taulinie ($s''$, $h''$ beim selben Druck), B die erste Heißdampfzeile. Diese Zeile steht oft in einer **anderen** Tabelle.\n\n**Reihenfolge, die immer klappt:**\n\n1. Druckblock suchen\n2. $s$ mit $s''$ vergleichen: kleiner heißt Nassdampf, größer heißt Heißdampf\n3. die zwei Nachbarn suchen\n4. $0\\le\\alpha\\le1$ prüfen",
+   "info": "genau so in SoSe 2024"
+  },
+  {
+   "id": "TX25",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Steigrohr im Tank, 1,5 m lang. Druck oben gesucht. Rechnung: $\\Delta p=\\bar\\rho\\,g\\,h$ mit der mittleren Dichte $\\bar\\rho=\\frac mV$.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Im Rohr steht nur Flüssigkeit.** Also gehört $\\rho'$ in die Formel.\n\nDie mittlere Dichte ist eine Rechengröße für den ganzen Tank, so dicht ist an keiner Stelle etwas.\n\n**Propan, 20 °C:** $\\Delta p=500\\cdot9{,}81\\cdot1{,}5=7358$ Pa $=0{,}074$ bar.\n\n**Vorzeichen:** Im Dampfraum ist der Druck $p_s$. Unten am Boden ist er größer, $p_s+\\rho'gh$. Die Säule im Rohr zieht beim Hochsteigen wieder $\\rho'g\\,\\Delta z$ ab.\n\n**Klein, aber wichtig:** Die Flüssigkeit im Rohr kann dadurch zu sieden anfangen."
+  },
+  {
+   "id": "TX12",
+   "gruppe": "Entropie und Exergie",
+   "frage": "Wasser wird bei 1 bar von 20 °C erhitzt und vollständig verdampft. Rechnung: $T_m=\\frac{20+100}2=60$ °C.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Die Mitteltemperatur ist kein arithmetisches Mittel,** sondern $T_m=\\frac{\\Delta h}{\\Delta s}$.\n\n$$T_m=\\frac{2675-84}{7{,}359-0{,}296}=367\\ \\mathrm K=94\\,°\\mathrm C$$\n\n**Warum so nah an 100 °C?** Der größte Teil der Wärme geht bei 100 °C ins Verdampfen. $T_m$ ist danach gewichtet, wie viel Wärme bei welcher Temperatur kommt.\n\n**Nur** bei kleinen Temperaturänderungen ohne Phasenwechsel ist das arithmetische Mittel eine gute Näherung (Heizwasser 35/45 °C). In der Klausur trotzdem die Formel hinschreiben.",
+   "info": "T_m in 27 von 83 Aufgaben"
+  },
+  {
+   "id": "TX13",
+   "gruppe": "Entropie und Exergie",
+   "frage": "Wärme bei 60 °C, Umgebung 10 °C. Rechnung: Exergieanteil $1-\\frac{10}{60}=83\\,\\%$.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Celsius in einem Temperaturverhältnis.**\n\n$$1-\\frac{283{,}15}{333{,}15}=0{,}150$$\n\nAlso nur 15 %.\n\n**Plausibilität:** Heizwärme ist nur knapp über Umgebungstemperatur und damit fast wertlos. 83 % hätte man erst bei Wärme um 1650 K.\n\n**Gleiche Falle bei** Carnot, $T_a\\,\\Delta s$, $\\ln\\frac{T_2}{T_1}$ und beim Ablesen von $T_m=\\frac{\\Delta h}{\\Delta s}$: Dort kommt Kelvin **heraus**. Nicht noch einmal 273 addieren."
+  },
+  {
+   "id": "TX29",
+   "gruppe": "Entropie und Exergie",
+   "frage": "Gas wird isotherm verdichtet. Rechnung: $\\Delta s=-0{,}4$ kJ/(kg K). Jemand folgert: „Entropie kann nicht sinken, also Rechenfehler.“\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Der Schluss ist falsch. Die Entropie eines Systems darf sinken, wenn Wärme hinausgeht.**\n\nWas nie negativ wird, ist die **erzeugte** Entropie:\n\n$$s_{irr}=\\Delta s-\\frac qT$$\n\n**Hier:** Beim isothermen Verdichten ist $q=T\\,\\Delta s$ negativ (reversibel), also $s_{irr}=0$. Alles in Ordnung.\n\n**Prüfregel:**\n\n- adiabates Bauteil: $s_2\\ge s_1$, sonst Fehler\n- mit Wärmeabgabe: $\\Delta s<0$ ist normal\n- beide Ströme im Wärmeübertrager zusammen: Summe $\\ge0$"
+  },
+  {
+   "id": "TX15",
+   "gruppe": "Kreisprozesse",
+   "frage": "Luft-Wasser-Wärmepumpe, Außenluft 2 °C, Vorlauf 45 °C. Jemand liest $p_1$ bei 2 °C und $p_2$ bei 45 °C ab.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Ohne Temperaturunterschied fließt keine Wärme.**\n\n- Der Verdampfer muss **kälter** als die Luft sein, zum Beispiel −6 °C.\n- Der Kondensator muss **wärmer** als der Vorlauf sein, zum Beispiel 50 °C.\n\n$$T_0=T_{Quelle}-\\Delta T\\qquad T_K=T_{Senke}+\\Delta T$$\n\n**Dann** beide Drücke in der Sättigungstabelle ablesen.\n\n**Merke die Richtung:** Das Kältemittel muss unten kälter und oben heißer sein als seine Nachbarn. Der Verdichter hat immer mehr Temperaturhub zu leisten als das Haus eigentlich braucht.",
+   "info": "ΔT in 15 von 83 Aufgaben"
+  },
+  {
+   "id": "TX16",
+   "gruppe": "Kreisprozesse",
+   "frage": "Wärmepumpe: 6 kW aus der Umgebung, 2 kW Verdichter. Rechnung: $\\varepsilon_{WP}=\\frac62=3$.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Das ist die Leistungszahl der Kältemaschine.** Nutzen einer Wärmepumpe ist die Wärme **oben**.\n\n$$|\\dot Q_H|=6+2=8\\ \\mathrm{kW}\\qquad\\varepsilon_{WP}=\\frac82=4$$\n\n**Frag immer:** Wofür bezahle ich, und was will ich haben? Bezahlt wird der Strom, gewollt ist die Heizwärme.\n\nBeim Kühlschrank wäre 3 richtig, denn dort will man die 6 kW aus dem Innenraum loswerden.\n\n**Probe:** $\\varepsilon_{WP}=\\varepsilon_K+1$. Eine Wärmepumpe kann nie unter 1 liegen."
+  },
+  {
+   "id": "TX17",
+   "gruppe": "Kreisprozesse",
+   "frage": "Wärmepumpe, Zustand 4 nach der Drossel. Rechnung: $x_4=\\frac{h_4-h'}{h''-h'}$ mit $h'$ und $h''$ bei der **Kondensationstemperatur**. Ergebnis: 0.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Nach der Drossel gilt der Verdampferdruck.** $h_4=h_3$ ist richtig, aber $h'$ und $h''$ müssen aus der Zeile der Verdampfungstemperatur kommen.\n\n**Propan, 45 °C → −5 °C:**\n\n- falsch (45 °C): $h'=321{,}8$, also $x_4=0$\n- richtig (−5 °C): $h'=187{,}6$, $h''=569{,}3$, also $x_4=0{,}35$\n\n**Schreib dir eine Zustandstabelle** mit $p$ in der ersten Spalte: 1 und 4 unten, 2 und 3 oben. Dann greifst du nicht daneben.\n\n**Ein Ergebnis von genau 0 oder 1** ist ein Warnzeichen."
+  },
+  {
+   "id": "TX26",
+   "gruppe": "Kreisprozesse",
+   "frage": "Abgas (400 °C) heizt einen Verdampfer, Siedetemperatur 180 °C, $\\Delta T_{min}=10$ K. Rechnung: Abgas-Austritt = Wassereintritt + 10 K.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Die engste Stelle liegt hier nicht am Austritt, sondern dort, wo das Wasser zu sieden beginnt.**\n\n![Temperaturverlauf mit Pinch](img/TZ-pinch.svg)\n\n**Warum?** Beim Verdampfen bleibt die Wassertemperatur stehen, das Abgas kühlt aber weiter ab. Am Siedebeginn kommen sich beide am nächsten.\n\n**Richtig:** $T_{Gas,Pinch}=180+10=190$ °C. Dann die Bilanz vom heißen Ende bis zum Pinch → Dampfstrom. Danach die Bilanz über den Rest → Abgas-Austritt.\n\n**Mit dem falschen Ansatz** würden sich die Kurven kreuzen. Wärme müsste von kalt nach warm fließen.",
+   "info": "Pinch in 15 von 83 Aufgaben"
+  },
+  {
+   "id": "TX28",
+   "gruppe": "Kreisprozesse",
+   "frage": "Kältemaschine mit fester Kälteleistung. Statt der Drossel wird eine Turbine eingebaut. Jemand rechnet mit dem alten $\\dot m$ weiter und zieht nur die Turbinenleistung ab.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Der Massenstrom ändert sich.** Die Turbine macht $h_4$ kleiner, also nimmt jedes Kilogramm im Verdampfer mehr Wärme auf.\n\n$$\\dot m=\\frac{\\dot Q_0}{h_1-h_4}$$\n\n$h_1-h_4$ wird größer, $\\dot m$ wird kleiner, und damit sinkt **auch** die Verdichterleistung. Die Anlage gewinnt zweimal.\n\n**Schreib zu jedem Umbau zwei Listen:**\n\n- vorgegeben: Nutzleistung, Temperaturen, Wirkungsgrade\n- neu: $h_4$, $\\dot m$, $P$, $\\varepsilon$\n\nErst dann rechnen.",
+   "nachfragen": [
+    {
+     "f": "Und bei einer Wärmepumpe mit fester Heizleistung?",
+     "a": "Dort bleibt $\\dot m$ wirklich gleich, weil $\\dot m=\\frac{|\\dot Q_H|}{h_2-h_3}$ die Turbine nicht sieht. Es sinkt nur die Nettoleistung."
+    }
+   ],
+   "info": "Umbaufragen 2× an der TUB"
+  }
+ ]
+}

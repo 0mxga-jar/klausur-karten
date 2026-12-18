@@ -1,0 +1,324 @@
+{
+ "art": "karten",
+ "id": "thermo-ansatz",
+ "name": "Welcher Ansatz?",
+ "reihenfolge": 3,
+ "standard": true,
+ "karten": [
+  {
+   "id": "TA01",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Luft im Zylinder dehnt sich reversibel adiabat auf das Doppelte aus. $p_1$, $T_1$ bekannt, Arbeit gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, Gas im Zylinder\n\n**Bilanz:** $\\Delta U=Q+W$\n\n**Fällt weg:** $Q=0$ (adiabat)\n\n**Erste Formel**\n\n$$T_2=T_1\\left(\\frac{v_1}{v_2}\\right)^{\\kappa-1}$$\n\n**Dann:** $W=m\\,c_v\\,(T_2-T_1)$, negativ, weil das Gas Arbeit abgibt. $p_2$ aus dem Gasgesetz.",
+   "fehler": [
+    "Mit $c_p$ rechnen. Im Zylinder zählt $\\Delta U$."
+   ]
+  },
+  {
+   "id": "TA02",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Ein Gas wird im Kolben isotherm verdichtet. Gesucht ist die Wärme.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen\n\n**Bilanz:** $\\Delta U=Q+W$\n\n**Fällt weg:** $\\Delta U=0$, weil $T$ gleich bleibt und das Gas ideal ist\n\n**Erste Formel**\n\n$$Q=-W=mRT\\,\\ln\\frac{V_2}{V_1}$$\n\n**Dann:** $V_2<V_1$, also $Q<0$: Die ganze Arbeit geht als Wärme hinaus. $\\Delta S=\\frac QT$, auch negativ.",
+   "fehler": [
+    "„Isotherm, also keine Wärme.“ Gerade hier muss Wärme fließen, sonst würde das Gas heiß."
+   ]
+  },
+  {
+   "id": "TA03",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Ein Kolben liegt frei beweglich auf dem Gas. Es wird geheizt.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, isobar (Druck aus Umgebung und Kolbengewicht)\n\n**Bilanz:** $\\Delta U=Q+W$ mit $W=-p\\,\\Delta V$\n\n**Fällt weg:** nichts, aber beides fasst sich zur Enthalpie zusammen\n\n**Erste Formel**\n\n$$Q=\\Delta H=m\\,c_p\\,(T_2-T_1)$$\n\n**Dann:** $\\frac{V_2}{V_1}=\\frac{T_2}{T_1}$ und $W=-mR\\,(T_2-T_1)$.",
+   "fehler": [
+    "Das $p$ ohne das Kolbengewicht ansetzen: $p=p_a+\\frac{mg}A$."
+   ]
+  },
+  {
+   "id": "TA04",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Eine geschlossene Gasflasche (nur Gas, ideal) liegt in der Sonne. Druck und Wärme gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, isochor\n\n**Bilanz:** $\\Delta U=Q+W$\n\n**Fällt weg:** $W=0$, die Flasche ist starr\n\n**Erste Formel**\n\n$$p_2=p_1\\frac{T_2}{T_1}$$\n\n**Dann:** $Q=m\\,c_v\\,(T_2-T_1)$, Masse aus $m=\\frac{p_1V}{RT_1}$.",
+   "fehler": [
+    "Überdruck statt absolutem Druck einsetzen."
+   ]
+  },
+  {
+   "id": "TA05",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Ein Gas expandiert adiabat im Zylinder, aber mit Verlusten. Es liefert nur 70 % der reversiblen Arbeit.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, adiabat, **irreversibel**\n\n**Bilanz:** $\\Delta U=W$\n\n**Fällt weg:** $Q=0$\n\n**Erste Formel**\n\n$$T_2=T_1-0{,}7\\,(T_1-T_{2s})$$\n\n**Dann:** $T_{2s}$ aus der Isentropen zum selben $V_2$. Danach $p_2=\\frac{mRT_2}{V_2}$ aus dem **Gasgesetz**. Am Ende $\\Delta s>0$ prüfen.",
+   "fehler": [
+    "$p_2$ mit $pv^\\kappa$ berechnen. Das gilt nur für den reversiblen Punkt 2s."
+   ]
+  },
+  {
+   "id": "TA06",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Ein unbekanntes Gas wird reversibel adiabat verdichtet. $T$ und $V$ sind vorher und nachher gemessen, $c_p$ bekannt. Welches Gas ist es?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, isentrop\n\n**Bilanz:** keine nötig, die Isentropenbeziehung reicht\n\n**Fällt weg:** –\n\n**Erste Formel**\n\n$$\\kappa-1=\\frac{\\ln(T_2/T_1)}{\\ln(V_1/V_2)}$$\n\n**Dann:** $R=c_p\\left(1-\\frac1\\kappa\\right)$, dann $M=\\frac{R_m}R$ und in der Liste nachsehen.",
+   "fehler": [
+    "$\\kappa$ gerundet weiterbenutzen. $R$ reagiert empfindlich, also 4 Stellen mitnehmen."
+   ]
+  },
+  {
+   "id": "TA07",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Druck und Volumen sind vor und nach einer Expansion bekannt. Es heißt „polytrop“. Gesucht sind Arbeit und Wärme.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen\n\n**Bilanz:** $\\Delta U=Q+W$\n\n**Fällt weg:** nichts\n\n**Erste Formel**\n\n$$n=\\frac{\\ln(p_1/p_2)}{\\ln(V_2/V_1)}$$\n\n**Dann:** $W=\\frac{mR\\,(T_2-T_1)}{n-1}$, $\\Delta U=m\\,c_v\\,(T_2-T_1)$, $Q=\\Delta U-W$. Vorzeichen mit $n$ gegen $\\kappa$ prüfen.",
+   "fehler": [
+    "Bei „polytrop“ automatisch $Q=0$ setzen."
+   ]
+  },
+  {
+   "id": "TA08",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Otto-Motor: $\\varepsilon$, Ansaugzustand und höchste Temperatur sind gegeben. Gesucht: Wirkungsgrad.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, Gas im Zylinder (trotz Ein- und Auslass)\n\n**Bilanz:** je Schritt $\\Delta u=q+w$\n\n**Fällt weg:** adiabate Schritte: $q=0$, isochore Schritte: $w=0$\n\n**Erste Formel**\n\n$$T_2=T_1\\,\\varepsilon^{\\kappa-1}$$\n\n**Dann:** $q_{23}=c_v(T_3-T_2)$, $T_4=T_3\\,\\varepsilon^{1-\\kappa}$, $q_{41}=c_v(T_1-T_4)$, $\\eta=1-\\frac{|q_{41}|}{q_{23}}$. Probe: $1-\\varepsilon^{1-\\kappa}$.",
+   "fehler": [
+    "Beim Verdichten $v$ größer werden lassen. $v_2=\\frac{v_1}\\varepsilon$."
+   ]
+  },
+  {
+   "id": "TA09",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Diesel-Prozess: $\\varepsilon$ und die zugeführte Wärme $q$ sind gegeben. Zustand 3 gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen\n\n**Bilanz:** isobar: $q=\\Delta h$\n\n**Fällt weg:** adiabate Schritte ohne Wärme\n\n**Erste Formel**\n\n$$T_3=T_2+\\frac{q}{c_p}$$\n\n**Dann:** $v_3=v_2\\,\\frac{T_3}{T_2}$. Die Expansion geht dann von $v_3$ auf $v_4=v_1$, also **nicht** mit $\\varepsilon$, sondern mit $\\frac{v_1}{v_3}$.",
+   "fehler": [
+    "$T_4=T_3\\,\\varepsilon^{1-\\kappa}$ wie beim Otto rechnen."
+   ]
+  },
+  {
+   "id": "TA15",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Ein leerer (evakuierter), isolierter Behälter wird geöffnet, Außenluft strömt ein. Temperatur innen?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, **instationär**: Behälterinhalt\n\n**Bilanz:** $U_2-U_1=m_{ein}\\,h_a$\n\n**Fällt weg:** $Q=0$, $W=0$, $U_1=0$ (leer)\n\n**Erste Formel**\n\n$$c_v\\,T_2=c_p\\,T_a\\;\\Rightarrow\\;T_2=\\kappa\\,T_a$$\n\n**Dann:** War schon Gas drin ($m_1,T_1$): $m_2c_vT_2=m_1c_vT_1+(m_2-m_1)\\,c_pT_a$.",
+   "fehler": [
+    "$T_2=T_a$ annehmen oder alles mit $h$ rechnen. Einströmen bringt $h$, drin zählt $u$."
+   ]
+  },
+  {
+   "id": "TA16",
+   "gruppe": "Gas im Kolben oder Behälter",
+   "frage": "Zwei Kammern mit verschiedenen Gasmengen, gleich warm, sind durch einen frei beweglichen, wärmeleitenden Kolben getrennt. Der starre Gesamtbehälter wird beheizt.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** beide Kammern zusammen, geschlossen\n\n**Bilanz:** $\\Delta U_A+\\Delta U_B=Q$\n\n**Fällt weg:** Arbeit nach außen, weil das Gesamtvolumen fest ist\n\n**Erste Formel**\n\n$$Q=(m_Ac_{v,A}+m_Bc_{v,B})\\,\\Delta T$$\n\n**Dann:** Beide haben am Ende gleiches $p$ und gleiches $T$, also $\\frac{V_A}{V_B}=\\frac{n_A}{n_B}$, und $p$ aus $n_{ges}$.",
+   "fehler": [
+    "Jede Kammer einzeln bilanzieren. Dann fehlt die Arbeit des Kolbens zwischen ihnen."
+   ]
+  },
+  {
+   "id": "TA10",
+   "gruppe": "Strömendes Gas",
+   "frage": "Ein adiabater Verdichter saugt Luft an, $\\eta_{sV}=0{,}8$. Leistung gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär\n\n**Bilanz:** $\\dot Q+P=\\dot m\\,\\Delta h$\n\n**Fällt weg:** $\\dot Q=0$, kinetische und potentielle Energie\n\n**Erste Formel**\n\n$$T_{2s}=T_1\\left(\\frac{p_2}{p_1}\\right)^{\\frac{\\kappa-1}\\kappa}$$\n\n**Dann:** $T_2=T_1+\\frac{T_{2s}-T_1}{0{,}8}$, $P=\\dot m\\,c_p\\,(T_2-T_1)$.",
+   "fehler": [
+    "$\\eta$ zweimal benutzen: einmal für $T_2$ und noch einmal für $P$."
+   ]
+  },
+  {
+   "id": "TA11",
+   "gruppe": "Strömendes Gas",
+   "frage": "Hinter einer Gasturbine werden 480 °C gemessen. $\\eta_{sT}$ und beide Drücke sind bekannt. Wie heiß war es davor?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär, adiabat\n\n**Bilanz:** $P=\\dot m\\,c_p\\,(T_4-T_3)$\n\n**Fällt weg:** $\\dot Q=0$\n\n**Erste Formel**\n\n$$T_4=T_3-\\eta_{sT}(T_3-T_{4s})$$\n\n**Dann:** $T_{4s}=T_3\\left(\\frac{p_4}{p_3}\\right)^{\\frac{\\kappa-1}\\kappa}$ einsetzen, $T_3$ ausklammern, umstellen. Alles in Kelvin.",
+   "fehler": [
+    "$T_{4s}$ aus der gemessenen Temperatur rechnen. $T_{4s}$ gehört zu $T_3$."
+   ]
+  },
+  {
+   "id": "TA12",
+   "gruppe": "Strömendes Gas",
+   "frage": "Erdgas strömt durch eine lange Leitung. Der Druck fällt, die Temperatur auch etwas. Wie viel Wärme fließt?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär\n\n**Bilanz:** $\\dot Q+P=\\dot m\\,\\Delta h$\n\n**Fällt weg:** $P=0$, denn in der Leitung dreht sich nichts\n\n**Erste Formel**\n\n$$\\dot Q=\\dot m\\,c_p\\,(T_2-T_1)$$\n\n**Dann:** Druck steckt nur in der Entropie: $\\Delta s=c_p\\ln\\frac{T_2}{T_1}-R\\ln\\frac{p_2}{p_1}$.",
+   "fehler": [
+    "Wegen des Druckabfalls $\\int v\\,dp$ als Arbeit ansetzen. Die Reibung hat sie schon verbraucht."
+   ]
+  },
+  {
+   "id": "TA13",
+   "gruppe": "Strömendes Gas",
+   "frage": "Druckluft strömt durch ein Ventil von 10 auf 2 bar. Temperatur danach?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär, Drossel\n\n**Bilanz:** $\\dot Q+P=\\dot m\\,\\Delta h$\n\n**Fällt weg:** $\\dot Q=0$, $P=0$, also $\\Delta h=0$\n\n**Erste Formel**\n\n$$h_2=h_1\\;\\Rightarrow\\;T_2=T_1$$\n\n**Dann:** gilt so nur beim idealen Gas. $\\Delta s=-R\\ln\\frac{p_2}{p_1}>0$, $\\dot E_V=\\dot m\\,T_a\\,\\Delta s$.",
+   "fehler": [
+    "Isentropengleichung benutzen. Das wäre eine Turbine."
+   ]
+  },
+  {
+   "id": "TA14",
+   "gruppe": "Strömendes Gas",
+   "frage": "Luft strömt aus einem Druckbehälter durch eine Düse ins Freie. Geschwindigkeit gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär, Düse\n\n**Bilanz:** $\\dot Q+P=\\dot m\\left[\\Delta h+\\frac12\\Delta c^2\\right]$\n\n**Fällt weg:** $\\dot Q=0$, $P=0$, $c_1\\approx0$\n\n**Erste Formel**\n\n$$c_2=\\sqrt{2\\,c_p\\,(T_1-T_2)}$$\n\n**Dann:** $T_2$ aus der Isentropen (reibungsfrei). $c_p$ in J/(kg K).",
+   "fehler": [
+    "$\\frac12\\Delta c^2$ wie sonst weglassen. Bei der Düse ist das der ganze Sinn."
+   ]
+  },
+  {
+   "id": "TA17",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "Ein Propantank (Volumen, Masse, Temperatur gegeben) enthält Flüssigkeit und Dampf. Wie hoch steht die Flüssigkeit?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, Nassdampf\n\n**Bilanz:** keine nötig, nur Tabelle\n\n**Fällt weg:** –\n\n**Erste Formel**\n\n$$\\rho=\\frac mV\\qquad x=\\frac{\\frac1\\rho-\\frac1{\\rho'}}{\\frac1{\\rho''}-\\frac1{\\rho'}}$$\n\n**Dann:** $V'=\\frac{(1-x)\\,m}{\\rho'}$, $h=\\frac{V'}A$. $\\rho'$ und $\\rho''$ bei $T$ ablesen, $p$ steht in derselben Zeile.",
+   "fehler": [
+    "$p$ mit dem Gasgesetz rechnen."
+   ]
+  },
+  {
+   "id": "TA18",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "Derselbe Tank kühlt im Winter ab, kein Ventil offen. Nur $h$ steht in der Tabelle. Wärme gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, starr\n\n**Bilanz:** $\\Delta U=Q$\n\n**Fällt weg:** $W=0$\n\n**Erste Formel**\n\n$$Q=m\\,(h_2-h_1)-V\\,(p_2-p_1)$$\n\n**Dann:** Vorher $x_2$ mit **gleichem** $\\rho$ bei der neuen Temperatur, dann $h_2=h_2'+x_2(h_2''-h_2')$. $1\\ \\mathrm{m^3\\,bar}=100$ kJ.",
+   "fehler": [
+    "$Q=m\\,\\Delta h$. Der Druck ändert sich, also fehlt ein Teil."
+   ]
+  },
+  {
+   "id": "TA19",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "Ab welcher Temperatur ist der geschlossene Tank nur noch mit einer Phase gefüllt?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, starr\n\n**Bilanz:** keine nötig\n\n**Fällt weg:** –\n\n**Erste Formel**\n\n$$\\rho=\\frac mV\\ \\text{mit}\\ \\rho_c\\ \\text{vergleichen}$$\n\n**Dann:** $\\rho>\\rho_c$: Stelle mit $\\rho'(T)=\\rho$ suchen. $\\rho<\\rho_c$: $\\rho''(T)=\\rho$. Zwischen zwei Zeilen interpolieren, $p$ mit demselben $\\alpha$.",
+   "fehler": [
+    "Ohne Prüfung die Taulinie nehmen."
+   ]
+  },
+  {
+   "id": "TA20",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "Aus einer Gasflasche wird oben langsam **Dampf** entnommen, $T$ bleibt konstant. Wärme gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, instationär\n\n**Bilanz:** $Q=m_2u_2-m_1u_1+m_{ab}h''$\n\n**Fällt weg:** $W=0$, $p$ und $T$ konstant\n\n**Erste Formel**\n\n$$Q=(m_1'-m_2')\\,(h''-h')$$\n\n**Dann:** $m_1'$ und $m_2'$ aus $x_1$ und $x_2$. Verdampft ist alles, was an Flüssigkeit fehlt.",
+   "fehler": [
+    "Die entnommene Dampfmasse nehmen. Das ist nur fast dasselbe."
+   ]
+  },
+  {
+   "id": "TA21",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "Aus einem Tank wird unten **Flüssigkeit** entnommen, bis nur noch Sattdampf drin ist ($T$ konstant).\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, instationär\n\n**Bilanz:** $Q=m_2u_2-m_1u_1+m_{ab}h'$\n\n**Fällt weg:** $W=0$, $p$ und $T$ konstant\n\n**Erste Formel**\n\n$$m_2=V\\,\\rho''\\qquad Q=(m_2''-m_1'')\\,(h''-h')$$\n\n**Dann:** Entnommene Masse $m_1-m_2$. Bei $m_2$ ist alles Dampf, also $m_2''=m_2$.",
+   "fehler": [
+    "$Q=m_{ab}\\,\\Delta h_v$. Die Flüssigkeit fließt flüssig heraus und braucht keine Verdampfungswärme."
+   ]
+  },
+  {
+   "id": "TA22",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "Ein Brenner zieht 2 kg/h Gas aus einer Flasche. Wie lange reicht sie?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, instationär\n\n**Bilanz:** Masse: $m_1-m_2=\\dot m\\,t$\n\n**Fällt weg:** Energie wird dafür nicht gebraucht\n\n**Erste Formel**\n\n$$t=\\frac{m_1-V\\rho''}{\\dot m}$$\n\n**Dann:** Ende ist Sattdampf bei Umgebungstemperatur (oder $p=p_a$, wenn es ganz ausströmen darf). Bei gegebener Brennerleistung: $\\dot m=\\frac{\\dot Q}{H_u}$.",
+   "fehler": [
+    "Den Dampfrest vergessen. Die Flasche ist nie ganz leer."
+   ]
+  },
+  {
+   "id": "TA23",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "In einen Dampfkessel werden 200 kg kaltes Wasser gepumpt. Danach wird wieder auf den alten Druck geheizt. Wie lange?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, instationär, Kesselinhalt\n\n**Bilanz:** $U_2=U_1+m_{ein}h_{ein}+Q$\n\n**Fällt weg:** Wärmeverluste, wenn isoliert\n\n**Erste Formel**\n\n$$Q=m_2u_2-m_1u_1-m_{ein}h_{ein}$$\n\n**Dann:** $m_2=m_1+m_{ein}$, $\\rho_2=\\frac{m_2}V$, daraus $x_2$ und $u_2=h_2-\\frac{p_2}{\\rho_2}$. $t=\\frac Q{\\dot Q}$.",
+   "fehler": [
+    "Innen mit $h$ statt $u$ bilanzieren."
+   ]
+  },
+  {
+   "id": "TA24",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "Nassdampf steht unter einem Kolben mit Gewicht. Er wird beheizt, bis der Kolben an einen Anschlag stößt, und dann weiter.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, zwei Abschnitte\n\n**Bilanz:** isobar: $Q=m\\,\\Delta h$, isochor: $Q=m\\,\\Delta u$\n\n**Fällt weg:** im zweiten Teil die Arbeit\n\n**Erste Formel**\n\n$$p_1=p_a+\\frac{m_Kg}{A}$$\n\n**Dann:** Erst prüfen, ob der Kolben den Anschlag erreicht: $v_{max}=\\frac{V_{max}}m$ mit $v''$ und dem Endzustand vergleichen. Dann beide $Q$ addieren.",
+   "fehler": [
+    "Alles in einem Schritt rechnen."
+   ]
+  },
+  {
+   "id": "TA25",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "Zwei isolierte Behälter mit Nassdampf bei verschiedenem Druck werden durch ein Ventil verbunden. Enddruck?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** beide Behälter zusammen, geschlossen\n\n**Bilanz:** $\\Delta U=0$\n\n**Fällt weg:** $Q=0$ und $W=0$ (starr)\n\n**Erste Formel**\n\n$$u_2=\\frac{m_Au_A+m_Bu_B}{m_A+m_B}\\quad v_2=\\frac{V_A+V_B}{m_A+m_B}$$\n\n**Dann:** Druck raten, $x$ aus $v_2$ rechnen, $u$ vergleichen, zwischen zwei Drücken interpolieren.",
+   "fehler": [
+    "$H$ konstant setzen. Der Druck ändert sich in beiden Behältern, also bleibt nur $U$."
+   ]
+  },
+  {
+   "id": "TA26",
+   "gruppe": "Tank mit Flüssigkeit und Dampf",
+   "frage": "Eine Stahltonne wird mit heißem Wasserdampf gefüllt, verschlossen und kühlt ab. Wird sie zerdrückt?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** geschlossen, starr\n\n**Bilanz:** keine nötig, Dampftafel reicht\n\n**Fällt weg:** –\n\n**Erste Formel**\n\n$$p_{innen}=p_s(T_a)$$\n\n**Dann:** $\\Delta p=p_a-p_{innen}$ mit dem zulässigen Wert vergleichen, Kraft $F=\\Delta p\\,A$. Prüfen, ob wirklich Nassdampf vorliegt: $\\rho$ zwischen $\\rho''$ und $\\rho'$.",
+   "fehler": [
+    "$p$ proportional zu $T$ rechnen. Der Dampf kondensiert."
+   ]
+  },
+  {
+   "id": "TA27",
+   "gruppe": "Kreisprozesse",
+   "frage": "Eine Wärmepumpe soll 8 kW liefern. Verdampfungs- und Kondensationstemperatur, Überhitzung und $\\eta_{sV}$ sind bekannt. Verdichterleistung gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär, Bauteil für Bauteil\n\n**Bilanz:** Kondensator: $\\dot Q_H=\\dot m\\,(h_3-h_2)$\n\n**Fällt weg:** Kondensator ohne Arbeit, Verdichter ohne Wärme\n\n**Erste Formel**\n\n$$h_2=h_1+\\frac{h_{2s}-h_1}{\\eta_{sV}}$$\n\n**Dann:** Erst $h_1,s_1$, dann $h_{2s}$ bei $p_2$ und $s_1$, $h_3=h'$, $\\dot m=\\frac{|\\dot Q_H|}{h_2-h_3}$, $P=\\dot m\\,(h_2-h_1)$.",
+   "fehler": [
+    "Aus $P=\\frac{\\dot Q_H}{\\varepsilon}$ mit dem Carnot-$\\varepsilon$ rechnen."
+   ]
+  },
+  {
+   "id": "TA28",
+   "gruppe": "Kreisprozesse",
+   "frage": "Wärmepumpe: $\\varepsilon_{WP}=4{,}2$ ist gemessen, Zustand 1 und 3 bekannt. Gesucht: Zustand 2 und $\\eta_{sV}$.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** ganzer Kreis\n\n**Bilanz:** $\\varepsilon=\\frac{h_2-h_3}{h_2-h_1}$\n\n**Fällt weg:** der Massenstrom kürzt sich\n\n**Erste Formel**\n\n$$h_2=\\frac{\\varepsilon\\,h_1-h_3}{\\varepsilon-1}$$\n\n**Dann:** $h_{2s}$ wie immer bei $s_1$ und $p_2$, dann $\\eta_{sV}=\\frac{h_{2s}-h_1}{h_2-h_1}$. Muss unter 1 liegen.",
+   "fehler": [
+    "Nach $\\dot m$ suchen. Man braucht ihn hier nicht."
+   ]
+  },
+  {
+   "id": "TA29",
+   "gruppe": "Kreisprozesse",
+   "frage": "Ein innerer Wärmeübertrager kühlt die Flüssigkeit nach dem Kondensator und überhitzt den Sauggasdampf. Zustand vor der Drossel gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär: nur der innere Übertrager, beide Seiten zusammen\n\n**Bilanz:** $\\sum\\dot m\\,h_{ein}=\\sum\\dot m\\,h_{aus}$\n\n**Fällt weg:** $\\dot Q=0$ nach außen, $P=0$, $\\dot m$ kürzt sich\n\n**Erste Formel**\n\n$$h_4=h_3-(h_1-h_6)$$\n\n**Dann:** mit 3→4 Flüssigkeitsseite, 6→1 Dampfseite. Danach Drossel $h_5=h_4$.",
+   "fehler": [
+    "Temperaturdifferenzen gleichsetzen. Dampf und Flüssigkeit haben verschiedene $c$, gleich sind die $\\Delta h$."
+   ]
+  },
+  {
+   "id": "TA30",
+   "gruppe": "Kreisprozesse",
+   "frage": "Der Kältemittelstrom ist unbekannt. Vom Heizwasser kennst du Volumenstrom, Vor- und Rücklauf.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär: Kondensator, beide Ströme\n\n**Bilanz:** $\\dot m_{KM}(h_2-h_3)=\\dot m_W\\,c_W\\,\\Delta T_W$\n\n**Fällt weg:** Wärme nach außen, Arbeit\n\n**Erste Formel**\n\n$$\\dot m_{KM}=\\frac{\\dot m_W\\,c_W\\,\\Delta T_W}{h_2-h_3}$$\n\n**Dann:** $\\dot m_W=\\rho\\dot V$, L/h durch 3600 teilen. Diese Heizleistung bekommst du auch ohne $h_2$, das sind sichere Punkte.",
+   "fehler": [
+    "Die Leistung aus dem Wasserstrom mit dem Verdichter gleichsetzen."
+   ]
+  },
+  {
+   "id": "TA31",
+   "gruppe": "Kreisprozesse",
+   "frage": "Dampfkraftprozess: Frischdampf, Kondensatordruck und $\\eta_{sT}$ gegeben. $\\eta_{th}$ gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär, Bauteil für Bauteil\n\n**Bilanz:** je Bauteil $\\dot Q+P=\\dot m\\,\\Delta h$\n\n**Fällt weg:** Turbine und Pumpe ohne Wärme, Kessel und Kondensator ohne Arbeit\n\n**Erste Formel**\n\n$$x_{4s}=\\frac{s_3-s'}{s''-s'}$$\n\n**Dann:** $h_{4s}=h'+x_{4s}\\Delta h_v$, $h_4$ mit $\\eta_{sT}$, $h_1=h'$, Pumpe $v\\Delta p$. $\\eta_{th}=\\frac{(h_3-h_4)-(h_2-h_1)}{h_3-h_2}$.",
+   "fehler": [
+    "$h_1$ am Turbinenaustritt ablesen. Zustand 1 ist siedendes Wasser."
+   ]
+  },
+  {
+   "id": "TA32",
+   "gruppe": "Kreisprozesse",
+   "frage": "Der Turbine wird Dampf entnommen und im Mischvorwärmer mit dem Kondensat gemischt. Wie groß ist der Teilstrom?\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär: der Mischvorwärmer\n\n**Bilanz:** Masse und Energie, zwei Gleichungen\n\n**Fällt weg:** $\\dot Q=0$, $P=0$\n\n**Erste Formel**\n\n$$\\frac{\\dot m_A}{\\dot m}=\\frac{h_M-h_K}{h_A-h_K}$$\n\n**Dann:** $h_M=h'$ beim Entnahmedruck, $h_A$ vom Turbinenaustritt, $h_K$ nach Pumpe 1. Danach hat jedes Bauteil seinen eigenen Massenstrom.",
+   "fehler": [
+    "In der Niederdruckturbine mit dem vollen $\\dot m$ rechnen."
+   ]
+  },
+  {
+   "id": "TA33",
+   "gruppe": "Kreisprozesse",
+   "frage": "Abgas mit bekanntem Strom heizt einen Verdampfer. Gegeben ist nur $\\Delta T_{min}=10$ K. Dampfmassenstrom gesucht.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär: nur der Teil vom Pinch bis zum heißen Ende\n\n**Bilanz:** $\\dot m_G\\,c_G\\,(T_{G,ein}-T_{G,P})=\\dot m_D\\,(h_3-h')$\n\n**Fällt weg:** Wärme nach außen\n\n**Erste Formel**\n\n$$T_{G,P}=T_s+\\Delta T_{min}$$\n\n**Dann:** Der Pinch liegt am **Siedebeginn**. Erst $\\dot m_D$, dann Bilanz über den ganzen Übertrager für die Abgas-Austrittstemperatur.",
+   "fehler": [
+    "Die 10 K am Eintritt oder Austritt ansetzen."
+   ]
+  },
+  {
+   "id": "TA34",
+   "gruppe": "Kreisprozesse",
+   "frage": "Zwei Ströme im Wärmeübertrager, alle Temperaturen bekannt. Gesucht: Exergieverlust.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** offen, stationär, beide Ströme\n\n**Bilanz:** Entropiebilanz\n\n**Fällt weg:** $\\dot Q$ nach außen\n\n**Erste Formel**\n\n$$\\dot S_{irr}=\\sum\\dot m\\,c\\,\\ln\\frac{T_{aus}}{T_{ein}}$$\n\n**Dann:** $\\dot E_V=T_a\\,\\dot S_{irr}$. Kondensiert ein Strom, für ihn $\\dot m\\,(s_{aus}-s_{ein})$ aus der Tabelle.",
+   "fehler": [
+    "Mit °C im Logarithmus rechnen."
+   ]
+  },
+  {
+   "id": "TA35",
+   "gruppe": "Kreisprozesse",
+   "frage": "Gefragt ist der exergetische Wirkungsgrad einer Wärmepumpe, bezogen auf den Prozess.\n\n**Welcher Ansatz?**",
+   "antwort": "**System:** ganzer Kreis\n\n**Bilanz:** Nutzen und Aufwand in Exergie\n\n**Fällt weg:** die Umgebungswärme, sie hat keine Exergie\n\n**Erste Formel**\n\n$$T_m=\\frac{h_2-h_3}{s_2-s_3}$$\n\n**Dann:** $\\eta_{ex}=\\left(1-\\frac{T_a}{T_m}\\right)\\varepsilon_{WP}$. $P$ kürzt sich, du brauchst nur $\\varepsilon$ und $T_m$ in Kelvin.",
+   "fehler": [
+    "Bei „bezogen auf die Anlage“ auch $T_m$ des Kältemittels nehmen. Dort zählt die Temperatur von Heizwasser oder Raum."
+   ]
+  }
+ ]
+}

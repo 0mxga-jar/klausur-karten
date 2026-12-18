@@ -1,0 +1,442 @@
+{
+ "art": "karten",
+ "id": "thermo-formeln",
+ "name": "Formeln mit Gültigkeit",
+ "reihenfolge": 4,
+ "standard": true,
+ "karten": [
+  {
+   "id": "TF01",
+   "gruppe": "Ideales Gas",
+   "frage": "Ideales Gas: Aus zwei Größen die dritte bestimmen. Welche Formen des Gasgesetzes gibt es?",
+   "antwort": "$$pV=mRT\\qquad pV=nR_mT\\qquad p=\\rho RT$$\n\nFür Ströme: $p\\dot V=\\dot mRT$. Umrechnen: $R=\\frac{R_m}{M}$ mit $R_m=8{,}314$ J/(mol K).\n\n**Gilt:** kleiner Druck, hohe Temperatur. Nicht im Nassdampf.\n\n**Beispiel:** 50 L Luft bei 10 bar und 20 °C:\n\n$$m=\\frac{10^6\\cdot0{,}05}{287\\cdot293{,}15}=0{,}594\\ \\mathrm{kg}$$\n\n**Einheiten:** $p$ in Pa und $R$ in J/(kg K), **oder** $p$ in kPa und $R$ in kJ/(kg K). $T$ in Kelvin.",
+   "fehler": [
+    "$R_m$ zusammen mit der Masse $m$ benutzen. $R_m$ gehört zu $n$.",
+    "Überdruck (Manometer) statt absolutem Druck einsetzen."
+   ],
+   "info": "in 20 von 83 Aufgaben"
+  },
+  {
+   "id": "TF02",
+   "gruppe": "Ideales Gas",
+   "frage": "Gegeben sind nur $\\kappa$ und $M$. Wie bekommst du $R$, $c_v$ und $c_p$?",
+   "antwort": "$$R=\\frac{R_m}{M}\\qquad c_v=\\frac{R}{\\kappa-1}\\qquad c_p=\\frac{\\kappa R}{\\kappa-1}$$\n\n**Herkunft:** zwei Gleichungen, $c_p-c_v=R$ und $\\frac{c_p}{c_v}=\\kappa$. Mit irgendwelchen zwei der vier Größen hast du alle.\n\n**Beispiel Luft:** $M=28{,}96$ g/mol, $\\kappa=1{,}4$:\n\n- $R=0{,}287$ kJ/(kg K)\n- $c_v=0{,}718$, $c_p=1{,}005$ kJ/(kg K)\n\n**Molar** geht es genauso: $c_{p,m}-c_{v,m}=R_m$. Dann mit $n$ statt $m$ rechnen.\n\n**Aus Freiheitsgraden:** $c_v=\\frac f2R$.",
+   "fehler": [
+    "$M$ in kg/mol mit g/mol verwechseln. Mit g/mol kommt $R$ direkt in kJ/(kg K) heraus."
+   ],
+   "info": "in 17 von 83 Aufgaben"
+  },
+  {
+   "id": "TF03",
+   "gruppe": "Ideales Gas",
+   "frage": "Adiabat und reversibel, ideales Gas: Wie hängen $p$, $v$ und $T$ zusammen?",
+   "antwort": "$$\\begin{aligned}\\frac{T_2}{T_1}&=\\left(\\frac{v_1}{v_2}\\right)^{\\kappa-1}\\\\ \\frac{T_2}{T_1}&=\\left(\\frac{p_2}{p_1}\\right)^{\\frac{\\kappa-1}{\\kappa}}\\\\ \\frac{p_2}{p_1}&=\\left(\\frac{v_1}{v_2}\\right)^{\\kappa}\\end{aligned}$$\n\n**Gilt nur**, wenn alles stimmt: adiabat, reversibel, ideales Gas, $\\kappa$ konstant.\n\n**Beispiel Luft**, 20 °C, von 1 auf 8 bar: $T_{2s}=293{,}15\\cdot8^{0{,}2857}=531{,}0$ K.\n\n**Merkhilfe für den Exponenten:** Bei Luft ist $\\frac{\\kappa-1}\\kappa\\approx0{,}286$. Verdichten macht heißer, also muss $\\frac{T_2}{T_1}>1$ herauskommen.\n\n**Rückwärts** aus Messwerten: $\\kappa-1=\\dfrac{\\ln(T_2/T_1)}{\\ln(v_1/v_2)}$",
+   "fehler": [
+    "°C einsetzen.",
+    "Bei realem Verdichter $T_2$ damit berechnen. Es liefert nur $T_{2s}$."
+   ],
+   "info": "in 21 von 83 Aufgaben"
+  },
+  {
+   "id": "TF04",
+   "gruppe": "Ideales Gas",
+   "frage": "Zwei Zustände eines Gases sind gemessen. Wie findest du den Polytropenexponenten?",
+   "antwort": "$$n=\\frac{\\ln(p_1/p_2)}{\\ln(v_2/v_1)}$$\n\nMit Druck und Temperatur:\n\n$$n=\\frac1{1-\\dfrac{\\ln(T_2/T_1)}{\\ln(p_2/p_1)}}$$\n\n**Beispiel Luft:** 1 bar, 20 °C auf 6 bar, 160 °C: $n=1{,}279$. Das liegt unter $\\kappa=1{,}4$, also wurde beim Verdichten gekühlt.\n\n**Deuten:**\n\n- Verdichten mit $n<\\kappa$: Wärme geht hinaus\n- Ausdehnen mit $n<\\kappa$: Wärme kommt hinein\n- $n>\\kappa$: genau umgekehrt\n\n**Danach** gelten alle Isentropenformeln mit $n$ statt $\\kappa$.",
+   "fehler": [
+    "Auch in $c_v$ und $c_p$ das $\\kappa$ durch $n$ ersetzen. Das sind Stoffwerte, sie bleiben."
+   ],
+   "info": "in 4 von 83 Aufgaben"
+  },
+  {
+   "id": "TF05",
+   "gruppe": "Ideales Gas",
+   "frage": "Wie viel Wärme fließt bei einer polytropen Zustandsänderung?",
+   "antwort": "**Geschlossen:**\n\n$$q=\\left(c_v-\\frac R{n-1}\\right)\\Delta T$$\n\n**Offen (Verdichter mit Kühlung):**\n\n$$q=\\left(c_p-\\frac{nR}{n-1}\\right)\\Delta T$$\n\nBeides ist nur der 1. Hauptsatz: $q=\\Delta u-w$ oder $q=\\Delta h-w_t$, mit\n\n$$w=\\frac{R\\,\\Delta T}{n-1}\\qquad w_t=\\frac{nR\\,\\Delta T}{n-1}$$\n\n**Beispiel Verdichter:** $n=1{,}3$, Luft, $\\Delta T=140$ K: $w_t=174{,}1$ kJ/kg, $\\Delta h=140{,}7$, also $q=-33{,}4$ kJ/kg (wird abgeführt).\n\n**Probe:** Für $n=\\kappa$ muss $q=0$ werden. Die beiden Formeln liefern dieselbe Wärme.",
+   "fehler": [
+    "Für $n=1$ einsetzen. Dann teilst du durch null, dort gilt die isotherme Formel mit $\\ln$."
+   ]
+  },
+  {
+   "id": "TF09",
+   "gruppe": "Ideales Gas",
+   "frage": "$c_p(T)=a+bT$ ist gegeben. Wie wird $\\Delta u$ oder $\\Delta h$ berechnet?",
+   "antwort": "**Integrieren statt multiplizieren:**\n\n$$\\Delta h=a\\,(T_2-T_1)+\\frac b2\\,(T_2^2-T_1^2)$$\n\nFür $\\Delta u$ kommt $-R\\,(T_2-T_1)$ dazu, weil $c_v=c_p-R$.\n\n$$\\Delta s=a\\ln\\frac{T_2}{T_1}+b\\,(T_2-T_1)-R\\ln\\frac{p_2}{p_1}$$\n\n**Beispiel:** $a=0{,}95$, $b=2\\cdot10^{-4}$ (kJ, kg, K), 300 K auf 600 K: $\\Delta h=285+27=312$ kJ/kg.\n\n**Mit Tabellen mittlerer Werte ab 0 °C:**\n\n$$\\Delta h=\\bar c_p(t_2)\\,t_2-\\bar c_p(t_1)\\,t_1$$\n\nHier ausnahmsweise $t$ in °C, weil die Tabelle bei 0 °C beginnt.",
+   "fehler": [
+    "$(T_2-T_1)^2$ statt $T_2^2-T_1^2$ rechnen.",
+    "°C in die Formel mit $T^2$ einsetzen."
+   ]
+  },
+  {
+   "id": "TF10",
+   "gruppe": "Ideales Gas",
+   "frage": "Was ist der Realgasfaktor, und wie verändert eine Virialgleichung die isotherme Arbeit?",
+   "antwort": "$$z=\\frac{pv}{RT}$$\n\n$z=1$: ideal. $z=0{,}92$: Das Gas braucht 8 % weniger Platz als gedacht, weil sich die Moleküle anziehen.\n\n**Mit $z=1+B'p$** ist $v=\\frac{RT}p+RTB'$. Also\n\n$$w_t=\\int v\\,dp=RT\\left[\\ln\\frac{p_2}{p_1}+B'(p_2-p_1)\\right]$$\n\n**So bekommst du $B'$:** ein bekannter Punkt reicht, $B'=\\frac{z-1}{p}$.\n\n**Einheit:** $B'$ in 1/bar und $p$ in bar passt, das Produkt muss einheitenlos sein.\n\n**Gilt:** $T$ konstant, kleiner bis mittlerer Druck.",
+   "fehler": [
+    "$B$ (zu $\\frac1v$) und $B'$ (zu $p$) verwechseln. Es gilt $B'=\\frac B{RT}$."
+   ],
+   "info": "einmal gefragt, dafür 5 P"
+  },
+  {
+   "id": "TF06",
+   "gruppe": "Arbeit und Entropie",
+   "frage": "Volumenänderungsarbeit eines idealen Gases im Kolben: alle vier Fälle?",
+   "antwort": "Immer $W=-\\int p\\,dV$, reversibel:\n\n- **isochor:** $W=0$\n- **isobar:** $W=-p\\,(V_2-V_1)=-mR\\,\\Delta T$\n- **isotherm:** $W=-mRT\\,\\ln\\frac{V_2}{V_1}$\n- **adiabat:** $W=m\\,c_v\\,(T_2-T_1)$\n\n**Vorzeichen-Probe:** Ausdehnen gibt Arbeit ab, $W<0$. Verdichten braucht Arbeit, $W>0$.\n\n**Beispiel isotherm:** 0,2 kg Luft, 300 K, auf ein Drittel des Volumens: $W=-0{,}2\\cdot0{,}287\\cdot300\\cdot\\ln\\frac13=18{,}9$ kJ.\n\n**Adiabat gilt auch irreversibel**, weil es direkt aus $\\Delta U=W$ kommt. Nur $T_2$ ist dann ein anderes.",
+   "fehler": [
+    "Isotherm mit $c_v\\Delta T$ rechnen. Das gibt null, dabei ist nur $\\Delta U$ null."
+   ],
+   "info": "in 9 von 83 Aufgaben"
+  },
+  {
+   "id": "TF07",
+   "gruppe": "Arbeit und Entropie",
+   "frage": "Technische Arbeit: alle Fälle für Verdichter, Turbine, Pumpe?",
+   "antwort": "Immer $w_t=\\int v\\,dp$, reversibel:\n\n- **isobar:** $0$\n- **isotherm:** $RT\\,\\ln\\frac{p_2}{p_1}$\n- **isentrop, ideales Gas:** $c_p\\,(T_{2s}-T_1)$\n- **polytrop:** $\\frac{n}{n-1}R\\,(T_2-T_1)$\n- **Flüssigkeit:** $v\\,(p_2-p_1)$\n\n**Real, adiabat, jeder Stoff:** $w_t=h_2-h_1$.\n\n**Beispiel Luft, 1 auf 8 bar, 20 °C:** isotherm 175 kJ/kg, isentrop 239 kJ/kg. Kühlen spart hier rund 27 %.\n\n**Leistung:** $P=\\dot m\\,w_t$ in kW, wenn $w_t$ in kJ/kg steht.",
+   "fehler": [
+    "Druckabfall im Rohr als technische Arbeit rechnen. Ohne Welle ist $w_t=0$, egal was der Druck macht."
+   ],
+   "nachfragen": [
+    {
+     "f": "Echter Verdichter, der so stark gekühlt wird, dass $T$ gleich bleibt: Wie groß ist die Dissipation?",
+     "a": "$P_{diss}=P-\\dot mRT\\ln\\frac{p_2}{p_1}$. Und weil $\\Delta h=0$ ist, geht die ganze Leistung als Wärme hinaus: $\\dot Q=-P$."
+    }
+   ],
+   "info": "in 7 von 83 Aufgaben"
+  },
+  {
+   "id": "TF08",
+   "gruppe": "Arbeit und Entropie",
+   "frage": "Entropieänderung eines idealen Gases von Zustand 1 nach 2?",
+   "antwort": "$$\\begin{aligned}\\Delta s&=c_p\\ln\\frac{T_2}{T_1}-R\\ln\\frac{p_2}{p_1}\\\\&=c_v\\ln\\frac{T_2}{T_1}+R\\ln\\frac{v_2}{v_1}\\end{aligned}$$\n\n**Gilt für jede Zustandsänderung**, auch irreversible. $s$ ist eine Zustandsgröße.\n\n**Warum $+R$ bei $v$, $-R$ bei $p$?** Mehr Platz heißt mehr Unordnung. Mehr Druck heißt weniger Platz.\n\n**Beispiel:** Luft real verdichtet, 293 K, 1 bar auf 560 K, 8 bar: $\\Delta s=0{,}0542$ kJ/(kg K). Positiv, passt für adiabat.\n\n**Wähle die Form,** deren Größen du kennst. Isochor fällt der $R$-Term unten weg, isobar der oben.",
+   "fehler": [
+    "Zwei verschiedene Formen mischen, zum Beispiel $c_v$ mit $\\ln\\frac{p_2}{p_1}$.",
+    "Als Probe für adiabat: $\\Delta s<0$ ist immer ein Rechenfehler."
+   ],
+   "info": "in 7 von 83 Aufgaben"
+  },
+  {
+   "id": "TF11",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Druck durch Gewicht, Flüssigkeitssäule oder Höhe: Welche Formeln?",
+   "antwort": "- **Kolben mit Gewicht:** $p=p_a+\\frac{mg}{A}$\n- **Flüssigkeit im Steigrohr:** $\\Delta p=\\rho'\\,g\\,h$. Im Rohr steht Flüssigkeit, also $\\rho'$, nicht die mittlere Dichte.\n- **Luft über die Höhe** (isotherm): $p=p_0\\,e^{-\\frac{gz}{RT}}$\n\n**Beispiel:** 200 kg auf einem Kolben mit 20 cm Durchmesser: $A=0{,}0314$ m², $\\Delta p=0{,}62$ bar.\n\n**Auftrieb:** $F=(\\rho_{Luft}-\\rho_{Gas})\\,g\\,V$.\n\n**Elastische Hülle** (Ballon, PET-Flasche): innen ist derselbe Druck wie außen.",
+   "fehler": [
+    "Durchmesser statt Radius in $\\pi r^2$. Sicherer: $A=\\frac\\pi4d^2$."
+   ],
+   "info": "in 7 von 83 Aufgaben"
+  },
+  {
+   "id": "TF25",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Dampfgehalt $x$ aus Dichte, Enthalpie oder Entropie: Formeln?",
+   "antwort": "$$x=\\frac{v-v'}{v''-v'}=\\frac{\\frac1\\rho-\\frac1{\\rho'}}{\\frac1{\\rho''}-\\frac1{\\rho'}}$$\n\nGenauso mit $h$, $s$ oder $u$: $x=\\frac{h-h'}{h''-h'}$\n\n**Beispiel Propan, 20 °C**, $\\rho=200$ kg/m³ ($\\rho'=500{,}1$, $\\rho''=18{,}08$):\n\n$$x=\\frac{0{,}005-0{,}0019996}{0{,}055310-0{,}0019996}=0{,}0563$$\n\n**Rückwärts:** $h=h'+x\\,(h''-h')$\n\n**Probe:** $0\\le x\\le1$. Kommt etwas anderes heraus, ist der Stoff gar nicht im Nassdampfgebiet (über 1: überhitzt, unter 0: unterkühlt).",
+   "fehler": [
+    "Dichten direkt einsetzen statt $\\frac1\\rho$."
+   ],
+   "info": "in 42 von 83 Aufgaben"
+  },
+  {
+   "id": "TF26",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Wie hoch steht die Flüssigkeit im stehenden Tank?",
+   "antwort": "![Zylinder mit Flüssigkeit und Dampf](img/TF-hoehe.svg)\n\n**Weg 1, über $\\omega$:**\n\n$$\\omega=\\frac{\\rho'-\\rho}{\\rho'-\\rho''}\\qquad h=(1-\\omega)\\,H$$\n\n**Weg 2, über $x$:** $m'=(1-x)\\,m$, $V'=\\frac{m'}{\\rho'}$, $h=\\frac{V'}A$\n\n**Beispiel Propan, 20 °C**, $\\rho=200$ kg/m³, $H=2$ m: $\\omega=\\frac{500{,}1-200}{500{,}1-18{,}08}=0{,}6226$, also $h=0{,}75$ m.\n\n**Rückwärts** (Füllstand gegeben): $\\rho=\\rho'+\\omega\\,(\\rho''-\\rho')$\n\n**Andere Böden:** Eine Halbkugel hat $\\frac{\\pi d^3}{12}$. Erst das Volumen unten abziehen, dann den Rest durch $A$.",
+   "fehler": [
+    "$h=(1-x)H$. Massenanteil ist nicht Volumenanteil."
+   ],
+   "nachfragen": [
+    {
+     "f": "Zwei Tanks sind unten durch ein Rohr verbunden. Wie hoch steht es in beiden?",
+     "a": "Gleich hoch, gemessen von derselben Bezugshöhe (kommunizierende Gefäße). Steht ein Boden höher, ist dort die Füllhöhe um diesen Unterschied kleiner. Gesamtes $V'$ auf beide Querschnitte aufteilen."
+    }
+   ],
+   "info": "in 19 von 83 Aufgaben"
+  },
+  {
+   "id": "TF27",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Wärme beim Erwärmen oder Abkühlen eines geschlossenen Tanks, nur $h$ ist tabelliert?",
+   "antwort": "$$Q=m\\,(h_2-h_1)-V\\,(p_2-p_1)$$\n\n**Herleitung:** starr, also $W=0$ und $Q=m\\,\\Delta u$. Und $u=h-pv$ mit $v=$ konstant.\n\n**Einheiten-Merkhilfe:** $1\\ \\mathrm{m^3}\\cdot1\\ \\mathrm{bar}=100\\ \\mathrm{kJ}$\n\n**Beispiel:** $V=2$ m³, $p$ fällt von 8,4 auf 4,7 bar: $-V\\Delta p=+740$ kJ. Das ist kein kleiner Korrekturterm.\n\n**Vorher brauchst du $x_2$:** Gleiche Dichte, neue Temperatur, neues $x$. Dann $h_2=h_2'+x_2(h_2''-h_2')$.\n\n**Ist $u$ tabelliert:** einfach $Q=m\\,(u_2-u_1)$.",
+   "fehler": [
+    "$x_2=x_1$ setzen.",
+    "Bei $V\\Delta p$ das Vorzeichen verlieren. Beim Abkühlen ist $Q$ negativ, $-V\\Delta p$ aber positiv."
+   ],
+   "info": "7 P in SoSe 2024"
+  },
+  {
+   "id": "TF28",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Entnahme aus einem Tank bei konstanter Temperatur: Wie viel Wärme muss hinein?",
+   "antwort": "$$Q=m_{verdampft}\\cdot(h''-h')$$\n\n**Nur was im Tank verdampft, kostet Wärme.**\n\n- **Flüssigkeit unten entnommen:** Es verdampft genau so viel, wie der Dampfraum mehr braucht: $m_2''-m_1''$.\n- **Dampf oben entnommen:** Es verdampft, was der Flüssigkeit fehlt: $m_1'-m_2'$.\n\n**Allgemein** (immer richtig):\n\n$$Q=m_2u_2-m_1u_1+m_{ab}\\,h_{ab}$$\n\n**Als Strom, Dampfentnahme:**\n\n$$\\dot m_{verd}=\\dot m_{ab}\\,\\frac{\\rho'}{\\rho'-\\rho''}$$\n\nEtwas mehr als $\\dot m_{ab}$, weil neuer Dampf auch den frei gewordenen Platz füllen muss.",
+   "fehler": [
+    "$Q=m_{entnommen}\\cdot\\Delta h_v$ auch bei Flüssigentnahme."
+   ],
+   "info": "in 6 von 83 Aufgaben"
+  },
+  {
+   "id": "TF29",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Kaltes Wasser wird in einen geschlossenen Kessel gepumpt. Welche Bilanz gilt?",
+   "antwort": "$$U_2=U_1+m_{ein}\\,h_{ein}+Q$$\n\n**Was hineinfließt, bringt $h$ mit. Was drin ist, zählt mit $u$.**\n\n($h_{ein}$ hinter der Pumpe, dann steckt die Pumpenarbeit schon darin.)\n\n**Danach:**\n\n1. $m_2=m_1+m_{ein}$\n2. $\\rho_2=\\frac{m_2}V$\n3. $u_2=\\frac{U_2}{m_2}$\n4. Aus $\\rho_2$ und $u_2$ den Zustand suchen, oder $Q$ ausrechnen, wenn der Endzustand bekannt ist.\n\n**Sonderfall leerer Tank, ideales Gas, adiabat:** $m\\,u_2=m\\,h_a$, also $c_vT_2=c_pT_a$ und\n\n$$T_2=\\kappa\\,T_a$$\n\nLuft mit 293 K wird 410 K heiß (137 °C).",
+   "fehler": [
+    "Alles mit $h$ bilanzieren. So steht es sogar in alten Lösungen, es ist trotzdem falsch."
+   ]
+  },
+  {
+   "id": "TF30",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Tank dicht, Tank leer, Tank implodiert: Welche drei Grenzfälle solltest du können?",
+   "antwort": "- **Rest nach Entleerung** bei $T$: $m=V\\rho''(T)$. Der letzte Tropfen ist weg, der Tank ist voller Sattdampf.\n- **Einphasig ab:** $\\rho'(T)=\\rho$ oder $\\rho''(T)=\\rho$ in der Tabelle suchen und interpolieren.\n- **Implosion:** Abgekühlter Wasserdampf hat nur noch $p_s(T_a)$. Bei 20 °C sind das 23 mbar gegen 1 bar außen. Kraft $F=\\Delta p\\cdot A$.\n\n**Festigkeit umrechnen:** $1\\ \\mathrm{N/mm^2}=10\\ \\mathrm{bar}$, $1\\ \\mathrm{N/cm^2}=0{,}1\\ \\mathrm{bar}$.\n\n**Randvoll mit Flüssigkeit:** $\\Delta p=\\frac\\alpha\\gamma\\,\\Delta T$, mit $\\alpha$ Ausdehnungs- und $\\gamma$ Kompressibilitätskoeffizient. Das sind schnell mehrere bar je Kelvin.",
+   "fehler": [
+    "Bei der Implosion den Innendruck mit dem Gasgesetz rechnen. Der Dampf kondensiert, der Druck steht in der Dampftafel."
+   ]
+  },
+  {
+   "id": "TF31",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Linear interpolieren: Wie schreibst du es so auf, dass nichts schiefgeht?",
+   "antwort": "![Punkt zwischen A und B](img/TF-interpolation.svg)\n\n$$\\alpha=\\frac{s-s_A}{s_B-s_A}\\qquad h=h_A+\\alpha\\,(h_B-h_A)$$\n\n**$\\alpha$ ist der Anteil des Wegs von A nach B.** Es muss zwischen 0 und 1 liegen. Mit demselben $\\alpha$ bekommst du auch $T$.\n\n**Beispiel:** $s=2{,}41$, $s_A=2{,}37$ ($h_A=629$), $s_B=2{,}42$ ($h_B=645$): $\\alpha=0{,}8$, $h=641{,}8$ kJ/kg.\n\n**Fallende Größe** (Dichte sinkt mit $T$): Formel bleibt gleich, beide Differenzen werden negativ.\n\n**Nahe der Taulinie:** A ist der Sattdampf ($h''$, $s''$), B die erste Heißdampfzeile.\n\n**Druck und $T$ dazwischen:** erst bei beiden Drücken in $T$, dann zwischen den Drücken.",
+   "fehler": [
+    "Mit einer Zeile aus dem falschen Druckblock rechnen."
+   ],
+   "info": "in 41 von 83 Aufgaben"
+  },
+  {
+   "id": "TF32",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Unterkühlte Flüssigkeit steht nicht in der Tabelle. Woher $h$ und $s$?",
+   "antwort": "**Von der Siedelinie bei gleichem Druck ein Stück zurückgehen:**\n\n$$h_3=h'-c\\,\\Delta T\\qquad s_3=s'+c\\ln\\frac{T_3}{T'}$$\n\nmit $\\Delta T$ = Unterkühlung, $T$ in Kelvin.\n\n**Noch einfacher**, wenn kein $c$ gegeben ist: $h(T,p)\\approx h'(T)$. Flüssigkeit merkt den Druck kaum.\n\n**Beispiel Wasser**, 40 °C, 10 bar: $h\\approx h'(40\\,°\\mathrm C)=167{,}5$, genau wären es 168,4 kJ/kg.\n\n**Pumpe dahinter:** $h_2=h_1+\\frac{v\\Delta p}{\\eta}$.\n\n**Wann?** Unterkühlung nach dem Kondensator, Speisewasser, Heizwasser.",
+   "fehler": [
+    "Vorzeichen: Unterkühlt heißt $h$ und $s$ **kleiner** als auf der Siedelinie."
+   ]
+  },
+  {
+   "id": "TF12",
+   "gruppe": "Entropie, Exergie, Mischung",
+   "frage": "Exergie eines Stoffstroms und eines geschlossenen Systems: Formeln?",
+   "antwort": "**Stoffstrom:**\n\n$$e_h=(h-h_a)-T_a(s-s_a)$$\n\n**Geschlossenes System:**\n\n$$e=(u-u_a)+p_a(v-v_a)-T_a(s-s_a)$$\n\n**Meist brauchst du nur Differenzen,** dann fällt der Umgebungszustand heraus:\n\n$$\\Delta e_h=\\Delta h-T_a\\,\\Delta s$$\n\n**Beispiel Luft**, 8 bar, 20 °C gegen 1 bar, 20 °C, $T_a=293$ K: $\\Delta h=0$ und $\\Delta e=T_aR\\ln8=175$ kJ/kg.\n\nDruckluft bei Umgebungstemperatur hat also keine „Extra-Energie“, aber viel Exergie.\n\n**Warum das $+p_a\\Delta v$?** Beim Ausdehnen musst du die Umgebung wegschieben. Diese Arbeit bekommst du nicht.",
+   "fehler": [
+    "$T_a$ und $T$ verwechseln. Vor der Entropie steht immer die Umgebungstemperatur."
+   ],
+   "nachfragen": [
+    {
+     "f": "Auf welchem Weg holst du die maximale Arbeit heraus?",
+     "a": "Reversibel bis zur Umgebung: erst isentrop, bis $T=T_a$ erreicht ist, dann isotherm bei $T_a$ bis $p=p_a$. Wärme darf nur bei $T_a$ fließen, sonst entsteht ein Verlust."
+    }
+   ],
+   "info": "in 10 von 83 Aufgaben"
+  },
+  {
+   "id": "TF35",
+   "gruppe": "Entropie, Exergie, Mischung",
+   "frage": "Thermodynamische Mitteltemperatur: Formel und wann sie gilt?",
+   "antwort": "$$T_m=\\frac{h_2-h_1}{s_2-s_1}$$\n\n![Fläche unter der Kurve als Rechteck](img/TF-tm.svg)\n\n**Gilt** für Wärme, die ein Strom bei konstantem Druck (reibungsfrei) aufnimmt oder abgibt. $T_m$ kommt in Kelvin heraus.\n\n**Strom mit konstantem $c$** (Wasser, Luft, Abgas):\n\n$$T_m=\\frac{T_2-T_1}{\\ln\\frac{T_2}{T_1}}$$\n\n**Beispiel Wasser** 35 auf 45 °C: $T_m=\\frac{10}{\\ln(318{,}15/308{,}15)}=313{,}12$ K.\n\n**Mehrere Zufuhren** (Kessel und Zwischenüberhitzer): Exergien einzeln rechnen und addieren, oder $\\sum\\Delta h/\\sum\\Delta s$ bei gleichem Massenstrom.",
+   "fehler": [
+    "$\\Delta s$ über Bauteile mit Reibung oder Drossel hinweg nehmen.",
+    "Ergebnis in °C deuten."
+   ],
+   "nachfragen": [
+    {
+     "f": "Rückwärts: $\\eta_{ex}$ einer Wärmepumpe ist gegeben, $s_3$ gesucht?",
+     "a": "Aus $\\eta_{ex}=\\left(1-\\frac{T_a}{T_m}\\right)\\varepsilon$ das $T_m$ ausrechnen. Dann $s_3=s_2-\\frac{h_2-h_3}{T_m}$. Kam 2019 mit 9 Punkten."
+    }
+   ],
+   "info": "in 27 von 83 Aufgaben"
+  },
+  {
+   "id": "TF36",
+   "gruppe": "Entropie, Exergie, Mischung",
+   "frage": "Exergieverlust je Bauteil: Welche Formel für Drossel, Verdichter, Wärmeübertrager?",
+   "antwort": "- **Drossel, adiabater Verdichter, Turbine:** $\\dot E_V=\\dot m\\,T_a\\,(s_2-s_1)$\n- **Wärmeübertrager, zwei Ströme:** $\\dot E_V=T_a\\,(\\dot m_1\\Delta s_1+\\dot m_2\\Delta s_2)$\n- **mit Mitteltemperaturen:**\n\n$$\\dot E_V=T_a\\,\\dot Q\\,\\frac{T_h-T_k}{T_h\\,T_k}$$\n\n- **Wärme geht an die Umgebung:** Ihre ganze Exergie ist verloren, $\\left(1-\\frac{T_a}{T_m}\\right)|\\dot Q|$\n\n**Beispiel:** 10 kW von 320 K auf 310 K, $T_a=280$ K: $0{,}28$ kW.\n\n**Anders gesagt:** Exergie, die der warme Strom abgibt, minus Exergie, die der kalte aufnimmt.\n\n**Probe für die ganze Anlage:** Aufwand-Exergie = Nutz-Exergie + alle Verluste.",
+   "fehler": [
+    "Beim Wärmeübertrager nur einen der beiden Ströme nehmen. Einer der beiden Summanden ist negativ, das ist normal."
+   ],
+   "info": "in 16 von 83 Aufgaben"
+  },
+  {
+   "id": "TF37",
+   "gruppe": "Entropie, Exergie, Mischung",
+   "frage": "Entropiebilanz für ein stationäres Bauteil: Wie lautet sie?",
+   "antwort": "$$\\dot S_{irr}=\\sum\\dot m\\,s_{aus}-\\sum\\dot m\\,s_{ein}-\\sum\\frac{\\dot Q}{T}\\ \\ge0$$\n\n$T$ ist die Temperatur **an der Stelle**, wo $\\dot Q$ über die Grenze geht.\n\n**Wärmeübertrager,** außen adiabat, beide Ströme mit $c$ konstant:\n\n$$\\dot S_{irr}=\\sum\\dot m\\,c\\,\\ln\\frac{T_{aus}}{T_{ein}}$$\n\n**Beispiel:** 1 kg/s Wasser von 80 auf 60 °C heizt 1 kg/s Wasser von 20 auf 40 °C:\n\n$$4{,}19\\left(\\ln\\frac{333}{353}+\\ln\\frac{313}{293}\\right)=0{,}0323\\ \\tfrac{\\mathrm{kW}}{\\mathrm K}$$\n\n**Gas mit Druckverlust:** je Strom noch $-\\dot mR\\ln\\frac{p_2}{p_1}$ dazu.\n\n**Negativ?** Dann geht es nicht oder du hast dich verrechnet.",
+   "fehler": [
+    "Aus minus ein vertauscht.",
+    "Celsius im Logarithmus."
+   ]
+  },
+  {
+   "id": "TF38",
+   "gruppe": "Entropie, Exergie, Mischung",
+   "frage": "Massenanteil, Molanteil, Gemisch-Gaskonstante: Wie rechnest du um?",
+   "antwort": "$$\\psi_i=\\frac{\\xi_i/M_i}{\\sum\\xi_k/M_k}\\qquad M=\\sum\\psi_iM_i$$\n\n$$R=\\sum\\xi_iR_i=\\frac{R_m}M\\qquad p_i=\\psi_i\\,p$$\n\n**Welcher Anteil mittelt was?**\n\n- **Massenanteil $\\xi$:** alles pro kg ($R,\\ c_p,\\ c_v,\\ h$)\n- **Molanteil $\\psi$:** alles pro mol ($M,\\ c_{p,m}$) und den Druck\n\n**Beispiel Luft:** $\\psi=0{,}79$ N₂, $0{,}21$ O₂: $M=0{,}79\\cdot28+0{,}21\\cdot32=28{,}84$ g/mol, $\\xi_{O_2}=\\frac{0{,}21\\cdot32}{28{,}84}=0{,}233$.\n\n**Beim idealen Gas** ist der Volumenanteil gleich dem Molanteil.\n\n**$\\kappa$ nie mitteln.** Erst $c_p$ und $c_v$, dann teilen.",
+   "fehler": [
+    "$M=\\sum\\xi_iM_i$. Mit Massenanteilen gilt $\\frac1M=\\sum\\frac{\\xi_i}{M_i}$."
+   ],
+   "info": "in Kap. 8, bisher nie gerechnet"
+  },
+  {
+   "id": "TF39",
+   "gruppe": "Entropie, Exergie, Mischung",
+   "frage": "Mischen: Temperatur und Entropie, gleiches oder verschiedenes Gas?",
+   "antwort": "**Mischtemperatur (adiabat, $p$ konstant):**\n\n$$T_M=\\frac{\\sum m_ic_{p,i}T_i}{\\sum m_ic_{p,i}}$$\n\nIm starren Behälter $c_v$ statt $c_p$.\n\n**Entropie, gleiches Gas, nur Temperaturausgleich:**\n\n$$\\Delta S=\\sum m_i\\,c_p\\ln\\frac{T_M}{T_i}$$\n\n**Verschiedene Gase, gleiches $T$ und $p$:**\n\n$$\\Delta S=-\\sum m_i\\,R_i\\ln\\psi_i$$\n\n**Beispiel:** 1 mol N₂ und 1 mol O₂: $\\Delta S=2\\cdot8{,}314\\cdot\\ln2=11{,}53$ J/K.\n\n**Beides zugleich:** Beiträge einfach addieren.\n\nBei gleichen Gasen im gleichen Zustand ist $\\Delta S=0$: Man kann hinterher nicht sagen, was woher kam.",
+   "fehler": [
+    "Mischungsentropie für zwei Mengen **desselben** Gases ansetzen."
+   ]
+  },
+  {
+   "id": "TF13",
+   "gruppe": "Kreisprozesse",
+   "frage": "Otto, Diesel, Seiliger: Wie berechnest du den Wirkungsgrad?",
+   "antwort": "**Immer möglich:**\n\n$$\\eta_{th}=1-\\frac{|q_{ab}|}{q_{zu}}$$\n\n- $q_{ab}=c_v\\,(T_4-T_1)$, immer isochor\n- **Otto:** $q_{zu}=c_v\\,(T_3-T_2)$\n- **Diesel:** $q_{zu}=c_p\\,(T_3-T_2)$\n- **Seiliger:** beides nacheinander\n\n**Nur Otto** mit Isentropen:\n\n$$\\eta_{Otto}=1-\\varepsilon^{\\,1-\\kappa}\\qquad\\varepsilon=\\frac{v_1}{v_2}$$\n\n**Beispiel:** $\\varepsilon=10$ gibt $1-10^{-0{,}4}=0{,}602$.\n\n**Für den Diesel:** $\\varphi=\\frac{v_3}{v_2}=\\frac{T_3}{T_2}$, und danach $\\frac{v_4}{v_3}=\\frac\\varepsilon\\varphi$ für die Expansion. Beim Seiliger heißt das Druckverhältnis der isochoren Stufe $\\psi=\\frac{p_3}{p_2}$.",
+   "fehler": [
+    "Im Motor mit $w_t$ und $c_p$ verdichten. Der Zylinder ist geschlossen: $c_v$.",
+    "Bei irreversibler Verdichtung die Otto-Formel benutzen."
+   ],
+   "info": "4 Klausuraufgaben, 11–29 P"
+  },
+  {
+   "id": "TF14",
+   "gruppe": "Kreisprozesse",
+   "frage": "Wie wird aus der Nutzarbeit pro kg die Leistung eines Viertaktmotors?",
+   "antwort": "$$P=m\\cdot|w_{Nutz}|\\cdot\\frac{n}{2}$$\n\n- $m=\\dfrac{p_1V_1}{RT_1}$: Luftmasse aller Zylinder zusammen\n- $n$: Drehzahl in 1/s, also U/min durch 60\n- **durch 2**, weil beim Viertakter nur jede zweite Umdrehung arbeitet\n\n**Beispiel:** $V_1=2$ L, 1 bar, 300 K, $|w|=600$ kJ/kg, 3000 U/min:\n\n- $m=2{,}32$ g\n- $P=34{,}8$ kW\n\n**$w_{Nutz}$ auf drei Wegen:** $\\sum w_V=\\sum w_t=-\\sum q$. Alle drei müssen dasselbe geben, gute Probe.\n\n**Hubraum:** $V_H=V_1-V_2=V_1\\left(1-\\frac1\\varepsilon\\right)$",
+   "fehler": [
+    "Faktor $\\frac12$ vergessen.",
+    "Hubraum gleich $V_1$ setzen, ohne es als Annahme zu nennen."
+   ]
+  },
+  {
+   "id": "TF15",
+   "gruppe": "Kreisprozesse",
+   "frage": "Stirling-Motor: Wirkungsgrad mit und ohne Regenerator?",
+   "antwort": "Zwei Isothermen, zwei Isochoren.\n\n**Mit idealem Regenerator:**\n\n$$\\eta=1-\\frac{T_{min}}{T_{max}}$$\n\n**Ohne Regenerator** musst du das Gas jedes Mal wieder aufheizen:\n\n$$\\eta=\\frac{R\\,(T_{max}-T_{min})\\ln\\frac{v_2}{v_1}}{R\\,T_{max}\\ln\\frac{v_2}{v_1}+c_v\\,(T_{max}-T_{min})}$$\n\n**Beispiel Luft**, 300 K und 800 K, Volumenverhältnis 3: mit 62,5 %, ohne 25,8 %.\n\n**Warum?** Der Regenerator speichert die Wärme vom Abkühlen und gibt sie beim Aufheizen zurück. Dann kommt Wärme von außen nur noch bei $T_{max}$ hinein, wie beim Carnot-Prozess.",
+   "fehler": [
+    "Auch ohne Regenerator den Carnot-Wert hinschreiben."
+   ],
+   "info": "in Kap. 5, noch nie gerechnet"
+  },
+  {
+   "id": "TF33",
+   "gruppe": "Kreisprozesse",
+   "frage": "$\\eta_{th}$ und $\\eta_{ex}$: Formeln für Kraftwerk, Kältemaschine und Wärmepumpe?",
+   "antwort": "**Kraftwerk:**\n\n$$\\eta_{th}=\\frac{|P_{Nutz}|}{\\dot Q_{zu}}\\qquad\\eta_{ex}=\\frac{|P_{Nutz}|}{\\left(1-\\frac{T_a}{T_m}\\right)\\dot Q_{zu}}$$\n\n**Wärmepumpe:**\n\n$$\\eta_{ex}=\\frac{\\left(1-\\frac{T_a}{T_m}\\right)|\\dot Q_H|}{P}$$\n\n**Kältemaschine:**\n\n$$\\eta_{ex}=\\frac{\\left|1-\\frac{T_a}{T_m}\\right|\\dot Q_0}{P}$$\n\n**Muster:** Nutzen durch Aufwand, beides in Exergie. Arbeit zählt voll, Wärme nur mit dem Carnot-Faktor.\n\n**Welches $T_m$?** Prozess bewerten: Mitteltemperatur des Arbeitsmittels. Ganze Anlage bewerten: Temperatur der Quelle oder des Raums. Schreib dazu, was du nimmst.",
+   "fehler": [
+    "$T_m$ der falschen Seite nehmen. Beim Kraftwerk die Zufuhr, bei der Wärmepumpe der Kondensator, bei Kälte der Verdampfer."
+   ],
+   "info": "in 25 von 83 Aufgaben"
+  },
+  {
+   "id": "TF34",
+   "gruppe": "Kreisprozesse",
+   "frage": "Leistungszahl von Wärmepumpe und Kältemaschine, auch rückwärts?",
+   "antwort": "$$\\begin{aligned}\\varepsilon_{WP}&=\\frac{|\\dot Q_H|}{P}=\\frac{h_2-h_3}{h_2-h_1}\\\\[4pt] \\varepsilon_K&=\\frac{\\dot Q_0}{P}=\\frac{h_1-h_4}{h_2-h_1}\\end{aligned}$$\n\n(adiabater Verdichter, ein Massenstrom)\n\n**Derselbe Prozess:** $\\varepsilon_{WP}=\\varepsilon_K+1$\n\n**Obergrenze:** $\\varepsilon_{WP}\\le\\frac{T_H}{T_H-T_a}$, $\\varepsilon_K\\le\\frac{T_K}{T_a-T_K}$\n\n**Rückwärts,** $\\varepsilon_{WP}$ gegeben, $h_2$ gesucht:\n\n$$h_2=\\frac{\\varepsilon_{WP}\\,h_1-h_3}{\\varepsilon_{WP}-1}$$\n\n**Beispiel:** $h_1=578$, $h_3=322$, $\\varepsilon=4$: $h_2=\\frac{4\\cdot578-322}{3}=663{,}3$ kJ/kg.",
+   "fehler": [
+    "Mit $h_{2s}$ statt $h_2$ rechnen.",
+    "Beim Umstellen $h_2$ nur auf einer Seite einsammeln."
+   ],
+   "info": "in 17 von 83 Aufgaben"
+  },
+  {
+   "id": "TF40",
+   "gruppe": "Kreisprozesse",
+   "frage": "Wie werden aus kW die Dauer, die Kosten oder die Eismenge?",
+   "antwort": "- **Dauer:** $t=\\frac{Q}{\\dot Q}$. Mit kJ und kW kommen Sekunden heraus.\n- **Strom:** $W=P\\cdot t$ in kWh, mal Preis. $1\\ \\mathrm{kWh}=3600\\ \\mathrm{kJ}$\n- **Verdichter aus dem Nutzen:** $P=\\frac{|\\dot Q_H|}{\\varepsilon_{WP}}$\n\n**Eis machen,** je kg Wasser:\n\n$$q=c_W\\,\\Delta T+\\Delta h_S+c_{Eis}\\,\\Delta T$$\n\nMit 4,19, 333 und 2,05: Wasser von 15 °C zu Eis von −10 °C braucht $63+333+20{,}5=416$ kJ/kg.\n\n**Beispiel:** 1 kW Kälteleistung schafft damit 8,6 kg Eis je Stunde.\n\n**Brennstoff:** $\\dot m_B=\\frac{\\dot Q}{H_u}$",
+   "fehler": [
+    "kWh und kW verwechseln.",
+    "Beim Gefrieren nur die Schmelzwärme nehmen."
+   ],
+   "info": "in 13 von 83 Aufgaben"
+  },
+  {
+   "id": "TF16",
+   "gruppe": "Offene Systeme",
+   "frage": "Energiebilanz für jedes Bauteil: Wie sieht die allgemeine Gleichung aus?",
+   "antwort": "$$\\sum\\dot Q+\\sum P+\\sum_{ein}\\dot m\\,h-\\sum_{aus}\\dot m\\,h=0$$\n\n(stationär, kinetische und potentielle Energie vernachlässigt)\n\n**Ein Strom:** $\\dot Q+P=\\dot m\\,(h_2-h_1)$\n\n**Schreib vor dem Rechnen hin, was null ist und warum.** Das gibt Punkte:\n\n- „adiabat“ → $\\dot Q=0$\n- „keine Welle“ → $P=0$\n- „stationär“ → keine Speicherung\n\n**Gekühlter Verdichter:** $P=\\dot m\\,(h_2-h_1)-\\dot Q$ mit $\\dot Q<0$. Er braucht also mehr als nur $\\dot m\\,\\Delta h$, wenn $h_2$ feststeht.\n\n**Motorwärme vor dem Verdichter:** $h_1'=h_1+\\frac{\\dot Q}{\\dot m}$.",
+   "fehler": [
+    "Bei Kühlung $P=\\dot m\\,\\Delta h+\\dot Q$ schreiben. Das Vorzeichen kommt aus dem Umstellen."
+   ],
+   "info": "in jeder Aufgabe mit Strömen"
+  },
+  {
+   "id": "TF17",
+   "gruppe": "Offene Systeme",
+   "frage": "Isentroper Wirkungsgrad mit Tabellenstoff: Wie kommst du zu $h_2$?",
+   "antwort": "**Verdichter und Pumpe:**\n\n$$h_2=h_1+\\frac{h_{2s}-h_1}{\\eta_{sV}}$$\n\n**Turbine:**\n\n$$h_2=h_1-\\eta_{sT}\\,(h_1-h_{2s})$$\n\n**Zuerst $h_{2s}$:** auf der Isobare $p_2$ die Stelle mit $s=s_1$ suchen, dazwischen interpolieren.\n\n**Beispiel Verdichter Propan:** $h_1=577{,}8$, $h_{2s}=641{,}9$ kJ/kg, $\\eta=0{,}75$:\n\n$$h_2=577{,}8+\\frac{641{,}9-577{,}8}{0{,}75}=663{,}3$$\n\n**Gilt:** adiabat, gleicher Enddruck. $p_2$ ändert sich durch $\\eta$ nicht, nur $h_2$, $T_2$ und $x_2$.",
+   "fehler": [
+    "Durch $\\eta$ teilen und malnehmen vertauscht. Verdichter real teurer, Turbine real schwächer."
+   ],
+   "info": "in 35 von 83 Aufgaben"
+  },
+  {
+   "id": "TF18",
+   "gruppe": "Offene Systeme",
+   "frage": "Isentroper Wirkungsgrad beim idealen Gas, auch rückwärts?",
+   "antwort": "Bei konstantem $c_p$ kürzt es sich, dann gehen Temperaturen:\n\n$$T_2=T_1+\\frac{T_{2s}-T_1}{\\eta_{sV}}$$\n\n$$T_4=T_3-\\eta_{sT}\\,(T_3-T_{4s})$$\n\n**Rückwärts** ($T_4$ nach der Turbine gemessen, $T_3$ gesucht): $T_{4s}$ hängt selbst an $T_3$. Also einsetzen und ausklammern:\n\n$$T_3=\\frac{T_4}{1+\\eta_{sT}\\left[\\left(\\frac{p_4}{p_3}\\right)^{\\frac{\\kappa-1}\\kappa}-1\\right]}$$\n\n**Im Kolben** (geschlossen) heißt es genauso, aber verglichen wird bei gleichem **Endvolumen** und mit $c_v$.",
+   "fehler": [
+    "Temperaturform bei Dampf oder Kältemittel benutzen. Dort nur mit $h$."
+   ],
+   "info": "Rückwärtsfall kam schon dran"
+  },
+  {
+   "id": "TF19",
+   "gruppe": "Offene Systeme",
+   "frage": "Arbeit einer Pumpe: Formel und Einheitenfalle?",
+   "antwort": "$$w_t=\\frac{v\\,(p_2-p_1)}{\\eta_{sP}}$$\n\n**Gilt:** Flüssigkeit, also $v$ fast konstant.\n\n**Einheitenfalle:** $1\\ \\mathrm{bar}\\cdot1\\ \\mathrm{dm^3/kg}=0{,}1\\ \\mathrm{kJ/kg}$.\n\n**Beispiel Wasser**, 0,05 auf 100 bar, $\\eta=0{,}8$: $w_t=\\frac{1{,}005\\cdot10^{-3}\\cdot9995}{0{,}8}=12{,}6$ kJ/kg (Druck in kPa).\n\nZum Vergleich: Die Turbine liefert über 1100 kJ/kg. Deshalb wird die Pumpe manchmal vernachlässigt, dann gilt $h_2=h_1$.\n\n**Wenn die Tabelle unterkühlte Werte enthält,** darfst du auch $h_{2s}$ bei $s_1$ ablesen. Beides ist richtig.",
+   "fehler": [
+    "Faktor 100 daneben, weil bar statt kPa eingesetzt wurde.",
+    "$\\eta_{sP}$ malgenommen statt geteilt."
+   ]
+  },
+  {
+   "id": "TF20",
+   "gruppe": "Offene Systeme",
+   "frage": "Düse: Wie schnell strömt der Stoff aus?",
+   "antwort": "$$c_2=\\sqrt{2\\,(h_1-h_2)+c_1^2}$$\n\n$h$ in **J/kg**. Meist ist $c_1\\approx0$.\n\n**Ideales Gas:** $h_1-h_2=c_p(T_1-T_2)$, und $T_2$ kommt aus der Isentropenbeziehung.\n\n**Beispiel Luft**, 4 bar, 300 K auf 1 bar:\n\n- $T_2=300\\cdot0{,}25^{0{,}2857}=201{,}9$ K\n- $c_2=\\sqrt{2\\cdot1005\\cdot98{,}1}=444$ m/s\n\n**Nötige Fläche:** $A=\\frac{\\dot m}{\\rho_2\\,c_2}$, mit der Dichte **am Austritt**.\n\n**Warum?** Keine Wärme, keine Welle. Die Enthalpie kann nur in Bewegung gehen.",
+   "fehler": [
+    "kJ statt J in der Wurzel. Dann ist das Ergebnis um $\\sqrt{1000}\\approx32$ zu klein."
+   ],
+   "info": "kam 2× vor"
+  },
+  {
+   "id": "TF21",
+   "gruppe": "Offene Systeme",
+   "frage": "Zwei Ströme werden adiabat gemischt. Wie findest du den Zustand danach?",
+   "antwort": "$$\\dot m_A h_A+\\dot m_B h_B=(\\dot m_A+\\dot m_B)\\,h_M$$\n\n**Anteil gesucht?** Hebelgesetz:\n\n$$\\frac{\\dot m_A}{\\dot m}=\\frac{h_M-h_B}{h_A-h_B}$$\n\n**Beispiel Vorwärmer:** Dampf $h_A=2800$, Wasser $h_B=140$, Ziel $h_M=600$ kJ/kg: Dampfanteil $\\frac{600-140}{2800-140}=0{,}173$.\n\n**Gleiches ideales Gas auf beiden Seiten:** Dann darfst du Temperaturen mitteln, $\\dot m_AT_A+\\dot m_BT_B=\\dot m\\,T_M$.\n\n**Probe:** $h_M$ liegt immer zwischen $h_A$ und $h_B$, näher am größeren Strom.",
+   "fehler": [
+    "Temperaturen mitteln, obwohl ein Strom verdampft oder verschiedene Stoffe gemischt werden.",
+    "Die Entropien mitteln. Beim Mischen entsteht Entropie, $s_M$ kommt aus $h_M$ und $p$."
+   ],
+   "info": "in 14 von 83 Aufgaben"
+  },
+  {
+   "id": "TF22",
+   "gruppe": "Offene Systeme",
+   "frage": "Verdichtung in zwei Stufen mit Zwischenkühlung: Welcher Mitteldruck ist am besten?",
+   "antwort": "$$p_M=\\sqrt{p_1\\,p_2}$$\n\nDann haben beide Stufen dasselbe Druckverhältnis und brauchen gleich viel Arbeit.\n\n**Beispiel:** 1 auf 16 bar: $p_M=4$ bar, beide Stufen 1 : 4.\n\n**Luft, 300 K, isentrop:**\n\n- einstufig: 364 kJ/kg\n- zweistufig, zurückgekühlt auf 300 K: 293 kJ/kg\n\n**Gilt genau** für ideales Gas und Rückkühlung auf die Anfangstemperatur. Bei Kältemitteln ist es eine gute Schätzung.\n\n**Auch bei Turbinen** mit Zwischenüberhitzung wird so gerechnet.",
+   "fehler": [
+    "Den Mittelwert $\\frac{p_1+p_2}2$ nehmen. Das wären 8,5 bar."
+   ]
+  },
+  {
+   "id": "TF23",
+   "gruppe": "Offene Systeme",
+   "frage": "Am Wärmeübertrager hängt ein zweiter Strom (Wasser, Luft, Abgas). Wie koppelst du beide?",
+   "antwort": "**Außen adiabat, also: Was der eine abgibt, nimmt der andere auf.**\n\n$$\\dot m_{KM}\\,|h_2-h_3|=\\dot m_W\\,c_W\\,(T_{aus}-T_{ein})$$\n\nEine Gleichung, also darf nur **eine** Größe unbekannt sein: ein Massenstrom oder eine Temperatur.\n\n**Massenstrom aus Volumenstrom:** $\\dot m=\\rho\\,\\dot V$. 600 L/h Wasser sind $\\frac{600}{3600}=0{,}1667$ kg/s.\n\n**Beispiel:** Diese 600 L/h von 35 auf 45 °C: $\\dot Q=0{,}1667\\cdot4{,}19\\cdot10=6{,}98$ kW.\n\n**Innerer Wärmeübertrager:** Auf beiden Seiten fließt derselbe Massenstrom, er kürzt sich: $h_3-h_4=h_1-h_6$.",
+   "fehler": [
+    "Für das Kältemittel ein $c_p$ suchen. Dort wird verdampft oder kondensiert, also $h$ aus der Tabelle."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wann brauche ich $\\dot Q=k\\,A\\,\\Delta T$?",
+     "a": "Nur wenn die Aufgabe $k$ und $A$ angibt, zum Beispiel für die Kühllast durch eine Wand."
+    }
+   ],
+   "info": "in 21 von 83 Aufgaben"
+  },
+  {
+   "id": "TF24",
+   "gruppe": "Offene Systeme",
+   "frage": "Kolbenverdichter mit Hubvolumen und Drehzahl: Wie groß ist der Massenstrom?",
+   "antwort": "$$\\dot m=\\rho_1\\,V_{Hub}\\,n$$\n\n**$\\rho_1$ am Eintritt** des Verdichters, $n$ in 1/s.\n\n**Beispiel Propan**, gesättigt bei 0 °C: $\\rho_1=10{,}35$ kg/m³, $V_{Hub}=40$ cm³, 2900 U/min:\n\n$$\\dot m=10{,}35\\cdot4\\cdot10^{-5}\\cdot\\frac{2900}{60}=0{,}0200\\ \\mathrm{kg/s}$$\n\n**Folgen:**\n\n- Doppelte Drehzahl heißt doppelter Massenstrom und doppelte Heizleistung, wenn die Zustände gleich bleiben.\n- Ist es draußen kälter, sinkt $p_1$, damit $\\rho_1$ und $\\dot m$. Die Heizleistung fällt gerade dann, wenn man sie braucht.\n\n**Saugvolumenstrom:** $\\dot V_1=\\frac{\\dot m}{\\rho_1}$",
+   "fehler": [
+    "Dichte am Austritt nehmen.",
+    "U/min nicht durch 60 teilen."
+   ]
+  }
+ ]
+}

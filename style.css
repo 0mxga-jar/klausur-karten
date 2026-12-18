@@ -40,7 +40,7 @@ button:disabled { opacity: 0.35; cursor: default; }
 :focus-visible { outline: 2px solid var(--schwarz); outline-offset: 2px; }
 .reihe { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); align-items: stretch; gap: 8px; margin: 16px 0; }
 .reihe + .reihe { margin-top: -8px; }
-.messen h1, .messen button, .messen .knopf { white-space: nowrap; }
+.messen h1, .messen button, .messen .knopf, .messen .einzeilig { white-space: nowrap; }
 input[type="search"] { width: 100%; min-height: var(--hoehe); font: inherit; padding: 8px 12px; border: 1px solid var(--hellgrau); border-radius: 6px; background: var(--weiss); color: inherit; -webkit-appearance: none; appearance: none; }
 
 /* Kopfleiste: drei gleiche Spalten */
@@ -85,14 +85,15 @@ input[type="checkbox"] { flex: none; width: 22px; height: 22px; margin: 0; accen
 .haken { display: flex; align-items: center; gap: 18px; min-height: var(--hoehe); cursor: pointer; }
 .zeile.aus .haupt { color: var(--grau); }
 .kopfzeile { border-bottom: 1px solid var(--schwarz); min-height: var(--hoehe); align-items: stretch; }
-.kopfzeile h2 { margin: 0; align-self: center; }
+.kopfzeile h2 { margin: 0; align-self: center; flex: 1; min-width: 0; padding: 8px 0; text-wrap: balance; }
+.titel, .klapp .haupt { text-wrap: balance; }
 .gruppe { margin: 24px 0 0; padding-bottom: 8px; border-bottom: 1px solid var(--hellgrau); }
 .kopfzeile + .gruppe { margin-top: 16px; }
 /* Termine: klein, ganz unten am Bildschirmrand */
 main:has(> .termine) { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; padding-bottom: 24px; }
 .fuellt { flex: 1; }
-.termine { font-variant-numeric: tabular-nums; }
-.termine p { margin: 0 0 4px; }
+/* drei Spalten, damit Name, Datum und Abstand untereinander stehen */
+.termine { font-variant-numeric: tabular-nums; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 4px 14px; white-space: nowrap; }
 a.klein { display: inline-block; padding: 12px 0; font-size: 0.88rem; color: var(--grau); }
 .liste.eng { margin: 0; }
 .block + .block { margin-top: 24px; }
@@ -195,3 +196,4 @@ details > .text { padding: 0 0 16px 24px; }
 #vb-inhalt { flex: 1; overflow: auto; padding: 16px; touch-action: pan-x pan-y; }
 #vb-inhalt img { display: block; max-width: none; height: auto; margin: 0 auto; }
 @media (min-width: 640px) { .reihe { max-width: 100%; } main { padding-left: 24px; padding-right: 24px; } .oben, .unten { margin-left: -24px; margin-right: -24px; padding-left: 24px; padding-right: 24px; } }
+@media (max-width: 420px) { th, td { padding: 6px 8px; } }

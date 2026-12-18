@@ -776,6 +776,38 @@
        "text": "Konstante Lösungen aus der DGL ablesen und jede einzeln in die Formel stecken. Wo keine Zahl $\\tilde C$ passt, ist die Lösung verloren gegangen.\n\n**Häufiger Fehler:** glauben, die „allgemeine Lösung“ enthalte nach dem Trennen automatisch alles."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Partialbrüche beim Integrieren",
+     "aufgabe": "Löse $x'(t)=x(t)^2-1$ mit $x(0)=0$.\n\na) Trennen führt auf $\\dfrac{x-1}{x+1}=\\tilde C\\,e^{2t}$. Bestimme $\\tilde C$.\n\nb) Gib $x(t)$ an.\n\nHinweis: $\\frac{1}{x^2-1}=\\frac12\\left(\\frac{1}{x-1}-\\frac{1}{x+1}\\right)$",
+     "ergebnis": "a) $\\tilde C=-1$, Eingabe: `-1`\n\nb) $x(t)=\\dfrac{1-e^{2t}}{1+e^{2t}}$\n\nEingabe: `(1-exp(2*t))/(1+exp(2*t))`, auch `-tanh(t)`",
+     "loesung": [
+      {
+       "titel": "a) Woher die Formel kommt",
+       "text": "Trennen und den Hinweis benutzen:\n\n$$\\tfrac12\\bigl(\\ln|x-1|-\\ln|x+1|\\bigr)=t+c$$\n\nMal 2, die Differenz der Logarithmen zu einem Bruch zusammenfassen, $e$ hoch beide Seiten:\n\n$$\\left|\\frac{x-1}{x+1}\\right|=e^{2c}\\,e^{2t}$$\n\nDer Betrag fällt weg, dafür darf $\\tilde C$ auch negativ sein."
+      },
+      {
+       "titel": "a) Anfangswert",
+       "text": "Bei $t=0$, $x=0$: $\\ \\frac{0-1}{0+1}=-1=\\tilde C$."
+      },
+      {
+       "titel": "b) Nach x auflösen",
+       "text": "Mit $(x+1)$ malnehmen und alles mit $x$ auf eine Seite bringen:\n\n$$\\begin{aligned}x-1&=-e^{2t}(x+1)\\\\x\\,(1+e^{2t})&=1-e^{2t}\\end{aligned}$$\n\nDann durch $1+e^{2t}$ teilen. Das ist nie null."
+      },
+      {
+       "titel": "b) Plausibel?",
+       "text": "$x(0)=0$ ✓. Die konstanten Lösungen sind $1$ und $-1$. Dazwischen ist $x^2-1<0$, also fällt $x$ und nähert sich $-1$. Die Formel sagt für $t\\to\\infty$ dasselbe: $\\frac{-e^{2t}}{e^{2t}}=-1$."
+      },
+      {
+       "titel": "Bezug zur Logistik",
+       "text": "Das ist derselbe Rechenweg wie bei $y'=y(a-by)$. Immer wenn rechts ein Polynom mit zwei Nullstellen steht, brauchst du Partialbrüche, und die Lösung bleibt zwischen den Nullstellen gefangen."
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "$\\tilde C$ in der Form mit dem Bruch bestimmen, **bevor** du nach $x$ auflöst. Das spart die Hälfte der Rechnung.\n\n**Häufiger Fehler:** den Betrag stehen lassen und $\\tilde C=+1$ nehmen. Dann wäre $x(0)$ gar nicht 0."
+      }
+     ]
     }
    ]
   },
@@ -1448,6 +1480,34 @@
       {
        "titel": "So geht es in 60 Sekunden",
        "text": "Hier spielen zusammen: Umschreiben als System und Euler. Zwei Zeilen parallel führen.\n\n**Häufiger Fehler:** im selben Schritt schon das neue $y_1$ in die zweite Zeile einsetzen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Schritte im Räuber-Beute-Modell",
+     "aufgabe": "Für Beute $x$ und Räuber $y$ gilt\n\n$$\\begin{aligned}x'&=x\\,(2-y),&x(0)&=2\\\\y'&=y\\,(x-1),&y(0)&=1\\end{aligned}$$\n\nBerechne mit dem Euler-Verfahren und $h=\\frac12$ **zwei** Schritte, also $(x_2,y_2)$.",
+     "ergebnis": "$(x_2,y_2)=\\left(\\frac{15}{4},\\,3\\right)$\n\nEingabe: `15/4` und `3`",
+     "loesung": [
+      {
+       "titel": "Hier spielen zusammen",
+       "text": "Euler-Verfahren und ein nichtlineares System. Die Regel bleibt gleich: neuer Punkt = alter Punkt + $h\\,\\cdot$ rechte Seite. Beide Zeilen benutzen die **alten** Werte."
+      },
+      {
+       "titel": "Schritt 1 ab (2, 1)",
+       "text": "Rechte Seite: $x'=2\\cdot(2-1)=2$ und $y'=1\\cdot(2-1)=1$.\n\n$$x_1=2+\\tfrac12\\cdot2=3,\\quad y_1=1+\\tfrac12\\cdot1=\\tfrac32$$"
+      },
+      {
+       "titel": "Schritt 2 ab (3, 3/2)",
+       "text": "Rechte Seite: $x'=3\\cdot\\left(2-\\frac32\\right)=\\frac32$ und $y'=\\frac32\\cdot(3-1)=3$.\n\n$$x_2=3+\\tfrac12\\cdot\\tfrac32=\\tfrac{15}{4},\\quad y_2=\\tfrac32+\\tfrac12\\cdot3=3$$"
+      },
+      {
+       "titel": "Plausibel?",
+       "text": "Der Gleichgewichtspunkt ist $(1,2)$. Am Start gibt es wenig Räuber ($y<2$), also wächst die Beute. Es gibt viel Beute ($x>1$), also wachsen auch die Räuber. Beides passt."
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "Kleine Tabelle mit den Spalten $x,\\ y,\\ x',\\ y'$. Erst die Zeile fertig ausfüllen, dann den nächsten Punkt rechnen.\n\n**Häufiger Fehler:** in der zweiten Zeile schon das neue $x_1=3$ einsetzen. Dann käme $y_1=2$ heraus."
       }
      ]
     }
@@ -2568,6 +2628,76 @@
        "text": "Hier spielen zusammen: Wronski-Matrix und Anfangswertproblem. $W(0)$ ist genau die Matrix des Gleichungssystems für $c_1,c_2$.\n\n**Häufiger Fehler:** $c_1,c_2$ direkt aus $\\vec x(0)$ ablesen (3 und 1)."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Abhängige Lösungen eines Systems",
+     "aufgabe": "Das System $\\vec x\\,'=\\begin{pmatrix}-1&1\\\\2&0\\end{pmatrix}\\vec x$ hat die Lösungen\n\n$$\\vec x_1(t)=e^{t}\\begin{pmatrix}1\\\\2\\end{pmatrix},\\quad\\vec x_2(t)=e^{t}\\begin{pmatrix}2\\\\4\\end{pmatrix}.$$\n\nBilden sie ein Fundamentalsystem?",
+     "auswahl": [
+      "Ja, denn beide lösen das System.",
+      "Ja, denn $e^{t}$ wird nie null.",
+      "Nein, denn $\\vec x_2$ ist keine Lösung.",
+      "Nein, denn $\\det W(t)=0$ für alle $t$."
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "Richtig ist: Nein, denn $\\det W(t)=0$ für alle $t$.",
+     "loesung": [
+      {
+       "titel": "Wronski-Matrix aufstellen",
+       "text": "Beim System stehen die Lösungen als Spalten nebeneinander:\n\n$$\\det\\begin{pmatrix}e^t&2e^t\\\\2e^t&4e^t\\end{pmatrix}=4e^{2t}-4e^{2t}=0$$"
+      },
+      {
+       "titel": "Warum das so kommt",
+       "text": "$(2,4)$ ist das Doppelte von $(1,2)$, also $\\vec x_2=2\\vec x_1$. Die zweite Lösung bringt nichts Neues."
+      },
+      {
+       "titel": "Was fehlt?",
+       "text": "Eine Lösung zum anderen Eigenwert. Die Spur ist $-1$, also ist er $-1-1=-2$. Dazu gehört $e^{-2t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}$."
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "Bei zwei Lösungen mit **derselben** e-Funktion die Vektoren vergleichen. Ein Vielfaches heißt abhängig.\n\n**Häufiger Fehler:** „Beide sind Lösungen, also Fundamentalsystem.“ Es fehlt der zweite Schritt: linear unabhängig."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Eine Stelle reicht für alle t",
+     "aufgabe": "$\\vec x_1$ und $\\vec x_2$ sind Lösungen von $\\vec x\\,'=A\\vec x$ im $\\mathbb R^2$ ($A$ ist konstant). Du kennst nur $\\det W(0)=-2$.\n\nWas folgt daraus für $\\det W(5)$?",
+     "auswahl": [
+      "$\\det W(5)=-2$",
+      "$\\det W(5)\\neq0$, der Wert ist noch offen.",
+      "$\\det W(5)=-10$",
+      "Nichts, $\\det W(5)$ kann auch 0 sein."
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Richtig ist: $\\det W(5)\\neq0$, der Wert ist noch offen.",
+     "loesung": [
+      {
+       "titel": "Der Satz",
+       "text": "Für Lösungen einer linearen DGL gibt es nur zwei Möglichkeiten: $\\det W(t)$ ist **überall** null oder **nirgends**. Eine einzige Stelle entscheidet also."
+      },
+      {
+       "titel": "Warum?",
+       "text": "Wäre $\\det W(5)=0$, dann gäbe es $c_1,c_2$ (nicht beide null) mit $c_1\\vec x_1(5)+c_2\\vec x_2(5)=\\vec0$. Diese Kombination ist eine Lösung, die bei $t=5$ durch den Ursprung geht. Das tut auch die Nulllösung. Wegen der Eindeutigkeit sind beide gleich, also auch bei $t=0$ null. Das widerspricht $\\det W(0)\\neq0$."
+      },
+      {
+       "titel": "Der Wert ändert sich trotzdem",
+       "text": "Beispiel: $e^{t}(1,2)$ und $e^{-2t}(1,-1)$ haben $\\det W(t)=-3e^{-t}$. Nie null, aber nicht konstant. Allgemein gilt $\\det W(t)=\\det W(0)\\cdot e^{\\text{Spur}(A)\\,t}$."
+      },
+      {
+       "titel": "Was das für den Test heißt",
+       "text": "Setze immer die bequemste Stelle ein, meistens $t=0$."
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "Eine Stelle mit $\\det W\\neq0$ genügt für „Fundamentalsystem“.\n\n**Häufiger Fehler:** den Satz auf beliebige Funktionen anwenden. $t$ und $t^2$ haben $\\det W=t^2$, bei $t=0$ null und sonst nicht. Sie lösen keine DGL, die auch bei $t=0$ passt."
+      }
+     ]
     }
    ]
   },
@@ -3671,6 +3801,38 @@
        "text": "Zerlege den Startwert in $c_1\\vec v+c_2\\vec h$. Ist $c_2=0$, kommt gar kein $t$ vor.\n\n**Häufiger Fehler:** das $t$ beim Einsetzen von $t=0$ stehen lassen."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Kette der Länge 3: dritte Lösung mit t²",
+     "aufgabe": "$A=\\begin{pmatrix}2&1&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$ hat den dreifachen Eigenwert $2$, aber nur **einen** Eigenvektor $\\vec v=\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}$. Ein erster Hauptvektor ist $\\vec h_1=\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}$, denn $(A-2I)\\vec h_1=\\vec v$.\n\na) Bestimme den zweiten Hauptvektor $\\vec h_2=\\begin{pmatrix}0\\\\0\\\\w\\end{pmatrix}$ mit $(A-2I)\\vec h_2=\\vec h_1$.\n\nb) Gib die dritte Lösung $\\vec x_3(t)$ des Fundamentalsystems an.",
+     "ergebnis": "a) $w=1$, Eingabe: `1`\n\nb) $\\vec x_3(t)=e^{2t}\\begin{pmatrix}\\frac{t^2}{2}\\\\t\\\\1\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `t^2/2*exp(2*t)`\n- 2. Zeile: `t*exp(2*t)`\n- 3. Zeile: `exp(2*t)`",
+     "loesung": [
+      {
+       "titel": "a) Gleichung aufschreiben",
+       "text": "$$\\begin{pmatrix}0&1&0\\\\0&0&1\\\\0&0&0\\end{pmatrix}\\begin{pmatrix}0\\\\0\\\\w\\end{pmatrix}=\\begin{pmatrix}0\\\\w\\\\0\\end{pmatrix}$$\n\nDas soll $\\vec h_1=\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}$ sein, also $w=1$."
+      },
+      {
+       "titel": "a) Das Bild dahinter",
+       "text": "Die Vektoren bilden eine Kette. Jeder Pfeil heißt „mal $(A-2I)$“:\n\n$$\\vec h_2\\to\\vec h_1\\to\\vec v\\to\\vec 0$$\n\nDreifacher Eigenwert und nur ein Eigenvektor: Es fehlen zwei Lösungen, also braucht man zwei Hauptvektoren."
+      },
+      {
+       "titel": "b) Muster der Lösungen",
+       "text": "$$\\begin{aligned}\\vec x_1&=e^{2t}\\vec v\\\\\\vec x_2&=e^{2t}(\\vec h_1+t\\,\\vec v)\\\\\\vec x_3&=e^{2t}\\left(\\vec h_2+t\\,\\vec h_1+\\tfrac{t^2}{2}\\vec v\\right)\\end{aligned}$$\n\nJede neue Lösung beginnt mit dem neuen Vektor. Die älteren bekommen $t$ und $\\frac{t^2}{2}$ davor."
+      },
+      {
+       "titel": "b) Einsetzen",
+       "text": "Zeile für Zeile: $\\frac{t^2}{2}$ aus $\\vec v$, $t$ aus $\\vec h_1$, $1$ aus $\\vec h_2$."
+      },
+      {
+       "titel": "b) Probe",
+       "text": "Die Matrix sagt $x_1'=2x_1+x_2$. Links: $(\\frac{t^2}{2}e^{2t})'=t\\,e^{2t}+2\\cdot\\frac{t^2}{2}e^{2t}$. Rechts steht dasselbe ✓"
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "Kette rückwärts lösen, dann $1,\\ t,\\ \\frac{t^2}{2}$ verteilen. Der Eigenvektor bekommt die höchste Potenz.\n\n**Häufiger Fehler:** $t^2$ statt $\\frac{t^2}{2}$. Beim Ableiten von $\\frac{t^2}{2}$ muss genau $t$ herauskommen."
+      }
+     ]
     }
    ]
   },
@@ -4420,6 +4582,30 @@
        "text": "Bei „welche Funktion löst“ ist Einsetzen schneller als der ganze Rechenweg. Nimm die Zeile mit den einfachsten Zahlen.\n\n**Häufiger Fehler:** den kompletten Eigenvektor ausrechnen und dabei Zeit verlieren."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Umlaufzeit aus dem Eigenwert",
+     "aufgabe": "Das System $\\vec x\\,'=\\begin{pmatrix}0&4\\\\-1&0\\end{pmatrix}\\vec x$ hat die Eigenwerte $\\pm2i$.\n\nNach welcher Zeit $T>0$ kommt jede Lösung (außer der Nulllösung) zum ersten Mal wieder an ihren Startpunkt zurück?",
+     "ergebnis": "$T=\\pi$\n\nEingabe: `pi`",
+     "loesung": [
+      {
+       "titel": "Was in der Lösung steht",
+       "text": "Realteil 0: keine e-Funktion, nichts wächst oder schrumpft. Imaginärteil $\\beta=2$: Jede Lösung besteht nur aus $\\cos2t$ und $\\sin2t$."
+      },
+      {
+       "titel": "Wann wiederholt sich das?",
+       "text": "$\\cos$ und $\\sin$ wiederholen sich, wenn ihr Argument um $2\\pi$ gewachsen ist:\n\n$$2T=2\\pi\\ \\Rightarrow\\ T=\\pi$$\n\nAllgemein $T=\\frac{2\\pi}{\\beta}$."
+      },
+      {
+       "titel": "Und mit Realteil?",
+       "text": "Bei $-1\\pm2i$ dauert ein **Umlauf** auch $\\pi$. Die Lösung kommt aber nicht zum Startpunkt zurück, sondern ist um den Faktor $e^{-\\pi}$ kleiner: ein Strudel statt einer geschlossenen Bahn."
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "$2\\pi$ durch den Imaginärteil. Großer Imaginärteil heißt schnelle Drehung.\n\n**Häufiger Fehler:** $T=2$ oder $T=2\\pi$ ablesen. Die 2 ist die Drehgeschwindigkeit, nicht die Zeit."
+      }
+     ]
     }
    ]
   },
@@ -4864,6 +5050,130 @@
        "text": "$(\\lambda+3)^2=\\lambda^2+6\\lambda+9$ direkt vergleichen.\n\n**Häufiger Fehler:** $a=-6$. Das gäbe $e^{+3t}$."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "AWP lösen: zwei reelle Nullstellen",
+     "aufgabe": "Löse das Anfangswertproblem\n\n$$\\begin{aligned}x''(t)-x'(t)-6x(t)&=0\\\\x(0)=5,\\quad x'(0)&=0\\end{aligned}$$",
+     "ergebnis": "$x(t)=2e^{3t}+3e^{-2t}$\n\nEingabe: `2*exp(3*t)+3*exp(-2*t)`, auch `2*e^(3*t)+3*e^(-2*t)`",
+     "loesung": [
+      {
+       "titel": "Nullstellen",
+       "text": "$$\\lambda^2-\\lambda-6=0\\ \\Rightarrow\\ \\lambda=3,\\ \\lambda=-2$$\n\n(Summe $1$, Produkt $-6$)"
+      },
+      {
+       "titel": "Allgemeine Lösung und ihre Ableitung",
+       "text": "Du brauchst beide, weil ein Anfangswert für $x$ und einer für $x'$ gegeben ist. Schreib sie untereinander:\n\n$$\\begin{aligned}x(t)&=c_1e^{3t}+c_2e^{-2t}\\\\x'(t)&=3c_1e^{3t}-2c_2e^{-2t}\\end{aligned}$$"
+      },
+      {
+       "titel": "t = 0 einsetzen",
+       "text": "Alle e-Funktionen werden 1:\n\n$$\\begin{aligned}c_1+c_2&=5\\\\3c_1-2c_2&=0\\end{aligned}$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "Zweimal die erste Zeile plus die zweite: $c_2$ fällt weg und es bleibt $5c_1=10$. Also $c_1=2$ und $c_2=5-2=3$."
+      },
+      {
+       "titel": "Probe",
+       "text": "$x(0)=2+3=5$ ✓ und $x'(0)=3\\cdot2-2\\cdot3=0$ ✓"
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "Nullstellen, zwei Zeilen hinschreiben (Konstanten, Konstanten mal $\\lambda$), $2\\times2$-System lösen.\n\n**Häufiger Fehler:** $x'(0)=0$ als $c_1-c_2=0$ schreiben. Beim Ableiten kommt vor jede e-Funktion ihr $\\lambda$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "AWP lösen: doppelte Nullstelle",
+     "aufgabe": "Löse das Anfangswertproblem\n\n$$\\begin{aligned}x''(t)+4x'(t)+4x(t)&=0\\\\x(0)=1,\\quad x'(0)&=0\\end{aligned}$$",
+     "ergebnis": "$x(t)=(1+2t)\\,e^{-2t}$\n\nEingabe: `(2*t+1)*exp(-2*t)`, auch `(2*t+1)*e^(-2*t)`",
+     "loesung": [
+      {
+       "titel": "Nullstellen",
+       "text": "$$\\begin{aligned}&\\lambda^2+4\\lambda+4=(\\lambda+2)^2=0\\\\&\\Rightarrow\\ \\lambda=-2\\text{ doppelt}\\end{aligned}$$\n\nDoppelte Nullstelle heißt: Die zweite Funktion bekommt den Faktor $t$."
+      },
+      {
+       "titel": "Allgemeine Lösung",
+       "text": "$$x(t)=(c_1+c_2t)\\,e^{-2t}$$"
+      },
+      {
+       "titel": "Ableiten mit der Produktregel",
+       "text": "$$x'(t)=c_2e^{-2t}-2(c_1+c_2t)\\,e^{-2t}$$\n\nDer erste Teil kommt vom Ableiten der Klammer, der zweite von der e-Funktion."
+      },
+      {
+       "titel": "Anfangswerte",
+       "text": "- $x(0)=c_1=1$\n- $x'(0)=c_2-2c_1=0$, also $c_2=2$"
+      },
+      {
+       "titel": "Was die Lösung macht",
+       "text": "Sie startet bei 1 mit Steigung 0 und fällt dann ohne Schwingung gegen 0. Das ist der aperiodische Grenzfall: $e^{-2t}$ gewinnt gegen den Faktor $t$."
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "Fertige Formeln für den doppelten Fall: $c_1=x(0)$ und $c_2=x'(0)-\\lambda\\,x(0)$. Hier $c_2=0+2\\cdot1=2$.\n\n**Häufiger Fehler:** $x'(0)=c_2$ setzen und $c_2=0$ bekommen. Auch die e-Funktion wird abgeleitet, deshalb gehört $\\lambda c_1$ dazu."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "AWP lösen: reine Schwingung",
+     "aufgabe": "Löse das Anfangswertproblem\n\n$$\\begin{aligned}x''(t)+4x(t)&=0\\\\x(0)=3,\\quad x'(0)&=4\\end{aligned}$$",
+     "ergebnis": "$x(t)=3\\cos2t+2\\sin2t$\n\nEingabe: `2*sin(2*t)+3*cos(2*t)`",
+     "loesung": [
+      {
+       "titel": "Nullstellen",
+       "text": "$$\\lambda^2=-4\\ \\Rightarrow\\ \\lambda=\\pm2i$$\n\nRealteil 0, also keine e-Funktion. Imaginärteil 2, also $\\cos2t$ und $\\sin2t$."
+      },
+      {
+       "titel": "Allgemeine Lösung und Ableitung",
+       "text": "$$\\begin{aligned}x(t)&=c_1\\cos2t+c_2\\sin2t\\\\x'(t)&=-2c_1\\sin2t+2c_2\\cos2t\\end{aligned}$$"
+      },
+      {
+       "titel": "t = 0 einsetzen",
+       "text": "$\\cos0=1$ und $\\sin0=0$. In jeder Zeile bleibt nur ein Term:\n\n- $x(0)=c_1=3$\n- $x'(0)=2c_2=4$, also $c_2=2$"
+      },
+      {
+       "titel": "Gut zu wissen",
+       "text": "Die Amplitude ist $\\sqrt{3^2+2^2}=\\sqrt{13}$, die Schwingung wiederholt sich nach $\\frac{2\\pi}{2}=\\pi$."
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "Bei $x''+\\omega^2x=0$ gilt immer $x=x(0)\\cos\\omega t+\\frac{x'(0)}{\\omega}\\sin\\omega t$.\n\n**Häufiger Fehler:** $c_2=4$. Die innere Ableitung 2 wurde vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "AWP lösen: gedämpfte Schwingung",
+     "aufgabe": "Löse das Anfangswertproblem\n\n$$\\begin{aligned}x''(t)+2x'(t)+5x(t)&=0\\\\x(0)=2,\\quad x'(0)&=4\\end{aligned}$$",
+     "ergebnis": "$x(t)=e^{-t}\\,(2\\cos2t+3\\sin2t)$\n\nEingabe: `exp(-t)*(2*cos(2*t)+3*sin(2*t))`, auch `e^(-t)*(2*cos(2*t)+3*sin(2*t))`",
+     "loesung": [
+      {
+       "titel": "Nullstellen",
+       "text": "$$\\lambda=-1\\pm\\sqrt{1-5}=-1\\pm2i$$\n\n$-1$ kommt in die e-Funktion, $2$ in $\\cos$ und $\\sin$."
+      },
+      {
+       "titel": "Allgemeine Lösung",
+       "text": "$$x(t)=e^{-t}(c_1\\cos2t+c_2\\sin2t)$$\n\nAus $x(0)=2$ folgt sofort $c_1=2$."
+      },
+      {
+       "titel": "Ableitung bei t = 0",
+       "text": "Produktregel: einmal die e-Funktion ableiten (Faktor $-1$), einmal die Klammer.\n\n$$\\begin{aligned}x'(t)=&-e^{-t}(c_1\\cos2t+c_2\\sin2t)\\\\&+e^{-t}(-2c_1\\sin2t+2c_2\\cos2t)\\end{aligned}$$\n\nBei $t=0$ bleibt $x'(0)=-c_1+2c_2$."
+      },
+      {
+       "titel": "Zweite Konstante",
+       "text": "$-2+2c_2=4$, also $c_2=3$."
+      },
+      {
+       "titel": "Zweiter Weg",
+       "text": "Mit Laplace: $X(s)=\\frac{2s+8}{s^2+2s+5}$. Nenner $(s+1)^2+4$, Zähler $2(s+1)+3\\cdot2$. Das gibt dieselbe Lösung."
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "Für $\\alpha\\pm i\\omega$ gilt $c_1=x(0)$ und $c_2=\\frac{x'(0)-\\alpha\\,x(0)}{\\omega}$. Hier $\\frac{4+2}{2}=3$.\n\n**Häufiger Fehler:** die e-Funktion beim Ableiten vergessen und $2c_2=4$ rechnen."
+      }
+     ]
     }
    ]
   },
@@ -5244,6 +5554,38 @@
       {
        "titel": "So geht es in 60 Sekunden",
        "text": "Erst den e-Faktor ausklammern, dann sind die Optionen in Sekunden geprüft. Hier spielen zusammen: e-Funktion, Fallunterscheidung, Kettenregel.\n\n**Häufiger Fehler:** $e^{x-y}=1$ als $x-y=1$ lesen. Es ist $\\ln1=0$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "E benutzen: größter Ausschlag",
+     "aufgabe": "Das System $x'=y$, $y'=-2x^3$ hat die Erhaltungsgröße\n\n$$E(x,y)=x^4+y^2.$$\n\nEine Lösung startet in $(0,4)$. Wie groß wird $x$ im Lauf der Zeit höchstens?",
+     "ergebnis": "$x_{\\max}=2$\n\nEingabe: `2`",
+     "loesung": [
+      {
+       "titel": "Idee",
+       "text": "Die DGL lässt sich nicht mit den üblichen Formeln lösen. Das musst du auch nicht: $E$ behält auf der ganzen Bahn den Startwert."
+      },
+      {
+       "titel": "Wert von E",
+       "text": "$$E(0,4)=0^4+4^2=16$$\n\nAlso gilt für alle Zeiten $x^4+y^2=16$."
+      },
+      {
+       "titel": "Wann ist x am größten?",
+       "text": "Im höchsten Punkt ist $x'=0$, und $x'$ ist genau $y$. Also $y=0$:\n\n$$x^4=16\\ \\Rightarrow\\ x=2$$\n\nAnders gesagt: $x^4=16-y^2$ ist am größten, wenn $y^2$ so klein wie möglich ist."
+      },
+      {
+       "titel": "Kontrolle, dass E passt",
+       "text": "$E_x\\,x'+E_y\\,y'=4x^3\\cdot y+2y\\cdot(-2x^3)=0$ ✓"
+      },
+      {
+       "titel": "Bezug zur Stabilität (VL 8)",
+       "text": "Im GGP $(0,0)$ hat die Jacobi-Matrix den doppelten Eigenwert 0, der Linearisierungssatz sagt dort nichts. $E$ sagt mehr: Die Bahnen $x^4+y^2=$ konstant sind geschlossene Kurven um $(0,0)$. Also ist der Punkt stabil, aber nicht asymptotisch stabil."
+      },
+      {
+       "titel": "So geht es in 60 Sekunden",
+       "text": "Startwert in $E$ einsetzen, im Extrempunkt $y=0$ setzen, auflösen. Das ist Energieerhaltung wie beim Pendel.\n\n**Häufiger Fehler:** $x=4$ antworten, weil am Anfang $y=4$ war. $x$ steht in $E$ mit der Potenz 4, $y$ mit der Potenz 2."
       }
      ]
     }

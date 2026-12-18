@@ -153,7 +153,9 @@
     int: "∫", sum: "Σ", prod: "Π", sqrt: "√", propto: "∝", circ: "°", in: "∈", ldots: "…", dots: "…", cdots: "…", alpha: "α", beta: "β", gamma: "γ", delta: "δ", epsilon: "ε", varepsilon: "ε", zeta: "ζ", eta: "η", theta: "θ", vartheta: "ϑ", kappa: "κ",
     lambda: "λ", mu: "μ", nu: "ν", xi: "ξ", pi: "π", rho: "ρ", sigma: "σ", tau: "τ", varphi: "φ", phi: "φ", chi: "χ", psi: "ψ", omega: "ω", Gamma: "Γ", Delta: "Δ", Theta: "Θ", Lambda: "Λ", Pi: "Π", Sigma: "Σ", Phi: "Φ", Psi: "Ψ", Omega: "Ω", lVert: "‖", rVert: "‖" };
   function formelText(t) {
-    return t.replace(/\\(?:d?t?frac)\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, "$1/$2").replace(/\\(dot|ddot|bar|vec|hat|tilde)\s*\{?(\\?[A-Za-z]+)\}?/g, function (m, a, x) {
+    function lz(g, i) { return /[A-Za-z]/.test(g.charAt(i - 1)) ? " " : ""; } // sonst klebt der Bruch am Befehl davor (\\int\\frac)
+    function kl(x) { x = x.trim(); return /^.+[-+ ]/.test(x) ? "(" + x + ")" : x; } // Summen im Bruch klammern
+    return t.replace(/\\(?:d?t?frac)\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, function (m, z, n, i, g) { return lz(g, i) + kl(z) + "/" + kl(n); }).replace(/\\(?:d?t?frac)\s*(\d)\s*(\w)/g, function (m, z, n, i, g) { return lz(g, i) + z + "/" + n; }).replace(/\\(dot|ddot|bar|vec|hat|tilde)\s*\{?(\\?[A-Za-z]+)\}?/g, function (m, a, x) {
       var z = { dot: "\u0307", ddot: "\u0308", bar: "\u0304", vec: "\u20d7", hat: "\u0302", tilde: "\u0303" }[a]; x = x[0] === "\\" ? ZEICHEN[x.slice(1)] || x.slice(1) : x; return x[0] + z + x.slice(1); })
       .replace(/\\(?:mathrm|text|mathbf|mathit|operatorname|left|right|big|Big|displaystyle|begin\{[^}]*\}|end\{[^}]*\}|underline|quad|qquad)(?![A-Za-z])/g, " ").replace(/\\[,;:! ]/g, " ").replace(/\\\\|&/g, " ")
       .replace(/\\([A-Za-z]+)/g, function (m, n) { return ZEICHEN[n] || n; })

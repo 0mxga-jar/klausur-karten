@@ -1,0 +1,584 @@
+{
+ "art": "karten",
+ "id": "thermo-grundlagen",
+ "name": "Grundlagen und Kurzfragen",
+ "reihenfolge": 1,
+ "standard": true,
+ "karten": [
+  {
+   "id": "TG01",
+   "gruppe": "System und Größen",
+   "frage": "Was darf bei einem offenen, geschlossenen und abgeschlossenen System über die Grenze?",
+   "antwort": "| System | Masse | Wärme, Arbeit |\n|---|---|---|\n| offen | ja | ja |\n| geschlossen | nein | ja |\n| abgeschlossen | nein | nein |\n\n**Beispiele:** durchströmtes Rohr und Verdichter (offen), Gas im Kolben und Topf mit dichtem Deckel (geschlossen), ideale Thermoskanne (abgeschlossen).\n\n**Die Systemgrenze** ist nur eine gedachte Linie. Sie muss keine echte Wand sein und darf sich bewegen, zum Beispiel mit dem Kolben.\n\n**Wozu das gut ist:** Offen heißt rechnen mit $h$ und $w_t$. Geschlossen heißt rechnen mit $u$ und $-\\int p\\,dv$. Diese Entscheidung kommt vor jeder Formel.",
+   "pflicht": [
+    "geschlossen: keine Masse, aber Energie",
+    "abgeschlossen: weder Masse noch Energie"
+   ],
+   "fehler": [
+    "„Adiabat“ mit „abgeschlossen“ verwechseln. Adiabat verbietet nur Wärme, Arbeit darf fließen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Durchströmtes, isoliertes Rohr: welches System?",
+     "a": "Offen. Isoliert heißt nur: keine Wärme. Masse geht rein und raus."
+    }
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG02",
+   "gruppe": "System und Größen",
+   "frage": "Was unterscheidet Zustandsgröße und Prozessgröße? Nenne je drei.",
+   "antwort": "**Eine Zustandsgröße beschreibt, wie es dem System gerade geht. Eine Prozessgröße beschreibt, was beim Übergang über die Grenze fließt.**\n\n- Zustandsgrößen: $T,\\ p,\\ v,\\ u,\\ h,\\ s$\n- Prozessgrößen: Wärme $Q$, Arbeit $W$, auch $\\dot Q$, $P$, $\\dot m$\n\n**Vergleich:** Der Kontostand ist ein Zustand. Einzahlung und Überweisung sind Vorgänge. Am Stand siehst du nicht, wie das Geld gekommen ist.\n\n**Folge zum Rechnen:** $\\Delta u,\\ \\Delta h,\\ \\Delta s$ hängen nur von Anfang und Ende ab. Du darfst sie über jeden bequemen Ersatzweg rechnen. $Q$ und $W$ hängen vom Weg ab.\n\nIm Kreisprozess gilt deshalb $\\oint du=0$, aber $\\oint \\delta q\\neq 0$.",
+   "pflicht": [
+    "Zustandsgröße: wegunabhängig",
+    "Wärme und Arbeit sind Prozessgrößen"
+   ],
+   "fehler": [
+    "„Das System enthält Wärme.“ Es enthält innere Energie. Wärme gibt es nur beim Übergang.",
+    "$\\Delta S$ für jeden Weg neu ausrechnen. Gleicher Start und gleiches Ende heißt gleiches $\\Delta S$."
+   ],
+   "info": "kam ähnlich SoSe 2024 · 1 P"
+  },
+  {
+   "id": "TG03",
+   "gruppe": "System und Größen",
+   "frage": "Du halbierst ein homogenes System. Was passiert mit $U$, $u$, $p$ und $V$?",
+   "antwort": "**$U$ und $V$ halbieren sich. $u$ und $p$ bleiben gleich.**\n\n- **Extensiv** (wächst mit der Menge): $m,\\ n,\\ V,\\ U,\\ H,\\ S$\n- **Intensiv** (egal, wie viel da ist): $T,\\ p,\\ \\rho$\n- **Spezifisch** (pro kg) und **molar** (pro mol): $v,\\ u,\\ h,\\ s$. Sie sind auch intensiv, weil du durch die Menge teilst.\n\n**Merke:** Große Buchstaben (außer $T$) hängen an der Menge, kleine nicht.\n\n**Brauchst du bei:** Tanks mit Entnahme. $u''$ und $h''$ bleiben bei gleichem $T$ gleich, aber $U=m\\,u$ ändert sich, weil $m$ sich ändert.",
+   "fehler": [
+    "Dichte als extensiv einordnen. Sie ist Masse durch Volumen, beides halbiert sich, der Quotient bleibt."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG04",
+   "gruppe": "System und Größen",
+   "frage": "Wie weist man nach, dass $z(x,y)$ eine Zustandsgröße ist?",
+   "antwort": "**Mit dem Satz von Schwarz: Die gemischten zweiten Ableitungen müssen gleich sein.**\n\nAus $dz=M\\,dx+N\\,dy$ folgt: $z$ ist Zustandsgröße, wenn\n\n$$\\left(\\frac{\\partial M}{\\partial y}\\right)_x=\\left(\\frac{\\partial N}{\\partial x}\\right)_y$$\n\n**Warum?** Dann ist $dz$ ein vollständiges Differential und das Integral hängt nur von Start und Ende ab.\n\n**Beispiel ideales Gas:** $\\delta q=c_v\\,dT+\\frac{RT}{v}\\,dv$. Links: $\\frac{\\partial c_v}{\\partial v}=0$. Rechts: $\\frac{\\partial}{\\partial T}\\frac{RT}{v}=\\frac Rv$. Ungleich, also ist $q$ keine Zustandsgröße.\n\nTeilst du durch $T$, wird aus dem zweiten Faktor $\\frac Rv$. Der hängt nicht mehr von $T$ ab. Jetzt passt es, und das Ergebnis heißt Entropie.",
+   "nachfragen": [
+    {
+     "f": "Andere Formulierung?",
+     "a": "Das Ringintegral ist null: $\\oint dz=0$."
+    }
+   ]
+  },
+  {
+   "id": "TG05",
+   "gruppe": "System und Größen",
+   "frage": "Nenne zwei Erhaltungsgrößen. Was heißt stationär?",
+   "antwort": "**Erhalten bleiben Masse und Energie** (auch Impuls). **Stationär heißt: An jedem Ort ändert sich mit der Zeit nichts.**\n\nNicht erhalten sind Volumen, Entropie und Exergie: Entropie kann entstehen, Exergie kann verschwinden.\n\n**Beispiel:** In einen Behälter fließen 1, 2 und 2 kg/s hinein, 4 kg/s heraus.\n\n$$\\frac{dm}{dt}=1+2+2-4=1\\ \\mathrm{kg/s}$$\n\nNicht stationär, der Inhalt wächst um 1 kg/s.\n\n**Zum Rechnen:** Stationär heißt „Summe rein = Summe raus“. Instationär (Tank füllen, entnehmen) brauchst du Anfang und Ende, also $m_2-m_1$ und $U_2-U_1$.",
+   "pflicht": [
+    "Masse, Energie",
+    "stationär: keine zeitliche Änderung im System"
+   ],
+   "fehler": [
+    "„Stationär heißt, es fließt nichts.“ Falsch, es fließt gleichmäßig."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG06",
+   "gruppe": "System und Größen",
+   "frage": "Ist jede quasistatische Zustandsänderung reversibel?",
+   "antwort": "**Nein.**\n\n- **Quasistatisch:** so langsam, dass das System immer (fast) im Gleichgewicht ist. Man kann den Weg als Linie ins Diagramm zeichnen.\n- **Reversibel:** Man kann alles rückgängig machen, ohne dass in System **und** Umgebung etwas zurückbleibt.\n\n**Gegenbeispiel:** Ein Kolben fährt ganz langsam, reibt aber an der Wand. Quasistatisch ja, reversibel nein, denn auf dem Rückweg reibt er wieder.\n\n**Reversibel braucht drei Dinge:** Gleichgewicht, keine Reibung, keine Wärme über einen Temperaturunterschied.",
+   "fehler": [
+    "Reversibel mit „Ausgangszustand wieder hergestellt“ erklären. Das schafft jeder Kreisprozess. Entscheidend ist die Umgebung."
+   ],
+   "nachfragen": [
+    {
+     "f": "Gibt es reversible Prozesse in echt?",
+     "a": "Nein, sie sind der Vergleichsfall. Deshalb rechnen wir zuerst 2s und korrigieren dann mit dem isentropen Wirkungsgrad."
+    }
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG07",
+   "gruppe": "System und Größen",
+   "frage": "Was ist thermisches, mechanisches Gleichgewicht? Was sagt der nullte Hauptsatz?",
+   "antwort": "- **Thermisch:** gleiche Temperatur, es fließt keine Wärme mehr.\n- **Mechanisch:** gleicher Druck, der Kolben bleibt stehen.\n- **Phasengleichgewicht:** gleiche Temperatur, gleicher Druck und gleiche freie Enthalpie $g'=g''$.\n\n**Nullter Hauptsatz:** Sind A und B jeweils mit C im thermischen Gleichgewicht, dann auch A und B miteinander. Deshalb funktioniert ein Thermometer (es ist C).\n\n**In Aufgaben:** Frei beweglicher Kolben zwischen zwei Gasen heißt gleicher Druck, aber nicht gleiche Temperatur. Wärmedurchlässige Wand und langes Warten heißt gleiche Temperatur. Eine Kammer mit offenem Ventil hat Umgebungsdruck.",
+   "fehler": [
+    "Bei offenem Ventil nur den Druck ausgleichen und die Temperatur sofort gleichsetzen. Schnell und isoliert: nur der Druck."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG08",
+   "gruppe": "System und Größen",
+   "frage": "Wann musst du in Kelvin rechnen, wann reicht °C?",
+   "antwort": "**Temperaturdifferenzen: egal. Alles, wo $T$ allein steht, in einem Bruch, im Logarithmus oder mit Exponent: Kelvin.**\n\n- egal: $c_p(T_2-T_1)$. 5 K Differenz sind 5 °C Differenz.\n- Kelvin: $pv=RT$, $\\frac{T_2}{T_1}$, $\\ln\\frac{T_2}{T_1}$, $1-\\frac{T_a}{T}$, $T_a\\,\\Delta s$\n\n**Beispiel:** Gas von 15 °C auf 60 °C bei festem Volumen. Richtig: $\\frac{p_2}{p_1}=\\frac{333{,}15}{288{,}15}=1{,}156$. Mit °C käme 4 heraus.\n\n**Einheiten, die sitzen müssen:**\n\n- $1\\ \\mathrm{bar}=10^5\\ \\mathrm{Pa}=100\\ \\mathrm{kPa}=0{,}1\\ \\mathrm{MPa}$\n- $1\\ \\mathrm{Pa}=1\\ \\mathrm{N/m^2}$, $1\\ \\mathrm J=1\\ \\mathrm{N\\,m}=1\\ \\mathrm{W\\,s}$\n- $1\\ \\mathrm{bar}\\cdot\\mathrm{m^3}=100\\ \\mathrm{kJ}$",
+   "fehler": [
+    "5 °C als 5 K einsetzen.",
+    "$T_a$ in °C in eine Exergieformel setzen."
+   ],
+   "info": "häufigster Rechenfehler"
+  },
+  {
+   "id": "TG09",
+   "gruppe": "Ideales Gas",
+   "frage": "Welche Annahmen stecken im idealen Gas, und wann passt es gut?",
+   "antwort": "**Die Moleküle sind Punkte ohne Ausdehnung und ziehen sich nicht an. Sie stoßen nur elastisch.**\n\nNicht gefordert ist, dass alle gleich schnell sind. Es gibt immer eine Geschwindigkeitsverteilung.\n\n**Wann passt es?** Wenn die Moleküle weit voneinander entfernt sind, also bei **niedrigem Druck** und **hoher Temperatur** (im Vergleich zur kritischen).\n\n**Maß dafür** ist der Realgasfaktor $z=\\frac{pv}{RT}$. Beim idealen Gas ist $z=1$.\n\n**Wann gar nicht?** Im Nassdampfgebiet, bei Flüssigkeiten, nahe am kritischen Punkt. Dort nimmst du die Tabelle.",
+   "pflicht": [
+    "kein Eigenvolumen",
+    "keine Wechselwirkung",
+    "niedriger Druck, hohe Temperatur"
+   ],
+   "fehler": [
+    "Kältemittel oder Wasserdampf im Kreisprozess mit $pv=RT$ rechnen, obwohl eine Tabelle dabei ist."
+   ],
+   "info": "kam ähnlich SoSe 2024 · 1 P"
+  },
+  {
+   "id": "TG10",
+   "gruppe": "Ideales Gas",
+   "frage": "Helium und Argon haben dieselbe Temperatur. Welche Atome sind schneller? Welches Gas hat mehr innere Energie?",
+   "antwort": "**Helium ist schneller. Pro Mol ist die innere Energie gleich, pro Kilogramm hat Helium mehr.**\n\n**Warum?** Temperatur ist ein Maß für die mittlere Bewegungsenergie der Teilchen. Gleiches $T$ heißt gleiche mittlere $\\frac12mc^2$. Leichte Teilchen müssen dafür schneller sein.\n\n$$c=\\sqrt{3RT}$$\n\n**Zahlen bei 300 K:** Helium ($R=2077$ J/(kg K)) etwa 1367 m/s, Argon ($R=208$) etwa 433 m/s.\n\nPro Mol haben beide $\\frac32R_mT$. Ein Kilogramm Helium enthält aber zehnmal so viele Atome.",
+   "fehler": [
+    "In $c=\\sqrt{3RT}$ das $R$ in kJ einsetzen. Es muss in J/(kg K) stehen."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG11",
+   "gruppe": "Ideales Gas",
+   "frage": "Wovon hängen $u$, $h$ und $s$ beim idealen Gas ab?",
+   "antwort": "**$u$ und $h$ nur von der Temperatur. $s$ von Temperatur und Druck (oder Volumen).**\n\n$$\\Delta u=c_v\\,\\Delta T\\qquad \\Delta h=c_p\\,\\Delta T$$\n\n**Warum?** Ohne Anziehung ist es den Molekülen egal, wie weit die anderen weg sind. Nur ihre Bewegung zählt.\n\n**Wichtig:** $\\Delta u=c_v\\Delta T$ gilt bei **jeder** Zustandsänderung des idealen Gases, auch bei der isobaren. Das $v$ im Index sagt nur, wie $c_v$ definiert ist.\n\nFür $s$ zählt auch der Platz, den die Teilchen haben:\n\n$$\\Delta s=c_p\\ln\\frac{T_2}{T_1}-R\\ln\\frac{p_2}{p_1}$$",
+   "fehler": [
+    "$c_v$ nur bei isochoren Schritten benutzen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und $c_p-c_v$?",
+     "a": "Immer $R$. Beide einzeln dürfen von $T$ abhängen, die Differenz nicht."
+    }
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG12",
+   "gruppe": "Ideales Gas",
+   "frage": "Wie kommst du aus der Molekülform auf $c_v$, $c_p$ und $\\kappa$?",
+   "antwort": "**Freiheitsgrade zählen: Jeder bringt $\\frac12R$ für $c_v$. Dann $c_p=c_v+R$ und $\\kappa=\\frac{c_p}{c_v}$.**\n\n| Molekül | $f$ | $c_v$ | $\\kappa$ |\n|---|---|---|---|\n| einatomig (He, Ar) | 3 | $1{,}5R$ | 1,67 |\n| zweiatomig (N₂, O₂) | 5 | $2{,}5R$ | 1,40 |\n| linear, dreiatomig (CO₂) | 5 | $2{,}5R$ | 1,40 |\n| gewinkelt (H₂O) | 6 | $3R$ | 1,33 |\n\nDas ist ohne Schwingungen gerechnet, so wie bei normalen Temperaturen üblich.\n\n**Kurzform:** $\\kappa=\\frac{f+2}{f}$. Mehr Freiheitsgrade heißt kleineres $\\kappa$: Die Energie verteilt sich auf mehr Arten, sich zu bewegen, das Gas wird beim Verdichten weniger heiß.",
+   "fehler": [
+    "„$\\kappa$ steigt mit der Zahl der Freiheitsgrade.“ Es sinkt gegen 1."
+   ],
+   "nachfragen": [
+    {
+     "f": "Rückwärts: $\\kappa=1{,}4$. Wie viele Freiheitsgrade?",
+     "a": "$f=\\frac{2}{\\kappa-1}=5$, also zweiatomig."
+    }
+   ],
+   "info": "2 Klausuren · dazu Kurzfrage"
+  },
+  {
+   "id": "TG13",
+   "gruppe": "Ideales Gas",
+   "frage": "Welche Zustandsänderungen stecken hinter $n=0,\\ 1,\\ \\kappa,\\ \\infty$?",
+   "antwort": "**Alles Sonderfälle von $p\\,v^n=\\text{const}$.**\n\n![Polytropen durch einen Punkt](img/TG-polytropen.svg)\n\n- $n=0$: isobar ($p$ fest)\n- $n=1$: isotherm ($pv=RT$ fest)\n- $n=\\kappa$: isentrop\n- $n=\\infty$: isochor ($v$ fest)\n\n**Steilheit:** Die Isentrope ist um den Faktor $\\kappa$ steiler als die Isotherme. Beim Ausdehnen ohne Wärme kühlt das Gas zusätzlich ab, also fällt der Druck schneller.\n\n**Wärme ablesen:** Liegt $n$ zwischen 1 und $\\kappa$, geht beim Ausdehnen Wärme hinein, beim Verdichten heraus.",
+   "fehler": [
+    "Isentrope flacher zeichnen als die Isotherme."
+   ],
+   "info": "Kurzfrage und Diagramm"
+  },
+  {
+   "id": "TG14",
+   "gruppe": "Ideales Gas",
+   "frage": "Adiabat und isentrop: Ist das dasselbe?",
+   "antwort": "**Nein. Adiabat heißt „keine Wärme“. Isentrop heißt „Entropie bleibt gleich“.**\n\n$$\\text{adiabat}+\\text{reversibel}\\Rightarrow\\text{isentrop}$$\n\n- **Adiabat, aber nicht isentrop:** echter Verdichter. Reibung erzeugt Entropie, $s$ steigt.\n- **Isentrop, aber nicht adiabat:** Reibung erzeugt Entropie, und genau so viel wird mit Wärme abgeführt. Selten, aber möglich.\n\n**Für die Rechnung:** $pv^\\kappa=\\text{const}$ braucht adiabat **und** reversibel **und** ideales Gas mit festem $\\kappa$. Fehlt eins davon, ist die Formel verboten.",
+   "pflicht": [
+    "adiabat: $q=0$",
+    "isentrop: $s$ konstant",
+    "nur reversibel adiabat ist sicher isentrop"
+   ],
+   "fehler": [
+    "Jede „adiabate“ Aufgabe mit der Isentropengleichung rechnen."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG15",
+   "gruppe": "Ideales Gas",
+   "frage": "Gas strömt adiabat in einen leeren Teil des Behälters (Vakuum). Was macht $T$, was $S$?",
+   "antwort": "**$T$ bleibt gleich, $S$ steigt.** (ideales Gas)\n\n**Warum bleibt $T$?** Keine Wärme, und im Vakuum drückt nichts dagegen, also auch keine Arbeit. $\\Delta U=0$, und $U$ hängt beim idealen Gas nur von $T$ ab.\n\n**Warum steigt $S$?** Die Teilchen haben mehr Platz:\n\n$$\\Delta S=mR\\ln\\frac{V_2}{V_1}>0$$\n\nBei doppeltem Volumen sind das $R\\ln2=199$ J/(kg K) für Luft.\n\n**Der Haken:** Es ist adiabat, aber nicht isentrop. Niemand hat Arbeit herausgeholt, obwohl man es gekonnt hätte. Diese Chance ist weg, genau das misst $\\Delta S$.",
+   "fehler": [
+    "$T_2$ mit der Isentropengleichung rechnen (Abkühlung). Das gilt nur, wenn das Gas Arbeit abgibt.",
+    "$\\Delta S=\\frac QT=0$ setzen. Das gilt nur reversibel."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG16",
+   "gruppe": "Ideales Gas",
+   "frage": "Gleicher Start, gleiches Endvolumen: Welche Expansion liefert die meiste Arbeit?",
+   "antwort": "**Isobar > isotherm > isentrop.**\n\n![Flächen unter drei Expansionen](img/TG-arbeit.svg)\n\n**Warum?** Arbeit ist die Fläche unter der Kurve zur $v$-Achse. Je langsamer der Druck fällt, desto größer ist sie. Isobar bleibt der Druck oben, weil viel Wärme nachkommt. Isentrop kommt keine nach.\n\n**Beim Verdichten auf gleichen Enddruck im Fließprozess** zählt die Fläche zur $p$-Achse. Dort ist die Reihenfolge für den Aufwand:\n\nisotherm < polytrop < isentrop < real adiabat\n\nKühlen hilft also beim Verdichten.",
+   "fehler": [
+    "Die Reihenfolge der Expansion einfach auf das Verdichten übertragen, ohne zu prüfen, welcher Endwert fest ist."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wo ist $\\Delta S$ vom Start zu einem gemeinsamen Endpunkt am kleinsten?",
+     "a": "Überall gleich. Entropie ist eine Zustandsgröße."
+    }
+   ],
+   "info": "kam ähnlich SoSe 2024"
+  },
+  {
+   "id": "TG17",
+   "gruppe": "Ideales Gas",
+   "frage": "„Wärme zuführen heißt immer wärmer werden.“ Stimmt das?",
+   "antwort": "**Nein, in beide Richtungen nicht.**\n\n**Wärme hinein, $T$ bleibt:**\n\n- Verdampfen bei festem Druck: Die Energie trennt die Moleküle voneinander.\n- Isotherme Expansion: Alles geht sofort als Arbeit wieder hinaus.\n\n**Keine Wärme, $T$ ändert sich trotzdem:**\n\n- Adiabate Verdichtung: Die Arbeit macht das Gas heiß (Luftpumpe).\n- Adiabate Expansion: Das Gas kühlt ab (Spraydose).\n\n**Dahinter steckt der 1. Hauptsatz:** $\\Delta U=Q+W$. Die Temperatur folgt $U$, nicht $Q$ allein.",
+   "fehler": [
+    "Adiabat mit isotherm verwechseln. Das sind fast Gegensätze."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG18",
+   "gruppe": "Erster Hauptsatz",
+   "frage": "Schreib den 1. Hauptsatz für ein geschlossenes System auf. Welche Vorzeichen gelten?",
+   "antwort": "$$\\Delta U+\\Delta E_{kin}+\\Delta E_{pot}=Q_{12}+W_{12}$$\n\nMeist ruht das System, dann bleibt $\\Delta U=Q+W$.\n\n**Vorzeichen (egoistisch):** Was ins System hineingeht, ist plus. Was hinausgeht, ist minus.\n\n- Gas wird verdichtet: $W>0$\n- Turbine gibt 10 kW ab: $P=-10$ kW\n- Kondensator gibt Wärme ab: $\\dot Q<0$\n\n**So machst du keine Fehler:** Erst stur mit der Bilanz rechnen, dann das Vorzeichen deuten. Ein Minus bei der Turbinenleistung ist richtig und kein Rechenfehler.\n\nWirkungsgrade und Leistungszahlen rechnest du mit Beträgen.",
+   "pflicht": [
+    "$\\Delta U=Q+W$",
+    "zugeführt ist positiv"
+   ],
+   "fehler": [
+    "Die Turbinenleistung positiv einsetzen. Dann stimmt die ganze Summe nicht."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG19",
+   "gruppe": "Erster Hauptsatz",
+   "frage": "Schreib den 1. Hauptsatz für einen stationären Fließprozess auf. Was fällt wann weg?",
+   "antwort": "$$\\dot Q+P=\\dot m\\left[\\Delta h+\\tfrac12\\Delta c^2+g\\,\\Delta z\\right]$$\n\nmit $\\Delta h=h_2-h_1$.\n\n**Was fällt weg?**\n\n- Verdichter, Turbine, Pumpe (adiabat): $\\dot Q=0$ → $P=\\dot m\\,\\Delta h$\n- Wärmeübertrager, Rohr: $P=0$ → $\\dot Q=\\dot m\\,\\Delta h$\n- Drossel: $\\dot Q=0$ und $P=0$ → $h_2=h_1$\n- Düse: $\\dot Q=0$, $P=0$, aber $\\Delta c$ bleibt\n\n**Warum darf $g\\Delta z$ fast immer weg?** 100 m Höhe sind nur 1,0 kJ/kg. Verdichter und Dampferzeuger liegen bei 50 bis 3000 kJ/kg.",
+   "fehler": [
+    "$\\frac12c^2$ in kJ/kg stehen lassen. Mit $c$ in m/s kommt J/kg heraus, also durch 1000."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum steht hier $h$ und nicht $u$?",
+     "a": "Der Strom muss sich hinein- und hinausschieben. Das kostet $pv$ und steckt schon in $h$."
+    }
+   ],
+   "info": "in fast jeder Aufgabe"
+  },
+  {
+   "id": "TG20",
+   "gruppe": "Erster Hauptsatz",
+   "frage": "Wie hängen $U$ und $H$ zusammen, und was bedeutet $H$ anschaulich?",
+   "antwort": "$$H=U+pV\\qquad h=u+pv$$\n\n**Anschaulich:** Die Enthalpie ist die innere Energie plus die Arbeit, um den Platz für den Stoff freizuschieben. Sie ist das, was ein Strom beim Hineinfließen mitbringt.\n\n**Immer $h>u$,** solange $p$ und $v$ positiv sind. Bei Flüssigkeiten ist der Unterschied winzig, bei Dampf groß.\n\n**Zahlen, Propan bei 20 °C:** flüssig $pv=1{,}7$ kJ/kg, Dampf $pv=46{,}3$ kJ/kg.\n\n**Brauchst du bei:** Tanks. In der Tabelle steht oft nur $h$, gefragt ist aber $\\Delta U$. Dann $u=h-pv=h-\\frac p\\rho$.",
+   "pflicht": [
+    "$H=U+pV$"
+   ],
+   "fehler": [
+    "$pv$ ohne Umrechnung abziehen: $p$ in kPa mal $v$ in m³/kg gibt kJ/kg. 1 bar sind 100 kPa."
+   ],
+   "info": "kam ähnlich SoSe 2024 · 1 P"
+  },
+  {
+   "id": "TG21",
+   "gruppe": "Erster Hauptsatz",
+   "frage": "Volumenänderungsarbeit und technische Arbeit: Formel, Fläche, wann welche?",
+   "antwort": "![Fläche zur v-Achse und zur p-Achse](img/TG-w-wt.svg)\n\n- **Geschlossen** (Kolben): $w_{rev}=-\\int p\\,dv$, Fläche zur $v$-Achse\n- **Offen** (Verdichter, Turbine, Pumpe): $w_{t,rev}=\\int v\\,dp$, Fläche zur $p$-Achse\n\n**Warum zwei?** Beim offenen System kommen Ein- und Ausschieben dazu. Das verändert die Fläche.\n\n**Folgen:**\n\n- Isochor im Kolben: $w=0$\n- Isobar im Fließprozess: $w_t=0$, zum Beispiel im Wärmeübertrager\n\n**Weitere Formen von Arbeit:** Wellenarbeit, elektrische Arbeit, Verschiebearbeit $pv$.",
+   "fehler": [
+    "Bei „Verdichtung“ reflexartig $c_p\\Delta T$ nehmen. Im Motorzylinder (geschlossen) ist es $c_v\\Delta T$."
+   ],
+   "info": "Flächen zeichnen: 1 P SoSe 2024"
+  },
+  {
+   "id": "TG22",
+   "gruppe": "Erster Hauptsatz",
+   "frage": "Wann ist $Q=\\Delta U$, wann ist $Q=\\Delta H$?",
+   "antwort": "**Beide für geschlossene, ruhende Systeme, ohne Rührer oder Heizdraht:**\n\n- **isochor:** $Q=\\Delta U$, weil keine Volumenarbeit möglich ist\n- **isobar:** $Q=\\Delta H$, weil die Ausschiebearbeit $p\\,\\Delta V$ in $H$ schon enthalten ist\n\n**Im Fließprozess** ohne Welle gilt $q=\\Delta h$ immer, auch wenn der Druck unterwegs abfällt.\n\n**Größenordnung, Luft um 100 K erwärmen:** isochor 71,8 kJ/kg, isobar 100,5 kJ/kg.\n\n**Starrer Tank mit nur $h$ in der Tabelle:**\n\n$$Q=m\\,(h_2-h_1)-V\\,(p_2-p_1)$$",
+   "pflicht": [
+    "isochor: $\\Delta U$",
+    "isobar: $\\Delta H$"
+   ],
+   "fehler": [
+    "Im Tank $Q=m\\,\\Delta h$ rechnen. Dabei fehlt $V\\Delta p$, das sind je m³ und bar 100 kJ."
+   ],
+   "info": "Kurzfrage, dazu 7 P SoSe 2024"
+  },
+  {
+   "id": "TG23",
+   "gruppe": "Erster Hauptsatz",
+   "frage": "Kann man den absoluten Wert der inneren Energie messen?",
+   "antwort": "**Nein, nur Differenzen. Der Nullpunkt wird vereinbart.**\n\n**Beispiele:** Bei vielen Kältemitteltabellen gilt bei 0 °C für siedende Flüssigkeit $h'=200$ kJ/kg und $s'=1$ kJ/(kg K). Bei Wasser ist $u'$ am Tripelpunkt null.\n\n**Folgen:**\n\n- Werte aus zwei verschiedenen Tabellen darfst du nicht voneinander abziehen. Die Nullpunkte können verschieden sein.\n- Negative Werte für $h$ oder $s$ in einer Tabelle sind völlig in Ordnung.\n- In jeder Bilanz stehen nur Differenzen, der Nullpunkt kürzt sich heraus.",
+   "fehler": [
+    "In einer Aufgabe $h$ aus der Tabelle mit $c_p\\,T$ mischen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und bei der Entropie?",
+     "a": "Dort gibt es einen echten Nullpunkt: Am absoluten Nullpunkt ist die Entropie eines perfekten Kristalls null (3. Hauptsatz). Technische Tabellen nutzen trotzdem vereinbarte Werte."
+    }
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG24",
+   "gruppe": "Entropie, 2. Hauptsatz",
+   "frage": "Was verbietet der 2. Hauptsatz, was der 1. erlaubt?",
+   "antwort": "**Der 1. Hauptsatz zählt nur die Energie. Der 2. sagt, in welche Richtung etwas von selbst läuft.**\n\nBeides wäre energetisch in Ordnung, passiert aber nie:\n\n- Wärme fließt von allein von kalt nach warm.\n- Eine Maschine macht aus Wärme **einer** Temperatur dauerhaft Arbeit, zum Beispiel ein Schiff, das nur das Meer abkühlt.\n\n**Als Formel:** Die Entropieerzeugung ist nie negativ, $S_{irr}\\ge0$.\n\n- $S_{irr}>0$: läuft, nicht umkehrbar\n- $S_{irr}=0$: idealer Grenzfall, reversibel\n- $S_{irr}<0$: unmöglich\n\n**In der Klausur** prüfst du damit, ob ein Prozess möglich ist.",
+   "pflicht": [
+    "Richtung von Vorgängen",
+    "$S_{irr}\\ge0$"
+   ],
+   "fehler": [
+    "„Wärme kann nie von kalt nach warm fließen.“ Doch, mit Aufwand: Das macht jeder Kühlschrank."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG25",
+   "gruppe": "Entropie, 2. Hauptsatz",
+   "frage": "Einheit von $S$ und $s$? Wie lautet $dS$ in einem geschlossenen System?",
+   "antwort": "**$S$ in J/K, $s$ in J/(kg K).**\n\n$$dS=\\frac{\\delta Q}{T}+\\frac{\\delta W_{diss}}{T}$$\n\n**In Worten:** Entropie ändert sich durch Wärme, die über die Grenze geht (plus oder minus), und durch Reibung im Inneren (immer plus).\n\n**Für das ideale Gas fertig integriert:**\n\n- isobar: $\\Delta s=c_p\\ln\\frac{T_2}{T_1}$\n- isochor: $\\Delta s=c_v\\ln\\frac{T_2}{T_1}$\n- isotherm: $\\Delta s=R\\ln\\frac{v_2}{v_1}$\n\n**Beim Verdampfen** (T fest): $\\Delta s=\\frac{\\Delta h_v}{T}$.",
+   "fehler": [
+    "$\\Delta s=\\frac{q}{T}$ bei veränderlicher Temperatur rechnen. Dann muss man integrieren, das gibt den $\\ln$."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG26",
+   "gruppe": "Entropie, 2. Hauptsatz",
+   "frage": "Kann die Entropie eines Systems sinken? Womit wird sie transportiert?",
+   "antwort": "**Ja, wenn mehr Entropie hinausgeht, als innen entsteht.**\n\nTransportiert wird Entropie mit\n\n- **Wärme:** $\\frac{\\dot Q}{T}$\n- **Masse:** $\\dot m\\,s$\n\n**Nicht mit Arbeit.** Eine Welle bringt Energie, aber keine Entropie.\n\n**Beispiele:** Ein Kühlschrank kühlt Essen ab, dessen Entropie sinkt. Gas isotherm verdichten: $\\Delta s=-R\\ln\\frac{p_2}{p_1}<0$. In beiden Fällen steigt die Entropie der Umgebung mindestens genauso stark.\n\n**Ohne Wärme und Masse** (adiabat, geschlossen) kann $S$ nur steigen oder gleich bleiben.",
+   "pflicht": [
+    "ja, durch Wärme- oder Massenabgabe",
+    "nicht mit Arbeit"
+   ],
+   "fehler": [
+    "„Entropie nimmt immer zu.“ Das gilt nur für abgeschlossene oder adiabate geschlossene Systeme."
+   ],
+   "info": "häufigstes Kurzfragen-Thema"
+  },
+  {
+   "id": "TG27",
+   "gruppe": "Entropie, 2. Hauptsatz",
+   "frage": "Nenne vier Ursachen für Entropieerzeugung.",
+   "antwort": "1. **Reibung** (Lager, Strömung, Rührer)\n2. **Wärmeübertragung bei Temperaturdifferenz**\n3. **Drosselung** (Druck fällt, ohne Arbeit zu liefern)\n4. **Mischung** verschiedener Stoffe oder verschieden warmer Ströme\n\nAuch: chemische Reaktion, Expansion ins Vakuum, elektrischer Widerstand.\n\n**Gemeinsamer Nenner:** Ein Unterschied (Temperatur, Druck, Konzentration, Geschwindigkeit) gleicht sich aus, ohne dass jemand Arbeit daraus holt.\n\n**In Anlagen:** Verdichter und Turbine haben Nr. 1, Wärmeübertrager Nr. 2, Drossel Nr. 3, Mischvorwärmer Nr. 4. So findest du in jedem Schema die Stellen mit Exergieverlust.",
+   "fehler": [
+    "Wärmeverlust an die Umgebung nennen, ohne den Temperaturunterschied zu erwähnen. Genau der erzeugt die Entropie."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG28",
+   "gruppe": "Entropie, 2. Hauptsatz",
+   "frage": "Wann ist Wärmeübertragung reversibel? Was gilt für $S$ im Gleichgewicht?",
+   "antwort": "**Reversibel nur, wenn der Temperaturunterschied gegen null geht.**\n\nGeht Wärme $Q$ von $T_h$ nach $T_k$, entsteht\n\n$$S_{irr}=Q\\left(\\frac1{T_k}-\\frac1{T_h}\\right)$$\n\nBei $T_h=T_k$ ist das null.\n\n**Der Haken:** Ohne Temperaturunterschied fließt die Wärme unendlich langsam, man bräuchte eine unendlich große Fläche. Deshalb gibt es in jeder Aufgabe ein $\\Delta T_{min}$.\n\n**Gleichgewicht:** In einem abgeschlossenen System steigt $S$ bei jedem Vorgang. Wenn nichts mehr passiert, ist $S$ am **Maximum**.",
+   "fehler": [
+    "„Im Gleichgewicht ist die Entropie null.“ Sie ist maximal, ihre **Änderung** ist null."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG29",
+   "gruppe": "Exergie und Wirkungsgrade",
+   "frage": "Was ist Exergie? Welche Energien sind reine Exergie?",
+   "antwort": "**Exergie ist der Teil der Energie, der gegenüber der Umgebung noch Arbeit leisten kann. Der Rest heißt Anergie.**\n\n**Reine Exergie:** elektrische, mechanische, kinetische und potentielle Energie. Sie lassen sich im Prinzip ganz ineinander umwandeln.\n\n**Nur zum Teil Exergie:** Wärme, innere Energie, Enthalpie.\n\n**Null Exergie:** alles, was mit der Umgebung im Gleichgewicht ist. Luft bei 20 °C und 1 bar enthält viel Energie, aber man kann nichts damit anfangen.\n\n**Keine Erhaltungsgröße:** Exergie geht bei jedem echten Vorgang verloren und wird nie erzeugt.",
+   "pflicht": [
+    "Arbeitsfähigkeit gegenüber der Umgebung",
+    "keine Erhaltungsgröße"
+   ],
+   "fehler": [
+    "Exergie als Stoffeigenschaft sehen. Ohne Angabe von $T_a$ und $p_a$ ist sie nicht definiert."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG30",
+   "gruppe": "Exergie und Wirkungsgrade",
+   "frage": "Wie groß ist die Exergie von Wärme bei der Temperatur $T$?",
+   "antwort": "$$\\dot E_Q=\\left(1-\\frac{T_a}{T}\\right)\\dot Q$$\n\nDer Faktor ist der Carnot-Wirkungsgrad zwischen $T$ und Umgebung, alles in Kelvin.\n\n**Beispiele mit $T_a=293$ K:**\n\n- Wärme bei 293 K: 0 %\n- Heizkörper 333 K: 12 %\n- Dampf 773 K: 62 %\n\n**Unter Umgebungstemperatur** wird der Faktor negativ. Das heißt: Wenn man bei $T<T_a$ Wärme **entzieht**, steckt man Exergie hinein. Deshalb steht bei Kälte der Betrag.\n\nÄndert sich die Temperatur unterwegs, nimmst du statt $T$ die Mitteltemperatur $T_m$.",
+   "pflicht": [
+    "$1-\\frac{T_a}{T}$",
+    "Kelvin"
+   ],
+   "fehler": [
+    "Faktor umgedreht: $1-\\frac{T}{T_a}$. Probe: Bei sehr heiß muss fast 1 herauskommen."
+   ],
+   "info": "in 25 von 83 Aufgaben gebraucht"
+  },
+  {
+   "id": "TG31",
+   "gruppe": "Exergie und Wirkungsgrade",
+   "frage": "Wie hängen Exergieverlust und Entropie zusammen?",
+   "antwort": "$$\\dot E_V=T_a\\,\\dot S_{irr}$$\n\n**Jeder Exergieverlust ist erzeugte Entropie mal Umgebungstemperatur.** Mehr gibt es dazu nicht.\n\n**Adiabate Bauteile mit einem Strom** (Drossel, Verdichter, Turbine):\n\n$$\\dot E_V=\\dot m\\,T_a\\,(s_2-s_1)$$\n\n**Beispiel:** $\\dot m=0{,}05$ kg/s, $\\Delta s=0{,}03$ kJ/(kg K), $T_a=283$ K gibt 0,42 kW.\n\n**Energie geht dabei nicht verloren.** Sie ist nur weniger wert. Bei der Drossel bleibt $h$ gleich, und trotzdem ist Exergie weg.",
+   "fehler": [
+    "$T_a$ in °C.",
+    "Bei nicht adiabaten Bauteilen nur $\\Delta s$ nehmen. Dann fehlt $\\frac{\\dot Q}{T}$ in der Bilanz."
+   ],
+   "info": "in 16 von 83 Aufgaben"
+  },
+  {
+   "id": "TG32",
+   "gruppe": "Exergie und Wirkungsgrade",
+   "frage": "Warum ist eine Elektroheizung exergetisch schlecht, obwohl aus 1 kWh Strom 1 kWh Wärme wird?",
+   "antwort": "**Weil reine Exergie zu Wärme nahe Umgebungstemperatur wird. Und die ist fast wertlos.**\n\n**Rechnung:** Raum 20 °C, draußen 0 °C. Aus 1 kWh Strom (100 % Exergie) wird Wärme mit\n\n$$1-\\frac{273}{293}=6{,}8\\,\\%$$\n\nExergie. Der Rest ist verloren.\n\n**Energetisch** ist der Wirkungsgrad 100 %, **exergetisch** rund 7 %.\n\n**Besser:** eine Wärmepumpe. Sie nimmt den Strom, um Umgebungswärme hochzuheben, und liefert aus 1 kWh Strom 3 bis 5 kWh Wärme.\n\n**Fußbodenheizung** braucht weniger Exergie als alte Heizkörper, weil die Wärme bei kleinerer Temperatur ankommt.",
+   "fehler": [
+    "Mit „Strom ist teuer“ begründen. Gefragt ist der Exergieanteil."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG33",
+   "gruppe": "Exergie und Wirkungsgrade",
+   "frage": "Was ist der thermische Wirkungsgrad, und was ist die Obergrenze?",
+   "antwort": "$$\\eta_{th}=\\frac{|P_{Nutz}|}{\\dot Q_{zu}}\\le1-\\frac{T_{min}}{T_{max}}$$\n\nNutzen durch Aufwand. Die Grenze ist der Carnot-Wirkungsgrad, für **jede** Wärmekraftmaschine, egal mit welchem Stoff.\n\n**Beispiel:** 10 kW Wärme bei 600 K, Abwärme bei 300 K. Höchstens $1-\\frac{300}{600}=50\\,\\%$, also 5 kW Leistung und **mindestens 5 kW Abwärme**.\n\n**Mehr Wirkungsgrad bekommst du** durch heißer zuführen oder kälter abgeben.\n\n**Warum nie 100 %?** Die Wärme bringt Entropie mit. Die muss wieder hinaus, und das geht nur mit Abwärme.",
+   "pflicht": [
+    "Nutzen durch Aufwand",
+    "Carnot $1-\\frac{T_{min}}{T_{max}}$"
+   ],
+   "fehler": [
+    "Celsius einsetzen.",
+    "Bei der Nutzleistung die Pumpe vergessen abzuziehen."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG34",
+   "gruppe": "Exergie und Wirkungsgrade",
+   "frage": "1000 kW kommen bei 1000 K hinein, 200 kW gehen bei 400 K hinaus. Ist diese Kraftmaschine möglich?",
+   "antwort": "**Nein.**\n\n**Weg 1, Wirkungsgrad:** $\\eta=\\frac{1000-200}{1000}=0{,}8$. Erlaubt sind höchstens $1-\\frac{400}{1000}=0{,}6$.\n\n**Weg 2, Entropie:**\n\n$$\\dot S_{irr}=-\\frac{1000}{1000}+\\frac{200}{400}=-0{,}5\\ \\tfrac{\\mathrm{kW}}{\\mathrm K}<0$$\n\nNegativ, also unmöglich.\n\n**Mindestens nötige Abwärme:** Mit der Wärme kommt $1$ kW/K Entropie herein. Bei 400 K nimmt jedes Kilowatt Abwärme $\\frac1{400}$ kW/K mit. Es müssen also 400 kW hinaus.\n\nDer 1. Hauptsatz ist erfüllt: 800 kW Arbeit + 200 kW Wärme = 1000 kW. Er allein reicht als Prüfung nicht.",
+   "fehler": [
+    "Nur die Energiebilanz prüfen und „möglich“ ankreuzen."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG35",
+   "gruppe": "Exergie und Wirkungsgrade",
+   "frage": "Warum ist $\\eta_{ex}$ bei einem Kraftwerk größer als $\\eta_{th}$?",
+   "antwort": "**Der Nutzen ist derselbe, aber der Aufwand wird fairer gezählt: nur die Exergie der Wärme statt der ganzen Wärme.**\n\n$$\\eta_{th}=\\frac{|P|}{\\dot Q_{zu}}\\qquad \\eta_{ex}=\\frac{|P|}{\\left(1-\\frac{T_a}{T_m}\\right)\\dot Q_{zu}}$$\n\nDer Nenner rechts ist kleiner, also ist $\\eta_{ex}$ größer.\n\n**Beispiel:** $\\eta_{th}=0{,}36$, $T_m=527$ K, $T_a=293$ K. Der Klammerfaktor ist 0,444, also $\\eta_{ex}=0{,}81$.\n\n**Bedeutung:** $\\eta_{th}$ fragt „Wie viel Wärme wurde zu Arbeit?“. $\\eta_{ex}$ fragt „Wie nah bin ich am Bestmöglichen?“. Nur $\\eta_{ex}$ könnte theoretisch 100 % sein.",
+   "fehler": [
+    "Bei Wärmepumpen dieselbe Reihenfolge erwarten. Dort ist die Leistungszahl größer als 1 und $\\eta_{ex}$ kleiner als 1."
+   ],
+   "info": "Textfrage in mehreren Klausuren"
+  },
+  {
+   "id": "TG36",
+   "gruppe": "Exergie und Wirkungsgrade",
+   "frage": "Definiere $\\eta_{sV}$ und $\\eta_{sT}$. Warum sind die Brüche verschieden herum?",
+   "antwort": "$$\\eta_{sV}=\\frac{h_{2s}-h_1}{h_2-h_1}\\qquad \\eta_{sT}=\\frac{h_2-h_1}{h_{2s}-h_1}$$\n\n![Verdichter und Turbine im h,s-Diagramm](img/TG-eta-s.svg)\n\n**Warum verschieden?** Verglichen wird real mit ideal beim **gleichen Enddruck**, und der Wert soll unter 1 liegen.\n\n- Der Verdichter braucht real **mehr**: ideal oben, real unten.\n- Die Turbine liefert real **weniger**: real oben, ideal unten.\n\n**In beiden Fällen** liegt der echte Zustand 2 weiter rechts ($s$ größer) und höher ($h$ größer) als 2s. Reibung macht warm.",
+   "pflicht": [
+    "gleicher Enddruck",
+    "adiabat"
+   ],
+   "fehler": [
+    "Bruch vertauscht. Probe: Das Ergebnis muss zwischen 0 und 1 liegen."
+   ],
+   "info": "in 35 von 83 Aufgaben"
+  },
+  {
+   "id": "TG37",
+   "gruppe": "Reale Stoffe",
+   "frage": "Skizziere das $p,T$- und das $p,v$-Diagramm. Wo ist das Nassdampfgebiet?",
+   "antwort": "![Phasendiagramme](img/TG-phasen.svg)\n\n**Im $p,T$-Diagramm ist das Nassdampfgebiet nur eine Linie** (die Dampfdruckkurve), im $p,v$-Diagramm eine Fläche. Beim Tripelpunkt ist es genauso: links ein Punkt, rechts eine Linie.\n\n**Warum?** Siedende Flüssigkeit und Sattdampf haben dasselbe $p$ und $T$, aber ganz verschiedene $v$.\n\n**Namen der Übergänge:** schmelzen/erstarren, verdampfen/kondensieren, sublimieren/desublimieren.\n\nIm $p,v$-Bild gilt: links Siedelinie ($x=0$), rechts Taulinie ($x=1$), oben treffen sie sich im kritischen Punkt.",
+   "fehler": [
+    "Die Isotherme im Nassdampfgebiet schräg zeichnen. Sie liegt waagerecht, weil $p$ und $T$ gekoppelt sind."
+   ],
+   "info": "Diagramm in jeder TUB-Aufgabe"
+  },
+  {
+   "id": "TG38",
+   "gruppe": "Reale Stoffe",
+   "frage": "Du kennst im Nassdampfgebiet $p$ und $T$. Kannst du $v$ ausrechnen?",
+   "antwort": "**Nein. $p$ und $T$ sind dort gekoppelt und zählen nur als eine Angabe.**\n\nEs fehlt, wie viel schon verdampft ist, also der **Dampfgehalt**\n\n$$x=\\frac{m''}{m'+m''}$$\n\n$x=0$: siedende Flüssigkeit, $x=1$: Sattdampf.\n\n**Mit $x$ geht alles:** $v=v'+x\\,(v''-v')$, genauso für $u$, $h$ und $s$.\n\n**Andersherum:** Kennst du $T$ und **eine** weitere Größe ($v$, $h$, $s$ oder $u$), bekommst du $x$.\n\n**Typisch Klausur:** Tank mit $V$ und $m$ bei 20 °C. $p$ steht in der Tabelle, $v=V/m$, daraus $x$.",
+   "pflicht": [
+    "$p$ und $T$ nicht unabhängig",
+    "$x$ fehlt"
+   ],
+   "fehler": [
+    "Das Gasgesetz auf Nassdampf anwenden."
+   ],
+   "info": "Kurzfrage · x in 42 von 83 Aufgaben"
+  },
+  {
+   "id": "TG39",
+   "gruppe": "Reale Stoffe",
+   "frage": "Ist $x=0{,}1$ dasselbe wie „10 % des Tanks sind Dampf“?",
+   "antwort": "**Nein. $x$ ist ein Massenanteil. Im Volumen ist der Dampf viel größer, weil er leicht ist.**\n\n$$x=\\frac{m''}m\\qquad \\omega=\\frac{V''}V$$\n\n**Beispiel Propan bei 20 °C:** $\\rho'=500$, $\\rho''=18{,}1$ kg/m³. Bei $x=0{,}1$ füllt der Dampf 75 % des Volumens.\n\n**Merke, welche Größe wohin gehört:**\n\n- $x$ mittelt alles „pro kg“: $v,\\ u,\\ h,\\ s$\n- $\\omega$ mittelt die Dichte: $\\rho=\\rho'+\\omega\\,(\\rho''-\\rho')$\n\nDie Füllhöhe im Tank kommt aus $\\omega$, nie aus $x$.",
+   "fehler": [
+    "$\\rho=\\rho'+x(\\rho''-\\rho')$. Falsch, hier gehört $\\omega$ hin.",
+    "Füllhöhe $=(1-x)\\cdot H$."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG40",
+   "gruppe": "Reale Stoffe",
+   "frage": "Was passiert mit der Verdampfungsenthalpie bei steigendem Druck? Was ist am kritischen Punkt?",
+   "antwort": "**$\\Delta h_v=h''-h'$ wird kleiner und ist am kritischen Punkt null.**\n\n**Wasser:** bei 1 bar 2257 kJ/kg, bei 100 bar 1317, bei 220,6 bar 0.\n\n**Warum?** Mit steigendem Druck wird der Dampf dichter, die Flüssigkeit lockerer. Die beiden werden sich immer ähnlicher, es gibt weniger zu trennen.\n\n**Am kritischen Punkt** sind $\\rho'=\\rho''$, $h'=h''$, $s'=s''$. Die kritische Isotherme hat dort im $p,v$-Diagramm eine waagerechte Tangente.\n\n**Oberhalb** ($T>T_c$ und $p>p_c$, überkritisch) gibt es kein Sieden mehr, nur noch ein gleitendes Dichterwerden.",
+   "fehler": [
+    "„Über dem kritischen Punkt ist alles Gas.“ Besser: Flüssig und gasförmig sind nicht mehr unterscheidbar."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG41",
+   "gruppe": "Reale Stoffe",
+   "frage": "Ein starrer, zweiphasiger Tank wird erwärmt. Was bleibt gleich, und wo endet es?",
+   "antwort": "**Gleich bleibt die mittlere Dichte $\\rho=\\frac mV$, sonst nichts.** Auch $x$ ändert sich.\n\n![Zwei Tanks im T,ρ-Diagramm](img/TG-behaelter.svg)\n\n**Wo es endet, entscheidet der Vergleich mit $\\rho_c$:**\n\n- $\\rho>\\rho_c$ (gut gefüllt): endet an der Siedelinie, **alles wird flüssig**\n- $\\rho<\\rho_c$ (fast leer): endet an der Taulinie, alles wird Dampf\n- $\\rho=\\rho_c$: kritischer Punkt\n\nDanach ist der Tank einphasig. Bei vollem Tank steigt der Druck ab da extrem steil.\n\n**Temperatur dafür:** In der Tabelle suchen, wo $\\rho'(T)=\\rho$ (oder $\\rho''(T)=\\rho$) ist.",
+   "pflicht": [
+    "Dichte konstant",
+    "Vergleich mit $\\rho_c$"
+   ],
+   "fehler": [
+    "„Beim Heizen verdampft immer alles.“ In allen sechs Klausurfällen war es umgekehrt."
+   ],
+   "info": "7 Textfragen in Klausuren"
+  },
+  {
+   "id": "TG42",
+   "gruppe": "Reale Stoffe",
+   "frage": "Drossel: Was bleibt gleich? Was sagt der Joule-Thomson-Koeffizient?",
+   "antwort": "**Die Enthalpie bleibt gleich, $h_2=h_1$. Die Entropie steigt immer.**\n\n$$\\mu=\\left(\\frac{\\partial T}{\\partial p}\\right)_h$$\n\n- **Ideales Gas:** $\\mu=0$, $T$ bleibt gleich.\n- **$\\mu>0$:** kühlt beim Drosseln ab. Bei Raumtemperatur der Normalfall (Luft, CO₂, Kältemittel).\n- **$\\mu<0$:** wird wärmer. Bei Raumtemperatur sind das H₂, He und Ne.\n\n**Im Nassdampfgebiet** fällt $T$ zwangsläufig mit dem Druck, weil beide gekoppelt sind. Ein Teil der Flüssigkeit verdampft und kühlt den Rest. Genau das braucht die Wärmepumpe.",
+   "pflicht": [
+    "$h$ konstant"
+   ],
+   "fehler": [
+    "Drossel als isentrop ankreuzen.",
+    "Ins log $p,h$-Diagramm schräg einzeichnen. Sie ist eine senkrechte Linie."
+   ],
+   "info": "h = const in 25 von 83 Aufgaben"
+  },
+  {
+   "id": "TG43",
+   "gruppe": "Reale Stoffe",
+   "frage": "Was bedeuten $a$ und $b$ bei van der Waals, und was $B$ und $C$ in der Virialgleichung?",
+   "antwort": "**Van der Waals:**\n\n$$\\left(p+\\frac a{v^2}\\right)(v-b)=RT$$\n\n- $a$: Anziehung zwischen den Molekülen (senkt den Druck auf die Wand)\n- $b$: Eigenvolumen der Moleküle (weniger freier Platz)\n\n**Virialgleichung:** $z=\\frac{pv}{RT}=1+\\frac Bv+\\frac C{v^2}+\\dots$\n\n- $B$: Wechselwirkung zwischen zwei Teilchen\n- $C$: zwischen drei Teilchen\n\nMit $a=b=0$ oder $B=C=0$ bleibt das ideale Gas.\n\n**Korrespondenzprinzip:** Bezogen auf ihre kritischen Werte ($\\frac T{T_c}$, $\\frac p{p_c}$) verhalten sich viele Stoffe fast gleich.",
+   "fehler": [
+    "$a$ und $b$ vertauschen. Merkhilfe: **a** wie Anziehung, **b** wie Brocken."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG44",
+   "gruppe": "Reale Stoffe",
+   "frage": "Was ist eine Fundamentalgleichung? Und was ist an $\\ln p$ über $\\frac1T$ besonders?",
+   "antwort": "**Eine Fundamentalgleichung enthält alles über den Stoff. Alle anderen Größen folgen durch Ableiten.**\n\n$$u(s,v)\\quad h(s,p)\\quad f(T,v)\\quad g(T,p)$$\n\n**Beispiele:** $\\left(\\frac{\\partial u}{\\partial s}\\right)_v=T$, $\\left(\\frac{\\partial h}{\\partial s}\\right)_p=T$, $\\left(\\frac{\\partial g}{\\partial p}\\right)_T=v$. Das Guggenheim-Schema ist nur eine Merkhilfe für diese Ableitungen.\n\nAus $\\left(\\frac{\\partial h}{\\partial s}\\right)_p=T$ folgt: Im $h,s$-Diagramm ist die Steigung der Isobare die Temperatur.\n\n**Dampfdruck (Clausius-Clapeyron):** $\\ln p$ über $\\frac1T$ ist fast eine Gerade mit Steigung $-\\frac{\\Delta h_v}{R}$. Aus zwei Punkten bekommst du also $\\Delta h_v$.",
+   "fehler": [
+    "$u(T,v)$ als Fundamentalgleichung ankreuzen. Die Variablen müssen genau passen."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TG45",
+   "gruppe": "Reale Stoffe",
+   "frage": "Mischungen und Phasenregel: Was musst du für die Kurzfragen wissen?",
+   "antwort": "**Phasenregel:** $F=N+2-P$ ($N$ Stoffe, $P$ Phasen, $F$ frei wählbare Größen)\n\n- Reinstoff einphasig: 2, zweiphasig: 1, Tripelpunkt: 0\n- Zweistoffgemisch zweiphasig: 2, also siedet es bei festem Druck über einen **Temperaturbereich** (Ausnahme Azeotrop)\n\n**Mischung idealer Gase:**\n\n- Partialdruck $p_i=\\psi_i\\,p$ ($\\psi$ Molanteil, gleich dem Volumenanteil)\n- Bei gleichem $T$ und $p$ zusammengelassen: $U,\\ H,\\ V$ addieren sich einfach, $S$ steigt, $G$ und $F$ sinken\n\n$$\\Delta S=-n\\,R_m\\sum\\psi_i\\ln\\psi_i$$\n\n- Zwei gleiche Gase im gleichen Zustand: $\\Delta S=0$",
+   "fehler": [
+    "Partialdruck mit dem Massenanteil $\\xi$ rechnen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist eine Exzessgröße?",
+     "a": "Die Abweichung der echten Mischung von der idealen, zum Beispiel das Mischungsvolumen bei Wasser und Ethanol."
+    }
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  }
+ ]
+}

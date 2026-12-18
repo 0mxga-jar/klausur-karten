@@ -1,0 +1,1364 @@
+{
+ "art": "tests",
+ "id": "thermo-tests",
+ "name": "Probeklausuren",
+ "reihenfolge": 1,
+ "tests": [
+  {
+   "id": "TT1",
+   "titel": "Probeklausur wie SoSe 2024",
+   "minuten": 165,
+   "hinweis": "Gas im Kolben, Tank, Wärmepumpe. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
+   "slots": [
+    {
+     "typen": [
+      "TQ01"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG01",
+      "TG02",
+      "TG03",
+      "TG05",
+      "TG06",
+      "TG07",
+      "TG08"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG09",
+      "TG10",
+      "TG11",
+      "TG12",
+      "TG13",
+      "TG14",
+      "TG15",
+      "TG16",
+      "TG17"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG24",
+      "TG25",
+      "TG26",
+      "TG27",
+      "TG28"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ05"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG29",
+      "TG30",
+      "TG31",
+      "TG32",
+      "TG33",
+      "TG34",
+      "TG35",
+      "TG36"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ06"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG37",
+      "TG38",
+      "TG39",
+      "TG40",
+      "TG41",
+      "TG42"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ07"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ08"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ09"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ10"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TZ07",
+      "TZ08",
+      "TZ10",
+      "TZ11",
+      "TZ13",
+      "TZ15",
+      "TZ16"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ11"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TK01"
+     ],
+     "punkte": 15,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "TK06",
+      "TK07"
+     ],
+     "punkte": 20,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "TK12"
+     ],
+     "punkte": 25,
+     "stufe": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TT2",
+   "titel": "Probeklausur wie TUB 2019/20",
+   "minuten": 165,
+   "hinweis": "Motor oder Verdichter, Tank mit Entnahme, Wärmepumpe. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
+   "slots": [
+    {
+     "typen": [
+      "TQ01"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG01",
+      "TG02",
+      "TG03",
+      "TG05",
+      "TG06",
+      "TG07",
+      "TG08"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG09",
+      "TG10",
+      "TG11",
+      "TG12",
+      "TG13",
+      "TG14",
+      "TG15",
+      "TG16",
+      "TG17"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG24",
+      "TG25",
+      "TG26",
+      "TG27",
+      "TG28"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ05"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG29",
+      "TG30",
+      "TG31",
+      "TG32",
+      "TG33",
+      "TG34",
+      "TG35",
+      "TG36"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ06"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG37",
+      "TG38",
+      "TG39",
+      "TG40",
+      "TG41",
+      "TG42"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ07"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ12"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ09"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ10"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TZ07",
+      "TZ08",
+      "TZ10",
+      "TZ11",
+      "TZ13",
+      "TZ15",
+      "TZ16"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ11"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TK02",
+      "TK03"
+     ],
+     "punkte": 15,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "TK07"
+     ],
+     "punkte": 20,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "TK12"
+     ],
+     "punkte": 25,
+     "stufe": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TT3",
+   "titel": "Probeklausur mit Dampfkraft",
+   "minuten": 165,
+   "hinweis": "Wie die älteren Klausuren: Kreisprozess ist ein Kraftwerk. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
+   "slots": [
+    {
+     "typen": [
+      "TQ01"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG01",
+      "TG02",
+      "TG03",
+      "TG05",
+      "TG06",
+      "TG07",
+      "TG08"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG09",
+      "TG10",
+      "TG11",
+      "TG12",
+      "TG13",
+      "TG14",
+      "TG15",
+      "TG16",
+      "TG17"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG18",
+      "TG19",
+      "TG20",
+      "TG21",
+      "TG22",
+      "TG23"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ05"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG29",
+      "TG30",
+      "TG31",
+      "TG32",
+      "TG33",
+      "TG34",
+      "TG35",
+      "TG36"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ06"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG37",
+      "TG38",
+      "TG39",
+      "TG40",
+      "TG41",
+      "TG42"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ07"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ08"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ09"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ10"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TZ01",
+      "TZ23",
+      "TZ24",
+      "TZ30"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ11"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TK03",
+      "TK04",
+      "TK05"
+     ],
+     "punkte": 15,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "TK07",
+      "TK08"
+     ],
+     "punkte": 20,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "TK09",
+      "TK10",
+      "TK11"
+     ],
+     "punkte": 25,
+     "stufe": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TT4",
+   "titel": "Probeklausur, schwerer als echt",
+   "minuten": 165,
+   "hinweis": "Alles auf Stufe 3. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
+   "slots": [
+    {
+     "typen": [
+      "TQ01"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG01",
+      "TG02",
+      "TG03",
+      "TG05",
+      "TG06",
+      "TG07",
+      "TG08"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG09",
+      "TG10",
+      "TG11",
+      "TG12",
+      "TG13",
+      "TG14",
+      "TG15",
+      "TG16",
+      "TG17"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG24",
+      "TG25",
+      "TG26",
+      "TG27",
+      "TG28"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ05"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG29",
+      "TG30",
+      "TG31",
+      "TG32",
+      "TG33",
+      "TG34",
+      "TG35",
+      "TG36"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ06"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG37",
+      "TG38",
+      "TG39",
+      "TG40",
+      "TG41",
+      "TG42"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ07"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ08"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ09"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ10"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TZ07",
+      "TZ08",
+      "TZ10",
+      "TZ11",
+      "TZ13",
+      "TZ15",
+      "TZ16"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ11"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TK01",
+      "TK02",
+      "TK03",
+      "TK04",
+      "TK05",
+      "TK14"
+     ],
+     "punkte": 15,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TK06",
+      "TK07",
+      "TK08"
+     ],
+     "punkte": 20,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TK11",
+      "TK12",
+      "TK13"
+     ],
+     "punkte": 25,
+     "stufe": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TT5",
+   "titel": "Nur Kurzfragen",
+   "minuten": 25,
+   "hinweis": "20 Fragen, je 1 Punkt. Nur vollständig richtige Antworten zählen.",
+   "slots": [
+    {
+     "typen": [
+      "TQ01"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG01",
+      "TG02",
+      "TG03",
+      "TG05",
+      "TG06",
+      "TG07",
+      "TG08"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ02"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG09",
+      "TG10",
+      "TG11",
+      "TG12",
+      "TG13",
+      "TG14",
+      "TG15",
+      "TG16",
+      "TG17"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG24",
+      "TG25",
+      "TG26",
+      "TG27",
+      "TG28"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ05"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG29",
+      "TG30",
+      "TG31",
+      "TG32",
+      "TG33",
+      "TG34",
+      "TG35",
+      "TG36"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ06"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TG37",
+      "TG38",
+      "TG39",
+      "TG40",
+      "TG41",
+      "TG42"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ07"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ08"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ09"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TQ10"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "karten": [
+      "TZ07",
+      "TZ08",
+      "TZ10",
+      "TZ11",
+      "TZ13",
+      "TZ15",
+      "TZ16"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TQ11"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TT6",
+   "titel": "Nur ideales Gas",
+   "minuten": 30,
+   "hinweis": "2 A4-Blätter handschriftlich, Taschenrechner",
+   "slots": [
+    {
+     "typen": [
+      "TK01",
+      "TK02",
+      "TK03",
+      "TK04",
+      "TK05"
+     ],
+     "punkte": 15,
+     "stufe": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TT7",
+   "titel": "Nur Behälter",
+   "minuten": 40,
+   "hinweis": "2 A4-Blätter handschriftlich, Taschenrechner",
+   "slots": [
+    {
+     "typen": [
+      "TK06",
+      "TK07",
+      "TK08"
+     ],
+     "punkte": 20,
+     "stufe": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TT8",
+   "titel": "Nur Kreisprozess",
+   "minuten": 50,
+   "hinweis": "2 A4-Blätter handschriftlich, Taschenrechner",
+   "slots": [
+    {
+     "typen": [
+      "TK09",
+      "TK10",
+      "TK11",
+      "TK12",
+      "TK13"
+     ],
+     "punkte": 25,
+     "stufe": [
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ]
+}

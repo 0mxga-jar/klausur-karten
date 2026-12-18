@@ -1,0 +1,1163 @@
+{
+ "art": "aufgaben",
+ "id": "thermo-kurz-b",
+ "name": "Kurzfragen: reale Stoffe",
+ "reihenfolge": 12,
+ "typen": [
+  {
+   "id": "TQ06",
+   "titel": "Phasendiagramme und Nassdampf",
+   "gruppe": "Kurzfragen",
+   "info": "je 1 P · VL 4, Tutorium 6–7",
+   "rezept": "TR10",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Diagramm lesen",
+     "aufgabe": "Das Bild zeigt das p,T-Diagramm eines Reinstoffs.\n\n![p,T-Diagramm mit drei Kurven, den Gebieten 1, 2, 3 und den Punkten P und K](img/TQ06-pT.svg)\n\nWas stimmt?",
+     "auswahl": [
+      "Die Kurve von P nach K ist die Dampfdruckkurve.",
+      "An P stehen drei Phasen miteinander im Gleichgewicht.",
+      "Gebiet 2 ist flüssig.",
+      "Links von P grenzt Gebiet 1 an flüssig.",
+      "Das Nassdampfgebiet ist hier eine Fläche."
+     ],
+     "richtig": [
+      0,
+      1,
+      2
+     ],
+     "ergebnis": "1 fest, 2 flüssig, 3 gasförmig, P Tripelpunkt, K kritischer Punkt.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Die Kurve von P nach K ist die Dampfdruckkurve.* Sie trennt flüssig und gasförmig und endet am kritischen Punkt K.\n- **Richtig:** *An P stehen drei Phasen miteinander im Gleichgewicht.* P ist der Tripelpunkt: fest, flüssig und gasförmig zugleich, nur bei genau einem p und T.\n- **Richtig:** *Gebiet 2 ist flüssig.* Bei hohem Druck und mittlerer Temperatur. Links liegt fest, rechts unten gasförmig.\n- **Falsch:** *Links von P grenzt Gebiet 1 an flüssig.* Dort grenzt fest an gasförmig. Überquert man diese Linie, sublimiert der Stoff, ohne flüssig zu werden.\n- **Falsch:** *Das Nassdampfgebiet ist hier eine Fläche.* Es ist hier nur die Linie von P nach K, weil p und T gekoppelt sind. Erst im p,v- oder T,s-Diagramm wird es zur Fläche."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Wie hängen p,v- und p,T-Diagramm eines Reinstoffs zusammen?",
+     "auswahl": [
+      "Aus dem Tripelpunkt im p,T-Diagramm wird im p,v-Diagramm eine Linie.",
+      "Isothermen verlaufen im Nassdampfgebiet des p,v-Diagramms senkrecht.",
+      "Siede- und Taulinie fallen im p,T-Diagramm zusammen.",
+      "Den Dampfgehalt liest man im p,T-Diagramm ab, im p,v-Diagramm nicht."
+     ],
+     "richtig": [
+      0,
+      2
+     ],
+     "ergebnis": "Beide sind Ansichten derselben p,v,T-Fläche. Zweiphasengebiete werden im p,T-Diagramm zu Linien.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Aus dem Tripelpunkt im p,T-Diagramm wird im p,v-Diagramm eine Linie.* Drei Phasen mit drei verschiedenen v, aber gleichem p und T.\n- **Falsch:** *Isothermen verlaufen im Nassdampfgebiet des p,v-Diagramms senkrecht.* Sie verlaufen waagerecht, weil beim Verdampfen mit T auch p konstant bleibt.\n- **Richtig:** *Siede- und Taulinie fallen im p,T-Diagramm zusammen.* Beide gehören bei gleichem Druck zur gleichen Temperatur. Im p,v-Diagramm liegen sie auseinander, weil v′ und v″ verschieden sind.\n- **Falsch:** *Den Dampfgehalt liest man im p,T-Diagramm ab, im p,v-Diagramm nicht.* Andersherum. Im p,T-Diagramm liegen alle x auf einem Punkt der Dampfdruckkurve."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Welche Phasenübergänge sind richtig benannt?",
+     "auswahl": [
+      "Fest → flüssig: Verdampfen",
+      "Fest → gasförmig: Sublimieren",
+      "Gasförmig → flüssig: Kondensieren",
+      "Gasförmig → fest: Desublimieren",
+      "Flüssig → fest: Erstarren"
+     ],
+     "richtig": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "ergebnis": "Schmelzen/Erstarren, Verdampfen/Kondensieren, Sublimieren/Desublimieren.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Fest → flüssig: Verdampfen*: Das ist Schmelzen. Verdampfen ist flüssig → gasförmig.\n- **Richtig:** *Fest → gasförmig: Sublimieren*: Beispiel: Trockeneis.\n- **Richtig:** *Gasförmig → flüssig: Kondensieren*: Beispiel: Kondensator im Kraftwerk.\n- **Richtig:** *Gasförmig → fest: Desublimieren*: Beispiel: Reif an einem kalten Verdampfer.\n- **Richtig:** *Flüssig → fest: Erstarren*: Die Umkehrung des Schmelzens."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Aussagen vergleichen",
+     "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Steht Nassdampf in einem Behälter, dann kann man Druck und Temperatur unabhängig voneinander einstellen.\n\n**II.** Kennt man p und T von Nassdampf, dann lässt sich daraus sein spezifisches Volumen berechnen.",
+     "auswahl": [
+      "Nur Aussage I ist wahr.",
+      "Nur Aussage II ist wahr.",
+      "Beide Aussagen sind wahr.",
+      "Keine der beiden ist wahr."
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "Im Nassdampfgebiet sind p und T gekoppelt. Für den Zustand brauchst du zusätzlich x, v, h oder s.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Aussage I ist falsch.** Im Zweiphasengebiet gehört zu jeder Temperatur genau ein Dampfdruck.\n- **Aussage II ist falsch.** p und T sind hier nur **eine** unabhängige Angabe. Es fehlt eine zweite, zum Beispiel x, h, s oder v selbst."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Was beschreibt der **Dampfgehalt** x?",
+     "auswahl": [
+      "Er ist die Masse des Dampfs geteilt durch die gesamte Masse.",
+      "Siedende Flüssigkeit hat x = 0.",
+      "Er ist das Volumen des Dampfs geteilt durch das gesamte Volumen.",
+      "Bei überhitztem Dampf ist x größer als 1."
+     ],
+     "richtig": [
+      0,
+      1
+     ],
+     "ergebnis": "x ist ein **Massen**anteil und nur im Nassdampfgebiet definiert: 0 auf der Siedelinie, 1 auf der Taulinie.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Er ist die Masse des Dampfs geteilt durch die gesamte Masse.* $x = m''/(m' + m'')$.\n- **Richtig:** *Siedende Flüssigkeit hat x = 0.* Sie liegt auf der Siedelinie, es gibt noch keinen Dampf.\n- **Falsch:** *Er ist das Volumen des Dampfs geteilt durch das gesamte Volumen.* Das ist der Dampfvolumenanteil ω. Er ist viel größer als x.\n- **Falsch:** *Bei überhitztem Dampf ist x größer als 1.* x ist nur zwischen Siede- und Taulinie definiert und liegt immer zwischen 0 und 1."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Nassdampf aus Wasser bei 1 bar hat x = 0,1. Es ist v′ = 0,00104 m³/kg und v″ = 1,694 m³/kg. Wie groß ist etwa der Anteil des Dampfs am **Volumen**?",
+     "auswahl": [
+      "10 %",
+      "50 %",
+      "90 %",
+      "99,4 %"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "10 % der Masse als Dampf füllen schon über 99 % des Volumens.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Für 1 kg Nassdampf: Dampf $0{,}1\\cdot 1{,}694 = 0{,}1694$ m³, Flüssigkeit $0{,}9\\cdot 0{,}00104 = 0{,}00094$ m³.\n\n$$\\omega = \\frac{0{,}1694}{0{,}1694 + 0{,}00094} = 99{,}4\\ \\%$$\n\n**Woher die falschen Werte kommen**\n\n- **10 %:** Das ist der Massenanteil x, nicht der Volumenanteil.\n- **50 %:** Geraten. Dampf ist hier rund 1600-mal so voluminös wie die Flüssigkeit.\n- **90 %:** Das ist der Massenanteil der Flüssigkeit.\n\n**Merke:** Deshalb nie von x auf die Füllhöhe schließen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Aussagen vergleichen",
+     "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Im Nassdampfgebiet gilt $\\rho = \\rho' + x\\,(\\rho'' - \\rho')$ mit dem Dampfgehalt x.\n\n**II.** Im Nassdampfgebiet gilt $\\rho = \\rho' + \\omega\\,(\\rho'' - \\rho')$ mit dem Dampfvolumenanteil ω.",
+     "auswahl": [
+      "Nur Aussage I ist wahr.",
+      "Nur Aussage II ist wahr.",
+      "Beide Aussagen sind wahr.",
+      "Keine der beiden ist wahr."
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "x gehört zu v, u, h, s. ω gehört zu ρ.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Aussage I ist falsch.** x ist ein Massenanteil. Mit ihm mittelt man Größen **je Masse** wie v, h, u, s. Die Dichte ist eine Größe je Volumen.\n- **Aussage II ist wahr.** Masse je Volumen mittelt man mit Volumenanteilen.\n\n**Merke:** Ist die Dichte gegeben und x gesucht: erst v = 1/ρ bilden."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Diagramm lesen",
+     "aufgabe": "Wasser wird bei konstantem Druck von A bis D erwärmt.\n\n![T,s-Diagramm von Wasser mit einer Isobaren und den Punkten A, B, C, D](img/TQ06-Ts.svg)\n\nWas stimmt?",
+     "auswahl": [
+      "Bei C ist mehr Masse verdampft als bei B.",
+      "Von B nach C muss keine Wärme zugeführt werden.",
+      "D ist überhitzter Dampf.",
+      "B und C haben dieselbe Temperatur."
+     ],
+     "richtig": [
+      0,
+      2,
+      3
+     ],
+     "ergebnis": "Beim isobaren Verdampfen bleiben p und T gleich, während x, v, h und s wachsen.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Bei C ist mehr Masse verdampft als bei B.* C liegt näher an der Taulinie, also ist x größer.\n- **Falsch:** *Von B nach C muss keine Wärme zugeführt werden.* T bleibt zwar gleich, aber das Verdampfen kostet Wärme. Sie ist die Fläche unter der Strecke B–C.\n- **Richtig:** *D ist überhitzter Dampf.* Er liegt rechts der Taulinie, seine Temperatur ist höher als die Siedetemperatur bei diesem Druck.\n- **Richtig:** *B und C haben dieselbe Temperatur.* Im Nassdampfgebiet fallen Isobare und Isotherme zusammen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Was gilt für die **Verdampfungsenthalpie** $\\Delta h_v$ eines Reinstoffs?",
+     "auswahl": [
+      "Es gilt $\\Delta h_v$ = $T_s$·(s″ − s′).",
+      "Sie wird mit steigendem Druck kleiner.",
+      "Sie ist die Differenz h″ − h′.",
+      "Sie reicht, um 1 kg kalte Flüssigkeit zu verdampfen.",
+      "Sie ist am kritischen Punkt null."
+     ],
+     "richtig": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "ergebnis": "$\\Delta h_v$ = h″ − h′, sinkt mit dem Druck und verschwindet am kritischen Punkt.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Es gilt $\\Delta h_v$ = $T_s$·(s″ − s′).* Verdampfen läuft bei konstantem T und p, also $\\Delta h = T\\,\\Delta s$.\n- **Richtig:** *Sie wird mit steigendem Druck kleiner.* Wasser: 2257 kJ/kg bei 1 bar, nur noch 1317 kJ/kg bei 100 bar.\n- **Richtig:** *Sie ist die Differenz h″ − h′.* Enthalpie des Sattdampfs minus Enthalpie der siedenden Flüssigkeit.\n- **Falsch:** *Sie reicht, um 1 kg kalte Flüssigkeit zu verdampfen.* Kalte Flüssigkeit muss vorher noch bis zum Sieden erwärmt werden.\n- **Richtig:** *Sie ist am kritischen Punkt null.* Dort sind Flüssigkeit und Dampf nicht mehr zu unterscheiden, h″ = h′."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Was gilt am **kritischen Punkt** eines Reinstoffs?",
+     "auswahl": [
+      "Dampf und Flüssigkeit haben dieselbe Dichte.",
+      "Das Verhältnis h″/h′ ist 1.",
+      "Die kritische Isotherme hat im p,v-Diagramm dort eine waagerechte Tangente.",
+      "Der Dampfgehalt ist dort genau 0,5.",
+      "Fest, flüssig und gasförmig liegen nebeneinander vor."
+     ],
+     "richtig": [
+      0,
+      1,
+      2
+     ],
+     "ergebnis": "Am kritischen Punkt werden Flüssigkeit und Dampf gleich: ρ′ = ρ″, h′ = h″, $\\Delta h_v$ = 0.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Dampf und Flüssigkeit haben dieselbe Dichte.* Deshalb verschwindet die Phasengrenze im Behälter.\n- **Richtig:** *Das Verhältnis h″/h′ ist 1.* Alle Eigenschaften beider Phasen werden gleich, also auch die Enthalpien.\n- **Richtig:** *Die kritische Isotherme hat im p,v-Diagramm dort eine waagerechte Tangente.* Siede- und Taulinie treffen sich dort ebenfalls mit waagerechter Tangente.\n- **Falsch:** *Der Dampfgehalt ist dort genau 0,5.* x ist dort nicht mehr sinnvoll definiert. Alle Linien x = const laufen in diesem Punkt zusammen.\n- **Falsch:** *Fest, flüssig und gasförmig liegen nebeneinander vor.* Das ist der Tripelpunkt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wahr/Falsch",
+     "aufgabe": "Wahr oder falsch?\n\nStickstoff lässt sich bei Raumtemperatur durch reines Zusammendrücken verflüssigen, Propan dagegen nicht.",
+     "auswahl": [
+      "Wahr",
+      "Falsch"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Oberhalb der kritischen Temperatur gibt es keine Verflüssigung durch Druck.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Es ist umgekehrt. Verflüssigen durch Druck klappt nur **unterhalb** der kritischen Temperatur.\n\n- Stickstoff: kritische Temperatur −147 °C. Bei 20 °C wird er beim Verdichten nur dichter, ohne dass eine Phasengrenze entsteht.\n- Propan: kritische Temperatur 97 °C. Bei 20 °C kondensiert es schon bei 8,4 bar. Deshalb ist in Gasflaschen flüssiges Propan."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Bei 10 bar siedet Wasser bei 179,9 °C. Welche Einordnungen stimmen?",
+     "auswahl": [
+      "10 bar und 120 °C: unterkühlte Flüssigkeit",
+      "10 bar und 250 °C: Nassdampf",
+      "10 bar und 179,9 °C: sicher siedende Flüssigkeit",
+      "10 bar und 250 °C: überhitzter Dampf"
+     ],
+     "richtig": [
+      0,
+      3
+     ],
+     "ergebnis": "Vergleiche T mit der Siedetemperatur beim gegebenen Druck, nicht mit 100 °C.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *10 bar und 120 °C: unterkühlte Flüssigkeit*: T liegt unter der Siedetemperatur. Dass 120 °C über 100 °C liegen, spielt bei 10 bar keine Rolle.\n- **Falsch:** *10 bar und 250 °C: Nassdampf*: Nassdampf hat bei 10 bar genau 179,9 °C.\n- **Falsch:** *10 bar und 179,9 °C: sicher siedende Flüssigkeit*: Es könnte auch Nassdampf oder Sattdampf sein. p und T reichen hier nicht.\n- **Richtig:** *10 bar und 250 °C: überhitzter Dampf*: T liegt über der Siedetemperatur zu diesem Druck.\n\n**Merke:** T < $T_s$: flüssig. T > $T_s$: überhitzt. T = $T_s$: noch eine Angabe nötig."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Nassdampf bei 10 bar hat h = 1500 kJ/kg. Gegeben sind h′ = 762,5 und h″ = 2777,1 kJ/kg. Wie groß ist der Dampfgehalt?",
+     "auswahl": [
+      "0,366",
+      "0,492",
+      "0,540",
+      "0,634"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Abstand von der Siedelinie geteilt durch die ganze Breite des Nassdampfgebiets.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "$$x = \\frac{h - h'}{h'' - h'} = \\frac{1500 - 762{,}5}{2777{,}1 - 762{,}5} = 0{,}366$$\n\nProbe: x liegt zwischen 0 und 1, also wirklich Nassdampf.\n\n**Woher die falschen Werte kommen**\n\n- **0,492:** Im Nenner steht h statt h″ − h′.\n- **0,540:** h/h″ ist kein Dampfgehalt. Die Flüssigkeit hat schon Enthalpie, deshalb h′ abziehen.\n- **0,634:** Das ist der Flüssigkeitsanteil 1 − x."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Was passiert, wenn …",
+     "aufgabe": "Nassdampf im Zylinder bekommt bei konstantem Druck Wärme zugeführt und bleibt dabei Nassdampf. Was passiert?",
+     "auswahl": [
+      "Die innere Energie bleibt gleich.",
+      "Die zugeführte Wärme ist $m\\,c_p\\,\\Delta T$.",
+      "Die Temperatur bleibt gleich.",
+      "Das Volumen nimmt zu."
+     ],
+     "richtig": [
+      2,
+      3
+     ],
+     "ergebnis": "Die Wärme geht in den Phasenwechsel: x, v, u, h und s steigen, p und T bleiben.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Die innere Energie bleibt gleich.* Dass u nur von T abhängt, gilt beim idealen Gas. Hier steigt u mit x, weil die Moleküle voneinander getrennt werden.\n- **Falsch:** *Die zugeführte Wärme ist $m\\,c_p\\,\\Delta T$.* Mit ΔT = 0 käme null heraus. Richtig ist Q = m·Δh = $m\\,\\Delta x\\,\\Delta h_v$.\n- **Richtig:** *Die Temperatur bleibt gleich.* Isobar im Nassdampfgebiet heißt auch isotherm.\n- **Richtig:** *Das Volumen nimmt zu.* Flüssigkeit wird zu Dampf, v steigt von v′ in Richtung v″."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Diagramm lesen",
+     "aufgabe": "In das log p,h-Diagramm eines Kältemittels sind drei Linien eingezeichnet.\n\n![log p,h-Diagramm mit Nassdampfgebiet und den Linien A, B und C](img/TQ06-logph.svg)\n\nWas stimmt?",
+     "auswahl": [
+      "Bei niedrigem Druck verläuft A fast senkrecht.",
+      "C ist der Weg eines idealen Verdichters.",
+      "A ist eine Isotherme.",
+      "Isobaren verlaufen in diesem Diagramm senkrecht.",
+      "Entlang B läuft die Drosselung."
+     ],
+     "richtig": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "ergebnis": "Isobare waagerecht, Isenthalpe (Drossel) senkrecht, Isentrope (Verdichter) schräg, Isotherme mit Stufe.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Bei niedrigem Druck verläuft A fast senkrecht.* Verdünntes Gas verhält sich ideal, h hängt dann nur von T ab.\n- **Richtig:** *C ist der Weg eines idealen Verdichters.* Die Isentrope steigt im Dampfgebiet schräg nach rechts: Mit dem Druck wächst h.\n- **Richtig:** *A ist eine Isotherme.* In der Flüssigkeit fast senkrecht, im Nassdampfgebiet waagerecht, im Gas steil fallend.\n- **Falsch:** *Isobaren verlaufen in diesem Diagramm senkrecht.* Der Druck ist die senkrechte Achse, also liegen Isobaren waagerecht.\n- **Richtig:** *Entlang B läuft die Drosselung.* B ist senkrecht, also h = const. Die Drossel geht von oben nach unten."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Was folgt aus der Dampfdruckkurve von Wasser?",
+     "auswahl": [
+      "Bei 20 °C kann Wasser nicht sieden.",
+      "Auf einem hohen Berg siedet Wasser unter 100 °C.",
+      "Bei doppeltem Druck ist $T_s$ doppelt so hoch.",
+      "Im Schnellkochtopf siedet Wasser bei mehr als 100 °C."
+     ],
+     "richtig": [
+      1,
+      3
+     ],
+     "ergebnis": "Zu jedem Druck gehört genau eine Siedetemperatur, und beide steigen gemeinsam.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Bei 20 °C kann Wasser nicht sieden.* Doch, wenn der Druck auf rund 0,023 bar sinkt. So arbeitet der Kondensator eines Kraftwerks.\n- **Richtig:** *Auf einem hohen Berg siedet Wasser unter 100 °C.* Bei 0,7 bar sind es etwa 90 °C.\n- **Falsch:** *Bei doppeltem Druck ist $T_s$ doppelt so hoch.* Von 1 auf 2 bar steigt sie nur um rund 20 K.\n- **Richtig:** *Im Schnellkochtopf siedet Wasser bei mehr als 100 °C.* Bei 2 bar sind es etwa 120 °C. Höherer Druck, höhere Siedetemperatur."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Im p,v-Diagramm sind Linien mit x = const eingezeichnet (Isovaporen). Was stimmt?",
+     "auswahl": [
+      "Ein starrer Behälter folgt beim Erwärmen einer Isovapore.",
+      "Auf einer Isovapore sind Druck und Temperatur konstant.",
+      "Alle laufen im kritischen Punkt zusammen.",
+      "Siede- und Taulinie sind selbst Isovaporen, mit x = 0 und x = 1."
+     ],
+     "richtig": [
+      2,
+      3
+     ],
+     "ergebnis": "Isovaporen: Linien gleichen Dampfgehalts. Sie beginnen bei kleinem Druck weit auseinander und treffen sich im kritischen Punkt.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Ein starrer Behälter folgt beim Erwärmen einer Isovapore.* Der Zustand läuft entlang v = const senkrecht nach oben und kreuzt dabei die Isovaporen. x ändert sich.\n- **Falsch:** *Auf einer Isovapore sind Druck und Temperatur konstant.* Konstant ist nur x. p und T steigen entlang der Linie gemeinsam bis zum kritischen Punkt.\n- **Richtig:** *Alle laufen im kritischen Punkt zusammen.* Dort sind v′ und v″ gleich, also liegt jedes x auf demselben Punkt.\n- **Richtig:** *Siede- und Taulinie sind selbst Isovaporen, mit x = 0 und x = 1.* Auf der Siedelinie ist noch kein Dampf da, auf der Taulinie keine Flüssigkeit mehr."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TQ07",
+   "titel": "Behälter, Entnahme, Drossel",
+   "gruppe": "Kurzfragen",
+   "info": "je 1 P · VL 4 und 6, Tutorium 6–7",
+   "rezept": "TR11",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Diagramm lesen",
+     "aufgabe": "Drei starre, dichte Tanks A, B und C enthalten CO₂ bei −12 °C und werden erwärmt.\n\n![T,ρ-Diagramm mit Nassdampfgebiet und drei senkrechten Pfeilen A, B, C](img/TQ07-T-rho.svg)\n\nWas passiert, wenn man weiter erwärmt?",
+     "auswahl": [
+      "In allen drei Tanks bleibt nur Dampf übrig.",
+      "In A verdampft irgendwann die ganze Flüssigkeit.",
+      "C ist am Ende ganz mit Flüssigkeit gefüllt.",
+      "B läuft genau durch den kritischen Punkt.",
+      "Die Dichte nimmt in allen drei Tanks ab."
+     ],
+     "richtig": [
+      1,
+      2,
+      3
+     ],
+     "ergebnis": "Starrer Tank: senkrecht im T,ρ-Diagramm. ρ gegen $\\rho _c$ entscheidet, ob er flüssig oder dampfförmig endet.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *In allen drei Tanks bleibt nur Dampf übrig.* In C dehnt sich die Flüssigkeit so stark aus, dass für Dampf kein Platz bleibt.\n- **Richtig:** *In A verdampft irgendwann die ganze Flüssigkeit.* ρ < $\\rho _c$: Die Senkrechte trifft links die Taulinie.\n- **Richtig:** *C ist am Ende ganz mit Flüssigkeit gefüllt.* ρ > $\\rho _c$: Die Senkrechte trifft rechts die Siedelinie. Der Dampf wird verdrängt.\n- **Richtig:** *B läuft genau durch den kritischen Punkt.* Dort ist ρ = $\\rho _c$. Die Phasengrenze verschwindet mitten im Tank.\n- **Falsch:** *Die Dichte nimmt in allen drei Tanks ab.* Starr und dicht: m und V bleiben, also auch ρ. Deshalb sind die Pfeile senkrecht."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wahr/Falsch",
+     "aufgabe": "Wahr oder falsch?\n\nWird ein starrer, dichter Tank mit Nassdampf erwärmt, dann bleibt sein Dampfgehalt gleich, solange beide Phasen da sind.",
+     "auswahl": [
+      "Wahr",
+      "Falsch"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Konstant bleibt die Dichte, nicht x.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Konstant sind m und V, also v und ρ. Beim Erwärmen ändern sich aber v′ und v″ und damit auch\n\n$$x = \\frac{v - v'}{v'' - v'}$$\n\nIn der Klausur heißt das: Für den zweiten Zustand v übernehmen und x **neu** ausrechnen.\n\n**Merke:** x₂ = x₁ zu setzen ist einer der teuersten Fehler bei Behälteraufgaben."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Aus einer Propanflasche wird schnell viel Dampf entnommen. Die Flasche wird kalt. Warum?",
+     "auswahl": [
+      "Der Druck bleibt konstant, deshalb muss die Temperatur fallen.",
+      "Mit der Temperatur sinkt auch der Druck in der Flasche.",
+      "Flüssigkeit verdampft nach, und die Energie dafür kommt aus dem Inhalt.",
+      "Propan ist ein ideales Gas und kühlt sich beim Ausströmen ab."
+     ],
+     "richtig": [
+      1,
+      2
+     ],
+     "ergebnis": "Verdampfen kostet $\\Delta h_v$. Kommt die Wärme nicht von außen, sinken T und p in der Flasche.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Der Druck bleibt konstant, deshalb muss die Temperatur fallen.* Andersherum: T fällt, und p fällt mit.\n- **Richtig:** *Mit der Temperatur sinkt auch der Druck in der Flasche.* Im Nassdampfgebiet sind p und T gekoppelt. Deshalb brennt der Brenner dann schwächer.\n- **Richtig:** *Flüssigkeit verdampft nach, und die Energie dafür kommt aus dem Inhalt.* Von außen kommt die Wärme nicht schnell genug nach. Die Flüssigkeit kühlt sich selbst ab.\n- **Falsch:** *Propan ist ein ideales Gas und kühlt sich beim Ausströmen ab.* Ein ideales Gas würde sich beim Drosseln gerade nicht abkühlen, und in der Flasche ist Nassdampf.\n\n**Merke:** Isotherm ist die Entnahme nur, wenn sie langsam läuft und Wärme nachfließt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Warum darf man eine Flüssiggasflasche nicht **randvoll** mit Flüssigkeit füllen?",
+     "auswahl": [
+      "Das Propan würde sich sonst beim Füllen zersetzen.",
+      "Der Dampfdruck ist in einer vollen Flasche höher als in einer halb vollen.",
+      "Ohne Dampfpolster steigt der Druck schon bei wenigen Kelvin sehr stark.",
+      "Beim Erwärmen dehnt sich die Flüssigkeit aus und braucht ein Dampfpolster."
+     ],
+     "richtig": [
+      2,
+      3
+     ],
+     "ergebnis": "Flüssigkeit ist fast inkompressibel. Ohne Dampf steigt der Druck um mehrere bar je Kelvin.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Das Propan würde sich sonst beim Füllen zersetzen.* Chemisch passiert nichts. Das Problem ist allein der Druck.\n- **Falsch:** *Der Dampfdruck ist in einer vollen Flasche höher als in einer halb vollen.* Er hängt nur von T ab. Bei 20 °C sind es 8,4 bar, egal wie voll.\n- **Richtig:** *Ohne Dampfpolster steigt der Druck schon bei wenigen Kelvin sehr stark.* Propan, bei 20 °C randvoll: Bei 30 °C wären es rund 64 bar statt 10,8 bar mit Dampfpolster.\n- **Richtig:** *Beim Erwärmen dehnt sich die Flüssigkeit aus und braucht ein Dampfpolster.* Solange Dampf da ist, kann er kondensieren und Platz machen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Ein starrer Tank (0,5 m³) mit Nassdampf wird erwärmt. Aus der Tabelle folgt m·(h₂ − h₁) = 2000 kJ. Der Druck steigt um 4 bar. Wie viel Wärme wurde zugeführt?",
+     "auswahl": [
+      "1800 kJ",
+      "1998 kJ",
+      "2000 kJ",
+      "2200 kJ"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Isochor: Q = m·Δh − V·Δp. Beim Erwärmen ist das weniger als ΔH.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Starr heißt W = 0, also Q = ΔU. Nur h ist tabelliert, deshalb $U = H - pV$:\n\n$$Q = m\\,\\Delta h - V\\,\\Delta p$$\n\nMit 1 bar · 1 m³ = 100 kJ ist $V\\,\\Delta p = 0{,}5\\cdot 4\\cdot 100 = 200$ kJ.\n\n$$Q = 2000 - 200 = 1800\\ \\text{kJ}$$\n\n**Woher die falschen Werte kommen**\n\n- **1998 kJ:** V·Δp = 2 bar·m³ wurden als 2 kJ gezählt. Es sind 200 kJ.\n- **2000 kJ:** Das ist ΔH. Isochor zählt ΔU.\n- **2200 kJ:** V·Δp wurde addiert. u = h − pv, also abziehen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Aus einem Tank mit Nassdampf wird langsam entnommen, die Temperatur bleibt durch Wärme von außen **konstant**. Beide Phasen bleiben vorhanden. Was stimmt?",
+     "auswahl": [
+      "Die nötige Wärme ist die **verdampfte** Masse mal $\\Delta h_v$.",
+      "Entnimmt man Flüssigkeit, verdampft meist viel weniger, als man entnimmt.",
+      "Entnimmt man Dampf, muss keine Wärme zugeführt werden.",
+      "Der Druck bleibt konstant.",
+      "Entnimmt man Flüssigkeit, ist Q die entnommene Masse mal $\\Delta h_v$."
+     ],
+     "richtig": [
+      0,
+      1,
+      3
+     ],
+     "ergebnis": "Isotherme Entnahme: Q = verdampfte Masse · $\\Delta h_v$. Bei Dampfentnahme viel, bei Flüssigentnahme wenig.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Die nötige Wärme ist die **verdampfte** Masse mal $\\Delta h_v$.* Nur der Phasenwechsel kostet hier Energie. Alles andere geht bei gleichem Zustand weg.\n- **Richtig:** *Entnimmt man Flüssigkeit, verdampft meist viel weniger, als man entnimmt.* Es muss nur das frei gewordene Volumen mit leichtem Dampf gefüllt werden.\n- **Falsch:** *Entnimmt man Dampf, muss keine Wärme zugeführt werden.* Gerade dann ist der Bedarf groß. Es muss sogar etwas mehr verdampfen, als man entnimmt, weil auch der Platz der verschwundenen Flüssigkeit mit Dampf gefüllt wird.\n- **Richtig:** *Der Druck bleibt konstant.* p ist der Dampfdruck zu T. Er ändert sich erst, wenn keine Flüssigkeit mehr da ist.\n- **Falsch:** *Entnimmt man Flüssigkeit, ist Q die entnommene Masse mal $\\Delta h_v$.* Die entnommene Flüssigkeit verdampft nicht. Das wäre viel zu viel Wärme.\n\n**Merke:** Verdampfte Masse immer aus der Dampf- oder Flüssigkeitsbilanz holen: m″₂ − m″₁ (Flüssigentnahme) oder m′₁ − m′₂ (Dampfentnahme)."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Wahr/Falsch",
+     "aufgabe": "Wahr oder falsch?\n\nEine Propanflasche mit 2 kg Restinhalt (noch flüssig und gasförmig) hat bei 20 °C denselben Druck wie eine mit 10 kg Inhalt.",
+     "auswahl": [
+      "Wahr",
+      "Falsch"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Im Nassdampfgebiet hängt p nur von T ab, nicht von der Füllmenge.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Solange beide Phasen in der Flasche sind, ist der Druck der Dampfdruck zur Temperatur. Bei 20 °C sind das 8,4 bar, unabhängig von der Menge.\n\nEin Manometer zeigt deshalb nicht, wie voll die Flasche ist. Man muss sie wiegen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Ein Fluid strömt durch eine **adiabate Drossel**, Geschwindigkeiten sind vernachlässigbar. Was gilt?",
+     "auswahl": [
+      "Nassdampf kühlt sich ab.",
+      "Die Entropie bleibt gleich.",
+      "Die Enthalpie ist davor und danach gleich.",
+      "Die Entropie nimmt zu.",
+      "Ein ideales Gas behält seine Temperatur."
+     ],
+     "richtig": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "ergebnis": "Drossel: h = const, s steigt. T bleibt nur beim idealen Gas gleich.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Nassdampf kühlt sich ab.* Der Druck sinkt, also sinkt auch die Siedetemperatur.\n- **Falsch:** *Die Entropie bleibt gleich.* Es fließt zwar keine Wärme, aber adiabat allein reicht nicht. Der Vorgang müsste auch reversibel sein.\n- **Richtig:** *Die Enthalpie ist davor und danach gleich.* Keine Wärme, keine Arbeit: h₂ = h₁.\n- **Richtig:** *Die Entropie nimmt zu.* Der Druckabfall wird nicht genutzt. Der Vorgang ist irreversibel.\n- **Richtig:** *Ein ideales Gas behält seine Temperatur.* h hängt beim idealen Gas nur von T ab."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Aussagen vergleichen",
+     "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Drosselt man siedende Flüssigkeit, dann entsteht dabei Dampf.\n\n**II.** Die Energie für diesen Dampf nimmt das Fluid beim Drosseln aus der Umgebung auf.",
+     "auswahl": [
+      "Nur Aussage I ist wahr.",
+      "Nur Aussage II ist wahr.",
+      "Beide Aussagen sind wahr.",
+      "Keine der beiden ist wahr."
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Beim Drosseln verdampft ein Teil auf Kosten der Temperatur des Rests.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Aussage I ist wahr.** Beim kleineren Druck ist h′ kleiner. Weil h gleich bleibt, liegt der neue Zustand rechts der Siedelinie, also im Nassdampfgebiet.\n- **Aussage II ist falsch.** Die Drossel ist adiabat. Die Energie kommt aus der Flüssigkeit selbst, die sich dabei abkühlt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Welche Aussagen zum **Joule-Thomson-Effekt** stimmen?",
+     "auswahl": [
+      "Ein ideales Gas hat µ = 0.",
+      "Wasserstoff und Helium erwärmen sich beim Drosseln von Raumtemperatur aus.",
+      "Stickstoff von Raumtemperatur behält beim Drosseln exakt sein T.",
+      "Ist der Koeffizient µ positiv, kühlt sich das Gas beim Drosseln ab."
+     ],
+     "richtig": [
+      0,
+      1,
+      3
+     ],
+     "ergebnis": "µ > 0 Abkühlung, µ < 0 Erwärmung, µ = 0 beim idealen Gas.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Ein ideales Gas hat µ = 0.* Ohne Kräfte zwischen den Teilchen ändert der Abstand nichts an der Energie.\n- **Richtig:** *Wasserstoff und Helium erwärmen sich beim Drosseln von Raumtemperatur aus.* Sie liegen über ihrer Inversionstemperatur. Auch Neon verhält sich so.\n- **Falsch:** *Stickstoff von Raumtemperatur behält beim Drosseln exakt sein T.* Er kühlt leicht ab, rund 0,2 K je bar. Darauf beruht die Luftverflüssigung nach Linde.\n- **Richtig:** *Ist der Koeffizient µ positiv, kühlt sich das Gas beim Drosseln ab.* µ = (∂T/∂p) bei h = const. Druck sinkt, also sinkt auch T.\n\n**Merke:** Abkühlung entsteht, weil beim Ausdehnen Arbeit gegen die Anziehung der Moleküle nötig ist."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Siedendes R134a von 40 °C (h = 256,4 kJ/kg) wird auf −10 °C gedrosselt. Dort ist h′ = 186,7 und h″ = 392,7 kJ/kg. Wie groß ist der Dampfgehalt danach?",
+     "auswahl": [
+      "0,00",
+      "0,34",
+      "0,65",
+      "0,66"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "h bleibt gleich, x nicht. Immer mit h′ und h″ beim **neuen** Druck rechnen.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Drossel: h₄ = h₃.\n\n$$x_4 = \\frac{256{,}4 - 186{,}7}{392{,}7 - 186{,}7} = 0{,}34$$\n\nRund ein Drittel ist also schon verdampft, bevor das Kältemittel im Verdampfer ankommt.\n\n**Woher die falschen Werte kommen**\n\n- **0,00:** Vor der Drossel ist x = 0, danach nicht mehr. Konstant ist h, nicht x.\n- **0,65:** h₃/h″ ohne Abzug von h′.\n- **0,66:** Das ist der Flüssigkeitsanteil."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Eine 100-Liter-Flasche enthält 40 kg Propan bei 20 °C (ρ′ = 500,1 kg/m³, ρ″ = 18,08 kg/m³). Es wird isotherm entnommen, bis **gerade keine Flüssigkeit** mehr da ist. Wie viel bleibt in der Flasche?",
+     "auswahl": [
+      "0 kg",
+      "1,8 kg",
+      "38,2 kg",
+      "50 kg"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Grenzfall Sattdampf: m = V·ρ″(T).",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Am Ende ist die ganze Flasche mit Sattdampf gefüllt:\n\n$$m = V\\rho'' = 0{,}1\\cdot 18{,}08 = 1{,}8\\ \\text{kg}$$\n\nEntnommen wurden 40 − 1,8 = 38,2 kg.\n\n**Woher die falschen Werte kommen**\n\n- **0 kg:** Keine Flüssigkeit heißt nicht leer. Die Flasche ist noch voll Dampf mit über 8 bar.\n- **38,2 kg:** Das ist die entnommene Masse.\n- **50 kg:** Mit ρ′ gerechnet: So viel passte als Flüssigkeit hinein."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Was passiert, wenn …",
+     "aufgabe": "Ein starrer, dichter Tank mit Flüssiggas hat eine mittlere Dichte **über** der kritischen Dichte. Er steht in der Sonne. Was passiert?",
+     "auswahl": [
+      "Der Spiegel steigt, weil durch die Wärme Masse dazukommt.",
+      "Der Spiegel sinkt, weil beim Erwärmen Flüssigkeit verdampft.",
+      "Der Flüssigkeitsspiegel erreicht irgendwann die Decke.",
+      "Der Druck steigt erst mit dem Dampfdruck und danach viel steiler.",
+      "Die Masse des Dampfs ist am Ende der Zweiphasenphase null."
+     ],
+     "richtig": [
+      2,
+      3,
+      4
+     ],
+     "ergebnis": "ρ > $\\rho _c$: Der Tank läuft beim Erwärmen mit Flüssigkeit voll, danach steigt der Druck steil.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Der Spiegel steigt, weil durch die Wärme Masse dazukommt.* Der Tank ist dicht. Nur die Dichte der Flüssigkeit nimmt ab.\n- **Falsch:** *Der Spiegel sinkt, weil beim Erwärmen Flüssigkeit verdampft.* Das gälte erst bei genügend kleiner Dichte. Hier endet der Weg auf der Siedelinie.\n- **Richtig:** *Der Flüssigkeitsspiegel erreicht irgendwann die Decke.* Die Flüssigkeit dehnt sich aus, der Dampf kondensiert. Am Ende ist der Tank einphasig flüssig.\n- **Richtig:** *Der Druck steigt erst mit dem Dampfdruck und danach viel steiler.* Ab dem Moment ohne Dampf wird nur noch Flüssigkeit zusammengedrückt.\n- **Richtig:** *Die Masse des Dampfs ist am Ende der Zweiphasenphase null.* Der Endpunkt liegt auf der Siedelinie, x = 0."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Ein **evakuierter**, isolierter Behälter wird geöffnet. Umgebungsluft (293 K, κ = 1,4, ideales Gas) strömt ein, bis der Druck ausgeglichen ist. Wie warm ist die Luft im Behälter dann?",
+     "auswahl": [
+      "209 K",
+      "293 K",
+      "410 K",
+      "586 K"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "Einströmen in einen leeren Behälter macht warm: T₂ = $\\kappa \\,T_a$.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Der Behälter ist ein offenes, instationäres System. Was einströmt, bringt **h** mit, was drin ist, zählt mit **u**:\n\n$$m\\,u_2 = m\\,h_a\\ \\Rightarrow\\ c_v T_2 = c_p T_a$$\n\n$$T_2 = \\kappa\\,T_a = 1{,}4\\cdot 293 = 410\\ \\text{K}$$\n\n**Woher die falschen Werte kommen**\n\n- **209 K:** Durch κ geteilt. Die Luft wird wärmer, nicht kälter, denn die Umgebung schiebt sie hinein.\n- **293 K:** Hier wurde die Einschiebearbeit p·v der Umgebung vergessen. Das wäre die Bilanz mit u statt h.\n- **586 K:** Für eine Verdopplung gibt es keinen Grund. Der Faktor ist $c_p/c_v$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Was passiert, wenn …",
+     "aufgabe": "Ein Stahlfass ist mit Sattdampf von 100 °C gefüllt (etwa 1 bar), wird dicht verschlossen und kühlt auf 20 °C ab. Was passiert?",
+     "auswahl": [
+      "Der größte Teil des Dampfs kondensiert.",
+      "Das Fass kann vom Außendruck eingedrückt werden.",
+      "Der Innendruck fällt auf den Dampfdruck bei 20 °C, rund 0,023 bar.",
+      "Der Druck fällt nur auf rund 0,80 bar."
+     ],
+     "richtig": [
+      0,
+      1,
+      2
+     ],
+     "ergebnis": "Nassdampf: Druck aus der Tabelle ablesen, nicht mit dem Gasgesetz rechnen.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Der größte Teil des Dampfs kondensiert.* v bleibt gleich, aber Sattdampf bräuchte bei 20 °C viel mehr Platz. Rund 97 % der Masse werden flüssig.\n- **Richtig:** *Das Fass kann vom Außendruck eingedrückt werden.* Außen 1 bar, innen fast nichts. Das ist die Implosionsaufgabe aus den Altklausuren.\n- **Richtig:** *Der Innendruck fällt auf den Dampfdruck bei 20 °C, rund 0,023 bar.* Es liegt Nassdampf vor, p und T sind gekoppelt.\n- **Falsch:** *Der Druck fällt nur auf rund 0,80 bar.* Das wäre das Verhältnis der Temperaturen in Kelvin. p ~ T gilt aber nur, solange das Gas einphasig und ideal ist. Hier kondensiert es."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Ein stehender Zylinder enthält CO₂ bei 20 °C mit einer mittleren Dichte von 500 kg/m³. Es ist ρ′ = 773,4 und ρ″ = 194,2 kg/m³. Wie hoch steht die Flüssigkeit, bezogen auf die Zylinderhöhe?",
+     "auswahl": [
+      "18 %",
+      "53 %",
+      "65 %",
+      "82 %"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Höhe über ω, nicht über x. Beim stehenden Zylinder ist Höhe/H = 1 − ω.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Die Höhe hängt am **Volumen**anteil. Dampfvolumenanteil:\n\n$$\\omega = \\frac{\\rho - \\rho'}{\\rho'' - \\rho'} = \\frac{500 - 773{,}4}{194{,}2 - 773{,}4} = 0{,}472$$\n\nFlüssigkeitshöhe: $1 - \\omega$, also rund 53 %.\n\n**Woher die falschen Werte kommen**\n\n- **18 %:** Das ist der Dampfgehalt x, ein Massenanteil.\n- **65 %:** ρ/ρ′ tut so, als hätte der Dampf keine Masse. Bei CO₂ ist er aber ziemlich schwer.\n- **82 %:** 1 − x ist der Massenanteil der Flüssigkeit, nicht ihr Volumenanteil."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Aussagen vergleichen",
+     "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Strömt ein Stoff in einen Tank, dann bringt er in der Energiebilanz seine Enthalpie h mit.\n\n**II.** Der Inhalt des Tanks zählt in der Energiebilanz mit seiner Enthalpie.",
+     "auswahl": [
+      "Nur Aussage I ist wahr.",
+      "Nur Aussage II ist wahr.",
+      "Beide Aussagen sind wahr.",
+      "Keine der beiden ist wahr."
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Über die Grenze: h. Im Tank: u. Verwechseln kostet regelmäßig Punkte.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Aussage I ist wahr.** Zur inneren Energie kommt die Arbeit, die nötig ist, um ihn hineinzuschieben: u + pv = h.\n- **Aussage II ist falsch.** Der Inhalt wird nicht geschoben. Er zählt mit m·u. Mit H zu bilanzieren ist nur richtig, wenn der Druck im Tank konstant bleibt.\n\n**Merke:** $m_2u_2 - m_1u_1 = Q + W + m_{ein}h_{ein} - m_{aus}h_{aus}$"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TQ08",
+   "titel": "Realgas, Mischung, Phasenregel",
+   "gruppe": "Kurzfragen",
+   "info": "je 1 P · VL 4 und 8.1–8.3",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Was beschreibt die **Van-der-Waals-Gleichung** $p = \\frac{RT}{v - b} - \\frac{a}{v^2}$?",
+     "auswahl": [
+      "a berücksichtigt die Anziehung zwischen den Molekülen.",
+      "Sie gilt nur für Gase und kann keine Flüssigkeit beschreiben.",
+      "Sie ist genauer als moderne Stoffdatentabellen.",
+      "Für sehr großes v geht sie in das ideale Gasgesetz über.",
+      "b berücksichtigt das Eigenvolumen der Moleküle."
+     ],
+     "richtig": [
+      0,
+      3,
+      4
+     ],
+     "ergebnis": "a: Anziehung, b: Eigenvolumen. Mit a = b = 0 ist es das ideale Gas.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *a berücksichtigt die Anziehung zwischen den Molekülen.* Anziehung verkleinert den Druck, deshalb das Minuszeichen.\n- **Falsch:** *Sie gilt nur für Gase und kann keine Flüssigkeit beschreiben.* Sie liefert unterhalb von $T_c$ auch ein Flüssigkeitsvolumen. Das war ihr großer Fortschritt.\n- **Falsch:** *Sie ist genauer als moderne Stoffdatentabellen.* Qualitativ ist sie richtig, quantitativ aber zu ungenau.\n- **Richtig:** *Für sehr großes v geht sie in das ideale Gasgesetz über.* Dann ist b gegen v und a/v² gegen RT/v vernachlässigbar.\n- **Richtig:** *b berücksichtigt das Eigenvolumen der Moleküle.* Es steht nur noch v − b frei zur Verfügung."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Aussagen vergleichen",
+     "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Nach dem Korrespondenzprinzip verhalten sich verschiedene Stoffe ähnlich, wenn man p, T und v auf die kritischen Werte bezieht.\n\n**II.** Das einfache Korrespondenzprinzip ist genau genug, um damit Anlagen auszulegen.",
+     "auswahl": [
+      "Nur Aussage I ist wahr.",
+      "Nur Aussage II ist wahr.",
+      "Beide Aussagen sind wahr.",
+      "Keine der beiden ist wahr."
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Gute Idee zum Vergleichen, zu ungenau für technische Rechnungen.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Aussage I ist wahr.** Man vergleicht also bei gleichem $T/T_c$ und $p/p_c$ statt bei gleicher Temperatur.\n- **Aussage II ist falsch.** Es taugt nur für grobe Abschätzungen. Schon zwischen Stickstoff und R134a liegen die Fehler bei v über 20 %."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Was gilt für den **Realgasfaktor** $z = \\frac{pv}{RT}$ und die Virialgleichung $z = 1 + B\\rho + C\\rho^2 + \\dots$?",
+     "auswahl": [
+      "z ist bei jedem realen Gas größer als 1.",
+      "Beim idealen Gas ist z = 1.",
+      "Bei z < 1 ist das Gas dichter, als das ideale Gasgesetz sagt.",
+      "B beschreibt die Wechselwirkung zwischen zwei Molekülen.",
+      "B und C hängen von der Temperatur ab."
+     ],
+     "richtig": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "ergebnis": "z misst die Abweichung vom idealen Gas. B steht für Zweier-, C für Dreierstöße.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *z ist bei jedem realen Gas größer als 1.* Je nach Druck und Temperatur liegt z darüber oder darunter.\n- **Richtig:** *Beim idealen Gas ist z = 1.* Alle Virialkoeffizienten sind dann null.\n- **Richtig:** *Bei z < 1 ist das Gas dichter, als das ideale Gasgesetz sagt.* $\\rho = p/(zRT)$. Hier überwiegt die Anziehung.\n- **Richtig:** *B beschreibt die Wechselwirkung zwischen zwei Molekülen.* C gehört zu Dreiergruppen. Bei kleiner Dichte reicht deshalb B allein.\n- **Richtig:** *B und C hängen von der Temperatur ab.* Für jede Temperatur braucht man eigene Werte, B(T) und C(T)."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Diagramm lesen",
+     "aufgabe": "Realgasfaktor z bei 400 K für Stickstoff (A) und CO₂ (B).\n\n![z über p mit den Kurven A knapp über 1 und B deutlich unter 1](img/TQ08-z.svg)\n\nWas liest du ab?",
+     "auswahl": [
+      "CO₂ weicht stärker ab, weil es näher an seiner kritischen Temperatur ist.",
+      "CO₂ ist bei 8 MPa dichter als nach pv = RT.",
+      "Für p → 0 verhalten sich beide wie ideale Gase.",
+      "Stickstoff ist bei 8 MPa dichter als nach pv = RT."
+     ],
+     "richtig": [
+      0,
+      1,
+      2
+     ],
+     "ergebnis": "z = 1 ideal, z < 1 dichter, z > 1 weniger dicht als das ideale Gas.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *CO₂ weicht stärker ab, weil es näher an seiner kritischen Temperatur ist.* $T_c$ liegt bei 304 K, für Stickstoff nur bei 126 K. 400 K sind für Stickstoff also „viel heißer“.\n- **Richtig:** *CO₂ ist bei 8 MPa dichter als nach pv = RT.* z ≈ 0,85, also ist die Dichte etwa 17 % höher als im idealen Gas.\n- **Richtig:** *Für p → 0 verhalten sich beide wie ideale Gase.* Beide Kurven starten bei z = 1.\n- **Falsch:** *Stickstoff ist bei 8 MPa dichter als nach pv = RT.* z liegt knapp über 1, also ist die Dichte etwas kleiner."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Welche Funktionen sind **Fundamentalgleichungen**, aus denen man alle Zustandsgrößen durch Ableiten bekommt?",
+     "auswahl": [
+      "h(s, p)",
+      "f(T, v)",
+      "u(T, v)",
+      "u(s, v)",
+      "g(T, p)"
+     ],
+     "richtig": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "ergebnis": "u(s,v), h(s,p), f(T,v), g(T,p): Zu jeder Energie gehören genau ihre zwei Variablen.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *h(s, p)*: Aus dh = T ds + v dp.\n- **Richtig:** *f(T, v)*: Helmholtz-Energie f = u − Ts. Moderne Stoffwertprogramme arbeiten damit.\n- **Falsch:** *u(T, v)*: Falsche Variablen. Aus u(T, v) allein bekommt man zum Beispiel den Druck nicht vollständig, dafür braucht man zusätzlich p(T, v).\n- **Richtig:** *u(s, v)*: Aus du = T ds − p dv.\n- **Richtig:** *g(T, p)*: Gibbs-Energie g = h − Ts.\n\n**Merke:** Merkhilfe Guggenheim-Schema: Unglaublich viele Forscher trinken gerne Pils hinterm Schreibtisch."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Welche Ableitungen stimmen? (Guggenheim-Schema)",
+     "auswahl": [
+      "$\\left(\\frac{\\partial u}{\\partial s}\\right)_v = T$",
+      "$\\left(\\frac{\\partial g}{\\partial p}\\right)_T = v$",
+      "$\\left(\\frac{\\partial f}{\\partial v}\\right)_T = p$",
+      "$\\left(\\frac{\\partial h}{\\partial p}\\right)_s = T$"
+     ],
+     "richtig": [
+      0,
+      1
+     ],
+     "ergebnis": "Schreibe das Differential hin, setze die konstante Variable null und lies den Faktor ab.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *$\\left(\\frac{\\partial u}{\\partial s}\\right)_v = T$*: Aus du = T ds − p dv mit dv = 0.\n- **Richtig:** *$\\left(\\frac{\\partial g}{\\partial p}\\right)_T = v$*: Aus dg = −s dT + v dp mit dT = 0.\n- **Falsch:** *$\\left(\\frac{\\partial f}{\\partial v}\\right)_T = p$*: Aus df = −s dT − p dv folgt −p. Das Vorzeichen fehlt.\n- **Falsch:** *$\\left(\\frac{\\partial h}{\\partial p}\\right)_s = T$*: Aus dh = T ds + v dp folgt v. T ist die Ableitung nach s bei p = const."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wahr/Falsch",
+     "aufgabe": "Wahr oder falsch?\n\nIm h,s-Diagramm ist die Steigung einer Isobaren gleich der absoluten Temperatur.",
+     "auswahl": [
+      "Wahr",
+      "Falsch"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "dh = T ds bei p = const, also Steigung = T.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Aus dh = T ds + v dp folgt bei dp = 0: $(\\partial h/\\partial s)_p = T$.\n\nDaraus kannst du zwei Dinge ablesen: Im Nassdampfgebiet ist die Isobare eine **Gerade**, weil T dort konstant ist. Im überhitzten Dampf wird sie immer **steiler**, weil T steigt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Wasser siedet bei 100 °C und 1,013 bar. Schätze mit Clausius-Clapeyron $\\ln\\frac{p}{p_0} = \\frac{\\Delta h_v}{R}\\left(\\frac1{T_0} - \\frac1T\\right)$ den Dampfdruck bei 90 °C. $\\Delta h_v$ = 2257 kJ/kg, R = 0,4615 kJ/(kg K).",
+     "auswahl": [
+      "0,706 bar",
+      "0,912 bar",
+      "0,986 bar",
+      "1,453 bar"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Der Dampfdruck hängt exponentiell von T ab: 10 K weniger kosten hier rund 30 %.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "T₀ = 373,15 K, T = 363,15 K:\n\n$$\\frac{1}{373{,}15} - \\frac{1}{363{,}15} = -7{,}38\\cdot 10^{-5}\\ \\tfrac{1}{\\text{K}}$$\n\n$$\\ln\\frac{p}{p_0} = \\frac{2257}{0{,}4615}\\cdot(-7{,}38\\cdot 10^{-5}) = -0{,}361$$\n\n$$p = 1{,}013\\cdot e^{-0{,}361} = 0{,}706\\ \\text{bar}$$\n\nDer Tabellenwert ist 0,702 bar. Die Näherung ist hier also gut.\n\n**Woher die falschen Werte kommen**\n\n- **0,912 bar:** 90 von 100 °C: Der Dampfdruck steigt nicht proportional zur Celsius-Temperatur.\n- **0,986 bar:** Mit p ~ T gerechnet. Das gilt für ein Gas bei konstantem Volumen, nicht für den Dampfdruck.\n- **1,453 bar:** Vorzeichen vertauscht. Unter 100 °C muss der Dampfdruck kleiner werden.\n\n**Merke:** ln p über 1/T ist näherungsweise eine Gerade mit der Steigung $-\\Delta h_v/R$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Siedende Flüssigkeit und Sattdampf eines Reinstoffs stehen im **Gleichgewicht**. Welche Größen sind in beiden Phasen gleich?",
+     "auswahl": [
+      "Spezifische Enthalpie h",
+      "Druck p",
+      "Spezifische Entropie s",
+      "Gibbs-Energie g = h − T·s",
+      "Temperatur T"
+     ],
+     "richtig": [
+      1,
+      3,
+      4
+     ],
+     "ergebnis": "Phasengleichgewicht: gleiches T, gleiches p, gleiches g.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Spezifische Enthalpie h*: h″ ist um die Verdampfungsenthalpie größer.\n- **Richtig:** *Druck p*: Mechanisches Gleichgewicht.\n- **Falsch:** *Spezifische Entropie s*: s″ − s′ = $\\Delta h_v/T_s$. Genau deshalb kann g gleich sein, obwohl h verschieden ist.\n- **Richtig:** *Gibbs-Energie g = h − T·s*: Stoffliches Gleichgewicht. Es geht netto kein Stoff mehr von einer Phase in die andere.\n- **Richtig:** *Temperatur T*: Thermisches Gleichgewicht."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Druckluft bei 5 bar besteht zu 21 Mol-% aus Sauerstoff. Wie groß ist der Partialdruck des Sauerstoffs?",
+     "auswahl": [
+      "0,21 bar",
+      "1,05 bar",
+      "1,16 bar",
+      "5,00 bar"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Partialdruck = Molanteil mal Gesamtdruck.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Ideales Gas: $p_i = \\psi_i\\,p$ mit dem **Mol**anteil ψ.\n\n$$p_{O_2} = 0{,}21\\cdot 5 = 1{,}05\\ \\text{bar}$$\n\n**Woher die falschen Werte kommen**\n\n- **0,21 bar:** Das ist der Molanteil. Er muss noch mit dem Gesamtdruck multipliziert werden.\n- **1,16 bar:** Hier steckt der Massenanteil 23,2 % drin. Für den Partialdruck zählt der Molanteil.\n- **5,00 bar:** Das ist der Gesamtdruck. Er ist die Summe aller Partialdrücke."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Zwei verschiedene ideale Gase mit gleichem T und p werden isoliert miteinander gemischt. p bleibt gleich. Was stimmt?",
+     "auswahl": [
+      "Die Temperatur bleibt gleich.",
+      "Die Entropie nimmt zu, obwohl keine Wärme fließt.",
+      "Das Gesamtvolumen nimmt zu.",
+      "Die Gibbs-Energie bleibt gleich."
+     ],
+     "richtig": [
+      0,
+      1
+     ],
+     "ergebnis": "U, H und V addieren sich einfach, S bekommt einen Zuschlag, F und G sinken.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Die Temperatur bleibt gleich.* Ohne Kräfte zwischen den Teilchen gibt es keine Mischungswärme.\n- **Richtig:** *Die Entropie nimmt zu, obwohl keine Wärme fließt.* Um $-n R_m\\sum\\psi_i\\ln\\psi_i$. Jedes Gas verteilt sich auf das ganze Volumen, sein Partialdruck sinkt.\n- **Falsch:** *Das Gesamtvolumen nimmt zu.* Bei idealen Gasen addieren sich die Volumen einfach. Es ist vorher und nachher gleich.\n- **Falsch:** *Die Gibbs-Energie bleibt gleich.* G = H − TS. H bleibt, S steigt, also sinkt G. Deshalb mischen sich Gase von selbst."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Aussagen vergleichen",
+     "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Mischt man zwei Portionen **desselben** Gases mit gleichem T und p, dann nimmt die Entropie zu.\n\n**II.** Mischt man **Stickstoff und Sauerstoff** mit gleichem T und p, dann nimmt die Entropie zu.",
+     "auswahl": [
+      "Nur Aussage I ist wahr.",
+      "Nur Aussage II ist wahr.",
+      "Beide Aussagen sind wahr.",
+      "Keine der beiden ist wahr."
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Mischungsentropie gibt es nur bei verschiedenen Stoffen (oder verschiedenen Zuständen).",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Aussage I ist falsch.** Vorher und nachher ist der Zustand derselbe. Man kann die Trennwand wieder einsetzen, ohne dass sich etwas geändert hat.\n- **Aussage II ist wahr.** Trennen kostet Arbeit, also ist das Mischen irreversibel."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Die Phasenregel lautet F = N + 2 − P (N Komponenten, P Phasen). Was folgt daraus?",
+     "auswahl": [
+      "Ein siedender Reinstoff hat zwei Freiheitsgrade.",
+      "Ein siedendes Zweistoffgemisch hat nur einen Freiheitsgrad.",
+      "Ein einphasiger Reinstoff hat zwei Freiheitsgrade.",
+      "Ein Reinstoff am Tripelpunkt hat keinen Freiheitsgrad."
+     ],
+     "richtig": [
+      2,
+      3
+     ],
+     "ergebnis": "F zählt, wie viele intensive Größen du frei wählen darfst, ohne dass eine Phase verschwindet.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Ein siedender Reinstoff hat zwei Freiheitsgrade.* 1 + 2 − 2 = 1. Mit T liegt p fest.\n- **Falsch:** *Ein siedendes Zweistoffgemisch hat nur einen Freiheitsgrad.* 2 + 2 − 2 = 2. Bei festem Druck hängt die Siedetemperatur noch von der Zusammensetzung ab.\n- **Richtig:** *Ein einphasiger Reinstoff hat zwei Freiheitsgrade.* 1 + 2 − 1 = 2, zum Beispiel T und p.\n- **Richtig:** *Ein Reinstoff am Tripelpunkt hat keinen Freiheitsgrad.* 1 + 2 − 3 = 0. Deshalb ist der Tripelpunkt von Wasser ein so guter Fixpunkt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wahr/Falsch",
+     "aufgabe": "Wahr oder falsch?\n\nEin Ethanol-Wasser-Gemisch beliebiger Zusammensetzung verdampft bei 1 bar vollständig bei einer einzigen festen Temperatur.",
+     "auswahl": [
+      "Wahr",
+      "Falsch"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Gemische haben einen Siedebereich. Nur ein Azeotrop siedet wie ein Reinstoff.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Das gilt nur für Reinstoffe. Bei Gemischen verdampft der leichter siedende Stoff bevorzugt. Die restliche Flüssigkeit wird reicher am schwerer siedenden Stoff, und die Temperatur steigt während des Verdampfens. Es gibt einen **Siedebereich** zwischen Siede- und Taulinie.\n\nAusnahme ist das **Azeotrop**: Bei dieser einen Zusammensetzung hat der Dampf dieselbe Zusammensetzung wie die Flüssigkeit."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mini-Rechnung",
+     "aufgabe": "Ein Gasgemisch besteht **je zur Hälfte der Masse** aus Helium (M = 4 g/mol) und Stickstoff (M = 28 g/mol). Wie groß ist der Molanteil von Helium?",
+     "auswahl": [
+      "12,5 %",
+      "50,0 %",
+      "87,5 %",
+      "98,0 %"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "Leichte Moleküle haben bei gleicher Masse viel mehr Mole.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Nimm 1 kg Gemisch: 500 g He sind $500/4 = 125$ mol, 500 g N₂ sind $500/28 = 17{,}9$ mol.\n\n$$\\psi_{He} = \\frac{125}{125 + 17{,}9} = 87{,}5\\ \\%$$\n\nDie Molmasse des Gemischs ist damit nur 7 g/mol.\n\n**Woher die falschen Werte kommen**\n\n- **12,5 %:** Das ist der Molanteil des Stickstoffs.\n- **50,0 %:** Massenanteil und Molanteil sind nur bei gleicher Molmasse gleich.\n- **98,0 %:** Hier geht das Verhältnis der Molmassen doppelt ein. Richtig ist einmal: 7 : 1."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Diagramm lesen",
+     "aufgabe": "Siedediagramm eines Zweistoffgemischs bei konstantem Druck.\n\n![T über Molanteil von B mit Siede- und Taulinie, Gebiete I und II, Punkte F und D](img/TQ08-siedelinse.svg)\n\nWas stimmt?",
+     "auswahl": [
+      "B ist die leichter siedende Komponente.",
+      "Zwischen den Linien liegt der Stoff fest und flüssig vor.",
+      "In Gebiet II liegt nur Dampf vor.",
+      "Bei der Temperatur $T^*$ enthält der Dampf mehr B als die Flüssigkeit.",
+      "Die obere der beiden Linien ist die Siedelinie."
+     ],
+     "richtig": [
+      0,
+      2,
+      3
+     ],
+     "ergebnis": "Waagerecht bei $T^*$ gehen: links die Flüssigkeit (Siedelinie), rechts der Dampf (Taulinie).",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *B ist die leichter siedende Komponente.* Bei ψ = 1 (reines B) ist die Siedetemperatur kleiner.\n- **Falsch:** *Zwischen den Linien liegt der Stoff fest und flüssig vor.* Dort sind Flüssigkeit und Dampf im Gleichgewicht, mit verschiedenen Zusammensetzungen.\n- **Richtig:** *In Gebiet II liegt nur Dampf vor.* Oberhalb der Taulinie ist alles verdampft.\n- **Richtig:** *Bei der Temperatur $T^*$ enthält der Dampf mehr B als die Flüssigkeit.* F liegt bei etwa 0,4, D bei etwa 0,6. Darauf beruht die Destillation.\n- **Falsch:** *Die obere der beiden Linien ist die Siedelinie.* Oben liegt die Taulinie. Von unten kommend trifft man zuerst die Siedelinie: erste Dampfblase."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mehrfachauswahl",
+     "aufgabe": "Was sagt eine **Exzessgröße** über ein Gemisch aus?",
+     "auswahl": [
+      "Sie ist bei sehr ähnlichen Molekülen besonders groß.",
+      "Sie ist die Abweichung vom Verhalten einer idealen Mischung.",
+      "Sie ist dasselbe wie die Mischungsentropie.",
+      "Sie ist bei Mischungen idealer Gase null."
+     ],
+     "richtig": [
+      1,
+      3
+     ],
+     "ergebnis": "Exzess = real minus ideal gemischt. Ursache sind ungleiche Kräfte zwischen den Molekülen.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Sie ist bei sehr ähnlichen Molekülen besonders groß.* Klein ist sie dann, etwa bei Stickstoff und Sauerstoff. Groß wird sie bei ungleichen Molekülen wie Öl und Kältemittel.\n- **Richtig:** *Sie ist die Abweichung vom Verhalten einer idealen Mischung.* Reale Mischung = Summe der Reinstoffe + ideale Mischungsgröße + Exzessgröße.\n- **Falsch:** *Sie ist dasselbe wie die Mischungsentropie.* Die ideale Mischungsentropie gehört schon zur idealen Mischung. Exzess ist erst, was darüber hinausgeht.\n- **Richtig:** *Sie ist bei Mischungen idealer Gase null.* Ohne Wechselwirkungen gibt es keine Abweichung."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

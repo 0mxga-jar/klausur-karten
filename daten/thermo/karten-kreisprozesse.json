@@ -1,0 +1,335 @@
+{
+ "art": "karten",
+ "id": "thermo-kreisprozesse",
+ "name": "Kreisprozesse",
+ "reihenfolge": 5,
+ "standard": true,
+ "karten": [
+  {
+   "id": "TZ01",
+   "gruppe": "Grundlagen",
+   "frage": "Rechtsläufig oder linksläufig: Woran erkennst du es, und was bedeutet es?",
+   "antwort": "![Zwei Kreisprozesse im p,v-Diagramm](img/TZ-umlauf.svg)\n\n- **Rechts herum** (Uhrzeigersinn): gibt Arbeit ab. Motor, Dampfkraftwerk, Gasturbine.\n- **Links herum:** nimmt Arbeit auf. Wärmepumpe, Kühlschrank.\n\n**Warum?** Rechtsläufig wird bei hohem Druck ausgedehnt und bei niedrigem verdichtet. Es kommt mehr Arbeit heraus, als hineingeht. Die eingeschlossene Fläche ist die Nettoarbeit.\n\n**Das gilt in $p,v$ und $T,s$ genauso.** Im $T,s$ heißt rechts herum: heiß hinein, kalt hinaus.\n\n**Immer:** $\\sum w=-\\sum q$, weil nach einer Runde alles beim Alten ist.",
+   "fehler": [
+    "Die Umlaufrichtung im log $p,h$-Diagramm vergessen. Dort läuft die Wärmepumpe gegen den Uhrzeigersinn."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TZ02",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "Nenne die vier Bauteile einer Wärmepumpe in der richtigen Reihenfolge, mit Zustandsnummern.",
+   "antwort": "![Anlagenschema der Wärmepumpe](img/TZ-wp-schema.svg)\n\n1. **Verdichter** (1→2): braucht die Leistung $P$\n2. **Kondensator** (2→3): gibt Heizwärme ab, hoher Druck\n3. **Drossel** (3→4): Druck fällt, $h$ bleibt\n4. **Verdampfer** (4→1): nimmt Umgebungswärme auf, niedriger Druck\n\n**Merkhilfe:** Zwei Druckstufen, dazwischen Verdichter hinauf und Drossel hinunter. Die Wärmeübertrager liegen auf den Druckstufen.\n\n**Welcher Übertrager ist der Kondensator?** Der direkt nach dem Verdichter. Beim Kühlschrank ist das das warme Gitter hinten, beim Haus der Anschluss an die Heizung.",
+   "fehler": [
+    "Die Nummerierung aus dem Kopf benutzen. In der Klausur gelten die Nummern der Skizze, mit innerem Wärmeübertrager sind es sechs."
+   ],
+   "info": "Grundschema, 4 von 4 TUB"
+  },
+  {
+   "id": "TZ03",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "Zeichne die Wärmepumpe ins log $p,h$-Diagramm. Was bringt Punkte?",
+   "antwort": "![Kreisprozess im log p,h-Diagramm](img/TZ-wp-logph.svg)\n\n**So gehst du vor:**\n\n1. Achsen beschriften: $\\log p$ über $h$\n2. Dom mit Siedelinie, Taulinie, kritischem Punkt\n3. zwei waagerechte Linien: $p_{Verdampfer}$, $p_{Kondensator}$\n4. Punkt 3 auf die Siedelinie oben, **senkrecht** herunter zu 4\n5. Punkt 1 knapp rechts der Taulinie unten\n6. 1→2 nach rechts oben, 2s links von 2\n\n**Warum ist das Diagramm so beliebt?** Alle Leistungen sind waagerechte Strecken: $h_2-h_3$ heizt, $h_1-h_4$ kommt aus der Umgebung, $h_2-h_1$ kostet Strom.\n\n**Punkte:** Achsen, Dom, jeder Zustand und jede Linie je 0,5 P.",
+   "pflicht": [
+    "Achsenbeschriftung",
+    "Siede- und Taulinie",
+    "Drossel senkrecht",
+    "2 rechts von 2s"
+   ],
+   "fehler": [
+    "Drossel schräg gezeichnet.",
+    "Zustand 1 im Nassdampfgebiet, obwohl überhitzt wird."
+   ],
+   "info": "log p,h in 18 Klausuraufgaben"
+  },
+  {
+   "id": "TZ04",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "Wie sieht derselbe Wärmepumpenprozess im $T,s$-Diagramm aus?",
+   "antwort": "![Kreisprozess im T,s-Diagramm](img/TZ-wp-ts.svg)\n\n- **1→2** schräg nach rechts oben (2s wäre senkrecht)\n- **2→3** erst abkühlen bis zur Taulinie, dann waagerecht (kondensieren)\n- **3→4** nach unten rechts: $s$ steigt, $h$ bleibt. Das ist eine gekrümmte Linie, **nicht** senkrecht.\n- **4→1** waagerecht durch das Nassdampfgebiet, am Ende ein kurzes Stück hoch (Überhitzung)\n\n**Unterschied zum log $p,h$:** Dort ist die Drossel senkrecht und die Verdichtung schräg. Hier ist die ideale Verdichtung senkrecht und die Drossel schräg.\n\n**Wärme ablesen:** Die Fläche unter 2→3 bis zur Achse (bei 0 K) ist die Heizwärme.",
+   "fehler": [
+    "Drossel senkrecht nach unten zeichnen. Das wäre eine ideale Turbine."
+   ],
+   "info": "T,s in 48 Klausuraufgaben"
+  },
+  {
+   "id": "TZ05",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "Welche Energiebilanz gehört zu welchem Bauteil der Wärmepumpe?",
+   "antwort": "| Bauteil | Bilanz | Zahl |\n|---|---|---|\n| Verdichter | $w_t=h_2-h_1$ | 85,5 |\n| Kondensator | $q=h_3-h_2$ | −341,5 |\n| Drossel | $h_4=h_3$ | 0 |\n| Verdampfer | $q=h_1-h_4$ | 256,0 |\n\n(kJ/kg, Propan −5/45 °C, 5 K überhitzt, $\\eta_{sV}=0{,}75$)\n\n**Probe:** Die Summe muss null sein: $85{,}5-341{,}5+256{,}0=0$.\n\n**Warum überall $\\Delta h$?** Jedes Bauteil ist ein stationärer Fließprozess. Entweder fehlt die Wärme oder die Arbeit, also bleibt immer nur $\\Delta h$ übrig.\n\n**Mal $\\dot m$** gibt die Leistung in kW. Ein einziger bekannter Wert (Heizleistung, Kühllast) liefert $\\dot m$, und damit alles andere.",
+   "fehler": [
+    "Den Kondensator nur mit $h''-h'$ rechnen. Er muss zuerst das Heißgas abkühlen, also ab $h_2$."
+   ],
+   "info": "Grundgerüst jeder Aufgabe"
+  },
+  {
+   "id": "TZ06",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "Wie legen Außenluft und Heizwasser die beiden Drücke fest?",
+   "antwort": "![Temperaturniveaus der Wärmepumpe](img/TZ-druckniveaus.svg)\n\n$$T_0=T_{Quelle}-\\Delta T\\qquad T_K=T_{Senke}+\\Delta T$$\n\nDann $p_0$ und $p_K$ in der Sättigungstabelle ablesen.\n\n**Warum so herum?** Wärme fließt nur von warm nach kalt. Das Kältemittel muss unten kälter sein als die Luft und oben wärmer als das Wasser.\n\n**Im Nassdampfgebiet** gehört zu jeder Temperatur genau ein Druck. Deshalb stellst du mit dem Druck die Temperatur ein. Das ist der ganze Trick der Maschine.\n\n**Achtung beim Kondensator:** Liegt der engste Punkt am Taupunkt statt am Ende, muss $T_K$ entsprechend gewählt werden.",
+   "fehler": [
+    "$\\Delta T$ auf beiden Seiten in die gleiche Richtung abziehen."
+   ],
+   "info": "in 15 von 83 Aufgaben"
+  },
+  {
+   "id": "TZ07",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "Nutzen und Aufwand: Wie lauten $\\varepsilon_{WP}$ und $\\varepsilon_K$, und wie hängen sie zusammen?",
+   "antwort": "$$\\varepsilon_{WP}=\\frac{|\\dot Q_H|}P\\qquad\\varepsilon_K=\\frac{\\dot Q_0}P$$\n\nBeim selben Prozess gilt $\\varepsilon_{WP}=\\varepsilon_K+1$.\n\n**Warum genau $+1$?** Die Heizwärme ist Umgebungswärme plus Verdichterleistung: $|\\dot Q_H|=\\dot Q_0+P$. Durch $P$ teilen, fertig.\n\n**Beispiel Propan −5/45 °C:** $\\varepsilon_{WP}=\\frac{341{,}5}{85{,}5}=3{,}99$, $\\varepsilon_K=2{,}99$.\n\n**Über 1 ist kein Verstoß gegen den 1. Hauptsatz.** Es wird Wärme verschoben, nicht erzeugt. Deshalb heißt es auch nicht Wirkungsgrad.\n\n**Kleiner als 1** kann $\\varepsilon_{WP}$ nicht werden. Selbst die schlechteste Wärmepumpe heizt so gut wie ein Heizstab.",
+   "pflicht": [
+    "Nutzen durch Aufwand",
+    "$\\varepsilon_{WP}=\\varepsilon_K+1$"
+   ],
+   "fehler": [
+    "$\\varepsilon_K=\\frac{\\dot Q_0}{\\dot Q_H}$. Im Nenner steht immer das, was du bezahlst."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TZ08",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "Größte mögliche Leistungszahl: Formel und Zahlenbeispiel?",
+   "antwort": "$$\\varepsilon_{WP,rev}=\\frac{T_H}{T_H-T_a}\\qquad\\varepsilon_{K,rev}=\\frac{T_K}{T_a-T_K}$$\n\nAlles in Kelvin.\n\n**Beispiel:** Heizen mit 45 °C bei −5 °C Quelle:\n\n$$\\varepsilon_{rev}=\\frac{318}{50}=6{,}36$$\n\nDie echte Maschine mit $\\eta_{sV}=0{,}75$ und Drossel schafft 4,0.\n\n**Gefrierschrank gegen Kühlschrank** (Raum 20 °C): −18 °C gibt $\\frac{255}{38}=6{,}7$, +5 °C gibt $\\frac{278}{15}=18{,}5$. Tiefer kühlen ist viel teurer.\n\n**Der Unterschied im Nenner bestimmt alles.** Jedes Kelvin weniger Temperaturhub bringt etwa 2 bis 3 % bessere Leistungszahl.",
+   "fehler": [
+    "Gefrierschrank mit höherer Leistungszahl ankreuzen.",
+    "Im Zähler die falsche Temperatur. Es steht immer die Temperatur der **Nutzseite** oben."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TZ09",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "Kältemaschine mit drei Aufgaben: Wie kommst du zum Massenstrom?",
+   "antwort": "**Über die eine Leistung, die du kennst:**\n\n- **Kühllast bekannt:** $\\dot m=\\frac{\\dot Q_0}{h_1-h_4}$\n- **Heizleistung bekannt:** $\\dot m=\\frac{|\\dot Q_H|}{h_2-h_3}$\n- **Verdichterleistung bekannt:** $\\dot m=\\frac P{h_2-h_1}$\n- **Hubvolumen bekannt:** $\\dot m=\\rho_1V_{Hub}\\,n$\n\n**Kühllast muss oft erst bilanziert werden:** Wärme durch die Wände + Abwärme von Geräten und Menschen + Abkühlen der Ware (+ Schmelzwärme beim Gefrieren).\n\n**Heizlast genauso:** Verluste des Hauses − Gewinne (Sonne, Geräte, Menschen).\n\n**Beispiel:** 5 kW Kühllast, $h_1-h_4=256$ kJ/kg: $\\dot m=19{,}5$ g/s.",
+   "fehler": [
+    "Die Gewinne beim Heizen addieren statt abziehen."
+   ],
+   "info": "in jeder Kälteaufgabe"
+  },
+  {
+   "id": "TZ18",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "CO₂ als Kältemittel: Was ist im Diagramm anders?",
+   "antwort": "![Überkritischer CO₂-Prozess](img/TZ-co2.svg)\n\n**Der hohe Druck liegt über dem kritischen Punkt (73,8 bar, 31 °C).** Es gibt dort kein Kondensieren, nur ein gleitendes Abkühlen. Der Wärmeübertrager heißt deshalb **Gaskühler**.\n\n**Folgen für die Rechnung:**\n\n- $p_{hoch}$ und $T_3$ sind unabhängig voneinander und beide gegeben.\n- $h_3$ aus der Tabelle für überkritisches CO₂, nicht $h'$.\n- Die Drossel geht wie immer senkrecht, $h_4=h_3$.\n\n**Vorteil:** Die Temperatur gleitet, das passt gut zu Warmwasser, das von 10 auf 60 °C erwärmt wird. Kleinere Temperaturdifferenz, weniger Exergieverlust.\n\n**Nachteil:** sehr hohe Drücke, starke Drosselverluste.",
+   "fehler": [
+    "Auf der Hochdruckseite $T$ und $p$ als gekoppelt behandeln."
+   ],
+   "info": "kam 1× vor (Pad. 2014)"
+  },
+  {
+   "id": "TZ19",
+   "gruppe": "Wärmepumpe und Kälte",
+   "frage": "Umschaltbare Anlage, im Winter Heizung, im Sommer Klimaanlage: Was vertauscht sich?",
+   "antwort": "**Die Wärmeübertrager tauschen die Rolle, Verdichter und Drossel bleiben.**\n\n| | Winter | Sommer |\n|---|---|---|\n| innen | Kondensator | Verdampfer |\n| außen | Verdampfer | Kondensator |\n| Nutzen | $\\lvert\\dot Q_H\\rvert$ | $\\dot Q_0$ |\n| Kennzahl | $\\varepsilon_{WP}$ | $\\varepsilon_K$ |\n\nEin Vierwegeventil dreht den Strom um.\n\n**Druckniveaus neu bestimmen:** Im Sommer ist außen 35 °C, also dort kondensieren (etwa 45 °C), innen verdampfen (etwa 5 °C).\n\n**Warum ist Kühlen im Sommer oft leichter?** Der Temperaturhub zwischen Raum und Außenluft ist kleiner als im Winter. Dafür zählt die Verdichterleistung nicht zum Nutzen.",
+   "fehler": [
+    "Im Sommer weiter $\\varepsilon_{WP}$ ausrechnen."
+   ],
+   "info": "kam 1× vor (Pad. 2017)"
+  },
+  {
+   "id": "TZ10",
+   "gruppe": "Wärmepumpe verbessern",
+   "frage": "Warum überhitzt man den Dampf vor dem Verdichter, und was kostet das?",
+   "antwort": "**Damit kein Tropfen in den Verdichter kommt.** Flüssigkeit lässt sich nicht zusammendrücken, sie beschädigt Ventile und Kolben (Flüssigkeitsschlag).\n\n![Unterkühlung und Überhitzung](img/TZ-unterkuehlung.svg)\n\n**Nachteile:**\n\n- Der Dampf ist wärmer und hat mehr Volumen, also $\\rho_1$ kleiner und weniger Massenstrom.\n- $h_2$ und $T_2$ steigen, die Verdichtung kostet mehr pro Kilogramm.\n\n**Nützlich ist die Überhitzung,** wenn ihre Wärme aus der Umgebung oder dem Kühlraum kommt. Kommt sie aus der warmen Leitung, kostet sie nur.\n\n**Üblich** sind 5 bis 10 K. In der Aufgabe heißt das: Zustand 1 in der Heißdampftabelle bei $p_0$ und $T_0+5$ K.",
+   "pflicht": [
+    "Schutz vor Flüssigkeitstropfen"
+   ],
+   "fehler": [
+    "„Überhitzung verbessert immer die Leistungszahl.“ Meist kaum oder gar nicht."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TZ11",
+   "gruppe": "Wärmepumpe verbessern",
+   "frage": "Was bringt Unterkühlung vor der Drossel?",
+   "antwort": "**Mehr Kälteleistung pro Kilogramm, ohne dass der Verdichter mehr arbeitet.**\n\nPunkt 3 rückt nach links, also auch 4. Nach der Drossel ist weniger Dampf da ($x_4$ kleiner), es kann mehr verdampfen.\n\n**Beispiel Propan**, 10 K Unterkühlung bei 45 °C:\n\n- $h_3$ sinkt von 321,8 auf 292,8 kJ/kg\n- $x_4$ sinkt von 0,35 auf 0,28\n- $\\varepsilon_{WP}$ steigt von 3,99 auf 4,33\n\n**Grenze:** Das Kältemittel kann nicht kälter werden als das Heizwasser, das es kühlt.\n\n**In der Tabelle:** $h_{3}\\approx h'(T_3)$, also einfach bei der tieferen Temperatur ablesen.",
+   "fehler": [
+    "$h_3$ auf der Siedelinie lassen, obwohl Unterkühlung gegeben ist."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TZ12",
+   "gruppe": "Wärmepumpe verbessern",
+   "frage": "Innerer Wärmeübertrager: Wo sitzt er, welche Bilanz gilt, wann lohnt er sich?",
+   "antwort": "![Prozess mit innerem Wärmeübertrager](img/TZ-ihx.svg)\n\n**Er verbindet die warme Flüssigkeit (3→4) mit dem kalten Sauggas (6→1).**\n\n$$h_3-h_4=h_1-h_6$$\n\nGleicher Massenstrom, also fällt er heraus.\n\n**Vorteil:** Unterkühlung und Überhitzung auf einmal, sicherer Schutz vor Tropfen, weniger Dampf nach der Drossel.\n\n**Nachteil:** Das Sauggas ist wärmer, die Verdichtung kostet mehr und endet heißer.\n\n**Lohnt sich** bei Stoffen, deren Taulinie überhängt (zum Beispiel R1234ze, Isobutan) oder bei großem Druckverhältnis. Bei Ammoniak schadet er, weil das Heißgas zu heiß wird.",
+   "fehler": [
+    "$T_3-T_4=T_1-T_6$ setzen. Gleich sind die Enthalpiedifferenzen.",
+    "Vergessen, dass der Verdampfer dann bei 6 endet und nicht bei 1."
+   ],
+   "info": "SoSe 2024, TUB 2019, Pad. 2014"
+  },
+  {
+   "id": "TZ13",
+   "gruppe": "Wärmepumpe verbessern",
+   "frage": "Warum nimmt man eine Drossel und keine Turbine?",
+   "antwort": "**Weil aus Flüssigkeit kaum Arbeit herauszuholen ist und die Drossel fast nichts kostet.**\n\n$w_t=\\int v\\,dp$, und $v$ ist bei Flüssigkeit winzig. Erst wenn ein Teil verdampft ist, käme etwas heraus.\n\n**Beispiel Propan 45 → −5 °C:** Eine ideale Turbine brächte 13,5 kJ/kg, der Verdichter braucht 85,5 kJ/kg.\n\n**Dazu kommt:** Eine Turbine im Nassdampf leidet unter Tropfen und Gasblasen, ist teuer und braucht Wartung. Ein Ventil nicht.\n\n**Exergetisch** ist die Drossel trotzdem ein Verlust: $\\dot E_V=\\dot m\\,T_a\\,(s_4-s_3)$. Je größer der Temperaturhub, desto mehr.\n\n**Wäre eine Turbine da,** würde sich auch $h_4$ verringern, und der Verdampfer könnte mehr aufnehmen.",
+   "pflicht": [
+    "billig und wartungsfrei",
+    "Flüssigkeit liefert wenig Arbeit"
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TZ14",
+   "gruppe": "Wärmepumpe verbessern",
+   "frage": "Was passiert, wenn der Temperaturhub größer wird, zum Beispiel an einem kalten Tag?",
+   "antwort": "![Prozess mit höherer Kondensationstemperatur](img/TZ-druckverhaeltnis.svg)\n\n**Alles wird schlechter, gleich dreifach:**\n\n1. Das Druckverhältnis steigt, also mehr Verdichterarbeit pro Kilogramm.\n2. $x_4$ steigt, also weniger Aufnahme im Verdampfer.\n3. Das Heißgas wird heißer. Über etwa 100 bis 120 °C zersetzt sich das Öl.\n\n**Zahlen, Propan, $\\eta_{sV}=0{,}75$:** 45 °C Kondensation gibt $\\varepsilon=3{,}99$, 65 °C nur noch 2,72.\n\n**Und bei Frost** wird zusätzlich das Sauggas dünner ($\\rho_1$ kleiner), die Heizleistung sinkt genau dann, wenn man sie braucht. Deshalb haben viele Anlagen einen Heizstab.\n\n**Gegenmittel:** niedrige Vorlauftemperatur (Fußbodenheizung), wärmere Quelle (Erdreich), zwei Stufen.",
+   "info": "Textfrage in mehreren Klausuren"
+  },
+  {
+   "id": "TZ15",
+   "gruppe": "Wärmepumpe verbessern",
+   "frage": "Nenne drei Maßnahmen, die die Leistungszahl einer Wärmepumpe verbessern, mit Begründung.",
+   "antwort": "1. **Temperaturhub verkleinern:** niedrigere Vorlauftemperatur, größere Heizflächen, wärmere Quelle. Weniger Druckverhältnis, weniger Arbeit.\n2. **Kleinere Temperaturdifferenzen** in den Wärmeübertragern (größere Flächen). Wirkt genauso, weil $T_0$ steigt und $T_K$ sinkt.\n3. **Besserer Verdichter** (höheres $\\eta_{sV}$): weniger Arbeit bei gleichem Nutzen.\n\n**Weitere:** Unterkühlung, innerer Wärmeübertrager (je nach Stoff), zwei Stufen mit Zwischenkühlung, Turbine statt Drossel, anderes Kältemittel.\n\n**So antwortest du:** Maßnahme, Wirkung auf den Kreis, Wirkung auf $\\varepsilon$. Ein Satz pro Punkt genügt.\n\n**Beispielsatz:** „Eine größere Verdampferfläche hebt $T_0$ und $p_0$, das Druckverhältnis sinkt, also braucht der Verdichter weniger Leistung.“",
+   "fehler": [
+    "„Mehr Kältemittel“ oder „schneller pumpen“. Das ändert die Leistung, nicht die Leistungszahl."
+   ],
+   "info": "Textaufgabe in SoSe 2024"
+  },
+  {
+   "id": "TZ16",
+   "gruppe": "Wärmepumpe verbessern",
+   "frage": "Warum vereist der Verdampfer im Winter, und was folgt daraus?",
+   "antwort": "**Der Verdampfer ist kälter als die Luft und oft unter 0 °C. Der Wasserdampf der Luft schlägt sich als Reif nieder.**\n\n**Folgen der Reihe nach:**\n\n1. Reif verstopft die Lamellen, weniger Luft strömt durch.\n2. Eis dämmt, die Wärme kommt schlechter durch.\n3. Das Kältemittel muss noch kälter werden, um genug aufzunehmen: $p_0$ sinkt.\n4. Druckverhältnis steigt, $\\varepsilon$ sinkt, Heizleistung sinkt.\n\n**Gegenmittel:** Abtauen, meist durch Umschalten des Kreislaufs (der Verdampfer wird kurz zum Kondensator).\n\n**Antwort in einem Satz:** Schlechterer Wärmeübergang senkt die Verdampfungstemperatur und damit die Leistungszahl.",
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TZ17",
+   "gruppe": "Wärmepumpe verbessern",
+   "frage": "Zweistufig mit Mitteldruckbehälter: Wozu, und wie findest du die beiden Massenströme?",
+   "antwort": "![Zweistufiger Prozess im log p,h-Diagramm](img/TZ-zweistufig.svg)\n\n**Wozu?** Bei großem Temperaturhub wird einstufig das Heißgas zu heiß und $x$ nach der Drossel zu groß. Zwei Stufen kühlen zwischendurch und lassen den Drosseldampf gleich oben.\n\n**Bilanz um den Behälter** (außen adiabat):\n\n$$\\dot m_{ND}\\,(h_2-h_7)=\\dot m_{HD}\\,(h_3-h_6)$$\n\nIm Behälter ist alles gesättigt: $h_3=h''$, $h_7=h'$ bei $p_M$.\n\n**So läuft die Aufgabe:** $\\dot m_{ND}$ aus der Kühllast, $\\dot m_{HD}$ aus dem Behälter, dann beide Verdichter einzeln.\n\n$$P=\\dot m_{ND}(h_2-h_1)+\\dot m_{HD}(h_4-h_3)$$\n\n**Mitteldruck,** wenn frei: $p_M=\\sqrt{p_0\\,p_K}$.",
+   "fehler": [
+    "Mit einem einzigen $\\dot m$ rechnen. Durch die Hochdruckstufe fließt mehr."
+   ],
+   "info": "4 von 17 (Pad. Teil 2)"
+  },
+  {
+   "id": "TZ20",
+   "gruppe": "Dampfkraft",
+   "frage": "Dampfkraftprozess: vier Schritte, Bauteile, $T,s$-Diagramm?",
+   "antwort": "![Dampfkraftprozess im T,s-Diagramm](img/TZ-dkp-ts.svg)\n\n1. **1→2 Pumpe:** Wasser auf hohen Druck, kostet wenig\n2. **2→3 Dampferzeuger:** vorwärmen, verdampfen, überhitzen (isobar)\n3. **3→4 Turbine:** gibt Leistung ab\n4. **4→1 Kondensator:** zurück zu siedendem Wasser (isobar, isotherm)\n\n**Zeichnen:** Punkt 1 auf die Siedelinie unten. Punkt 2 praktisch darüber (1 und 2 fallen im Bild zusammen). Die Isobare läuft an der Siedelinie hoch, waagerecht durch das Nassdampfgebiet, dann steil nach oben zu 3. Von 3 nach unten: 4s senkrecht, 4 etwas rechts davon.\n\n**Gleich wie Joule,** nur mit Phasenwechsel: zwei Isobaren, zwei (ideale) Isentropen.",
+   "pflicht": [
+    "4 rechts von 4s",
+    "waagerechter Teil im Nassdampf"
+   ],
+   "fehler": [
+    "Punkt 4 als Sattdampf annehmen. $x_4$ muss man ausrechnen."
+   ],
+   "info": "T,s fast in jeder Aufgabe"
+  },
+  {
+   "id": "TZ21",
+   "gruppe": "Dampfkraft",
+   "frage": "Welche Bilanz gehört zu welchem Bauteil im Dampfkraftwerk? Mit Zahlen.",
+   "antwort": "![Anlagenschema Dampfkraftwerk](img/TZ-dkp-schema.svg)\n\n| Bauteil | Bilanz | kJ/kg |\n|---|---|---|\n| Pumpe | $h_2-h_1$ | +10 |\n| Dampferzeuger | $h_3-h_2$ | +3227 |\n| Turbine | $h_4-h_3$ | −1159 |\n| Kondensator | $h_1-h_4$ | −2078 |\n\n(100 bar, 500 °C, 0,05 bar, $\\eta_{sT}=0{,}85$)\n\n**Nutzarbeit:** $1159-10=1149$ kJ/kg, $\\eta_{th}=\\frac{1149}{3227}=0{,}356$.\n\n**Auffällig:** Zwei Drittel der Wärme gehen in den Kondensator. Trotzdem ist das kein schlechtes Kraftwerk: Die Abwärme hat nur 33 °C und ist fast wertlos.\n\n**$x_4=0{,}86$:** Etwa 14 % des Dampfs sind Wasser. Für echte Schaufeln ist das schon an der Grenze, deshalb wird zwischenüberhitzt.",
+   "fehler": [
+    "In $\\eta_{th}$ die Pumpe im Zähler vergessen oder im Nenner $h_3-h_1$ nehmen."
+   ],
+   "info": "Grundgerüst Dampfkraft"
+  },
+  {
+   "id": "TZ22",
+   "gruppe": "Dampfkraft",
+   "frage": "Wie kommst du Schritt für Schritt zu $h_4$ am Turbinenaustritt?",
+   "antwort": "**$s_3$ mitnehmen, unten $x_{4s}$ bestimmen, Wirkungsgrad anwenden.**\n\n1. $s_3=6{,}599$ kJ/(kg K) ablesen (100 bar, 500 °C)\n2. Bei 0,05 bar: $s'=0{,}476$, $s''=8{,}394$\n\n$$x_{4s}=\\frac{6{,}599-0{,}476}{8{,}394-0{,}476}=0{,}773$$\n\n3. $h_{4s}=h'+x_{4s}\\,\\Delta h_v=2012$ kJ/kg\n4. $h_4=h_3-0{,}85\\,(h_3-h_{4s})=2216$ kJ/kg\n5. $x_4=\\frac{h_4-h'}{\\Delta h_v}=0{,}858$\n\n**Nass oder überhitzt?** Ist $s_3<s''(p_4)$, liegt 4s im Nassdampf. Danach $h_4$ mit $h''$ vergleichen: Der reale Punkt kann trotzdem schon überhitzt sein.\n\n**$p_4$ und $T_4$** ändern sich durch $\\eta_{sT}$ nicht, nur $h_4$ und $x_4$.",
+   "fehler": [
+    "$\\eta_{sT}$ auf $x$ statt auf $h$ anwenden."
+   ],
+   "nachfragen": [
+    {
+     "f": "Rückwärts: $x_{4s}$ und $T_3$ sind gegeben, der Kesseldruck fehlt?",
+     "a": "$s_3=s_{4s}=s'+x_{4s}(s''-s')$ ausrechnen. Dann in der Heißdampftabelle bei $T_3$ zwischen zwei Drücken interpolieren, bis $s$ passt."
+    }
+   ],
+   "info": "in fast allen 18 DKP-Aufgaben"
+  },
+  {
+   "id": "TZ23",
+   "gruppe": "Dampfkraft",
+   "frage": "Was bringt Zwischenüberhitzung?",
+   "antwort": "![Dampfkraft mit Zwischenüberhitzung](img/TZ-zue-ts.svg)\n\n**Zwei Vorteile:**\n\n1. **Trockener Dampf am Ende.** Der Austritt rückt nach rechts, $x$ steigt. Wassertropfen zerschlagen sonst die letzten Schaufeln (Tropfenschlag, Grenze etwa $x>0{,}88$).\n2. **Höherer Wirkungsgrad,** weil die zusätzliche Wärme bei hoher Temperatur kommt und $T_{m,zu}$ steigt.\n\n**Nachteil:** mehr Rohre, mehr Druckverlust, teurer.\n\n**In der Rechnung** kommt ein Term dazu:\n\n$$\\dot Q_{zu}=\\dot m\\,[(h_3-h_2)+(h_5-h_4)]$$\n\nUnd zwei Turbinen: $(h_3-h_4)+(h_5-h_6)$.\n\n**Welcher Zwischendruck?** Oft gegeben, sonst etwa 15 bis 25 % des Frischdampfdrucks.",
+   "pflicht": [
+    "höheres $x$ am Austritt",
+    "höhere Mitteltemperatur"
+   ],
+   "fehler": [
+    "Die zweite Wärmezufuhr im Nenner von $\\eta_{th}$ vergessen."
+   ],
+   "info": "Kurzfrage, 4 Rechenaufgaben"
+  },
+  {
+   "id": "TZ24",
+   "gruppe": "Dampfkraft",
+   "frage": "Wodurch steigt der Wirkungsgrad des Dampfkraftprozesses, und wo sind die Grenzen?",
+   "antwort": "**Alles, was $T_{m,zu}$ anhebt oder die Abwärmetemperatur senkt.**\n\n| Maßnahme | Grenze |\n|---|---|\n| höhere Frischdampftemperatur | Werkstoff, etwa 620 °C |\n| höherer Kesseldruck | Nässe am Austritt |\n| tieferer Kondensatordruck | Kühlwassertemperatur, Nässe |\n| Zwischenüberhitzung | Kosten |\n| Speisewasser vorwärmen mit Anzapfdampf | Kosten |\n\n**Warum hilft Vorwärmen mit eigenem Dampf?** Das kälteste Stück der Wärmezufuhr fällt weg, also steigt $T_{m,zu}$. Es fließt zwar weniger Dampf durch die Turbine, aber der Kessel spart noch mehr Wärme.\n\n**Kontrollsatz:** $\\eta_{th}\\approx1-\\frac{T_{m,ab}}{T_{m,zu}}$. Schau bei jeder Frage nur, was mit diesen beiden Temperaturen passiert.",
+   "fehler": [
+    "„Höherer Kesseldruck macht den Dampf trockener.“ Im Gegenteil, der Austritt wandert nach links."
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
+  },
+  {
+   "id": "TZ25",
+   "gruppe": "Dampfkraft",
+   "frage": "Anzapfdampf und Mischvorwärmer: Wie rechnest du den Teilstrom?",
+   "antwort": "![Mischvorwärmer mit zwei Zuflüssen](img/TZ-mischer.svg)\n\n**Immer zwei Bilanzen um den Mischer:** Masse und Energie. Daraus\n\n$$\\frac{\\dot m_A}{\\dot m}=\\frac{h_M-h_K}{h_A-h_K}$$\n\n**Beispiel:** $h_A=2850$, $h_K=138$, $h_M=640$ kJ/kg gibt $0{,}185$, also knapp ein Fünftel des Dampfs.\n\n**Danach aufpassen:**\n\n- Hochdruckturbine und Kessel: voller $\\dot m$\n- Niederdruckturbine, Kondensator, Pumpe 1: nur $\\dot m-\\dot m_A$\n\n**Wasserabscheider** funktioniert genauso, nur teilt dort $x$ auf: $\\dot m''=x\\,\\dot m$ geht als Dampf weiter, $(1-x)\\,\\dot m$ als siedendes Wasser zurück.",
+   "fehler": [
+    "Nach der Anzapfung überall mit dem vollen Massenstrom weiterrechnen."
+   ],
+   "info": "in 6 Klausuraufgaben, 19–35 P"
+  },
+  {
+   "id": "TZ26",
+   "gruppe": "Dampfkraft",
+   "frage": "ORC mit organischem Arbeitsmittel: Was ist im $T,s$-Diagramm anders als bei Wasser?",
+   "antwort": "![ORC mit Isopentan](img/TZ-orc-ts.svg)\n\n**Die Taulinie hängt über.** Wer bei Sattdampf startet und entspannt, landet im **überhitzten** Gebiet, nicht im Nassdampf.\n\n**Folgen:**\n\n- Kein Tropfenschlag, keine Überhitzung nötig.\n- $h_4$ steht in der Heißdampftabelle, nicht $x_4$ rechnen.\n- Der Dampf ist nach der Turbine noch warm. Deshalb oft ein **innerer Wärmeübertrager**, der damit das Speisemittel vorwärmt.\n\n**Warum überhaupt organisch?** Solche Stoffe sieden schon bei 30 bis 200 °C mit brauchbarem Druck. Damit lohnt sich Wärme aus Abgas, Geothermie oder Motoren, für Wasser wäre der Druck zu klein.\n\n**Zweite Besonderheit:** große Massenströme, weil $\\Delta h_v$ klein ist.",
+   "fehler": [
+    "Aus Gewohnheit $x_{4s}$ ausrechnen. Erst $s_3$ mit $s''(p_4)$ vergleichen."
+   ],
+   "info": "5 ORC-Aufgaben (Paderborn)"
+  },
+  {
+   "id": "TZ27",
+   "gruppe": "Dampfkraft",
+   "frage": "Was ist der Pinch, und wie findest du Dampfstrom und Abgastemperatur?",
+   "antwort": "![Temperaturverlauf im Gegenstrom](img/TZ-pinch.svg)\n\n**Der Pinch ist die engste Stelle zwischen Abgas und Arbeitsmittel.** Beim Verdampfen liegt sie am **Siedebeginn**.\n\n**Vorgehen:**\n\n1. $T_{G,P}=T_s+\\Delta T_{min}$\n2. Bilanz 1, rechts vom Pinch (verdampfen und überhitzen):\n\n$$\\dot m_G\\,c_G\\,(T_{G,ein}-T_{G,P})=\\dot m_D\\,(h_3-h')$$\n\n3. Bilanz 2 über alles, liefert $T_{G,aus}$:\n\n$$\\dot m_G\\,c_G\\,(T_{G,ein}-T_{G,aus})=\\dot m_D\\,(h_3-h_2)$$\n\n**Probe:** Auch am Ein- und Austritt muss das Abgas heißer sein als das Arbeitsmittel.\n\n**Warum nicht einfach $\\Delta T$ kleiner machen?** Dann wächst die Fläche, und irgendwann zahlt man mehr für den Apparat als man spart.",
+   "fehler": [
+    "Die Bilanz 1 bis zum kalten Ende ziehen. Dort stehen zwei Unbekannte drin."
+   ],
+   "info": "in 15 von 83 Aufgaben"
+  },
+  {
+   "id": "TZ28",
+   "gruppe": "Dampfkraft",
+   "frage": "Kraft-Wärme-Kopplung: Welche Wirkungsgrade, und warum liegen sie so weit auseinander?",
+   "antwort": "**Zwei Nutzen: Strom und Heizwärme.**\n\n$$\\eta_{ges}=\\frac{|P|+|\\dot Q_{Heiz}|}{\\dot Q_{zu}}$$\n\n$$\\eta_{ex}=\\frac{|P|+\\left(1-\\frac{T_a}{T_m}\\right)|\\dot Q_{Heiz}|}{\\dot E_{Q,zu}}$$\n\n**Typisch:** Nutzungsgrad 0,85 bis 0,95, $\\eta_{ex}$ deutlich darunter, oft um 0,5.\n\n**Warum?** Der Nutzungsgrad zählt jede Kilowattstunde gleich. Exergetisch ist Fernwärme bei 90 °C nur rund 20 % wert.\n\n**Was ändert sich an der Schaltung?** Der Dampf wird früher aus der Turbine geholt, bei höherem Druck und höherer Temperatur. Man verliert etwas Strom und gewinnt viel Wärme.\n\n**Textantwort, die Punkte bringt:** Beim Vergleich von Anlagen ist $\\eta_{ex}$ fairer, weil er die Qualität der Energie bewertet.",
+   "fehler": [
+    "Im Zähler Wärme und Strom einfach addieren, obwohl nach $\\eta_{ex}$ gefragt ist."
+   ],
+   "info": "in 5 Klausuraufgaben"
+  },
+  {
+   "id": "TZ29",
+   "gruppe": "Gas-Kreisprozesse",
+   "frage": "Gasturbinenprozess (Joule): Bilder und Unterschied zum Dampfkraftprozess?",
+   "antwort": "![Joule-Prozess in p,v und T,s](img/TZ-joule.svg)\n\n**Verdichten, heizen, entspannen, kühlen. Zwei Isobaren, zwei Isentropen,** alles im Gasgebiet.\n\n$$\\eta_{th,rev}=1-\\left(\\frac{p_1}{p_2}\\right)^{\\frac{\\kappa-1}\\kappa}$$\n\n**Beispiel Luft, Druckverhältnis 12:** $0{,}51$.\n\n**Der große Unterschied:** Hier wird **Gas** verdichtet, nicht Wasser. Der Verdichter frisst die Hälfte bis zwei Drittel der Turbinenleistung. Beim Dampfkraftwerk ist es unter 1 %.\n\n**Deshalb** hängt bei der Gasturbine alles an $\\eta_{sV}$ und $\\eta_{sT}$. Beispiel 1200 K, Druckverhältnis 12: Mit beiden auf 0,8 bleiben nur 36 % der idealen Nutzarbeit.\n\n**Vorteile der Gasturbine:** hohe Temperatur möglich, startet schnell, kompakt.",
+   "fehler": [
+    "Druckverlust in der Brennkammer als Arbeit rechnen. Dort ist $w_t=0$."
+   ],
+   "info": "4 Aufgaben (Paderborn)"
+  },
+  {
+   "id": "TZ30",
+   "gruppe": "Gas-Kreisprozesse",
+   "frage": "Otto, Diesel, Seiliger, Stirling: Schritte und Merkmale?",
+   "antwort": "![Otto- und Dieselprozess](img/TZ-motoren.svg)\n\n- **Otto:** isentrop, **isochor** heizen, isentrop, isochor kühlen\n- **Diesel:** isentrop, **isobar** heizen, isentrop, isochor kühlen\n- **Seiliger:** erst isochor, dann isobar heizen\n- **Stirling:** isotherm, isochor, isotherm, isochor, mit Regenerator\n\n**$\\eta_{Otto}=1-\\varepsilon^{1-\\kappa}$** hängt nur von $\\varepsilon$ und $\\kappa$ ab. Wie stark geheizt wird, ist egal.\n\n**Bei gleichem $\\varepsilon$** ist Otto besser. In der Praxis verdichtet der Diesel aber höher, weil er nur Luft verdichtet und nicht klopft.\n\n**Verluste in echt:** Reibung, Wärme an die Wand, Ladungswechsel, unvollständige Verbrennung, Verdichtung nicht reversibel.",
+   "fehler": [
+    "Beim Diesel die Expansion ab $v_2$ rechnen. Sie beginnt bei $v_3$.",
+    "Im $T,s$-Bild Isochore flacher als Isobare zeichnen. Es ist umgekehrt."
+   ],
+   "info": "Kurzfrage, 4 Rechenaufgaben"
+  }
+ ]
+}

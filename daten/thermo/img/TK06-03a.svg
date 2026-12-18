@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#000">
+<rect width="360" height="230" fill="#fff"/>
+<rect x="130" y="73.39999999999999" width="92" height="110.60000000000001" fill="#dcdcdc"/>
+<line x1="130.0" y1="73.4" x2="222.0" y2="73.4" stroke="#000" stroke-width="1.3"/>
+<rect x="130" y="44" width="92" height="140" fill="none" stroke="#000" stroke-width="2"/>
+<line x1="110.0" y1="44.0" x2="110.0" y2="184.0" stroke="#000" stroke-width="1"/>
+<polygon points="110.0,184.2 106.8,176.5 113.2,176.5" fill="#000"/>
+<polygon points="110.0,43.8 113.2,51.5 106.8,51.5" fill="#000"/>
+<text x="104.0" y="119.0" text-anchor="end" font-size="14" fill="#000">H</text>
+<line x1="104.0" y1="44.0" x2="130.0" y2="44.0" stroke="#888" stroke-width="0.8"/>
+<line x1="104.0" y1="184.0" x2="130.0" y2="184.0" stroke="#888" stroke-width="0.8"/>
+<line x1="240.0" y1="73.4" x2="240.0" y2="184.0" stroke="#000" stroke-width="1"/>
+<polygon points="240.0,184.2 236.8,176.5 243.2,176.5" fill="#000"/>
+<polygon points="240.0,73.2 243.2,80.9 236.8,80.9" fill="#000"/>
+<text x="246.0" y="133.7" text-anchor="start" font-size="14" fill="#000">h<tspan dy="4" font-size="11.5">PG</tspan><tspan dy="-4" font-size="14">&#8203;</tspan></text>
+<line x1="222.0" y1="73.4" x2="246.0" y2="73.4" stroke="#888" stroke-width="0.8"/>
+<line x1="222.0" y1="184.0" x2="246.0" y2="184.0" stroke="#888" stroke-width="0.8"/>
+<line x1="130.0" y1="196.0" x2="222.0" y2="196.0" stroke="#000" stroke-width="1"/>
+<polygon points="222.2,196.0 214.5,199.2 214.5,192.8" fill="#000"/>
+<polygon points="129.8,196.0 137.5,192.8 137.5,199.2" fill="#000"/>
+<text x="176.0" y="213.0" text-anchor="middle" font-size="14" fill="#000">d</text>
+<line x1="176.0" y1="44.0" x2="176.0" y2="26.0" stroke="#000" stroke-width="2"/>
+<line x1="176.0" y1="26.0" x2="256.0" y2="26.0" stroke="#000" stroke-width="2"/>
+<polygon points="201.0,19 201.0,33 219.0,19 219.0,33" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<polygon points="266.0,26.0 255.0,30.5 255.0,21.5" fill="#000"/>
+<text x="270.0" y="31.0" text-anchor="start" font-size="14" fill="#000">Armatur</text>
+<text x="176.0" y="63.7" text-anchor="middle" font-size="12.5" fill="#000">Dampf</text>
+<text x="176.0" y="133.7" text-anchor="middle" font-size="12.5" fill="#000">flüssig</text>
+</svg>
