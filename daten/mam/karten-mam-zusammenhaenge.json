@@ -1,0 +1,286 @@
+{
+ "art": "karten",
+ "id": "mam-zusammenhaenge",
+ "name": "Zusammenhänge",
+ "reihenfolge": 9,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MV01",
+   "gruppe": "Das große Bild",
+   "frage": "Warum verraten UV, IR und NMR so verschiedene Dinge, obwohl alle drei nur Licht benutzen?",
+   "antwort": "**Weil verschiedene Teile des Moleküls verschieden viel Energie brauchen, um sich zu ändern.**\n\n| Methode | was sich ändert | Energie je mol |\n|---|---|---|\n| UV/Vis | Elektron springt | ca. 400 kJ |\n| IR | Bindung schwingt | ca. 20 kJ |\n| NMR | Kernspin klappt um | ca. 0,0002 kJ |\n\nStell dir ein Haus vor: UV wirft ein Möbelstück in den nächsten Stock, IR lässt die Wände wackeln, NMR dreht einen Lichtschalter.\n\nDeshalb fragt jede Methode etwas anderes:\n\n- **UV:** Wie groß ist das π-System?\n- **IR:** Welche Bindungen gibt es?\n- **NMR:** Wer sitzt neben wem?\n\n**Die Massenspektrometrie ist anders.** Sie benutzt kein Licht, sondern macht Ionen und wiegt die Bruchstücke.",
+   "nachfragen": [
+    {
+     "f": "Und wozu dann AAS und ICP aus Teil 1?",
+     "a": "Dort geht es auch um Elektronensprünge (UV/Vis), aber in **freien Atomen**. Man fragt nicht „welches Molekül?“, sondern „wie viel von diesem Element?“."
+    }
+   ]
+  },
+  {
+   "id": "MV02",
+   "gruppe": "Das große Bild",
+   "frage": "Was ist der Unterschied zwischen der **Lage** und der **Stärke** eines Signals? Warum hilft dieser Gedanke überall?",
+   "antwort": "**Die Lage sagt, wie viel Energie der Übergang braucht. Die Stärke sagt, wie wahrscheinlich er ist.** Das sind zwei getrennte Fragen mit zwei getrennten Begründungen.\n\n| | Lage kommt von | Stärke kommt von |\n|---|---|---|\n| UV | HOMO–LUMO-Abstand | Überlappung der Orbitale |\n| IR | k und µ | Änderung des Dipolmoments |\n| ¹H-NMR | Elektronendichte am Kern | Zahl der H |\n| AAS | Element | Zahl der Atome |\n\n**In der Klausur** steht in der Frage immer, was gemeint ist: „Warum bei größerer Wellenlänge?“ → Lage. „Warum intensiver?“ → Stärke.\n\nIn WiSe 22/23 gab es 0 Punkte, weil das Dipolmoment als Grund für die **Lage** einer IR-Bande genannt wurde.",
+   "fehler": [
+    "Beide Begründungen mischen: „n→π* liegt bei großer Wellenlänge, weil es verboten ist.“ Verboten erklärt nur, warum die Bande **schwach** ist."
+   ]
+  },
+  {
+   "id": "MV03",
+   "gruppe": "Das große Bild",
+   "frage": "Warum gibt es mal scharfe Linien, mal breite Banden und mal ein Kontinuum?",
+   "antwort": "![Linie, Bande und Kontinuum mit ihren Energiestufen](img/struktur-k-mv-linien.svg)\n\n**Es kommt darauf an, wie viele Energiestufen es gibt.**\n\n- **Freies Atom → Linie.** Nur wenige, scharfe Elektronenzustände. Jeder Sprung hat genau eine Energie. (AAS, ICP, Hohlkatodenlampe)\n- **Molekül → Bande.** Auf jedem Elektronenzustand sitzen viele Schwingungsstufen. Hunderte Sprünge liegen dicht nebeneinander und verschwimmen. (UV-Spektrum)\n- **Molekül zerbricht → Kontinuum.** In der Deuteriumlampe fliegen zwei D-Atome auseinander. Ihre Bewegungsenergie darf **jeden** Wert haben, also auch das Photon.\n\n**Eine Treppe hat Stufen, eine Rampe nicht.** Linie = wenige Stufen, Bande = sehr viele kleine Stufen, Kontinuum = Rampe.",
+   "nachfragen": [
+    {
+     "f": "Und warum sind NMR-Linien so schmal, obwohl es Moleküle sind?",
+     "a": "Der Kernspin merkt von den Schwingungen fast nichts. Ein ¹H hat im Magnetfeld nur zwei Stufen. Schwankt das Feld in der Probe nur ein wenig, sieht man das sofort als breitere Linie. Deshalb shimmt man."
+    }
+   ]
+  },
+  {
+   "id": "MV04",
+   "gruppe": "Teil 1: Licht und Atome",
+   "frage": "Warum braucht die AAS eine Lampe mit extrem scharfen Linien, und warum braucht die ICP-OES gar keine Lampe?",
+   "antwort": "**Die AAS misst, wie viel Licht fehlt. Die ICP-OES misst, wie viel Licht kommt.**\n\n**AAS:** Die Absorptionslinie der Atome ist winzig schmal. Wäre das Licht der Lampe breiter, ginge das meiste daneben vorbei und käme immer am Detektor an. Es sähe aus, als wäre kaum Analyt da.\n\n![Schmale Lampenlinie und breite Linie im Vergleich zur Absorptionslinie](img/g-linienbreite.svg)\n\nDie Hohlkatodenlampe löst das: Ihre Katode besteht aus **demselben Element**, also passt die Wellenlänge genau. Sie ist kühl und hat wenig Druck, also ist die Linie **schmaler als die Absorptionslinie des Analyten**.\n\n**ICP-OES:** Das Plasma ist so heiß, dass die Atome **selbst leuchten**. Man braucht nur noch ein gutes Gitter, das die vielen Linien trennt.\n\n**Bild:** AAS ist ein Schlüssel, der genau ins Schloss passen muss. ICP ist ein Konzert, bei dem du ein Instrument heraushörst.",
+   "nachfragen": [
+    {
+     "f": "Warum kann die ICP viele Elemente gleichzeitig und die AAS nur eines?",
+     "a": "Im Plasma leuchten alle Elemente auf einmal. Bei der AAS bestimmt die Lampe, welches Element gemessen wird."
+    }
+   ]
+  },
+  {
+   "id": "MV05",
+   "gruppe": "Teil 1: Licht und Atome",
+   "frage": "Warum stört es die Flammen-AAS, wenn ein Teil der Atome ionisiert wird, die ICP-OES aber kaum?",
+   "antwort": "**Weil ein Ion für die AAS unsichtbar ist.** Ihm fehlt ein Elektron, die übrigen sitzen fester. Seine Linien liegen bei anderen, kürzeren Wellenlängen. Das Licht der Hohlkatodenlampe geht glatt daran vorbei.\n\nWeniger sichtbare Atome → weniger Absorption → **Minderbestimmung**.\n\n**In der ICP-OES** gibt es zwei Rettungen:\n\n1. Im Argon-Plasma schwimmen riesige Mengen freier Elektronen. Sie drängen das Gleichgewicht $\\mathrm{M \\rightleftharpoons M^+ + e^-}$ zur Seite der Atome und halten es konstant, egal was sonst in der Probe ist.\n2. Auch **Ionen leuchten**. Man misst einfach ihre Linie.\n\n**Derselbe Trick für die Flamme:** Gib viel Cs- oder K-Salz dazu (Ionisationspuffer). Das liefert die Elektronen, die in der Flamme fehlen.",
+   "fehler": [
+    "„Im Plasma wird kaum ionisiert.“ Falsch: Es wird sogar stark ionisiert. Es stört nur nicht."
+   ]
+  },
+  {
+   "id": "MV06",
+   "gruppe": "Teil 1: Licht und Atome",
+   "frage": "Warum schlägt das kleine Graphitrohr das viel heißere Plasma bei der Nachweisgrenze?",
+   "antwort": "**Weil es nicht auf ein großes Signal ankommt, sondern auf ein ruhiges.** Die Nachweisgrenze ist das Signal, das sich noch aus dem Rauschen heraushebt ($I_0+3\\sigma$).\n\n**Plasma, unruhig:** Angeregt wird durch Hitze. Nur ein winziger Teil der Atome ist angeregt, und dieser Teil hängt **exponentiell** von der Temperatur ab (Boltzmann). Flackert die Temperatur ein wenig, flackert das Licht stark.\n\n**Graphitrohr, ruhig:** Gemessen werden Atome im **Grundzustand**, das sind fast alle. Ob es 10 K mehr oder weniger sind, ändert fast nichts.\n\n**Dazu das Gitter:** Das ICP-Spektrum ist voller Linien und braucht ein hochauflösendes Echelle-Gitter. Das kostet Licht. Der AAS genügt ein einfaches Echelette-Gitter.\n\n**Bild:** 1 000 Menschen im Saal zählen ist leicht. Die drei zu zählen, die gerade hochspringen, ist Glückssache.",
+   "nachfragen": [
+    {
+     "f": "Und warum ist das Graphitrohr besser als die Flamme?",
+     "a": "Anderer Grund: Im Rohr wird die ganze Probe auf einmal atomisiert, und die Atome bleiben Sekunden statt Millisekunden im Licht."
+    }
+   ]
+  },
+  {
+   "id": "MV07",
+   "gruppe": "Teil 1: Ionen und Stofftransport",
+   "frage": "Warum fällt die Leitfähigkeit bei manchen Titrationen und steigt bei anderen?",
+   "antwort": "**Entscheidend ist der Tausch: Welches Ion verschwindet, welches kommt dafür?**\n\n![Drei konduktometrische Titrationen im Vergleich](img/struktur-k-mv-titration.svg)\n\n- **Gutes Ion geht, schlechtes kommt → fällt.** HCl + NaOH: H₃O⁺ (350) wird durch Na⁺ (50) ersetzt.\n- **Gar kein Ion geht, aber neue kommen → steigt leicht.** Essigsäure ist ungeladen, es entstehen Na⁺ und Ac⁻.\n- **Fast gleich gute Ionen → fast flach.** Cl⁻ (76) gegen NO₃⁻ (71).\n\n**Nach dem Äquivalenzpunkt** wird nichts mehr verbraucht. Alles Zugegebene bleibt als Ion liegen: Die Leitfähigkeit **steigt immer**. Der Knick ist der Endpunkt.\n\n**Klausurtrick:** Schreib zuerst die Ionengleichung, streiche, was gleich bleibt, und vergleiche die zwei Zahlen. Bei Pb²⁺ gegen Ca²⁺ wurden die Werte schon vertauscht gestellt.",
+   "nachfragen": [
+    {
+     "f": "Wie ist das bei der photometrischen Titration?",
+     "a": "Derselbe Gedanke mit Farbe statt Ladung: Verschwindet ein absorbierender Stoff, fällt E. Entsteht einer, steigt E. Absorbiert keiner, ist die Linie waagerecht."
+    },
+    {
+     "f": "Warum leiten H₃O⁺ und OH⁻ so gut?",
+     "a": "Das Ion wandert gar nicht selbst. Das Proton springt von Wassermolekül zu Wassermolekül weiter, wie bei einer Eimerkette."
+    }
+   ]
+  },
+  {
+   "id": "MV08",
+   "gruppe": "Teil 1: Ionen und Stofftransport",
+   "frage": "Warum sinkt die Äquivalentleitfähigkeit eines schwachen Elektrolyten beim Aufkonzentrieren so viel stärker als die eines starken?",
+   "antwort": "**Beim starken Elektrolyten werden die Ionen nur langsamer. Beim schwachen werden sie weniger.**\n\n![Λ gegen Wurzel c für starke und schwache Elektrolyte](img/g-elektrolyte.svg)\n\n**Stark (NaCl):** immer vollständig zerfallen, α = 1. Bei höherer Konzentration ziehen sich die Ionen gegenseitig an und bremsen sich. Das ist ein kleiner Effekt: flache Gerade gegen √c (Kohlrausch).\n\n**Schwach (Essigsäure):** nur ein kleiner Teil ist zerfallen. Rückt alles enger zusammen, finden sich H₃O⁺ und Ac⁻ leichter wieder und verbinden sich. **α sinkt**, und damit die Zahl der Ladungsträger. Großer Effekt: steile Kurve.\n\n**Bild:** Volle Straße gegen Streik. Auf der vollen Straße fahren alle langsamer. Beim Streik fährt kaum noch jemand.\n\nDer Schlüssel zum Punkt ist das Wort **Dissoziationsgrad α**."
+  },
+  {
+   "id": "MV09",
+   "gruppe": "Teil 1: Ionen und Stofftransport",
+   "frage": "Warum fällt der Strom bei der potentiostatischen Coulometrie exponentiell und nicht gleichmäßig?",
+   "antwort": "**Weil der Strom davon lebt, was noch da ist.**\n\nAn der Elektrode wird jedes ankommende Teilchen sofort umgesetzt. Wie viele ankommen, hängt von der Konzentration in der Lösung ab. Die wird aber durch genau diesen Strom immer kleiner.\n\nAlso: Wenig übrig → wenig Strom → noch langsamerer Verbrauch. Der Strom nimmt pro Sekunde immer um den **gleichen Anteil** ab. Das ist die e-Funktion.\n\n$$I(t)=I_0\\,e^{-\\frac{A\\,D}{\\delta\\,V}t}$$\n\n**Dieselbe Mathematik** steckt im radioaktiven Zerfall, in der Reaktion 1. Ordnung und im Abkühlen einer Tasse Kaffee.\n\n**Der Exponent zum Merken:** Was schneller macht, steht oben: große Fläche A, schnelle Diffusion D. Was bremst, steht unten: dicke Schicht δ, großes Volumen V.",
+   "nachfragen": [
+    {
+     "f": "Warum ist der Strom bei der galvanostatischen Variante konstant?",
+     "a": "Dort sorgt ein großer Überschuss an Hilfsstoff dafür, dass immer genug umgesetzt werden kann. Das Gerät hält den Strom fest, man misst nur die Zeit: Q = I·t."
+    }
+   ]
+  },
+  {
+   "id": "MV10",
+   "gruppe": "Teil 1: Ionen und Stofftransport",
+   "frage": "Warum gibt es bei der Gaschromatographie eine beste Fließgeschwindigkeit? Warum ist nicht „langsam = besser“?",
+   "antwort": "**Zwei Fehler arbeiten gegeneinander.**\n\n![Van-Deemter-Kurve](img/g-vandeemter.svg)\n\n- **Zu langsam:** Die Stoffe haben viel Zeit, in der Säule vor und zurück zu **diffundieren**. Der Peak läuft breit. (B/v)\n- **Zu schnell:** Die Moleküle schaffen es nicht mehr rechtzeitig in die stationäre Phase und wieder heraus. Ein Teil wird mitgerissen, ein Teil bleibt zurück. Auch das macht breit. (C·v)\n\nAddiert man beides, gibt es ein **Minimum**: dort ist die Bodenhöhe H am kleinsten und die Trennung am besten.\n\n**Bild:** Ein Reiseführer mit einer Gruppe. Geht er zu langsam, verlaufen sich alle in den Läden. Rennt er, kommen nicht alle mit.\n\n**Leichte Trägergase (H₂, He)** lassen Moleküle schnell wechseln. Der C-Fehler wird klein, man darf schneller fahren."
+  },
+  {
+   "id": "MV11",
+   "gruppe": "Teil 2: UV/Vis",
+   "frage": "Warum verschiebt Konjugation die Absorption zu größeren Wellenlängen?",
+   "antwort": "**Je mehr Platz ein Elektron hat, desto dichter liegen seine Energiestufen.**\n\n![HOMO–LUMO-Abstand wird mit jeder konjugierten Doppelbindung kleiner](img/struktur-k-uv-konjugation.svg)\n\nIn Ethen sind die π-Elektronen zwischen zwei C eingesperrt. In einer konjugierten Kette dürfen sie sich über alle C ausbreiten.\n\nDas ist wie bei einer Gitarrensaite: Je **länger** die Saite, desto **tiefer** der Ton. Langes π-System = kleinere Energieabstände = größere Wellenlänge (**bathochrom**).\n\n**Zwei Bedingungen,** sonst gilt es nicht:\n\n1. Einfach- und Doppelbindung wechseln sich ab. Ein CH₂ dazwischen schneidet die Saite durch.\n2. Das Molekül ist **eben**. Verdrehte Teile überlappen nicht (*cis*-Stilben).",
+   "nachfragen": [
+    {
+     "f": "Warum sagt man nicht „mehr Elektronen, mehr Energie“?",
+     "a": "Es geht um den **Abstand** zwischen HOMO und LUMO, nicht um die gesamte Energie. Der Abstand wird kleiner, also genügt ein energieärmeres Photon."
+    }
+   ]
+  },
+  {
+   "id": "MV12",
+   "gruppe": "Teil 2: UV/Vis",
+   "frage": "Warum macht eine NH₂-Gruppe am Ring eine Verbindung „farbiger“, und warum ist der Effekt weg, sobald man Säure zugibt?",
+   "antwort": "**NH₂ borgt dem Ring sein freies Elektronenpaar. Säure nimmt es weg.**\n\nDas freie Paar am N liegt parallel zum π-System des Rings und macht mit (+M). Es schiebt das HOMO nach oben, der Weg zum LUMO wird kürzer: **bathochrom**.\n\nMit Säure entsteht **–NH₃⁺**. Das Paar steckt jetzt in einer N–H-Bindung und ist vergeben. Anilinium absorbiert wie nacktes Benzol.\n\n**Umgekehrt beim Phenol:** Eine Base macht O⁻ daraus, das noch lieber Elektronen gibt: noch weiter bathochrom.\n\n**Kommt ein Akzeptor dazu** (NO₂, C=O), zieht er auf der anderen Seite. Schieben und Ziehen zusammen bringt die Absorption ins Sichtbare: 4-Nitroanilin ist gelb.\n\n**So funktionieren Säure-Base-Indikatoren** und Azofarbstoffe.",
+   "nachfragen": [
+    {
+     "f": "Und CH₃ ohne freies Paar?",
+     "a": "CH₃ kann nur über seine C–H-Bindungen ein bisschen Elektronendichte abgeben. Das heißt **Hyperkonjugation** und bringt nur etwa 5 nm."
+    }
+   ]
+  },
+  {
+   "id": "MV13",
+   "gruppe": "Teil 2: UV/Vis",
+   "frage": "Warum ist n→π* so schwach, obwohl es der leichteste Sprung ist?",
+   "antwort": "**Das Elektron müsste in ein Orbital springen, das an einer ganz anderen Stelle im Raum liegt.**\n\n![Orbitale π, n und π* am C=O](img/struktur-k-uv-carbonyl-mo.svg)\n\nDas freie Paar n liegt **in der Ebene** des Moleküls, seitlich am O. Das π*-Orbital steht **senkrecht** dazu, oben und unten. Die beiden berühren sich fast nicht. Das Licht kann das Elektron kaum von A nach B bringen: **Überlappungsverbot**, ε < 100.\n\nBeim π→π*-Sprung liegen Start und Ziel beide oben und unten. Sie überlappen gut: ε > 1000.\n\n**Bild:** Von n nach π* ist die Treppe kurz, aber die Tür klemmt. Von π nach π* ist sie lang, dafür steht die Tür offen.\n\nKurze Treppe = große Wellenlänge. Klemmende Tür = schwache Bande.",
+   "nachfragen": [
+    {
+     "f": "Welche Moleküle haben gar kein n→π*?",
+     "a": "Alle ohne freies Elektronenpaar, z. B. reine Kohlenwasserstoffe wie β-Carotin."
+    }
+   ]
+  },
+  {
+   "id": "MV14",
+   "gruppe": "Teil 2: UV/Vis",
+   "frage": "Warum ist eine Karotte orange, obwohl β-Carotin blaues Licht „mag“? Und warum ist Benzol farblos?",
+   "antwort": "**Du siehst nicht, was der Stoff aufnimmt, sondern was er übrig lässt.**\n\nWeißes Licht enthält alle Farben. β-Carotin nimmt Blau heraus (um 450 nm). Was übrig bleibt, sieht für das Auge **orange** aus: die **Komplementärfarbe**.\n\n**Benzol** absorbiert bei 255 nm. Das ist UV, dafür hat das Auge keinen Sensor. Im sichtbaren Bereich fehlt nichts, also **farblos**.\n\n**Die Reihenfolge beim Vergrößern eines Farbstoffs:**\n\nfarblos (UV) → gelb → orange → rot → violett → blau\n\nλmax wandert dabei von unter 400 über 450 und 500 bis 600 nm. Genau diese Reihe steckt in den Klausuraufgaben mit Azofarbstoffen und Carotinoiden."
+  },
+  {
+   "id": "MV15",
+   "gruppe": "Teil 2: IR",
+   "frage": "Warum liegen C–H-Schwingungen links und C–C-Schwingungen rechts im IR-Spektrum?",
+   "antwort": "**Eine Bindung ist eine Feder mit zwei Kugeln. Steife Feder oder leichte Kugel heißt schnelle Schwingung.**\n\n- **Leichte Kugel:** H wiegt fast nichts. Es zittert schnell an seinem schweren Partner. X–H liegt deshalb ganz links (3000–3600).\n- **Steife Feder:** Dreifachbindung (2200) vor Doppelbindung (1700) vor Einfachbindung (1100).\n- **Schwere Kugel:** C–Cl und C–Br schwingen träge, ganz rechts (unter 800).\n\n**Beweis mit Isotopen:** Tausche H gegen D. Die Feder bleibt gleich, die Kugel ist doppelt so schwer: O–H 3600 → O–D 2500.\n\n**Verbiegen ist leichter als Strecken.** Deshalb liegen Deformationen (δ) rechts von den Streckschwingungen derselben Gruppe.\n\nSo kannst du die ganze IR-Tabelle aus einem Bild herleiten."
+  },
+  {
+   "id": "MV16",
+   "gruppe": "Teil 2: IR",
+   "frage": "Warum ist C=O die stärkste Bande im IR-Spektrum, C≡C aber kaum zu sehen?",
+   "antwort": "**Licht kann nur an Ladungen ziehen.**\n\n![C=O ändert beim Strecken seinen Dipol, C≡C nicht](img/struktur-k-mv-dipol.svg)\n\nDas IR-Licht ist ein elektrisches Feld, das hin und her schwingt. Es packt an den Teilladungen an.\n\n- **C=O:** O ist negativ, C positiv. Beim Strecken wird der Dipol größer und kleiner. Das Feld hat einen guten Griff: **starke Bande**.\n- **C≡C mit gleichen Resten:** beide C gleich. Beim Strecken passiert elektrisch nichts. Das Feld greift ins Leere: **keine Bande**.\n\n**Die Dreifachbindung ist stärker, aber das entscheidet nur die Lage** (weiter links), nicht die Höhe.\n\n**Raman sieht sie trotzdem.** Dort zählt, wie leicht sich die Elektronenwolke verformen lässt. Eine C≡C ist dick und weich: starke Raman-Bande.\n\nAus demselben Grund ist Luft (N₂, O₂) im IR durchsichtig, CO₂ aber nicht."
+  },
+  {
+   "id": "MV17",
+   "gruppe": "Teil 2: IR",
+   "frage": "Warum zeigt NH₂ zwei Banden bei 3400, obwohl beide N–H-Bindungen gleich sind? Und was ist die dritte bei 1600?",
+   "antwort": "**Zwei gleiche Pendel, die miteinander verbunden sind, schwingen nie einzeln. Sie schwingen gemeinsam, und dafür gibt es genau zwei Arten.**\n\n![Drei Schwingungen von NH₂](img/struktur-k-ir-nh2.svg)\n\n1. **im Gleichtakt** (νs, symmetrisch): beide gleichzeitig nach außen\n2. **im Gegentakt** (νas, asymmetrisch): eine raus, eine rein\n\nDas kostet etwas verschieden viel Energie, also **zwei Banden**.\n\nDie dritte bei **1600** ist keine Streckung: Die zwei H gehen wie eine **Schere** auf und zu. Nur der Winkel ändert sich.\n\n**Dasselbe Muster** findest du bei CH₂ (2925/2850) und NO₂ (1525/1350).\n\n**Deshalb zählst du N–H-Banden:** zwei = primäres Amin, eine = sekundär, keine = tertiär.",
+   "fehler": [
+    "Zwei N–H-Banden für „keine reine Valenzschwingung“ halten. Beide sind reine Streckschwingungen, nur die bei 1600 nicht."
+   ]
+  },
+  {
+   "id": "MV18",
+   "gruppe": "Teil 2: IR",
+   "frage": "Warum hat ein Aldehyd eine doppelte C–H-Bande, obwohl er nur ein CHO-Wasserstoffatom hat?",
+   "antwort": "**Zufall mit Folgen: Zwei verschiedene Schwingungen haben fast dieselbe Energie und mischen sich.**\n\n![Fermiresonanz](img/struktur-k-ir-fermi.svg)\n\n- Die C–H-Bindung der CHO-Gruppe streckt sich bei etwa 2780.\n- Dasselbe H kann sich auch verbiegen, bei etwa 1390. **Doppelt** so schnell (Oberton) wäre 2780. Genau dieselbe Zahl.\n\nEin Oberton ist normalerweise kaum zu sehen. Weil er aber genau auf der starken Streckschwingung sitzt, **borgt er sich deren Stärke**. Beide schieben sich auseinander: **2820 und 2720**.\n\nDas heißt **Fermiresonanz**.\n\n**Verbindung zu NH₂:** Auch dort koppeln zwei Schwingungen gleicher Energie und spalten auf. Bei NH₂ sind es zwei Grundschwingungen, beim Aldehyd eine Grundschwingung und ein Oberton."
+  },
+  {
+   "id": "MV19",
+   "gruppe": "Teil 2: NMR",
+   "frage": "Warum liegt ein O–CH₃ im NMR weiter links als ein C–CH₃, und warum ein aromatisches H noch viel weiter?",
+   "antwort": "**Elektronen sind der Sonnenschirm des Kerns.** Sie kreisen im Magnetfeld und erzeugen ein kleines Gegenfeld.\n\n![Verschiebungsskala von TMS bis COOH](img/struktur-k-nmr-skala.svg)\n\n- **Viele Elektronen → abgeschirmt → rechts** (kleine ppm). Beispiel TMS, CH₃.\n- **Wenige Elektronen → entschirmt → links** (große ppm). O zieht Elektronen weg, also liegt O–CH₃ bei 3,8 statt 0,9.\n\n**Aromatische H** (7,3) bekommen einen Extraschub: Die π-Elektronen kreisen im Ring. Ihr Gegenfeld schwächt **innen**, aber **außen**, wo die H sitzen, **verstärkt** es das Feld.\n\n**Damit erklärst du auch die Feinheiten:**\n\n- OH oder NH₂ am Ring schiebt Elektronen hinein: *ortho*-H rücken nach rechts (6,7).\n- C=O oder NO₂ zieht: *ortho*-H rücken nach links (8,0).",
+   "nachfragen": [
+    {
+     "f": "Warum liegt ein Alkin-H bei nur 2 ppm, obwohl C≡C auch π-Elektronen hat?",
+     "a": "Dort kreisen die Elektronen **um die Achse** der Bindung. Das H sitzt auf der Achse, genau im abgeschirmten Bereich."
+    }
+   ]
+  },
+  {
+   "id": "MV20",
+   "gruppe": "Teil 2: NMR",
+   "frage": "Was „merkt“ ein Proton eigentlich von seinen Nachbarn? Woher kommt das Aufspalten?",
+   "antwort": "**Jeder Nachbarkern ist selbst ein kleiner Magnet, der entweder mit oder gegen das Feld steht.**\n\n![Ein Nachbar gibt zwei, zwei Nachbarn geben drei Linien](img/struktur-k-mv-nachbar.svg)\n\n- **Ein Nachbar:** In der Hälfte der Moleküle zeigt er nach oben, in der anderen Hälfte nach unten. Dein Proton spürt zwei etwas verschiedene Felder: **zwei Linien**.\n- **Zwei Nachbarn:** ↑↑, ↑↓, ↓↑, ↓↓. Die mittleren zwei heben sich auf: **drei Linien 1:2:1**.\n\nDie Nachricht läuft **über die Bindungselektronen**, nicht durch den Raum. Deshalb kommt sie meist nur **drei Bindungen** weit. Wie laut sie ankommt, sagt **J**.\n\n**Zwei verschiedene Sorten Nachbarn** mit verschiedenem J: erst die eine Aufspaltung, dann jede Linie noch einmal. So entstehen td, dt und dd.\n\n**Zähle also:** Linien = Nachbarn + 1. Das Integral sagt, wie viele H es **selbst** sind.",
+   "nachfragen": [
+    {
+     "f": "Warum spalten gleiche H sich nicht gegenseitig auf?",
+     "a": "Sie koppeln zwar, aber bei gleichen Kernen verschieben sich alle erlaubten Übergänge gleich. Man sieht nichts davon. Deshalb ist Benzol oder TMS ein Singulett."
+    }
+   ]
+  },
+  {
+   "id": "MV21",
+   "gruppe": "Teil 2: NMR",
+   "frage": "Warum sind die zwei H eines CH₂ manchmal verschieden, obwohl sie am selben C sitzen?",
+   "antwort": "**Weil sie verschiedene Aussichten haben.**\n\nStell dir vor, du streckst in einem Zimmer beide Arme aus. Ist das Zimmer symmetrisch, erlebt jede Hand dasselbe. Steht nur links ein Schrank, erlebt die linke Hand etwas anderes als die rechte.\n\nEin **Chiralitätszentrum** ist so ein Schrank. Egal wie sich das Molekül dreht: Ein H hat im Mittel andere Nachbarn als das andere. Sie heißen **diastereotop** und geben zwei Signale.\n\n**Test für den Kopf (Ersatzprobe):** Tausche in Gedanken erst das eine, dann das andere H gegen D. Sind die Ergebnisse Diastereomere, gibt es zwei Signale.\n\n**Im Cyclohexan** mit einem Substituenten gilt dasselbe: Ein H ist auf seiner Seite (*cis*), eins auf der Gegenseite (*trans*). Die Ringinversion ändert das nicht, denn oben bleibt oben.\n\n**Folge im Spektrum:** zwei dd-Signale mit einer großen Kopplung (²J, 10–16 Hz) und im HSQC zwei Punkte auf einem C."
+  },
+  {
+   "id": "MV22",
+   "gruppe": "Teil 2: NMR",
+   "frage": "Warum zeigt im DEPT ein CH₂ nach unten, CH und CH₃ aber nach oben? Und warum fehlt C=O ganz?",
+   "antwort": "**Das DEPT holt sein Signal von den H und gibt es an das C weiter.**\n\n**C ohne H fehlt:** Wer kein H hat, bekommt nichts. Also kein C=O, kein quartäres C, kein CDCl₃ und kein DMSO-d₆ (dort sitzt nur D).\n\n**Das Vorzeichen:** Jedes **weitere** H am selben C dreht das Signal einmal um:\n\n- CH: **+**\n- CH₂: einmal gedreht, **−**\n- CH₃: zweimal gedreht, wieder **+**\n\nWoher kommt das Drehen? Der letzte Puls im Experiment hat 135°. Jedes weitere H bringt einen Faktor cos 135° mit, und der ist negativ.\n\n**Einfachste Merkregel:** Die **Zwei** fällt nach **unten**.\n\n**Nützlicher Nebeneffekt:** Ein CH₂, das im ¹³C unter dem DMSO-Signal verschwindet, steht im DEPT allein und sichtbar da."
+  },
+  {
+   "id": "MV23",
+   "gruppe": "Teil 2: NMR",
+   "frage": "Drei 2D-Spektren: Welche Frage stellst du an welches? Erkläre es wie ein Puzzle.",
+   "antwort": "**DEPT und HSQC machen die Puzzleteile, COSY legt sie aneinander, HMBC überbrückt die Lücken.**\n\n1. **HSQC: Wer wohnt bei wem?** Jedes H bekommt sein C. Ein H ohne Punkt wohnt bei O oder N.\n2. **COSY: Wer ist Nachbar?** H–C–C–H. Damit läufst du Kette für Kette ab.\n3. **HMBC: Wer wohnt hinter der Mauer?** Über O, N oder C=O kommt COSY nicht hinweg, weil dort kein H sitzt. Das HMBC reicht 2 bis 3 Bindungen weit und springt darüber.\n\n**Warum reicht nicht ein Spektrum?** COSY kennt nur H. Sobald ein Atom ohne H im Weg ist, reißt die Kette. Und das HMBC allein sagt nicht, ob es 2 oder 3 Bindungen sind.\n\n**Reihenfolge:** DEPT → HSQC → COSY → HMBC. Wer mit dem HMBC anfängt, verliert sich in Punkten.",
+   "nachfragen": [
+    {
+     "f": "Wann brauche ich das HMBC wirklich?",
+     "a": "Für drei Dinge: C=O einem Baustein zuordnen, zwei Ketten über O oder N verbinden, Substituenten am Aromaten festlegen. Suche gezielt diese drei Punkte, nicht alle."
+    }
+   ]
+  },
+  {
+   "id": "MV24",
+   "gruppe": "Teil 2: NMR",
+   "frage": "Warum sieht ein aromatisches H im HMBC das C zwei Ecken weiter besser als das direkt daneben?",
+   "antwort": "![Das H sieht die C zwei Ecken weiter](img/struktur-k-nmr-hmbc-ring.svg)\n\n**Weil bei der Kopplung nicht nur die Zahl der Bindungen zählt, sondern auch die Geometrie.**\n\nBei drei Bindungen liegen H und C im Ring **genau gegenüber** auf einer Zickzacklinie (Winkel 180°). In dieser Lage überlappen die Bindungsorbitale am besten, die Kopplung ist groß (7–8 Hz). Bei zwei Bindungen ist sie fast null (ca. 1 Hz).\n\nDas HMBC ist auf etwa 8 Hz eingestellt. Was 1 Hz hat, sieht es kaum.\n\n**Dieselbe Geometrie kennst du schon:** An der Doppelbindung ist *trans* (16 Hz) größer als *cis* (10 Hz). Auch dort liegen die H bei *trans* genau gegenüber. Im Cyclohexan ist axial–axial am größten.\n\n**Für die Klausur:** Im *para*-Ring zeigt jedes H auf das quartäre C auf der **anderen** Seite. Über Kreuz zuordnen."
+  },
+  {
+   "id": "MV25",
+   "gruppe": "Teil 2: Massenspektrometrie",
+   "frage": "Warum brechen Ionen im Massenspektrometer genau dort, wo sie brechen?",
+   "antwort": "**Zwei Dinge entscheiden: Wo fehlt das Elektron, und was kommt dabei heraus?**\n\n**1. Start:** EI schlägt das Elektron dort heraus, wo es am lockersten sitzt: freies Paar vor π vor σ. Die Lücke will gefüllt werden. Sie holt sich Elektronen aus einer Bindung **in der Nähe**, und die bricht.\n\n**2. Ziel:** Es gewinnt der Weg, bei dem **stabile** Teilchen entstehen:\n\n- **Amin:** C=N⁺, alle Atome haben ein Oktett → α-Spaltung\n- **Alkylbenzol:** Benzyl/Tropylium, Plus über den Ring verteilt → 91\n- **Keton:** R–C≡O⁺ → Acylium\n- **Alkan:** Bruch am verzweigten C, tertiäres Carbenium-Ion\n\n**Beides ist Chemie, die du aus OC kennst:** stabile Carbenium-Ionen, Mesomerie, +M-Effekt. Nur dass hier kein Nucleophil kommt, das Ion muss allein zurechtkommen.\n\n**Darum lohnt es, immer zuerst •+ an ein Atom zu zeichnen.** Der Rest ergibt sich.",
+   "nachfragen": [
+    {
+     "f": "Und die Stevenson-Regel?",
+     "a": "Sie beantwortet nur die letzte Frage: Wenn die Bindung bricht, wer behält das Plus? Derjenige, der sein Elektron leichter hergibt (kleinere Ionisierungsenergie). Das ist meist auch das stabilere Kation."
+    }
+   ]
+  },
+  {
+   "id": "MV26",
+   "gruppe": "Teil 2: Massenspektrometrie",
+   "frage": "Warum verliert MH⁺ immer ganze Moleküle wie H₂O oder NH₃ und fast nie Radikale?",
+   "antwort": "**Elektronen sind gern zu zweit.**\n\nIn MH⁺ sind alle Elektronen gepaart. Würde ein Radikal abgehen, hätte man danach **zwei** Teilchen mit einsamen Elektronen. Das kostet viel Energie. Geht ein ganzes Molekül ab, bleiben alle Paare zusammen.\n\nDas ist die **Even-Electron-Rule**.\n\n**M•⁺ ist anders:** Dort ist schon ein Elektron allein. Geht ein Radikal ab, nimmt es das einsame Elektron mit, und das Ion ist endlich vollständig gepaart. Deshalb ist die α-Spaltung so beliebt.\n\n**Damit kannst du jede Kette vorhersagen:**\n\nM•⁺ → (Radikal weg) → geschlossenes Ion → (nur noch Moleküle weg) → …\n\n**Klausurfrage dazu:** 17 u aus MH⁺ ist NH₃, nicht •OH."
+  },
+  {
+   "id": "MV27",
+   "gruppe": "Teil 2: Massenspektrometrie",
+   "frage": "Warum ist bei der McLafferty-Umlagerung gerade das γ-H wichtig? Warum nicht das α- oder β-H?",
+   "antwort": "**Weil nur das γ-H bequem bis zum Sauerstoff reicht.**\n\n![McLafferty-Umlagerung stufenweise](img/struktur-k-ms-mclafferty.svg)\n\nZähle die Atome im Kreis: O, C, Cα, Cβ, Cγ, H. Das sind **sechs**. Ein Sechsring ist wie beim Cyclohexan spannungsfrei, die Kette kann sich von selbst so legen, dass das H am O anliegt.\n\nMit dem β-H wäre es ein gespannter Fünfring, mit dem α-H ein Vierring.\n\n**Danach** sitzt das Radikal am γ-C. Es macht eine Doppelbindung zum β-C und löst dafür die Bindung **α–β**. Ein fertiges Alken geht ab.\n\n**Dasselbe Muster dreimal:**\n\n- am **C=O** (H geht an O): 58, 60, 74\n- am **Aromaten** (H geht an *ortho*-C): 92, 94\n- am **Iminium-Ion** (H geht an CH₂=): ein Alken mit einem C weniger\n\nImmer Sechsring, immer das H aus γ, immer bricht α–β."
+  },
+  {
+   "id": "MV28",
+   "gruppe": "Teil 2: Massenspektrometrie",
+   "frage": "Was passiert zwischen MH⁺ und dem Fragment? Wer bekommt am Ende das Proton?",
+   "antwort": "**Die zwei Bruchstücke trennen sich nicht sofort. Sie bleiben kurz beieinander und verhandeln um das Proton.**\n\n1. **MH⁺:** Das Proton sitzt am N. Die C–N-Bindung ist geschwächt und bricht.\n2. **Ion-Neutral-Komplex (INC):** Carbenium-Ion und neutrales Amin kleben noch lose aneinander.\n3. Jetzt gibt es zwei Möglichkeiten:\n   - Sie fliegen einfach auseinander → **Carbenium-Ion** ist das Fragment.\n   - Das Carbenium-Ion gibt ein Proton ans Amin ab (**protonengebundener Komplex, PBC**) → **protoniertes Amin** + Alken.\n\n**Wer gewinnt?** Der mit der größeren **Protonenaffinität**, also der stärkeren Base. Amine gewinnen fast immer gegen Alkene. Bei Ethern (O ist schwächer basisch) sieht man oft beides.\n\n**Ausnahme:** Kann das Carbenium-Ion kein Proton abgeben, weil es kein β-H hat (Benzyl), behält es die Ladung.\n\n**Die Onium-Reaktion läuft genauso**, nur startet sie beim Iminium-Ion."
+  },
+  {
+   "id": "MV29",
+   "gruppe": "Teil 2: Massenspektrometrie",
+   "frage": "Warum zertrümmert EI die Moleküle, während ESI sie ganz lässt? Und was hat das mit GC und HPLC zu tun?",
+   "antwort": "**EI ist ein Schuss, ESI ist ein trocknender Tropfen.**\n\n**EI:** Ein schnelles Elektron (70 eV) trifft ein Molekül im Vakuum. Bindungen halten nur etwa 3–5 eV aus. Es bleibt viel Überschuss, das Ion zerfällt: **viele Fragmente**, ein Fingerabdruck.\n\n**ESI:** Ein geladener Tropfen verdampft. Das Molekül behält einfach ein Proton übrig. Kaum überschüssige Energie: **nur MH⁺**. Wer Fragmente will, muss nachhelfen (CID).\n\n**Die Verbindung zu Teil 1 ist das Verdampfen:**\n\n- **GC und EI** brauchen beide Stoffe, die sich **unzersetzt verdampfen** lassen: klein, unpolar.\n- **HPLC und ESI** arbeiten beide aus der **Lösung**: groß, polar, ionisch, empfindlich.\n\nDeshalb gibt es im Labor GC-MS mit EI und HPLC-MS mit ESI. Wenn du bei einem Stoff weißt, welche Chromatographie passt, weißt du auch die Ionisierung."
+  },
+  {
+   "id": "MV30",
+   "gruppe": "Teil 2: Massenspektrometrie",
+   "frage": "Was erzählt dir das Isotopenmuster alles, und warum liegen die Signale bei 2+ nur 0,5 auseinander?",
+   "antwort": "**Im Spektrum liegen immer mehrere Sorten desselben Moleküls nebeneinander: leichte und etwas schwerere.**\n\n**1. Höhe von M+1 → Zahl der C.** Jedes C ist mit 1,1 % Wahrscheinlichkeit ein ¹³C. Bei 10 C sind es 11 %. Wie Würfeln: Je mehr Würfel, desto öfter ist eine Sechs dabei.\n\n**2. M+2 → Cl oder Br.** Cl ist zu einem Viertel ³⁷Cl (3:1). Br ist halb ⁷⁹Br, halb ⁸¹Br (1:1).\n\n**3. Abstand → Ladung.**\n\n![Abstand 1/z](img/struktur-k-ms-abstand.svg)\n\nDas Gerät misst nicht die Masse, sondern **Masse durch Ladung**. Ein ¹³C macht 1 u mehr. Bei z = 2 wird dieses 1 durch 2 geteilt: **0,5**.\n\n**Reihenfolge in der Klausur:** erst Abstand (Ladung), dann M+2 (Halogen), dann M+1 (C-Zahl).\n\nSo wird aus einem Zacken eine halbe Summenformel.",
+   "nachfragen": [
+    {
+     "f": "Warum sieht man kein ²H-Muster?",
+     "a": "Deuterium kommt nur zu 0,01 % vor. Selbst bei 20 H wären das 0,2 %, das geht im Rauschen unter. Auch ¹⁵N und ¹⁸O sind so selten, dass man sie in der Klausur weglässt."
+    }
+   ]
+  }
+ ]
+}

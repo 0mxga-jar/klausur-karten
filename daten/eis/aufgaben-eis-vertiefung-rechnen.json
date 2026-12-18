@@ -523,7 +523,7 @@
       },
       {
        "titel": "d) Höchste Grifftemperatur",
-       "text": "„Nie“ heißt: Kontakttemperatur höchstens 45 °C. Die Strombilanz nach $\\vartheta_G$ auflösen:\n\n$$\\vartheta_G=\\vartheta_K+\\frac{b_H}{b_G}(\\vartheta_K-\\vartheta_H)$$\n\n$$\\begin{aligned}\\text{Alu:}&45+\\frac{1400}{22\\,000}\\cdot11=\\underline{45{,}7\\,\\mathrm{°C}}\\\\\\text{Holz:}&45+\\frac{1400}{416}\\cdot11=\\underline{82\\,\\mathrm{°C}}\\end{aligned}$$"
+       "text": "„Nie“ heißt: Kontakttemperatur höchstens 45 °C. Die Strombilanz nach $\\vartheta_G$ auflösen:\n\n$$\\vartheta_G=\\vartheta_K+\\frac{b_H}{b_G}(\\vartheta_K-\\vartheta_H)$$\n\n$$\\begin{aligned}\\text{Alu:}\\;\\,&45+\\frac{1400}{22\\,000}\\cdot11=\\underline{45{,}7\\,\\mathrm{°C}}\\\\\\text{Holz:}\\;\\,&45+\\frac{1400}{416}\\cdot11=\\underline{82\\,\\mathrm{°C}}\\end{aligned}$$"
       },
       {
        "titel": "Punkte und typische Fehler",
@@ -772,7 +772,7 @@
       },
       {
        "titel": "c) Ohne Wandwiderstand",
-       "text": "Dünnes Metall: $s/\\lambda_W\\approx0$, also $k=\\alpha$.\n\n$${\\mathit{Bi}} =\\frac{20\\cdot0{,}04}{0{,}35}=2{,}29\\;\\rightarrow\\;\\text{Zeile}2{,}20$$\n\n$$t^+=\\frac{\\ln(1{,}3578/0{,}250)}{1{,}6456^2}=0{,}625$$\n\n$$\\Rightarrow\\;t=10\\,000\\,\\mathrm{s}$$\n\nNur etwa 7 % kürzer. Der größte Widerstand sitzt im Honig selbst (Bi ≈ 2)."
+       "text": "Dünnes Metall: $s/\\lambda_W\\approx0$, also $k=\\alpha$.\n\n$${\\mathit{Bi}} =\\frac{20\\cdot0{,}04}{0{,}35}=2{,}29\\;\\rightarrow\\;\\text{Zeile}\\;2{,}20$$\n\n$$t^+=\\frac{\\ln(1{,}3578/0{,}250)}{1{,}6456^2}=0{,}625$$\n\n$$\\Rightarrow\\;t=10\\,000\\,\\mathrm{s}$$\n\nNur etwa 7 % kürzer. Der größte Widerstand sitzt im Honig selbst (Bi ≈ 2)."
       },
       {
        "titel": "d) Außentemperatur des Bechers",
@@ -1084,7 +1084,7 @@
       },
       {
        "titel": "Kontrolle und typische Fehler",
-       "text": "Probe zu b): $(130-167{,}5)/(110-167{,}5)=0{,}6522=\\cos\\mu_1$. Stimmt.\n\n- $\\vartheta_U=130$ °C gewählt: sicher, aber viel zu langsam. Die Oberfläche bleibt ja immer unter $\\vartheta_U$.\n- cos im Gradmaß gibt 0,9999 und damit eine absurd hohe Lufttemperatur. Spätestens da auffallen lassen."
+       "text": "Probe zu b): $(130-167{,}5)/(110-167{,}5)=0{,}6522=\\cos\\mu_1$. Stimmt.\n\n- $\\vartheta_U=130$ °C gewählt: sicher, aber viel zu langsam. Die Oberfläche bleibt ja immer unter $\\vartheta_U$.\n- cos im Gradmaß gibt 0,9999 und damit eine absurd hohe Lufttemperatur. Spätestens dann stimmt etwas nicht."
       }
      ]
     },
@@ -1646,7 +1646,7 @@
       },
       {
        "titel": "b) Rippenwirkungsgrad",
-       "text": "$$\\begin{aligned}\\eta_R&=\\frac{\\text{wirklich abgegebener Strom}}{\\text{Strom, wenn alles}\\vartheta_0\\text{ hätte}}\\\\&=\\frac{\\tanh(mL)}{mL}\\end{aligned}$$\n\n$$\\eta_R=\\frac{0{,}4005}{0{,}4243}=\\underline{0{,}944}$$\n\nGleichbedeutend: $\\eta_R=(\\bar\\vartheta_R-\\vartheta_U)/(\\vartheta_0-\\vartheta_U)$."
+       "text": "$$\\begin{aligned}\\eta_R&=\\frac{\\text{wirklich abgegebener Strom}}{\\text{Strom, wenn alles}\\;\\vartheta_0\\;\\text{hätte}}\\\\&=\\frac{\\tanh(mL)}{mL}\\end{aligned}$$\n\n$$\\eta_R=\\frac{0{,}4005}{0{,}4243}=\\underline{0{,}944}$$\n\nGleichbedeutend: $\\eta_R=(\\bar\\vartheta_R-\\vartheta_U)/(\\vartheta_0-\\vartheta_U)$."
       },
       {
        "titel": "c) Flächen sortieren",

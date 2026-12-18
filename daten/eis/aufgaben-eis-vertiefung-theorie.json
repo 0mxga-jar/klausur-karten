@@ -467,7 +467,7 @@
       },
       {
        "titel": "c) Steigungen",
-       "text": "Gleicher Strom auf beiden Seiten: $\\lambda_1\\vartheta_1' = \\lambda_2\\vartheta_2'$. Mit $\\lambda_1 = 4\\lambda_2$ ist die Steigung in Körper 2 **viermal** so groß. Das passt zum Bild: rechts fallen 45 K ab, links nur 15 K."
+       "text": "Gleicher Strom auf beiden Seiten: $\\lambda_1\\vartheta_1' = \\lambda_2\\vartheta_2'$. Mit $\\lambda_1 = 4\\lambda_2$ ist die Steigung in Körper 2 **viermal** so groß. Im Bild fallen rechts 45 K ab und links nur 15 K, also dreimal so viel. Die Steigung ist trotzdem viermal so groß, weil die Wärme in Körper 2 in derselben Zeit weniger tief eindringt."
       },
       {
        "titel": "d) Warum konstant?",

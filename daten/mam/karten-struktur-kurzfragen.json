@@ -1,0 +1,313 @@
+{
+ "art": "karten",
+ "id": "mam-struktur-kurzfragen",
+ "name": "Teil 2: Kurzfragen",
+ "reihenfolge": 5,
+ "standard": true,
+ "fehlerTitel": "Dafür gab es Abzug",
+ "karten": [
+  {
+   "id": "MS401",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Wie ist die atomare Masseneinheit u definiert?",
+   "antwort": "**1 u ist 1/12 der Masse eines Atoms ¹²C.**\n\nDas sind rund $1{,}66\\cdot10^{-24}$ g. Ein ¹²C-Atom hat damit genau 12 u.",
+   "pflicht": [
+    "1/12",
+    "Masse **eines Atoms** des Isotops ¹²C (nicht „von Kohlenstoff“)"
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum genau ¹²C und nicht ¹⁶O?",
+     "a": "Reine Festlegung. Vor 1961 nahm man 1/16 von ¹⁶O. Die Aussage „u = 1/16 von ¹⁶O“ war in einer Klausur als Falle zum Ankreuzen dabei und ist heute falsch."
+    },
+    {
+     "f": "Wie hängt u mit g/mol zusammen?",
+     "a": "Die Zahlen sind praktisch gleich: Ein Molekül mit 46 u hat die molare Masse 46 g/mol."
+    }
+   ],
+   "info": "5× gefragt · zuletzt WiSe 23/24 · 0,5–1 P"
+  },
+  {
+   "id": "MS402",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Was sind die drei Grundbausteine eines Massenspektrometers? Nenne zu jedem zwei Beispiele.",
+   "antwort": "![Aufbau: Ionenquelle, Analysator, Detektor](img/struktur-k-ms-aufbau.svg)\n\n1. **Ionenquelle** (macht aus Molekülen Ionen): EI, ESI\n2. **Analysator** (trennt die Ionen nach m/z): Quadrupol, Flugzeit (TOF), auch Sektorfeld oder Orbitrap\n3. **Detektor** (zählt die Ionen): Sekundärelektronenvervielfacher (SEV), Channeltron",
+   "pflicht": [
+    "Ionenquelle (Ionisator)",
+    "Analysator (Massenanalysator)",
+    "Detektor"
+   ],
+   "fehler": [
+    "„EI, ESI“ als Bausteine hinschreiben. Das sind **Beispiele** für die Ionenquelle, nicht die Bausteine."
+   ],
+   "info": "3× gefragt · zuletzt WiSe 25/26 · 1–1,5 P"
+  },
+  {
+   "id": "MS403",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Welche Information steckt außer m/z noch in einem Massenspektrum?",
+   "antwort": "**Das Isotopenmuster**, also die relativen Intensitäten der Isotopologe.\n\nEs verrät dir:\n\n- **Cl und Br** (Signale bei M und M+2 im Verhältnis 3:1 oder 1:1)\n- die **Zahl der C-Atome** (Höhe von M+1: etwa 1,1 % je C)\n- die **Ladung z** (Abstand der Isotopensignale = 1/z)",
+   "pflicht": [
+    "Isotopenmuster (bzw. relative Intensitäten der Signale)"
+   ],
+   "info": "1× gefragt · WiSe 25/26 · 1 P"
+  },
+  {
+   "id": "MS404",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Bei welcher Ionisierungsmethode entstehen die Ionen im Vakuum, bei welcher unter Atmosphärendruck?",
+   "antwort": "**Im Vakuum: Elektronenstoß-Ionisation (EI).** Die Probe wird erst verdampft, dann trifft sie auf schnelle Elektronen:\n\n$$\\mathrm{M + e^- \\to M^{\\bullet+} + 2\\,e^-}$$\n\n**Unter Atmosphärendruck: Elektrospray-Ionisation (ESI)**, auch APCI. Die Ionen kommen aus einer versprühten **Lösung**.",
+   "pflicht": [
+    "Elektronenstoß-Ionisation (EI)"
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum braucht EI Vakuum?",
+     "a": "Die Elektronen sollen auf Probenmoleküle treffen und nicht auf Luft. Außerdem würde das empfindliche M•⁺ durch Stöße sofort reagieren."
+    }
+   ],
+   "info": "1× gefragt · WiSe 25/26 · 1 P"
+  },
+  {
+   "id": "MS405",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Warum nimmt man für kleine, unpolare Moleküle wie Butylbenzol die Elektronenstoß-Ionisation (EI)?",
+   "antwort": "Sie lassen sich **leicht und unzersetzt verdampfen**. Genau das braucht EI, denn dort werden Moleküle in der **Gasphase** ionisiert.\n\n**ESI geht nicht**, weil ESI ein Proton anlagern muss. Dafür fehlt einem reinen Kohlenwasserstoff die basische oder polare Gruppe (kein N, kein O).",
+   "pflicht": [
+    "unzersetzt verdampfbar",
+    "für ESI fehlt eine basische/polare Stelle, die das Proton aufnimmt"
+   ],
+   "fehler": [
+    "„Das Radikal ist mesomeriestabilisiert“ als Grund: falsch. Es geht um Verdampfen und fehlende Basizität, nicht um Stabilität."
+   ],
+   "info": "2× gefragt · zuletzt WiSe 23/24 · 1 P"
+  },
+  {
+   "id": "MS406",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Ein protoniertes Molekül-Ion MH⁺ verliert 17 u. Geht •OH oder NH₃ ab? Welche Regel steckt dahinter?",
+   "antwort": "**NH₃.** Es gilt die **Even-Electron-Rule**:\n\nMH⁺ ist **geschlossenschalig** (alle Elektronen gepaart). Aus geschlossenschaligen Ionen entstehen nur wieder geschlossenschalige Ionen. Also geht ein **Molekül** ab, kein Radikal.\n\n•OH (auch 17 u) wäre ein Radikal. Zurück bliebe ein Radikalkation, das ist energetisch ungünstig.",
+   "pflicht": [
+    "NH₃",
+    "Even-Electron-Rule",
+    "geschlossenschaliges Ion → geschlossenschaliges Fragment + neutrales Molekül"
+   ],
+   "nachfragen": [
+    {
+     "f": "Und bei M•⁺ aus EI?",
+     "a": "Da ist beides erlaubt: M•⁺ hat schon ein ungepaartes Elektron. Es kann ein Radikal verlieren (α-Spaltung) oder ein Molekül (McLafferty)."
+    }
+   ],
+   "info": "2× gefragt · zuletzt WiSe 23/24 · 0,5–1 P"
+  },
+  {
+   "id": "MS407",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Nenne zwei isobare Moleküle und sage, was „isobar“ heißt.",
+   "antwort": "**CO und C₂H₄**: beide haben die Nominalmasse 28 u. Auch N₂ passt dazu.\n\n**Isobar** = gleiche Nominalmasse, aber verschiedene Zusammensetzung.\n\nAndere Beispiele: C₃H₆O (Aceton) und C₄H₁₀ (Butan), beide 58 u.",
+   "pflicht": [
+    "gleiche (Nominal-)Masse",
+    "verschiedene Summenformel",
+    "ein passendes Paar"
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist der Unterschied zu Isotopologen?",
+     "a": "Isotopologe sind **dieselbe Verbindung** mit anderen Isotopen, z. B. ¹²CH₄ (16 u) und ¹³CH₄ (17 u)."
+    },
+    {
+     "f": "Wie unterscheidet man CO und C₂H₄ doch?",
+     "a": "Mit hoher Auflösung: Die genauen Massen sind 27,995 und 28,031 u. Bei niedriger Auflösung hilft nur die Chemie."
+    }
+   ],
+   "info": "2× gefragt · zuletzt WiSe 22/23 · 0,5–1 P"
+  },
+  {
+   "id": "MS408",
+   "gruppe": "Massenspektrometrie",
+   "frage": "EI: Was ändert sich im Spektrum, wenn die Elektronen mehr Energie haben?",
+   "antwort": "**Mehr Fragmente, kleineres Molekül-Ion.**\n\nDas M•⁺ bekommt mehr **Überschussenergie** (innere Energie). Es hat damit genug Energie, um Bindungen zu brechen. Das Signal von M•⁺ wird kleiner, die Fragmente (vor allem kleine m/z) werden größer.\n\nUmgekehrt: Willst du M•⁺ besser sehen, nimmst du **weniger** als die üblichen 70 eV.",
+   "pflicht": [
+    "mehr Überschussenergie im Molekül-Ion",
+    "mehr Fragmentierung, kleineres M•⁺-Signal"
+   ],
+   "info": "1× gefragt · SoSe 22 · 1 P"
+  },
+  {
+   "id": "MS409",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Wie lautet die Stickstoffregel? Wende sie auf ein Molekül-Ion M•⁺ mit m/z 143 an.",
+   "antwort": "**Ungerade Masse von M•⁺ → ungerade Zahl an N-Atomen. Gerade Masse → kein N oder eine gerade Zahl.**\n\nm/z 143 ist ungerade: Das Molekül enthält 1, 3, … Stickstoffatome. Beispiel: Tripropylamin C₉H₂₁N, M = 143.\n\n**Warum?** N ist das einzige häufige Element mit gerader Masse (14), aber ungerader Wertigkeit (3). Ein N bringt deshalb ein zusätzliches H mit.",
+   "pflicht": [
+    "ungerade Masse ↔ ungerade N-Zahl",
+    "gilt so für M•⁺"
+   ],
+   "nachfragen": [
+    {
+     "f": "Und bei MH⁺ aus ESI?",
+     "a": "Umgekehrt, weil ein Proton dazukommt: MH⁺ **gerade** = ungerade N-Zahl. Rechne am sichersten erst M = m/z − 1 aus."
+    }
+   ],
+   "info": "SoSe 20 · steckt in fast jeder Aufgabe 8"
+  },
+  {
+   "id": "MS410",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Mit welchem Experiment untersucht man die Fragmentierung eines Ions, das mit ESI erzeugt wurde?",
+   "antwort": "**CID = Collision Induced Dissociation** (stoßinduzierte Dissoziation), ein MS/MS-Experiment.\n\n1. Man wählt ein Ion aus, z. B. [M+2H]²⁺.\n2. Man lässt es mit einem neutralen Gas (N₂, Ar) zusammenstoßen. Ein Teil der Bewegungsenergie wird zu innerer Energie.\n3. Das Ion zerfällt, die Bruchstücke misst man in einem zweiten Schritt.\n\n**Warum nötig?** ESI ist so mild, dass von selbst kaum etwas zerfällt.",
+   "pflicht": [
+    "CID (bzw. MS/MS)"
+   ],
+   "fehler": [
+    "„Mobile proton model“ als Antwort: Das ist ein **Modell**, das Peptidzerfälle erklärt, kein Experiment."
+   ],
+   "info": "1× gefragt · WiSe 21/22 · 1 P"
+  },
+  {
+   "id": "MS411",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Ein b-Ion eines Peptids verliert CO. Was entsteht, und um wie viel ändert sich m/z?",
+   "antwort": "Ein **a-Ion**. Bei einfacher Ladung sinkt m/z um **28**: $a = b - 28$.\n\nBeispiel Ala-Phe-…: b₂ = 219, also a₂ = 191.\n\nCO kommt aus der endständigen C=O-Gruppe des b-Ions. Übrig bleibt ein stabiles Iminium-Ion.",
+   "pflicht": [
+    "a-Ion",
+    "CO-Verlust, 28 u"
+   ],
+   "info": "1× gefragt · SoSe 20 · 0,5 P"
+  },
+  {
+   "id": "MS412",
+   "gruppe": "Massenspektrometrie",
+   "frage": "Was sagt die Stevenson-Regel?",
+   "antwort": "**Bricht eine Bindung in M•⁺, bleibt die Ladung bevorzugt bei dem Fragment, das als Radikal die kleinere Ionisierungsenergie hat.**\n\nBeispiel 2-Iodpropan: Für C₃H₇• braucht man 7,37 eV, für I• 10,45 eV. Das Propyl gibt sein Elektron leichter her, also sieht man C₃H₇⁺ (43), das Iod geht als Radikal I• weg.",
+   "pflicht": [
+    "Vergleich der Ionisierungsenergien der beiden **Radikale**",
+    "Ladung beim Fragment mit der **kleineren** IE"
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum sieht man trotzdem manchmal Br⁺ (79) oder I⁺ (127)?",
+     "a": "Bevorzugt heißt nicht ausschließlich. Läuft die Spaltung homolytisch, bleibt die Ladung am Halogen. Ist in der Aufgabe m/z 79 vorgegeben, zeichnest du genau das."
+    },
+    {
+     "f": "Wie gibt man die Antwort in der Klausur?",
+     "a": "Beide IE-Werte aus der Aufgabe nennen, vergleichen, dann der Satz: „Nach der Stevenson-Regel verbleibt die Ladung am …“."
+    }
+   ],
+   "info": "in jeder der 6 Klausuren, Aufgabe 6a · 1–2 P"
+  },
+  {
+   "id": "MS413",
+   "gruppe": "UV, IR, NMR",
+   "frage": "Welches Problem löst das Shimmen in der NMR-Spektroskopie?",
+   "antwort": "**Das Magnetfeld B₀ ist nicht überall in der Probe gleich stark (Inhomogenität).** Beim Shimmen gleicht man das mit kleinen Zusatzspulen aus, das Feld wird **homogen**.\n\n**Ohne Shimmen** spüren gleiche Kerne an verschiedenen Orten verschiedene Felder und haben verschiedene Frequenzen. Die Linien werden **breit und unsymmetrisch**. Auflösung und Signal/Rausch-Verhältnis werden schlechter.",
+   "pflicht": [
+    "Inhomogenität von B₀ wird ausgeglichen",
+    "sonst breite/unsymmetrische Linien, schlechte Auflösung"
+   ],
+   "info": "1× gefragt · WiSe 22/23 · 1 P"
+  },
+  {
+   "id": "MS414",
+   "gruppe": "UV, IR, NMR",
+   "frage": "Warum ist beim Carbonyl die Bande n→π* viel schwächer als die Bande π→π* daneben?",
+   "antwort": "**Überlappungsverbot.** Ein Übergang ist nur stark, wenn sich Start- und Zielorbital im Raum überlappen.\n\n- **n** ist ein p-Orbital am O und liegt **in der Molekülebene**. **π*** steht **senkrecht** dazu. Sie überlappen fast nicht: verboten, ε < 100.\n- **π** und **π*** stehen beide senkrecht auf der Ebene und überlappen gut: erlaubt, ε > 1000.",
+   "pflicht": [
+    "Überlappung von n und π* fehlt (senkrecht zueinander)",
+    "π und π* überlappen",
+    "verboten: ε < 100, erlaubt: ε > 1000"
+   ],
+   "info": "2× gefragt · SoSe 20 und SoSe 22 · 1–1,5 P"
+  },
+  {
+   "id": "MS415",
+   "gruppe": "UV, IR, NMR",
+   "frage": "Wie heißen Gruppen wie OH, OCH₃ und NR₂ an einem Chromophor, und was bewirken sie?",
+   "antwort": "**Auxochrome Gruppen (Auxochrome).**\n\nSie haben ein **freies Elektronenpaar**, das sich am π-System beteiligt (+M-Effekt). Dadurch wird der HOMO–LUMO-Abstand kleiner: Die Absorption verschiebt sich **bathochrom**, also zu **größerer Wellenlänge**. Meist wird sie auch stärker.",
+   "pflicht": [
+    "auxochrome Gruppe / Auxochrom",
+    "bathochrom = längerwellig"
+   ],
+   "fehler": [
+    "„Hypsochrom“ für die Wirkung: 0 Punkte. OH und NR₂ verschieben **bathochrom**.",
+    "„Ester“ als Name der Gruppe: Gefragt war der Oberbegriff Auxochrom, nicht die Stoffklasse."
+   ],
+   "info": "1× gefragt · WiSe 22/23 · 2 P"
+  },
+  {
+   "id": "MS416",
+   "gruppe": "UV, IR, NMR",
+   "frage": "Ein Azofarbstoff trägt zusätzlich CH₃-Gruppen am Ring und absorbiert längerwellig. Wie erklärst du das?",
+   "antwort": "**CH₃ wirkt auxochrom durch Hyperkonjugation.**\n\nCH₃ hat kein freies Elektronenpaar. Aber die C–H-Bindungselektronen können etwas mit dem π-System überlappen. Das hebt das HOMO leicht an, der HOMO–LUMO-Abstand wird kleiner, die Verschiebung ist **bathochrom** (nur etwa +5 nm je CH₃).",
+   "pflicht": [
+    "das Wort **Hyperkonjugation**",
+    "bathochrom / kleinerer HOMO–LUMO-Abstand"
+   ],
+   "fehler": [
+    "Nur „CH₃ ist auxochrom“ schreiben, ohne **Hyperkonjugation**: 0,5 Punkte Abzug."
+   ],
+   "info": "1× gefragt · WiSe 23/24 · 1,5 P"
+  },
+  {
+   "id": "MS417",
+   "gruppe": "UV, IR, NMR",
+   "frage": "Warum wird ein Polyen farbig, wenn die Kette der konjugierten Doppelbindungen wächst?",
+   "antwort": "Mit jeder weiteren konjugierten C=C **sinkt der HOMO–LUMO-Abstand**. Der π→π*-Übergang braucht weniger Energie, λmax wird größer (**bathochrom**).\n\nAb etwa 400 nm liegt die Absorption im **sichtbaren** Bereich. Dann sieht man die Komplementärfarbe, z. B. gelb bis rot.\n\nKurze Polyene (3 bis 5 C=C) absorbieren im UV und sind farblos.",
+   "pflicht": [
+    "größeres konjugiertes System → kleinerer HOMO–LUMO-Abstand",
+    "λmax > 400 nm: sichtbarer Bereich"
+   ],
+   "fehler": [
+    "Bei „Welche sind farblos, welche farbig?“ nur je **eine** Verbindung nennen. Es müssen alle zugeordnet werden."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum kann es bei β-Carotin keinen n→π*-Übergang geben?",
+     "a": "Es ist ein reiner Kohlenwasserstoff. Ohne O oder N gibt es **keine freien Elektronenpaare** (n). Alle Banden sind π→π*."
+    }
+   ],
+   "info": "1× gefragt · WiSe 21/22 · mehrere P"
+  },
+  {
+   "id": "MS418",
+   "gruppe": "UV, IR, NMR",
+   "frage": "Welche zwei Größen bestimmen die Wellenzahl einer Streckschwingung, und wie wirken sie?",
+   "antwort": "1. **Bindungsstärke (Kraftkonstante k):** stärkere Bindung → **höhere** Wellenzahl. Beispiel: C–C < C=C < C≡C.\n2. **Reduzierte Masse µ:** schwerere Atome → **niedrigere** Wellenzahl. Beispiel: O–H 3600, O–D 2500 cm⁻¹.\n\n$$\\tilde\\nu=\\frac{1}{2\\pi c}\\sqrt{\\frac{k}{\\mu}}\\qquad \\mu=\\frac{m_1m_2}{m_1+m_2}$$",
+   "pflicht": [
+    "Bindungsstärke/Kraftkonstante: je größer, desto höher",
+    "reduzierte Masse: je größer, desto niedriger"
+   ],
+   "fehler": [
+    "Dipolmoment und Symmetrie nennen: 0 Punkte. Sie bestimmen die **Intensität** der Bande, nicht ihre **Lage**."
+   ],
+   "info": "1× gefragt · WiSe 22/23 · 2 P"
+  },
+  {
+   "id": "MS419",
+   "gruppe": "UV, IR, NMR",
+   "frage": "Eine C–H-Streckschwingung liegt bei 2900 cm⁻¹. Wo erwartest du den ersten Oberton?",
+   "antwort": "**Bei etwa 5800 cm⁻¹**, also bei der doppelten Wellenzahl.\n\nGemessen liegt er etwas **darunter**. Echte Bindungen sind anharmonisch: Die Energiestufen rücken nach oben hin zusammen.\n\nObertöne sind schwach, weil eigentlich nur Δn = ±1 erlaubt ist.",
+   "pflicht": [
+    "2 × 2900 = 5800 cm⁻¹"
+   ],
+   "info": "1× gefragt · WiSe 22/23 · 1 P"
+  },
+  {
+   "id": "MS420",
+   "gruppe": "UV, IR, NMR",
+   "frage": "Was ist Fermiresonanz? Nenne das Standardbeispiel.",
+   "antwort": "**Eine Grundschwingung koppelt mit einem Oberton (oder einer Kombinationsschwingung) fast gleicher Frequenz.** Beide mischen sich, und man sieht **zwei** Banden statt einer.\n\n![Grundton und Oberton gleicher Energie mischen und spalten auf](img/struktur-k-ir-fermi.svg)\n\n**Beispiel Aldehyd:** ν(C–H) der CHO-Gruppe koppelt mit 2·δ(C–H). Ergebnis: Doppelbande bei etwa **2820 und 2720 cm⁻¹**. Es sind also nicht zwei verschiedene C–H-Bindungen: Die CHO-Gruppe hat nur ein C–H.",
+   "pflicht": [
+    "Grundschwingung + Oberton/Kombination",
+    "ähnliche Frequenz, Kopplung",
+    "Aldehyd-C–H-Doppelbande"
+   ],
+   "nachfragen": [
+    {
+     "f": "Wo kam sie noch vor?",
+     "a": "Bei dreiatomigen Molekülen: Die Grundschwingung C–Cl koppelt mit dem Oberton der Deformation. Frage dich immer: Ergibt 2 × Deformation ungefähr die andere Bande?"
+    }
+   ],
+   "info": "3× gefragt · zuletzt WiSe 23/24 · 1 P"
+  }
+ ]
+}

@@ -4,6 +4,7 @@
  "name": "Teil 1: Klausurfragen",
  "reihenfolge": 1,
  "standard": true,
+ "fehlerTitel": "Dafür gab es Abzug",
  "karten": [
   {
    "id": "MG01",

@@ -1,0 +1,59 @@
+{
+ "art": "weglassen",
+ "id": "mam-struktur-weglassen",
+ "name": "Teil 2: Kannst du weglassen",
+ "punkte": [
+  {
+   "was": "Retro-Diels-Alder-Reaktion, McLafferty+1, Allylspaltung",
+   "warum": "Stehen in Vorlesung und Seminar, kamen aber in keiner der 6 Klausuren vor. Es gibt 4 Reserve-Aufgaben (Typ MSA31), falls das Seminar im Februar darauf drängt."
+  },
+  {
+   "was": "Exakte Massen, monoisotopische Massen und Massendefekt ausrechnen",
+   "warum": "In den Klausuren wird nur mit Nominalmassen gerechnet. Die Tabelle mit den genauen Massen liegt trotzdem bei, lass dich nicht davon verwirren."
+  },
+  {
+   "was": "Auflösung R, Massengenauigkeit in ppm und hochaufgelöste Isotopenmuster",
+   "warum": "Nie gefragt."
+  },
+  {
+   "was": "Formeln für Sektorfeld, Flugzeitrohr und Quadrupol",
+   "warum": "Es genügt, zwei Analysatoren nennen zu können."
+  },
+  {
+   "was": "Rayleigh-Limit, Modelle der Ionenbildung beim Elektrospray, Physik der Orbitrap",
+   "warum": "Nie gefragt. Es reicht: ESI arbeitet aus Lösung bei Atmosphärendruck und gibt MH⁺."
+  },
+  {
+   "was": "Woodward- und Scott-Regeln mit Zahlen ausrechnen",
+   "warum": "Kam nie dran. Die Grundidee (+30 nm je konjugierter C=C, +5 nm je Alkylrest) reicht zum Begründen, siehe Karte MS118."
+  },
+  {
+   "was": "Solvatochromie mit Spezialfarbstoffen",
+   "warum": "Nur Anwendungsbeispiel. Merke: In Ethanol wandert π→π* nach rechts, n→π* nach links."
+  },
+  {
+   "was": "Spin- und Symmetrieverbot im Detail, Jabłoński-Diagramm, Paritäten",
+   "warum": "Gefragt war immer nur das Überlappungsverbot."
+  },
+  {
+   "was": "Treibhauseffekt, Aufbau von UV- und IR-Spektrometern",
+   "warum": "In Teil 2 nie gefragt. Geräteaufbau kommt nur in Teil 1 vor (Lampen, Gitter, Detektoren)."
+  },
+  {
+   "was": "Boltzmann-Verteilung und Empfindlichkeit in der NMR, Larmor-Gleichung mit Zahlen",
+   "warum": "Nie gefragt. Die Boltzmann-Verteilung brauchst du nur in Teil 1."
+  },
+  {
+   "was": "Chemische Verschiebung im chiralen Medium",
+   "warum": "Nur ein Vorlesungsbeispiel. Diastereotope H neben einem Chiralitätszentrum sind dagegen Pflicht."
+  },
+  {
+   "was": "Substitutionsmuster von Aromaten aus dem IR-Spektrum",
+   "warum": "Noch nie gefragt. Im NMR erkennst du das Muster schneller und sicherer."
+  },
+  {
+   "was": "Peptid-Nomenklatur mit c-, x-, z-Ionen und Namen aller Aminosäuren",
+   "warum": "Gefragt waren nur die m/z von Dikationen, b₂ als Oxazolon und b → a unter CO-Verlust."
+  }
+ ]
+}

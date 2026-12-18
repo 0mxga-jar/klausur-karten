@@ -123,7 +123,7 @@
       },
       {
        "titel": "C(t)",
-       "text": "Durch $\\frac1t$ teilen heißt mit $t$ malnehmen:\n\n$$C'(t)=6tt=6t^{2},\\quad C(t)=2t^3+C$$"
+       "text": "Durch $\\frac1t$ teilen heißt mit $t$ malnehmen:\n\n$$C'(t)=6t\\cdot t=6t^{2},\\quad C(t)=2t^3+C$$"
       },
       {
        "titel": "Allgemeine Lösung",
@@ -311,7 +311,7 @@
      "loesung": [
       {
        "titel": "Normalform herstellen",
-       "text": "Die Formel $C'=b\\,e^{-A}$ gilt nur, wenn $x'$ allein steht. Also $2x$ nach rechts und durch $t$ teilen:\n\n$$x'=\\frac{2}{t}\\,x+\\frac{6t^{5}}{t}=6t^{4}$$"
+       "text": "Die Formel $C'=b\\,e^{-A}$ gilt nur, wenn $x'$ allein steht. Also $2x$ nach rechts und durch $t$ teilen:\n\n$$x'=\\frac{2}{t}\\,x+\\frac{6t^{5}}{t}=\\frac{2}{t}\\,x+6t^{4}$$\n\nJetzt liest du ab: $a(t)=\\frac2t$ und $b(t)=6t^4$."
       },
       {
        "titel": "Homogene Lösung",
@@ -359,7 +359,7 @@
      "stufe": 3,
      "spielart": "Störung ist selbst eine Basislösung",
      "aufgabe": "Gegeben ist das System\n\n$$\\vec x'=\\begin{pmatrix}3&-4\\\\1&-1\\end{pmatrix}\\vec x+e^{t}\\begin{pmatrix}2\\\\1\\end{pmatrix}.$$\n\n$A$ hat den doppelten Eigenwert 1 mit Eigenvektor $(2,1)$. Gib eine partikuläre Lösung $\\vec x_p(t)$ an.",
-     "ergebnis": "$\\vec x_p(t)=t\\,e^{t}\\begin{pmatrix}2\\\\1\\end{pmatrix}$\n\nEingabe: 1. Komponente `2*t*exp(t)`, 2. Komponente `t*exp(t)`",
+     "ergebnis": "$\\vec x_p(t)=t\\,e^{t}\\begin{pmatrix}2\\\\1\\end{pmatrix}$\n\nEingabe: 1. Komponente `2*t*exp(t)`, 2. Komponente `t*exp(t)`\n\nAuch richtig ist jede Funktion, die sich davon um eine homogene Lösung unterscheidet, zum Beispiel $-e^{t}\\begin{pmatrix}1\\\\0\\end{pmatrix}$.",
      "loesung": [
       {
        "titel": "Hinsehen statt rechnen",
@@ -379,7 +379,7 @@
       },
       {
        "titel": "In 60 Sekunden",
-       "text": "Ist die Störung eine homogene Lösung, dann ist $t$ mal diese Lösung eine partikuläre Lösung. Das ist dieselbe Resonanz wie bei $x'=ax+e^{at}$.\n\n**Typischer Fehler:** einen Ansatz $e^t\\vec v$ ohne $t$ versuchen. Der führt auf ein unlösbares Gleichungssystem."
+       "text": "Ist die Störung eine homogene Lösung, dann ist $t$ mal diese Lösung eine partikuläre Lösung. Das ist dieselbe Resonanz wie bei $x'=ax+e^{at}$.\n\n**Typischer Fehler:** $e^{t}(2,1)$ ohne den Faktor $t$ angeben. Das ist eine Lösung des homogenen Systems, sie erzeugt die Störung nicht."
       }
      ]
     },
@@ -3190,7 +3190,7 @@
       },
       {
        "titel": "In 60 Sekunden",
-       "text": "Sternknoten nur bei $A=\\lambda I$."
+       "text": "Sternknoten nur bei $A=\\lambda I$. In der Vorlesung heißt dieses Bild **Sternnabel** (stabil für $\\lambda<0$, instabil für $\\lambda>0$)."
       }
      ]
     },

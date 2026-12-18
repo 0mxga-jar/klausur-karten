@@ -178,6 +178,87 @@
      "punkte": 5
     }
    ]
+  },
+  {
+   "id": "MGT3",
+   "titel": "Probeklausur C: Abgewandelt",
+   "minuten": 90,
+   "hinweis": "Alle Aufgaben sind Abwandlungen echter Klausurfragen. Lies genau, was anders ist. Nur nicht programmierbarer Taschenrechner, kein Formelblatt. Bestanden ab 25 Punkten.",
+   "slots": [
+    {
+     "typen": [
+      "MGB17"
+     ],
+     "punkte": 8
+    },
+    {
+     "typen": [
+      "MGB08",
+      "MGB24"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "MGB19",
+      "MGB13",
+      "MGB20",
+      "MGB21",
+      "MGB22",
+      "MGB23"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "MGB07"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MGB11"
+     ],
+     "punkte": 3
+    },
+    {
+     "typen": [
+      "MGB02",
+      "MGB03"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MGB15",
+      "MGB12"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MGB06",
+      "MGB01"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MGB16"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "MGB04",
+      "MGB05",
+      "MGB09",
+      "MGB10",
+      "MGB14"
+     ],
+     "punkte": 4
+    }
+   ]
   }
  ]
 }

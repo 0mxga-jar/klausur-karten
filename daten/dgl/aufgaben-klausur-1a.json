@@ -655,7 +655,7 @@
      "stufe": 2,
      "spielart": "Eigenwert 0: konstante Lösungen finden",
      "aufgabe": "Gegeben ist das System $\\vec{x}\\,'=A\\vec{x}$ mit\n\n$$A=\\begin{pmatrix}0&-1&0\\\\0&1&0\\\\2&1&1\\end{pmatrix}$$\n\na) Bestimme alle **konstanten** Lösungen.\n\nb) Bestimme die allgemeine Lösung.\n\nc) Löse das Anfangswertproblem mit $\\vec{x}(0)=\\begin{pmatrix}2\\\\-1\\\\-1\\end{pmatrix}$.",
-     "ergebnis": "a) $\\vec{x}(t)=c\\,(1,0,-2)^T$ mit $c\\in\\mathbb{R}$\n\nc) $$\\vec{x}(t)=\\begin{pmatrix}1+e^{t}\\\\-e^{t}\\\\-2+e^{t}(1+t)\\end{pmatrix}$$",
+     "ergebnis": "a) $\\vec{x}(t)=c\\,(1,0,-2)^T$ mit $c\\in\\mathbb{R}$\n\nb) $$\\begin{aligned}\\vec{x}={}&c_1\\begin{pmatrix}1\\\\0\\\\-2\\end{pmatrix}+c_2e^{t}\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}\\\\&+c_3e^{t}\\begin{pmatrix}1\\\\-1\\\\t\\end{pmatrix}\\end{aligned}$$\n\nc) $$\\vec{x}(t)=\\begin{pmatrix}1+e^{t}\\\\-e^{t}\\\\-2+e^{t}(1+t)\\end{pmatrix}$$",
      "loesung": [
       {
        "titel": "a) Was konstant hier bedeutet",

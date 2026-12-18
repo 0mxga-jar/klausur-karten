@@ -1,0 +1,297 @@
+{
+ "art": "karten",
+ "id": "mam-struktur-nmr",
+ "name": "Teil 2: Strukturaufklärung",
+ "reihenfolge": 7,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MS201",
+   "gruppe": "Was zeigt welches Spektrum?",
+   "frage": "Welche drei Informationen liest du aus einem ¹H-Spektrum, und was sagt jede?",
+   "antwort": "1. **Verschiebung δ** (wo?): Was ist in der Nähe? O, C=O, Doppelbindung, Aromat.\n2. **Integral** (wie groß?): Wie viele H gehören zum Signal? Nur **Verhältnisse**, keine festen Zahlen.\n3. **Aufspaltung und J** (wie gezackt?): Wie viele H sitzen am **Nachbar-C**, und wie weit weg?\n\n**Nicht verwechseln:** Integral = eigene H. Aufspaltung = H der Nachbarn.",
+   "fehler": [
+    "Ein Triplett als „3 H“ lesen.",
+    "Die Signal**höhe** statt der Fläche vergleichen."
+   ]
+  },
+  {
+   "id": "MS202",
+   "gruppe": "Was zeigt welches Spektrum?",
+   "frage": "Was bedeutet ¹³C{¹H}, und warum darfst du die Signalhöhen nicht vergleichen?",
+   "antwort": "**{¹H} heißt: ¹H wird entkoppelt.** Während der Messung strahlt man die Protonen ein, ihre Kopplung verschwindet. Jedes C gibt genau **eine Linie**.\n\n**Höhen sagen fast nichts über die Anzahl:**\n\n- Das Einstrahlen verstärkt C-Atome mit H (Kern-Overhauser-Effekt). C **ohne** H bleibt klein.\n- Quartäre C erholen sich zwischen den Messungen langsam.\n\n**Nützlich bleibt:** Sehr kleine Signale sind oft **quartäre C** (C=O, C–O, ipso). Auffällig große Signale im Aromaten sind oft **zwei gleiche CH**."
+  },
+  {
+   "id": "MS203",
+   "gruppe": "Was zeigt welches Spektrum?",
+   "frage": "Wie liest du ein DEPT-Spektrum?",
+   "antwort": "![¹³C-Spektrum oben, DEPT darunter](img/struktur-k-nmr-dept.svg)\n\n- **nach oben: CH und CH₃**\n- **nach unten: CH₂**\n- **fehlt: C ohne H** (C=O, quartäre C, und auch das Lösungsmittel)\n\n**Merkhilfe:** gerade Zahl (2) nach unten, ungerade (1 und 3) nach oben, null ist weg.\n\n**So benutzt du es:** Lege DEPT und ¹³C übereinander. Was im ¹³C steht, im DEPT aber fehlt, ist quartär.",
+   "pflicht": [
+    "CH, CH₃ positiv",
+    "CH₂ negativ",
+    "C ohne H fehlt"
+   ],
+   "info": "in 5 von 6 Klausuren dabei"
+  },
+  {
+   "id": "MS204",
+   "gruppe": "Was zeigt welches Spektrum?",
+   "frage": "Statt DEPT bekommst du ein gekoppeltes ¹³C-Spektrum. Wie liest du daraus CHₙ ab?",
+   "antwort": "![Singulett, Dublett, Triplett und Quartett je nach Zahl der H](img/struktur-k-nmr-gekoppelt.svg)\n\nOhne Entkopplung spaltet jedes C mit seinen **eigenen** H auf, **n + 1** Linien:\n\n- **s** = C ohne H\n- **d** = CH\n- **t** = CH₂\n- **q** = CH₃\n\nDie Kopplung ¹J ist riesig: **125–160 Hz**. Deshalb sind die Linien weit getrennt.\n\n**Vorteil gegenüber DEPT:** CH und CH₃ sind direkt unterscheidbar.",
+   "info": "kam WiSe 23/24 statt DEPT"
+  },
+  {
+   "id": "MS205",
+   "gruppe": "Was zeigt welches Spektrum?",
+   "frage": "Was zeigt ein H,H-COSY, und wie gehst du damit um?",
+   "antwort": "Punkte **neben der Diagonale** verbinden zwei H-Signale, die miteinander koppeln, also meist **Nachbarn über 3 Bindungen** (H–C–C–H).\n\n**So gehst du vor:**\n\n1. Diagonale ignorieren.\n2. Bei einem klaren Signal anfangen (z. B. CH₃ bei 0,9).\n3. Senkrecht zum Punkt, waagerecht zum Partner, von dort weiter. So entsteht eine **Kette**.\n\n**Wo die Kette abbricht**, sitzt ein O, N, C=O oder ein C ohne H. Dort braucht man das HMBC.",
+   "nachfragen": [
+    {
+     "f": "Was bedeuten sehr schwache Punkte?",
+     "a": "Meist Fernkopplungen (⁴J): *meta*-H im Aromaten, über C≡C oder in Allylgruppen. Sie beweisen keine direkte Nachbarschaft."
+    }
+   ]
+  },
+  {
+   "id": "MS206",
+   "gruppe": "Was zeigt welches Spektrum?",
+   "frage": "Was zeigt HSQC (oder HMQC)? Warum haben manche ¹H-Signale dort keinen Punkt?",
+   "antwort": "Jeder Punkt verbindet ein **H mit dem C, an dem es direkt sitzt** (¹J). So bekommst du zu jedem δ(H) das passende δ(C).\n\n**Kein Punkt = das H sitzt nicht an C**, also an **O oder N** (OH, NH, NH₂, COOH).\n\n**Zwei H-Signale auf derselben C-Höhe = CH₂ mit verschiedenen H** (diastereotop oder =CH₂).\n\nHSQC und HMQC sehen gleich aus und werden gleich gelesen.",
+   "fehler": [
+    "Dem OH-Signal ein C zuordnen, weil zufällig ein Punkt in der Nähe liegt."
+   ]
+  },
+  {
+   "id": "MS207",
+   "gruppe": "Was zeigt welches Spektrum?",
+   "frage": "Was zeigt das HMBC, und wozu brauchst du es?",
+   "antwort": "Punkte verbinden ein H mit C-Atomen, die **2 oder 3 Bindungen** entfernt sind, **auch über O, N und C=O hinweg**.\n\n**Es ist das einzige Spektrum, das**\n\n- Ketten über O oder C=O **verbindet**,\n- **quartäre C** zuordnet (sie tauchen sonst nirgends auf).\n\n**Beispiel Ethylester:** O–CH₂ zeigt einen Punkt zum C=O (H–C–O–C, 3 Bindungen). Das beweist, dass die Ethylgruppe am Ester-O hängt.\n\n**²J und ³J kannst du nicht unterscheiden.** Deshalb immer erst mit COSY und HSQC die Bausteine fertig machen."
+  },
+  {
+   "id": "MS208",
+   "gruppe": "Was zeigt welches Spektrum?",
+   "frage": "Welches Spektrum beantwortet welche Frage? Zeige es an einem Ethylester.",
+   "antwort": "![COSY, HSQC und HMBC an Propansäureethylester](img/struktur-k-nmr-2d-wege.svg)\n\n| Frage | Spektrum |\n|---|---|\n| Wie viele H am C? | DEPT |\n| Welches H an welchem C? | HSQC |\n| Wer ist Nachbar von wem? | COSY |\n| Was hängt hinter O, N, C=O? | HMBC |\n| Wo ist das quartäre C? | HMBC |\n\n**Merksatz:** DEPT sortiert, HSQC verheiratet, COSY baut Ketten, HMBC klebt die Ketten zusammen."
+  },
+  {
+   "id": "MS209",
+   "gruppe": "DBÄ und Bausteine",
+   "frage": "Wie berechnest du die Doppelbindungsäquivalente (DBÄ)? Rechne für C₈H₉NO₂.",
+   "antwort": "$$\\text{DBÄ}=\\frac{2\\,n_4+n_3-n_1+2}{2}$$\n\n- $n_4$: vierwertige Atome (C)\n- $n_3$: dreiwertige (N)\n- $n_1$: einwertige (H, **F, Cl, Br, I**)\n- O und S zählen **nicht**\n\n$$\\frac{2\\cdot8+1-9+2}{2}=5$$\n\nZum Beispiel Benzolring (4) + C=O (1).\n\n**Bedeutung:** 1 DBÄ = eine Doppelbindung **oder** ein Ring. Eine Dreifachbindung zählt 2.",
+   "pflicht": [
+    "Formel oder richtiger Rechenweg",
+    "Halogen wie H, O ignorieren"
+   ],
+   "nachfragen": [
+    {
+     "f": "DBÄ oder DBE?",
+     "a": "Beides ist dasselbe (Doppelbindungsäquivalente, englisch *double bond equivalents*). Im Spektroskopie-Teil heißt es DBÄ, im MS-Teil DBE."
+    }
+   ]
+  },
+  {
+   "id": "MS210",
+   "gruppe": "DBÄ und Bausteine",
+   "frage": "DBÄ = 4 oder mehr: Woran denkst du zuerst? Und bei DBÄ = 1 oder 2?",
+   "antwort": "**DBÄ ≥ 4 → zuerst Benzolring** (1 Ring + 3 C=C = 4). Prüfe: ¹H bei 6,5–8, ¹³C bei 110–160.\n\nDanach den **Rest verteilen**:\n\n- 5 = Ring + C=O, C=C oder noch ein Ring\n- 6 = Ring + zwei davon\n\n**DBÄ 1:** C=O, C=C oder ein Ring. **DBÄ 2:** zwei davon oder **C≡C / C≡N**. Auf ¹³C bei 65–90 achten.\n\n**Vorsicht:** DBÄ 4 ohne Signale im Aromatenbereich gibt es auch, dann addieren sich C=C, C=O und Ringe."
+  },
+  {
+   "id": "MS211",
+   "gruppe": "DBÄ und Bausteine",
+   "frage": "Wie viele DBÄ hat C₈H₉ClO? Was ist die Falle?",
+   "antwort": "Cl zählt **wie ein H**: $n_1 = 9 + 1 = 10$.\n\n$$\\frac{2\\cdot8-10+2}{2}=4$$\n\nAlso ein Benzolring und sonst nichts: kein C=O, keine weitere Doppelbindung. Das O muss ein OH oder Ether sein.\n\n**Falle:** Wer Cl vergisst, bekommt 4,5. **Eine halbe Zahl ist immer ein Rechenfehler.**",
+   "fehler": [
+    "Halogen nicht als H zählen.",
+    "O mitzählen."
+   ]
+  },
+  {
+   "id": "MS212",
+   "gruppe": "DBÄ und Bausteine",
+   "frage": "Die Formel hat 10 C, im ¹³C-Spektrum siehst du nur 7 Signale. Was folgt daraus?",
+   "antwort": "**Drei C sind doppelt**: Im Molekül steckt **Symmetrie**.\n\nTypische Gründe:\n\n- *para*-disubstituierter oder monosubstituierter Ring: **2 × 2 gleiche CH** (spart 2)\n- Isopropyl: 2 gleiche CH₃ (spart 1)\n- *tert*-Butyl: 3 gleiche CH₃ (spart 2)\n\nHier passt: *para*-Ring (−2) + Isopropyl (−1) = 10 − 3 = 7.\n\n**Prüfe es am ¹H:** Integral 2H im Aromaten und 6H im Dublett müssen dazu da sein.\n\nSiehst du ein Signal **zu wenig**, liegt vielleicht eines unter dem Lösungsmittel."
+  },
+  {
+   "id": "MS213",
+   "gruppe": "DBÄ und Bausteine",
+   "frage": "Woran merkst du, dass in deiner Zuordnung noch H fehlen?",
+   "antwort": "**Integrale zusammenzählen und mit der Summenformel vergleichen.**\n\n- Ein H zu wenig, dazu O in der Formel → **OH** (breit, vielleicht unter dem Wasser versteckt)\n- H ohne HSQC-Punkt → sitzt an **O oder N**\n- Summe zu groß → Wasser oder Lösungsmittel mitgezählt\n\n**Zweite Kontrolle:** Aus DEPT alle H an C addieren. Die Differenz zur Formel sind genau die H an O und N."
+  },
+  {
+   "id": "MS214",
+   "gruppe": "DBÄ und Bausteine",
+   "frage": "Welche ¹H-Muster erkennst du auf einen Blick als fertigen Baustein?",
+   "antwort": "| Muster | Baustein |\n|---|---|\n| q (2H) + t (3H), J 7 | **Ethyl** |\n| t + sext + t (2:2:3) | **Propyl** |\n| sept (1H) + d (6H) | **Isopropyl** |\n| s (9H) | ***tert*-Butyl** |\n| s (3H) bei 3,8 | O–CH₃ |\n| s (3H) bei 2,0–2,6 | CO–CH₃ |\n| zwei d (je 2H), J 8 | ***para*-Ring** |\n| t + t (2:2), J 7 | X–CH₂–CH₂–Y |\n\nJe mehr Muster sitzen, desto weniger musst du in den 2D-Spektren suchen."
+  },
+  {
+   "id": "MS215",
+   "gruppe": "DBÄ und Bausteine",
+   "frage": "Zwei ¹H-Signale zeigen im HSQC auf dasselbe C. Welche zwei Möglichkeiten gibt es?",
+   "antwort": "**Es ist ein CH₂ mit zwei verschiedenen H.** (Im DEPT zeigt es nach unten.)\n\n1. **sp²: =CH₂** am Ende einer Doppelbindung. δ(H) 4,5–6,5, δ(C) 100–130. Eines steht *cis*, das andere *trans* (J = 10 und 17).\n2. **sp³: diastereotopes CH₂**, weil ein Chiralitätszentrum in der Nähe ist. δ(H) 1,5–4,5. Zwischen beiden H liegt eine große Kopplung **²J = 10–16 Hz**.\n\nIm COSY haben die beiden H auch einen starken Punkt miteinander."
+  },
+  {
+   "id": "MS216",
+   "gruppe": "DBÄ und Bausteine",
+   "frage": "Nenne deinen Fahrplan für die Strukturaufklärung in sechs Schritten.",
+   "antwort": "1. **DBÄ** rechnen, Wasser und Lösungsmittel streichen.\n2. **DEPT + HSQC**: Tabelle mit δ(H), Integral, Multiplizität, δ(C), CHₙ.\n3. **Formelabgleich**: Fehlen C oder H? Symmetrie, OH, NH?\n4. **COSY**: Ketten bauen.\n5. **HMBC**: Ketten über O, N, C=O und quartäre C verbinden.\n6. **Kontrolle**: H-Summe, DBÄ, jedes Signal zugeordnet.\n\n**Zeit:** 25–30 Minuten. Die Herleitung gibt keine Punkte, nur **Struktur** und **Zuordnung**. Also Struktur groß zeichnen, Zahlen und Buchstaben daran schreiben.",
+   "info": "Aufgabe 4 · zuletzt 15,5 von 50 P"
+  },
+  {
+   "id": "MS217",
+   "gruppe": "Bereiche und Anker",
+   "frage": "Ein ¹³C-Signal liegt bei 198 ppm, ein anderes bei 166 ppm. Was für Carbonyle sind das?",
+   "antwort": "- **über 190: Aldehyd oder Keton.** Im DEPT entscheiden: Signal nach oben = **Aldehyd** (CH), kein Signal = **Keton**.\n- **160–180: Säure, Ester, Amid.** O oder N am C=O gibt Elektronen ins C ab (+M), das C ist besser abgeschirmt.\n\n**Konjugation** mit Ring oder C=C senkt beide Werte um 5–10 ppm: 206 (Aceton) → 198 (Acetophenon), 171 → 166.\n\n**C=O ist dein bester Anker**: eindeutig, quartär und im HMBC gut zu sehen."
+  },
+  {
+   "id": "MS218",
+   "gruppe": "Bereiche und Anker",
+   "frage": "Ein quartäres C liegt bei 155 ppm. Ist das sicher ein aromatisches C–O?",
+   "antwort": "**Nein.** Vier Kandidaten:\n\n1. aromatisches **C–O** (Phenol, Arylether): 145–162\n2. Ring-C **gegenüber (*para*) einem C=O oder NO₂**: wird durch −M entschirmt. Im 4-Isopropylbenzaldehyd liegt das C am Isopropyl bei 156.\n3. **β-C eines Enons** (C=C–C=O): 145–155\n4. C neben **N im Pyridin**: um 150 (dann aber meist CH)\n\n**Entscheidung:** Steht überhaupt ein O zur Verfügung? Sagt das HMBC, dass eine CH₃- oder CH-Gruppe direkt daran hängt?",
+   "fehler": [
+    "Bei 150–160 automatisch „Phenol“ schreiben."
+   ]
+  },
+  {
+   "id": "MS219",
+   "gruppe": "Bereiche und Anker",
+   "frage": "Aromatische CH bei 115 ppm und ¹H bei 6,7 ppm: Was sitzt daneben?",
+   "antwort": "**Ein O oder N in *ortho*-Stellung** (manchmal *para*).\n\nDas freie Elektronenpaar (+M) drückt Elektronendichte genau in die *ortho*- und *para*-Position. Mehr Elektronen = besser abgeschirmt = **nach rechts**: C von 128 auf ca. 115, H von 7,3 auf ca. 6,7.\n\n**Umgekehrt** zieht ein C=O oder NO₂ Elektronen heraus: Die *ortho*-H liegen bei **7,8–8,3**.\n\n**Damit sortierst du einen *para*-Ring** mit O auf einer und C=O auf der anderen Seite, ohne HMBC."
+  },
+  {
+   "id": "MS220",
+   "gruppe": "Bereiche und Anker",
+   "frage": "Ein CH₂ (DEPT nach unten) liegt bei 102 ppm. Kann das sein?",
+   "antwort": "Ja. Zwei Möglichkeiten:\n\n1. **O–CH₂–O** (Acetal, Methylendioxygruppe): zwei O am selben C, jedes bringt etwa +50 ppm. ¹H bei ca. 6,0 (Singulett, 2H).\n2. **=CH₂** am Ende einer Doppelbindung: 100–130 ppm. ¹H bei 4,5–6,5, meist zwei Signale.\n\n**Falle:** Der Bereich 100–130 gehört nicht nur dem Aromaten. Schau **immer ins DEPT**: Ein CH₂ kann kein Ring-CH sein."
+  },
+  {
+   "id": "MS221",
+   "gruppe": "Bereiche und Anker",
+   "frage": "Ein Singulett mit 3H bei 3,8 ppm: Aryl-OCH₃ oder Ester-OCH₃? Wie entscheidest du?",
+   "antwort": "**HMBC:** Der Punkt von OCH₃ zeigt auf das C auf der anderen Seite des O.\n\n- zum **C=O (165–175)** → Methyl**ester**\n- zum **Ring-C–O (145–162)** → **Aryl**methylether\n\n**¹³C der CH₃:** Ester ca. **52**, Arylether ca. **55–56**. Klein, aber verlässlich.\n\n**DBÄ** hilft auch: Ester braucht ein C=O."
+  },
+  {
+   "id": "MS222",
+   "gruppe": "Bereiche und Anker",
+   "frage": "Ein ¹H-Signal bei 9,8 ppm: CHO, phenolisches OH oder COOH?",
+   "antwort": "| | HSQC-Punkt | Form | dazu |\n|---|---|---|---|\n| **CHO** | **ja**, C bei ca. 190 | scharf, s oder kleines d | C=O im DEPT nach oben |\n| **ArOH** | nein | oft breit | C–O bei 150–160 |\n| **COOH** | nein | breit, meist > 10 | C=O bei 165–180 |\n\n**Das HSQC entscheidet sofort:** Nur der Aldehyd hat das H am C.\n\nIn DMSO liegt ArOH typisch bei 9–10, in CDCl₃ eher bei 4,5–6."
+  },
+  {
+   "id": "MS223",
+   "gruppe": "Bereiche und Anker",
+   "frage": "Zwei ¹³C-Signale bei 84 und 69 ppm, DBÄ 2, keine sp²-Signale. Was ist das?",
+   "antwort": "**Eine Dreifachbindung C≡C** (sp-C: 65–90 ppm). Sie verbraucht genau die 2 DBÄ.\n\n- **Terminal (HC≡C–):** 69 ist das ≡CH (DEPT nach oben, ¹H bei ca. 2), 84 ist das innere C (fehlt im DEPT).\n- **Innen (C–C≡C–C):** beide C fehlen im DEPT, ca. 75–85.\n\n**Nicht verwechseln mit O–CH (65–80):** Diese haben ein ¹H bei 3,5–5.\n\n**CDCl₃ liegt genau dort** (77,16, drei gleich hohe Linien). Zähle sorgfältig."
+  },
+  {
+   "id": "MS224",
+   "gruppe": "Bereiche und Anker",
+   "frage": "Wie liest du das Substitutionsmuster eines Benzolrings aus dem ¹H-Spektrum?",
+   "antwort": "![Muster für mono, para, ortho und 1,2,4](img/struktur-k-nmr-aromatmuster.svg)\n\n1. **Integral** im Bereich 6,5–8,5: 5H = mono, 4H = di, 3H = tri.\n2. **J ansehen:** 8 Hz = *ortho*-Nachbar, 2 Hz = *meta*-Nachbar, *para* ≈ 0.\n\n**Zwei Dubletts je 2H → *para*.** **d (2) / dd (8, 2) / d (8) → 1,2,4.**\n\nDas dd ist das H, das **beide** Nachbarn hat. Das schmale Dublett (2 Hz) sitzt **zwischen zwei Substituenten**.",
+   "info": "1,2,4-Muster kam WiSe 25/26 dran"
+  },
+  {
+   "id": "MS225",
+   "gruppe": "HMBC im Aromaten",
+   "frage": "Warum zeigt ein Ring-H im HMBC nicht das C direkt daneben, sondern das übernächste?",
+   "antwort": "![Das H sieht die C zwei Ecken weiter](img/struktur-k-nmr-hmbc-ring.svg)\n\nIm Benzolring ist **³J groß (7–8 Hz)** und **²J winzig (ca. 1 Hz)**. Das HMBC ist auf Kopplungen um 8 Hz eingestellt. Also:\n\n- C **zwei Ecken weiter** (³J): starker Punkt\n- C **daneben** (²J): schwach oder gar nicht\n\n**Merksatz:** Im Aromaten sieht das H über die Schulter des Nachbarn.",
+   "fehler": [
+    "Quartäre C vertauschen, weil man „nah = Punkt“ denkt. Das war der einzige Fehler in einer Arbeit mit 13 von 14 Punkten (WiSe 21/22)."
+   ]
+  },
+  {
+   "id": "MS226",
+   "gruppe": "HMBC im Aromaten",
+   "frage": "*para*-Ring mit C=O oben und NH₂ unten: Welche Punkte zeigt das H neben dem C=O?",
+   "antwort": "![HMBC-Wege in einem para-disubstituierten Ring](img/struktur-k-nmr-hmbc-para.svg)\n\n**H(a)** (*ortho* zum C=O) zeigt über ³J auf\n\n- das **C=O** selbst,\n- das **C–NH₂ gegenüber**,\n- das spiegelgleiche CH auf der anderen Seite.\n\nEs zeigt **nicht** auf das Ring-C, an dem das C=O hängt.\n\n**H(b)** (*ortho* zum NH₂) zeigt auf das **Ring-C am C=O**.\n\n**Regel: über Kreuz.** Jedes H sieht das quartäre C auf der **anderen** Seite."
+  },
+  {
+   "id": "MS227",
+   "gruppe": "HMBC im Aromaten",
+   "frage": "Eine CH₂- oder CH₃-Gruppe hängt am Ring. Welche Ring-C sieht sie im HMBC?",
+   "antwort": "- das C, **an dem sie hängt** (ipso, ²J)\n- die **beiden *ortho*-C** (³J)\n\nNicht mehr: *meta* und *para* (4 oder mehr Bindungen).\n\n**Warum ist hier ²J doch sichtbar?** Das H sitzt an einem sp³-C. Dort ist ²J mit 4–7 Hz groß genug. Die Ausnahme „²J unsichtbar“ gilt nur für H **direkt am Ring**.\n\n**Damit findest du die Stelle:** Drei Punkte im Aromaten = ipso + 2 × *ortho*. Fehlt im DEPT einer der *ortho*-Partner, sitzt dort der nächste Substituent."
+  },
+  {
+   "id": "MS228",
+   "gruppe": "HMBC im Aromaten",
+   "frage": "Im *para*-Ring zeigt ein H im HMBC scheinbar auf sein eigenes C. Ist das ein Fehler?",
+   "antwort": "**Nein, das ist echt.** Der Ring hat zwei gleiche CH, links und rechts. Das linke H koppelt über **drei Bindungen** mit dem **rechten** CH. Beide C haben dieselbe Verschiebung, deshalb liegt der Punkt genau auf der Höhe des „eigenen“ C.\n\n**Er beweist sogar die Symmetrie** (mono- oder *para*-Ring). Dasselbe gibt es bei Isopropyl und *tert*-Butyl: Die CH₃ zeigen auf ihre Geschwister."
+  },
+  {
+   "id": "MS229",
+   "gruppe": "HMBC im Aromaten",
+   "frage": "Im HMBC liegen zwei Punkte links und rechts neben einem ¹H-Signal auf der Höhe seines eigenen C. Was ist das?",
+   "antwort": "![Störsignal im HMBC durch die direkte Kopplung](img/struktur-k-nmr-hmbc-artefakt.svg)\n\n**Ein Rest der direkten Kopplung ¹J (ca. 125–160 Hz).** Das HMBC unterdrückt sie, aber nicht perfekt, vor allem bei starken CH₃-Signalen.\n\n**Erkennen:** zwei Punkte, gleicher Abstand vom H-Signal, **genau auf der Höhe des C, das im HSQC dazugehört**.\n\n**Ignorieren.** Es ist keine Verknüpfung.\n\n**Anders als der echte Punkt im *para*-Ring:** Der liegt genau **in der Mitte**, nicht links und rechts.",
+   "info": "so ein Dublett war in WiSe 21/22 zu sehen"
+  },
+  {
+   "id": "MS230",
+   "gruppe": "HMBC im Aromaten",
+   "frage": "Wie entscheidest du mit dem HMBC, welcher von zwei Substituenten wo am Ring sitzt?",
+   "antwort": "**Suche ein H, das beide Seiten kennt.**\n\n1. Substituent mit eigenem H (CH₃, CH₂, OCH₃, scharfes OH): Auf welches quartäre C zeigt er?\n2. Ring-H: Welche quartären C sieht es über ³J? Denke **über Kreuz**.\n3. Beides muss zusammenpassen.\n\n**Beispiel Vanillin:** OCH₃ (3,84) zeigt auf 148,2. Also trägt dieses C das OCH₃, das andere C–O (153,1) das OH.\n\n**Ein scharfes OH** (H-Brücke, DMSO) zeigt selbst Punkte: auf sein C–O und die beiden *ortho*-C."
+  },
+  {
+   "id": "MS231",
+   "gruppe": "Fallen und Taktik",
+   "frage": "In DMSO-d₆ steht bei 3,3 ppm ein großes Signal mit unmöglichem Integral. Was ist das, und was kann es verstecken?",
+   "antwort": "**Wasser.** DMSO zieht Feuchtigkeit an, H₂O liegt dort bei etwa **3,33 ppm** (je nach Menge auch 3,3–3,8). In CDCl₃ wäre es bei 1,56.\n\n**Ignorieren**, das Integral bedeutet nichts (in WiSe 22/23 stand dort eine 17).\n\n**Aber:** Darunter können echte Signale liegen, z. B. ein **alkoholisches OH** oder ein O–CH₂. Prüfe mit HSQC: Wasser hat **keinen** Punkt, ein verstecktes CH₂ schon."
+  },
+  {
+   "id": "MS232",
+   "gruppe": "Fallen und Taktik",
+   "frage": "Im ¹H-Spektrum findest du kein OH, obwohl die Formel eines verlangt. Wo ist es?",
+   "antwort": "Drei Möglichkeiten:\n\n1. **Unter dem Wassersignal** oder einem anderen Signal.\n2. **Sehr breit**: Das H wechselt schnell zwischen Molekül und Wasser, das Signal verschwimmt bis zur Unsichtbarkeit.\n3. **Ausgetauscht** gegen D (in CD₃OD oder D₂O).\n\n**So beweist du es trotzdem:** H-Summe gegen Formel, dazu ein C–O im ¹³C (55–75 oder 145–162), das sonst keinen Partner hat.\n\n**Nicht ändern:** Glaube der Summenformel, nicht dem fehlenden Signal.",
+   "info": "kam SoSe 22 und WiSe 22/23 vor"
+  },
+  {
+   "id": "MS233",
+   "gruppe": "Fallen und Taktik",
+   "frage": "Im ¹³C-Spektrum fehlt dir ein CH₂. Gemessen wurde in DMSO-d₆. Wo suchst du?",
+   "antwort": "![CH₂-Signal unter dem DMSO-Septett, im DEPT sichtbar](img/struktur-k-nmr-dmso.svg)\n\n**Unter dem DMSO-Septett bei 39,5 ppm.** Dort liegen typisch N–CH₂, Ar–CH₂ und CH₂ neben C=O.\n\n**Das DEPT zeigt es trotzdem.** DMSO-d₆ hat am C nur D, kein ¹H. Im DEPT verschwindet es deshalb komplett, und das CH₂ steht allein da. Auch im **HSQC** hat das CH₂ einen Punkt bei ca. 40.\n\nDasselbe Spiel in CDCl₃: O–CH bei 76–77 neben dem Triplett.",
+   "info": "kam WiSe 25/26 (40,3 ppm) und SoSe 20 vor"
+  },
+  {
+   "id": "MS234",
+   "gruppe": "Fallen und Taktik",
+   "frage": "Im DEPT zeigen CH und CH₃ beide nach oben. Wie unterscheidest du sie?",
+   "antwort": "**Mit dem HSQC ins ¹H gehen und das Integral ansehen:** 1H (oder 2H bei zwei gleichen) = CH, 3H (6H, 9H) = CH₃.\n\n**Verschiebung als zweiter Hinweis:**\n\n- CH₃ liegt fast immer **unter 30 ppm**, außer O–CH₃ (50–60) und N–CH₃ (25–45).\n- CH im Aromaten oder Alken liegt über 100.\n\n**Kritisch** ist nur der Bereich 20–60. Dort immer das Integral prüfen."
+  },
+  {
+   "id": "MS235",
+   "gruppe": "Fallen und Taktik",
+   "frage": "Ein breites Signal bei 8–9 ppm hat Integral 4,2, die Formel hat aber nur drei H an O und N. Was ist los?",
+   "antwort": "**Austauschbare H werden selten genau richtig integriert.** Sie tauschen untereinander und mit Wasser, das Signal ist breit, das Integral ungenau.\n\n**Amin als Salz:** Wurde die Substanz als Hydrochlorid vermessen, ist aus NH₂ ein **NH₃⁺** geworden. Dann ist sogar wirklich ein H mehr da als in der Summenformel.\n\n**So gehst du vor:** Aus DEPT die H an C zählen, der Rest der Formel sitzt an O und N. Die grobe Zuordnung „1/2 = austauschbar“ genügt und gibt die Punkte.",
+   "info": "Salz mit breiten OH/NH-Signalen: WiSe 25/26"
+  },
+  {
+   "id": "MS236",
+   "gruppe": "Fallen und Taktik",
+   "frage": "Im COSY siehst du einen Punkt zwischen zwei H, die nach deiner Struktur keine direkten Nachbarn sind. Ist die Struktur falsch?",
+   "antwort": "Nicht unbedingt. Es gibt drei harmlose Fälle:\n\n1. **⁴J im Aromaten:** *meta*-H (J ≈ 2 Hz), schwacher Punkt.\n2. **Fernkopplung über π-Elektronen:** HC≡C–CH₂, CH₂–C≡C–CH₂, Allyl (J 1–3 Hz).\n3. **²J in einem CH₂** mit zwei verschiedenen H: starker Punkt, aber beide H sitzen am **selben** C (HSQC prüfen).\n\n**Faustregel:** Starke Punkte gehören zu J ≥ 6 Hz. Bei schwachen Punkten erst nachdenken, dann verbinden."
+  },
+  {
+   "id": "MS237",
+   "gruppe": "Fallen und Taktik",
+   "frage": "Ein ¹H-Signal hat Integral 3H, sieht aber unordentlich aus und passt zu keinem CH₃. Was tust du?",
+   "antwort": "Wahrscheinlich liegen **zwei Signale übereinander**, z. B. CH₂ (2H) und CH (1H).\n\n**Das HSQC trennt sie:** Auf der Spalte dieses Signals liegen dann **zwei Punkte** bei verschiedenen C, etwa 64 (CH) und 61 (CH₂).\n\nDanach ordnest du jedem Teil eine eigene Nummer zu. Typisch ist das bei O–CH₂ und O–CH um 4,2 ppm und im Aromaten zwischen 7,2 und 7,4."
+  },
+  {
+   "id": "MS238",
+   "gruppe": "Fallen und Taktik",
+   "frage": "Benzolring erkannt, DBÄ ist 5, aber es gibt kein C=O und keine C=C mehr. Was fehlt?",
+   "antwort": "**Ein zweiter Ring.** DBÄ zählt auch Ringe.\n\nTypische Fälle:\n\n- **Epoxid:** ¹³C bei 50–55 (CH) und 45–52 (CH₂), ¹H bei 2,8–3,9 mit kleinen J (2,5–5,5 Hz)\n- **Methylendioxy O–CH₂–O:** CH₂ bei 102, ¹H bei 6,0\n- **Cyclohexan-, Piperidinring**\n\n**Reihenfolge beim Verteilen:** erst C=O suchen, dann C=C, dann bleibt nur der Ring.\n\nBeispiel: C₈H₈O kann Acetophenon sein (C=O bei 198), aber auch Styroloxid (kein Signal über 140)."
+  },
+  {
+   "id": "MS239",
+   "gruppe": "Fallen und Taktik",
+   "frage": "Wie holst du in der Strukturaufklärung die meisten Punkte, wenn die Zeit knapp wird?",
+   "antwort": "**Punkte gibt es nur für zwei Dinge:**\n\n- die **richtige Struktur** (4,5–8 P)\n- **0,5 P je richtig zugeordnetem Signal** (zusammen rund 7–8 P)\n\n**Also:**\n\n1. Struktur groß zeichnen, an jedes C den Buchstaben, an jedes H die Zahl.\n2. **Eindeutiges zuerst** eintragen: C=O, OCH₃, CH₃, CHO.\n3. Signale, die du nicht unterscheiden kannst, trotzdem hinschreiben. Raten kostet nichts.\n4. **Herleitung weglassen.** In WiSe 22/23 gab es 14 von 14 Punkten nur für die nummerierte Struktur.\n\nAuch ohne fertige Struktur: Bausteine mit zugeordneten Signalen hinzeichnen.",
+   "info": "Auswertung der korrigierten Klausuren"
+  },
+  {
+   "id": "MS240",
+   "gruppe": "Fallen und Taktik",
+   "frage": "Welche Originalaufgaben solltest du vor der Klausur einmal auf Papier rechnen?",
+   "antwort": "Strukturaufklärung kann man nicht nur am Handy lernen: In der Klausur liest du die Kreuzpeaks selbst aus gedruckten, gedrehten Spektren ab. Die App nimmt dir das mit ihren Tabellen ab. Diese Aufgaben lohnen sich, die wichtigste steht oben:\n\n| Klausur | Aufgabe | Was du übst |\n|---|---|---|\n| WiSe 25/26 | 3b, 4 | td, 1,2,4-Ring |\n| WiSe 22/23 | 3, 4 | *ortho*-Ring, DMSO |\n| WiSe 21/22 | 4 | *para*-Ring, zwei C=O |\n| WiSe 23/24 | 4 | gekoppeltes ¹³C |\n| SoSe 22 | 4, 3b | C≡C, enges td |\n| SoSe 20 | 4, 7 | Symmetrie, EI-Muster |\n\n**Dateien:** `Klausur_MAM_WiSe 25.26_1`, `MAM_WiSe_22`, `MAM_WiSe_2122-2T`, `MAM_WiSe_2324`, `MAM_SoSe_22`, `MAM_SoSe_20`. Teil 2 beginnt jeweils in der Mitte.\n\n**Reihenfolge beim Üben:** Fang mit WiSe 22/23 und 21/22 an. WiSe 25/26 hebst du dir für den Schluss auf und rechnest sie auf Zeit (28 Minuten für Aufgabe 4).\n\n**Dazu in ISIS:** der „Übungstest für Strukturaufklärung – Spektroskopie“. Er zieht jedes Mal neue Aufgaben.\n\n**Rund 10 der 50 Punkte** aus WiSe 25/26 waren vorher schon einmal wortgleich dran. Auch die MS-Aufgaben 5 bis 8 dieser Klausuren lohnen sich deshalb.",
+   "info": "WiSe 25/26 zuletzt, auf Zeit"
+  }
+ ]
+}

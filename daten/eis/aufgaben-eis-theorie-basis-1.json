@@ -110,7 +110,7 @@
     {
      "stufe": 2,
      "spielart": "Gegenstrom, Krümmung dreht sich um",
-     "aufgabe": "Milch (Strom 2) wird mit einem großen Heißwasserstrom (Strom 1) erwärmt. Der Apparat läuft im **Gegenstrom**, das Heißwasser tritt bei $x = 0$ ein. Es gilt $\\dot C_1 > \\dot C_2$, kein Phasenwechsel.\n\na) Zeichne beide Temperaturverläufe mit Pfeilen und Beschriftung. (4 P)\n\nb) Ein Zehntel der Fläche soll eingespart werden. An welchem Ende kostet das am wenigsten Wärmestrom? Begründe. (2 P)\n\n![Leeres Diagramm: Eintritt Strom 1 links, Eintritt Strom 2 rechts](img/et1-wue-04-a.svg)",
+     "aufgabe": "Milch (Strom 2) wird mit einem großen Heißwasserstrom (Strom 1) erwärmt. Der Apparat läuft im **Gegenstrom**, das Heißwasser tritt bei $x = 0$ ein. Es gilt $\\dot C_1 > \\dot C_2$, kein Phasenwechsel.\n\na) Zeichne beide Temperaturverläufe mit Pfeilen und Beschriftung. (4 P)\n\nb) An welchem Ende des Apparats überträgt ein Quadratmeter Fläche am wenigsten Wärme? Begründe. (2 P)\n\n![Leeres Diagramm: Eintritt Strom 1 links, Eintritt Strom 2 rechts](img/et1-wue-04-a.svg)",
      "ergebnis": "a) Beide Kurven fallen nach rechts und werden dabei immer **steiler**. Strom 2 ändert sich stärker.\n\n![Musterskizze Gegenstrom mit großem Ċ₁](img/et1-wue-04-l.svg)\n\nb) Am linken Ende ($x = 0$), dort ist die Grädigkeit am kleinsten.",
      "loesung": [
       {
@@ -131,7 +131,7 @@
       },
       {
        "titel": "b) Wo ist Fläche am wenigsten wert?",
-       "text": "Ein Stück Fläche überträgt $d\\dot Q = k\\,\\Delta\\vartheta\\,dA$. Bei gleichem $k$ zählt nur der Abstand. **(1 P)** Er ist links am kleinsten. In der Musterskizze ist die Wärmestromdichte rechts 3,5-mal so groß wie links. Fläche am linken Ende bringt also am wenigsten. **(1 P)**\n\nGanz streng genommen verschieben sich nach dem Kürzen auch die Profile etwas. Für die Begründung reicht der Vergleich der Grädigkeiten."
+       "text": "Ein Stück Fläche überträgt $d\\dot Q = k\\,\\Delta\\vartheta\\,dA$. Bei gleichem $k$ zählt nur der Abstand. **(1 P)** Er ist links am kleinsten. In der Musterskizze ist die Wärmestromdichte rechts 3,5-mal so groß wie links. Fläche am linken Ende bringt also am wenigsten. **(1 P)**\n\nVorsicht mit dem Schluss daraus: Man kann nicht einfach „das schlechte Ende abschneiden“. Ein kürzerer Apparat ist ein neuer Apparat, in dem sich das ganze Profil neu einstellt, egal an welchem Ende man kürzt."
       },
       {
        "titel": "Typische Fehler",
@@ -524,7 +524,7 @@
       },
       {
        "titel": "c) Ċ-Vergleich an der richtigen Stelle",
-       "text": "An einer Stelle gilt: Wer sich dort stärker ändert (steilere Kurve), hat das kleinere $\\dot C$. Wer waagerecht läuft, hat $\\dot C = \\infty$.\n\n- **A, $x = 0$:** Strom 1 fällt viel steiler, als Strom 2 steigt: $\\dot C_1 < \\dot C_2$. **$x = L$:** Strom 1 kondensiert, $\\dot C_1 = \\infty$, also $\\dot C_1 > \\dot C_2$.\n- **B, $x = 0$:** Strom 2 siedet, $\\dot C_2 = \\infty$, also $\\dot C_1 < \\dot C_2$. **$x = L$:** Strom 2 ist flüssig und ändert sich stärker als Strom 1, also $\\dot C_1 > \\dot C_2$.\n- **C:** Strom 1 ändert sich um 25 K, Strom 2 um 35 K. Also $\\dot C_1 > \\dot C_2$, und zwar überall, weil nichts die Phase wechselt. **(3 P)**"
+       "text": "An einer Stelle gilt: Wer sich dort stärker ändert (steilere Kurve), hat das kleinere $\\dot C$. Wer waagerecht läuft, hat $\\dot C = \\infty$.\n\n- **A, $x = 0$:** Strom 1 fällt viel steiler, als Strom 2 steigt: $\\dot C_1 < \\dot C_2$. **$x = L$:** Strom 1 kondensiert, $\\dot C_1 = \\infty$, also $\\dot C_1 > \\dot C_2$.\n- **B, $x = 0$:** Strom 2 siedet, $\\dot C_2 = \\infty$, also $\\dot C_1 < \\dot C_2$. **$x = L$:** Strom 2 ist flüssig und ändert sich stärker als Strom 1, also $\\dot C_1 > \\dot C_2$.\n- **C:** Das Bild hat keine Zahlen, zähle Kästchen: Strom 1 ändert sich um etwa 2,5 Kästchen, Strom 2 um etwa 3,5. Strom 2 ändert sich stärker, also $\\dot C_1 > \\dot C_2$, und zwar überall, weil nichts die Phase wechselt. **(3 P)**"
       },
       {
        "titel": "Typische Fehler",

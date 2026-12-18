@@ -32,7 +32,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{2{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 4{,}0\\,\\mathrm{cm^3}}{2{,}0\\,\\mathrm{cm^2}\\cdot 2{,}00\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 200{,}0\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 200{,}0\\,\\mathrm{s} = \\underline{1382\\,\\mathrm{s}}$$\n\nDas sind rund 23 Minuten."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -55,7 +56,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{1{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 12\\,\\mathrm{cm^3}}{5{,}0\\,\\mathrm{cm^2}\\cdot 1{,}50\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 160{,}0\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 160{,}0\\,\\mathrm{s} = \\underline{1105\\,\\mathrm{s}}$$\n\nDas sind rund 18 Minuten."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -78,7 +80,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{1{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 2{,}0\\,\\mathrm{cm^3}}{1{,}0\\,\\mathrm{cm^2}\\cdot 1{,}00\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 200{,}0\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 4{,}605\\cdot 200{,}0\\,\\mathrm{s} = \\underline{921{,}0\\,\\mathrm{s}}$$\n\nDas sind rund 15 Minuten."
       }
-     ]
+     ],
+     "spielart": "Abbruch bei 1 % statt 0,1 %"
     },
     {
      "stufe": 2,
@@ -101,7 +104,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{1{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 5{,}0\\,\\mathrm{cm^3}}{4{,}0\\,\\mathrm{cm^2}\\cdot 5{,}00\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 25{,}00\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 25{,}00\\,\\mathrm{s} = \\underline{172{,}7\\,\\mathrm{s}}$$\n\nDas sind rund 2,9 Minuten."
       }
-     ]
+     ],
+     "spielart": "δ in m gegeben, umrechnen"
     },
     {
      "stufe": 2,
@@ -124,7 +128,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{1{,}0\\cdot10^{-2}\\,\\mathrm{cm}\\cdot 2{,}0\\,\\mathrm{cm^3}}{1{,}0\\,\\mathrm{cm^2}\\cdot 1{,}25\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 1600\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 1600\\,\\mathrm{s} = \\underline{11\\,050\\,\\mathrm{s}}$$\n\nDas sind rund 3,1 Stunden."
       }
-     ]
+     ],
+     "spielart": "δ in m gegeben, umrechnen"
     },
     {
      "stufe": 2,
@@ -147,7 +152,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{2{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 10\\,\\mathrm{cm^3}}{6{,}0\\,\\mathrm{cm^2}\\cdot 2{,}50\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 133{,}3\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 133{,}3\\,\\mathrm{s} = \\underline{921{,}0\\,\\mathrm{s}}$$\n\nDas sind rund 15 Minuten."
       }
-     ]
+     ],
+     "spielart": "δ in m gegeben, umrechnen"
     },
     {
      "stufe": 2,
@@ -170,7 +176,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} \\frac{\\delta V}{A D} &= \\frac{5{,}0\\cdot10^{-3}\\,\\mathrm{cm}\\cdot 20\\,\\mathrm{cm^3}}{8{,}0\\,\\mathrm{cm^2}\\cdot 4{,}00\\cdot10^{-5}\\,\\mathrm{cm^2/s}} \\\\ &= 312{,}5\\,\\mathrm{s} \\end{aligned}$$\n\n$$t = 6{,}908\\cdot 312{,}5\\,\\mathrm{s} = \\underline{2159\\,\\mathrm{s}}$$\n\nDas sind rund 36 Minuten."
       }
-     ]
+     ],
+     "spielart": "δ in m gegeben, umrechnen"
     },
     {
      "stufe": 3,
@@ -201,7 +208,8 @@
        "titel": "c) Faradaysches Gesetz",
        "text": "$$\\begin{aligned} n &= \\frac{Q}{z F} \\\\ &= \\frac{5{,}00}{2\\cdot 96\\,485}\\,\\mathrm{mol} \\\\ &= 2{,}59\\cdot10^{-5}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$m = n\\cdot M = \\underline{1{,}64\\,\\mathrm{mg}}$$\n\nKonzentration: $c = n/V = 2{,}59\\cdot10^{-5}\\,\\mathrm{mol} / 0{,}0050\\,\\mathrm{L} = 5{,}18\\cdot10^{-3}$ mol/L."
       }
-     ]
+     ],
+     "spielart": "Verknüpft: Zeit, Ladung und Masse"
     },
     {
      "stufe": 3,
@@ -232,7 +240,8 @@
        "titel": "c) Faradaysches Gesetz",
        "text": "$$\\begin{aligned} n &= \\frac{Q}{z F} \\\\ &= \\frac{50{,}0}{1\\cdot 96\\,485}\\,\\mathrm{mol} \\\\ &= 5{,}18\\cdot10^{-4}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$m = n\\cdot M = \\underline{55{,}8\\,\\mathrm{mg}}$$\n\nKonzentration: $c = n/V = 5{,}18\\cdot10^{-4}\\,\\mathrm{mol} / 0{,}025\\,\\mathrm{L} = 2{,}07\\cdot10^{-2}$ mol/L."
       }
-     ]
+     ],
+     "spielart": "Verknüpft: Zeit, Ladung und Masse"
     },
     {
      "stufe": 3,
@@ -255,7 +264,8 @@
        "titel": "b) Beschleunigen",
        "text": "Schau auf den Exponenten $\\frac{A D}{\\delta V}$: Er muss groß werden.\n\n- **stärker rühren** → δ kleiner\n- **kleineres Volumen** V\n- **höhere Temperatur** → D größer"
       }
-     ]
+     ],
+     "spielart": "Umkehr: Elektrodenfläche gesucht"
     },
     {
      "stufe": 3,
@@ -278,6 +288,91 @@
        "titel": "b) Beschleunigen",
        "text": "Schau auf den Exponenten $\\frac{A D}{\\delta V}$: Er muss groß werden.\n\n- **stärker rühren** → δ kleiner\n- **kleineres Volumen** V\n- **höhere Temperatur** → D größer"
       }
+     ],
+     "spielart": "Umkehr: Elektrodenfläche gesucht"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: Diffusionskoeffizient gesucht",
+     "aufgabe": "Bei einer potentiostatischen Coulometrie (A = 5,0 cm², V = 10 cm³, δ = 1,5·10⁻⁵ m) ist der Strom nach 300 s auf **1,0 %** von I₀ gefallen.\n\nBerechne den Diffusionskoeffizienten D des Analyten.",
+     "ergebnis": "D ≈ 4,6·10⁻⁵ cm²/s",
+     "loesung": [
+      {
+       "titel": "Einheiten",
+       "text": "$\\delta = 1{,}5\\cdot10^{-5}$ m $= 1{,}5\\cdot10^{-3}$ cm. Alles andere steht schon in cm und s."
+      },
+      {
+       "titel": "Gleichung nach D umstellen",
+       "text": "Aus $\\frac{I}{I_0} = 0{,}01 = e^{-\\frac{A D}{\\delta V}t}$ folgt $\\frac{A D}{\\delta V}\\,t = \\ln 100 = 4{,}605$:\n\n$$D = \\frac{4{,}605\\cdot\\delta\\cdot V}{A\\cdot t}$$\n\nAchtung: 1 % heißt ln 100, nicht ln 1000."
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$D = \\frac{4{,}605\\cdot1{,}5\\cdot10^{-3}\\,\\mathrm{cm}\\cdot10\\,\\mathrm{cm^3}}{5{,}0\\,\\mathrm{cm^2}\\cdot300\\,\\mathrm{s}}$$\n\n$$\\underline{D = 4{,}6\\cdot10^{-5}\\,\\mathrm{cm^2/s}}$$"
+      },
+      {
+       "titel": "Plausibel?",
+       "text": "Ionen in Wasser haben D um 10⁻⁵ cm²/s, das passt. Käme 10⁻³ oder 10⁻⁷ heraus, hättest du δ falsch umgerechnet."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Ohne Zahlen: drei Änderungen gleichzeitig",
+     "aufgabe": "Eine potentiostatische Coulometrie dauert 600 s (bis 0,1 % von I₀). Nun nimmt man eine Elektrode mit **doppelter** Fläche, **halbiert** das Volumen und rührt so stark, dass δ auf **zwei Drittel** sinkt.\n\nWie lange dauert die Analyse jetzt?",
+     "ergebnis": "t = 100 s",
+     "loesung": [
+      {
+       "titel": "Was bestimmt die Zeit?",
+       "text": "$$t = 6{,}908\\cdot\\frac{\\delta\\cdot V}{A\\cdot D}$$\n\nδ und V stehen oben, A unten. Die 6,908 und D ändern sich nicht. Man braucht nur die **Faktoren**."
+      },
+      {
+       "titel": "Faktoren einsetzen",
+       "text": "$$t_\\mathrm{neu} = 600\\,\\mathrm{s}\\cdot\\frac{\\frac{2}{3}\\cdot\\frac{1}{2}}{2}$$\n\n$$t_\\mathrm{neu} = 600\\,\\mathrm{s}\\cdot\\frac{1}{6} = \\underline{100\\,\\mathrm{s}}$$"
+      },
+      {
+       "titel": "Was ändert sich an der Ladung?",
+       "text": "Halbes Volumen bei gleicher Konzentration heißt halbe Stoffmenge, also **halbe Ladung**. Fläche und Rühren ändern Q nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Restkonzentration statt Reststrom",
+     "aufgabe": "Cu²⁺ (Anfangskonzentration 5,0·10⁻³ mol/L) wird potentiostatisch abgeschieden. Die Lösung soll am Ende höchstens 1,0·10⁻⁶ mol/L Cu²⁺ enthalten.\n\nA = 4,0 cm², V = 8,0 cm³, D = 2,0·10⁻⁵ cm²/s, δ = 1,0·10⁻⁵ m. Wie lange dauert das? Welcher Anteil von I₀ fließt dann noch?",
+     "ergebnis": "t ≈ 852 s, I = 0,020 % von I₀",
+     "loesung": [
+      {
+       "titel": "Strom und Konzentration hängen zusammen",
+       "text": "Der Strom ist durch die Diffusion begrenzt und deshalb **proportional zur Konzentration** in der Lösung:\n\n$$\\frac{I(t)}{I_0} = \\frac{c(t)}{c_0} = \\frac{1{,}0\\cdot10^{-6}}{5{,}0\\cdot10^{-3}} = 2{,}0\\cdot10^{-4}$$\n\nDas sind 0,020 % von I₀, strenger als die üblichen 0,1 %."
+      },
+      {
+       "titel": "Zeitkonstante",
+       "text": "δ = 1,0·10⁻³ cm:\n\n$$\\frac{\\delta V}{A D} = \\frac{1{,}0\\cdot10^{-3}\\cdot8{,}0}{4{,}0\\cdot2{,}0\\cdot10^{-5}}\\,\\mathrm{s} = 100\\,\\mathrm{s}$$"
+      },
+      {
+       "titel": "Zeit",
+       "text": "$$t = -\\ln(2{,}0\\cdot10^{-4})\\cdot100\\,\\mathrm{s} = 8{,}517\\cdot100\\,\\mathrm{s}$$\n\n$$\\underline{t \\approx 852\\,\\mathrm{s}}$$\n\nFünfmal kleinere Restmenge als bei 0,1 % kostet nur etwa 23 % mehr Zeit."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verknüpft: I₀ und Q aus der Konzentration",
+     "aufgabe": "10,0 cm³ einer Lösung mit 1,0·10⁻³ mol/L Cd²⁺ werden potentiostatisch elektrolysiert. A = 4,0 cm², D = 1,0·10⁻⁵ cm²/s, δ = 1,0·10⁻³ cm.\n\na) Berechne den Anfangsstrom mit $I_0 = z F A\\,\\frac{D}{\\delta}\\,c_0$.\n\nb) Berechne die gesamte Ladung auf zwei Wegen.",
+     "ergebnis": "I₀ ≈ 7,72 mA, Q ≈ 1,93 C",
+     "loesung": [
+      {
+       "titel": "a) Anfangsstrom",
+       "text": "c in mol/cm³ umrechnen, weil alles andere in cm steht: 1,0·10⁻³ mol/L = 1,0·10⁻⁶ mol/cm³.\n\n$\\frac{D}{\\delta} = \\frac{1{,}0\\cdot10^{-5}}{1{,}0\\cdot10^{-3}} = 0{,}010$ cm/s\n\n$$I_0 = 2\\cdot96\\,485\\cdot4{,}0\\cdot0{,}010\\cdot1{,}0\\cdot10^{-6}\\,\\mathrm{A}$$\n\n$$\\underline{I_0 = 7{,}72\\,\\mathrm{mA}}$$"
+      },
+      {
+       "titel": "b) Weg 1: Fläche unter der Kurve",
+       "text": "$$\\frac{\\delta V}{A D} = \\frac{1{,}0\\cdot10^{-3}\\cdot10}{4{,}0\\cdot1{,}0\\cdot10^{-5}}\\,\\mathrm{s} = 250\\,\\mathrm{s}$$\n\n$$Q = I_0\\cdot\\frac{\\delta V}{A D} = 7{,}72\\,\\mathrm{mA}\\cdot250\\,\\mathrm{s} = \\underline{1{,}93\\,\\mathrm{C}}$$"
+      },
+      {
+       "titel": "Weg 2: Faraday",
+       "text": "$$\\begin{aligned} n &= c\\cdot V \\\\ &= 1{,}0\\cdot10^{-3}\\cdot0{,}0100 \\\\ &= 1{,}0\\cdot10^{-5}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$\\begin{aligned} Q &= n\\,z\\,F \\\\ &= 1{,}0\\cdot10^{-5}\\cdot2\\cdot96\\,485 \\\\ &= 1{,}93\\,\\mathrm{C} \\end{aligned}$$\n\nBeide Wege stimmen überein. A, D und δ bestimmen, **wie schnell** es geht, nicht **wie viel** Ladung fließt."
+      }
      ]
     }
    ]
@@ -286,7 +381,7 @@
    "id": "MGA02",
    "titel": "Coulometrische Titration (Faraday)",
    "gruppe": "Elektroanalytik",
-   "info": "1× in Klausuren (SoSe 20) · 4 P · Übungsblatt",
+   "info": "1× gefragt (SoSe 20) · 4 P",
    "rezept": "MGR02",
    "varianten": [
     {
@@ -306,7 +401,8 @@
        "titel": "Masse nach Faraday",
        "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{121{,}75\\cdot 1{,}800}{2\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 1{,}14\\cdot10^{-3}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 1136\\,\\mathrm{\\mu g}}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -325,7 +421,8 @@
        "titel": "Masse nach Faraday",
        "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{52{,}00\\cdot 3{,}000}{3\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 5{,}39\\cdot10^{-4}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 539\\,\\mathrm{\\mu g}}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -344,7 +441,8 @@
        "titel": "Masse nach Faraday",
        "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{55{,}85\\cdot 2{,}000}{1\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 1{,}16\\cdot10^{-3}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 1158\\,\\mathrm{\\mu g}}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -367,7 +465,8 @@
        "titel": "Masse nach Faraday",
        "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{52{,}00\\cdot 7{,}500}{3\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 1{,}35\\cdot10^{-3}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 1347\\,\\mathrm{\\mu g}}$$"
       }
-     ]
+     ],
+     "spielart": "Vorstufe, Reaktionen und z selbst finden"
     },
     {
      "stufe": 2,
@@ -390,7 +489,8 @@
        "titel": "Masse nach Faraday",
        "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{121{,}75\\cdot 1{,}200}{2\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 7{,}57\\cdot10^{-4}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 757\\,\\mathrm{\\mu g}}$$"
       }
-     ]
+     ],
+     "spielart": "Vorstufe, Reaktionen und z selbst finden"
     },
     {
      "stufe": 2,
@@ -413,7 +513,8 @@
        "titel": "Masse nach Faraday",
        "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{74{,}92\\cdot 2{,}520}{2\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 9{,}78\\cdot10^{-4}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 978\\,\\mathrm{\\mu g}}$$"
       }
-     ]
+     ],
+     "spielart": "Vorstufe, Reaktionen und z selbst finden"
     },
     {
      "stufe": 2,
@@ -436,7 +537,8 @@
        "titel": "Masse nach Faraday",
        "text": "$$\\begin{aligned} m &= \\frac{M\\cdot Q}{z\\cdot F} \\\\ &= \\frac{54{,}94\\cdot 7{,}800}{5\\cdot 96\\,485}\\,\\mathrm{g} \\\\ &= 8{,}88\\cdot10^{-4}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 888\\,\\mathrm{\\mu g}}$$"
       }
-     ]
+     ],
+     "spielart": "Vorstufe, Reaktionen und z selbst finden"
     },
     {
      "stufe": 3,
@@ -467,7 +569,8 @@
        "titel": "Konzentration und Gesamtmasse",
        "text": "$$c = \\frac{1{,}109\\,\\mathrm{mg}}{0{,}0250\\,\\mathrm{L}} = \\underline{44{,}4\\,\\mathrm{mg/L}}$$\n\nIn 250 mL: $m = 44{,}4\\,\\mathrm{mg/L}\\cdot 0{,}250\\,\\mathrm{L} = \\underline{11{,}1\\,\\mathrm{mg}}$"
       }
-     ]
+     ],
+     "spielart": "Aliquot und Stromausbeute unter 100 %"
     },
     {
      "stufe": 3,
@@ -498,7 +601,8 @@
        "titel": "Konzentration und Gesamtmasse",
        "text": "$$c = \\frac{1{,}054\\,\\mathrm{mg}}{0{,}0500\\,\\mathrm{L}} = \\underline{21{,}1\\,\\mathrm{mg/L}}$$\n\nIn 500 mL: $m = 21{,}1\\,\\mathrm{mg/L}\\cdot 0{,}500\\,\\mathrm{L} = \\underline{10{,}5\\,\\mathrm{mg}}$"
       }
-     ]
+     ],
+     "spielart": "Aliquot und Stromausbeute unter 100 %"
     },
     {
      "stufe": 3,
@@ -521,7 +625,8 @@
        "titel": "Zeit",
        "text": "$$t = \\frac{Q}{I} = \\frac{7{,}02\\,\\mathrm{C}}{0{,}0200\\,\\mathrm{A}} = \\underline{351\\,\\mathrm{s}}$$"
       }
-     ]
+     ],
+     "spielart": "Umkehr: Zeit gesucht"
     },
     {
      "stufe": 3,
@@ -544,15 +649,84 @@
        "titel": "Zeit",
        "text": "$$t = \\frac{Q}{I} = \\frac{2{,}38\\,\\mathrm{C}}{0{,}0100\\,\\mathrm{A}} = \\underline{238\\,\\mathrm{s}}$$"
       }
+     ],
+     "spielart": "Umkehr: Zeit gesucht"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: Stromstärke gesucht",
+     "aufgabe": "Eine Probe enthält etwa 500 µg Arsen als As(III) (M = 74,92 g/mol). Es wird coulometrisch mit elektrolytisch erzeugtem I₂ titriert. Die Titration soll 120 s dauern.\n\nWelchen Strom stellst du ein? Gib Vorstufe und Reaktionen an.",
+     "ergebnis": "I ≈ 10,7 mA",
+     "loesung": [
+      {
+       "titel": "Vorstufe und Reaktionen",
+       "text": "Vorstufe: **KI** im Überschuss. Anode:\n\n$$\\mathrm{2\\,I^- \\to I_2 + 2\\,e^-}$$\n\nLösung:\n\n$$\\begin{aligned} &\\mathrm{I_2 + H_3AsO_3 + H_2O} \\\\ &\\to \\mathrm{2\\,I^- + H_3AsO_4 + 2\\,H^+} \\end{aligned}$$\n\nAs(III) → As(V): **z = 2**."
+      },
+      {
+       "titel": "Benötigte Ladung",
+       "text": "$$n = \\frac{5{,}00\\cdot10^{-4}\\,\\mathrm{g}}{74{,}92\\,\\mathrm{g/mol}} = 6{,}67\\cdot10^{-6}\\,\\mathrm{mol}$$\n\n$$\\begin{aligned} Q &= n\\,z\\,F \\\\ &= 6{,}67\\cdot10^{-6}\\cdot2\\cdot96\\,485 \\\\ &= 1{,}29\\,\\mathrm{C} \\end{aligned}$$"
+      },
+      {
+       "titel": "Strom",
+       "text": "$$I = \\frac{Q}{t} = \\frac{1{,}29\\,\\mathrm{C}}{120\\,\\mathrm{s}} = \\underline{10{,}7\\,\\mathrm{mA}}$$\n\nGrößerer Strom wäre schneller, aber dann ist der Endpunkt schwerer genau zu treffen: Jede Sekunde Fehler macht mehr aus."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Blindwert abziehen",
+     "aufgabe": "Antimon (Sb³⁺, M = 121,75 g/mol) wird mit elektrolytisch erzeugtem Br₂ titriert (I = 10,0 mA). Der Endpunkt erscheint nach 252 s. Eine **Blindprobe** ohne Antimon braucht 12 s, bis der Indikator umschlägt.\n\nWie viel µg Sb enthält die Probe? Wie groß wäre der Fehler ohne Blindwert?",
+     "ergebnis": "m ≈ 1514 µg Sb, ohne Blindwert 5,0 % zu viel",
+     "loesung": [
+      {
+       "titel": "Wozu der Blindwert?",
+       "text": "Auch ohne Antimon muss etwas Br₂ entstehen, bis der Indikator anspricht, und Verunreinigungen verbrauchen Br₂. Diese Ladung gehört **nicht** zum Analyten und wird abgezogen."
+      },
+      {
+       "titel": "Ladung für Antimon",
+       "text": "$$Q = 0{,}0100\\,\\mathrm{A}\\cdot(252-12)\\,\\mathrm{s} = 2{,}40\\,\\mathrm{C}$$"
+      },
+      {
+       "titel": "Faraday mit z = 2",
+       "text": "Sb³⁺ → Sb⁵⁺, also z = 2:\n\n$$m = \\frac{M\\,Q}{z\\,F} = \\frac{121{,}75\\cdot2{,}40}{2\\cdot96\\,485}\\,\\mathrm{g} = \\underline{1514\\,\\mathrm{\\mu g}}$$"
+      },
+      {
+       "titel": "Fehler ohne Blindwert",
+       "text": "252 s statt 240 s: $\\frac{12}{240} = 5{,}0\\,\\%$ zu viel, ein **Mehrbefund**. Je kleiner die Probe, desto größer wirkt der Blindwert."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Massenanteil in einer Stahlprobe",
+     "aufgabe": "0,500 g Stahl werden gelöst und das Mangan zu MnO₄⁻ oxidiert, Endvolumen 100 mL. 10,0 mL davon werden coulometrisch mit elektrolytisch erzeugtem Fe²⁺ titriert: 25,0 mA, 386 s (M(Mn) = 54,94 g/mol).\n\nBerechne den Massenanteil Mangan im Stahl in Prozent.",
+     "ergebnis": "w(Mn) ≈ 2,20 %",
+     "loesung": [
+      {
+       "titel": "Elektronen pro Mangan",
+       "text": "Vorstufe Fe³⁺, an der Katode entsteht Fe²⁺:\n\n$$\\begin{aligned} &\\mathrm{MnO_4^- + 5\\,Fe^{2+} + 8\\,H^+} \\\\ &\\to \\mathrm{Mn^{2+} + 5\\,Fe^{3+} + 4\\,H_2O} \\end{aligned}$$\n\nMn(VII) → Mn(II): **z = 5**."
+      },
+      {
+       "titel": "Masse im Aliquot",
+       "text": "$$Q = 0{,}0250\\cdot386 = 9{,}65\\,\\mathrm{C}$$\n\n$$n = \\frac{9{,}65}{5\\cdot96\\,485} = 2{,}00\\cdot10^{-5}\\,\\mathrm{mol}$$\n\n$$m = n\\cdot54{,}94\\,\\mathrm{g/mol} = 1{,}10\\,\\mathrm{mg}$$"
+      },
+      {
+       "titel": "Auf die ganze Probe hochrechnen",
+       "text": "10,0 mL von 100 mL: Faktor 10, also 11,0 mg in 500 mg Stahl:\n\n$$w = \\frac{11{,}0\\,\\mathrm{mg}}{500\\,\\mathrm{mg}} = \\underline{2{,}20\\,\\%}$$"
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "Den Aliquotfaktor vergessen. Dann käme ein Zehntel heraus."
+      }
      ]
     }
    ]
   },
   {
    "id": "MGA03",
-   "titel": "Gleichgewicht Chromat/Dichromat aus der Extinktion",
+   "titel": "Chromat/Dichromat: K aus E",
    "gruppe": "UV-Vis und Monochromatoren",
-   "info": "1× in Klausuren (SoSe 20) · 6 P · Übungsblatt",
+   "info": "1× gefragt (SoSe 20) · 6 P",
    "rezept": "MGR03",
    "varianten": [
     {
@@ -568,7 +742,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} \\frac{E}{d} &= 1880\\cdot 2{,}0\\cdot10^{-4} + 189\\cdot 1{,}0\\cdot10^{-4} \\\\ &= 0{,}376 + 0{,}0189 \\end{aligned}$$\n\n$$E = 0{,}395\\cdot 1{,}0 = \\underline{0{,}395}$$"
       }
-     ]
+     ],
+     "spielart": "Einstieg: nur E berechnen"
     },
     {
      "stufe": 1,
@@ -583,7 +758,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} \\frac{E}{d} &= 1880\\cdot 3{,}0\\cdot10^{-4} + 189\\cdot 5{,}0\\cdot10^{-5} \\\\ &= 0{,}564 + 0{,}00945 \\end{aligned}$$\n\n$$E = 0{,}573\\cdot 2{,}0 = \\underline{1{,}15}$$"
       }
-     ]
+     ],
+     "spielart": "Einstieg: nur E berechnen"
     },
     {
      "stufe": 2,
@@ -606,7 +782,8 @@
        "titel": "Massenwirkungsgesetz",
        "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}6} = 2{,}51\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}725\\cdot10^{-4}}{(2{,}550\\cdot10^{-4})^2\\cdot(2{,}51\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -629,7 +806,8 @@
        "titel": "Massenwirkungsgesetz",
        "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}4} = 3{,}98\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}302\\cdot10^{-4}}{(1{,}396\\cdot10^{-4})^2\\cdot(3{,}98\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -652,7 +830,8 @@
        "titel": "Massenwirkungsgesetz",
        "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}8} = 1{,}58\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}885\\cdot10^{-4}}{(4{,}231\\cdot10^{-4})^2\\cdot(1{,}58\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -675,7 +854,8 @@
        "titel": "Massenwirkungsgesetz",
        "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}5} = 3{,}16\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}542\\cdot10^{-4}}{(1{,}917\\cdot10^{-4})^2\\cdot(3{,}16\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 3,
@@ -694,7 +874,8 @@
        "titel": "Extinktion",
        "text": "$$\\begin{aligned} &\\frac{E}{d} \\\\ &\\quad = 1880\\cdot 2{,}551\\cdot10^{-4} + 189\\cdot 1{,}725\\cdot10^{-4} \\\\ &\\quad = 0{,}5122 \\end{aligned}$$\n\n$$E = 0{,}5122\\cdot 1{,}0 = \\underline{0{,}512}$$\n\nDer Beitrag von Chromat überwiegt, weil sein ε zehnmal so groß ist."
       }
-     ]
+     ],
+     "spielart": "Umkehr: E gesucht, quadratische Gleichung"
     },
     {
      "stufe": 3,
@@ -713,7 +894,8 @@
        "titel": "Extinktion",
        "text": "$$\\begin{aligned} &\\frac{E}{d} \\\\ &\\quad = 1880\\cdot 1{,}160\\cdot10^{-4} + 189\\cdot 1{,}420\\cdot10^{-4} \\\\ &\\quad = 0{,}2449 \\end{aligned}$$\n\n$$E = 0{,}2449\\cdot 2{,}0 = \\underline{0{,}490}$$\n\nDer Beitrag von Chromat überwiegt, weil sein ε zehnmal so groß ist."
       }
-     ]
+     ],
+     "spielart": "Umkehr: E gesucht, quadratische Gleichung"
     },
     {
      "stufe": 3,
@@ -736,7 +918,8 @@
        "titel": "pH aus dem Massenwirkungsgesetz",
        "text": "K ist gegeben, gesucht ist $[\\mathrm{H_3O^+}]$:\n\n$$\\begin{aligned} [\\mathrm{H_3O^+}] &= \\sqrt{\\frac{y}{K\\,x^2}} \\\\ &= \\sqrt{\\frac{1{,}501\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(2{,}998\\cdot10^{-4})^2}} \\\\ &= 1{,}99\\cdot10^{-6}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$\\mathrm{pH} = -\\lg[\\mathrm{H_3O^+}] = \\underline{5{,}70}$$"
       }
-     ]
+     ],
+     "spielart": "Umkehr: pH gesucht"
     },
     {
      "stufe": 3,
@@ -759,15 +942,84 @@
        "titel": "pH aus dem Massenwirkungsgesetz",
        "text": "K ist gegeben, gesucht ist $[\\mathrm{H_3O^+}]$:\n\n$$\\begin{aligned} [\\mathrm{H_3O^+}] &= \\sqrt{\\frac{y}{K\\,x^2}} \\\\ &= \\sqrt{\\frac{1{,}959\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(1{,}082\\cdot10^{-4})^2}} \\\\ &= 6{,}31\\cdot10^{-6}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$\\mathrm{pH} = -\\lg[\\mathrm{H_3O^+}] = \\underline{5{,}20}$$"
       }
+     ],
+     "spielart": "Umkehr: pH gesucht"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Transmission und Küvette in mm gegeben",
+     "aufgabe": "3,5·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Puffer (pH 5,6) gelöst. In einer **5,0-mm**-Küvette misst man bei 400 nm eine **Transmission** von 52,0 %. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Transmission in Extinktion umrechnen",
+       "text": "$$E = -\\lg T = -\\lg 0{,}520 = 0{,}284$$\n\nNur Extinktionen darf man addieren, Transmissionen nicht."
+      },
+      {
+       "titel": "Schichtdicke in cm",
+       "text": "5,0 mm = 0,50 cm:\n\n$$\\frac{E}{d} = \\frac{0{,}284}{0{,}50\\,\\mathrm{cm}} = 0{,}5680\\,\\mathrm{cm^{-1}}$$"
+      },
+      {
+       "titel": "Zwei Gleichungen",
+       "text": "Cr-Bilanz: $x + 2y = 7{,}0\\cdot10^{-4}$\n\nLambert-Beer: $1880\\,x + 189\\,y = 0{,}5680$\n\nEingesetzt:\n\n$$\\begin{aligned} y &= \\frac{1880\\cdot7{,}0\\cdot10^{-4} - 0{,}5680}{3571} \\\\ &= 2{,}095\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 7{,}0\\cdot10^{-4} - 2y = 2{,}811\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "$[\\mathrm{H_3O^+}] = 10^{-5{,}6} = 2{,}51\\cdot10^{-6}$ mol/L\n\n$$K = \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} = \\underline{4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Einwaage in mg statt Konzentration",
+     "aufgabe": "29,4 mg K₂Cr₂O₇ (M = 294,2 g/mol) werden in einem **250-mL**-Kolben mit Puffer pH 5,5 gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelche Extinktion misst man in einer 1,0-cm-Küvette? Wie viel Prozent des Chroms liegt als Chromat vor?",
+     "ergebnis": "E ≈ 0,530, 32 % als Chromat",
+     "loesung": [
+      {
+       "titel": "Konzentration der Einwaage",
+       "text": "$$\\begin{aligned} c_0 &= \\frac{0{,}0294\\,\\mathrm{g}}{294{,}2\\,\\mathrm{g/mol}\\cdot0{,}250\\,\\mathrm{L}} \\\\ &= 4{,}00\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\nJedes Dichromat bringt zwei Cr: $x + 2y = 2c_0 = 7{,}99\\cdot10^{-4}$ mol/L"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "$[\\mathrm{H_3O^+}] = 10^{-5{,}5} = 3{,}16\\cdot10^{-6}$ mol/L\n\n$$y = K\\,[\\mathrm{H_3O^+}]^2\\,x^2 = 4200\\,x^2$$"
+      },
+      {
+       "titel": "Quadratische Gleichung",
+       "text": "$$8400\\,x^2 + x - 7{,}99\\cdot10^{-4} = 0$$\n\nPositive Lösung:\n\n$$x = 2{,}55\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$y = 2{,}72\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Extinktion und Anteil",
+       "text": "$$E = 1880\\,x + 189\\,y = \\underline{0{,}530}$$\n\nAnteil Chromat am gesamten Chrom:\n\n$$\\frac{x}{x+2y} = \\frac{2{,}55\\cdot10^{-4}}{7{,}99\\cdot10^{-4}} = 32\\,\\%$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: pH für halbe Umwandlung",
+     "aufgabe": "3,0·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Wasser gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\na) Bei welchem pH-Wert liegt das Chrom **je zur Hälfte** als Chromat und als Dichromat vor?\n\nb) Welche Extinktion misst man dort (d = 1,0 cm)?",
+     "ergebnis": "pH ≈ 5,70, E ≈ 0,592",
+     "loesung": [
+      {
+       "titel": "a) Was heißt „zur Hälfte“?",
+       "text": "Insgesamt sind $6{,}0\\cdot10^{-4}$ mol/L Cr da. Je die Hälfte der **Cr-Atome**:\n\n- Chromat: $x = 3{,}0\\cdot10^{-4}$ mol/L\n- Dichromat: $2y = 3{,}0\\cdot10^{-4}$, also $y = 1{,}5\\cdot10^{-4}$ mol/L\n\nHälfte der Cr-Atome heißt **nicht** gleiche Konzentrationen."
+      },
+      {
+       "titel": "Nach [H₃O⁺] auflösen",
+       "text": "$$\\begin{aligned} [\\mathrm{H_3O^+}]^2 &= \\frac{y}{K\\,x^2} \\\\ &= \\frac{1{,}5\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(3{,}0\\cdot10^{-4})^2} \\end{aligned}$$\n\n$$[\\mathrm{H_3O^+}] = 1{,}99\\cdot10^{-6}\\,\\mathrm{mol/L}$$\n\n$$\\underline{\\mathrm{pH} = 5{,}70}$$"
+      },
+      {
+       "titel": "b) Extinktion",
+       "text": "$$\\begin{aligned} E &= 1880\\cdot3{,}0\\cdot10^{-4} + 189\\cdot1{,}5\\cdot10^{-4} \\\\ &= \\underline{0{,}592} \\end{aligned}$$\n\nFast alles kommt vom Chromat, obwohl nur die Hälfte des Chroms so vorliegt: Sein ε ist zehnmal so groß."
+      }
      ]
     }
    ]
   },
   {
    "id": "MGA04",
-   "titel": "Lambert-Beer: Extinktion, Transmission, Konzentration",
+   "titel": "Lambert-Beer: E, T und c",
    "gruppe": "UV-Vis und Monochromatoren",
-   "info": "steckt in der Chromat-Aufgabe (SoSe 20) · Übungsblatt",
+   "info": "steckt in der Chromat-Aufgabe",
    "rezept": "MGR04",
    "varianten": [
     {
@@ -783,7 +1035,8 @@
        "titel": "Transmission",
        "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-0{,}700} = 0{,}200$$\n\nEs kommen also **20,0 %** des Lichts durch."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -798,7 +1051,8 @@
        "titel": "Transmission",
        "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-0{,}600} = 0{,}251$$\n\nEs kommen also **25,1 %** des Lichts durch."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -813,7 +1067,8 @@
        "titel": "Transmission",
        "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-1{,}94} = 0{,}0114$$\n\nEs kommen also **1,14 %** des Lichts durch."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -832,7 +1087,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}125}{5500} \\\\ &= 2{,}27\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 22{,}7\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{0{,}602}{5500} \\\\ &= 1{,}09\\cdot10^{-4}\\,\\mathrm{mol/L} \\\\ &= 109\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
       }
-     ]
+     ],
+     "spielart": "Messbereich aus Grenzen für T"
     },
     {
      "stufe": 2,
@@ -851,7 +1107,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}0969}{8400} \\\\ &= 1{,}15\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 11{,}5\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{0{,}699}{8400} \\\\ &= 8{,}32\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 83{,}2\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
       }
-     ]
+     ],
+     "spielart": "Messbereich aus Grenzen für T"
     },
     {
      "stufe": 2,
@@ -870,7 +1127,8 @@
        "titel": "Einsetzen",
        "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}222}{7800} \\\\ &= 2{,}84\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 28{,}4\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{1{,}00}{7800} \\\\ &= 1{,}28\\cdot10^{-4}\\,\\mathrm{mol/L} \\\\ &= 128\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
       }
-     ]
+     ],
+     "spielart": "Messbereich aus Grenzen für T"
     },
     {
      "stufe": 3,
@@ -889,7 +1147,8 @@
        "titel": "Konzentration",
        "text": "$$c = \\frac{E_2}{\\varepsilon d} = \\frac{2{,}24}{8750} = \\underline{2{,}56\\cdot10^{-4}\\,\\mathrm{mol/L}}$$"
       }
-     ]
+     ],
+     "spielart": "Falle: halbe Transmission"
     },
     {
      "stufe": 3,
@@ -908,7 +1167,8 @@
        "titel": "Konzentration",
        "text": "$$c = \\frac{E_2}{\\varepsilon d} = \\frac{0{,}931}{4200} = \\underline{2{,}22\\cdot10^{-4}\\,\\mathrm{mol/L}}$$"
       }
-     ]
+     ],
+     "spielart": "Falle: halbe Transmission"
     },
     {
      "stufe": 3,
@@ -927,7 +1187,8 @@
        "titel": "c(B) einsetzen",
        "text": "$$\\begin{aligned} c_B &= \\frac{0{,}322 - 1100\\cdot 6{,}00\\cdot10^{-5}}{6400} \\\\ &= \\underline{4{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$\n\nProbe: $ 5200\\cdot 6{,}00\\cdot10^{-5} + 800\\cdot 4{,}00\\cdot10^{-5} = 0{,}344$, passt."
       }
-     ]
+     ],
+     "spielart": "Zwei Stoffe, zwei Wellenlängen"
     },
     {
      "stufe": 3,
@@ -946,15 +1207,80 @@
        "titel": "c(B) einsetzen",
        "text": "$$\\begin{aligned} c_B &= \\frac{0{,}408 - 600\\cdot 1{,}20\\cdot10^{-4}}{4200} \\\\ &= \\underline{8{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$\n\nProbe: $ 3000\\cdot 1{,}20\\cdot10^{-4} + 1500\\cdot 8{,}00\\cdot10^{-5} = 0{,}480$, passt."
       }
+     ],
+     "spielart": "Zwei Stoffe, zwei Wellenlängen"
+    },
+    {
+     "stufe": 2,
+     "spielart": "Umkehr: ε gesucht, Konzentration in mg/L",
+     "aufgabe": "Eine KMnO₄-Lösung mit 4,00 **mg/L** (M = 158,0 g/mol) hat bei 525 nm in einer 5,00-cm-Küvette die Extinktion 0,304.\n\na) Berechne den molaren Extinktionskoeffizienten.\n\nb) Eine andere Probe lässt in derselben Küvette 35,0 % des Lichts durch. Wie viel mg/L KMnO₄ enthält sie?",
+     "ergebnis": "ε ≈ 2400 L/(mol·cm), β ≈ 6,00 mg/L",
+     "loesung": [
+      {
+       "titel": "a) Konzentration umrechnen",
+       "text": "ε ist auf **mol** bezogen:\n\n$$c = \\frac{4{,}00\\cdot10^{-3}\\,\\mathrm{g/L}}{158{,}0\\,\\mathrm{g/mol}} = 2{,}53\\cdot10^{-5}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Nach ε umstellen",
+       "text": "$$\\begin{aligned} \\varepsilon &= \\frac{E}{c\\cdot d} \\\\ &= \\frac{0{,}304}{2{,}53\\cdot10^{-5}\\cdot5{,}00} \\\\ &= \\underline{2400\\,\\mathrm{\\frac{L}{mol\\cdot cm}}} \\end{aligned}$$"
+      },
+      {
+       "titel": "b) Zweite Probe",
+       "text": "$$E = -\\lg 0{,}350 = 0{,}456$$\n\nGleiche Küvette, gleiches ε: E und β sind proportional.\n\n$$\\beta = 4{,}00\\,\\mathrm{mg/L}\\cdot\\frac{0{,}456}{0{,}304} = \\underline{6{,}00\\,\\mathrm{mg/L}}$$\n\nDafür braucht man ε gar nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Falle: Falschlicht im Gerät",
+     "aufgabe": "In einem Photometer erreicht 1,0 % des Lichts den Detektor, ohne durch die Probe zu gehen (Falschlicht, bezogen auf I₀).\n\na) Eine Lösung hat wirklich E = 2,00. Was zeigt das Gerät?\n\nb) Und bei E = 0,50?\n\nc) Was folgt für die Wahl der Konzentration?",
+     "ergebnis": "a) 1,70, b) 0,491, c) bei kleiner Extinktion messen (etwa 0,1 bis 1)",
+     "loesung": [
+      {
+       "titel": "Ansatz",
+       "text": "Das Falschlicht $I_s = 0{,}010\\,I_0$ kommt bei Probe **und** Referenz dazu:\n\n$$E_\\mathrm{mess} = -\\lg\\frac{I + I_s}{I_0 + I_s} = -\\lg\\frac{10^{-E} + 0{,}010}{1{,}010}$$"
+      },
+      {
+       "titel": "a) E = 2,00",
+       "text": "$$E_\\mathrm{mess} = -\\lg\\frac{0{,}010+0{,}010}{1{,}010} = \\underline{1{,}70}$$\n\nDie Hälfte des Lichts am Detektor ist Falschlicht. Die Konzentration wird um 15 % zu klein."
+      },
+      {
+       "titel": "b) E = 0,50",
+       "text": "$$E_\\mathrm{mess} = -\\lg\\frac{0{,}316+0{,}010}{1{,}010} = \\underline{0{,}491}$$\n\nNur 1,8 % Fehler."
+      },
+      {
+       "titel": "c) Folgerung",
+       "text": "Je größer E, desto stärker stört das Falschlicht. Die Kalibriergerade **krümmt sich zur c-Achse**. Deshalb verdünnt man starke Lösungen auf E zwischen etwa 0,1 und 1. Es ist dieselbe Ursache wie bei einer zu breiten Linie in der AAS: Licht, das nicht absorbiert werden kann."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Küvetten hintereinander",
+     "aufgabe": "Zwei Küvetten mit verschiedenen Farbstofflösungen stehen hintereinander im Strahlengang. Allein lässt Küvette 1 50 % und Küvette 2 20 % des Lichts durch.\n\na) Wie viel Prozent kommen durch beide zusammen?\n\nb) Wie groß sind die Extinktionen einzeln und zusammen?\n\nc) Welche Regel steckt dahinter?",
+     "ergebnis": "T = 10 %, E = 0,301 + 0,699 = 1,000",
+     "loesung": [
+      {
+       "titel": "a) Transmissionen multiplizieren",
+       "text": "Durch Küvette 1 kommen 50 %. Davon lässt Küvette 2 noch 20 % durch:\n\n$$T = 0{,}50\\cdot0{,}20 = \\underline{0{,}10}$$"
+      },
+      {
+       "titel": "b) Extinktionen",
+       "text": "$E_1 = -\\lg 0{,}50 = 0{,}301$, $E_2 = -\\lg 0{,}20 = 0{,}699$\n\n$$E = -\\lg 0{,}10 = \\underline{1{,}000} = 0{,}301 + 0{,}699$$"
+      },
+      {
+       "titel": "c) Regel",
+       "text": "**Transmissionen multiplizieren sich, Extinktionen addieren sich.** Der Logarithmus macht aus dem Produkt eine Summe. Deshalb rechnet man bei Gemischen (z. B. Chromat und Dichromat) immer mit E."
+      }
      ]
     }
    ]
   },
   {
    "id": "MGA05",
-   "titel": "Kalibrierung, Standardaddition, interner Standard",
+   "titel": "Kalibrierung, Standardaddition",
    "gruppe": "Allgemein",
-   "info": "noch nie gefragt · Vorlesung und Übungsblatt",
+   "info": "noch nie gefragt · Übungsblatt",
    "rezept": "MGR05",
    "varianten": [
     {
@@ -970,7 +1296,8 @@
        "titel": "Ergebnis",
        "text": "Die Probe enthält **6,84 mg/L**. Prüfe immer, ob der Wert im Bereich der Standards liegt. Außerhalb darf man die Gerade nicht benutzen."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -985,7 +1312,8 @@
        "titel": "Ergebnis",
        "text": "Die Probe enthält **14,4 µg/L**. Prüfe immer, ob der Wert im Bereich der Standards liegt. Außerhalb darf man die Gerade nicht benutzen."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -1000,7 +1328,8 @@
        "titel": "Verdünnung",
        "text": "Gemessen wurde die verdünnte Lösung. Die Originalprobe ist 5-mal so konzentriert:\n\n$$c = 5\\cdot 3{,}87 = \\underline{19{,}3}\\ \\mathrm{mg/L}$$"
       }
-     ]
+     ],
+     "spielart": "Verdünnung zurückrechnen"
     },
     {
      "stufe": 2,
@@ -1019,7 +1348,8 @@
        "titel": "Konzentration",
        "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}186}{0{,}0660} = \\underline{2{,}82}\\ \\mathrm{mg/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
       }
-     ]
+     ],
+     "spielart": "Standardaddition mit einem Zusatz"
     },
     {
      "stufe": 2,
@@ -1038,7 +1368,8 @@
        "titel": "Konzentration",
        "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}242}{0{,}0326} = \\underline{7{,}42}\\ \\mathrm{\\mu g/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
       }
-     ]
+     ],
+     "spielart": "Standardaddition mit einem Zusatz"
     },
     {
      "stufe": 2,
@@ -1057,7 +1388,8 @@
        "titel": "Konzentration",
        "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}0950}{0{,}104} = \\underline{0{,}913}\\ \\mathrm{mg/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
       }
-     ]
+     ],
+     "spielart": "Standardaddition mit einem Zusatz"
     },
     {
      "stufe": 3,
@@ -1084,7 +1416,8 @@
        "titel": "Warum Standardaddition?",
        "text": "Wenn die **Matrix** das Signal verändert (Steigung anders als bei reinen Standards), gibt die externe Kalibrierung falsche Werte. Bei der Standardaddition steckt die gleiche Matrix in allen Lösungen."
       }
-     ]
+     ],
+     "spielart": "Standardaddition mit Kolbenreihe"
     },
     {
      "stufe": 3,
@@ -1111,7 +1444,8 @@
        "titel": "Warum Standardaddition?",
        "text": "Wenn die **Matrix** das Signal verändert (Steigung anders als bei reinen Standards), gibt die externe Kalibrierung falsche Werte. Bei der Standardaddition steckt die gleiche Matrix in allen Lösungen."
       }
-     ]
+     ],
+     "spielart": "Standardaddition mit Kolbenreihe"
     },
     {
      "stufe": 3,
@@ -1130,7 +1464,8 @@
        "titel": "Was bringt das?",
        "text": "Das Signal des Standards ist in der Probe auf 80,0 % gefallen (z. B. durch schlechteres Zerstäuben oder Verluste). Der Analyt ist im gleichen Maß betroffen. Im **Verhältnis** kürzt sich der Fehler heraus."
       }
-     ]
+     ],
+     "spielart": "Interner Standard"
     },
     {
      "stufe": 3,
@@ -1149,15 +1484,84 @@
        "titel": "Was bringt das?",
        "text": "Das Signal des Standards ist in der Probe auf 95,0 % gefallen (z. B. durch schlechteres Zerstäuben oder Verluste). Der Analyt ist im gleichen Maß betroffen. Im **Verhältnis** kürzt sich der Fehler heraus."
       }
+     ],
+     "spielart": "Interner Standard"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Matrixeffekt: extern gegen Zusatz",
+     "aufgabe": "Eine Probe ergibt das Signal 0,240. Die externe Kalibrierung mit Standards in reinem Wasser hat die Steigung 0,100 L/mg. Bei der Standardaddition zur Probe steigt das Signal nur um 0,160, wenn man die Konzentration um 2,00 mg/L erhöht.\n\na) Berechne den Gehalt auf beiden Wegen.\n\nb) Welcher Wert ist richtig? Wie groß ist der Fehler des anderen?",
+     "ergebnis": "extern 2,40 mg/L, Standardaddition 3,00 mg/L (richtig), Fehler −20 %",
+     "loesung": [
+      {
+       "titel": "a) Externe Kalibrierung",
+       "text": "$$c = \\frac{0{,}240}{0{,}100} = 2{,}40\\,\\mathrm{mg/L}$$"
+      },
+      {
+       "titel": "Standardaddition",
+       "text": "Steigung **in der Probenmatrix**:\n\n$$m = \\frac{0{,}160}{2{,}00} = 0{,}0800\\,\\mathrm{L/mg}$$\n\n$$c = \\frac{0{,}240}{0{,}0800} = \\underline{3{,}00\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "b) Bewertung",
+       "text": "Die Matrix drückt das Signal auf 80 %. Die Steigung in Wasser gilt für die Probe nicht. Richtig ist die **Standardaddition**, weil Zusatz und Analyt in derselben Matrix gemessen werden.\n\nFehler der externen Kalibrierung:\n\n$$\\frac{2{,}40 - 3{,}00}{3{,}00} = -20\\,\\%$$\n\nein **Minderbefund**."
+      },
+      {
+       "titel": "Woran erkennt man das im Labor?",
+       "text": "Beide Geraden in ein Diagramm zeichnen: Sind sie **nicht parallel**, gibt es einen Matrixeffekt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Messwert außerhalb der Kalibrierung",
+     "aufgabe": "Kalibriert wurde mit Standards von 0 bis 10 mg/L: E = 0,0452·c + 0,0030. Die Probe ergibt E = 0,842. Nach 5-facher Verdünnung ergibt sie E = 0,201.\n\nWelchen Gehalt gibst du an? Warum stimmen die beiden Rechnungen nicht überein?",
+     "ergebnis": "c ≈ 21,9 mg/L (aus der Verdünnung), nicht 18,6 mg/L",
+     "loesung": [
+      {
+       "titel": "Unverdünnt",
+       "text": "$$c = \\frac{0{,}842-0{,}003}{0{,}0452} = 18{,}6\\,\\mathrm{mg/L}$$\n\nDas liegt weit **über** dem höchsten Standard (10 mg/L). Dort ist die Gerade nicht geprüft, dieser Wert zählt nicht."
+      },
+      {
+       "titel": "Verdünnt",
+       "text": "$$c = \\frac{0{,}201-0{,}003}{0{,}0452} = 4{,}38\\,\\mathrm{mg/L}$$\n\nDas liegt im Kalibrierbereich. Mal 5:\n\n$$\\underline{c = 21{,}9\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "Warum der Unterschied?",
+       "text": "Bei hoher Konzentration **krümmt** sich die Kurve zur c-Achse (Falschlicht, Wechselwirkungen, Abweichung von Lambert-Beer). Das Signal ist kleiner, als die Gerade vorhersagt, die Rechnung liefert zu wenig. Regel: Immer im **linearen Bereich** messen, sonst verdünnen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Standardaddition mit Volumenänderung",
+     "aufgabe": "20,0 mL Probe ergeben das Signal 0,200. Dann gibt man **1,00 mL** Standardlösung (50,0 mg/L) direkt dazu, ohne aufzufüllen. Das Signal steigt auf 0,300.\n\nBerechne die Konzentration der Probe. Wie falsch wäre das Ergebnis, wenn man die Verdünnung vergisst?",
+     "ergebnis": "c ≈ 4,35 mg/L",
+     "loesung": [
+      {
+       "titel": "Was ändert sich?",
+       "text": "Durch den Zusatz steigt die Menge Analyt, aber auch das Volumen: 21,0 mL. Die Probe wird also leicht **verdünnt**."
+      },
+      {
+       "titel": "Konzentration nach dem Zusatz",
+       "text": "$$c_1 = \\frac{20{,}0\\,c + 1{,}00\\cdot50{,}0}{21{,}0}$$"
+      },
+      {
+       "titel": "Signale ins Verhältnis setzen",
+       "text": "$$\\frac{S_1}{S_0} = \\frac{0{,}300}{0{,}200} = 1{,}50 = \\frac{c_1}{c}$$\n\n$$1{,}50\\cdot21{,}0\\,c = 20{,}0\\,c + 50{,}0$$\n\n$$11{,}5\\,c = 50{,}0$$\n\n$$\\underline{c = 4{,}35\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "Ohne Volumenkorrektur",
+       "text": "Mit „Zusatz 50,0/20,0 = 2,50 mg/L, Volumen unverändert“ käme $c = 2{,}50\\cdot\\frac{0{,}200}{0{,}100} = 5{,}00$ mg/L heraus, also 15 % zu viel. Deshalb füllt man alle Kolben auf dasselbe Volumen auf oder setzt sehr kleine Volumina zu."
+      }
      ]
     }
    ]
   },
   {
    "id": "MGA06",
-   "titel": "Konduktometrische Titrationskurve vorhersagen",
+   "titel": "Leitfähigkeitstitration zeichnen",
    "gruppe": "Elektroanalytik",
-   "info": "8× in Klausuren (NH₃/NaOH und Pb²⁺/CrO₄²⁻) · 3–4 P",
+   "info": "8× in Klausuren · 3–4 P",
    "rezept": "MGR06",
    "varianten": [
     {
@@ -1177,7 +1581,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-01.svg)\n\n- **Bereich 1:** L fällt steil. Das extrem gut leitende H₃O⁺ wird durch Na⁺ ersetzt.\n- **Bereich 2:** L steigt steil. Überschüssiges OH⁻ leitet sehr gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Starke Säure mit starker Base (V-Form)"
     },
     {
      "stufe": 1,
@@ -1196,7 +1601,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-02.svg)\n\n- **Bereich 1:** L fällt leicht. Ag⁺ wird durch das schlechter leitende Na⁺ ersetzt.\n- **Bereich 2:** L steigt steil. Es fällt nichts mehr aus, beide Ionen bleiben in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Fällung: neues Kation leitet schlechter"
     },
     {
      "stufe": 1,
@@ -1215,7 +1621,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-03.svg)\n\n- **Bereich 1:** L steigt leicht. Ag⁺ wird durch das besser leitende K⁺ ersetzt.\n- **Bereich 2:** L steigt steil. Es fällt nichts mehr aus, beide Ionen bleiben in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Fällung: neues Kation leitet besser"
     },
     {
      "stufe": 2,
@@ -1234,7 +1641,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-04.svg)\n\n- **Bereich 1:** L fällt deutlich. Das sehr gut leitende OH⁻ wird durch Cl⁻ ersetzt.\n- **Bereich 2:** L steigt mäßig. Aus ungeladenem NH₃ werden Ionen.\n- **Bereich 3:** L steigt steil. H₃O⁺ leitet extrem gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -1253,7 +1661,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-05.svg)\n\n- **Bereich 1:** L fällt leicht. Pb²⁺ wird durch das schlechter leitende Ca²⁺ ersetzt.\n- **Bereich 2:** L steigt steil. Beide Ionen kommen zusätzlich in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Pb²⁺ leitet besser als Ca²⁺"
     },
     {
      "stufe": 2,
@@ -1272,7 +1681,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-06.svg)\n\n- **Bereich 1:** L steigt leicht. Pb²⁺ wird durch das besser leitende Ca²⁺ ersetzt. Es gibt kein Minimum.\n- **Bereich 2:** L steigt steil. Beide Ionen kommen zusätzlich in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Falle: Λ∞-Werte vertauscht, kein Minimum"
     },
     {
      "stufe": 2,
@@ -1291,7 +1701,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-07.svg)\n\n- **Bereich 1:** L steigt leicht. Aus der kaum dissoziierten Säure entsteht ein vollständig dissoziiertes Salz.\n- **Bereich 2:** L steigt steil. OH⁻ leitet sehr gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Schwache Säure: kein fallender Teil"
     },
     {
      "stufe": 2,
@@ -1310,7 +1721,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-08.svg)\n\n- **Bereich 1:** L fällt steil. H₃O⁺ wird durch Na⁺ ersetzt.\n- **Bereich 2:** L steigt leicht. Aus ungeladener HAc entstehen Ionen mit mittlerer Leitfähigkeit.\n- **Bereich 3:** L steigt steil. OH⁻ leitet sehr gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Starke und schwache Säure im Gemisch"
     },
     {
      "stufe": 3,
@@ -1329,7 +1741,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-09.svg)\n\n- **Bereich 1:** L fällt leicht. Ba²⁺ (je Ladung 63) wird durch zwei Na⁺ (je 50) ersetzt.\n- **Bereich 2:** L steigt steil. Beide Ionen kommen zusätzlich in Lösung.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Werte je Ladung: ein Ba²⁺ gegen zwei Na⁺"
     },
     {
      "stufe": 3,
@@ -1348,7 +1761,8 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-10.svg)\n\n- **Bereich 1:** L fällt steil. Beide Ionen verschwinden, es kommt nichts dafür in Lösung. Am Äquivalenzpunkt ist L fast null.\n- **Bereich 2:** L steigt steil. H₃O⁺ leitet extrem gut.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
-     ]
+     ],
+     "spielart": "Fällung und Neutralisation zugleich"
     },
     {
      "stufe": 3,
@@ -1367,6 +1781,99 @@
        "titel": "Kurve zeichnen",
        "text": "![Titrationskurve](img/g-auf-kond-11.svg)\n\n- **Bereich 1:** L steigt mäßig. Aus zwei ungeladenen Stoffen entstehen Ionen.\n- **Bereich 2:** L bleibt fast gleich. Überschüssige Essigsäure bildet kaum Ionen, im Puffer mit Ac⁻ erst recht nicht.\n\nJeder Knick ist ein Äquivalenzpunkt. An die Achsen gehören **L** und **V** der Maßlösung."
       }
+     ],
+     "spielart": "Schwach gegen schwach: kein Anstieg am Ende"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Maßlösung bringt H₃O⁺ in die Lösung",
+     "aufgabe": "Pb(NO₃)₂-Lösung wird mit **Schwefelsäure** gefällt (PbSO₄ ist schwer löslich).\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf. Ist H₂SO₄ eine gute Maßlösung dafür?\n\nΛ∞ in S·cm²/mol (je Ladung): Pb²⁺ 70, H₃O⁺ 350, SO₄²⁻ 81",
+     "ergebnis": "1: steigt steil → 2: steigt noch steiler. Schlechte Maßlösung, der Knick ist kaum zu sehen.",
+     "loesung": [
+      {
+       "titel": "Reaktion",
+       "text": "$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,NO_3^- + 2\\,H_3O^+ + SO_4^{2-}} \\\\ &\\to \\mathrm{PbSO_4\\!\\downarrow + 2\\,H_3O^+ + 2\\,NO_3^-} \\end{aligned}$$"
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | Pb²⁺ (70) | H₃O⁺ (350) | +280 |\n| 2 | – | H₃O⁺ (350), SO₄²⁻ (81) | +431 |"
+      },
+      {
+       "titel": "Kurve",
+       "text": "![Kurve steigt von Anfang an, ab dem Äquivalenzpunkt etwas steiler](img/g2-auf-pb-h2so4.svg)\n\n- **Bereich 1:** Pb²⁺ wird durch das extrem gut leitende H₃O⁺ ersetzt. L steigt von Anfang an steil.\n- **Bereich 2:** H₃O⁺ und SO₄²⁻ kommen beide dazu, L steigt noch steiler."
+      },
+      {
+       "titel": "Bewertung",
+       "text": "Der Knick ist schwach, weil H₃O⁺ in **beiden** Bereichen dazukommt und alles überdeckt. Besser ist eine Maßlösung, deren Kation schlecht leitet, z. B. **Na₂SO₄** oder Li₂SO₄: Dann fällt L zuerst und steigt danach."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verdrängung: Salz einer schwachen Säure",
+     "aufgabe": "Eine **Natriumacetat**-Lösung wird mit Salzsäure titriert.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichung in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): Ac⁻ 41, Cl⁻ 76, H₃O⁺ 350, Na⁺ 50",
+     "ergebnis": "1: steigt leicht → 2: steigt steil (ein Knick)",
+     "loesung": [
+      {
+       "titel": "Reaktion",
+       "text": "Die starke Säure HCl gibt ihr Proton an das Anion der schwachen Säure ab. Es entsteht **undissoziierte Essigsäure**:\n\n$$\\begin{aligned} &\\mathrm{Na^+ + Ac^- + H_3O^+ + Cl^-} \\\\ &\\to \\mathrm{HAc + H_2O + Na^+ + Cl^-} \\end{aligned}$$\n\nAc⁻ verhält sich hier wie eine schwache Base."
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | Ac⁻ (41) | Cl⁻ (76) | +35 |\n| 2 | – | H₃O⁺ (350), Cl⁻ (76) | +426 |"
+      },
+      {
+       "titel": "Kurve",
+       "text": "![Kurve steigt leicht, dann steil](img/g2-auf-naac-hcl.svg)\n\n- **Bereich 1:** Ac⁻ (41) wird durch Cl⁻ (76) ersetzt, HAc bleibt ungeladen. L steigt leicht.\n- **Bereich 2:** Kein Ac⁻ mehr da. H₃O⁺ (350) bleibt übrig, L steigt steil."
+      },
+      {
+       "titel": "Vergleich",
+       "text": "Bei NH₃ mit HCl steigt L im ersten Bereich stärker (+150), weil dort aus einem **Molekül** zwei Ionen werden. Hier wird nur ein Ion gegen ein anderes getauscht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Basen, die schwache ist ein Ion",
+     "aufgabe": "Ein Gemisch aus **NaOH und Natriumacetat** (ähnliche Konzentration) wird mit Salzsäure titriert.\n\nSkizziere die konduktometrische Titrationskurve, gib die Reaktionsgleichungen in Ionenform an und begründe den Verlauf.\n\nΛ∞ in S·cm²/mol (je Ladung): OH⁻ 197, Cl⁻ 76, Ac⁻ 41, H₃O⁺ 350, Na⁺ 50",
+     "ergebnis": "1: fällt deutlich → 2: steigt leicht → 3: steigt steil (2 Knicke)",
+     "loesung": [
+      {
+       "titel": "Reihenfolge und Reaktionen",
+       "text": "OH⁻ ist die stärkere Base und reagiert zuerst.\n\n$$\\mathrm{OH^- + H_3O^+ \\to 2\\,H_2O}$$\n\n$$\\mathrm{Ac^- + H_3O^+ \\to HAc + H_2O}$$\n\nNa⁺ und das Cl⁻ der Maßlösung bleiben in Lösung."
+      },
+      {
+       "titel": "Ionenbilanz je Bereich",
+       "text": "| Bereich | weg | dazu | Differenz |\n|---|---|---|---|\n| 1 | OH⁻ (197) | Cl⁻ (76) | –121 |\n| 2 | Ac⁻ (41) | Cl⁻ (76) | +35 |\n| 3 | – | H₃O⁺ (350), Cl⁻ (76) | +426 |"
+      },
+      {
+       "titel": "Kurve",
+       "text": "![Kurve fällt, steigt leicht und dann steil](img/g2-auf-naoh-naac.svg)\n\n- **Bereich 1:** OH⁻ (197) wird durch Cl⁻ (76) ersetzt, L fällt deutlich.\n- **Bereich 2:** Ac⁻ (41) wird durch Cl⁻ (76) ersetzt, L steigt nur leicht.\n- **Bereich 3:** H₃O⁺ im Überschuss, L steigt steil."
+      },
+      {
+       "titel": "Vergleich mit NH₃/NaOH",
+       "text": "Gleiche Form, aber Bereich 2 ist flacher (+35 statt +150), weil keine neuen Ionen entstehen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: Gehalte aus den Knicken",
+     "aufgabe": "20,0 mL einer Lösung mit Salzsäure und Essigsäure werden mit NaOH (0,0500 mol/L) titriert:\n\n![Titrationskurve mit Knicken bei 6,0 und 10,0 mL](img/g2-auf-hcl-hac-ml.svg)\n\nOrdne die Knicke zu und berechne beide Konzentrationen. (M(HAc) = 60,05 g/mol: Gib die Essigsäure auch in mg/L an.)",
+     "ergebnis": "c(HCl) = 15,0 mmol/L, c(HAc) = 10,0 mmol/L (601 mg/L)",
+     "loesung": [
+      {
+       "titel": "Knicke zuordnen",
+       "text": "Zuerst reagiert die **starke** Säure: H₃O⁺ (350) wird durch Na⁺ (50) ersetzt, L fällt steil bis **6,0 mL** (Endpunkt HCl).\n\nDann reagiert Essigsäure, aus ungeladener HAc werden Na⁺ und Ac⁻, L steigt leicht bis **10,0 mL** (Endpunkt HAc). Danach bleibt OH⁻ übrig, L steigt steil."
+      },
+      {
+       "titel": "Salzsäure",
+       "text": "$$\\begin{aligned} c &= \\frac{6{,}0\\,\\mathrm{mL}\\cdot0{,}0500\\,\\mathrm{mol/L}}{20{,}0\\,\\mathrm{mL}} \\\\ &= \\underline{0{,}0150\\,\\mathrm{mol/L}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Essigsäure",
+       "text": "Nur die **Differenz** zählt: 10,0 − 6,0 = 4,0 mL\n\n$$c = \\frac{4{,}0\\cdot0{,}0500}{20{,}0} = \\underline{0{,}0100\\,\\mathrm{mol/L}}$$\n\n$$\\begin{aligned} \\beta &= 0{,}0100\\cdot60{,}05 \\\\ &= 0{,}601\\,\\mathrm{g/L} \\\\ &= 601\\,\\mathrm{mg/L} \\end{aligned}$$"
+      }
      ]
     }
    ]
@@ -1375,7 +1882,7 @@
    "id": "MGA07",
    "titel": "Photometrische Titration zeichnen",
    "gruppe": "UV-Vis und Monochromatoren",
-   "info": "3× in Klausuren, immer andere Angaben · 4 P",
+   "info": "3× gefragt · andere Angaben · 4 P",
    "rezept": "MGR07",
    "varianten": [
     {
@@ -1399,7 +1906,8 @@
        "titel": "Zeichnung",
        "text": "![Photometrische Titrationskurve](img/g-auf-photo-01.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
       }
-     ]
+     ],
+     "spielart": "Nur der zweite Komplex entsteht farbig"
     },
     {
      "stufe": 1,
@@ -1422,7 +1930,8 @@
        "titel": "Zeichnung",
        "text": "![Photometrische Titrationskurve](img/g-auf-photo-02.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
       }
-     ]
+     ],
+     "spielart": "Nur der zweite Komplex verschwindet"
     },
     {
      "stufe": 2,
@@ -1445,7 +1954,8 @@
        "titel": "Zeichnung",
        "text": "![Photometrische Titrationskurve](img/g-auf-photo-03.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -1468,7 +1978,8 @@
        "titel": "Zeichnung",
        "text": "![Photometrische Titrationskurve](img/g-auf-photo-04.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
       }
-     ]
+     ],
+     "spielart": "Reihenfolge der Steilheit umgekehrt"
     },
     {
      "stufe": 2,
@@ -1491,7 +2002,8 @@
        "titel": "Zeichnung",
        "text": "![Photometrische Titrationskurve](img/g-auf-photo-05.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
       }
-     ]
+     ],
+     "spielart": "Farblose Lösung, E steigt"
     },
     {
      "stufe": 2,
@@ -1514,7 +2026,8 @@
        "titel": "Zeichnung",
        "text": "![Photometrische Titrationskurve](img/g-auf-photo-06.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
       }
-     ]
+     ],
+     "spielart": "Farblos, erst flach, dann steil"
     },
     {
      "stufe": 3,
@@ -1537,7 +2050,8 @@
        "titel": "Zeichnung",
        "text": "![Photometrische Titrationskurve](img/g-auf-photo-07.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
       }
-     ]
+     ],
+     "spielart": "Anderes Metall: erst fallend, dann steigend"
     },
     {
      "stufe": 3,
@@ -1560,7 +2074,8 @@
        "titel": "Zeichnung",
        "text": "![Photometrische Titrationskurve](img/g-auf-photo-08.svg)\n\nDie Geraden entstehen, weil E proportional zur Konzentration ist (Lambert-Beer). In der Praxis fällt die Kurve durch Verdünnung am Ende leicht ab, im Schema zeichnet man sie waagerecht."
       }
-     ]
+     ],
+     "spielart": "Anderes Metall: erst steigend, dann fallend"
     },
     {
      "stufe": 3,
@@ -1579,7 +2094,8 @@
        "titel": "Massenkonzentration",
        "text": "$$\\begin{aligned} \\beta(\\mathrm{Bi}) &= \\frac{0{,}0620\\,\\mathrm{mmol}\\cdot 208{,}98\\,\\mathrm{mg/mmol}}{0{,}0250\\,\\mathrm{L}} \\\\ &= \\underline{518\\,\\mathrm{mg/L}} \\end{aligned}$$\n\n$$\\beta(\\mathrm{Cu}) = \\frac{0{,}0860\\cdot 63{,}55}{0{,}0250} = \\underline{219\\,\\mathrm{mg/L}}$$"
       }
-     ]
+     ],
+     "spielart": "Umkehr: Gehalte aus den Endpunkten"
     },
     {
      "stufe": 3,
@@ -1598,6 +2114,59 @@
        "titel": "Massenkonzentration",
        "text": "$$\\begin{aligned} \\beta(\\mathrm{Bi}) &= \\frac{0{,}0870\\,\\mathrm{mmol}\\cdot 208{,}98\\,\\mathrm{mg/mmol}}{0{,}0500\\,\\mathrm{L}} \\\\ &= \\underline{364\\,\\mathrm{mg/L}} \\end{aligned}$$\n\n$$\\beta(\\mathrm{Cu}) = \\frac{0{,}155\\cdot 63{,}55}{0{,}0500} = \\underline{197\\,\\mathrm{mg/L}}$$"
       }
+     ],
+     "spielart": "Umkehr: Gehalte aus den Endpunkten"
+    },
+    {
+     "stufe": 3,
+     "spielart": "E an jedem Knick ausrechnen",
+     "aufgabe": "50,0 mL Lösung enthalten 2,0·10⁻⁴ mol/L Bi(III) und 3,0·10⁻⁴ mol/L Cu(II), beide als Komplexe. Titriert wird mit einem stärkeren Komplexbildner (1:1, 5,0·10⁻³ mol/L, Verdünnung vernachlässigen). Der neue Bi-Komplex ist der stabilere. d = 1,0 cm.\n\n| ε in L/(mol·cm) bei 745 nm | vorliegend | entstehend |\n|---|---|---|\n| Bi | 500 | 0 |\n| Cu | 2000 | 800 |\n\nZeichne die Kurve **mit Zahlen** an beiden Achsen.",
+     "ergebnis": "E: 0,70 → 0,60 (bei 2,0 mL) → 0,24 (bei 5,0 mL) → konstant",
+     "loesung": [
+      {
+       "titel": "Volumina der Endpunkte",
+       "text": "Bi: $50{,}0\\cdot2{,}0\\cdot10^{-4} = 0{,}010$ mmol, dafür $\\frac{0{,}010}{5{,}0\\cdot10^{-3}} = 2{,}0$ mL\n\nCu: $50{,}0\\cdot3{,}0\\cdot10^{-4} = 0{,}015$ mmol, dafür 3,0 mL **mehr**: 5,0 mL"
+      },
+      {
+       "titel": "Extinktion am Start",
+       "text": "Extinktionen addieren sich:\n\n$$\\begin{aligned} E_0 &= 500\\cdot2{,}0\\cdot10^{-4} + 2000\\cdot3{,}0\\cdot10^{-4} \\\\ &= 0{,}10 + 0{,}60 \\\\ &= 0{,}70 \\end{aligned}$$"
+      },
+      {
+       "titel": "Nach dem ersten Endpunkt",
+       "text": "Bi liegt jetzt als neuer, farbloser Komplex vor. Übrig ist nur der alte Cu-Komplex: $E_1 = 0{,}60$."
+      },
+      {
+       "titel": "Nach dem zweiten Endpunkt",
+       "text": "Cu liegt als neuer Komplex vor, der **schwächer** absorbiert: $E_2 = 800\\cdot3{,}0\\cdot10^{-4} = 0{,}24$. Danach konstant, aber **nicht null**."
+      },
+      {
+       "titel": "Kurve",
+       "text": "![Extinktion fällt von 0,70 auf 0,60, dann auf 0,24 und bleibt konstant](img/g2-auf-photo-werte.svg)"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Ein Endpunkt bleibt unsichtbar",
+     "aufgabe": "Bi(III)- und Cu(II)-Komplexe werden mit einem stärkeren Komplexbildner titriert. Der entstehende Bi-Komplex ist stabiler. Bei der gewählten Wellenlänge absorbiert **nur der vorliegende Bi-Komplex**, alle anderen Komplexe absorbieren nicht.\n\nZeichne die Kurve. Welchen Endpunkt kann man nicht bestimmen, und wie ändert man die Messung?",
+     "ergebnis": "E fällt steil bis null und bleibt dort. Der Cu-Endpunkt ist nicht zu sehen, andere Wellenlänge wählen.",
+     "loesung": [
+      {
+       "titel": "Bereich 1",
+       "text": "Bi(III) reagiert zuerst. Der absorbierende Bi-Komplex verschwindet: E **fällt steil** auf null. Knick = Endpunkt Bi(III)."
+      },
+      {
+       "titel": "Bereich 2 und 3",
+       "text": "Cu(II) reagiert, aber weder sein alter noch sein neuer Komplex absorbiert. E bleibt **null**, auch nach dem zweiten Endpunkt. Es gibt keinen zweiten Knick."
+      },
+      {
+       "titel": "Kurve",
+       "text": "![Steil fallend auf null, danach waagerecht ohne zweiten Knick](img/g2-auf-photo-unsichtbar.svg)"
+      },
+      {
+       "titel": "Abhilfe",
+       "text": "Eine Wellenlänge wählen, bei der sich die Absorption **beider** Metalle beim Umkomplexieren ändert. Oder nach dem ersten Endpunkt auf eine Wellenlänge umschalten, bei der ein Cu-Komplex absorbiert. Ein Knick entsteht nur, wenn sich ε zwischen altem und neuem Komplex **unterscheidet**."
+      }
      ]
     }
    ]
@@ -1606,7 +2175,7 @@
    "id": "MGA08",
    "titel": "BET: Oberfläche aus der Isotherme",
    "gruppe": "Chromatographie und Adsorption",
-   "info": "3× in Klausuren (Rechnung erläutern) · 5–6 P",
+   "info": "3× in Klausuren · 5–6 P",
    "rezept": "MGR08",
    "varianten": [
     {
@@ -1622,7 +2191,8 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 1{,}12\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 110\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{110\\,\\mathrm{m^2}}{0{,}500\\,\\mathrm{g}} = \\underline{220\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "V(m) am Punkt B abgelesen"
     },
     {
      "stufe": 1,
@@ -1637,7 +2207,8 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 2{,}77\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 273\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{273\\,\\mathrm{m^2}}{0{,}400\\,\\mathrm{g}} = \\underline{683\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "V(m) am Punkt B abgelesen"
     },
     {
      "stufe": 1,
@@ -1652,7 +2223,8 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 4{,}19\\cdot10^{-4}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 41{,}4\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{41{,}4\\,\\mathrm{m^2}}{1{,}20\\,\\mathrm{g}} = \\underline{34{,}5\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "V(m) am Punkt B abgelesen"
     },
     {
      "stufe": 2,
@@ -1671,7 +2243,8 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 1{,}50\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 148\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{148\\,\\mathrm{m^2}}{0{,}250\\,\\mathrm{g}} = \\underline{591\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -1690,7 +2263,8 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 5{,}13\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 507\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{507\\,\\mathrm{m^2}}{0{,}600\\,\\mathrm{g}} = \\underline{845\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -1709,7 +2283,8 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 3{,}93\\cdot10^{-4}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 38{,}9\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{38{,}9\\,\\mathrm{m^2}}{0{,}800\\,\\mathrm{g}} = \\underline{48{,}6\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -1728,7 +2303,8 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 8{,}10\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 800\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{800\\,\\mathrm{m^2}}{1{,}10\\,\\mathrm{g}} = \\underline{727\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 3,
@@ -1755,7 +2331,8 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 2{,}01\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 198\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{198\\,\\mathrm{m^2}}{0{,}400\\,\\mathrm{g}} = \\underline{495\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Aus zwei Messpunkten der Isotherme"
     },
     {
      "stufe": 3,
@@ -1782,7 +2359,8 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 8{,}06\\cdot10^{-4}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 79{,}6\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{79{,}6\\,\\mathrm{m^2}}{0{,}350\\,\\mathrm{g}} = \\underline{227\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Aus zwei Messpunkten der Isotherme"
     },
     {
      "stufe": 3,
@@ -1809,15 +2387,104 @@
        "titel": "Oberfläche",
        "text": "Jedes N₂-Molekül belegt $\\sigma = 16{,}4\\,\\text{Å}^2 = 1{,}64\\cdot10^{-19}\\,\\mathrm{m^2}$:\n\n$$\\begin{aligned} A &= n_m\\cdot N_A\\cdot\\sigma \\\\ &= 5{,}36\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 529\\,\\mathrm{m^2} \\end{aligned}$$\n\nAuf die Einwaage bezogen:\n\n$$\\frac{A}{m} = \\frac{529\\,\\mathrm{m^2}}{0{,}600\\,\\mathrm{g}} = \\underline{882\\,\\mathrm{m^2/g}}$$"
       }
+     ],
+     "spielart": "Aus zwei Messpunkten der Isotherme"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: nötige Einwaage gesucht",
+     "aufgabe": "Ein BET-Gerät misst nur dann genau, wenn im Probenrohr mindestens 50 m² Oberfläche sind. Ein Katalysator hat etwa 180 m²/g.\n\na) Wie viel musst du einwiegen?\n\nb) Welches Monoschichtvolumen erwartest du dafür? Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nc) Warum ist das bei einem Stoff mit 0,5 m²/g ein Problem?",
+     "ergebnis": "a) ≥ 0,28 g, b) V(m) ≈ 11,3 cm³, c) man bräuchte 100 g",
+     "loesung": [
+      {
+       "titel": "a) Einwaage",
+       "text": "$$m = \\frac{50\\,\\mathrm{m^2}}{180\\,\\mathrm{m^2/g}} = \\underline{0{,}28\\,\\mathrm{g}}$$"
+      },
+      {
+       "titel": "b) Rückwärts zum Volumen",
+       "text": "$$\\begin{aligned} n_m &= \\frac{A}{N_A\\,\\sigma} \\\\ &= \\frac{50}{6{,}022\\cdot10^{23}\\cdot1{,}64\\cdot10^{-19}} \\\\ &= 5{,}06\\cdot10^{-4}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$V_m = n_m\\cdot22\\,414\\,\\mathrm{cm^3/mol} = \\underline{11{,}3\\,\\mathrm{cm^3}}$$"
+      },
+      {
+       "titel": "c) Kleine Oberfläche",
+       "text": "Mit 0,5 m²/g bräuchte man 100 g Probe, das passt in kein Messrohr. Dann nimmt man **Krypton** statt Stickstoff: Sein Sättigungsdampfdruck ist bei 77 K viel kleiner, im Gasraum bleibt weniger Gas, und die kleine adsorbierte Menge ist trotzdem gut zu messen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Falle: Messpunkt außerhalb des Bereichs",
+     "aufgabe": "N₂-Physisorption an 0,450 g Probe:\n\n| p/p₀ | V(ads) in cm³ |\n|---|---|\n| 0,10 | 51,0 |\n| 0,30 | 69,8 |\n| 0,60 | 148 |\n\nVolumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\nBestimme die spezifische Oberfläche. Welche Punkte darfst du benutzen?",
+     "ergebnis": "V(m) ≈ 50,0 cm³, A ≈ 489 m²/g (nur die ersten beiden Punkte)",
+     "loesung": [
+      {
+       "titel": "Punkte auswählen",
+       "text": "Die BET-Gleichung gilt nur im Bereich **0,05 < p/p₀ < 0,35**. Der Punkt bei 0,60 liegt darüber: Dort füllen sich schon Poren (**Kapillarkondensation**). Er wird nicht benutzt."
+      },
+      {
+       "titel": "In die BET-Form umrechnen",
+       "text": "$y = \\frac{x}{V_\\mathrm{ads}(1-x)}$ mit $x = p/p_0$:\n\n$$y_1 = \\frac{0{,}10}{51{,}0\\cdot0{,}90} = 2{,}179\\cdot10^{-3}\\,\\mathrm{cm^{-3}}$$\n\n$$y_2 = \\frac{0{,}30}{69{,}8\\cdot0{,}70} = 6{,}140\\cdot10^{-3}\\,\\mathrm{cm^{-3}}$$"
+      },
+      {
+       "titel": "Gerade und Monoschicht",
+       "text": "Steigung: $a = \\frac{y_2-y_1}{0{,}20} = 1{,}981\\cdot10^{-2}$\n\nAchsenabschnitt: $b = y_1 - 0{,}10\\,a = 2{,}0\\cdot10^{-4}$\n\n$$V_m = \\frac{1}{a+b} = 50{,}0\\,\\mathrm{cm^3}$$"
+      },
+      {
+       "titel": "Oberfläche",
+       "text": "$$\\frac{A}{m} = \\frac{50{,}0}{22\\,414}\\cdot\\frac{6{,}022\\cdot10^{23}\\cdot1{,}64\\cdot10^{-19}}{0{,}450}$$\n\n$$\\underline{\\frac{A}{m} = 489\\,\\mathrm{m^2/g}}$$"
+      },
+      {
+       "titel": "Was passiert mit dem falschen Punkt?",
+       "text": "Mit den Punkten 0,10 und 0,60 käme V(m) ≈ 60,6 cm³ heraus, rund 21 % daneben."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Nur ein Messpunkt (großes C)",
+     "aufgabe": "Für eine schnelle Kontrolle misst man nur **einen** Punkt: V(ads) = 56,1 cm³ bei p/p₀ = 0,30 an 0,320 g Probe. Man nimmt an, dass C sehr groß ist. Volumina in cm³ bei Normbedingungen (Molvolumen 22 414 cm³/mol), σ(N₂) = 16,4 Å².\n\na) Vereinfache die BET-Gleichung für C ≫ 1.\n\nb) Berechne die spezifische Oberfläche.",
+     "ergebnis": "V(m) ≈ V(ads)·(1 − p/p₀) = 39,3 cm³, A ≈ 541 m²/g",
+     "loesung": [
+      {
+       "titel": "a) Großes C",
+       "text": "$$\\frac{p}{V_\\mathrm{ads}(p_0-p)} = \\frac{C-1}{C\\,V_m}\\cdot\\frac{p}{p_0} + \\frac{1}{C\\,V_m}$$\n\nFür C ≫ 1 wird $\\frac{C-1}{C} \\approx 1$ und $\\frac{1}{C V_m} \\approx 0$. Die Gerade geht durch den Ursprung. Mit $x = p/p_0$:\n\n$$\\frac{x}{V_\\mathrm{ads}(1-x)} = \\frac{x}{V_m}\\ \\Rightarrow\\ V_m = V_\\mathrm{ads}\\,(1-x)$$"
+      },
+      {
+       "titel": "b) Einsetzen",
+       "text": "$$V_m = 56{,}1\\cdot0{,}70 = 39{,}3\\,\\mathrm{cm^3}$$\n\n$$\\begin{aligned} \\frac{A}{m} &= \\frac{39{,}3}{22\\,414}\\cdot\\frac{6{,}022\\cdot10^{23}\\cdot1{,}64\\cdot10^{-19}}{0{,}320} \\\\ &= \\underline{541\\,\\mathrm{m^2/g}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Wie genau ist das?",
+       "text": "Der Achsenabschnitt wird weggelassen, deshalb kommt immer **etwas zu wenig** heraus. Bei C um 100 sind es nur wenige Prozent. Deshalb misst man den einen Punkt nahe 0,30 und nicht bei kleinem Druck."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verknüpft: Porendurchmesser aus V und A",
+     "aufgabe": "Ein mesoporöses SiO₂ nimmt bei p/p₀ = 0,95 insgesamt 340 cm³ N₂ pro Gramm auf (Normbedingungen). Seine BET-Oberfläche ist 520 m²/g. 1 cm³ N₂-Gas (Normbedingungen) entspricht 0,001547 cm³ flüssigem N₂.\n\na) Berechne das Porenvolumen.\n\nb) Berechne den mittleren Porendurchmesser für zylindrische Poren mit $d = \\frac{4V}{A}$.\n\nc) Passt das zur Hysterese in der Isotherme?",
+     "ergebnis": "V = 0,526 cm³/g, d ≈ 4,0 nm, Mesoporen",
+     "loesung": [
+      {
+       "titel": "a) Porenvolumen",
+       "text": "Bei p/p₀ = 0,95 sind alle Mesoporen mit **flüssigem** N₂ gefüllt:\n\n$$V = 340\\cdot0{,}001547 = \\underline{0{,}526\\,\\mathrm{cm^3/g}}$$"
+      },
+      {
+       "titel": "b) Durchmesser",
+       "text": "Woher kommt 4V/A? Zylinder: $V = \\frac{\\pi}{4}d^2 l$ und $A = \\pi d l$, also $\\frac{V}{A} = \\frac{d}{4}$.\n\nEinheiten: 0,526 cm³ = $5{,}26\\cdot10^{-7}$ m³\n\n$$\\begin{aligned} d &= \\frac{4\\cdot5{,}26\\cdot10^{-7}\\,\\mathrm{m^3}}{520\\,\\mathrm{m^2}} \\\\ &= 4{,}0\\cdot10^{-9}\\,\\mathrm{m} \\\\ &= \\underline{4{,}0\\,\\mathrm{nm}} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Hysterese",
+       "text": "4,0 nm liegt zwischen 2 und 50 nm, das sind **Mesoporen**. Genau dort tritt **Kapillarkondensation** auf, die Isotherme zeigt eine Hysterese. Bei Mikroporen (unter 2 nm) gäbe es keine."
+      }
      ]
     }
    ]
   },
   {
    "id": "MGA09",
-   "titel": "Adsorbierte Gasmenge aus zwei Drücken",
+   "titel": "Adsorbierte Menge aus Drücken",
    "gruppe": "Chromatographie und Adsorption",
-   "info": "1× in Klausuren (WiSe 21/22) · 6 P",
+   "info": "1× gefragt (WiSe 21/22) · 6 P",
    "rezept": "MGR08",
    "varianten": [
     {
@@ -1837,7 +2504,8 @@
        "titel": "Adsorbierte Menge",
        "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{1{,}24\\cdot10^{-3}\\,\\mathrm{mol}}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -1856,7 +2524,8 @@
        "titel": "Adsorbierte Menge",
        "text": "$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas} = \\underline{2{,}25\\cdot10^{-3}\\,\\mathrm{mol}}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -1879,7 +2548,8 @@
        "titel": "Auf die Masse beziehen",
        "text": "$$\\frac{n_\\mathrm{ads}}{m} = \\frac{1{,}51\\cdot10^{-3}}{0{,}800} = \\underline{1{,}89\\,\\mathrm{mmol/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Auf die Einwaage bezogen"
     },
     {
      "stufe": 2,
@@ -1902,7 +2572,8 @@
        "titel": "Auf die Masse beziehen",
        "text": "$$\\frac{n_\\mathrm{ads}}{m} = \\frac{1{,}19\\cdot10^{-3}}{1{,}50} = \\underline{0{,}794\\,\\mathrm{mmol/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Auf die Einwaage bezogen"
     },
     {
      "stufe": 2,
@@ -1925,7 +2596,8 @@
        "titel": "Auf die Masse beziehen",
        "text": "$$\\frac{n_\\mathrm{ads}}{m} = \\frac{3{,}03\\cdot10^{-3}}{2{,}00} = \\underline{1{,}51\\,\\mathrm{mmol/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Auf die Einwaage bezogen"
     },
     {
      "stufe": 3,
@@ -1948,7 +2620,8 @@
        "titel": "Oberfläche",
        "text": "$$\\begin{aligned} A &= n\\cdot N_A\\cdot\\sigma \\\\ &= 3{,}75\\cdot10^{-3}\\cdot 6{,}022\\cdot10^{23}\\cdot 1{,}64\\cdot10^{-19} \\\\ &= 370\\,\\mathrm{m^2} \\end{aligned}$$\n\n$$\\frac{A}{m} = \\underline{741\\,\\mathrm{m^2/g}}$$"
       }
-     ]
+     ],
+     "spielart": "Verknüpft mit der Oberfläche"
     },
     {
      "stufe": 3,
@@ -1975,7 +2648,8 @@
        "titel": "Zweites Gleichgewicht",
        "text": "$$\\begin{aligned} n_\\mathrm{Gas,2} &= \\frac{35\\,000\\cdot 1{,}50\\cdot10^{-4}}{8{,}314\\cdot 298} \\\\ &= 2{,}119\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$\\begin{aligned} n_\\mathrm{ads,2} &= 4{,}924\\cdot10^{-3} - 2{,}119\\cdot10^{-3} \\\\ &= \\underline{2{,}81\\cdot10^{-3}\\,\\mathrm{mol}} \\end{aligned}$$\n\nDas ist die **gesamte** adsorbierte Menge beim Druck 35,0 kPa, der zweite Punkt der Isotherme."
       }
-     ]
+     ],
+     "spielart": "Zweite Gasdosis, Restgas mitzählen"
     },
     {
      "stufe": 3,
@@ -2002,6 +2676,55 @@
        "titel": "Zweites Gleichgewicht",
        "text": "$$\\begin{aligned} n_\\mathrm{Gas,2} &= \\frac{24\\,000\\cdot 1{,}80\\cdot10^{-4}}{8{,}314\\cdot 298} \\\\ &= 1{,}744\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$\\begin{aligned} n_\\mathrm{ads,2} &= 4{,}601\\cdot10^{-3} - 1{,}744\\cdot10^{-3} \\\\ &= \\underline{2{,}86\\cdot10^{-3}\\,\\mathrm{mol}} \\end{aligned}$$\n\nDas ist die **gesamte** adsorbierte Menge beim Druck 24,0 kPa, der zweite Punkt der Isotherme."
       }
+     ],
+     "spielart": "Zweite Gasdosis, Restgas mitzählen"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: Gleichgewichtsdruck gesucht",
+     "aufgabe": "In V(II) = 130 cm³ wird bei 298 K Gas bis p₁ = 80,0 kPa dosiert. Aus früheren Messungen weiß man, dass die Probe in V(I) = 70 cm³ dabei 1,60·10⁻³ mol aufnimmt.\n\na) Welchen Druck p₂ zeigt das Manometer im Gleichgewicht?\n\nb) Welcher Druck stellte sich ohne Probe ein?",
+     "ergebnis": "a) p₂ ≈ 32,2 kPa, b) 52,0 kPa",
+     "loesung": [
+      {
+       "titel": "a) Gesamte Gasmenge",
+       "text": "$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{p_1V_\\mathrm{II}}{RT} \\\\ &= \\frac{80\\,000\\cdot1{,}30\\cdot10^{-4}}{8{,}314\\cdot298} \\\\ &= 4{,}198\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Was bleibt im Gas?",
+       "text": "$$n_\\mathrm{Gas} = n_\\mathrm{ges} - n_\\mathrm{ads} = 2{,}598\\cdot10^{-3}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Druck in beiden Volumina",
+       "text": "Das Gas füllt 70 + 130 = 200 cm³:\n\n$$\\begin{aligned} p_2 &= \\frac{n_\\mathrm{Gas}\\,RT}{V_\\mathrm{I}+V_\\mathrm{II}} \\\\ &= \\frac{2{,}598\\cdot10^{-3}\\cdot8{,}314\\cdot298}{2{,}00\\cdot10^{-4}}\\,\\mathrm{Pa} \\end{aligned}$$\n\n$$\\underline{p_2 = 32{,}2\\,\\mathrm{kPa}}$$"
+      },
+      {
+       "titel": "b) Ohne Probe",
+       "text": "Nur Ausdehnung: $p = 80{,}0\\cdot\\frac{130}{200} = \\underline{52{,}0\\,\\mathrm{kPa}}$\n\nDie Differenz zum gemessenen Druck zeigt, wie viel adsorbiert wurde."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Angaben in mbar, mL und °C",
+     "aufgabe": "Volumetrische Adsorption bei **23 °C**: V(II) = 110 mL wird mit Gas bis **450 mbar** gefüllt. Nach dem Öffnen zu V(I) = 55 mL mit 350 mg Probe stellt sich **120 mbar** ein.\n\nBerechne die adsorbierte Stoffmenge pro Gramm und das adsorbierte Gasvolumen pro Gramm bei Normbedingungen (22 414 cm³/mol).",
+     "ergebnis": "3,45 mmol/g, 77,2 cm³/g (Normbedingungen)",
+     "loesung": [
+      {
+       "titel": "Einheiten",
+       "text": "- 450 mbar = 45 000 Pa, 120 mbar = 12 000 Pa (1 mbar = 100 Pa)\n- 110 mL = 1,10·10⁻⁴ m³, zusammen 165 mL = 1,65·10⁻⁴ m³\n- 23 °C = 296 K"
+      },
+      {
+       "titel": "Gesamt und Rest",
+       "text": "$$\\begin{aligned} n_\\mathrm{ges} &= \\frac{45\\,000\\cdot1{,}10\\cdot10^{-4}}{8{,}314\\cdot296} \\\\ &= 2{,}01\\cdot10^{-3}\\,\\mathrm{mol} \\end{aligned}$$\n\n$$\\begin{aligned} n_\\mathrm{Gas} &= \\frac{12\\,000\\cdot1{,}65\\cdot10^{-4}}{8{,}314\\cdot296} \\\\ &= 8{,}04\\cdot10^{-4}\\,\\mathrm{mol} \\end{aligned}$$"
+      },
+      {
+       "titel": "Adsorbiert, pro Gramm",
+       "text": "$$n_\\mathrm{ads} = 1{,}21\\cdot10^{-3}\\,\\mathrm{mol}$$\n\n$$\\frac{n_\\mathrm{ads}}{m} = \\frac{1{,}21\\cdot10^{-3}}{0{,}350\\,\\mathrm{g}} = \\underline{3{,}45\\,\\mathrm{mmol/g}}$$"
+      },
+      {
+       "titel": "Als Gasvolumen",
+       "text": "So steht es auf der y-Achse der Isotherme:\n\n$$V_\\mathrm{ads} = 3{,}45\\cdot10^{-3}\\cdot22\\,414 = \\underline{77{,}2\\,\\mathrm{cm^3/g}}$$"
+      }
      ]
     }
    ]
@@ -2010,7 +2733,7 @@
    "id": "MGA10",
    "titel": "Nachweisgrenze berechnen",
    "gruppe": "Atomspektrometrie",
-   "info": "Definition 3× in Klausuren · Rechnung noch nicht",
+   "info": "Definition 3× gefragt · 1–2 P",
    "rezept": "MGR09",
    "varianten": [
     {
@@ -2026,7 +2749,8 @@
        "titel": "In Konzentration umrechnen",
        "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 0{,}0015}{0{,}0450} = \\underline{0{,}10}\\ \\mathrm{mg/L}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -2041,7 +2765,8 @@
        "titel": "In Konzentration umrechnen",
        "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 8{,}0}{450} = \\underline{0{,}053}\\ \\mathrm{\\mu g/L}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -2056,7 +2781,8 @@
        "titel": "In Konzentration umrechnen",
        "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 0{,}00060}{0{,}0120} = \\underline{0{,}15}\\ \\mathrm{\\mu g/L}$$"
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -2079,7 +2805,8 @@
        "titel": "Nachweisgrenze",
        "text": "$$I_\\mathrm{NWG} = 0{,}01200 + 3\\cdot 0{,}00158 = 0{,}01674$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 0{,}00158}{0{,}0385} = \\underline{0{,}12}\\ \\mathrm{\\mu g/L}$$"
       }
-     ]
+     ],
+     "spielart": "σ erst aus Blindwerten berechnen"
     },
     {
      "stufe": 2,
@@ -2102,7 +2829,8 @@
        "titel": "Nachweisgrenze",
        "text": "$$I_\\mathrm{NWG} = 101{,}0 + 3\\cdot 4{,}20 = 113{,}6$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 4{,}20}{215} = \\underline{0{,}059}\\ \\mathrm{\\mu g/L}$$"
       }
-     ]
+     ],
+     "spielart": "σ erst aus Blindwerten berechnen"
     },
     {
      "stufe": 2,
@@ -2125,7 +2853,8 @@
        "titel": "Nachweisgrenze",
        "text": "$$\\begin{aligned} I_\\mathrm{NWG} &= 0{,}005100 + 3\\cdot 0{,}000308 \\\\ &= 0{,}006025 \\end{aligned}$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 0{,}000308}{0{,}00920} = \\underline{0{,}10}\\ \\mathrm{ng/mL}$$"
       }
-     ]
+     ],
+     "spielart": "σ erst aus Blindwerten berechnen"
     },
     {
      "stufe": 3,
@@ -2144,7 +2873,8 @@
        "titel": "c) Gründe",
        "text": "- **Rauschen:** ICP-OES regt thermisch an. Die Zahl angeregter Atome hängt exponentiell von T ab (Boltzmann), Temperaturschwankungen geben starkes Rauschen. Die G-AAS misst Grundzustandsatome.\n- **Signal:** Das Echelle-Gitter der ICP-OES löst gut auf, liefert aber wenig Intensität. Das Echelette-Gitter der AAS liefert mehr."
       }
-     ]
+     ],
+     "spielart": "Zwei Methoden vergleichen"
     },
     {
      "stufe": 3,
@@ -2163,15 +2893,84 @@
        "titel": "c) Gründe",
        "text": "- **Rauschen:** ICP-OES regt thermisch an. Die Zahl angeregter Atome hängt exponentiell von T ab (Boltzmann), Temperaturschwankungen geben starkes Rauschen. Die G-AAS misst Grundzustandsatome.\n- **Signal:** Das Echelle-Gitter der ICP-OES löst gut auf, liefert aber wenig Intensität. Das Echelette-Gitter der AAS liefert mehr."
       }
+     ],
+     "spielart": "Zwei Methoden vergleichen"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: wie ruhig muss das Gerät sein?",
+     "aufgabe": "Ein Grenzwert liegt bei 5,0 µg/L. Die Nachweisgrenze soll höchstens **ein Zehntel** davon betragen. Die Kalibriergerade hat die Steigung 0,0180 pro µg/L.\n\na) Wie groß darf die Standardabweichung des Blindwerts höchstens sein?\n\nb) Das Gerät hat σ = 0,0060. Um welchen Faktor muss man den Analyten anreichern, damit es doch reicht?",
+     "ergebnis": "a) σ ≤ 0,0030, b) Faktor 2",
+     "loesung": [
+      {
+       "titel": "a) Geforderte Nachweisgrenze",
+       "text": "Ein Zehntel von 5,0 µg/L: $c_\\mathrm{NWG} = 0{,}50$ µg/L.\n\n$c_\\mathrm{NWG} = \\frac{3\\sigma}{m}$ nach σ umstellen:\n\n$$\\sigma = \\frac{c_\\mathrm{NWG}\\cdot m}{3} = \\frac{0{,}50\\cdot0{,}0180}{3} = \\underline{0{,}0030}$$"
+      },
+      {
+       "titel": "b) Vorhandenes Gerät",
+       "text": "$$c_\\mathrm{NWG} = \\frac{3\\cdot0{,}0060}{0{,}0180} = 1{,}0\\,\\mathrm{\\mu g/L}$$\n\nDas ist doppelt so viel wie erlaubt. Reichert man die Probe um den Faktor **2** an (z. B. Volumen durch Eindampfen halbieren), sinkt die Nachweisgrenze bezogen auf die Originalprobe auf 0,50 µg/L."
+      },
+      {
+       "titel": "Andere Wege",
+       "text": "Signal vergrößern (größere Steigung, längerer Lichtweg) oder Rauschen senken (länger messen, mitteln)."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Nachweisgrenze in der Feststoffprobe",
+     "aufgabe": "Blei im Boden: 0,500 g Boden werden aufgeschlossen und auf 50,0 mL aufgefüllt. Die Lösung wird vor der Messung noch 1:10 verdünnt. Die Graphitrohr-AAS hat in der Messlösung σ = 0,0011 und eine Steigung von 0,0220 pro µg/L.\n\nWie groß ist die Nachweisgrenze im **Boden** in mg/kg?",
+     "ergebnis": "c(NWG) = 0,15 µg/L in der Messlösung, 0,15 mg/kg im Boden",
+     "loesung": [
+      {
+       "titel": "Nachweisgrenze in der Messlösung",
+       "text": "$$c_\\mathrm{NWG} = \\frac{3\\cdot0{,}0011}{0{,}0220} = 0{,}15\\,\\mathrm{\\mu g/L}$$"
+      },
+      {
+       "titel": "Verdünnung zurück",
+       "text": "In der Aufschlusslösung ist die Konzentration zehnmal so groß: 1,5 µg/L."
+      },
+      {
+       "titel": "Auf den Boden beziehen",
+       "text": "In 50,0 mL sind dann\n\n$$1{,}5\\,\\mathrm{\\mu g/L}\\cdot0{,}0500\\,\\mathrm{L} = 0{,}075\\,\\mathrm{\\mu g}$$\n\nDiese Menge stammt aus 0,500 g Boden:\n\n$$w = \\frac{0{,}075\\,\\mathrm{\\mu g}}{0{,}500\\,\\mathrm{g}} = 0{,}15\\,\\mathrm{\\mu g/g} = \\underline{0{,}15\\,\\mathrm{mg/kg}}$$"
+      },
+      {
+       "titel": "Merke",
+       "text": "Jede Verdünnung verschlechtert die Nachweisgrenze in der Originalprobe. Deshalb ist es ein Vorteil, wenn man feste Proben direkt messen kann."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Nachweisen oder schon bestimmen?",
+     "aufgabe": "Blindwert I₀ = 0,0080, σ = 0,0010, Steigung 0,0250 pro µg/L. Drei Proben ergeben die Signale\n\n- A: 0,0100\n- B: 0,0130\n- C: 0,0230\n\nEntscheide für jede Probe: nicht nachweisbar, nur nachweisbar oder bestimmbar? (Bestimmungsgrenze: I₀ + 10σ)",
+     "ergebnis": "A nicht nachweisbar, B nachweisbar (nicht genau bestimmbar), C bestimmbar (0,60 µg/L)",
+     "loesung": [
+      {
+       "titel": "Grenzen als Signal",
+       "text": "$$I_\\mathrm{NWG} = 0{,}0080 + 3\\cdot0{,}0010 = 0{,}0110$$\n\n$$I_\\mathrm{BG} = 0{,}0080 + 10\\cdot0{,}0010 = 0{,}0180$$"
+      },
+      {
+       "titel": "Proben einordnen",
+       "text": "- **A** (0,0100) liegt unter 0,0110: **nicht nachweisbar**. Man schreibt „kleiner als 0,12 µg/L“, nicht „null“.\n- **B** (0,0130) liegt dazwischen: **nachweisbar**, aber der Zahlenwert ist sehr unsicher.\n- **C** (0,0230) liegt über 0,0180: **bestimmbar**."
+      },
+      {
+       "titel": "Gehalt von C",
+       "text": "Blindwert abziehen:\n\n$$c = \\frac{0{,}0230-0{,}0080}{0{,}0250} = \\underline{0{,}60\\,\\mathrm{\\mu g/L}}$$"
+      },
+      {
+       "titel": "Grenzen als Konzentration",
+       "text": "NWG: $\\frac{0{,}0030}{0{,}0250} = 0{,}12$ µg/L, Bestimmungsgrenze: $\\frac{0{,}010}{0{,}0250} = 0{,}40$ µg/L."
+      }
      ]
     }
    ]
   },
   {
    "id": "MGA11",
-   "titel": "Van Deemter: optimale Geschwindigkeit und Bodenzahl",
+   "titel": "Van Deemter: v(opt) und Böden",
    "gruppe": "Chromatographie und Adsorption",
-   "info": "2× in Klausuren (Diagramm) · 5–6 P · Rechnung noch nicht",
+   "info": "2× gefragt (Diagramm) · 5–6 P",
    "rezept": "MGR10",
    "varianten": [
     {
@@ -2187,7 +2986,8 @@
        "titel": "Einsetzen",
        "text": "Beide Längen in mm:\n\n$$N = \\frac{30\\,000\\,\\mathrm{mm}}{0{,}25\\,\\mathrm{mm}} = \\underline{120\\,000}$$\n\nJe mehr Böden, desto besser die Trennung."
       }
-     ]
+     ],
+     "spielart": "Nur Bodenzahl aus L und H"
     },
     {
      "stufe": 1,
@@ -2202,7 +3002,8 @@
        "titel": "Einsetzen",
        "text": "Beide Längen in mm:\n\n$$N = \\frac{2500\\,\\mathrm{mm}}{1{,}6\\,\\mathrm{mm}} = \\underline{1560}$$\n\nJe mehr Böden, desto besser die Trennung."
       }
-     ]
+     ],
+     "spielart": "Nur Bodenzahl aus L und H"
     },
     {
      "stufe": 1,
@@ -2217,7 +3018,8 @@
        "titel": "Einsetzen",
        "text": "Beide Längen in mm:\n\n$$N = \\frac{50\\,000\\,\\mathrm{mm}}{0{,}40\\,\\mathrm{mm}} = \\underline{125\\,000}$$\n\nJe mehr Böden, desto besser die Trennung."
       }
-     ]
+     ],
+     "spielart": "Nur Bodenzahl aus L und H"
     },
     {
      "stufe": 2,
@@ -2236,7 +3038,8 @@
        "titel": "b) Bodenhöhe und Bodenzahl",
        "text": "$$H_\\mathrm{min} = \\frac{3{,}0}{31{,}6} + 0{,}0030\\cdot 31{,}6 = \\underline{0{,}190\\,\\mathrm{mm}}$$\n\n$$N = \\frac{L}{H} = \\frac{30\\,000}{0{,}190} = \\underline{158\\,000}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -2255,7 +3058,8 @@
        "titel": "b) Bodenhöhe und Bodenzahl",
        "text": "$$H_\\mathrm{min} = \\frac{5{,}0}{50{,}0} + 0{,}0020\\cdot 50{,}0 = \\underline{0{,}200\\,\\mathrm{mm}}$$\n\n$$N = \\frac{L}{H} = \\frac{25\\,000}{0{,}200} = \\underline{125\\,000}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -2274,7 +3078,8 @@
        "titel": "b) Bodenhöhe und Bodenzahl",
        "text": "$$H_\\mathrm{min} = \\frac{4{,}0}{29{,}8} + 0{,}0045\\cdot 29{,}8 = \\underline{0{,}268\\,\\mathrm{mm}}$$\n\n$$N = \\frac{L}{H} = \\frac{50\\,000}{0{,}268} = \\underline{186\\,000}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -2293,7 +3098,8 @@
        "titel": "b) Bodenhöhe und Bodenzahl",
        "text": "$$\\begin{aligned} H_\\mathrm{min} &= 0{,}50 + \\frac{8{,}0}{20{,}0} + 0{,}020\\cdot 20{,}0 \\\\ &= \\underline{1{,}30\\,\\mathrm{mm}} \\end{aligned}$$\n\n$$N = \\frac{L}{H} = \\frac{3000}{1{,}30} = \\underline{2310}$$\n\nAm Optimum sind B/v und C·v genau gleich groß."
       }
-     ]
+     ],
+     "spielart": "Gepackte Säule mit A-Term"
     },
     {
      "stufe": 3,
@@ -2316,7 +3122,8 @@
        "titel": "c) Schneller als optimal",
        "text": "$$\\begin{aligned} H &= \\frac{4{,}0}{80} + 0{,}0025\\cdot 80 \\\\ &= 0{,}250\\,\\mathrm{mm}\\ \\\\ &\\Rightarrow\\ N = 120\\,000 \\end{aligned}$$\n\nVerlust: $1 - N/N_\\mathrm{max} = 20\\,\\%$\n\nTotzeit $t_0 = L/v$: 75,0 s am Optimum, 37,5 s jetzt, also 50 % kürzer.\n\nRechts vom Minimum steigt die Kurve flach. Deshalb arbeitet man in der Praxis oft etwas schneller als optimal."
       }
-     ]
+     ],
+     "spielart": "Schneller als optimal"
     },
     {
      "stufe": 3,
@@ -2339,7 +3146,8 @@
        "titel": "c) Schneller als optimal",
        "text": "$$\\begin{aligned} H &= 0{,}80 + \\frac{10}{40} + 0{,}025\\cdot 40 \\\\ &= 2{,}05\\,\\mathrm{mm}\\ \\\\ &\\Rightarrow\\ N = 1220 \\end{aligned}$$\n\nVerlust: $1 - N/N_\\mathrm{max} = 12\\,\\%$\n\nTotzeit $t_0 = L/v$: 12,5 s am Optimum, 6,25 s jetzt, also 50 % kürzer.\n\nRechts vom Minimum steigt die Kurve flach. Deshalb arbeitet man in der Praxis oft etwas schneller als optimal."
       }
-     ]
+     ],
+     "spielart": "Gepackt und schneller als optimal"
     },
     {
      "stufe": 3,
@@ -2358,7 +3166,8 @@
        "titel": "Optimum",
        "text": "$$v_\\mathrm{opt} = \\sqrt{B/C} = \\underline{23{,}8\\,\\mathrm{cm/s}}$$\n\n$$H_\\mathrm{min} = 2\\sqrt{B\\,C} = 0{,}179\\,\\mathrm{mm}$$\n\n$$N_\\mathrm{max} = \\frac{30000}{0{,}179} = \\underline{168\\,000}$$"
       }
-     ]
+     ],
+     "spielart": "Umkehr: B und C aus zwei Messungen"
     },
     {
      "stufe": 3,
@@ -2377,6 +3186,75 @@
        "titel": "Optimum",
        "text": "$$v_\\mathrm{opt} = \\sqrt{B/C} = \\underline{26{,}5\\,\\mathrm{cm/s}}$$\n\n$$H_\\mathrm{min} = 2\\sqrt{B\\,C} = 0{,}205\\,\\mathrm{mm}$$\n\n$$N_\\mathrm{max} = \\frac{25000}{0{,}205} = \\underline{122\\,000}$$"
       }
+     ],
+     "spielart": "Umkehr: B und C aus zwei Messungen"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: nötige Säulenlänge",
+     "aufgabe": "Für eine schwierige Trennung braucht man 200 000 theoretische Böden. Die Kapillarsäule hat B = 3,6 mm·cm/s und C = 0,0040 mm·s/cm.\n\na) Wie lang muss die Säule mindestens sein?\n\nb) Wie lang müsste sie sein, wenn man mit der dreifachen optimalen Geschwindigkeit arbeitet?",
+     "ergebnis": "a) 48,0 m bei v(opt) = 30,0 cm/s, b) 80,0 m",
+     "loesung": [
+      {
+       "titel": "a) Kleinste Bodenhöhe",
+       "text": "Kapillarsäule: A = 0.\n\n$$v_\\mathrm{opt} = \\sqrt{\\frac{3{,}6}{0{,}0040}} = 30{,}0\\,\\mathrm{cm/s}$$\n\n$$\\begin{aligned} H_\\mathrm{min} &= 2\\sqrt{B\\,C} \\\\ &= 2\\sqrt{3{,}6\\cdot0{,}0040} \\\\ &= 0{,}240\\,\\mathrm{mm} \\end{aligned}$$"
+      },
+      {
+       "titel": "Länge",
+       "text": "$$\\begin{aligned} L &= N\\cdot H \\\\ &= 200\\,000\\cdot0{,}240\\,\\mathrm{mm} \\\\ &= \\underline{48{,}0\\,\\mathrm{m}} \\end{aligned}$$"
+      },
+      {
+       "titel": "b) Dreifache Geschwindigkeit",
+       "text": "v = 90,0 cm/s:\n\n$$H = \\frac{3{,}6}{90{,}0} + 0{,}0040\\cdot90{,}0 = 0{,}400\\,\\mathrm{mm}$$\n\n$$L = 200\\,000\\cdot0{,}400\\,\\mathrm{mm} = \\underline{80{,}0\\,\\mathrm{m}}$$\n\nDie Totzeit L/v sinkt trotzdem: von 160 auf 88,9 s."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Bodenzahl aus dem Chromatogramm",
+     "aufgabe": "Auf einer 25 m langen Kapillarsäule hat ein Peak die Retentionszeit 320 s und die Basisbreite 6,4 s.\n\na) Berechne die Bodenzahl mit $N = 16\\left(\\frac{t_R}{w}\\right)^2$ und die Bodenhöhe.\n\nb) Die Säule altert, derselbe Peak ist nun 12,8 s breit. Wie viele Böden sind übrig?",
+     "ergebnis": "a) N = 40 000, H ≈ 0,63 mm, b) N = 10 000 (ein Viertel)",
+     "loesung": [
+      {
+       "titel": "a) Bodenzahl",
+       "text": "$$N = 16\\cdot\\left(\\frac{320}{6{,}4}\\right)^2 = 16\\cdot50^2 = \\underline{40\\,000}$$\n\nBeide Zeiten in derselben Einheit, dann kürzt sie sich."
+      },
+      {
+       "titel": "Bodenhöhe",
+       "text": "$$H = \\frac{L}{N} = \\frac{25\\,000\\,\\mathrm{mm}}{40\\,000} = \\underline{0{,}63\\,\\mathrm{mm}}$$"
+      },
+      {
+       "titel": "b) Doppelte Breite",
+       "text": "N hängt vom **Quadrat** ab. Doppelte Breite heißt ein Viertel der Böden:\n\n$$N = 16\\cdot\\left(\\frac{320}{12{,}8}\\right)^2 = \\underline{10\\,000}$$"
+      },
+      {
+       "titel": "Bedeutung",
+       "text": "Schmale Peaks = viele Böden = gute Trennung. So misst man H in der Praxis: Für jede Fließgeschwindigkeit ein Chromatogramm, daraus H, dann die van-Deemter-Kurve zeichnen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Trägergase vergleichen",
+     "aufgabe": "Dieselbe 30-m-Kapillarsäule mit zwei Trägergasen:\n\n| | B in mm·cm/s | C in mm·s/cm |\n|---|---|---|\n| N₂ | 1,3 | 0,0090 |\n| H₂ | 4,6 | 0,0030 |\n\na) Berechne für beide v(opt), H(min) und N.\n\nb) Vergleiche die Totzeiten.\n\nc) Welches Gas nimmst du und warum?",
+     "ergebnis": "N₂: 12,0 cm/s, H = 0,216 mm; H₂: 39,2 cm/s, H = 0,235 mm. H₂ ist 3,3-mal schneller bei fast gleicher Trennung.",
+     "loesung": [
+      {
+       "titel": "a) Stickstoff",
+       "text": "$$v_\\mathrm{opt} = \\sqrt{\\frac{1{,}3}{0{,}0090}} = 12{,}0\\,\\mathrm{cm/s}$$\n\n$$H_\\mathrm{min} = 2\\sqrt{1{,}3\\cdot0{,}0090} = 0{,}216\\,\\mathrm{mm}$$\n\n$$N = \\frac{30\\,000}{0{,}216} = 139\\,000$$"
+      },
+      {
+       "titel": "Wasserstoff",
+       "text": "$$v_\\mathrm{opt} = \\sqrt{\\frac{4{,}6}{0{,}0030}} = 39{,}2\\,\\mathrm{cm/s}$$\n\n$$H_\\mathrm{min} = 2\\sqrt{4{,}6\\cdot0{,}0030} = 0{,}235\\,\\mathrm{mm}$$\n\n$$N = 128\\,000$$"
+      },
+      {
+       "titel": "b) Totzeit L/v",
+       "text": "N₂: 3000 cm / 12,0 cm/s = **250 s**. H₂: **76,6 s**."
+      },
+      {
+       "titel": "c) Entscheidung",
+       "text": "**H₂**: fast dieselbe Trennleistung, aber gut dreimal so schnell. Grund: Stoffe diffundieren in H₂ schneller, der Massentransfer (C) stört erst bei höherem v. Nachteil: brennbar. **Helium** ist der Kompromiss."
+      }
      ]
     }
    ]
@@ -2385,7 +3263,7 @@
    "id": "MGA12",
    "titel": "Boltzmann: angeregte Atome",
    "gruppe": "Atomspektrometrie",
-   "info": "Formel als Begründung in 4 Themen · Rechnung im Übungsblatt",
+   "info": "Formel in 4 Klausurthemen",
    "rezept": "MGR11",
    "varianten": [
     {
@@ -2405,7 +3283,8 @@
        "titel": "Einordnen",
        "text": "Nur etwa 1 von 8800 Atomen ist angeregt. Praktisch alle sind im Grundzustand. Deshalb ist die AAS so empfindlich."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -2424,7 +3303,8 @@
        "titel": "Einordnen",
        "text": "Nur etwa 1 von 2300 Atomen ist angeregt. Praktisch alle sind im Grundzustand. Deshalb ist die AAS so empfindlich."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -2443,7 +3323,8 @@
        "titel": "Einordnen",
        "text": "Nur etwa 1 von 28 000 Atomen ist angeregt. Praktisch alle sind im Grundzustand. Deshalb ist die AAS so empfindlich."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 2,
@@ -2470,7 +3351,8 @@
        "titel": "c) Bedeutung",
        "text": "Im Plasma sind rund 4·10³-mal so viele Atome angeregt. In der Flamme gibt es kaum angeregte Atome, die Emission ist viel zu schwach für eine Strahlungsquelle. Das Plasma ist hell genug, hat aber zu **breite** Linien."
       }
-     ]
+     ],
+     "spielart": "Flamme gegen Plasma, °C in K umrechnen"
     },
     {
      "stufe": 2,
@@ -2497,7 +3379,8 @@
        "titel": "c) Bedeutung",
        "text": "Im Plasma sind rund 1·10¹⁰-mal so viele Atome angeregt. In der Flamme gibt es kaum angeregte Atome, die Emission ist viel zu schwach für eine Strahlungsquelle. Das Plasma ist hell genug, hat aber zu **breite** Linien."
       }
-     ]
+     ],
+     "spielart": "Flamme gegen Plasma, °C in K umrechnen"
     },
     {
      "stufe": 2,
@@ -2524,7 +3407,8 @@
        "titel": "c) Bedeutung",
        "text": "Im Plasma sind rund 4·10⁷-mal so viele Atome angeregt. In der Flamme gibt es kaum angeregte Atome, die Emission ist viel zu schwach für eine Strahlungsquelle. Das Plasma ist hell genug, hat aber zu **breite** Linien."
       }
-     ]
+     ],
+     "spielart": "Flamme gegen Plasma, °C in K umrechnen"
     },
     {
      "stufe": 3,
@@ -2551,7 +3435,8 @@
        "titel": "c) Folge",
        "text": "- **Emission** ~ N(i): stark temperaturabhängig, empfindlich gegen Flammeninstabilität\n- **Absorption und Fluoreszenz** ~ N(0) (Anregung mit Licht): fast unabhängig von kleinen Temperaturschwankungen"
       }
-     ]
+     ],
+     "spielart": "Wirkung einer Temperaturschwankung"
     },
     {
      "stufe": 3,
@@ -2578,7 +3463,8 @@
        "titel": "c) Folge",
        "text": "- **Emission** ~ N(i): stark temperaturabhängig, empfindlich gegen Flammeninstabilität\n- **Absorption und Fluoreszenz** ~ N(0) (Anregung mit Licht): fast unabhängig von kleinen Temperaturschwankungen"
       }
-     ]
+     ],
+     "spielart": "Wirkung einer Temperaturschwankung"
     },
     {
      "stufe": 3,
@@ -2605,6 +3491,55 @@
        "titel": "c) Folge",
        "text": "- **Emission** ~ N(i): stark temperaturabhängig, empfindlich gegen Flammeninstabilität\n- **Absorption und Fluoreszenz** ~ N(0) (Anregung mit Licht): fast unabhängig von kleinen Temperaturschwankungen"
       }
+     ],
+     "spielart": "Wirkung einer Temperaturschwankung"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: nötige Temperatur gesucht",
+     "aufgabe": "Ab welcher Temperatur ist bei Natrium (589,0 nm, p(i)/p(0) = 2) **ein Promille** der Atome angeregt? (h = 6,626·10⁻³⁴ J·s, c = 2,998·10⁸ m/s, k = 1,381·10⁻²³ J/K)\n\nErreicht das eine Luft/Acetylen-Flamme (2300 °C)? Erreicht es ein Plasma?",
+     "ergebnis": "T ≈ 3210 K (rund 2900 °C): Flamme nein, Plasma ja",
+     "loesung": [
+      {
+       "titel": "Anregungsenergie",
+       "text": "$$\\begin{aligned} \\Delta E &= \\frac{hc}{\\lambda} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{589{,}0\\cdot10^{-9}}\\,\\mathrm{J} \\\\ &= 3{,}373\\cdot10^{-19}\\,\\mathrm{J} \\end{aligned}$$"
+      },
+      {
+       "titel": "Boltzmann nach T umstellen",
+       "text": "$$\\begin{aligned} 0{,}001 &= 2\\cdot e^{-\\frac{\\Delta E}{kT}}\\ \\\\ &\\Rightarrow\\ \\frac{\\Delta E}{kT} = \\ln\\frac{2}{0{,}001} = 7{,}601 \\end{aligned}$$\n\n$$T = \\frac{\\Delta E}{k\\cdot7{,}601}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$T = \\frac{3{,}373\\cdot10^{-19}}{1{,}381\\cdot10^{-23}\\cdot7{,}601}\\,\\mathrm{K} = \\underline{3210\\,\\mathrm{K}}$$"
+      },
+      {
+       "titel": "Vergleich",
+       "text": "2300 °C sind 2573 K, das reicht **nicht**. Ein Plasma mit etwa 7000 °C liegt weit darüber. Und das ist noch der günstige Fall: Natrium hat eine kleine Anregungsenergie. Bei Zink bräuchte man rund dreimal so viel Temperatur."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Anregungsenergie in kJ/mol gegeben",
+     "aufgabe": "Die Resonanzlinie des Calciums hat die Anregungsenergie ΔE = 283 **kJ/mol**, p(i)/p(0) = 3. Berechne N(i)/N(0) bei 2600 K und bei 7000 K. Welche Konstante brauchst du statt k?\n\nBei welcher Wellenlänge liegt die Linie?",
+     "ergebnis": "6,2·10⁻⁶ bei 2600 K, 2,3·10⁻² bei 7000 K, λ ≈ 423 nm",
+     "loesung": [
+      {
+       "titel": "Welche Konstante?",
+       "text": "ΔE ist **pro Mol** angegeben. Dann gehört die Gaskonstante **R = 8,314 J/(mol·K)** in den Exponenten, nicht k. (R = k·N(A), es ist dieselbe Formel.)"
+      },
+      {
+       "titel": "2600 K",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{283\\,000}{8{,}314\\cdot2600}} \\\\ &= 3\\cdot e^{-13{,}09} \\\\ &= \\underline{6{,}2\\cdot10^{-6}} \\end{aligned}$$"
+      },
+      {
+       "titel": "7000 K",
+       "text": "$$\\begin{aligned} \\frac{N_i}{N_0} &= 3\\cdot e^{-\\frac{283\\,000}{8{,}314\\cdot7000}} \\\\ &= 3\\cdot e^{-4{,}863} \\\\ &= \\underline{2{,}3\\cdot10^{-2}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Wellenlänge",
+       "text": "Pro Teilchen: $\\Delta E = \\frac{283\\,000}{6{,}022\\cdot10^{23}} = 4{,}70\\cdot10^{-19}$ J\n\n$$\\begin{aligned} \\lambda &= \\frac{hc}{\\Delta E} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}70\\cdot10^{-19}} \\\\ &= \\underline{423\\,\\mathrm{nm}} \\end{aligned}$$"
+      }
      ]
     }
    ]
@@ -2613,7 +3548,7 @@
    "id": "MGA13",
    "titel": "Auflösung von Gittern",
    "gruppe": "UV-Vis und Monochromatoren",
-   "info": "1× in Klausuren (WiSe 25/26, 8 P) · Rechnung naheliegend",
+   "info": "1× gefragt (WiSe 25/26) · 8 P",
    "rezept": "MGR12",
    "varianten": [
     {
@@ -2633,7 +3568,8 @@
        "titel": "Kleinster Abstand",
        "text": "$$\\Delta\\lambda = \\frac{\\lambda}{R} = \\frac{300\\,\\mathrm{nm}}{60\\,000} = \\underline{0{,}0050\\,\\mathrm{nm}}$$\n\nZwei Linien, die enger liegen, sieht man als eine."
       }
-     ]
+     ],
+     "spielart": "Standard"
     },
     {
      "stufe": 1,
@@ -2652,7 +3588,8 @@
        "titel": "Kleinster Abstand",
        "text": "$$\\Delta\\lambda = \\frac{\\lambda}{R} = \\frac{300\\,\\mathrm{nm}}{48\\,000} = \\underline{0{,}0063\\,\\mathrm{nm}}$$\n\nZwei Linien, die enger liegen, sieht man als eine."
       }
-     ]
+     ],
+     "spielart": "Höhere Beugungsordnung"
     },
     {
      "stufe": 2,
@@ -2671,7 +3608,8 @@
        "titel": "c) Vorhandene Auflösung",
        "text": "$$R = n\\cdot N = 1\\cdot 1200\\cdot 10 = 12\\,000$$\n\n12 000 ist größer als 999. Das Gitter **reicht**."
       }
-     ]
+     ],
+     "spielart": "Reicht das Gitter für zwei Linien?"
     },
     {
      "stufe": 2,
@@ -2690,7 +3628,8 @@
        "titel": "c) Vorhandene Auflösung",
        "text": "$$R = n\\cdot N = 1\\cdot 600\\cdot 50 = 30\\,000$$\n\n30 000 ist größer als 822. Das Gitter **reicht**."
       }
-     ]
+     ],
+     "spielart": "Reicht das Gitter für zwei Linien?"
     },
     {
      "stufe": 2,
@@ -2709,7 +3648,8 @@
        "titel": "c) Vorhandene Auflösung",
        "text": "$$R = n\\cdot N = 1\\cdot 1200\\cdot 52 = 62\\,400$$\n\n62 400 ist größer als 22 900. Das Gitter **reicht**."
       }
-     ]
+     ],
+     "spielart": "Reicht das Gitter für zwei Linien?"
     },
     {
      "stufe": 2,
@@ -2728,7 +3668,8 @@
        "titel": "Was braucht es zusätzlich?",
        "text": "In hohen Ordnungen **überlappen** die Spektren. Ein gekreuztes **Prisma** trennt die Ordnungen, dazu gehört ein zweidimensionaler Detektor (CCD)."
       }
-     ]
+     ],
+     "spielart": "Echelette gegen Echelle"
     },
     {
      "stufe": 3,
@@ -2747,7 +3688,8 @@
        "titel": "c) Überlappung",
        "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{75\\cdot 300}{76} = \\underline{296{,}1\\,\\mathrm{nm}}$$\n\nNur 3,9 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
       }
-     ]
+     ],
+     "spielart": "Ordnung berechnen, Überlappung"
     },
     {
      "stufe": 3,
@@ -2765,6 +3707,51 @@
       {
        "titel": "c) Überlappung",
        "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{85\\cdot 400}{86} = \\underline{395{,}3\\,\\mathrm{nm}}$$\n\nNur 4,7 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
+      }
+     ],
+     "spielart": "Ordnung berechnen, Überlappung"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: nötige beleuchtete Breite",
+     "aufgabe": "Zwei Linien bei 310,00 nm und 310,02 nm sollen getrennt werden. Vorhanden sind\n\n- Echelette: 1200 Striche/mm, 1. Ordnung\n- Echelle: 79 Striche/mm, Ordnung 73\n\nWie breit muss jedes Gitter mindestens beleuchtet werden?",
+     "ergebnis": "Echelette ≥ 12,9 mm, Echelle ≥ 2,7 mm",
+     "loesung": [
+      {
+       "titel": "Nötige Auflösung",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{310{,}00}{0{,}02} = 15\\,500$$"
+      },
+      {
+       "titel": "Nötige Strichzahl",
+       "text": "Aus $R = n\\cdot N$ folgt $N = R/n$:\n\n- Echelette: $N = 15\\,500$\n- Echelle: $N = \\frac{15\\,500}{73} = 212$"
+      },
+      {
+       "titel": "Breite",
+       "text": "Breite = N geteilt durch Striche pro mm:\n\n- Echelette: $\\frac{15\\,500}{1200} = \\underline{12{,}9\\,\\mathrm{mm}}$\n- Echelle: $\\frac{212}{79} = \\underline{2{,}7\\,\\mathrm{mm}}$"
+      },
+      {
+       "titel": "Bedeutung",
+       "text": "Entscheidend ist die Zahl der **beleuchteten** Striche. Wer den Strahl zu schmal macht, verliert Auflösung, egal wie gut das Gitter ist. In der Praxis begrenzen zusätzlich die Spalte."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Beugungswinkel berechnen",
+     "aufgabe": "Ein Echelette-Gitter hat 1200 Striche/mm. Das Licht fällt unter i = 10,0° ein. Es gilt $n\\lambda = d(\\sin i + \\sin r)$.\n\na) Unter welchem Winkel r erscheint Licht von 500 nm in 1. Ordnung?\n\nb) Welche andere Wellenlänge erscheint unter demselben Winkel in 2. Ordnung? Warum stört das?",
+     "ergebnis": "a) r ≈ 25,2°, b) 250 nm, Überlagerung der Ordnungen",
+     "loesung": [
+      {
+       "titel": "Strichabstand",
+       "text": "$$d = \\frac{1\\,\\mathrm{mm}}{1200} = 833{,}3\\,\\mathrm{nm}$$"
+      },
+      {
+       "titel": "a) Nach sin r auflösen",
+       "text": "$$\\begin{aligned} \\sin r &= \\frac{n\\lambda}{d} - \\sin i \\\\ &= \\frac{500}{833{,}3} - 0{,}1736 \\\\ &= 0{,}4264 \\end{aligned}$$\n\n$$\\underline{r = 25{,}2°}$$"
+      },
+      {
+       "titel": "b) Zweite Ordnung",
+       "text": "Gleicher Winkel heißt gleiches Produkt n·λ:\n\n$$1\\cdot500\\,\\mathrm{nm} = 2\\cdot\\lambda'\\ \\Rightarrow\\ \\underline{\\lambda' = 250\\,\\mathrm{nm}}$$\n\nLicht von 250 nm trifft dieselbe Stelle und verfälscht die Messung bei 500 nm. Abhilfe: ein **Filter**, der UV-Licht zurückhält. Beim Echelle-Gitter liegen die Ordnungen so dicht, dass ein Filter nicht reicht, dort nimmt man ein Prisma."
       }
      ]
     }

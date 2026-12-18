@@ -1,0 +1,350 @@
+{
+ "art": "tests",
+ "id": "mam-struktur-tests",
+ "name": "Teil 2: Probeklausuren",
+ "reihenfolge": 2,
+ "tests": [
+  {
+   "id": "MST1",
+   "titel": "Probeklausur 1 (wie WiSe 25/26)",
+   "minuten": 90,
+   "hinweis": "Nur Taschenrechner. Daneben legen darfst du: Verschiebungstabellen, Lösungsmittelsignale, Isotopentabelle. Bestanden ab 25 Punkten. Ladung und Radikal immer an einem Atom zeichnen.",
+   "slots": [
+    {
+     "typen": [
+      "MSA01",
+      "MSA03"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA04"
+     ],
+     "punkte": 4.5,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA07"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA08"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA10"
+     ],
+     "punkte": 15.5,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA29"
+     ],
+     "punkte": 3,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA20"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA21"
+     ],
+     "punkte": 5.5,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA23"
+     ],
+     "punkte": 3.5,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA26"
+     ],
+     "punkte": 6,
+     "stufe": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MST2",
+   "titel": "Probeklausur 2 (wie WiSe 22/23)",
+   "minuten": 90,
+   "hinweis": "Nur Taschenrechner. Daneben legen darfst du: Verschiebungstabellen, Lösungsmittelsignale, Isotopentabelle. Bestanden ab 25 Punkten. Ladung und Radikal immer an einem Atom zeichnen.",
+   "slots": [
+    {
+     "typen": [
+      "MSA01",
+      "MSA03"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA06"
+     ],
+     "punkte": 5,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA07"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA08"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "karten": [
+      "MS413"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "MSA10"
+     ],
+     "punkte": 14,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA29"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA20"
+     ],
+     "punkte": 1.5,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA21",
+      "MSA22"
+     ],
+     "punkte": 3.5,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA23"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA30"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA26"
+     ],
+     "punkte": 5,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "MSA27"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MST3",
+   "titel": "Probeklausur 3 (schwerer)",
+   "minuten": 90,
+   "hinweis": "Nur Taschenrechner. Daneben legen darfst du: Verschiebungstabellen, Lösungsmittelsignale, Isotopentabelle. Bestanden ab 25 Punkten. Ladung und Radikal immer an einem Atom zeichnen. Dieser Test ist schwerer als die Klausur: 20 Punkte sind schon gut.",
+   "slots": [
+    {
+     "typen": [
+      "MSA02"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA04",
+      "MSA05"
+     ],
+     "punkte": 5,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA07"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA08"
+     ],
+     "punkte": 4,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA10"
+     ],
+     "punkte": 15,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA29"
+     ],
+     "punkte": 3,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA20"
+     ],
+     "punkte": 1.5,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA21",
+      "MSA22"
+     ],
+     "punkte": 5,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA23",
+      "MSA24",
+      "MSA25"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA26"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "MSA28"
+     ],
+     "punkte": 2.5,
+     "stufe": [
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ]
+}

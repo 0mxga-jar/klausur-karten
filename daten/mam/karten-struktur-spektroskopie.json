@@ -1,0 +1,499 @@
+{
+ "art": "karten",
+ "id": "mam-struktur-spektroskopie",
+ "name": "Teil 2: UV, IR, NMR kurz",
+ "reihenfolge": 6,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MS101",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Was passiert im Molekül, wenn es UV- oder sichtbares Licht absorbiert?",
+   "antwort": "Ein Elektron springt aus einem besetzten in ein leeres Orbital, meist vom **HOMO** (höchstes besetztes) ins **LUMO** (tiefstes unbesetztes).\n\nDas geht nur, wenn die Energie des Photons zum Abstand passt:\n\n$$\\Delta E=\\frac{h\\,c}{\\lambda}$$\n\n**Kleiner Abstand = große Wellenlänge.** Das ist der Satz hinter jeder UV-Begründung in der Klausur.",
+   "nachfragen": [
+    {
+     "f": "Warum ist die UV-Bande so breit?",
+     "a": "Zu jedem elektronischen Zustand gehören viele Schwingungszustände. Viele dicht liegende Übergänge verschmelzen zu einer Bande."
+    }
+   ]
+  },
+  {
+   "id": "MS102",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Ordne die vier elektronischen Übergänge nach der Wellenlänge, von kurz nach lang. Nenne je ein Beispiel.",
+   "antwort": "| Übergang | Beispiel | λ |\n|---|---|---|\n| σ→σ* | Ethan | 135 nm |\n| π→π* | Ethen | 165 nm |\n| n→σ* | Methanol | 183 nm |\n| n→π* | Carbonyl | ca. 280 nm |\n\n**Merke:** σ ist am festesten gebunden, n (freies Paar) sitzt am höchsten. Von den leeren Orbitalen liegt π* tiefer als σ* und ist leichter zu erreichen. Also ist **n→π*** der kleinste Sprung und hat die größte Wellenlänge.\n\nDie Reihenfolge n→σ* und π→π* hängt vom Molekül ab: Konjugation schiebt π→π* weit nach rechts.",
+   "fehler": [
+    "Beim Carbonyl die kurzwellige Bande n→π* nennen. Umgekehrt ist es richtig: π→π* ist kurzwellig und stark, n→π* ist langwellig und schwach."
+   ]
+  },
+  {
+   "id": "MS103",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Was bedeuten bathochrom, hypsochrom, hyperchrom und hypochrom?",
+   "antwort": "**Lage der Bande (Wellenlänge):**\n\n- **bathochrom** = Rotverschiebung = zu **größerer** Wellenlänge\n- **hypsochrom** = Blauverschiebung = zu **kleinerer** Wellenlänge\n\n**Höhe der Bande (ε):**\n\n- **hyperchrom** = stärkere Absorption\n- **hypochrom** = schwächere Absorption\n\nMerkhilfe: **b**athochrom = **b**reitere Welle. Hyp**s**ochrom = **s**mall.",
+   "fehler": [
+    "„Zu kürzerwelligem Licht“ schreiben und bathochrom meinen. Schreibe immer beides hin: „bathochrom, also zu größerer Wellenlänge“."
+   ]
+  },
+  {
+   "id": "MS104",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Was ist ein Chromophor, was ein Auxochrom? Wie stark verschieben OR, SR und NR₂?",
+   "antwort": "**Chromophor:** die Gruppe, die das Licht absorbiert, z. B. C=C, C=O, N=N, Benzolring.\n\n**Auxochrom:** eine Gruppe **mit freiem Elektronenpaar**, die allein kaum absorbiert, aber den Chromophor verschiebt (bathochrom).\n\nGrobe Größen für π→π*:\n\n- OAc: ca. 0 nm (das freie Paar wird vom C=O gebraucht)\n- CH₃: ca. +5 nm (Hyperkonjugation)\n- OR: ca. +6 nm\n- SR: ca. +30 nm\n- NR₂: ca. **+60 nm**\n\n**Warum N stärker als O?** N ist weniger elektronegativ und gibt sein Elektronenpaar leichter her."
+  },
+  {
+   "id": "MS105",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Beschreibe das MO-Diagramm einer Carbonylgruppe mit den Übergängen n→π* und π→π*.",
+   "antwort": "![MO-Diagramm mit π, n und π*, dazu Orbitalbilder](img/struktur-k-uv-carbonyl-mo.svg)\n\n- Reihenfolge von unten: **π, n, π***\n- **Besetzung:** je 2 Elektronen in π und n, π* ist leer\n- **n→π***: kurzer Pfeil = kleine Energie = große Wellenlänge\n- **π→π***: langer Pfeil = große Energie = kleine Wellenlänge\n\n**Orbitalbilder:** π ober- und unterhalb der Ebene zwischen C und O, n als p-Orbital am O **in** der Ebene, π* mit Knoten zwischen C und O.",
+   "pflicht": [
+    "Reihenfolge π < n < π*",
+    "je zwei Elektronen in π und n",
+    "beide Pfeile, Bezeichnung der Übergänge",
+    "Orbitalbilder"
+   ],
+   "info": "kam SoSe 20 und SoSe 22 dran"
+  },
+  {
+   "id": "MS106",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Ein Enon zeigt zwei UV-Banden: 237 nm mit log ε = 4,1 und 315 nm mit log ε = 1,8. Welche gehört zu welchem Übergang?",
+   "antwort": "![Starke Bande bei 237 nm, schwache bei 315 nm](img/struktur-k-uv-carbonyl-spektrum.svg)\n\n- **237 nm, log ε 4,1** (ε rund 12 600): **π→π***, erlaubt, stark\n- **315 nm, log ε 1,8** (ε rund 63): **n→π***, verboten, schwach\n\n**Zwei unabhängige Hinweise:** Die Lage (n→π* ist langwelliger) und die Stärke (n→π* hat ε < 100). Beide müssen zusammenpassen.",
+   "fehler": [
+    "log ε mit ε verwechseln: log ε = 2 heißt ε = 100. Ein Unterschied von 2 ist ein Faktor 100."
+   ]
+  },
+  {
+   "id": "MS107",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Welche drei Auswahlregeln gibt es für elektronische Übergänge?",
+   "antwort": "1. **Spinverbot:** Der Gesamtspin darf sich nicht ändern. Singulett → Triplett ist verboten.\n2. **Symmetrieverbot (Laporte):** Bei Molekülen mit Symmetriezentrum muss sich die Parität ändern. g→u und u→g sind erlaubt, g→g und u→u verboten.\n3. **Überlappungsverbot:** Start- und Zielorbital müssen sich überlappen. Deshalb ist **n→π* schwach**.\n\n**Verboten heißt nicht unsichtbar.** Verbotene Banden haben ε < 100, erlaubte ε > 1000.\n\nIn der Klausur kam bisher nur Nummer 3 dran."
+  },
+  {
+   "id": "MS108",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Ein Stoff absorbiert nur bei 470 nm. Welche Farbe hat er? Nenne die wichtigsten Paare.",
+   "antwort": "**Er ist gelb.** Man sieht, was **übrig bleibt**: die Komplementärfarbe.\n\n| absorbiert in nm | Farbe davon | du siehst |\n|---|---|---|\n| 400–435 | violett | gelbgrün |\n| 435–480 | blau | **gelb** |\n| 480–490 | grünblau | orange |\n| 490–500 | blaugrün | **rot** |\n| 500–560 | grün | purpur |\n| 580–595 | gelb | blau |\n| 605–750 | rot | blaugrün |\n\n**Merkhilfe:** Je weiter λmax von 400 nach 500 nm wandert, desto mehr geht die Farbe von gelb über orange nach rot. Genau das passiert bei längeren Polyenen und größeren Azofarbstoffen.",
+   "fehler": [
+    "„Absorbiert blau, also blau“. Das Gegenteil ist richtig: Blau fehlt, also sieht man Gelb."
+   ]
+  },
+  {
+   "id": "MS109",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Wann ist eine Verbindung farblos?",
+   "antwort": "Wenn sie im **sichtbaren Bereich (ca. 400–750 nm) nichts absorbiert**. Das ist der Fall, wenn\n\n- λmax unter 400 nm liegt **und**\n- die Bande keinen Ausläufer über 400 nm hinaus hat.\n\nReicht der Ausläufer ein wenig in den violetten Bereich, wirkt der Stoff **blassgelb**. 4-Nitrophenol ist so ein Fall."
+  },
+  {
+   "id": "MS110",
+   "gruppe": "UV: Grundlagen",
+   "frage": "Wie viele Banden zeigt ein Benzolring im UV, und warum sind zwei davon schwach?",
+   "antwort": "**Drei Banden**, von kurz- nach langwellig: **β** (ca. 180 nm, stark), **p** (ca. 200 nm) und **α** (ca. **255 nm**, schwach).\n\np und α sind **symmetrieverboten**. Sie erscheinen nur, weil Schwingungen die hohe Symmetrie kurz stören. Deshalb hat die α-Bande oft feine Zacken (Schwingungsstruktur).\n\nEin Substituent bricht die Symmetrie: Die Banden werden stärker und bathochrom verschoben, die Zacken verschwinden."
+  },
+  {
+   "id": "MS111",
+   "gruppe": "UV: Welche Begründung?",
+   "frage": "*trans*-Stilben absorbiert bei 295 nm, *cis*-Stilben bei 280 nm. Beide haben gleich viele Doppelbindungen. Warum der Unterschied?",
+   "antwort": "**Im *cis*-Isomer stoßen die beiden Phenylringe zusammen und drehen sich aus der Ebene.**\n\nKonjugation braucht parallele p-Orbitale, also ein **ebenes** Molekül. Verdrehte Ringe überlappen schlechter, das konjugierte System ist praktisch kürzer. Der HOMO–LUMO-Abstand ist größer, die Absorption liegt **hypsochrom** (kürzerwellig).\n\n*trans* ist eben: volle Konjugation, größere Wellenlänge.",
+   "pflicht": [
+    "*cis* ist verdrillt (sterische Hinderung)",
+    "schlechtere Überlappung/Konjugation",
+    "größerer HOMO–LUMO-Abstand"
+   ]
+  },
+  {
+   "id": "MS112",
+   "gruppe": "UV: Welche Begründung?",
+   "frage": "Hexa-1,3,5-trien (258 nm) gegen Hexa-1,5-dien (unter 200 nm): Woran liegt der große Unterschied?",
+   "antwort": "**Nur konjugierte Doppelbindungen zählen.**\n\n- Hexa-1,3,5-trien: C=C–C=C–C=C, immer abwechselnd. Ein großes gemeinsames π-System.\n- Hexa-1,5-dien: Zwischen den beiden C=C sitzen zwei CH₂-Gruppen (sp³). Die Doppelbindungen sind **isoliert**, jede verhält sich wie Ethen (165 nm) mit ein paar Alkylresten.\n\n**In der Klausur** zuerst nachsehen, ob wirklich Einfach- und Doppelbindung abwechseln. Ein einziges sp³-C unterbricht die Konjugation.",
+   "fehler": [
+    "Einfach alle C=C zählen. α- und β-Jonon haben gleich viele, aber nur bei β-Jonon ist die Ring-Doppelbindung konjugiert."
+   ]
+  },
+  {
+   "id": "MS113",
+   "gruppe": "UV: Welche Begründung?",
+   "frage": "Anilin absorbiert bei 280 nm. Gibt man Salzsäure dazu, sind es nur noch 254 nm. Erkläre.",
+   "antwort": "Säure protoniert das N: Aus –NH₂ wird **–NH₃⁺**. Das freie Elektronenpaar ist jetzt in der neuen N–H-Bindung gebunden.\n\n**Ohne freies Paar kein Auxochrom.** Es kann nicht mehr mit dem Ring konjugieren. Das Anilinium-Ion absorbiert fast wie Benzol (255 nm): **hypsochrome** Verschiebung.",
+   "pflicht": [
+    "freies Elektronenpaar wird durch das Proton gebunden",
+    "+M-Effekt/Konjugation fällt weg",
+    "hypsochrom"
+   ]
+  },
+  {
+   "id": "MS114",
+   "gruppe": "UV: Welche Begründung?",
+   "frage": "Phenol (270 nm) wird mit NaOH zu Phenolat (287 nm). Warum verschiebt sich die Bande in diese Richtung?",
+   "antwort": "Phenolat Ph–O⁻ hat **mehr Elektronendichte am O** und damit einen stärkeren **+M-Effekt** als Phenol. Das HOMO wird angehoben, der HOMO–LUMO-Abstand kleiner: **bathochrom**.\n\n**Eselsbrücke zum pH:**\n\n- Phenol + Base → längerwellig\n- Anilin + Säure → kürzerwellig\n\nIn beiden Fällen entscheidet, wie frei das Elektronenpaar ist."
+  },
+  {
+   "id": "MS115",
+   "gruppe": "UV: Welche Begründung?",
+   "frage": "4-Nitroanilin ist gelb (λmax ca. 380 nm), Anilin farblos (280 nm). Welche zwei Effekte wirken zusammen?",
+   "antwort": "1. **NH₂ als Donor (+M):** drückt Elektronen ins π-System, hebt das HOMO.\n2. **NO₂ als Akzeptor (−M):** zieht Elektronen, verlängert das π-System und senkt das LUMO.\n\nBeide ziehen in dieselbe Richtung („push-pull“). Der HOMO–LUMO-Abstand wird sehr klein, die Bande reicht ins Sichtbare: **bathochrom**, Komplementärfarbe von Violett ist Gelb.\n\n**So formulierst du es:** „Die NO₂-Gruppe erweitert durch ihren −M-Effekt das konjugierte System. Zusammen mit dem Donor NH₂ sinkt der HOMO–LUMO-Abstand.“",
+   "info": "dieselbe Begründung wie WiSe 25/26, Aufgabe 1b"
+  },
+  {
+   "id": "MS116",
+   "gruppe": "UV: Welche Begründung?",
+   "frage": "Benzophenon wird von Cyclohexan in Ethanol gebracht. π→π* wandert von 260 nach 275 nm, n→π* von 345 nach 335 nm. Warum entgegengesetzt?",
+   "antwort": "**Polares Lösungsmittel stabilisiert, was polarer ist.**\n\n- **π→π***: Der angeregte Zustand ist polarer als der Grundzustand. Ethanol stabilisiert ihn stärker, der Abstand schrumpft: **bathochrom**.\n- **n→π***: Ethanol bildet **Wasserstoffbrücken zum freien Paar** am O. Das senkt n im Grundzustand, der Abstand wächst: **hypsochrom**.\n\nDamit kannst du eine Bande zuordnen: Wandert sie in Ethanol nach links, ist sie n→π*."
+  },
+  {
+   "id": "MS117",
+   "gruppe": "UV: Welche Begründung?",
+   "frage": "Aceton zeigt n→π* bei 279 nm, Ester und Amide erst um 210 nm. Was macht die Gruppe direkt am C=O?",
+   "antwort": "O oder N direkt am C=O schiebt sein freies Elektronenpaar ins C=O (**+M**). Dabei wird **π* angehoben**. Gleichzeitig zieht das elektronegative Atom Elektronen (−I) und senkt n.\n\nDer Abstand n–π* wird größer: **hypsochrom**.\n\n**Nicht verwechseln:** Dasselbe Auxochrom verschiebt **π→π* bathochrom**, aber **n→π* hypsochrom**."
+  },
+  {
+   "id": "MS118",
+   "gruppe": "UV: Welche Begründung?",
+   "frage": "Wie schätzt man ab, welches von zwei Dienen oder Enonen längerwellig absorbiert? (Idee der Woodward-Regeln)",
+   "antwort": "Man zählt, was am Chromophor hängt. Faustwerte für π→π*:\n\n- jede weitere **konjugierte C=C**: ca. **+30 nm**\n- jeder **Alkylrest** am konjugierten System: ca. **+5 nm**\n- C=C, die außen an einem Ring sitzt (exocyclisch): ca. +5 nm\n\n**Benutzen zum Begründen, nicht zum Rechnen.** Die vollständigen Tabellen kamen noch nie dran. Mehr konjugierte C=C schlägt fast immer alles andere."
+  },
+  {
+   "id": "MS119",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "In welche vier Bereiche teilst du ein IR-Spektrum ein, und warum liegen sie dort?",
+   "antwort": "![Vier Bereiche im IR-Spektrum](img/struktur-k-ir-bereiche.svg)\n\n1. **4000–2500: X–H** (O–H, N–H, C–H). H ist extrem leicht, also hohe Wellenzahl.\n2. **2500–1900: Dreifachbindungen** (C≡N, C≡C) und C=C=C-Systeme. Starke Bindung.\n3. **1900–1500: Doppelbindungen** (C=O, C=C, C=N).\n4. **unter 1500: Fingerabdruck** (C–O, C–C, C–Cl, Deformationen). Schwere Atome, schwache Bindungen.\n\n**Immer von links nach rechts lesen**, und zuerst fragen: Ist da ein C=O?"
+  },
+  {
+   "id": "MS120",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "O–H eines Alkohols und O–H einer Carbonsäure: Wie unterscheidest du sie?",
+   "antwort": "- **Alkohol/Phenol:** breite Bande bei etwa **3650–3200**, liegt links von den C–H-Banden.\n- **Carbonsäure:** sehr breite Bande von etwa **3300 bis 2500**. Sie läuft **unter die C–H-Banden** und sieht aus wie ein Bauch. Dazu immer C=O bei ca. 1710.\n\n**Warum breit?** Wasserstoffbrücken. Jedes Molekül ist ein bisschen anders gebunden, die Banden verschmieren. In der Säure sind die Brücken besonders stark: tiefer, breiter, intensiver."
+  },
+  {
+   "id": "MS121",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Wie erkennst du im IR ein primäres, sekundäres und tertiäres Amin?",
+   "antwort": "![N–H-Banden von primärem, sekundärem und tertiärem Amin](img/struktur-k-ir-nh-banden.svg)\n\nZähle die N–H-Banden bei **3500–3300**:\n\n- **primär R–NH₂: zwei** (νas und νs), dazu δ(NH₂) bei etwa **1600**\n- **sekundär R₂NH: eine**\n- **tertiär R₃N: keine** (kein N–H vorhanden)\n\nN–H ist schmaler und schwächer als O–H.",
+   "info": "primäres Amin kam WiSe 25/26 dran"
+  },
+  {
+   "id": "MS122",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Bei etwa 3300 cm⁻¹ siehst du eine Bande. Welche drei Gruppen kommen infrage, und wie entscheidest du?",
+   "antwort": "| Gruppe | Aussehen | Kontrolle |\n|---|---|---|\n| O–H | **breit**, stark | C–O bei 1050–1250 |\n| N–H | mittel, oft **zwei Zacken** | δ(NH₂) bei 1600 |\n| ≡C–H | **scharf**, spitz | C≡C bei ca. 2100 |\n\n**Regel:** Eine Bande allein beweist nichts. Suche immer die zweite, die dazugehört."
+  },
+  {
+   "id": "MS123",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Was verrät dir die Grenze bei 3000 cm⁻¹?",
+   "antwort": "**C–H links oder rechts von 3000:**\n\n- **über 3000** (3100–3000): H sitzt an einem **sp²-C**, also Alken oder Aromat. Meist schwach.\n- **unter 3000** (3000–2850): H sitzt an einem **sp³-C**, also CH₃ oder CH₂.\n- **3300, scharf:** H an einem **sp-C** (terminales Alkin).\n\n**Warum?** Je mehr s-Anteil, desto kürzer und stärker die C–H-Bindung, desto höher die Wellenzahl.\n\n**Fehlt alles unter 3000**, hat die Verbindung keine CH₃- oder CH₂-Gruppe.",
+   "fehler": [
+    "2960 als =C–H lesen, weil die ausgeteilte Tabelle die Alkane erst ab 2900 führt. Gemessen liegen CH₃ und CH₂ bei 2990–2850."
+   ]
+  },
+  {
+   "id": "MS124",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Welche zwei Banden beweisen einen Aldehyd, und wie trennst du ihn vom Keton?",
+   "antwort": "1. **C=O bei ca. 1730**\n2. **C–H der CHO-Gruppe: Doppelbande bei ca. 2820 und 2720** (Fermiresonanz)\n\nDas **Keton** hat nur C=O (ca. 1715), die Doppelbande fehlt. Die Lage der C=O-Bande allein reicht nicht, der Unterschied ist zu klein.\n\n**Am sichersten ist die 2720er**, dort liegt sonst nichts.",
+   "info": "Propanal/Aceton kam SoSe 22 dran, Acetaldehyd SoSe 20"
+  },
+  {
+   "id": "MS125",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Eine Bande bei 2250 cm⁻¹: Nitril oder Alkin?",
+   "antwort": "- **C≡N: 2260–2220**, mittel bis **stark**. C≡N ist polar, das Dipolmoment ändert sich deutlich.\n- **C≡C: 2260–2100**, **schwach**. Bei symmetrischen Alkinen (gleiche Reste) fehlt die Bande ganz.\n- **Terminales Alkin:** zusätzlich scharfe ≡C–H-Bande bei **3300**.\n\nKumulierte Doppelbindungen wie –N=C=O liegen auch in diesem Bereich (ca. 2270), sind aber sehr stark."
+  },
+  {
+   "id": "MS126",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Ordne nach der Lage der C=O-Bande: Keton, Amid, Ester, Aldehyd. Warum ist das Amid am niedrigsten?",
+   "antwort": "| Stoffklasse | cm⁻¹ |\n|---|---|\n| Ester | 1740 |\n| Aldehyd | 1730 |\n| Keton | 1715 |\n| Amid | 1680 |\n\n**Amid:** Das freie Paar am N schiebt ins C=O (+M). Die C=O-Bindung bekommt Einfachbindungscharakter, wird **schwächer**, also kleinere Wellenzahl.\n\n**Ester:** Hier überwiegt der −I-Effekt des O, die C=O-Bindung wird eher **stärker**.\n\n**Konjugation** mit C=C oder Aromat senkt jeden Wert um etwa 20–30."
+  },
+  {
+   "id": "MS127",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Wo liegen C=C und die Ringschwingungen eines Aromaten? Wie stark sind sie?",
+   "antwort": "- **C=C (Alken): ca. 1650**, schwach bis mittel. In symmetrischen Alkenen unsichtbar.\n- **Aromat: zwei bis drei Banden bei ca. 1600 und 1500**, dazu C–H über 3000 (schwach) und kräftige Banden unter 900.\n\n**C=C ist viel schwächer als C=O**, weil die Bindung fast unpolar ist."
+  },
+  {
+   "id": "MS128",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Eine Bande bei etwa 1600 cm⁻¹: C=C oder NH₂-Deformation? Wie entscheidest du?",
+   "antwort": "**Schau nach 3500–3300.**\n\n- **Zwei Zacken dort** → primäres Amin. Die 1600er ist dann **δ(NH₂)**, eine **Deformation**.\n- **Nichts dort** → C=C oder Aromat (dann auch C–H über 3000 und eine Bande bei 1500).\n\nBei einem aromatischen Amin wie Anilin ist beides da und überlagert sich.",
+   "fehler": [
+    "Die NH₂-Deformation als Valenzschwingung eintragen. In der Tabelle gehört dort „nein“ hin. Die Verwechslung der Banden 3300 und 1600 kostete WiSe 25/26 1,5 Punkte."
+   ],
+   "info": "Kernpunkt der IR-Aufgabe WiSe 25/26"
+  },
+  {
+   "id": "MS129",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Woran erkennst du im IR einen Ester im Unterschied zu einem Keton?",
+   "antwort": "Beide haben eine starke C=O-Bande. Der **Ester** hat zusätzlich **C–O-Valenzbanden bei 1300–1050**, meist zwei und sehr stark (Ethylacetat: 1240 und 1050). Seine C=O-Bande liegt etwas höher (**1740** statt 1715).\n\nAuch **Alkohole und Ether** zeigen C–O bei 1250–1050, aber kein C=O."
+  },
+  {
+   "id": "MS130",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Welche Gruppe macht zwei starke Banden bei etwa 1525 und 1350 cm⁻¹?",
+   "antwort": "**NO₂ (Nitrogruppe).**\n\nZwei gleiche N–O-Bindungen am selben N schwingen gekoppelt: **νas bei ca. 1525**, **νs bei ca. 1350**. Es ist dasselbe Prinzip wie bei NH₂ und CH₂.\n\nBeide Banden sind stark, weil N–O sehr polar ist."
+  },
+  {
+   "id": "MS131",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Wie liest du das Substitutionsmuster eines Aromaten aus dem Bereich 900–680 cm⁻¹ ab?",
+   "antwort": "Dort schwingen die Ring-H aus der Ebene heraus. Entscheidend ist, wie viele H **nebeneinander** liegen.\n\n| Muster | Banden in cm⁻¹ |\n|---|---|\n| mono (5 H) | **zwei**: 770–730 und 710–685 |\n| ortho (4 H) | eine: 770–735 |\n| meta (3 H) | 810–750, oft auch um 690 |\n| para (2 H) | eine: 840–800 |\n\n**Merke:** weniger H nebeneinander → höhere Wellenzahl. In der Klausur lieber das NMR benutzen, das ist eindeutig. Gefragt wurde das Muster im IR noch nie."
+  },
+  {
+   "id": "MS132",
+   "gruppe": "IR: Banden auswendig",
+   "frage": "Ordne nach steigender Wellenzahl: C≡N, C–O, O–H, C=O, C–H (sp³). Begründe mit k und µ.",
+   "antwort": "**C–O (1100) < C=O (1720) < C≡N (2250) < C–H (2900) < O–H (3500)**\n\n- **C–O → C=O → C≡N:** Die Atome sind fast gleich schwer, aber die Bindung wird **stärker** (k steigt).\n- **C–H und O–H:** nur Einfachbindungen, aber H ist so **leicht** (µ ≈ 1), dass sie trotzdem ganz oben liegen.\n\nSo eine Zuordnungsaufgabe kam WiSe 22/23 dran (vier Bindungen, vier Werte)."
+  },
+  {
+   "id": "MS133",
+   "gruppe": "IR: Schwingungen",
+   "frage": "Was ist der Unterschied zwischen einer Valenz- und einer Deformationsschwingung?",
+   "antwort": "- **Valenzschwingung (Streckschwingung) ν:** Die **Bindungslänge** ändert sich. Pfeile zeigen **längs** der Bindung.\n- **Deformationsschwingung δ:** Der **Winkel** ändert sich. Pfeile zeigen **quer** zur Bindung.\n\n**Verbiegen geht leichter als Strecken.** Deshalb liegt δ derselben Gruppe immer tiefer: NH₂ ν ≈ 3400, δ ≈ 1600.\n\n„Reine Valenz-Grundschwingung“ in der Klausur heißt: kein δ, kein Oberton, keine Fermiresonanz."
+  },
+  {
+   "id": "MS134",
+   "gruppe": "IR: Schwingungen",
+   "frage": "Wie viele Normalschwingungen hat ein Molekül aus N Atomen? Rechne für HCN und SO₂.",
+   "antwort": "- **linear: 3N − 5** → HCN: 3·3 − 5 = **4**\n- **gewinkelt: 3N − 6** → SO₂: 3·3 − 6 = **3**\n\n**Woher?** Jedes Atom kann sich in 3 Richtungen bewegen, zusammen 3N. Davon gehen 3 für die Verschiebung des ganzen Moleküls ab und 3 für die Drehung. Ein lineares Molekül hat nur 2 Drehungen, weil die Drehung um die eigene Achse nichts bewegt.",
+   "nachfragen": [
+    {
+     "f": "Warum sieht man bei HCN trotzdem nur drei Banden?",
+     "a": "Zwei der vier Schwingungen sind **entartet**: dieselbe Deformation in zwei senkrechten Ebenen, gleiche Energie, also eine Bande."
+    }
+   ]
+  },
+  {
+   "id": "MS135",
+   "gruppe": "IR: Schwingungen",
+   "frage": "Beschreibe die vier Normalschwingungen eines linearen dreiatomigen Moleküls. Worauf musst du bei den Pfeilen achten?",
+   "antwort": "![Normalschwingungen von CO₂ und H₂O](img/struktur-k-ir-normalschwingungen.svg)\n\n1. zwei Valenzschwingungen (bei CO₂ symmetrisch und asymmetrisch, bei X–C≡N die C–X- und die C≡N-Streckung)\n2. zwei **entartete Deformationen**: einmal in der Ebene (↑ ↓ ↑), einmal senkrecht dazu (+ − +)\n\n**Achtung:** In der Deformation bewegt sich das **mittlere Atom entgegen** den beiden äußeren. Sonst würde sich das ganze Molekül verschieben, und das ist keine Schwingung.",
+   "pflicht": [
+    "beide Deformationen zeichnen und „entartet“ dazuschreiben",
+    "mittleres Atom gegenläufig"
+   ],
+   "fehler": [
+    "In der Deformation nur ein Atom bewegen oder alle in dieselbe Richtung: 1 Punkt Abzug (WiSe 23/24)."
+   ],
+   "info": "kam WiSe 23/24 dran · 6 P"
+  },
+  {
+   "id": "MS136",
+   "gruppe": "IR: Schwingungen",
+   "frage": "Warum liegt δ(NH₂) bei 1600, obwohl N–H-Valenzschwingungen bei 3400 liegen? Wie zeichnest du die drei Schwingungen?",
+   "antwort": "![NH₂: asymmetrische und symmetrische Valenz, Deformation](img/struktur-k-ir-nh2.svg)\n\n- **νas:** Ein H geht nach außen, das andere zum N hin.\n- **νs:** Beide gehen gleichzeitig nach außen.\n- **δ:** Die H bewegen sich aufeinander zu wie eine Schere, der Abstand zum N bleibt gleich.\n\nBeim Verbiegen wird keine Bindung gedehnt. Das kostet viel weniger Energie, also kleinere Wellenzahl.\n\n**In die Klausurtabelle:** 3430 und 3355: „reine Valenz: ja, N–H“. 1620: „nein“, keine Bindung eintragen."
+  },
+  {
+   "id": "MS137",
+   "gruppe": "IR: Schwingungen",
+   "frage": "Welche Auswahlregel gilt für IR, welche für Raman?",
+   "antwort": "- **IR:** Bei der Schwingung muss sich das **Dipolmoment** ändern. Je größer die Änderung, desto stärker die Bande.\n- **Raman:** Bei der Schwingung muss sich die **Polarisierbarkeit** ändern, also wie leicht sich die Elektronenwolke verformen lässt.\n\n**Gegenstücke:** Polare Gruppen (C=O, O–H) sind stark im IR. Unpolare, elektronenreiche Bindungen (C≡C, C=C, S–S) sind stark im Raman.\n\nHat ein Molekül ein **Symmetriezentrum**, ist jede Schwingung nur in einer der beiden Methoden sichtbar.",
+   "info": "Raman kam WiSe 21/22 dran"
+  },
+  {
+   "id": "MS138",
+   "gruppe": "IR: Schwingungen",
+   "frage": "Warum fehlt bei Butindisäurediethylester (EtO₂C–C≡C–CO₂Et) die C≡C-Bande im IR, im Raman ist sie stark?",
+   "antwort": "Links und rechts der C≡C hängt **derselbe Rest**. Streckt man die Bindung, verschieben sich die Ladungen auf beiden Seiten gleich. Das **Dipolmoment bleibt null**, also IR-inaktiv.\n\nDie **Elektronenwolke** der Dreifachbindung wird beim Strecken aber größer und leichter verformbar: Die **Polarisierbarkeit ändert sich**, also Raman-aktiv (ca. 2250 cm⁻¹).",
+   "pflicht": [
+    "Dipolmoment ändert sich nicht (Symmetrie)",
+    "Polarisierbarkeit ändert sich"
+   ],
+   "info": "Stoff aus WiSe 21/22"
+  },
+  {
+   "id": "MS139",
+   "gruppe": "IR: Schwingungen",
+   "frage": "Welche Schwingung von CO₂ ist im IR unsichtbar, und was ist mit N₂ und O₂?",
+   "antwort": "**Die symmetrische Streckschwingung νs von CO₂ (1388 cm⁻¹).** Beide O gehen gleichzeitig nach außen, die beiden C=O-Dipole heben sich zu jedem Zeitpunkt auf.\n\nSichtbar sind **νas (2349)** und die **Deformation (667)**: Dort entsteht kurz ein Dipolmoment.\n\n**N₂ und O₂** haben nur eine Schwingung und nie ein Dipolmoment: gar keine IR-Bande. Deshalb stört Luft im Spektrometer kaum, außer durch CO₂ und Wasser."
+  },
+  {
+   "id": "MS140",
+   "gruppe": "IR: Schwingungen",
+   "frage": "O–H liegt bei 3600 cm⁻¹. Schätze die Lage von O–D ab.",
+   "antwort": "Gleiche Bindung, gleiches k. Nur die **reduzierte Masse** ändert sich.\n\n$$\\mu(\\mathrm{OH})=\\frac{16\\cdot1}{16+1}=0{,}94$$\n\n$$\\mu(\\mathrm{OD})=\\frac{16\\cdot2}{16+2}=1{,}78$$\n\n$$\\tilde\\nu(\\mathrm{OD})=3600\\cdot\\sqrt{\\frac{0{,}94}{1{,}78}}\\approx2620$$\n\n**Also etwa 2600 cm⁻¹** (gemessen ca. 2500). Faustregel für den Kopf: Austausch von H gegen D teilt durch rund **1,4**.\n\n**Wozu?** Verschwindet eine Bande nach Schütteln mit D₂O und taucht tiefer wieder auf, war es O–H oder N–H.",
+   "nachfragen": [
+    {
+     "f": "Wie ist das bei C–H und C–D?",
+     "a": "Dasselbe: 2950 geteilt durch 1,36 ergibt etwa 2160 cm⁻¹."
+    }
+   ]
+  },
+  {
+   "id": "MS141",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "Wie zählst du die ¹H- und ¹³C-Signale eines Moleküls? Nenne die Schritte.",
+   "antwort": "1. **Symmetrie suchen:** Spiegelebene oder Drehachse. Was sich aufeinander abbilden lässt, gibt **ein** Signal.\n2. **Schnelle Bewegung mitteln:** freie Drehung (CH₃: alle 3 H gleich, Phenyl klappt um), Ringinversion im Cyclohexan.\n3. **Jedes CH₂ prüfen:** Ersatzprobe. Sind die beiden H wirklich gleich?\n4. **C zählen**, dann H. C hat keine Diastereotopie innerhalb eines CH₂, es ist immer nur ein C.\n5. **OH und NH** mitzählen, wenn der Text sagt, dass sie am Molekül bleiben.\n\n**NMR zählt Umgebungen, nicht Atome.**",
+   "info": "Aufgabe 3a in jeder Klausur · 2 P"
+  },
+  {
+   "id": "MS142",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "Wie viele ¹H- und ¹³C-Signale liefert ein einfach substituierter Benzolring (Ph–X)?",
+   "antwort": "![Phenylring mit ipso, ortho, meta, para](img/struktur-k-nmr-phenyl.svg)\n\n**¹H: 3 Signale** (ortho 2H, meta 2H, para 1H)\n\n**¹³C: 4 Signale** (ipso ohne H, ortho, meta, para)\n\nDie Spiegelebene durch X und para macht links und rechts gleich.\n\n**Zwei gleiche Phenylringe** am selben Atom geben zusammen auch nur 3 und 4 Signale.",
+   "fehler": [
+    "Bei zwei gleichen Phenylringen doppelt zählen. Im 1,1-Diphenylbutan-2-on ergab das 8/10 statt 6/8 Signale."
+   ],
+   "info": "Phenyl kam in 4 von 6 Klausuren vor"
+  },
+  {
+   "id": "MS143",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "Wie viele Ringsignale (¹H / ¹³C) hat ein zweifach substituierter Benzolring mit ortho-, meta- und para-Stellung?",
+   "antwort": "| Stellung | zwei gleiche Reste | zwei verschiedene Reste |\n|---|---|---|\n| **ortho** | 2 / 3 | 4 / 6 |\n| **meta** | 3 / 4 | 4 / 6 |\n| **para** | 1 / 2 | 2 / 4 |\n\n**Warum para so wenige?** Die Spiegelebene läuft durch beide Substituenten.\n\nBeispiel: *p*-Xylol insgesamt 2/3 Signale, *o*-Xylol 3/4, *m*-Xylol 4/5 (jeweils mit der CH₃-Gruppe).",
+   "nachfragen": [
+    {
+     "f": "Warum ist 2,6-Dimethylphenol einfacher als 2-Methylphenol?",
+     "a": "Es hat eine Spiegelebene durch OH und C-4. Ringsignale nur 2 ¹H und 4 ¹³C statt 4 und 6."
+    }
+   ]
+  },
+  {
+   "id": "MS144",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "Was ist die Ersatzprobe, und wozu brauchst du sie?",
+   "antwort": "![Ersatzprobe an einem CH₂ neben einem Chiralitätszentrum](img/struktur-k-nmr-ersatzprobe.svg)\n\nSie entscheidet, ob die zwei H eines **CH₂** gleich sind. Ersetze in Gedanken **erst das eine, dann das andere H** durch einen neuen Rest (z. B. D) und vergleiche:\n\n- **dasselbe** Molekül oder **Enantiomere** → **ein** Signal\n- **Diastereomere** → **zwei** Signale. Die H heißen **diastereotop**.\n\n**Kurzregel:** Ein CH₂ ist diastereotop, wenn irgendwo im Molekül ein Chiralitätszentrum sitzt oder wenn es in einem Ring steckt, der oben und unten verschieden ist.",
+   "nachfragen": [
+    {
+     "f": "Geht das auch ohne Chiralitätszentrum?",
+     "a": "Ja, selten: Die O–CH₂-Gruppen eines Acetals wie CH₃CH(OC₂H₅)₂ sind diastereotop (5 ¹H-, 4 ¹³C-Signale). Ersetzt man ein H, entstehen dort zwei Zentren auf einmal. Im Zweifel immer die Ersatzprobe machen."
+    }
+   ]
+  },
+  {
+   "id": "MS145",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "2-Chlorbutan CH₃–CHCl–CH₂–CH₃: Wie viele ¹H- und ¹³C-Signale?",
+   "antwort": "**¹H: 5, ¹³C: 4.**\n\n- CH₃ (am CHCl): 1\n- CHCl: 1\n- **CH₂: 2**, denn es sitzt neben dem Chiralitätszentrum und ist diastereotop\n- CH₃ (Kettenende): 1\n\nVier verschiedene C, also vier ¹³C-Signale.\n\n**Freie Drehung hilft nicht.** Auch wenn sich alles dreht, sieht ein H im Mittel öfter das Cl, das andere öfter das CH₃.",
+   "fehler": [
+    "„Frei drehbar, also sind beide H gleich“. Das stimmt nur ohne Chiralitätszentrum."
+   ]
+  },
+  {
+   "id": "MS146",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "Bromcyclohexan: Warum sind es 7 ¹H-Signale und nur 4 ¹³C-Signale?",
+   "antwort": "![Cyclohexanring mit einem Rest X, H cis und trans zu X](img/struktur-k-nmr-cyclohexan.svg)\n\n**¹³C:** Spiegelebene durch C1 und C4: C1, C2 = C6, C3 = C5, C4. Macht **4**.\n\n**¹H:** Am C1 sitzt ein H (1 Signal). In **jedem CH₂** ist ein H auf derselben Seite wie Br (*cis*), das andere auf der Gegenseite (*trans*). Sie sind verschieden: 3 × 2 = 6. Zusammen **7**.\n\n**Diese Überlegung brauchst du fast jedes Mal:** Halogenierte Cyclohexane kamen in 5 von 6 Klausuren.",
+   "fehler": [
+    "Im Ring ein CH₂ als ein Signal zählen."
+   ]
+  },
+  {
+   "id": "MS147",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "Die Ringinversion im Cyclohexan mittelt axial und äquatorial. Warum bleiben cis und trans trotzdem unterscheidbar?",
+   "antwort": "Beim Umklappen wird aus axial äquatorial und umgekehrt. Aber **oben bleibt oben**: Ein H, das auf derselben Ringseite wie der Substituent steht, bleibt auf dieser Seite.\n\n- gemittelt: axial/äquatorial\n- **nie** gemittelt: *cis*/*trans* zum Substituenten\n\n**Folge:** *cis*-1,3-Dibromcyclohexan hat 7/4 Signale, *trans*-1,3 nur **5/4**. Flach gezeichnet hat das *trans*-Isomer eine Drehachse durch C2 und C5, die oben und unten vertauscht. Deshalb sind an C2 und an C5 jeweils beide H gleich.",
+   "nachfragen": [
+    {
+     "f": "Wie kontrolliere ich das schnell?",
+     "a": "Zeichne den Ring flach von oben, Keil = oben, Strich = unten. Suche dann Spiegelebenen oder eine Drehachse in diesem flachen Bild. Genau so wird in der Klausur gezählt."
+    }
+   ]
+  },
+  {
+   "id": "MS148",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "3-Methylbutan-2-ol (CH₃)₂CH–CH(OH)–CH₃: Warum geben die beiden CH₃ der Isopropylgruppe zwei Signale?",
+   "antwort": "Neben der Isopropylgruppe sitzt ein **Chiralitätszentrum** (CHOH). Die Ersatzprobe an den beiden CH₃ liefert Diastereomere: Die Gruppen sind **diastereotop**, im ¹H **und** im ¹³C verschieden.\n\n**¹H: 6** (zwei CH₃, CH, CHOH, OH, CH₃ am Ende), **¹³C: 5**.\n\nOhne Chiralitätszentrum (z. B. Isopropylbenzol) sind beide CH₃ gleich: ein 6H-Dublett."
+  },
+  {
+   "id": "MS149",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "Zählst du OH- und NH-Protonen bei der Signalzahl mit?",
+   "antwort": "**Ja, wenn die Aufgabe sagt, dass die austauschbaren H am Molekül bleiben.** Dieser Hinweis steht in der Klausur meist dabei. Lies den Satz genau.\n\nPhenol hat dann **4** ¹H-Signale (ortho, meta, para, OH) und 4 ¹³C-Signale.\n\n**Im echten Spektrum** sind OH und NH oft breit, ihre Lage hängt von Lösungsmittel und Konzentration ab, und in D₂O verschwinden sie."
+  },
+  {
+   "id": "MS150",
+   "gruppe": "NMR: Signale zählen",
+   "frage": "Wie viele Signale geben Vinylacetat CH₂=CH–O–CO–CH₃ und Isobuten (CH₃)₂C=CH₂?",
+   "antwort": "**Vinylacetat: 4 ¹H / 4 ¹³C.** Die zwei H am =CH₂ sind **verschieden**: Eines steht *cis*, das andere *trans* zum O. Um die C=C gibt es keine Drehung. Dazu =CH und CH₃.\n\n**Isobuten: 2 ¹H / 3 ¹³C.** Hier sind die H am =CH₂ **gleich**, denn am anderen C hängen zwei gleiche CH₃ (Symmetrie).\n\n**Regel für =CH₂:** Zwei Signale, sobald am anderen Ende der C=C zwei **verschiedene** Reste sitzen."
+  },
+  {
+   "id": "MS151",
+   "gruppe": "NMR: Multiplett",
+   "frage": "Wie viele Linien hat ein Signal bei n gleichen Nachbarn, und wie hoch sind sie?",
+   "antwort": "**Linienzahl: 2nI + 1.** Für ¹H, ¹³C, ¹⁹F, ³¹P ist $I=\\frac12$, also einfach **n + 1**.\n\n| Nachbarn n | Name | Höhen |\n|---|---|---|\n| 0 | Singulett s | 1 |\n| 1 | Dublett d | 1:1 |\n| 2 | Triplett t | 1:2:1 |\n| 3 | Quartett q | 1:3:3:1 |\n| 4 | Quintett | 1:4:6:4:1 |\n| 5 | Sextett | 1:5:10:10:5:1 |\n| 6 | Septett | 1:6:15:20:15:6:1 |\n\nDie Höhen kommen aus dem Pascalschen Dreieck.",
+   "fehler": [
+    "Die Linienzahl mit der Zahl der **eigenen** H verwechseln. Ein Triplett heißt 2 Nachbarn, nicht 3 H."
+   ]
+  },
+  {
+   "id": "MS152",
+   "gruppe": "NMR: Multiplett",
+   "frage": "Was bedeutet „td“ genau? Was ist der Unterschied zu „dt“?",
+   "antwort": "Die Buchstaben stehen **nach der Größe der Kopplung**: die größte zuerst.\n\n- **td:** Triplett mit **großem** J, jede Linie noch einmal als Dublett mit **kleinem** J. Also 2 Nachbarn mit großem J, 1 Nachbar mit kleinem J.\n- **dt:** Dublett mit **großem** J, jede Linie als Triplett mit **kleinem** J.\n\nBeide haben 6 Linien, aber andere Muster. td: drei Paare (1,1 – 2,2 – 1,1). dt: zwei Dreiergruppen (1,2,1 – 1,2,1).",
+   "info": "td kam 4× dran, dt und tt je 1×"
+  },
+  {
+   "id": "MS153",
+   "gruppe": "NMR: Multiplett",
+   "frage": "Sechs Linien bei 1508,9, 1505,9, 1501,5, 1498,5, 1494,1, 1491,1 Hz mit den Höhen 1:1:2:2:1:1. Lies Muster und J ab.",
+   "antwort": "![Aufspaltungsbaum eines td](img/struktur-k-nmr-td.svg)\n\n**Drei Paare → td.**\n\n- **Kleines J** = Abstand **im Paar**: 1508,9 − 1505,9 = **3,0 Hz** (Dublett, 1 Nachbar)\n- **Großes J** = Abstand **gleicher Linien in benachbarten Paaren**: 1508,9 − 1501,5 = **7,4 Hz** (Triplett, 2 Nachbarn)\n\n**Fehlerquelle:** Für das große J nie die Lücke zwischen den Paaren nehmen, sondern erste Linie zu erster Linie.",
+   "fehler": [
+    "Das große J als 1505,9 − 1501,5 = 4,4 Hz ablesen. Das ist die Lücke, nicht die Kopplung."
+   ]
+  },
+  {
+   "id": "MS154",
+   "gruppe": "NMR: Multiplett",
+   "frage": "Wie prüfst du in zehn Sekunden, ob deine Kopplungskonstanten stimmen?",
+   "antwort": "**Abstand der äußersten Linien = Summe aller Kopplungen (n·J).**\n\nBeispiel td mit 7,4 (2 Nachbarn) und 3,0 (1 Nachbar):\n\n$$2\\cdot7{,}4+1\\cdot3{,}0=17{,}8\\ \\mathrm{Hz}$$\n\nGemessen: 1508,9 − 1491,1 = 17,8 Hz. Passt.\n\nPasst es nicht, hast du eine Kopplung übersehen oder die falschen Linien verglichen."
+  },
+  {
+   "id": "MS155",
+   "gruppe": "NMR: Multiplett",
+   "frage": "In der Klausur steht eine Tabelle mit „Multiplizität, J, I, Anzahl Nachbarspins“. Wie füllst du sie für ein td (7,4 und 3,0 Hz) aus?",
+   "antwort": "| Mult. | J in Hz | I | Nachbarspins |\n|---|---|---|---|\n| t | 7,4 | ½ | 2 |\n| d | 3,0 | ½ | 1 |\n\n- Für jede Kopplung **eine Zeile**, die größte zuerst.\n- **I** ist der Kernspin des Nachbarn, bei ¹H immer **½**.\n- **Anzahl** = Linien − 1 (bei I = ½).\n\n**Keine Spalte leer lassen**, auch wenn sie trivial wirkt.",
+   "pflicht": [
+    "beide J mit Einheit",
+    "I = ½",
+    "Anzahl Nachbarspins 2 und 1"
+   ],
+   "fehler": [
+    "„Anzahl Nachbarspins“ nicht ausgefüllt: 2 von 4 Punkten weg (WiSe 25/26)."
+   ],
+   "info": "Aufgabe 3b in jeder Klausur · 3–4 P"
+  },
+  {
+   "id": "MS156",
+   "gruppe": "NMR: Multiplett",
+   "frage": "Ein td hat zwei ähnliche Kopplungen (7,0 und 5,5 Hz). Warum siehst du keine drei sauberen Paare?",
+   "antwort": "**Die Untergruppen schieben sich ineinander.** Die Paare sind 5,5 Hz breit, aber nur 7,0 Hz voneinander entfernt. Linien aus benachbarten Paaren liegen dann nur 1,5 Hz auseinander:\n\n1810,0 · 1804,5 · 1803,0 · 1797,5 · 1796,0 · 1790,5 Hz\n\nDas sieht aus wie ein Quartett mit gespaltener Mitte.\n\n**So löst du es auf:**\n\n1. Sechs Linien zählen, Höhen 1 : 1 : 2 : 2 : 1 : 1. Also td.\n2. Erste Linie zur zweiten = eine Kopplung (hier 5,5).\n3. Erste Linie zur **nächsten passenden** = die andere (hier 7,0).\n4. Mit der Summe außen prüfen: 2·7,0 + 5,5 = 19,5.",
+   "nachfragen": [
+    {
+     "f": "Gibt es noch einen Sonderfall?",
+     "a": "Ja: Ist beim dt das große J genau doppelt so groß wie das kleine (14 und 7 Hz), fallen zwei Linien zusammen. Man sieht nur **5 Linien 1:2:2:2:1** statt 6."
+    }
+   ],
+   "info": "ineinander geschobenes td kam SoSe 22 dran"
+  },
+  {
+   "id": "MS157",
+   "gruppe": "NMR: Multiplett",
+   "frage": "Nenne die typischen Kopplungskonstanten. Die Tabelle wird nicht ausgeteilt.",
+   "antwort": "| Nachbarschaft | J in Hz |\n|---|---|\n| CH–CH frei drehbar | **7** |\n| *trans* an C=C | **16** |\n| *cis* an C=C | **10** |\n| =CH₂ (geminal) | 0–3 |\n| Aromat *ortho* | **7–9** |\n| Aromat *meta* | 1–3 |\n| CH₂ diastereotop (²J) | 10–15 |\n| Ring axial–axial | 10 |\n| Ring ax–eq, eq–eq | 3–5 |\n\n**Reihenfolge merken:** trans > cis > ortho ≈ frei > meta ≈ geminal am sp²-C."
+  },
+  {
+   "id": "MS158",
+   "gruppe": "NMR: Multiplett",
+   "frage": "Warum koppeln bei einem Alkin H-Atome über die Dreifachbindung hinweg, obwohl vier oder fünf Bindungen dazwischen liegen?",
+   "antwort": "Die **π-Elektronen** der Dreifachbindung leiten die Information weiter. Man nennt das **Fernkopplung**: ⁴J oder ⁵J mit **2–3 Hz**.\n\nBeispiele:\n\n- HC≡C–CH₂: ≡CH ist ein **Triplett mit 2,6 Hz**, das CH₂ bekommt zusätzlich ein kleines Dublett (**td**)\n- CH₂–C≡C–CH₂: beide CH₂ koppeln miteinander (**tt**)\n\nÜber Einfachbindungen sind ⁴J praktisch null. **Kleines J von 2–3 Hz in einer Kette → an C≡C denken.**",
+   "info": "Hintergrund der Multipletts aus SoSe 22 und WiSe 23/24"
+  },
+  {
+   "id": "MS159",
+   "gruppe": "NMR: Multiplett",
+   "frage": "Zwei Linien liegen im 500-MHz-Spektrum 0,014 ppm auseinander. Wie groß ist J? Warum rechnet man J in Hz?",
+   "antwort": "$$J=\\Delta\\delta\\cdot\\nu_0=0{,}014\\cdot500=7{,}0\\ \\mathrm{Hz}$$\n\nRegel: **1 ppm = so viele Hz, wie das Gerät MHz hat.**\n\n**Warum Hz?** J ist eine Eigenschaft des Moleküls und **hängt nicht vom Gerät ab**. Der Abstand in ppm wird dagegen kleiner, je stärker der Magnet ist. Deshalb sind Multipletts bei 700 MHz schmaler und überlappen weniger."
+  },
+  {
+   "id": "MS160",
+   "gruppe": "NMR: Multiplett",
+   "frage": "Warum ist CDCl₃ im ¹³C-Spektrum ein 1:1:1-Triplett und DMSO-d₆ ein Septett?",
+   "antwort": "Deuterium hat den Kernspin **I = 1**. Es gilt **2nI + 1** Linien:\n\n- **CDCl₃**: 1 D am C → 2·1·1 + 1 = **3 Linien**, gleich hoch (1:1:1), bei **77,16 ppm**\n- **DMSO-d₆**: 3 D am C → 2·3·1 + 1 = **7 Linien**, bei **39,52 ppm**\n\n**Im ¹H** siehst du die Reste: CHCl₃ bei 7,26, DMSO bei 2,50. Diese Werte liegen als Tabelle bei.\n\n**Wasser liegt nicht bei**, also merken: in DMSO-d₆ bei etwa **3,33 ppm**, in CDCl₃ bei 1,56.",
+   "fehler": [
+    "Das Lösungsmittel als Signal der Verbindung zuordnen. Erst Lösungsmittel und Wasser streichen, dann anfangen."
+   ]
+  }
+ ]
+}
