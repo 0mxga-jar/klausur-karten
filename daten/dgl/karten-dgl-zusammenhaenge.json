@@ -1,0 +1,236 @@
+{
+ "art": "karten",
+ "id": "dgl-zusammenhaenge",
+ "name": "Zusammenhänge",
+ "reihenfolge": 3,
+ "standard": true,
+ "karten": [
+  {
+   "id": "DV01",
+   "gruppe": "Warum überall e-Funktionen?",
+   "frage": "Was sagt eine Differentialgleichung eigentlich aus, in einem Satz und ohne Formeln?",
+   "antwort": "**Sie sagt nicht, wo du bist, sondern wohin es von dort aus weitergeht.**\n\nEine DGL ist eine Regel für die **Änderung**. Zusammen mit einem Startpunkt ergibt sich daraus der ganze Verlauf, Schritt für Schritt.\n\n**So entstehen sie in der Technik**, fast immer aus einer Bilanz:\n\n$$\\text{Änderung}=\\text{rein}-\\text{raus}+\\text{entsteht}$$\n\n**Beispiel:** Ein Stoff zerfällt, pro Sekunde $10\\,\\%$ von dem, was gerade da ist: $c'=-0{,}1\\,c$. Niemand hat dir die Kurve gegeben, nur die Regel. Die Kurve $c_0e^{-0{,}1t}$ folgt daraus.\n\n![Richtungsfeld: an jedem Punkt steht die Steigung](img/dk-richtungsfeld.svg)\n\n**Im Bild:** Die Striche sind die Regel, die Kurven sind Lösungen. Ein anderer Start gibt eine andere Kurve im selben Feld. Das Euler-Verfahren macht genau das: ein Stück dem Strich folgen, neu nachsehen, weitergehen.",
+   "nachfragen": [
+    {
+     "f": "Warum ist die Lösung eine Funktion und keine Zahl?",
+     "a": "Weil du den ganzen Verlauf suchst, also zu jeder Zeit einen Wert. Deshalb kannst du auch jede Lösung durch Ableiten und Einsetzen prüfen."
+    }
+   ],
+   "info": "das Bild hinter allem"
+  },
+  {
+   "id": "DV02",
+   "gruppe": "Warum überall e-Funktionen?",
+   "frage": "Warum ist $e^{\\lambda t}$ überall der richtige Ansatz?",
+   "antwort": "**Weil sich $e^{\\lambda t}$ beim Ableiten nicht verformt. Es wird nur mit $\\lambda$ malgenommen.**\n\nEine lineare DGL mit konstanten Koeffizienten verlangt: Eine Summe aus $x$, $x'$, $x''$ soll null ergeben. Das klappt nur, wenn alle drei **dieselbe Form** haben. Dann kann man die Form ausklammern:\n\n$$x''+3x'+2x=(\\lambda^2+3\\lambda+2)\\,e^{\\lambda t}=0$$\n\n$e^{\\lambda t}$ ist nie null, also muss die Klammer null sein. Aus der DGL ist eine quadratische Gleichung geworden: $\\lambda=-1$ oder $-2$.\n\n**Bei Systemen genauso:** $\\vec x=e^{\\lambda t}\\vec v$ in $\\vec x\\,'=A\\vec x$ eingesetzt ergibt $\\lambda\\vec v=A\\vec v$. Das ist die Eigenwertgleichung.\n\n**Vergleich:** Bei einer Matrix ist ein Eigenvektor eine Richtung, die nur gestreckt wird. Beim Ableiten ist $e^{\\lambda t}$ die Funktion, die nur gestreckt wird. Derselbe Gedanke.\n\n**Auch $\\sin$ und $\\cos$** gehören dazu: Sie sind $e^{i\\omega t}$, in zwei reelle Teile zerlegt.",
+   "fehler": [
+    "Den Ansatz bei $t$-abhängigen Koeffizienten benutzen. In $x''+t\\,x=0$ kürzt sich nichts weg."
+   ],
+   "info": "der rote Faden des ganzen Fachs"
+  },
+  {
+   "id": "DV03",
+   "gruppe": "Warum überall e-Funktionen?",
+   "frage": "Was verraten dir Eigenwerte über das Verhalten, bevor du irgendetwas ausrechnest?",
+   "antwort": "**Realteil: wächst oder stirbt. Imaginärteil: schwingt oder nicht.**\n\nDenn $e^{(\\alpha+i\\beta)t}=e^{\\alpha t}\\,(\\cos\\beta t+i\\sin\\beta t)$: Der erste Faktor ändert die Größe, der zweite dreht nur.\n\n![Landkarte: wie e hoch Lambda t je nach Lage von Lambda aussieht](img/dk-lambda-karte.svg)\n\n- **links** ($\\alpha<0$): klingt ab. Je weiter links, desto schneller.\n- **rechts** ($\\alpha>0$): wächst.\n- **auf der senkrechten Achse** ($\\alpha=0$): bleibt gleich groß.\n- **weiter oben** (großes $\\beta$): schwingt schneller.\n\n**Mehrere Eigenwerte?** Auf lange Sicht gewinnt der mit dem **größten Realteil**. Alle anderen sind dagegen irgendwann winzig. Darum genügt für „instabil“ ein einziger Eigenwert rechts.\n\n**Beispiel:** Eigenwerte $-1\\pm2i$: klingt mit $e^{-t}$ ab und schwingt dabei mit $\\cos2t$. Strudel nach innen.",
+   "fehler": [
+    "Auf den Betrag schauen. $-100$ ist nicht „stärker“ als $+0{,}1$, sondern stirbt schneller."
+   ],
+   "info": "Klausur: 13 von 13"
+  },
+  {
+   "id": "DV04",
+   "gruppe": "Warum überall e-Funktionen?",
+   "frage": "Was ist ein Eigenvektor im Phasenbild, und warum löst er das ganze System?",
+   "antwort": "**Ein Eigenvektor ist eine Richtung, in der sich das System wie eine einzige Zahl benimmt.**\n\nStartest du auf der Geraden durch $\\vec v$, zeigt $\\vec x\\,'=A\\vec x=\\lambda\\vec x$ genau entlang dieser Geraden. Du bleibst darauf und läufst nur raus ($\\lambda>0$) oder rein ($\\lambda<0$).\n\n**Der Trick:** Jeden anderen Start zerlegst du in solche Richtungen. Jeder Anteil läuft für sich, am Ende addierst du.\n\n![Start zerlegt in zwei Eigenrichtungen](img/dk-eigenrichtung.svg)\n\n**Beispiel:** $A=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$, $\\lambda=3$ auf $(1,1)$ und $\\lambda=-1$ auf $(1,-1)$. Start $(1,3)=2\\,(1,1)-1\\,(1,-1)$:\n\n$$\\vec x=2e^{3t}\\begin{pmatrix}1\\\\1\\end{pmatrix}-e^{-t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}$$\n\nDer zweite Anteil stirbt. Deshalb schmiegen sich fast alle Bahnen an die Richtung $(1,1)$ an.\n\n**Gekoppelte Gleichungen** werden durch Eigenvektoren also **entkoppelt**. Das ist der ganze Sinn der Rechnung.",
+   "nachfragen": [
+    {
+     "f": "Für welche Startwerte geht dieses System gegen $0$?",
+     "a": "Nur für Starts genau auf der Geraden durch $(1,-1)$. Jeder noch so kleine Anteil in Richtung $(1,1)$ wächst mit $e^{3t}$."
+    }
+   ],
+   "info": "Klausur: 12 von 13"
+  },
+  {
+   "id": "DV05",
+   "gruppe": "Warum überall e-Funktionen?",
+   "frage": "Komplexe Eigenwerte: Was heißt das anschaulich, und warum ist das Ergebnis am Ende doch reell?",
+   "antwort": "**Komplex heißt: Das System dreht.** Es gibt keine Gerade, auf der man bleiben könnte, also keinen reellen Eigenvektor.\n\n$e^{i\\beta t}$ ist ein Zeiger, der mit Winkelgeschwindigkeit $\\beta$ rotiert. Mit $e^{\\alpha t}$ davor wird er dabei länger oder kürzer. Von oben gesehen: ein Strudel.\n\n![Spirale und ihr Schatten als gedämpfte Schwingung](img/dk-spirale.svg)\n\n**Warum wird es reell?** Schau nur auf **eine** Koordinate, also den Schatten des Zeigers. Er pendelt, zum Beispiel wie $e^{-t}\\cos2t$. Die gedämpfte Schwingung ist der Schatten einer Spirale.\n\n**Warum darf man Real- und Imaginärteil trennen?** $A$ ist reell. Setzt du $\\vec x=\\vec x_1+i\\vec x_2$ ein, muss der reelle Teil der Gleichung für sich stimmen und der imaginäre auch. Aus einer komplexen Lösung werden zwei reelle.\n\n**Darum** kommen komplexe Eigenwerte immer im Paar $\\alpha\\pm i\\beta$ vor, und eines von beiden reicht zum Rechnen.",
+   "info": "Test: Frage 12 · Klausur"
+  },
+  {
+   "id": "DV06",
+   "gruppe": "Aufbau der Lösungen",
+   "frage": "Warum hat eine DGL $n$-ter Ordnung genau $n$ freie Konstanten?",
+   "antwort": "**Weil du beim Start genau $n$ Dinge frei wählen kannst. Danach läuft alles von allein.**\n\n**Wurf eines Balls:** $x''=-g$. Du entscheidest, **wo** er startet und **wie schnell** er losfliegt. Zwei Zahlen. Die Beschleunigung entscheidest du nicht, die gibt die DGL vor.\n\n$$x=-\\tfrac g2t^2+v_0t+x_0$$\n\n**Jedes Integrieren bringt eine Konstante mit.** Von $x''$ zu $x$ musst du zweimal integrieren, also zwei Konstanten.\n\n**Die Sprache der linearen Algebra:** Die Lösungen einer linearen homogenen DGL bilden einen Vektorraum der Dimension $n$. Ein Fundamentalsystem ist eine Basis davon. Die Konstanten $c_1,\\dots,c_n$ sind die Koordinaten.\n\n**Daraus folgt sofort**, was in der Klausur als Falle kommt:\n\n- Ordnung 3 mit nur $x(0)=1$: zwei Freiheiten übrig, unendlich viele Lösungen.\n- Ordnung 2 mit $x(0),x'(0),x''(0)$: zu viel verlangt, meist keine Lösung.",
+   "info": "Klausur SS18, 2022"
+  },
+  {
+   "id": "DV07",
+   "gruppe": "Aufbau der Lösungen",
+   "frage": "Warum ist die allgemeine Lösung immer „homogen + partikulär“? Und warum ist das genau wie bei linearen Gleichungssystemen?",
+   "antwort": "**Zwei Lösungen derselben Gleichung unterscheiden sich nur um etwas, das die Gleichung nicht bemerkt.**\n\nLösen $x$ und $x_p$ beide $x'+x=2$, dann gilt für den Unterschied $d=x-x_p$: $\\;d'+d=2-2=0$. Der Unterschied ist homogen. Also ist **jede** Lösung $x_p$ plus etwas Homogenes.\n\n| | $A\\vec x=\\vec b$ | $x'+x=2$ |\n|---|---|---|\n| unsichtbar | Kern von $A$ | $Ce^{-t}$ |\n| eine Lösung | $\\vec x_p$ | $2$ |\n| alle | $\\vec x_p+$ Kern | $2+Ce^{-t}$ |\n\nEs ist derselbe Satz, weil Ableiten **linear** ist, wie eine Matrix: $(x+y)'=x'+y'$.\n\n![Alle Lösungen laufen auf die partikuläre Lösung zu](img/dk-verschoben.svg)\n\n**Anschaulich:** $x_p$ ist der Dauerzustand, den die Störung erzwingt. $x_h$ ist die Erinnerung an den Start. Hier verblasst sie mit $e^{-t}$.\n\n**Darum** setzt du Anfangswerte erst in die **ganze** Summe ein: Der Start betrifft den Abstand zu $x_p$, nicht $x_h$ allein.",
+   "info": "in jeder Klausur"
+  },
+  {
+   "id": "DV08",
+   "gruppe": "Aufbau der Lösungen",
+   "frage": "Was bedeutet „linear“ anschaulich, und warum darf man bei nichtlinearen DGL keine Lösungen addieren?",
+   "antwort": "**Linear heißt: Ursachen stören sich nicht gegenseitig.** Zwei Anstöße zusammen wirken wie die Summe der einzelnen Wirkungen. Doppelter Anstoß, doppelte Antwort.\n\n**Nichtlinear:** Die Lösung beeinflusst ihre eigene Regel. $x=\\frac1{1-t}$ löst $x'=x^2$. Verdopple sie:\n\n- links: $(2x)'=2x^2$\n- rechts: $(2x)^2=4x^2$\n\nPasst nicht. Das Quadrat merkt, dass mehr da ist.\n\n**Was du der Linearität alles verdankst:**\n\n- Ein paar Bausteine (Fundamentalsystem) ergeben alle Lösungen.\n- Störterme einzeln behandeln und addieren: $e^{3t}+t$ gibt zwei kleine Ansätze.\n- Laplace, Faltung und die Reihen bei PDE funktionieren nur deshalb.\n\n**Und bei Nichtlinearem?** Da gibt es keine allgemeine Formel. Man trennt die Variablen, oder man schaut nur in die Nähe eines Gleichgewichts, denn dort ist fast alles linear.",
+   "fehler": [
+    "„Linear“ mit „die Lösung ist eine Gerade“ verwechseln. Lösungen linearer DGL sind meist e-Funktionen."
+   ],
+   "info": "Klausur WS15/16 (wahr/falsch)"
+  },
+  {
+   "id": "DV09",
+   "gruppe": "Aufbau der Lösungen",
+   "frage": "Warum funktioniert die Variation der Konstanten? Es klingt widersprüchlich: Eine Konstante, die sich ändert.",
+   "antwort": "**Man schreibt die gesuchte Lösung einfach in einer günstigen Verpackung: $x=C(t)\\,e^{A(t)}$.**\n\nDas geht immer, denn $e^{A}$ ist nie null. Es ist also keine Annahme, sondern nur eine Umbenennung.\n\nDer Gewinn kommt beim Ableiten mit der Produktregel:\n\n$$x'=C'e^A+\\underbrace{C\\,a\\,e^A}_{=\\,a\\,x}$$\n\nDer zweite Teil ist genau $a(t)x$ und hebt sich mit der DGL weg. Übrig bleibt $C'e^A=b$. Da steht kein $C$ mehr, nur noch integrieren.\n\n**Bild mit Geld:** Das Konto wächst mit Zinsen, $e^{A}$. Die Störung $b$ sind Einzahlungen. $C(t)$ zählt alle Einzahlungen, aber auf den Starttag **zurückgerechnet**: deshalb $b\\,e^{-A}$. Am Ende verzinst $e^{A}$ alles gemeinsam.\n\n**Systeme und höhere Ordnung:** gleicher Gedanke, die Verpackung heißt dann $W(t)\\,\\vec c(t)$.\n\n**Stärke:** Klappt für **jede** stetige Störung, auch $\\frac1t$ oder $\\tan t$. Der Ansatz vom Typ der rechten Seite kann nur Polynome, $e$, $\\sin$, $\\cos$.",
+   "info": "Vorlesung 1, 5 und 6"
+  },
+  {
+   "id": "DV10",
+   "gruppe": "Aufbau der Lösungen",
+   "frage": "Was prüft die Wronski-Determinante wirklich? Und warum reicht ein einziger Zeitpunkt?",
+   "antwort": "**Sie prüft, ob du mit deinen Lösungen jeden Startwert treffen kannst.**\n\nAnfangswert einsetzen heißt: $W(t_0)\\,\\vec c=\\vec x_0$. Das ist ein lineares Gleichungssystem. Es ist genau dann für jedes $\\vec x_0$ lösbar, wenn $\\det W(t_0)\\neq0$.\n\n**Warum reicht ein Zeitpunkt?** Angenommen, die Spalten sind bei $t_0$ abhängig: $c_1\\vec x_1(t_0)+c_2\\vec x_2(t_0)=\\vec0$. Dann startet die Lösung $c_1\\vec x_1+c_2\\vec x_2$ bei null. Aus null kommt sie nie heraus, denn die Nulllösung hat denselben Start, und die Lösung ist eindeutig. Also sind beide **für alle Zeiten** abhängig.\n\nAnders gesagt: **Unabhängigkeit entscheidet sich beim Start und bleibt dann.**\n\n**Als Formel:** $\\det W(t)=\\det W(t_0)\\cdot e^{\\int_{t_0}^t\\text{Spur}\\,A}$. Wieder eine e-Funktion, und die ist nie null.\n\n**Wichtig:** Das gilt nur für **Lösungen**. Darum kommt erst das Einsetzen, dann die Determinante.",
+   "info": "Test: Frage 7 · Klausur"
+  },
+  {
+   "id": "DV11",
+   "gruppe": "Der geheimnisvolle Faktor t",
+   "frage": "Doppelte Nullstelle, Hauptvektor, Resonanz, doppelter Pol: Warum taucht jedes Mal ein Faktor $t$ auf?",
+   "antwort": "**Weil viermal dasselbe passiert: Etwas wird in seinem eigenen Takt angetrieben.**\n\n**Das Urbild** ist $x'=ax+e^{at}$. Die Störung hat genau die Form der homogenen Lösung. Variation der Konstanten:\n\n$$C'(t)=e^{at}\\cdot e^{-at}=1$$\n\n$$C=t\\;\\Rightarrow\\;x=t\\,e^{at}$$\n\nDie e-Funktionen kürzen sich weg, es wird nur noch $1$ integriert. **Daher kommt das $t$.**\n\n| Wo? | Wer treibt wen? |\n|---|---|\n| **Resonanz** | Störung $e^{at}$ treibt ein System mit Nullstelle $a$ |\n| **doppelte Nullstelle** | erste Stufe liefert $e^{at}$ und treibt die zweite, gleiche Stufe |\n| **Hauptvektor** | Anteil von $\\vec h$ läuft mit $e^{\\lambda t}$ und speist den von $\\vec v$ |\n| **doppelter Pol** | $\\frac1{s-a}\\cdot\\frac1{s-a}$: Antwort $e^{at}$ auf Antrieb $e^{at}$ |\n\n**Dreifach?** Dann wird noch einmal integriert: aus $1$ wird $t$, aus $t$ wird $\\frac{t^2}2$.\n\n**Und der Gegenfall:** Kein $t$, wenn die Teile sich **nicht** antreiben. Zwei echte Eigenvektoren zum selben Eigenwert laufen getrennt nebeneinander.",
+   "fehler": [
+    "Vier einzelne Regeln auswendig lernen. Es ist eine: gleicher Takt gibt mal $t$, je Wiederholung einmal."
+   ],
+   "info": "wichtigste Karte für HO, SYS, LAP"
+  },
+  {
+   "id": "DV12",
+   "gruppe": "Der geheimnisvolle Faktor t",
+   "frage": "Kann man das $t$ in $t\\,e^{\\lambda t}$ auch sehen? Was passiert, wenn zwei Eigenwerte **fast** gleich sind?",
+   "antwort": "**Ja: $t\\,e^{\\lambda t}$ ist der Grenzfall von zwei fast gleichen e-Funktionen.**\n\nMit Eigenwerten $-1$ und $-1-h$ ist auch dies eine Lösung:\n\n$$\\frac{e^{-t}-e^{-(1+h)t}}h$$\n\nFür $h\\to0$ nähert sich die Kurve $t\\,e^{-t}$:\n\n![Differenz zweier e-Funktionen nähert sich t mal e hoch minus t](img/dk-fast-gleich.svg)\n\n**Warum braucht man sie?** Bei $h=0$ werden die beiden Lösungen $e^{-t}$ und $e^{-(1+h)t}$ gleich. Eine Basisfunktion geht verloren. Der Unterschied zwischen ihnen, passend vergrößert, überlebt als $t\\,e^{-t}$.\n\n**Beruhigend:** Die Natur macht keinen Sprung. Ob zwei Zerfallskonstanten $1{,}00$ und $1{,}01$ oder genau gleich sind, sieht man der Kurve nicht an. Nur die Formel wechselt die Gestalt.\n\n**Form:** $t$ gewinnt am Anfang (steigt), $e^{-t}$ gewinnt am Ende (fällt). Das Maximum liegt bei $t=1$.",
+   "info": "Bild zum Merken"
+  },
+  {
+   "id": "DV13",
+   "gruppe": "Der geheimnisvolle Faktor t",
+   "frage": "Was ist Resonanz im echten Leben, und wächst die Lösung dabei immer ins Unendliche?",
+   "antwort": "**Schaukel:** Schiebst du immer im richtigen Moment, kommt jeder Schubs oben drauf. Schiebst du in einem anderen Takt, bremst du genauso oft, wie du hilfst.\n\n![Antrieb im eigenen Takt und in einem anderen Takt](img/dk-resonanz.svg)\n\n**Ohne Reibung:** $x''+4x=8\\cos2t$ hat Nullstellen $\\pm2i$, der Antrieb hat denselben Takt. $x_p=2t\\sin2t$. Die Ausschläge wachsen gleichmäßig mit $t$, ohne Ende.\n\n**Aber nicht immer!** Resonanz heißt nur „Faktor $t$“. Steht eine fallende e-Funktion daneben, gewinnt sie:\n\n$$\\begin{aligned}&x''+2x'+5x=4e^{-t}\\cos2t\\\\&x_p=t\\,e^{-t}\\sin2t\\to0\\end{aligned}$$\n\n**Prüfregel:** Der Exponent der Störung, $a+i\\omega$, muss **komplett** eine Nullstelle sein, Realteil und Imaginärteil. $e^{-t}$ allein trifft $-1\\pm2i$ nicht. $\\cos2t$ allein auch nicht.\n\n**Technik:** Deshalb baut man Dämpfer ein. Mit Reibung liegt die Nullstelle nie genau auf $\\pm i\\omega$, und die Ausschläge bleiben endlich.",
+   "fehler": [
+    "„Resonanz heißt unbeschränkt“. Das gilt nur, wenn der Realteil nicht negativ ist."
+   ],
+   "info": "Klausur: 7 von 8 mit Störterm"
+  },
+  {
+   "id": "DV14",
+   "gruppe": "Was macht Laplace eigentlich?",
+   "frage": "Was macht die Laplace-Transformation eigentlich? Wozu der Umweg?",
+   "antwort": "**Sie ist ein Wörterbuch. Man übersetzt die DGL in eine Sprache, in der Ableiten nur Malnehmen ist, rechnet dort, und übersetzt zurück.**\n\n![Weg über den Bildbereich](img/dk-laplace-weg.svg)\n\nEin Umweg wie beim Logarithmus: Früher hat man so aus Malnehmen Addieren gemacht.\n\n**Was bedeutet $F(s)$?** Man vergleicht $f$ mit einer abklingenden Kurve $e^{-st}$ und misst die gemeinsame Fläche, für jedes $s$ einmal. Aus diesen Messwerten lässt sich $f$ eindeutig zurückgewinnen (Eindeutigkeitssatz).\n\n**Drei Vorteile gegenüber dem normalen Weg:**\n\n1. Anfangswerte sind von Anfang an eingebaut. Kein $c_1,c_2$ am Ende.\n2. Homogen und partikulär in **einem** Rechengang.\n3. Schalter und Stöße ($u_\\tau$, $\\delta_\\tau$) sind nur ein Faktor $e^{-\\tau s}$. Ohne Laplace müsstest du das Problem in Abschnitte zerlegen.\n\n**Nachteil:** Geht nur linear mit konstanten Koeffizienten (bis auf Sonderfälle).",
+   "info": "Klausur: 12 von 13"
+  },
+  {
+   "id": "DV15",
+   "gruppe": "Was macht Laplace eigentlich?",
+   "frage": "Warum wird aus Ableiten ein Malnehmen mit $s$, und warum steht da noch $-x(0)$?",
+   "antwort": "**Laplace baut $f$ aus e-Funktionen $e^{st}$ zusammen. Und die werden beim Ableiten nur mit $s$ malgenommen.** Wieder derselbe Grund wie beim Ansatz $e^{\\lambda t}$.\n\n**Rechnung:** partielle Integration schiebt die Ableitung von $x$ auf $e^{-st}$.\n\n$$\\int_0^\\infty x'e^{-st}dt=\\Big[x\\,e^{-st}\\Big]_0^\\infty+s\\int_0^\\infty x\\,e^{-st}dt$$\n\n- oben ($t\\to\\infty$): $0$, weil $e^{-st}$ gewinnt\n- unten ($t=0$): $-x(0)$\n- Rest: $s\\,X(s)$\n\n**Anschaulich zum $-x(0)$:** Laplace sieht nur $t\\ge0$. Der Startwert kommt aus der Zeit davor, also muss er als Extra-Information hinein.\n\n**Interessant:** Bring $-x(0)$ auf die andere Seite. Dann steht dort $+x(0)$, und das sieht genauso aus wie ein Stoß $x(0)\\,\\delta_0$. Ein Startwert ist für Laplace ein Stoß im ersten Moment.\n\n**Zweimal ableiten** heißt zweimal anwenden: $s\\,(sX-x(0))-x'(0)$.",
+   "fehler": [
+    "$+x(0)$ auf der linken Seite schreiben. Das Minus kommt von der unteren Grenze."
+   ],
+   "info": "Vorlesung 9 · Klausur"
+  },
+  {
+   "id": "DV16",
+   "gruppe": "Was macht Laplace eigentlich?",
+   "frage": "Nullstellen, Eigenwerte, Pole: Warum ist das dreimal dasselbe?",
+   "antwort": "**Alle drei sind die Exponenten, in denen das System von sich aus schwingt, wächst oder abklingt.**\n\nNimm $x''+3x'+2x=0$ und geh drei Wege:\n\n| Weg | Gleichung | Ergebnis |\n|---|---|---|\n| Ansatz $e^{\\lambda t}$ | $\\lambda^2+3\\lambda+2=0$ | $-1,-2$ |\n| als System | $\\det(A-\\lambda I)=0$ | $-1,-2$ |\n| Laplace | Nenner $s^2+3s+2=0$ | $-1,-2$ |\n\nImmer dasselbe Polynom, weil immer dasselbe $e^{-t}$ und $e^{-2t}$ dahintersteckt.\n\n**Was du davon hast:** Du kannst die Form der Lösung **vorhersagen**, bevor du rechnest.\n\n| Pol von $X(s)$ | Term in $x(t)$ |\n|---|---|\n| $s=-3$ | $e^{-3t}$ |\n| $s=-3$ doppelt | auch $t\\,e^{-3t}$ |\n| $s=-1\\pm2i$ | $e^{-t}\\cos2t,\\;e^{-t}\\sin2t$ |\n| $s=0$ | Konstante |\n\n**Die Partialbruchzerlegung** bestimmt dann nur noch die Zahlen davor. Kommt bei dir ein anderer Exponent heraus, hast du dich verrechnet.",
+   "info": "spart Zeit bei jeder Kontrolle"
+  },
+  {
+   "id": "DV17",
+   "gruppe": "Was macht Laplace eigentlich?",
+   "frage": "Was macht ein Dirac-Stoß mit der Lösung? Warum springt sie einmal und einmal nicht?",
+   "antwort": "**Ein Stoß gibt schlagartig eine feste Menge ab. Es springt immer die Größe, die eine Ableitung unter der höchsten steht.**\n\n![Sprung bei erster Ordnung, Knick bei zweiter Ordnung](img/dk-dirac.svg)\n\n**1. Ordnung**, $x'+2x=3\\delta_1$: wie ein Becherglas, das du auf einmal in den Kessel kippst. Die Konzentration **springt** bei $t=1$ um genau $3$, danach klingt sie ab.\n\n**2. Ordnung**, $x''+\\dots=3\\delta_1$: ein Hammerschlag. Der Ort kann nicht springen, aber die **Geschwindigkeit** springt um $3$. Die Kurve bekommt einen Knick.\n\n**Mathematisch:** Integriere die DGL über den winzigen Moment des Stoßes. Nur $\\int x'=$ Sprung von $x$ (bzw. $\\int x''=$ Sprung von $x'$) kann endlich groß werden, alle anderen Terme haben keine Zeit.\n\n**Gute Kontrolle in der Klausur:** Setz $t=1$ in beide Teile deiner Lösung ein. Stimmt die Sprunghöhe mit dem Faktor vor $\\delta$ überein?\n\n**Im Gegensatz dazu** ist ein Schalter $u_1(t)$ sanfter: Bei 1. Ordnung gibt er nur einen Knick.",
+   "info": "Klausur: 8 von 13, zuletzt 2022"
+  },
+  {
+   "id": "DV18",
+   "gruppe": "Was macht Laplace eigentlich?",
+   "frage": "Was rechnet eine Faltung anschaulich aus?",
+   "antwort": "**Sie addiert die Nachwirkungen von allem, was bisher passiert ist.**\n\nStell dir die Störung $h$ als viele kleine Stöße vor. Ein Stoß zur Zeit $\\tau$ wirkt noch nach, und zwar so stark, wie es die Impulsantwort $K$ nach der Wartezeit $t-\\tau$ sagt:\n\n$$x(t)=\\int_0^t\\underbrace{h(\\tau)}_{\\text{Stoß damals}}\\cdot\\underbrace{K(t-\\tau)}_{\\text{Rest davon heute}}d\\tau$$\n\n![Einzelne Stöße, ihre Nachwirkungen und die Summe](img/dk-faltung.svg)\n\n**Kaffee-Beispiel:** Jede Tasse wirkt ab dem Trinken und klingt dann ab. Der Koffeinspiegel jetzt ist die Summe aller Reste.\n\n**Darum $t-\\tau$:** Es zählt nur, wie lange etwas her ist. **Darum die Grenze $t$:** Die Zukunft wirkt nicht zurück.\n\n**Und im Bildbereich** wird daraus ein einfaches Produkt $H(s)\\cdot K(s)$. Deshalb ist Faltung nicht dasselbe wie Malnehmen von $f$ und $g$.\n\n**Verwandt:** Variation der Konstanten bei konstanten Koeffizienten **ist** diese Faltung.",
+   "fehler": [
+    "$f*g$ als $f\\cdot g$ lesen."
+   ],
+   "info": "Klausur: 9 von 13 (auch wahr/falsch)"
+  },
+  {
+   "id": "DV19",
+   "gruppe": "Stabil, instabil, explodiert",
+   "frage": "Was heißt „stabil“ anschaulich? Woran denkst du dabei am besten?",
+   "antwort": "**Stupse das System im Gleichgewicht leicht an und schau, was passiert.**\n\n![Kugel in der Schale, auf der Ebene und auf dem Berg](img/dk-kugel.svg)\n\n- **Schale mit Reibung:** Die Kugel kommt zurück. **Asymptotisch stabil**, alle Realteile negativ.\n- **Schale ohne Reibung:** Sie pendelt ewig, bleibt aber in der Nähe. **Stabil**, Eigenwerte $\\pm i\\omega$.\n- **Berggipfel:** Der kleinste Stups genügt, und sie rollt weg. **Instabil**, ein Realteil ist positiv.\n\nIn **allen** drei Fällen ist die Ruhelage ein Gleichgewicht, $\\vec F=\\vec 0$. Gleichgewicht allein sagt also nichts über Stabilität.\n\n**Sattel:** Pass im Gebirge. In einer Richtung rollt sie zurück, in der anderen weg. Das genügt für instabil.\n\n**Warum Realteil?** Die Abweichung verhält sich wie $e^{\\lambda t}$. Negativer Realteil heißt, der Stups verklingt.\n\n**In der Anlage:** Ein Betriebspunkt muss asymptotisch stabil sein, sonst entfernt ihn die kleinste Schwankung. Wenn nicht, braucht man eine Regelung.",
+   "info": "Klausur: 13 von 13"
+  },
+  {
+   "id": "DV20",
+   "gruppe": "Stabil, instabil, explodiert",
+   "frage": "Warum darf man ein nichtlineares System am Gleichgewicht durch ein lineares ersetzen? Und warum schweigt der Satz bei Realteil 0?",
+   "antwort": "**Aus der Nähe sieht jede glatte Funktion wie eine Gerade aus.** Die Jacobi-Matrix ist diese Gerade in mehreren Richtungen, also der erste Taylor-Term.\n\nLiegt die Abweichung bei $0{,}01$, dann sind quadratische Terme bei $0{,}0001$. Der lineare Teil ist hundertmal stärker und bestimmt allein, wohin es geht.\n\n![Gedämpftes Pendel: um die Ruhelagen Strudel, dazwischen Sättel](img/dk-pendel.svg)\n\n**Im Bild** (gedämpftes Pendel) sehen die Bahnen um $(0,0)$ aus wie ein linearer Strudel und um $(\\pi,0)$ wie ein linearer Sattel.\n\n**Bei Realteil $0$** zieht der lineare Teil weder hin noch weg. Dann entscheiden die kleinen Terme, die man weggelassen hat:\n\n- $x'=-x^3$: läuft zurück zur $0$, stabil\n- $x'=+x^3$: läuft weg, instabil\n\nBeide haben dieselbe Linearisierung $x'=0$. Sie **kann** also keine Antwort geben. „Keine Aussage möglich“ ist hier die volle und richtige Antwort.\n\n**Manchmal hilft** dann eine Erhaltungsgröße, wie beim Räuber-Beute-Modell.",
+   "info": "Klausur WS14/15, WS15/16"
+  },
+  {
+   "id": "DV21",
+   "gruppe": "Stabil, instabil, explodiert",
+   "frage": "Warum kann die Lösung einer nichtlinearen DGL in endlicher Zeit „explodieren“, die einer linearen aber nicht?",
+   "antwort": "**Es kommt darauf an, ob sich das Wachstum selbst beschleunigt.**\n\n**Linear**, $x'=x$: Doppelt so viel da, doppelt so schnell. Die Verdopplung dauert **immer gleich lang**, $\\ln2\\approx0{,}69$. Man wird riesig, aber zu jeder Zeit endlich.\n\n**Nichtlinear**, $x'=x^2$, $x(0)=1$: Doppelt so viel da, **viermal** so schnell. Jede Verdopplung braucht nur halb so lange wie die vorige:\n\n$$\\tfrac12+\\tfrac14+\\tfrac18+\\dots=1$$\n\nNach Zeit $1$ sind unendlich viele Verdopplungen geschafft. Die Lösung $\\frac1{1-t}$ hat dort ihren Pol.\n\n![e hoch t bleibt endlich, 1/(1−t) hat einen Pol](img/dk-explosion.svg)\n\n**Deshalb:**\n\n- **Linear** mit stetigen Koeffizienten: Lösung auf dem ganzen Intervall, garantiert, ohne Rechnen.\n- **Nichtlinear:** Intervall erst aus der fertigen Lösung ablesen.\n- **Ausnahme:** Nichtlinear, aber zwischen zwei konstanten Lösungen eingesperrt (Logistik)? Dann kann auch nichts explodieren.",
+   "info": "Klausur: Definitionsbereich 4 von 13"
+  },
+  {
+   "id": "DV22",
+   "gruppe": "Das steckt in der Verfahrenstechnik",
+   "frage": "Rührkessel: Wie entsteht daraus eine DGL, und was bedeuten die Teile der Lösung?",
+   "antwort": "Kessel mit Volumen $V$, Zulauf und Ablauf $q$, Zulaufkonzentration $c_{ein}$, ideal gerührt.\n\n![Rührkessel mit Zulauf und Ablauf](img/dk-ruehrkessel.svg)\n\n**Bilanz:** Änderung = rein − raus.\n\n$$V\\,c'=q\\,c_{ein}-q\\,c$$\n\n$$c'=\\frac{c_{ein}-c}{\\tau},\\quad\\tau=\\frac Vq$$\n\n$$c=\\underbrace{c_{ein}}_{x_p}+\\underbrace{(c_0-c_{ein})\\,e^{-t/\\tau}}_{x_h}$$\n\n- **Partikulär** = Dauerbetrieb = Gleichgewichtspunkt.\n- **Homogen** = Auswaschen des Anfangszustands. Nach $3\\tau$ sind $95\\,\\%$ geschafft.\n- **Eigenwert** $-\\frac1\\tau$: negativ, also stabil. Großer Kessel, kleiner Durchfluss: träge.\n\n**Zwei gleiche Kessel hintereinander:** doppelter Eigenwert $-\\frac1\\tau$ mit nur einem Eigenvektor, weil der erste den zweiten im eigenen Takt speist. Ein Stoß Farbstoff ergibt im zweiten Kessel $c\\sim t\\,e^{-t/\\tau}$. Da ist der **Faktor $t$** ganz handfest: Es muss erst ankommen, dann wäscht es aus.\n\n**Farbstoffstoß = Dirac.** Die Antwort darauf heißt in der Verfahrenstechnik Verweilzeitverteilung. Mathematisch ist es die Green'sche Funktion.",
+   "info": "so kommt DGL in Reaktionstechnik vor"
+  },
+  {
+   "id": "DV23",
+   "gruppe": "Das steckt in der Verfahrenstechnik",
+   "frage": "Was haben Abkühlen, Rührkessel, Zerfall und Kondensator gemeinsam?",
+   "antwort": "**Dieselbe DGL. „Je weiter weg vom Endwert, desto schneller dorthin.“**\n\n$$\\begin{aligned}x'&=-k\\,(x-x_\\infty)\\\\x&=x_\\infty+(x_0-x_\\infty)\\,e^{-kt}\\end{aligned}$$\n\n![Abkühlkurve mit Umgebungstemperatur als Endwert](img/dk-abkuehlung.svg)\n\n| Vorgang | Endwert $x_\\infty$ | $k$ |\n|---|---|---|\n| Abkühlen | Umgebung $T_U$ | $\\frac{\\alpha A}{m c_p}$ |\n| Rührkessel | Zulauf $c_{ein}$ | $\\frac qV$ |\n| Zerfall | $0$ | $k$ |\n| Kondensator | $U_0$ | $\\frac1{RC}$ |\n\n**Hinschreiben ohne Rechnen:** Endwert plus Anfangsabstand mal e-Funktion.\n\n**Beispiel:** Kaffee $80\\,$°C, Raum $20\\,$°C, nach $10$ min $50\\,$°C. Der Abstand hat sich von $60$ auf $30$ halbiert, also ist die Halbwertszeit $10$ min. Nach $20$ min: Abstand $15$, also $35\\,$°C.\n\n**DGL-Wörter dazu:** linear, inhomogen, separabel, autonom. $x_\\infty$ ist konstante Lösung, partikuläre Lösung und stabiles Gleichgewicht in einem.",
+   "fehler": [
+    "Die Temperatur selbst halbieren statt den **Abstand** zur Umgebung."
+   ],
+   "info": "kommt auch in Thermo und EIS"
+  },
+  {
+   "id": "DV24",
+   "gruppe": "Das steckt in der Verfahrenstechnik",
+   "frage": "Reaktionsfolge $A\\to B\\to C$: Was haben Eigenwerte mit Geschwindigkeitskonstanten zu tun?",
+   "antwort": "$$\\begin{aligned}a'&=-k_1a\\\\b'&=k_1a-k_2b\\end{aligned}\\qquad A=\\begin{pmatrix}-k_1&0\\\\k_1&-k_2\\end{pmatrix}$$\n\n**Dreiecksmatrix**, also stehen die Eigenwerte auf der Diagonalen: $-k_1$ und $-k_2$. Die Geschwindigkeitskonstanten **sind** (bis aufs Minus) die Eigenwerte.\n\n![Konzentrationen von A, B und C über der Zeit](img/dk-abc.svg)\n\n$$b=\\frac{k_1a_0}{k_2-k_1}\\big(e^{-k_1t}-e^{-k_2t}\\big)$$\n\n- **Dreieck heißt:** $A$ weiß nichts von $B$. Man löst von oben nach unten.\n- **$k_1=k_2$:** Der Nenner wird null. Dann gibt es nur einen Eigenvektor, und es wird $b=k\\,a_0\\,t\\,e^{-kt}$.\n- **Langsamster Schritt bestimmt das Tempo:** Für große $t$ bleibt der Eigenwert, der am nächsten bei $0$ liegt.\n\n**Eigenwert $0$:** Nimmst du $C$ dazu, kommt ein Eigenwert $0$ dazu. Er steht für das, was sich nie ändert: Die Gesamtmenge $a+b+c$ bleibt. Bei $A\\rightleftharpoons B$ ist es genauso.\n\nErhaltung erkennt man also an Eigenwert $0$.",
+   "info": "Dreiecksmatrix: Klausur WS17/18, 2022"
+  },
+  {
+   "id": "DV25",
+   "gruppe": "Das steckt in der Verfahrenstechnik",
+   "frage": "Feder mit Dämpfer, $m x''+d x'+k x=0$: Wie hängen die drei Schwingungsfälle mit den Nullstellen zusammen?",
+   "antwort": "$m\\lambda^2+d\\lambda+k=0$. Das Vorzeichen unter der Wurzel, $d^2-4mk$, entscheidet:\n\n![Schwingfall, aperiodischer Grenzfall und Kriechfall](img/dk-schwinger.svg)\n\n| $d^2-4mk$ | Nullstellen | Verhalten |\n|---|---|---|\n| $<0$ | $\\alpha\\pm i\\omega$ | schwingt und klingt ab |\n| $=0$ | doppelt reell | schnellste Rückkehr ohne Schwingen |\n| $>0$ | zwei reelle | kriecht langsam zurück |\n\n**Der Grenzfall** $(c_1+c_2t)\\,e^{\\lambda t}$ ist die doppelte Nullstelle, also wieder der Faktor $t$.\n\n**Jede Reibung** ($d>0$) macht alle Realteile negativ: asymptotisch stabil. Ohne Reibung ($d=0$) ist $\\lambda=\\pm i\\sqrt{k/m}$: stabil, pendelt ewig.\n\n**Übersetzung in die Phasenebene** $(x,x')$: schwingen = Strudel, kriechen = Knoten, keine Reibung = Zentrum.\n\n**Dieselbe DGL** beschreibt Stoßdämpfer, Schwingkreis, Pendel (kleine Ausschläge) und einen geregelten Füllstand.",
+   "nachfragen": [
+    {
+     "f": "Warum kriecht ein stark gedämpfter Schwinger langsamer als der Grenzfall?",
+     "a": "Eine der beiden reellen Nullstellen rückt an $0$ heran. Beispiel $\\lambda^2+5\\lambda+1$: $-0{,}21$ und $-4{,}79$. Die langsame, $e^{-0{,}21t}$, bestimmt das Ende."
+    }
+   ],
+   "info": "Vorlesung 6 und 8 · Blatt 8"
+  },
+  {
+   "id": "DV26",
+   "gruppe": "Ausblick partielle DGL",
+   "frage": "Wärmeleitung $u_t=u_{xx}$ im Stab: Warum Produktansatz, und warum sind nur bestimmte $\\lambda$ erlaubt?",
+   "antwort": "**Idee:** Such Temperaturprofile, die ihre **Form behalten** und nur kleiner werden: $u=X(x)\\cdot T(t)$. Einsetzen und trennen:\n\n$$\\frac{T'}{T}=\\frac{X''}{X}=\\lambda$$\n\n**Warum konstant?** Links steht nur $t$, rechts nur $x$. Änderst du $x$, bleibt die linke Seite stehen, also darf sich auch die rechte nicht ändern. Aus einer PDE werden **zwei gewöhnliche** DGL.\n\n**Warum nicht jedes $\\lambda$?** An den Enden soll $u=0$ sein. Wie bei einer Gitarrensaite passen nur Wellen mit Nullstellen genau an den Enden: $\\sin x,\\sin2x,\\sin3x,\\dots$ Dazu gehört $\\lambda=-n^2$.\n\n![Erlaubte Formen im Stab und wie schnell sie verschwinden](img/dk-stab.svg)\n\n**Jede Form stirbt in ihrem eigenen Tempo**, $e^{-n^2t}$. Zackiges verschwindet schnell, das breite $\\sin x$ bleibt am längsten.\n\n**Am Ende addieren** (linear!): Die **Randbedingung** wählt die Formen aus, die **Anfangsbedingung** sagt, wie viel von jeder.\n\nDas ist dasselbe Muster wie bei Systemen: Formen $X_n$ statt Eigenvektoren, $-n^2$ statt Eigenwerte.",
+   "fehler": [
+    "Erst die Anfangsbedingung einsetzen. Sie kommt zuletzt."
+   ],
+   "info": "kommt voraussichtlich noch · 10 von 13"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "art": "weglassen",
+ "id": "dgl-weglassen",
+ "name": "Kannst du weglassen",
+ "punkte": [
+  {
+   "was": "Ansatz vom Typ der rechten Seite und partielle DGL, aber **nur für den Zwischentest**",
+   "warum": "Kommen in Vorlesung 1–10 nicht vor. Für die Klausur sind beide Pflicht, sobald sie behandelt wurden."
+  },
+  {
+   "was": "Bessel-Funktionen $J_n$",
+   "warum": "Nur einzelne wahr/falsch-Aussagen (WS13/14 und WS14/15), seitdem nie. In Vorlesung 1–10 nicht erwähnt."
+  },
+  {
+   "was": "Fourier-Transformation und Fourier-Integral",
+   "warum": "Kam nur in der Klausur eines anderen Moduls vor."
+  },
+  {
+   "was": "Fourierreihen mit Integralen ausrechnen",
+   "warum": "Die Anfangsbedingung bestand in allen 13 Klausuren aus wenigen fertigen Sinus- oder e-Termen. Du vergleichst nur Koeffizienten."
+  },
+  {
+   "was": "Exakte DGL, Riccati, Clairaut, Euler-Cauchy-Ansatz, Potenzreihenansatz",
+   "warum": "Stehen in vielen Büchern und Videos, kamen aber in keiner der 13 Klausuren und in keiner Vorlesung 1–10 vor."
+  },
+  {
+   "was": "Beweise aus der Vorlesung (Existenz- und Eindeutigkeitssatz, Konvergenz des Euler-Verfahrens, geschlossene Bahnen bei Lotka-Volterra)",
+   "warum": "Nie gefragt. Du musst die Sätze **anwenden** und die Voraussetzungen nennen."
+  },
+  {
+   "was": "Exponentielle Ordnung mit konkreten Zahlen $C$ und $\\gamma$ nachweisen",
+   "warum": "Nur eine Tutoriumsaufgabe. Es reicht zu wissen: Polynome, $\\sin$, $\\cos$, $e^{at}$ ja, $e^{t^2}$ nein."
+  },
+  {
+   "was": "Tabellenzeile mit der Gammafunktion $\\Gamma$ (nicht ganze Potenzen $t^a$)",
+   "warum": "Steht in der Tabelle der Vorlesung, kam aber nie vor. $t^n$ mit $n!$ genügt."
+  },
+  {
+   "was": "Die Laplace-Tabelle herleiten",
+   "warum": "Nur die Herleitung von $\\frac1{s-a}$ und vom Ableitungssatz lohnt sich zum Verstehen. Den Rest schreibst du aufs Blatt."
+  },
+  {
+   "was": "Determinanten und Eigenwerte von $4\\times4$-Matrizen",
+   "warum": "Größer als $3\\times3$ wurde es nie. Seit 2018 sind auch die $3\\times3$-Matrizen Dreiecks- oder Blockmatrizen."
+  },
+  {
+   "was": "Volle $3\\times3$-Matrizen immer wieder durchrechnen",
+   "warum": "Typisch 2014 bis 2016, seitdem nicht mehr. Zwei, drei Stück für den Hauptvektor genügen."
+  },
+  {
+   "was": "Phasenporträts genau zeichnen",
+   "warum": "Es ging immer ums **Zuordnen** oder Begründen. Form, Pfeilrichtung und Drehsinn reichen."
+  },
+  {
+   "was": "Andere numerische Verfahren (Heun, Runge-Kutta)",
+   "warum": "In Vorlesung 1–10 steht nur das Euler-Verfahren."
+  }
+ ]
+}

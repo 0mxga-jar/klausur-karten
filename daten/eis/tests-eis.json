@@ -1,0 +1,373 @@
+{
+ "art": "tests",
+ "id": "eis-tests",
+ "name": "Probeklausuren",
+ "reihenfolge": 1,
+ "tests": [
+  {
+   "id": "EP1",
+   "titel": "Teil 1 wie SoSe 2025",
+   "minuten": 60,
+   "hinweis": "45 Punkte, keine Hilfsmittel: nur Kugelschreiber und Lineal, kein Taschenrechner. 1,3 min je Punkt. Hat die gezogene Aufgabe eine andere Punktzahl, rechne anteilig um.",
+   "slots": [
+    {
+     "typen": [
+      "ET03"
+     ],
+     "punkte": 7,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET07"
+     ],
+     "punkte": 6,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET06"
+     ],
+     "punkte": 4,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET09"
+     ],
+     "punkte": 6,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET01"
+     ],
+     "punkte": 6,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET23"
+     ],
+     "punkte": 6,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET21"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET22"
+     ],
+     "punkte": 2,
+     "stufe": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EP2",
+   "titel": "Teil 1, andere Themen",
+   "minuten": 60,
+   "hinweis": "45 Punkte, keine Hilfsmittel: nur Kugelschreiber und Lineal, kein Taschenrechner. 1,3 min je Punkt. Hat die gezogene Aufgabe eine andere Punktzahl, rechne anteilig um.",
+   "slots": [
+    {
+     "typen": [
+      "ET04"
+     ],
+     "punkte": 7,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET02"
+     ],
+     "punkte": 7,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET08"
+     ],
+     "punkte": 7,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET10"
+     ],
+     "punkte": 7,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET24"
+     ],
+     "punkte": 7,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ET21"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ET22"
+     ],
+     "punkte": 2,
+     "stufe": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EP3",
+   "titel": "Teil 1, etwas schwerer",
+   "minuten": 60,
+   "hinweis": "45 Punkte, keine Hilfsmittel: nur Kugelschreiber und Lineal, kein Taschenrechner. 1,3 min je Punkt. Hat die gezogene Aufgabe eine andere Punktzahl, rechne anteilig um.",
+   "slots": [
+    {
+     "typen": [
+      "ET03"
+     ],
+     "punkte": 7,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ET05"
+     ],
+     "punkte": 7,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ET01"
+     ],
+     "punkte": 6,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ET26"
+     ],
+     "punkte": 7,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ET25"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ET21"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ET22"
+     ],
+     "punkte": 2,
+     "stufe": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EP4",
+   "titel": "Teil 2 wie SoSe 2025",
+   "minuten": 90,
+   "hinweis": "52 Punkte. Taschenrechner, dein A4-Blatt und der Klausuranhang. 1,7 min je Punkt. Hat die gezogene Aufgabe eine andere Punktzahl, rechne anteilig um.",
+   "slots": [
+    {
+     "typen": [
+      "ER01"
+     ],
+     "punkte": 14,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ER06",
+      "ER05"
+     ],
+     "punkte": 14,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ER21"
+     ],
+     "punkte": 12,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ER23"
+     ],
+     "punkte": 12,
+     "stufe": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EP5",
+   "titel": "Teil 2, drei große Aufgaben",
+   "minuten": 90,
+   "hinweis": "Aufbau wie bis 2020, dazu eine kurze Bilanz. 52 Punkte. Taschenrechner, dein A4-Blatt und der Klausuranhang. 1,7 min je Punkt. Hat die gezogene Aufgabe eine andere Punktzahl, rechne anteilig um.",
+   "slots": [
+    {
+     "typen": [
+      "ER02"
+     ],
+     "punkte": 13,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ER03"
+     ],
+     "punkte": 15,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ER22"
+     ],
+     "punkte": 17,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ER23"
+     ],
+     "punkte": 7,
+     "stufe": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EP6",
+   "titel": "Teil 2, seltenere Themen",
+   "minuten": 90,
+   "hinweis": "52 Punkte. Taschenrechner, dein A4-Blatt und der Klausuranhang. 1,7 min je Punkt. Hat die gezogene Aufgabe eine andere Punktzahl, rechne anteilig um.",
+   "slots": [
+    {
+     "typen": [
+      "ER07"
+     ],
+     "punkte": 13,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ER04"
+     ],
+     "punkte": 12,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ER22"
+     ],
+     "punkte": 15,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "ER24",
+      "ER25"
+     ],
+     "punkte": 12,
+     "stufe": [
+      2
+     ]
+    }
+   ]
+  }
+ ]
+}

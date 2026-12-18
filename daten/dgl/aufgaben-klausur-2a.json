@@ -1,0 +1,1976 @@
+{
+ "art": "aufgaben",
+ "id": "dgl-klausur-2a",
+ "name": "Klausur: Laplace & Stabilität",
+ "reihenfolge": 20,
+ "typen": [
+  {
+   "id": "DK09",
+   "titel": "AWP mit Laplace",
+   "gruppe": "Laplace",
+   "info": "in 12 von 13 Klausuren · 8 P",
+   "rezept": "DR30",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Sprung, 2. Ordnung, PBZ angegeben",
+     "aufgabe": "Löse mit der Laplace-Transformation das Anfangswertproblem\n\n$$\\begin{aligned}&x''-x'-2x=6\\,u_2(t),\\\\&x(0)=3,\\ x'(0)=0.\\end{aligned}$$\n\n$u_2(t)$ ist die Sprungfunktion: 0 für $t<2$ und 1 ab $t=2$. Du darfst benutzen:\n\n$$\\frac{6}{s(s+1)(s-2)}=-\\frac{3}{s}+\\frac{2}{s+1}+\\frac{1}{s-2}$$",
+     "ergebnis": "$$\\begin{aligned}x(t)=\\;&2e^{-t}+e^{2t}\\\\&+u_2(t)\\bigl(-3+2e^{-(t-2)}+e^{2(t-2)}\\bigr)\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "Warum Laplace? Der Plan",
+       "text": "Die DGL ist linear mit konstanten Koeffizienten, die Anfangswerte stehen bei $t=0$, und die Störung wird erst bei $t=2$ eingeschaltet. Dafür ist Laplace gemacht: Aus Ableiten wird Malnehmen mit $s$, und die Anfangswerte sind sofort eingebaut.\n\nPlan: transformieren, nach $X(s)$ auflösen, in einfache Brüche zerlegen (PBZ), zurücktransformieren."
+      },
+      {
+       "titel": "DGL transformieren",
+       "text": "Ableitungssatz: $\\mathcal{L}[x'](s)=s\\,X(s)-x(0)$ und $\\mathcal{L}[x''](s)=s^2X(s)-s\\,x(0)-x'(0)$. Dazu $\\mathcal{L}[u_2](s)=\\frac{e^{-2s}}{s}$. Einsetzen:\n\n$$(s^2X-3s)-(sX-3)-2X=\\frac{6e^{-2s}}{s}$$\n\nAchte auf das Minus vor der zweiten Klammer: Aus $-3$ wird $+3$."
+      },
+      {
+       "titel": "Nach X(s) auflösen",
+       "text": "Alles ohne $X$ nach rechts:\n\n$$(s^2-s-2)\\,X=3s-3+\\frac{6e^{-2s}}{s}$$\n\nDie Klammer links ist das charakteristische Polynom der DGL: $s^2-s-2=(s+1)(s-2)$. Teilen:\n\n$$\\begin{aligned}X(s)=\\;&\\frac{3s-3}{(s+1)(s-2)}\\\\&+e^{-2s}\\cdot\\frac{6}{s(s+1)(s-2)}\\end{aligned}$$\n\nDer erste Teil kommt von den Anfangswerten, der zweite von der Störung. Lass sie getrennt."
+      },
+      {
+       "titel": "PBZ für den ersten Teil",
+       "text": "Ansatz: $\\frac{A}{s+1}+\\frac{B}{s-2}$. Zuhaltemethode: einen Faktor im Nenner zuhalten und seine Nullstelle in den Rest einsetzen.\n\n$$\\begin{aligned}s=-1:\\ A&=\\frac{-6}{(-3)}=2\\\\s=2:\\ B&=\\frac{3}{3}=1\\end{aligned}$$\n\n$$\\frac{3s-3}{(s+1)(s-2)}=\\frac{2}{s+1}+\\frac{1}{s-2}$$\n\nDie zweite PBZ ist angegeben."
+      },
+      {
+       "titel": "Zurück in den Zeitbereich",
+       "text": "$\\frac{1}{s-a}$ gehört zu $e^{at}$. Erster Teil: $2e^{-t}+e^{2t}$.\n\nZweiter Teil: Ohne den Faktor $e^{-2s}$ käme $g(t)=-3+2e^{-t}+e^{2t}$ heraus. Der Faktor $e^{-2s}$ heißt „erst ab $t=2$, dann aber von vorn“ (Verschiebungssatz): $u_2(t)\\,g(t-2)$. In **jedem** Term wird $t$ zu $t-2$.\n\n$$\\begin{aligned}x(t)=\\;&2e^{-t}+e^{2t}\\\\&+u_2(t)\\bigl(-3+2e^{-(t-2)}+e^{2(t-2)}\\bigr)\\end{aligned}$$"
+      },
+      {
+       "titel": "Probe in 20 Sekunden",
+       "text": "- $x(0)=2+1=3$ und $x'(0)=-2+2=0$. Passt.\n- Bei $t=2$ ist die Klammer $-3+2+1=0$. Das muss so sein: Bei einer DGL 2. Ordnung macht ein Sprung in der Störung keinen Sprung in $x$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 2, $X(s)$ 1, PBZ 2, Rücktransformation 3 Punkte.\n\n- Vorzeichen bei $s\\,x(0)$ und $x'(0)$ falsch\n- $u_2(t)$ hingeschrieben, aber $t$ nicht durch $t-2$ ersetzt\n- $\\mathcal{L}[u_2]$ mit $\\mathcal{L}[\\delta_2]=e^{-2s}$ verwechselt: Beim Sprung steht zusätzlich $\\frac1s$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Dirac-Stoß plus Konstante, 1. Ordnung",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'-4x=12+3\\,\\delta_2(t),\\quad x(0)=-1.$$\n\na) Löse es mit der Laplace-Transformation.\n\nb) Um wie viel springt $x$ an der Stelle $t=2$? Begründe ohne neue Rechnung, warum das zur DGL passt.",
+     "ergebnis": "a) $x(t)=-3+2e^{4t}+3\\,u_2(t)\\,e^{4(t-2)}$\n\nb) $x$ springt um 3 nach oben, genau um den Faktor vor $\\delta_2$.",
+     "loesung": [
+      {
+       "titel": "a) Transformieren",
+       "text": "Lineare DGL mit Stoß bei $t=2$: klarer Fall für Laplace. Du brauchst $\\mathcal{L}[x'](s)=s\\,X(s)-x(0)$, $\\mathcal{L}[12]=\\frac{12}{s}$ und $\\mathcal{L}[\\delta_2]=e^{-2s}$.\n\n$$(sX+1)-4X=\\frac{12}{s}+3e^{-2s}$$\n\nDas $+1$ kommt von $-x(0)=-(-1)$. Bei negativen Anfangswerten übersieht man das leicht."
+      },
+      {
+       "titel": "a) Nach X(s) auflösen",
+       "text": "$$(s-4)\\,X=-1+\\frac{12}{s}+3e^{-2s}$$\n\n$$X(s)=-\\frac{1}{s-4}+\\frac{12}{s(s-4)}+\\frac{3e^{-2s}}{s-4}$$\n\nNur der mittlere Bruch braucht eine PBZ. Die anderen beiden stehen schon fertig da."
+      },
+      {
+       "titel": "a) PBZ für den mittleren Bruch",
+       "text": "$$\\begin{aligned}s=0:\\ A&=\\frac{12}{(-4)}=-3\\\\s=4:\\ B&=\\frac{12}{4}=3\\end{aligned}$$\n\n$$\\frac{12}{s(s-4)}=-\\frac{3}{s}+\\frac{3}{s-4}$$\n\nMit dem ersten Bruch zusammenfassen (beide haben den Nenner $s-4$):\n\n$$X(s)=-\\frac3s+\\frac{2}{s-4}+\\frac{3e^{-2s}}{s-4}$$"
+      },
+      {
+       "titel": "a) Rücktransformation",
+       "text": "$\\frac1s$ gehört zu 1, $\\frac{1}{s-4}$ zu $e^{4t}$. Mit dem Faktor $e^{-2s}$ wird daraus $u_2(t)\\,e^{4(t-2)}$.\n\n$$x(t)=-3+2e^{4t}+3\\,u_2(t)\\,e^{4(t-2)}$$\n\n**Probe:** $x(0)=-3+2=-1$. Und die konstante Lösung der DGL ohne Stoß ist $x=-3$, denn $-4\\cdot(-3)=12$. Passt."
+      },
+      {
+       "titel": "b) Sprung deuten",
+       "text": "Direkt vor $t=2$ fehlt der letzte Term, ab $t=2$ kommt $3\\cdot e^{0}=3$ dazu. Also springt $x$ um 3.\n\nWarum passt das? Auf der rechten Seite steht $3\\delta_2$, ein unendlich kurzer Stoß mit Gesamtwirkung 3. Integrierst du die DGL über ein winziges Zeitstück um $t=2$, dann tragen $-4x$ und 12 nichts bei. Übrig bleibt: Änderung von $x$ gleich 3."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 2, $X(s)$ und PBZ 3, Rücktransformation 2, Sprung 1 Punkt.\n\n- $-x(0)$ mit negativem $x(0)$: Vorzeichen falsch\n- PBZ auch beim $\\delta$-Term versucht: dort ist nichts zu zerlegen\n- $3u_2(t)e^{4t}$ statt $3u_2(t)e^{4(t-2)}$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Dirac-Stoß plus e-Funktion, 1. Ordnung",
+     "aufgabe": "Bestimme mit der Laplace-Transformation die Lösung von\n\n$$x'+3x=10e^{2t}+4\\,\\delta_1(t),\\quad x(0)=1.$$\n\nGib am Ende die Lösung auch getrennt für $0\\le t<1$ und $t\\ge1$ an.",
+     "ergebnis": "$$x(t)=2e^{2t}-e^{-3t}+4\\,u_1(t)\\,e^{-3(t-1)}$$\n\nFür $t<1$ fehlt der letzte Term, ab $t=1$ ist $x(t)=2e^{2t}+(4e^{3}-1)e^{-3t}$.",
+     "loesung": [
+      {
+       "titel": "Transformieren",
+       "text": "Zwei Störungen: $10e^{2t}$ wirkt die ganze Zeit, $4\\delta_1$ ist ein Stoß bei $t=1$. Mit $\\mathcal{L}[x'](s)=s\\,X(s)-x(0)$, $\\mathcal{L}[e^{2t}]=\\frac{1}{s-2}$ und $\\mathcal{L}[\\delta_1]=e^{-s}$:\n\n$$sX-1+3X=\\frac{10}{s-2}+4e^{-s}$$"
+      },
+      {
+       "titel": "Nach X(s) auflösen",
+       "text": "$$(s+3)\\,X=1+\\frac{10}{s-2}+4e^{-s}$$\n\n$$X(s)=\\frac{1}{s+3}+\\frac{10}{(s-2)(s+3)}+\\frac{4e^{-s}}{s+3}$$"
+      },
+      {
+       "titel": "PBZ",
+       "text": "$$\\begin{aligned}s=2:\\ A&=\\frac{10}{5}=2\\\\s=-3:\\ B&=\\frac{10}{(-5)}=-2\\end{aligned}$$\n\n$$\\frac{10}{(s-2)(s+3)}=\\frac{2}{s-2}-\\frac{2}{s+3}$$\n\nZusammen mit $\\frac{1}{s+3}$ bleibt:\n\n$$X(s)=\\frac{2}{s-2}-\\frac{1}{s+3}+\\frac{4e^{-s}}{s+3}$$"
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "$\\frac{1}{s-a}$ gehört zu $e^{at}$, und $e^{-s}$ verschiebt um 1:\n\n$$x(t)=2e^{2t}-e^{-3t}+4\\,u_1(t)\\,e^{-3(t-1)}$$"
+      },
+      {
+       "titel": "Abschnittsweise schreiben",
+       "text": "- $0\\le t<1$: $u_1(t)=0$, also $x(t)=2e^{2t}-e^{-3t}$.\n- $t\\ge1$: $u_1(t)=1$. Mit $e^{-3(t-1)}=e^{3}\\,e^{-3t}$ fasst du zusammen: $x(t)=2e^{2t}+(4e^{3}-1)\\,e^{-3t}$.\n\nBei $t=1$ springt $x$ um 4."
+      },
+      {
+       "titel": "Probe",
+       "text": "$x(0)=2-1=1$. Und $2e^{2t}$ muss die DGL ohne Stoß lösen: $(2e^{2t})'+3\\cdot2e^{2t}=4e^{2t}+6e^{2t}=10e^{2t}$. Passt.\n\nDer Term $-e^{-3t}$ ist die homogene Lösung, sie korrigiert nur den Anfangswert."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 2, $X(s)$ 1, PBZ 2, Rücktransformation 2, Abschnitte 1 Punkt.\n\n- $\\mathcal{L}[e^{2t}]=\\frac{1}{s+2}$ statt $\\frac{1}{s-2}$\n- $\\frac{1}{s+3}$ aus dem Anfangswert vergessen\n- $e^{-3(t-1)}$ als $e^{-3t-1}$ aufgelöst: richtig ist $e^{-3t+3}$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Dirac-Stoß und Sprung zusammen",
+     "aufgabe": "Gegeben ist\n\n$$x'+2x=5\\,\\delta_1(t)+4\\,u_3(t),\\quad x(0)=-1.$$\n\na) Löse das Anfangswertproblem mit der Laplace-Transformation.\n\nb) An welcher Stelle springt $x$? An welcher Stelle ist $x$ stetig, hat aber einen Knick? Gegen welchen Wert geht $x(t)$ für $t\\to\\infty$?",
+     "ergebnis": "a) $$\\begin{aligned}x(t)=\\;&-e^{-2t}+5\\,u_1(t)\\,e^{-2(t-1)}\\\\&+2\\,u_3(t)\\bigl(1-e^{-2(t-3)}\\bigr)\\end{aligned}$$\n\nb) Sprung um 5 bei $t=1$, Knick bei $t=3$, Grenzwert 2.",
+     "loesung": [
+      {
+       "titel": "a) Transformieren",
+       "text": "$\\delta$ und $u$ nicht verwechseln: $\\mathcal{L}[\\delta_1]=e^{-s}$, aber $\\mathcal{L}[u_3]=\\frac{e^{-3s}}{s}$. Mit $\\mathcal{L}[x'](s)=s\\,X(s)-x(0)$ und $x(0)=-1$:\n\n$$sX+1+2X=5e^{-s}+\\frac{4e^{-3s}}{s}$$"
+      },
+      {
+       "titel": "a) Nach X(s) auflösen",
+       "text": "$$X(s)=-\\frac{1}{s+2}+\\frac{5e^{-s}}{s+2}+e^{-3s}\\cdot\\frac{4}{s(s+2)}$$\n\nSortiere nach den Faktoren: ohne $e$, mit $e^{-s}$, mit $e^{-3s}$. Diese drei Gruppen bleiben bis zum Schluss getrennt, weil sie zu verschiedenen Zeiten starten."
+      },
+      {
+       "titel": "a) PBZ",
+       "text": "$$\\begin{aligned}s=0:\\ A&=\\frac{4}{2}=2\\\\s=-2:\\ B&=\\frac{4}{(-2)}=-2\\end{aligned}$$\n\n$$\\frac{4}{s(s+2)}=\\frac{2}{s}-\\frac{2}{s+2}$$"
+      },
+      {
+       "titel": "a) Rücktransformation",
+       "text": "- $-\\frac{1}{s+2}$ gibt $-e^{-2t}$.\n- $\\frac{5e^{-s}}{s+2}$ gibt $5u_1(t)e^{-2(t-1)}$.\n- $e^{-3s}\\left(\\frac2s-\\frac{2}{s+2}\\right)$ gibt $2u_3(t)\\bigl(1-e^{-2(t-3)}\\bigr)$. Die Konstante 1 bleibt beim Verschieben eine 1.\n\n$$\\begin{aligned}x(t)=\\;&-e^{-2t}+5\\,u_1(t)\\,e^{-2(t-1)}\\\\&+2\\,u_3(t)\\bigl(1-e^{-2(t-3)}\\bigr)\\end{aligned}$$"
+      },
+      {
+       "titel": "b) Sprung, Knick, Grenzwert",
+       "text": "- Bei $t=1$ kommt plötzlich $5e^{0}=5$ dazu: **Sprung um 5**. So wirkt $\\delta$ in einer DGL 1. Ordnung immer.\n- Bei $t=3$ kommt $2(1-e^{0})=0$ dazu: $x$ bleibt stetig. Aber die Steigung ändert sich um 4, weil die rechte Seite dort um 4 springt: **Knick**.\n- Für $t\\to\\infty$ gehen alle e-Terme gegen 0, übrig bleibt **2**. Kontrolle: Im Endzustand ist $x'=0$, also $2x=4$.\n\n![Lösung mit Sprung bei t=1 und Knick bei t=3](img/k2a-lap-sprung.svg)"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 2, $X(s)$ 1, PBZ 1, Rücktransformation 2, Teil b 2 Punkte.\n\n- $\\frac1s$ beim Sprung vergessen oder beim Stoß dazugeschrieben\n- alle Terme mit demselben $u_\\tau$ versehen\n- gesagt, dass $x$ bei $t=3$ springt: Ein Sprung rechts macht in $x$ nur einen Knick"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Dirac-Stoß, 2. Ordnung, zwei Pole",
+     "aufgabe": "Ein System bekommt bei $t=1$ einen Stoß:\n\n$$\\begin{aligned}&x''+x'-6x=10\\,\\delta_1(t),\\\\&x(0)=0,\\ x'(0)=5.\\end{aligned}$$\n\na) Löse mit der Laplace-Transformation.\n\nb) Begründe an deiner Lösung: $x$ ist bei $t=1$ stetig, aber $x'$ springt. Um wie viel?",
+     "ergebnis": "a) $$\\begin{aligned}x(t)=\\;&e^{2t}-e^{-3t}\\\\&+2\\,u_1(t)\\bigl(e^{2(t-1)}-e^{-3(t-1)}\\bigr)\\end{aligned}$$\n\nb) Die Klammer ist bei $t=1$ null, ihre Ableitung ergibt $2\\cdot5=10$: $x'$ springt um 10.",
+     "loesung": [
+      {
+       "titel": "a) Transformieren",
+       "text": "$\\mathcal{L}[x''](s)=s^2X(s)-s\\,x(0)-x'(0)$ und $\\mathcal{L}[x'](s)=s\\,X(s)-x(0)$. Mit $x(0)=0$ und $x'(0)=5$ bleibt nur die 5 übrig:\n\n$$s^2X-5+sX-6X=10e^{-s}$$"
+      },
+      {
+       "titel": "a) Nach X(s) auflösen",
+       "text": "$s^2+s-6=(s-2)(s+3)$, also\n\n$$\\begin{aligned}X(s)=\\;&\\frac{5}{(s-2)(s+3)}\\\\&+2e^{-s}\\cdot\\frac{5}{(s-2)(s+3)}\\end{aligned}$$\n\nTrick: Beide Teile haben denselben Bruch. Du brauchst nur **eine** PBZ."
+      },
+      {
+       "titel": "a) PBZ",
+       "text": "$$\\begin{aligned}s=2:\\ A&=\\frac{5}{5}=1\\\\s=-3:\\ B&=\\frac{5}{(-5)}=-1\\end{aligned}$$\n\n$$\\frac{5}{(s-2)(s+3)}=\\frac{1}{s-2}-\\frac{1}{s+3}$$"
+      },
+      {
+       "titel": "a) Rücktransformation",
+       "text": "Der Bruch gehört zu $g(t)=e^{2t}-e^{-3t}$. Dann ist $x(t)=g(t)+2\\,u_1(t)\\,g(t-1)$:\n\n$$\\begin{aligned}x(t)=\\;&e^{2t}-e^{-3t}\\\\&+2\\,u_1(t)\\bigl(e^{2(t-1)}-e^{-3(t-1)}\\bigr)\\end{aligned}$$\n\n**Probe:** $x(0)=1-1=0$, $x'(0)=2+3=5$. Passt."
+      },
+      {
+       "titel": "b) Was macht der Stoß?",
+       "text": "Bei $t=1$ ist die Klammer $e^0-e^0=0$. Es kommt also nichts Plötzliches dazu: $x$ ist **stetig**.\n\nDie Ableitung der Klammer ist $2e^{2(t-1)}+3e^{-3(t-1)}$, bei $t=1$ also 5. Mit dem Faktor 2 davor springt $x'$ um $2\\cdot5=10$. Das ist genau die Zahl vor $\\delta_1$.\n\nMerksatz: In einer DGL $n$-ter Ordnung springt durch $c\\,\\delta_\\tau$ nur die Ableitung $x^{(n-1)}$, und zwar um $c$ (wenn vor $x^{(n)}$ eine 1 steht). Mechanisch: Ein Stoß ändert sofort die Geschwindigkeit, nicht den Ort."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 2, $X(s)$ 1, PBZ 2, Rücktransformation 2, Teil b 1 Punkt.\n\n- $x'(0)=5$ mit $s$ multipliziert: $s$ gehört nur zu $x(0)$\n- Faktor 2 aus $10=2\\cdot5$ verloren\n- nur im ersten Exponenten $t$ durch $t-1$ ersetzt"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Anfangswerte lassen einen Faktor kürzen",
+     "aufgabe": "Bestimme mit der Laplace-Transformation die Lösung von\n\n$$\\begin{aligned}&x''+5x'+4x=12\\,u_2(t),\\\\&x(0)=2,\\ x'(0)=-2,\\end{aligned}$$\n\nund den Grenzwert von $x(t)$ für $t\\to\\infty$.",
+     "ergebnis": "$$\\begin{aligned}x(t)=\\;&2e^{-t}\\\\&+u_2(t)\\bigl(3-4e^{-(t-2)}+e^{-4(t-2)}\\bigr)\\end{aligned}$$\n\nGrenzwert: 3",
+     "loesung": [
+      {
+       "titel": "Transformieren",
+       "text": "Mit $\\mathcal{L}[x''](s)=s^2X(s)-s\\,x(0)-x'(0)$ und $\\mathcal{L}[x'](s)=s\\,X(s)-x(0)$:\n\n$$(s^2X-2s+2)+5(sX-2)+4X=\\frac{12e^{-2s}}{s}$$\n\nDas $+2$ kommt von $-x'(0)=-(-2)$."
+      },
+      {
+       "titel": "Nach X(s) auflösen und kürzen",
+       "text": "$$(s^2+5s+4)\\,X=2s+8+\\frac{12e^{-2s}}{s}$$\n\nJetzt beide Seiten in Faktoren schreiben, **bevor** du eine PBZ startest: $s^2+5s+4=(s+1)(s+4)$ und $2s+8=2(s+4)$. Der Faktor $s+4$ kürzt sich:\n\n$$X(s)=\\frac{2}{s+1}+e^{-2s}\\cdot\\frac{12}{s(s+1)(s+4)}$$\n\nOhne Kürzen kommt dasselbe heraus, aber mit einer unnötigen PBZ."
+      },
+      {
+       "titel": "PBZ für die Störung",
+       "text": "$$\\begin{aligned}s=0:\\ A&=\\frac{12}{1\\cdot4}=3\\\\s=-1:\\ B&=\\frac{12}{(-1)\\cdot3}=-4\\\\s=-4:\\ C&=\\frac{12}{(-4)\\cdot(-3)}=1\\end{aligned}$$\n\n$$\\frac{12}{s(s+1)(s+4)}=\\frac{3}{s}-\\frac{4}{s+1}+\\frac{1}{s+4}$$\n\nKontrolle: Für große $s$ verhält sich links alles wie $\\frac{12}{s^3}$, also muss die Summe der Zähler null sein: $3-4+1=0$. Passt."
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "$$\\begin{aligned}x(t)=\\;&2e^{-t}\\\\&+u_2(t)\\bigl(3-4e^{-(t-2)}+e^{-4(t-2)}\\bigr)\\end{aligned}$$"
+      },
+      {
+       "titel": "Grenzwert und Probe",
+       "text": "Alle e-Terme gehen gegen 0, also $x(t)\\to3$. Das passt zur DGL: Im Endzustand sind $x'$ und $x''$ null, es bleibt $4x=12$.\n\nAnfangswerte: $x(0)=2$, $x'(0)=-2$. Und bei $t=2$ ist die Klammer $3-4+1=0$, also kein Sprung."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 2, $X(s)$ mit Kürzen 2, PBZ 2, Rücktransformation 1, Grenzwert 1 Punkt.\n\n- $5\\,x(0)$ vergessen: Auch beim Term $5x'$ entsteht ein Anfangswert\n- beim Kürzen den Störterm mitgekürzt. Dort steht $s+4$ nicht im Zähler\n- $e^{-4(t-2)}$ als $e^{-4t-2}$ geschrieben: richtig ist $e^{-4t+8}$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Dreifacher Pol, gar keine PBZ nötig",
+     "aufgabe": "Löse mit der Laplace-Transformation:\n\n$$\\begin{aligned}&x''+6x'+9x=2\\,u_2(t)\\,e^{-3(t-2)},\\\\&x(0)=1,\\ x'(0)=-1.\\end{aligned}$$",
+     "ergebnis": "$$\\begin{aligned}x(t)=\\;&(1+2t)\\,e^{-3t}\\\\&+u_2(t)\\,(t-2)^2\\,e^{-3(t-2)}\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "Störung ansehen",
+       "text": "Die Störung hat schon die Form $u_2(t)\\,g(t-2)$ mit $g(t)=2e^{-3t}$. Der Verschiebungssatz geht also direkt:\n\n$$\\mathcal{L}\\bigl[2u_2(t)e^{-3(t-2)}\\bigr](s)=\\frac{2e^{-2s}}{s+3}$$"
+      },
+      {
+       "titel": "Transformieren",
+       "text": "$\\mathcal{L}[x''](s)=s^2X(s)-s\\,x(0)-x'(0)$ und $\\mathcal{L}[x'](s)=s\\,X(s)-x(0)$:\n\n$$(s^2X-s+1)+6(sX-1)+9X=\\frac{2e^{-2s}}{s+3}$$"
+      },
+      {
+       "titel": "Nach X(s) auflösen",
+       "text": "$s^2+6s+9=(s+3)^2$, rechts bleibt $s-1+6=s+5$:\n\n$$X(s)=\\frac{s+5}{(s+3)^2}+\\frac{2e^{-2s}}{(s+3)^3}$$\n\nDie Störung hat denselben Pol $s=-3$ wie die DGL. Darum steht dort die dritte Potenz. Das ist Resonanz im Bildbereich."
+      },
+      {
+       "titel": "Zähler umschreiben statt PBZ",
+       "text": "Bei nur einem Pol brauchst du keine PBZ. Schreibe den Zähler mit $s+3$:\n\n$$\\frac{s+5}{(s+3)^2}=\\frac{(s+3)+2}{(s+3)^2}=\\frac{1}{s+3}+\\frac{2}{(s+3)^2}$$"
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "Regel: $\\frac{1}{(s-a)^k}$ gehört zu $\\frac{t^{k-1}}{(k-1)!}\\,e^{at}$. Hier $a=-3$:\n\n- $\\frac{1}{s+3}$ gibt $e^{-3t}$\n- $\\frac{2}{(s+3)^2}$ gibt $2t\\,e^{-3t}$\n- $\\frac{2}{(s+3)^3}$ gibt $2\\cdot\\frac{t^2}{2}e^{-3t}=t^2e^{-3t}$, mit $e^{-2s}$ dann $u_2(t)(t-2)^2e^{-3(t-2)}$\n\n$$\\begin{aligned}x(t)=\\;&(1+2t)\\,e^{-3t}\\\\&+u_2(t)\\,(t-2)^2\\,e^{-3(t-2)}\\end{aligned}$$\n\n**Probe:** $x(0)=1$, $x'(0)=2-3=-1$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 3, $X(s)$ 1, Umformen 2, Rücktransformation 2 Punkte.\n\n- $2!$ im Nenner vergessen: $\\frac{1}{(s+3)^3}$ gibt $\\frac{t^2}{2}e^{-3t}$\n- beim Verschieben nur im Exponenten $t-2$ gesetzt, aber $t^2$ stehen gelassen\n- langes PBZ-System aufgestellt, obwohl nur ein Pol da ist"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Rampe in (t−1), doppelter Pol bei 0",
+     "aufgabe": "Löse mit der Laplace-Transformation:\n\n$$\\begin{aligned}&x''+3x'+2x=4(t-1)\\,u_1(t),\\\\&x(0)=1,\\ x'(0)=-2.\\end{aligned}$$",
+     "ergebnis": "$$\\begin{aligned}x(t)=\\;&e^{-2t}+u_1(t)\\bigl(2(t-1)-3\\\\&+4e^{-(t-1)}-e^{-2(t-1)}\\bigr)\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "Störung transformieren",
+       "text": "Die Störung ist $u_1(t)\\,g(t-1)$ mit $g(t)=4t$. Weil schon $(t-1)$ dasteht, geht der Verschiebungssatz direkt. Mit $\\mathcal{L}[t]=\\frac{1}{s^2}$:\n\n$$\\mathcal{L}\\bigl[4(t-1)u_1(t)\\bigr](s)=\\frac{4e^{-s}}{s^2}$$"
+      },
+      {
+       "titel": "DGL transformieren und auflösen",
+       "text": "$$(s^2X-s+2)+3(sX-1)+2X=\\frac{4e^{-s}}{s^2}$$\n\n$$(s^2+3s+2)\\,X=s+1+\\frac{4e^{-s}}{s^2}$$\n\n$s^2+3s+2=(s+1)(s+2)$. Im ersten Teil kürzt sich $s+1$:\n\n$$X(s)=\\frac{1}{s+2}+e^{-s}\\cdot\\frac{4}{s^2(s+1)(s+2)}$$"
+      },
+      {
+       "titel": "PBZ ansetzen",
+       "text": "$s=0$ ist ein **doppelter** Pol. Er braucht zwei Brüche, $\\frac{A}{s}$ **und** $\\frac{B}{s^2}$:\n\n$$\\frac{4}{s^2(s+1)(s+2)}=\\frac{A}{s}+\\frac{B}{s^2}+\\frac{C}{s+1}+\\frac{D}{s+2}$$\n\nDie Zuhaltemethode liefert $B$ (höchste Potenz), $C$ und $D$, aber **nicht** $A$:\n\n$$\\begin{aligned}s=0:\\ B&=\\frac{4}{1\\cdot2}=2\\\\s=-1:\\ C&=\\frac{4}{(-1)^2\\cdot1}=4\\\\s=-2:\\ D&=\\frac{4}{(-2)^2\\cdot(-1)}=-1\\end{aligned}$$"
+      },
+      {
+       "titel": "Das fehlende A bestimmen",
+       "text": "Multipliziere gedanklich mit $s$ und lass $s$ sehr groß werden: Links bleibt 0 (der Nenner hat Grad 4), rechts bleibt $A+C+D$. Also $A=-(4-1)=-3$.\n\n$$\\begin{aligned}&\\frac{4}{s^2(s+1)(s+2)}\\\\&=-\\frac3s+\\frac{2}{s^2}+\\frac{4}{s+1}-\\frac{1}{s+2}\\end{aligned}$$"
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "Klammer ohne Verschiebung: $g(t)=-3+2t+4e^{-t}-e^{-2t}$. Wegen $e^{-s}$ wird überall $t$ zu $t-1$:\n\n$$\\begin{aligned}x(t)=\\;&e^{-2t}+u_1(t)\\bigl(2(t-1)-3\\\\&+4e^{-(t-1)}-e^{-2(t-1)}\\bigr)\\end{aligned}$$"
+      },
+      {
+       "titel": "Probe",
+       "text": "- $x(0)=1$, $x'(0)=-2$. Passt.\n- Klammer bei $t=1$: $-3+4-1=0$. Ableitung der Klammer bei $t=1$: $2-4+2=0$. Die Rampe startet bei null, also ändern sich $x$ und $x'$ dort nicht. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 2, $X(s)$ mit Kürzen 2, PBZ 2, Rücktransformation 2 Punkte.\n\n- $\\frac{A}{s}$ im Ansatz vergessen\n- $A$ mit der Zuhaltemethode berechnet: Die geht nur für die höchste Potenz\n- $2t$ statt $2(t-1)$ im Ergebnis"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Störung erst auf t−2 umschreiben",
+     "aufgabe": "Löse mit der Laplace-Transformation:\n\n$$x'+x=t\\cdot u_2(t),\\quad x(0)=4.$$\n\nVereinfache die Lösung für $t\\ge2$ und prüfe sie durch Einsetzen.",
+     "ergebnis": "$$x(t)=4e^{-t}+u_2(t)\\bigl(t-1-e^{-(t-2)}\\bigr)$$",
+     "loesung": [
+      {
+       "titel": "Die Falle erkennen",
+       "text": "Der Verschiebungssatz lautet $\\mathcal{L}[u_\\tau(t)\\,g(t-\\tau)]=e^{-\\tau s}G(s)$. Vor dem Sprung muss also eine Funktion von $t-2$ stehen. Hier steht aber $t$.\n\n**Falsch** wäre $\\frac{e^{-2s}}{s^2}$, denn das gehört zu $(t-2)\\,u_2(t)$."
+      },
+      {
+       "titel": "Störung umschreiben",
+       "text": "Schreibe $t=(t-2)+2$:\n\n$$t\\,u_2(t)=(t-2)\\,u_2(t)+2\\,u_2(t)$$\n\nJetzt gilt der Satz für beide Teile:\n\n$$\\begin{aligned}\\mathcal{L}[t\\,u_2(t)](s)&=e^{-2s}\\left(\\frac{1}{s^2}+\\frac2s\\right)\\\\&=e^{-2s}\\cdot\\frac{1+2s}{s^2}\\end{aligned}$$"
+      },
+      {
+       "titel": "Transformieren und auflösen",
+       "text": "$$sX-4+X=e^{-2s}\\cdot\\frac{1+2s}{s^2}$$\n\n$$X(s)=\\frac{4}{s+1}+e^{-2s}\\cdot\\frac{2s+1}{s^2(s+1)}$$"
+      },
+      {
+       "titel": "PBZ",
+       "text": "Ansatz mit doppeltem Pol: $\\frac{A}{s}+\\frac{B}{s^2}+\\frac{C}{s+1}$. Zuhalten für $B$ und $C$:\n\n$$\\begin{aligned}s=0:\\ B&=\\frac{1}{1}=1\\\\s=-1:\\ C&=\\frac{2\\cdot(-1)+1}{(-1)^2}=-1\\end{aligned}$$\n\n$A$ über große $s$: Links fällt der Bruch wie $\\frac{2}{s^2}$, also muss $A+C=0$ sein, $A=1$.\n\n$$\\frac{2s+1}{s^2(s+1)}=\\frac1s+\\frac{1}{s^2}-\\frac{1}{s+1}$$"
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "$$\\begin{aligned}x(t)&=4e^{-t}+u_2(t)\\bigl(1+(t-2)-e^{-(t-2)}\\bigr)\\\\&=4e^{-t}+u_2(t)\\bigl(t-1-e^{-(t-2)}\\bigr)\\end{aligned}$$"
+      },
+      {
+       "titel": "Probe durch Einsetzen",
+       "text": "Für $t>2$ ist $x=4e^{-t}+t-1-e^{-(t-2)}$ und $x'=-4e^{-t}+1+e^{-(t-2)}$. Summe: $x'+x=1+t-1=t$. Passt.\n\nBei $t=2$ kommt $2-1-1=0$ dazu: kein Sprung, wie es bei einer beschränkten Störung sein muss."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Störung umschreiben 2, Transformation 1, $X(s)$ 1, PBZ 2, Rücktransformation 2 Punkte.\n\n- $t\\,u_2(t)$ direkt mit $\\frac{e^{-2s}}{s^2}$ übersetzt. Genau das ist die Falle dieser Aufgabe\n- $\\frac{1}{s+1}$ mit falschem Vorzeichen: Probe bei $t=2$ deckt das auf"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "e-Funktion mit Sprung: Faktor e bleibt",
+     "aufgabe": "Bestimme die Lösung mit der Laplace-Transformation:\n\n$$\\begin{aligned}&x''+3x'+2x=6\\,u_1(t)\\,e^{t},\\\\&x(0)=0,\\ x'(0)=1.\\end{aligned}$$",
+     "ergebnis": "$$\\begin{aligned}x(t)=\\;&e^{-t}-e^{-2t}\\\\&+u_1(t)\\bigl(e^{t}-3e^{2-t}+2e^{3-2t}\\bigr)\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "Die Falle erkennen",
+       "text": "Vor dem Sprung steht $e^{t}$, nicht $e^{t-1}$. Für den Verschiebungssatz brauchst du aber eine Funktion von $t-1$.\n\nUmschreiben mit $t=(t-1)+1$:\n\n$$e^{t}=e^{(t-1)+1}=e\\cdot e^{t-1}$$\n\nDas $e$ vorn ist nur eine Zahl (etwa 2,7) und wird mitgeschleppt."
+      },
+      {
+       "titel": "Störung transformieren",
+       "text": "$$\\mathcal{L}\\bigl[6u_1(t)\\,e^{t}\\bigr](s)=6e\\cdot\\frac{e^{-s}}{s-1}$$"
+      },
+      {
+       "titel": "Transformieren und auflösen",
+       "text": "Mit $x(0)=0$, $x'(0)=1$:\n\n$$s^2X-1+3sX+2X=\\frac{6e\\,e^{-s}}{s-1}$$\n\n$$\\begin{aligned}X(s)=\\;&\\frac{1}{(s+1)(s+2)}\\\\&+e\\cdot e^{-s}\\cdot\\frac{6}{(s-1)(s+1)(s+2)}\\end{aligned}$$"
+      },
+      {
+       "titel": "Beide PBZ",
+       "text": "Erster Bruch:\n\n$$\\frac{1}{(s+1)(s+2)}=\\frac{1}{s+1}-\\frac{1}{s+2}$$\n\nZweiter Bruch, Zuhaltemethode:\n\n$$\\begin{aligned}s=1:\\ A&=\\frac{6}{2\\cdot3}=1\\\\s=-1:\\ B&=\\frac{6}{(-2)\\cdot1}=-3\\\\s=-2:\\ C&=\\frac{6}{(-3)\\cdot(-1)}=2\\end{aligned}$$\n\n$$\\begin{aligned}&\\frac{6}{(s-1)(s+1)(s+2)}\\\\&=\\frac{1}{s-1}-\\frac{3}{s+1}+\\frac{2}{s+2}\\end{aligned}$$"
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "Erster Teil: $e^{-t}-e^{-2t}$. Zweiter Teil mit $t\\to t-1$ und dem Faktor $e$:\n\n$$u_1(t)\\cdot e\\bigl(e^{t-1}-3e^{-(t-1)}+2e^{-2(t-1)}\\bigr)$$"
+      },
+      {
+       "titel": "Zusammenfassen",
+       "text": "Den Faktor $e=e^{1}$ in jeden Exponenten ziehen:\n\n- $e\\cdot e^{t-1}=e^{t}$\n- $e\\cdot e^{-(t-1)}=e^{1-t+1}=e^{2-t}$\n- $e\\cdot e^{-2(t-1)}=e^{1-2t+2}=e^{3-2t}$\n\n$$\\begin{aligned}x(t)=\\;&e^{-t}-e^{-2t}\\\\&+u_1(t)\\bigl(e^{t}-3e^{2-t}+2e^{3-2t}\\bigr)\\end{aligned}$$"
+      },
+      {
+       "titel": "Probe",
+       "text": "- $x(0)=1-1=0$, $x'(0)=-1+2=1$. Passt.\n- Klammer bei $t=1$: $e-3e+2e=0$. Passt, kein Sprung in $x$.\n- $e^{t}$ löst die DGL für $t>1$: $e^t+3e^t+2e^t=6e^t$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Umschreiben 2, Transformation 1, $X(s)$ 1, PBZ 2, Rücktransformation 2 Punkte.\n\n- $\\frac{6e^{-s}}{s-1}$ ohne den Faktor $e$. Die Probe bei $t=1$ würde dann immer noch 0 geben, aber das Einsetzen von $e^{t}$ in die DGL geht schief\n- $e\\cdot e^{-2(t-1)}$ falsch zusammengefasst: Exponenten addieren, nicht multiplizieren"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Resonanz: s/(s²+4)² im Bildbereich",
+     "aufgabe": "Ein ungedämpftes System wird ab $t=\\pi$ periodisch angeregt:\n\n$$\\begin{aligned}&x''+4x=4\\,u_\\pi(t)\\cos(2t),\\\\&x(0)=0,\\ x'(0)=2.\\end{aligned}$$\n\na) Löse mit der Laplace-Transformation.\n\nb) Bleibt die Lösung für $t\\to\\infty$ beschränkt? Begründe.",
+     "ergebnis": "a) $x(t)=\\sin(2t)+u_\\pi(t)\\,(t-\\pi)\\sin(2t)$\n\nb) Nein. Ab $t=\\pi$ ist $x(t)=(1+t-\\pi)\\sin(2t)$, die Amplitude wächst mit $t$: Resonanz.",
+     "loesung": [
+      {
+       "titel": "Was hier zusammenspielt",
+       "text": "Drei Themen: Verschiebungssatz mit einer periodischen Funktion, Resonanz und der Multiplikationssatz $\\mathcal{L}[t\\,f(t)](s)=-F'(s)$."
+      },
+      {
+       "titel": "a) Störung auf t−π umschreiben",
+       "text": "$\\cos(2t)$ hat die Periode $\\pi$. Deshalb ändert eine Verschiebung um $\\pi$ nichts: $\\cos(2(t-\\pi))=\\cos(2t-2\\pi)=\\cos(2t)$. Der Verschiebungssatz passt also:\n\n$$\\mathcal{L}\\bigl[4u_\\pi(t)\\cos(2t)\\bigr](s)=e^{-\\pi s}\\cdot\\frac{4s}{s^2+4}$$"
+      },
+      {
+       "titel": "a) Transformieren und auflösen",
+       "text": "$$s^2X-2+4X=e^{-\\pi s}\\cdot\\frac{4s}{s^2+4}$$\n\n$$X(s)=\\frac{2}{s^2+4}+e^{-\\pi s}\\cdot\\frac{4s}{(s^2+4)^2}$$\n\nDer quadrierte Nenner zeigt die Resonanz: Anregung und System haben dieselbe Frequenz 2."
+      },
+      {
+       "titel": "a) Den quadrierten Nenner zurücktransformieren",
+       "text": "Steht der Nenner im Quadrat, denk an die Ableitung eines Bruchs. Multiplikationssatz mit $f(t)=\\sin(2t)$, $F(s)=\\frac{2}{s^2+4}$:\n\n$$\\mathcal{L}[t\\sin(2t)](s)=-F'(s)=\\frac{4s}{(s^2+4)^2}$$\n\nDas ist genau unser Bruch. Allgemein (gehört aufs Blatt): $\\frac{s}{(s^2+a^2)^2}$ gehört zu $\\frac{t\\sin(at)}{2a}$."
+      },
+      {
+       "titel": "a) Lösung zusammensetzen",
+       "text": "Verschieben um $\\pi$: $u_\\pi(t)\\,(t-\\pi)\\sin(2(t-\\pi))$, und $\\sin(2(t-\\pi))=\\sin(2t)$.\n\n$$x(t)=\\sin(2t)+u_\\pi(t)\\,(t-\\pi)\\sin(2t)$$\n\n**Probe:** $x(0)=0$, $x'(0)=2\\cos0=2$. Passt."
+      },
+      {
+       "titel": "b) Verhalten für große t",
+       "text": "Für $t\\ge\\pi$ ist $x(t)=(1+t-\\pi)\\sin(2t)$. Der Vorfaktor wächst unbegrenzt, an den Stellen mit $\\sin(2t)=\\pm1$ wird $|x|$ beliebig groß. Also **nicht beschränkt**.\n\nDer Grund: Das System schwingt von selbst mit $\\sin(2t)$ und $\\cos(2t)$. Eine Anregung mit genau dieser Frequenz pumpt in jeder Periode Energie nach."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Störung 2, Transformation und $X(s)$ 2, Rücktransformation 3, Teil b 1 Punkt.\n\n- eine PBZ für $\\frac{4s}{(s^2+4)^2}$ versucht: Der Bruch ist schon die einfachste Form\n- $(t-\\pi)$ vergessen und $t\\sin(2t)$ geschrieben\n- bei $u_1$ oder $u_2$ statt $u_\\pi$ ginge der Trick mit der Periode **nicht**, dann brauchst du ein Additionstheorem"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Faltung t∗δ in der Störung",
+     "aufgabe": "Gegeben ist\n\n$$\\begin{aligned}&x''+4x=8\\,(t*\\delta_1(t)),\\\\&x(0)=1,\\ x'(0)=0.\\end{aligned}$$\n\na) Bestimme die Laplace-Transformierte der rechten Seite und gib die rechte Seite ohne Faltung an.\n\nb) Löse das Anfangswertproblem mit der Laplace-Transformation.",
+     "ergebnis": "a) $\\frac{8e^{-s}}{s^2}$, das ist $8\\,u_1(t)\\,(t-1)$\n\nb) $$\\begin{aligned}x(t)=\\;&\\cos(2t)\\\\&+u_1(t)\\bigl(2(t-1)-\\sin(2(t-1))\\bigr)\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "a) Faltungssatz",
+       "text": "Eine Faltung im Zeitbereich wird im Bildbereich zum Produkt: $\\mathcal{L}[f*g]=F\\cdot G$. Mit $\\mathcal{L}[t]=\\frac{1}{s^2}$ und $\\mathcal{L}[\\delta_1]=e^{-s}$:\n\n$$\\mathcal{L}[8\\,(t*\\delta_1)](s)=\\frac{8e^{-s}}{s^2}$$\n\nZurück mit dem Verschiebungssatz: $8\\,u_1(t)\\,(t-1)$. Falten mit $\\delta_1$ heißt also einfach „um 1 später starten“. Du musst kein Integral rechnen."
+      },
+      {
+       "titel": "b) Transformieren und auflösen",
+       "text": "$\\mathcal{L}[x''](s)=s^2X(s)-s\\,x(0)-x'(0)$ mit $x(0)=1$, $x'(0)=0$:\n\n$$s^2X-s+4X=\\frac{8e^{-s}}{s^2}$$\n\n$$X(s)=\\frac{s}{s^2+4}+e^{-s}\\cdot\\frac{8}{s^2(s^2+4)}$$"
+      },
+      {
+       "titel": "b) PBZ mit einem Trick",
+       "text": "Im Nenner kommt nur $s^2$ vor. Setze $z=s^2$, dann hast du zwei einfache Faktoren:\n\n$$\\frac{8}{z(z+4)}=\\frac2z-\\frac{2}{z+4}$$\n\n(Zuhalten: $z=0$ gibt $\\frac84=2$, $z=-4$ gibt $\\frac{8}{-4}=-2$.) Zurück zu $s$:\n\n$$\\frac{8}{s^2(s^2+4)}=\\frac{2}{s^2}-\\frac{2}{s^2+4}$$"
+      },
+      {
+       "titel": "b) Rücktransformation",
+       "text": "$\\frac{2}{s^2}$ gibt $2t$. $\\frac{2}{s^2+4}$ gibt $\\sin(2t)$, weil die 2 im Zähler genau die Frequenz ist. $\\frac{s}{s^2+4}$ gibt $\\cos(2t)$.\n\n$$\\begin{aligned}x(t)=\\;&\\cos(2t)\\\\&+u_1(t)\\bigl(2(t-1)-\\sin(2(t-1))\\bigr)\\end{aligned}$$"
+      },
+      {
+       "titel": "b) Probe",
+       "text": "$x(0)=1$, $x'(0)=0$. Bei $t=1$: Klammer $0-0=0$, ihre Ableitung $2-2\\cos0=0$. Passt, denn die Störung $8(t-1)$ startet bei null."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Teil a 3, $X(s)$ 1, PBZ 2, Rücktransformation 2 Punkte.\n\n- $t*\\delta_1$ als normales Produkt gelesen. Der Stern ist die Faltung\n- $\\frac{2}{s^2+4}$ mit $2\\sin(2t)$ zurückübersetzt: Es ist $\\frac{a}{s^2+a^2}$, hier mit $a=2$\n- allgemeinen Ansatz $\\frac{As+B}{s^2+4}$ gemacht: richtig, kostet aber Zeit"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Rechteckimpuls aus dem Bild ablesen",
+     "aufgabe": "Die Störfunktion $f$ ist durch das Bild gegeben (null außerhalb des Rechtecks):\n\n![Rechteck: f gleich 4 zwischen t=1 und t=3, sonst 0](img/k2a-lap-rechteck.svg)\n\na) Schreibe $f(t)$ mit Sprungfunktionen.\n\nb) Löse $x'+2x=f(t)$, $x(0)=3$ mit der Laplace-Transformation.\n\nc) Gib $x(t)$ für $t\\ge3$ in der Form $C\\,e^{-2t}$ an. Was passiert für $t\\to\\infty$?",
+     "ergebnis": "a) $f(t)=4\\,u_1(t)-4\\,u_3(t)$\n\nb) $$\\begin{aligned}x(t)=\\;&3e^{-2t}+2\\,u_1(t)\\bigl(1-e^{-2(t-1)}\\bigr)\\\\&-2\\,u_3(t)\\bigl(1-e^{-2(t-3)}\\bigr)\\end{aligned}$$\n\nc) $x(t)=(3-2e^{2}+2e^{6})\\,e^{-2t}\\to0$",
+     "loesung": [
+      {
+       "titel": "a) Impuls aus zwei Sprüngen bauen",
+       "text": "Bei $t=1$ einschalten, bei $t=3$ wieder ausschalten:\n\n$$f(t)=4\\,u_1(t)-4\\,u_3(t)$$\n\nKontrolle: Für $t=2$ ist $4-0=4$, für $t=5$ ist $4-4=0$."
+      },
+      {
+       "titel": "b) Transformieren und auflösen",
+       "text": "$\\mathcal{L}[u_\\tau]=\\frac{e^{-\\tau s}}{s}$ und $\\mathcal{L}[x'](s)=s\\,X(s)-x(0)$:\n\n$$sX-3+2X=\\frac{4e^{-s}}{s}-\\frac{4e^{-3s}}{s}$$\n\n$$X(s)=\\frac{3}{s+2}+\\bigl(e^{-s}-e^{-3s}\\bigr)\\cdot\\frac{4}{s(s+2)}$$"
+      },
+      {
+       "titel": "b) PBZ und Rücktransformation",
+       "text": "$$\\frac{4}{s(s+2)}=\\frac2s-\\frac{2}{s+2}$$\n\n(Zuhalten: $s=0$ gibt $\\frac42=2$, $s=-2$ gibt $\\frac{4}{-2}=-2$.) Das gehört zu $g(t)=2-2e^{-2t}$. Einmal um 1 verschoben, einmal um 3 verschoben und mit Minus:\n\n$$\\begin{aligned}x(t)=\\;&3e^{-2t}+2\\,u_1(t)\\bigl(1-e^{-2(t-1)}\\bigr)\\\\&-2\\,u_3(t)\\bigl(1-e^{-2(t-3)}\\bigr)\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Nach dem Ausschalten",
+       "text": "Für $t\\ge3$ sind beide Sprünge 1, die Konstanten 2 und $-2$ heben sich auf:\n\n$$x(t)=3e^{-2t}-2e^{-2(t-1)}+2e^{-2(t-3)}$$\n\nMit $e^{-2(t-1)}=e^{2}e^{-2t}$ und $e^{-2(t-3)}=e^{6}e^{-2t}$:\n\n$$x(t)=(3-2e^{2}+2e^{6})\\,e^{-2t}$$\n\nDas ist eine homogene Lösung. Klar: Nach dem Ausschalten gibt es keine Störung mehr, das System klingt gegen **0** ab."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Teil a 2, Transformation und $X(s)$ 2, PBZ und Rücktransformation 3, Teil c 1 Punkt.\n\n- den zweiten Sprung vergessen: Dann bliebe $f$ für immer auf 4\n- $u_1(t)\\cdot u_3(t)$ statt der Differenz\n- in c) $e^{-2(t-3)}$ zu $e^{-6}e^{-2t}$ umgeformt: Das Minus vor der Klammer macht aus $-3$ ein $+6$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Komplexe Pole: quadratisch ergänzen",
+     "aufgabe": "Löse mit der Laplace-Transformation:\n\n$$\\begin{aligned}&x''+2x'+5x=4\\,\\delta_1(t),\\\\&x(0)=1,\\ x'(0)=-3.\\end{aligned}$$",
+     "ergebnis": "$$\\begin{aligned}x(t)=\\;&e^{-t}\\bigl(\\cos(2t)-\\sin(2t)\\bigr)\\\\&+2\\,u_1(t)\\,e^{-(t-1)}\\sin(2(t-1))\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "Transformieren",
+       "text": "$\\mathcal{L}[x''](s)=s^2X(s)-s\\,x(0)-x'(0)$ und $\\mathcal{L}[x'](s)=s\\,X(s)-x(0)$, dazu $\\mathcal{L}[\\delta_1]=e^{-s}$:\n\n$$(s^2X-s+3)+2(sX-1)+5X=4e^{-s}$$"
+      },
+      {
+       "titel": "Nach X(s) auflösen",
+       "text": "$$(s^2+2s+5)\\,X=s-1+4e^{-s}$$\n\n$$X(s)=\\frac{s-1}{s^2+2s+5}+\\frac{4e^{-s}}{s^2+2s+5}$$"
+      },
+      {
+       "titel": "Warum keine normale PBZ geht",
+       "text": "$s^2+2s+5$ hat die Nullstellen $-1\\pm\\sqrt{1-5}=-1\\pm2i$, also keine reellen. Dann gibt es keine Brüche der Form $\\frac{A}{s-a}$ mit reellen Zahlen. Stattdessen **quadratisch ergänzen**:\n\n$$s^2+2s+5=(s+1)^2+4=(s+1)^2+2^2$$\n\nDaran liest du ab: Dämpfung $e^{-t}$, Frequenz 2."
+      },
+      {
+       "titel": "Zähler passend aufteilen",
+       "text": "In der Tabelle stehen\n\n- $\\frac{s+1}{(s+1)^2+4}$ für $e^{-t}\\cos(2t)$\n- $\\frac{2}{(s+1)^2+4}$ für $e^{-t}\\sin(2t)$\n\nAlso den Zähler mit $(s+1)$ und 2 schreiben: $s-1=(s+1)-2$. Damit\n\n$$\\frac{s-1}{(s+1)^2+4}=\\frac{s+1}{(s+1)^2+4}-\\frac{2}{(s+1)^2+4}$$\n\nBeim Stoß ist $4=2\\cdot2$, also zweimal der Sinus-Bruch."
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "$$\\begin{aligned}x(t)=\\;&e^{-t}\\bigl(\\cos(2t)-\\sin(2t)\\bigr)\\\\&+2\\,u_1(t)\\,e^{-(t-1)}\\sin(2(t-1))\\end{aligned}$$"
+      },
+      {
+       "titel": "Probe",
+       "text": "$x(0)=1$. $x'(0)=-1\\cdot(1-0)+(0-2)=-3$. Passt. Beim Stoß: $\\sin0=0$, also kein Sprung in $x$. $x'$ springt um $2\\cdot2=4$, das ist der Faktor vor $\\delta_1$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 2, $X(s)$ 1, Ergänzen und Aufteilen 3, Rücktransformation 2 Punkte.\n\n- Zähler $s-1$ nicht auf $s+1$ umgestellt und trotzdem $\\cos$ hingeschrieben\n- $\\frac{4}{(s+1)^2+4}$ mit $4\\sin(2t)$ übersetzt: Im Zähler muss die Frequenz 2 stehen\n- $e^{-(t-1)}$ beim verschobenen Teil vergessen: $t$ muss **überall** ersetzt werden, auch im e-Faktor"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Stoß vor t = 0 wirkt nicht",
+     "aufgabe": "Gesucht ist die Lösung für $t\\ge0$ von\n\n$$\\begin{aligned}&x''+2x'+x=3\\,\\delta_{-1}(t)+4\\,\\delta_2(t),\\\\&x(0)=2,\\ x'(0)=-1.\\end{aligned}$$\n\na) Welche Rolle spielt der Term $3\\,\\delta_{-1}(t)$? Begründe.\n\nb) Löse mit der Laplace-Transformation.",
+     "ergebnis": "a) Keine. Der Stoß liegt bei $t=-1$, außerhalb von $t\\ge0$. Seine Laplace-Transformierte ist 0.\n\nb) $$x(t)=(2+t)\\,e^{-t}+4\\,u_2(t)\\,(t-2)\\,e^{-(t-2)}$$",
+     "loesung": [
+      {
+       "titel": "a) Stoß in der Vergangenheit",
+       "text": "Die Laplace-Transformation integriert nur von 0 bis $\\infty$. Der Stoß $\\delta_{-1}$ sitzt bei $t=-1$ und ist auf diesem Bereich null:\n\n$$\\int_0^{\\infty}\\delta_{-1}(t)\\,e^{-st}\\,dt=0$$\n\nAnschaulich: Was vor $t=0$ passiert ist, steckt schon in den Anfangswerten. Der Term fällt weg.\n\n**Falle:** Die Regel $\\mathcal{L}[\\delta_\\tau]=e^{-\\tau s}$ gilt nur für $\\tau\\ge0$. Wer $e^{+s}$ einsetzt, bekommt eine Lösung, die $x(0)=2$ verletzt."
+      },
+      {
+       "titel": "b) Transformieren und auflösen",
+       "text": "$$(s^2X-2s+1)+2(sX-2)+X=4e^{-2s}$$\n\n$$(s+1)^2X=2s+3+4e^{-2s}$$\n\n$$X(s)=\\frac{2s+3}{(s+1)^2}+\\frac{4e^{-2s}}{(s+1)^2}$$"
+      },
+      {
+       "titel": "b) Zähler umschreiben",
+       "text": "Nur ein Pol, also keine PBZ, sondern $2s+3=2(s+1)+1$:\n\n$$\\frac{2s+3}{(s+1)^2}=\\frac{2}{s+1}+\\frac{1}{(s+1)^2}$$"
+      },
+      {
+       "titel": "b) Rücktransformation",
+       "text": "$\\frac{1}{s+1}$ gibt $e^{-t}$, $\\frac{1}{(s+1)^2}$ gibt $t\\,e^{-t}$:\n\n$$x(t)=(2+t)\\,e^{-t}+4\\,u_2(t)\\,(t-2)\\,e^{-(t-2)}$$"
+      },
+      {
+       "titel": "b) Probe",
+       "text": "$x(0)=2$. $x'(t)=e^{-t}-(2+t)e^{-t}$ für $t<2$, also $x'(0)=1-2=-1$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Teil a 2, Transformation 2, $X(s)$ 1, Rücktransformation 3 Punkte.\n\n- $3e^{s}$ stehen gelassen. In einer Altklausur (SoSe 16) stand genau so ein Stoß vor $t=0$\n- $4u_2(t)\\,t\\,e^{-(t-2)}$: Auch der Faktor $t$ wird zu $t-2$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehraufgabe: DGL aus X(s) ablesen",
+     "aufgabe": "Beim Lösen eines Anfangswertproblems der Form\n\n$$\\begin{aligned}&x''+a\\,x'+b\\,x=h(t),\\\\&x(0)=x_0,\\ x'(0)=x_1\\end{aligned}$$\n\nkam jemand auf\n\n$$X(s)=\\frac{3s+11+4e^{-2s}}{s^2+5s+6}.$$\n\na) Bestimme $a$, $b$, $h(t)$, $x_0$ und $x_1$.\n\nb) Berechne $x(t)$.",
+     "ergebnis": "a) $a=5$, $b=6$, $h(t)=4\\,\\delta_2(t)$, $x_0=3$, $x_1=-4$\n\nb) $$\\begin{aligned}x(t)=\\;&5e^{-2t}-2e^{-3t}\\\\&+4\\,u_2(t)\\bigl(e^{-2(t-2)}-e^{-3(t-2)}\\bigr)\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "a) Allgemein transformieren",
+       "text": "Schreib einmal allgemein hin, wie $X(s)$ entsteht. Aus der DGL wird\n\n$$\\begin{aligned}&(s^2X-s\\,x_0-x_1)\\\\&+a(sX-x_0)+bX=H(s)\\end{aligned}$$\n\n$$X(s)=\\frac{x_0\\,s+(x_1+a\\,x_0)+H(s)}{s^2+a\\,s+b}$$\n\nDer Nenner ist immer das charakteristische Polynom, im Zähler stehen die Anfangswerte und die transformierte Störung."
+      },
+      {
+       "titel": "a) Vergleichen",
+       "text": "- Nenner $s^2+5s+6$: $a=5$, $b=6$.\n- Faktor vor $s$ im Zähler: $x_0=3$.\n- Konstante: $x_1+a\\,x_0=11$, also $x_1=11-5\\cdot3=-4$. Hier ist **nicht** $x_1=11$, denn auch $a\\,x'$ liefert einen Anfangswert.\n- Rest: $H(s)=4e^{-2s}$, das ist $h(t)=4\\,\\delta_2(t)$ (kein $\\frac1s$, also Stoß, nicht Sprung).\n\nDas Problem war $x''+5x'+6x=4\\delta_2(t)$, $x(0)=3$, $x'(0)=-4$."
+      },
+      {
+       "titel": "b) PBZ",
+       "text": "$s^2+5s+6=(s+2)(s+3)$.\n\n$$\\begin{aligned}s=-2:\\ A&=\\frac{5}{1}=5\\\\s=-3:\\ B&=\\frac{2}{(-1)}=-2\\end{aligned}$$\n\n$$\\frac{3s+11}{(s+2)(s+3)}=\\frac{5}{s+2}-\\frac{2}{s+3}$$\n\n$$\\frac{4}{(s+2)(s+3)}=\\frac{4}{s+2}-\\frac{4}{s+3}$$"
+      },
+      {
+       "titel": "b) Rücktransformation",
+       "text": "$$\\begin{aligned}x(t)=\\;&5e^{-2t}-2e^{-3t}\\\\&+4\\,u_2(t)\\bigl(e^{-2(t-2)}-e^{-3(t-2)}\\bigr)\\end{aligned}$$"
+      },
+      {
+       "titel": "b) Probe verbindet beide Teile",
+       "text": "$x(0)=5-2=3$ und $x'(0)=-10+6=-4$. Das sind genau die Werte aus Teil a. So kontrollierst du dich selbst."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Teil a 4, PBZ 2, Rücktransformation 2 Punkte.\n\n- $x_1=11$ abgelesen: $a\\,x_0$ vergessen\n- $h(t)=4u_2(t)$: Dazu müsste $\\frac{4e^{-2s}}{s}$ dastehen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Nur Teilschritte: X(s), Ansatz, zurück",
+     "aufgabe": "Drei unabhängige Teilaufgaben.\n\na) Gib $X(s)$ an, **ohne** PBZ und ohne Rücktransformation:\n\n$$\\begin{aligned}&x''-2x'+5x=e^{-t}+3\\,u_2(t),\\\\&x(0)=0,\\ x'(0)=4\\end{aligned}$$\n\nb) Gib nur den **Ansatz** der Partialbruchzerlegung an, ohne die Konstanten zu berechnen:\n\n$$\\frac{s+1}{s^2(s-3)(s^2+4)}$$\n\nc) Bestimme die Funktion zu\n\n$$F(s)=e^{-3s}\\cdot\\frac{2s+6}{s^2+9}$$",
+     "ergebnis": "a) $$X(s)=\\frac{1}{s^2-2s+5}\\left(4+\\frac{1}{s+1}+\\frac{3e^{-2s}}{s}\\right)$$\n\nb) $$\\frac{A}{s}+\\frac{B}{s^2}+\\frac{C}{s-3}+\\frac{Ds+E}{s^2+4}$$\n\nc) $$f(t)=2\\,u_3(t)\\bigl(\\cos(3(t-3))+\\sin(3(t-3))\\bigr)$$",
+     "loesung": [
+      {
+       "titel": "a) X(s) aufstellen",
+       "text": "$x(0)=0$ fällt weg, von $x''$ bleibt $-4$:\n\n$$(s^2-2s+5)\\,X-4=\\frac{1}{s+1}+\\frac{3e^{-2s}}{s}$$\n\n4 nach rechts, teilen:\n\n$$X(s)=\\frac{1}{s^2-2s+5}\\left(4+\\frac{1}{s+1}+\\frac{3e^{-2s}}{s}\\right)$$\n\nMehr ist nicht verlangt. Wer trotzdem weiterrechnet, verschenkt Zeit."
+      },
+      {
+       "titel": "b) Ansatz der PBZ",
+       "text": "Jede Nennerart hat ihre Regel:\n\n- $s^2$ ist der doppelte Pol 0: zwei Brüche, $\\frac{A}{s}+\\frac{B}{s^2}$.\n- $s-3$ einfach: $\\frac{C}{s-3}$.\n- $s^2+4$ hat keine reelle Nullstelle: Zähler ist eine Gerade, $\\frac{Ds+E}{s^2+4}$.\n\n$$\\frac{A}{s}+\\frac{B}{s^2}+\\frac{C}{s-3}+\\frac{Ds+E}{s^2+4}$$\n\nZählkontrolle: Der Nenner hat Grad 5, also braucht der Ansatz 5 Konstanten."
+      },
+      {
+       "titel": "c) Zurücktransformieren",
+       "text": "Erst ohne $e^{-3s}$: Zähler aufteilen in einen Teil mit $s$ und einen mit der Frequenz 3:\n\n$$\\frac{2s+6}{s^2+9}=2\\cdot\\frac{s}{s^2+9}+2\\cdot\\frac{3}{s^2+9}$$\n\nDas gehört zu $g(t)=2\\cos(3t)+2\\sin(3t)$. Der Faktor $e^{-3s}$ macht daraus $u_3(t)\\,g(t-3)$:\n\n$$f(t)=2\\,u_3(t)\\bigl(\\cos(3(t-3))+\\sin(3(t-3))\\bigr)$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 3, b) 2, c) 3 Punkte.\n\n- b) nur $\\frac{B}{s^2}$ angesetzt oder über $s^2+4$ nur eine Konstante geschrieben\n- c) $\\frac{6}{s^2+9}$ mit $6\\sin(3t)$ übersetzt. Richtig ist $2\\sin(3t)$\n- c) die 3 aus $e^{-3s}$ mit der Frequenz 3 verwechselt: Das eine ist die Startzeit, das andere die Schwingung"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Stoß so wählen, dass Ruhe eintritt",
+     "aufgabe": "Ein reibungsfreies Pendel (kleine Ausschläge) bekommt bei $t=\\pi$ einen Stoß der Stärke $c$:\n\n$$\\begin{aligned}&x''+4x=c\\,\\delta_\\pi(t),\\\\&x(0)=0,\\ x'(0)=2.\\end{aligned}$$\n\na) Löse das Problem für beliebiges $c\\in\\mathbb{R}$.\n\nb) Gib die Lösung getrennt für $t<\\pi$ und $t\\ge\\pi$ an. Um wie viel springt $x'$ bei $t=\\pi$?\n\nc) Für welches $c$ steht das Pendel ab $t=\\pi$ still?",
+     "ergebnis": "a) $x(t)=\\sin(2t)+\\frac{c}{2}\\,u_\\pi(t)\\,\\sin(2t)$\n\nb) $\\sin(2t)$ für $t<\\pi$ und $\\left(1+\\frac{c}{2}\\right)\\sin(2t)$ für $t\\ge\\pi$; $x'$ springt um $c$\n\nc) $c=-2$",
+     "loesung": [
+      {
+       "titel": "a) Transformieren und auflösen",
+       "text": "$c$ ist nur eine Zahl und läuft mit:\n\n$$s^2X-2+4X=c\\,e^{-\\pi s}$$\n\n$$X(s)=\\frac{2}{s^2+4}+\\frac{c\\,e^{-\\pi s}}{s^2+4}$$"
+      },
+      {
+       "titel": "a) Rücktransformation",
+       "text": "$\\frac{2}{s^2+4}$ gehört zu $\\sin(2t)$. Damit im zweiten Teil auch eine 2 im Zähler steht: $\\frac{c}{s^2+4}=\\frac{c}{2}\\cdot\\frac{2}{s^2+4}$.\n\n$$x(t)=\\sin(2t)+\\frac{c}{2}\\,u_\\pi(t)\\,\\sin(2(t-\\pi))$$\n\n$\\sin$ hat die Periode $2\\pi$, also $\\sin(2t-2\\pi)=\\sin(2t)$:\n\n$$x(t)=\\sin(2t)+\\frac{c}{2}\\,u_\\pi(t)\\,\\sin(2t)$$"
+      },
+      {
+       "titel": "b) Abschnittsweise",
+       "text": "- $t<\\pi$: $x(t)=\\sin(2t)$\n- $t\\ge\\pi$: $x(t)=\\left(1+\\frac{c}{2}\\right)\\sin(2t)$\n\n$x$ ist bei $\\pi$ stetig, weil $\\sin(2\\pi)=0$. Die Ableitung kurz vorher ist $2\\cos(2\\pi)=2$, danach $2+c$. Sprung also um $c$, genau der Faktor vor $\\delta_\\pi$."
+      },
+      {
+       "titel": "c) Stillstand",
+       "text": "Ab $t=\\pi$ soll $x(t)=0$ sein. Das geht nur mit $1+\\frac{c}{2}=0$, also $c=-2$.\n\nAnschaulich: Bei $t=\\pi$ geht das Pendel gerade durch die Ruhelage ($x=0$) und hat die Geschwindigkeit 2. Ein Stoß mit $-2$ nimmt ihm genau diese Geschwindigkeit. Ort null, Geschwindigkeit null: Nach dem Eindeutigkeitssatz bleibt es dann für immer stehen.\n\n![Lösung für c = −2 (steht ab t = π still) und c = 2 (doppelte Amplitude)](img/k2a-lap-stopp.svg)"
+      },
+      {
+       "titel": "c) Geht das zu jeder Zeit?",
+       "text": "Nein. An einer Stelle, an der $x\\neq0$ ist, kann ein Stoß zwar die Geschwindigkeit auf null bringen, aber nicht den Ort ändern. Das Pendel würde wieder losschwingen. Stoppen geht nur im Nulldurchgang."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation und $X(s)$ 2, Rücktransformation 2, Abschnitte und Sprung 2, Teil c 2 Punkte.\n\n- Faktor $\\frac12$ vergessen: dann kommt $c=-1$ heraus\n- Sprung von $x$ statt von $x'$ angegeben: Bei einer DGL 2. Ordnung ändert der Stoß die Geschwindigkeit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK10",
+   "titel": "Faltung, Integralgleichung, Green",
+   "gruppe": "Laplace",
+   "info": "in 4 von 13 Klausuren · 3–9 P",
+   "rezept": "DR32",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Direkt mit dem Faltungsintegral",
+     "aufgabe": "Gegeben sind $f(t)=4e^{3t}$ und $g(t)=e^{-t}$.\n\na) Berechne $(f*g)(t)$ mit der Definition der Faltung.\n\nb) Kontrolliere dein Ergebnis mit dem Faltungssatz.",
+     "ergebnis": "$(f*g)(t)=e^{3t}-e^{-t}$",
+     "loesung": [
+      {
+       "titel": "a) Definition hinschreiben",
+       "text": "Die Faltung ist ein Integral von 0 bis $t$:\n\n$$(f*g)(t)=\\int_0^t f(\\tau)\\,g(t-\\tau)\\,d\\tau$$\n\n$\\tau$ ist die Integrationsvariable, $t$ ist während des Integrierens eine feste Zahl. In $f$ setzt du $\\tau$ ein, in $g$ setzt du $t-\\tau$ ein."
+      },
+      {
+       "titel": "a) Einsetzen und t herausziehen",
+       "text": "$g(t-\\tau)=e^{-(t-\\tau)}=e^{-t}\\,e^{\\tau}$. Der Faktor $e^{-t}$ hängt nicht von $\\tau$ ab und darf vor das Integral:\n\n$$\\int_0^t 4e^{3\\tau}\\,e^{-(t-\\tau)}\\,d\\tau=e^{-t}\\int_0^t 4e^{4\\tau}\\,d\\tau$$"
+      },
+      {
+       "titel": "a) Integrieren",
+       "text": "Stammfunktion von $4e^{4\\tau}$ ist $e^{4\\tau}$:\n\n$$e^{-t}\\int_0^t 4e^{4\\tau}\\,d\\tau=e^{-t}\\bigl(e^{4t}-1\\bigr)=e^{3t}-e^{-t}$$"
+      },
+      {
+       "titel": "b) Kontrolle mit dem Faltungssatz",
+       "text": "Faltungssatz: $\\mathcal{L}[f*g](s)=F(s)\\cdot G(s)$. Hier $F(s)=\\frac{4}{s-3}$, $G(s)=\\frac{1}{s+1}$. Produkt zerlegen:\n\n$$\\begin{aligned}s=3:\\ A&=\\frac{4}{4}=1\\\\s=-1:\\ B&=\\frac{4}{(-4)}=-1\\end{aligned}$$\n\n$$\\frac{4}{(s-3)(s+1)}=\\frac{1}{s-3}-\\frac{1}{s+1}$$\n\nZurück: $e^{3t}-e^{-t}$. Stimmt überein, und ohne Integral."
+      },
+      {
+       "titel": "Schnelltest und typische Fehler",
+       "text": "Für stetige $f$ und $g$ ist $(f*g)(0)=0$, weil das Integral dann von 0 bis 0 läuft. Hier $1-1=0$. Passt.\n\n- $f$ und $g$ einfach multipliziert: $4e^{2t}$ ist falsch\n- beim Einsetzen in $g$ das Vorzeichen von $\\tau$ verloren: $-(t-\\tau)=-t+\\tau$\n- obere Grenze $\\infty$ statt $t$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Integralfrei mit dem Faltungssatz",
+     "aufgabe": "Bestimme eine Darstellung **ohne Integral** für\n\n$$h(t)=(9t)*e^{-3t}.$$\n\nNenne die Sätze, die du benutzt.",
+     "ergebnis": "$h(t)=3t-1+e^{-3t}$\n\nBenutzt: Faltungssatz und Eindeutigkeitssatz der Laplace-Transformation.",
+     "loesung": [
+      {
+       "titel": "Welcher Weg?",
+       "text": "„Ohne Integral“ heißt: nicht partiell integrieren, sondern über den Bildbereich gehen. Dort wird aus der Faltung ein normales Produkt."
+      },
+      {
+       "titel": "Faltungssatz",
+       "text": "$\\mathcal{L}[f*g](s)=F(s)\\cdot G(s)$. Mit $\\mathcal{L}[9t]=\\frac{9}{s^2}$ und $\\mathcal{L}[e^{-3t}]=\\frac{1}{s+3}$:\n\n$$H(s)=\\frac{9}{s^2}\\cdot\\frac{1}{s+3}=\\frac{9}{s^2(s+3)}$$"
+      },
+      {
+       "titel": "PBZ mit doppeltem Pol",
+       "text": "$$\\frac{9}{s^2(s+3)}=\\frac{A}{s}+\\frac{B}{s^2}+\\frac{C}{s+3}$$\n\nZuhalten für die höchste Potenz und den einfachen Pol:\n\n$$\\begin{aligned}s=0:\\ B&=\\frac{9}{3}=3\\\\s=-3:\\ C&=\\frac{9}{(-3)^2}=1\\end{aligned}$$\n\nFür $A$: Mit $s$ malnehmen und $s$ sehr groß werden lassen. Links bleibt 0, rechts $A+C$, also $A=-1$.\n\n$$H(s)=-\\frac1s+\\frac{3}{s^2}+\\frac{1}{s+3}$$"
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "$\\frac1s$ gehört zu 1, $\\frac{1}{s^2}$ zu $t$, $\\frac{1}{s+3}$ zu $e^{-3t}$:\n\n$$h(t)=3t-1+e^{-3t}$$"
+      },
+      {
+       "titel": "Warum darf man so schließen?",
+       "text": "Der **Eindeutigkeitssatz** sagt: Haben zwei stetige Funktionen dieselbe Laplace-Transformierte, dann sind sie gleich. In alten Klausuren heißt er „Satz von Lerch“. Ohne diesen Satz wüsstest du nur, dass $h$ und $3t-1+e^{-3t}$ dieselbe Transformierte haben."
+      },
+      {
+       "titel": "Probe",
+       "text": "$h(0)=0-1+1=0$. Passt, denn jede Faltung stetiger Funktionen ist bei 0 null. Für große $t$ ist $h\\approx3t-1$, das passt zu $\\int_0^t9\\tau e^{-3(t-\\tau)}d\\tau$: Der Kern merkt sich nur die letzten Augenblicke."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Faltungssatz 2, PBZ 3, Rücktransformation 2, Eindeutigkeitssatz 1 Punkt.\n\n- $\\frac{A}{s}$ im Ansatz vergessen: Dann fehlt die $-1$, und $h(0)=1$ verrät den Fehler\n- $\\mathcal{L}[9t]=\\frac9s$ statt $\\frac{9}{s^2}$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Integralgleichung mit Sinus-Kern",
+     "aufgabe": "Bestimme die stetige Funktion $y(t)$, $t\\ge0$, mit\n\n$$y(t)+3\\int_0^t\\sin(t-\\tau)\\,y(\\tau)\\,d\\tau=4.$$",
+     "ergebnis": "$y(t)=1+3\\cos(2t)$",
+     "loesung": [
+      {
+       "titel": "Faltung erkennen",
+       "text": "Die gesuchte Funktion steht im Integral. Merkmal: Im Integral stehen $t-\\tau$ und $\\tau$ zusammen, die Grenzen sind 0 und $t$. Das ist die Faltung $\\sin t*y(t)$:\n\n$$y+3\\,(\\sin t*y)=4$$\n\nIm Zeitbereich kommst du nicht an $y$ heran. Im Bildbereich ist die Faltung ein Produkt, dort kannst du $Y$ ausklammern."
+      },
+      {
+       "titel": "Transformieren",
+       "text": "$\\mathcal{L}[\\sin t]=\\frac{1}{s^2+1}$ und $\\mathcal{L}[4]=\\frac4s$:\n\n$$Y(s)+\\frac{3}{s^2+1}\\,Y(s)=\\frac4s$$"
+      },
+      {
+       "titel": "Y ausklammern und auflösen",
+       "text": "$$Y\\cdot\\frac{s^2+1+3}{s^2+1}=\\frac4s$$\n\nMit dem Kehrwert malnehmen:\n\n$$Y(s)=\\frac{4\\,(s^2+1)}{s\\,(s^2+4)}$$"
+      },
+      {
+       "titel": "PBZ",
+       "text": "$s^2+4$ hat keine reellen Nullstellen, also steht darüber eine Gerade:\n\n$$\\frac{4(s^2+1)}{s(s^2+4)}=\\frac{A}{s}+\\frac{Bs+C}{s^2+4}$$\n\nMit dem Hauptnenner malnehmen: $4s^2+4=A(s^2+4)+Bs^2+Cs$. Vergleich der Potenzen:\n\n- Konstante: $4=4A$, also $A=1$\n- $s$: $C=0$\n- $s^2$: $4=A+B$, also $B=3$\n\n$$Y(s)=\\frac1s+\\frac{3s}{s^2+4}$$"
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "$$y(t)=1+3\\cos(2t)$$"
+      },
+      {
+       "titel": "Probe",
+       "text": "Bei $t=0$ ist das Integral null, also muss $y(0)=4$ sein: $1+3=4$. Passt. Dieser Test geht bei jeder Integralgleichung in fünf Sekunden."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Faltung erkennen und transformieren 3, auflösen 2, PBZ 2, Rücktransformation 1 Punkt.\n\n- Integral als $\\sin t\\cdot y$ behandelt\n- nach dem Ausklammern den Bruch nicht umgedreht: $s^2+1$ kommt in den **Zähler**\n- rechte Seite 4 als 4 stehen gelassen: $\\mathcal{L}[4]=\\frac4s$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Integro-DGL: y′ und ∫y, mit Sprung",
+     "aufgabe": "Löse für $t\\ge0$:\n\n$$y'(t)+4\\int_0^t y(\\tau)\\,d\\tau=8\\,u_\\pi(t),\\quad y(0)=1.$$",
+     "ergebnis": "$y(t)=\\cos(2t)+4\\,u_\\pi(t)\\,\\sin(2t)$",
+     "loesung": [
+      {
+       "titel": "Das Integral als Faltung lesen",
+       "text": "Im Integral steht nur $y(\\tau)$, kein $t-\\tau$. Trotzdem ist es eine Faltung, nämlich mit der Konstanten 1:\n\n$$\\int_0^t y(\\tau)\\,d\\tau=1*y$$\n\nIm Bildbereich heißt das: durch $s$ teilen, $\\mathcal{L}[1*y]=\\frac{Y(s)}{s}$. Integrieren ist das Gegenstück zum Ableiten (malnehmen mit $s$)."
+      },
+      {
+       "titel": "Transformieren",
+       "text": "Ableitungssatz mit $y(0)=1$ und $\\mathcal{L}[u_\\pi]=\\frac{e^{-\\pi s}}{s}$:\n\n$$sY-1+\\frac4s\\,Y=\\frac{8e^{-\\pi s}}{s}$$"
+      },
+      {
+       "titel": "Auflösen",
+       "text": "Mit $s$ malnehmen, dann verschwinden die Brüche:\n\n$$(s^2+4)\\,Y=s+8e^{-\\pi s}$$\n\n$$Y(s)=\\frac{s}{s^2+4}+\\frac{8e^{-\\pi s}}{s^2+4}$$"
+      },
+      {
+       "titel": "Rücktransformation",
+       "text": "$\\frac{s}{s^2+4}$ gehört zu $\\cos(2t)$. $\\frac{8}{s^2+4}=4\\cdot\\frac{2}{s^2+4}$ gehört zu $4\\sin(2t)$, mit $e^{-\\pi s}$ zu $4u_\\pi(t)\\sin(2(t-\\pi))$.\n\nWeil $\\sin$ die Periode $2\\pi$ hat, ist $\\sin(2t-2\\pi)=\\sin(2t)$:\n\n$$y(t)=\\cos(2t)+4\\,u_\\pi(t)\\,\\sin(2t)$$"
+      },
+      {
+       "titel": "Probe",
+       "text": "$y(0)=1$. Für $t<\\pi$: $y'=-2\\sin(2t)$ und $4\\int_0^t\\cos(2\\tau)d\\tau=2\\sin(2t)$. Summe 0. Passt."
+      },
+      {
+       "titel": "Zweiter Weg",
+       "text": "Leite die Gleichung einmal ab: $y''+4y=8\\delta_\\pi$. Das Integral verschwindet, aus dem Sprung wird ein Stoß. Der zweite Anfangswert steckt in der ursprünglichen Gleichung bei $t=0$: $y'(0)+0=0$, also $y'(0)=0$. Das ist ein normales AWP mit derselben Lösung."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Transformation 3, auflösen 2, Rücktransformation 3 Punkte.\n\n- $y(0)=1$ vergessen: Der Ableitungssatz gilt auch hier\n- $\\frac{8}{s^2+4}$ mit $8\\sin(2t)$ übersetzt\n- $u_\\pi$ beim zweiten Term weggelassen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Faltung mit Dirac verschiebt",
+     "aufgabe": "a) Berechne $e^{t}*\\delta_1(t)$ und gib das Ergebnis ohne Faltung an.\n\nb) Löse das Anfangswertproblem\n\n$$x'+x=2\\,\\bigl(e^{t}*\\delta_1(t)\\bigr),\\quad x(0)=3.$$",
+     "ergebnis": "a) $u_1(t)\\,e^{t-1}$\n\nb) $$x(t)=3e^{-t}+u_1(t)\\bigl(e^{t-1}-e^{-(t-1)}\\bigr)$$",
+     "loesung": [
+      {
+       "titel": "a) Im Bildbereich rechnen",
+       "text": "$\\mathcal{L}[f*g](s)=F(s)\\cdot G(s)$, mit $\\mathcal{L}[e^t]=\\frac{1}{s-1}$ und $\\mathcal{L}[\\delta_1]=e^{-s}$:\n\n$$\\mathcal{L}[e^{t}*\\delta_1](s)=\\frac{e^{-s}}{s-1}$$\n\nDas ist der Verschiebungssatz von rechts nach links gelesen: $u_1(t)\\,e^{t-1}$.\n\n**Merke:** $f*\\delta_\\tau=u_\\tau(t)\\,f(t-\\tau)$. Falten mit einem Stoß bei $\\tau$ heißt: dieselbe Funktion, um $\\tau$ später gestartet."
+      },
+      {
+       "titel": "b) Transformieren und auflösen",
+       "text": "$$sX-3+X=\\frac{2e^{-s}}{s-1}$$\n\n$$X(s)=\\frac{3}{s+1}+e^{-s}\\cdot\\frac{2}{(s-1)(s+1)}$$"
+      },
+      {
+       "titel": "b) PBZ",
+       "text": "Zuhalten: $s=1$ gibt $\\frac{2}{1+1}=1$, $s=-1$ gibt $\\frac{2}{-1-1}=-1$.\n\n$$\\frac{2}{(s-1)(s+1)}=\\frac{1}{s-1}-\\frac{1}{s+1}$$"
+      },
+      {
+       "titel": "b) Rücktransformation",
+       "text": "$$x(t)=3e^{-t}+u_1(t)\\bigl(e^{t-1}-e^{-(t-1)}\\bigr)$$\n\nDie Klammer ist auch $2\\sinh(t-1)$. Beide Schreibweisen sind richtig."
+      },
+      {
+       "titel": "b) Probe",
+       "text": "$x(0)=3$. Bei $t=1$ ist die Klammer $1-1=0$. Für $t>1$ löst $e^{t-1}$ die DGL: $e^{t-1}+e^{t-1}=2e^{t-1}$. Passt zur rechten Seite aus a)."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Teil a 3, $X(s)$ 2, PBZ 1, Rücktransformation 2 Punkte.\n\n- $e^{t}*\\delta_1=e^{t}\\cdot\\delta_1$: Faltung ist kein Produkt\n- $u_1(t)$ vergessen. Ohne $u_1$ würde die Störung schon ab $t=0$ wirken\n- $e^{t-1}$ als $e^{t}-1$ gelesen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Gleiche Pole: es entsteht ein Faktor t",
+     "aufgabe": "Berechne mit dem Faltungssatz:\n\na) $h_1(t)=e^{2t}*e^{2t}$\n\nb) $h_2(t)=e^{2t}*(t\\,e^{2t})$\n\nc) $h_3(t)=\\sin t*\\sin t$. Hinweis: $\\mathcal{L}[t\\cos t](s)=\\frac{s^2-1}{(s^2+1)^2}$",
+     "ergebnis": "a) $h_1(t)=t\\,e^{2t}$\n\nb) $h_2(t)=\\frac{t^2}{2}\\,e^{2t}$\n\nc) $h_3(t)=\\frac12\\,(\\sin t-t\\cos t)$",
+     "loesung": [
+      {
+       "titel": "a) Doppelter Pol",
+       "text": "$$H_1(s)=\\frac{1}{s-2}\\cdot\\frac{1}{s-2}=\\frac{1}{(s-2)^2}$$\n\nRegel: $\\frac{1}{(s-a)^k}$ gehört zu $\\frac{t^{k-1}}{(k-1)!}e^{at}$. Mit $k=2$: $h_1(t)=t\\,e^{2t}$.\n\nKontrolle mit dem Integral: $\\int_0^te^{2\\tau}e^{2(t-\\tau)}d\\tau=\\int_0^te^{2t}d\\tau=t\\,e^{2t}$. Der Integrand hängt gar nicht von $\\tau$ ab, daher kommt der Faktor $t$."
+      },
+      {
+       "titel": "b) Dreifacher Pol",
+       "text": "$\\mathcal{L}[t\\,e^{2t}]=\\frac{1}{(s-2)^2}$, also\n\n$$H_2(s)=\\frac{1}{(s-2)^3}$$\n\nMit $k=3$ und $2!=2$: $h_2(t)=\\frac{t^2}{2}\\,e^{2t}$."
+      },
+      {
+       "titel": "c) Quadratischer Nenner im Quadrat",
+       "text": "$$H_3(s)=\\frac{1}{(s^2+1)^2}$$\n\nEine PBZ hilft nicht, der Bruch ist schon zerlegt. Idee: mit Tabelleneinträgen kombinieren, die denselben Nenner haben. Bekannt sind\n\n$$\\mathcal{L}[\\sin t]=\\frac{1}{s^2+1}=\\frac{s^2+1}{(s^2+1)^2}$$\n\nund der Hinweis mit Zähler $s^2-1$. Die Differenz der Zähler ist 2:\n\n$$\\frac{1}{(s^2+1)^2}=\\frac12\\cdot\\frac{(s^2+1)-(s^2-1)}{(s^2+1)^2}$$"
+      },
+      {
+       "titel": "c) Rücktransformation",
+       "text": "$$h_3(t)=\\frac12\\,(\\sin t-t\\cos t)$$\n\nProbe: $h_3(0)=0$. Passt."
+      },
+      {
+       "titel": "Woher kommt der Hinweis?",
+       "text": "Multiplikationssatz $\\mathcal{L}[t\\,f]=-F'(s)$ mit $f=\\cos t$, $F=\\frac{s}{s^2+1}$: Die Quotientenregel gibt $F'(s)=\\frac{(s^2+1)-s\\cdot2s}{(s^2+1)^2}=\\frac{1-s^2}{(s^2+1)^2}$, mit Minus davor $\\frac{s^2-1}{(s^2+1)^2}$."
+      },
+      {
+       "titel": "Was dahinter steckt",
+       "text": "Gleiche Pole bedeuten: System und Anregung haben denselben Exponenten oder dieselbe Frequenz. Das ist **Resonanz**, und Resonanz erzeugt immer einen Faktor $t$. Dasselbe siehst du beim Hauptvektor und bei doppelten Nullstellen."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 2, b) 2, c) 4 Punkte.\n\n- a) $e^{4t}$ hingeschrieben (Produkt statt Faltung)\n- b) durch $2!$ teilen vergessen\n- c) $\\sin^2t$ hingeschrieben. Das ist das Produkt, nicht die Faltung"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Green'sche Funktion bestimmen und nutzen",
+     "aufgabe": "Gegeben ist das Problem mit Anfangswerten null:\n\n$$x''+4x'+3x=h(t),\\quad x(0)=0,\\ x'(0)=0.$$\n\na) Bestimme die Green'sche Funktion $K(t)$.\n\nb) Gib die Lösung für eine beliebige stetige Störung $h$ als Integral an.\n\nc) Berechne die Lösung für $h(t)=8e^{t}$ ohne Integral.",
+     "ergebnis": "a) $K(t)=\\frac12\\bigl(e^{-t}-e^{-3t}\\bigr)$\n\nb) $x(t)=\\frac12\\int_0^t\\bigl(e^{-(t-\\tau)}-e^{-3(t-\\tau)}\\bigr)h(\\tau)\\,d\\tau$\n\nc) $x(t)=e^{t}-2e^{-t}+e^{-3t}$",
+     "loesung": [
+      {
+       "titel": "a) Was ist die Green'sche Funktion?",
+       "text": "Transformiere die DGL mit Anfangswerten null. Es bleibt $(s^2+4s+3)\\,X=H$, also\n\n$$X(s)=\\frac{1}{s^2+4s+3}\\cdot H(s)$$\n\nDer Bruch hängt nur vom System ab, nicht von der Störung. Seine Rücktransformierte heißt Green'sche Funktion: $K=\\mathcal{L}^{-1}\\left[\\frac{1}{P(s)}\\right]$ mit dem charakteristischen Polynom $P$."
+      },
+      {
+       "titel": "a) K ausrechnen",
+       "text": "$s^2+4s+3=(s+1)(s+3)$.\n\n$$\\begin{aligned}s=-1:\\ A&=\\frac{1}{2}=\\tfrac{1}{2}\\\\s=-3:\\ B&=\\frac{1}{(-2)}=-\\tfrac{1}{2}\\end{aligned}$$\n\n$$K(t)=\\frac12\\,e^{-t}-\\frac12\\,e^{-3t}=\\frac12\\bigl(e^{-t}-e^{-3t}\\bigr)$$"
+      },
+      {
+       "titel": "b) Lösung als Faltung",
+       "text": "Produkt im Bildbereich ist Faltung im Zeitbereich, also $x=K*h$:\n\n$$x(t)=\\int_0^tK(t-\\tau)\\,h(\\tau)\\,d\\tau$$\n\nIn $K$ überall $t-\\tau$ einsetzen:\n\n$$x(t)=\\frac12\\int_0^t\\bigl(e^{-(t-\\tau)}-e^{-3(t-\\tau)}\\bigr)h(\\tau)\\,d\\tau$$"
+      },
+      {
+       "titel": "c) Für h = 8eᵗ im Bildbereich",
+       "text": "$H(s)=\\frac{8}{s-1}$. Statt zu integrieren, zerlegst du das Produkt:\n\n$$X(s)=\\frac{8}{(s-1)(s+1)(s+3)}$$\n\n$$\\begin{aligned}s=1:\\ A&=\\frac{8}{2\\cdot4}=1\\\\s=-1:\\ B&=\\frac{8}{(-2)\\cdot2}=-2\\\\s=-3:\\ C&=\\frac{8}{(-4)\\cdot(-2)}=1\\end{aligned}$$\n\n$$X(s)=\\frac{1}{s-1}-\\frac{2}{s+1}+\\frac{1}{s+3}$$\n\n$$x(t)=e^{t}-2e^{-t}+e^{-3t}$$"
+      },
+      {
+       "titel": "c) Probe",
+       "text": "$x(0)=1-2+1=0$, $x'(0)=1+2-3=0$. Und $e^t$ in die DGL: $e^t+4e^t+3e^t=8e^t$. Passt."
+      },
+      {
+       "titel": "Wozu das Ganze?",
+       "text": "$K$ ist die Antwort des Systems auf einen Stoß $\\delta_0$ zur Zeit 0. Das Integral in b) sagt: Jede Störung ist eine Folge kleiner Stöße, und die Antworten werden aufsummiert. Das klappt nur, weil die DGL **linear** ist."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 3, b) 2, c) 3 Punkte.\n\n- $K$ mit Anfangswerten ungleich null verwendet: Dann kommt noch die homogene Lösung dazu\n- in b) $K(\\tau)h(\\tau)$ geschrieben. Eines der beiden Argumente muss $t-\\tau$ sein\n- Faktor $\\frac12$ aus der PBZ verloren"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehraufgabe: DGL aus K ablesen",
+     "aufgabe": "Ein lineares System $a_2x''+a_1x'+a_0x=h(t)$ mit Anfangswerten null hat die Green'sche Funktion\n\n$$K(t)=e^{-t}\\sin(2t).$$\n\na) Bestimme $a_2$, $a_1$, $a_0$.\n\nb) Berechne die Antwort auf die konstante Störung $h(t)=5$. Gegen welchen Wert geht sie?",
+     "ergebnis": "a) $a_2=\\frac12$, $a_1=1$, $a_0=\\frac52$\n\nb) $x(t)=2-e^{-t}\\bigl(2\\cos(2t)+\\sin(2t)\\bigr)\\to2$",
+     "loesung": [
+      {
+       "titel": "a) K transformieren",
+       "text": "Es gilt $\\mathcal{L}[K]=\\frac{1}{P(s)}$ mit $P(s)=a_2s^2+a_1s+a_0$. Also $K$ transformieren und den Kehrwert nehmen.\n\n$\\mathcal{L}[\\sin(2t)]=\\frac{2}{s^2+4}$. Der Dämpfungssatz ersetzt wegen $e^{-t}$ jedes $s$ durch $s+1$:\n\n$$\\mathcal{L}[K](s)=\\frac{2}{(s+1)^2+4}=\\frac{2}{s^2+2s+5}$$"
+      },
+      {
+       "titel": "a) Kehrwert bilden",
+       "text": "$$P(s)=\\frac{s^2+2s+5}{2}=\\frac12s^2+s+\\frac52$$\n\nAlso $\\frac12x''+x'+\\frac52x=h(t)$. Wer $x''+2x'+5x=h$ schreibt, hat die 2 im Zähler übersehen.\n\nKontrolle: Ein Stoß der Stärke 1 ändert $x'$ um $\\frac{1}{a_2}$. Und wirklich ist $K'(0)=2$."
+      },
+      {
+       "titel": "b) Im Bildbereich",
+       "text": "$H(s)=\\frac5s$, also\n\n$$X(s)=\\frac{2}{s^2+2s+5}\\cdot\\frac5s=\\frac{10}{s\\,(s^2+2s+5)}$$\n\nAnsatz $\\frac{A}{s}+\\frac{Bs+C}{s^2+2s+5}$. Mit dem Hauptnenner malnehmen: $10=A(s^2+2s+5)+Bs^2+Cs$.\n\n- Konstante: $10=5A$, also $A=2$\n- $s^2$: $0=A+B$, also $B=-2$\n- $s$: $0=2A+C$, also $C=-4$\n\n$$X(s)=\\frac2s-\\frac{2s+4}{(s+1)^2+4}$$"
+      },
+      {
+       "titel": "b) Zähler auf s+1 und 2 umschreiben",
+       "text": "$2s+4=2(s+1)+2$. Der erste Teil gehört zum Kosinus, der zweite (Zähler 2 = Frequenz) zum Sinus:\n\n$$x(t)=2-e^{-t}\\bigl(2\\cos(2t)+\\sin(2t)\\bigr)$$"
+      },
+      {
+       "titel": "b) Grenzwert und Probe",
+       "text": "$x(0)=2-2=0$. Für $t\\to\\infty$ verschwindet der e-Term, also $x\\to2$. Kontrolle an der DGL: Im Endzustand ist $\\frac52x=5$, also $x=2$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 4, b) 4 Punkte.\n\n- Vorfaktor $\\frac12$ übersehen: Dann käme als Endwert 1 statt 2 heraus\n- Dämpfungssatz mit falschem Vorzeichen: $e^{-t}$ heißt $s+1$\n- $-(2s+4)$ beim Aufteilen nur im ersten Teil mit Minus versehen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Gleichungen für f: f∗f, f∗1",
+     "aufgabe": "Bestimme alle stetigen Funktionen $f$ auf $[0,\\infty[$ (mit Laplace-Transformierter), die die Gleichung erfüllen:\n\na) $f*1=f$\n\nb) $f*f=t\\,e^{-2t}$\n\nc) $f*f=\\frac{t^3}{6}$\n\nd) $1*f=t^2$",
+     "ergebnis": "a) nur $f=0$\n\nb) $f(t)=e^{-2t}$ und $f(t)=-e^{-2t}$\n\nc) $f(t)=t$ und $f(t)=-t$\n\nd) nur $f(t)=2t$",
+     "loesung": [
+      {
+       "titel": "Gemeinsame Idee",
+       "text": "Alle vier Gleichungen werden im Bildbereich zu Gleichungen für $F(s)$, die du mit Schulalgebra löst. Danach zurück, der Eindeutigkeitssatz sorgt dafür, dass keine Lösung verloren geht."
+      },
+      {
+       "titel": "a) f∗1 = f",
+       "text": "$\\mathcal{L}[1]=\\frac1s$, also $F\\cdot\\frac1s=F$. Umstellen und ausklammern:\n\n$$F(s)\\cdot\\left(\\frac1s-1\\right)=0$$\n\nDie Klammer ist nur bei $s=1$ null. Für alle anderen $s$ muss $F(s)=0$ sein, also ist $f=0$ die **einzige** Lösung.\n\nZweiter Weg: $f*1$ ist $\\int_0^tf$. Ableiten gibt $f=f'$ mit $f(0)=0$, das hat nur die Lösung 0."
+      },
+      {
+       "titel": "b) f∗f = t·e^(−2t)",
+       "text": "$$F(s)^2=\\frac{1}{(s+2)^2}$$\n\nWurzel ziehen: $F(s)=\\pm\\frac{1}{s+2}$, also $f(t)=\\pm e^{-2t}$. Das Minuszeichen nicht vergessen: $(-f)*(-f)=f*f$."
+      },
+      {
+       "titel": "c) f∗f = t³/6",
+       "text": "$\\mathcal{L}[t^3]=\\frac{3!}{s^4}=\\frac{6}{s^4}$, also\n\n$$F(s)^2=\\frac{1}{s^4}$$\n\n$F(s)=\\pm\\frac{1}{s^2}$ und $f(t)=\\pm t$. Das heißt auch: $t*t=\\frac{t^3}{6}$ und **nicht** $t^2$."
+      },
+      {
+       "titel": "d) 1∗f = t²",
+       "text": "$\\frac{F(s)}{s}=\\frac{2}{s^3}$, also $F(s)=\\frac{2}{s^2}$ und $f(t)=2t$.\n\nDas ist einfach die Ableitung von $t^2$, denn $1*f$ ist das Integral von $f$ ab 0."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Je 2 Punkte, mit Begründung.\n\n- b) und c) nur die positive Lösung genannt\n- a) „$f=1$“ geantwortet. Aber $1*1=t$, nicht 1\n- a) durch $F$ geteilt und $s=1$ als Lösung gedeutet: Beim Teilen durch $F$ geht gerade die Lösung $F=0$ verloren"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Produktfalle: L[f·g] ist nicht F·G",
+     "aufgabe": "Wahr oder falsch? Begründe jeweils kurz oder gib ein Gegenbeispiel an.\n\na) Für alle beschränkten stetigen $f$ und $g$ gilt $\\mathcal{L}[f\\cdot g]=\\mathcal{L}[f]\\cdot\\mathcal{L}[g]$.\n\nb) $e^{t}*e^{-t}=1$\n\nc) Für stetige $f$ und $g$ ist $(f*g)(0)=0$.\n\nd) $f(t)*\\delta_2(t)=f(t-2)$ für alle $t\\ge0$.",
+     "ergebnis": "a) falsch, Gegenbeispiel $f=g=1$\n\nb) falsch, es ist $\\frac12(e^{t}-e^{-t})=\\sinh t$\n\nc) wahr, das Integral läuft von 0 bis 0\n\nd) falsch, richtig ist $u_2(t)\\,f(t-2)$",
+     "loesung": [
+      {
+       "titel": "a) Produkt gegen Faltung",
+       "text": "**Falsch.** Um eine Aussage „für alle“ zu widerlegen, reicht **ein** Gegenbeispiel. Nimm das einfachste: $f=g=1$.\n\n- Links: $\\mathcal{L}[1\\cdot1]=\\mathcal{L}[1]=\\frac1s$\n- Rechts: $\\frac1s\\cdot\\frac1s=\\frac{1}{s^2}$\n\nDas ist verschieden. Richtig ist der Faltungssatz $\\mathcal{L}[f*g]=F\\cdot G$. Für $\\mathcal{L}[f\\cdot g]$ gibt es keine so einfache Formel, nur Sonderfälle: $e^{at}f(t)$ (Dämpfungssatz) und $t\\,f(t)$ (Multiplikationssatz)."
+      },
+      {
+       "titel": "b) eᵗ ∗ e⁻ᵗ",
+       "text": "**Falsch.** Das Produkt $e^t\\cdot e^{-t}$ ist 1, die Faltung nicht. Mit dem Faltungssatz:\n\n$$\\frac{1}{s-1}\\cdot\\frac{1}{s+1}=\\frac12\\left(\\frac{1}{s-1}-\\frac{1}{s+1}\\right)$$\n\nZurück: $\\frac12(e^{t}-e^{-t})=\\sinh t$. Schneller Beleg: Die Faltung ist bei $t=0$ null, 1 ist das nicht."
+      },
+      {
+       "titel": "c) Wert bei 0",
+       "text": "**Wahr.** $(f*g)(0)=\\int_0^0f(\\tau)g(0-\\tau)\\,d\\tau=0$. Bei stetigen Funktionen ist nichts Unendliches dabei, ein Integral über einen Punkt ist null.\n\nFür $\\delta$ gilt das nicht: $f*\\delta_0=f$, und $f(0)$ kann ungleich null sein."
+      },
+      {
+       "titel": "d) Faltung mit Dirac",
+       "text": "**Falsch**, es fehlt die Sprungfunktion. Im Bildbereich: $F(s)\\cdot e^{-2s}$ gehört zu $u_2(t)\\,f(t-2)$.\n\nFür $t<2$ ist das Ergebnis 0. Die Formel ohne $u_2$ würde dort Werte $f(t-2)$ mit negativem Argument liefern, die gar nicht definiert sind."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Je 2 Punkte, aber nur **mit** Begründung. Richtige Antwort ohne Begründung gab in alten Klausuren 0 Punkte.\n\n- a) lange allgemein argumentiert statt ein Gegenbeispiel zu rechnen\n- d) vorschnell „wahr“, weil die Regel „Dirac verschiebt“ im Kopf ist"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "τ·y(τ) im Integral, Multiplikationssatz",
+     "aufgabe": "Bestimme die stetige Funktion $y(t)$ mit\n\n$$\\int_0^t(t-\\tau)\\,\\tau\\,y(\\tau)\\,d\\tau=t-\\sin t,\\quad t\\ge0.$$",
+     "ergebnis": "$y(t)=\\frac{\\sin t}{t}$ für $t>0$, stetig ergänzt durch $y(0)=1$",
+     "loesung": [
+      {
+       "titel": "Faltung erkennen",
+       "text": "Im Integral stehen $(t-\\tau)$ und $\\tau\\,y(\\tau)$. Das ist die Faltung von $t$ mit der Funktion $g(t)=t\\,y(t)$:\n\n$$t*\\bigl(t\\,y(t)\\bigr)=t-\\sin t$$\n\nDer Faktor $\\tau$ gehört zu $y$, nicht zum Kern. Wer ihn übersieht, kommt nicht weiter."
+      },
+      {
+       "titel": "Transformieren",
+       "text": "Mit $G(s)=\\mathcal{L}[t\\,y(t)](s)$ und $\\mathcal{L}[t]=\\frac{1}{s^2}$:\n\n$$\\frac{1}{s^2}\\,G(s)=\\frac{1}{s^2}-\\frac{1}{s^2+1}$$"
+      },
+      {
+       "titel": "Rechte Seite auf einen Bruch bringen",
+       "text": "$$\\frac{1}{s^2}-\\frac{1}{s^2+1}=\\frac{(s^2+1)-s^2}{s^2(s^2+1)}=\\frac{1}{s^2(s^2+1)}$$\n\nMit $s^2$ malnehmen:\n\n$$G(s)=\\frac{1}{s^2+1}$$"
+      },
+      {
+       "titel": "Erst zurück, dann durch t teilen",
+       "text": "$G$ gehört zu $\\sin t$. Also ist $t\\,y(t)=\\sin t$ und\n\n$$y(t)=\\frac{\\sin t}{t}$$\n\nBei $t=0$ ist $\\frac00$, der Grenzwert ist 1. Die stetige Ergänzung ist $y(0)=1$."
+      },
+      {
+       "titel": "Warum nicht über Y(s)?",
+       "text": "Der Multiplikationssatz sagt $G(s)=-Y'(s)$. Du könntest also $Y$ durch Integrieren bestimmen und bekämst einen Arkustangens, der in keiner Tabelle steht. Das ist der Umweg. Weil du $t\\,y(t)$ direkt ablesen kannst, brauchst du $Y$ gar nicht."
+      },
+      {
+       "titel": "Zweiter Weg als Kontrolle",
+       "text": "Zweimal ableiten. Die Ableitung von $\\int_0^t(t-\\tau)g(\\tau)d\\tau$ ist $\\int_0^tg(\\tau)d\\tau$, noch einmal abgeleitet $g(t)$. Rechts: $(t-\\sin t)''=\\sin t$. Also $t\\,y(t)=\\sin t$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Faltung richtig zerlegen 2, transformieren 2, auflösen 2, zurück und teilen 2 Punkte.\n\n- $\\mathcal{L}[t\\,y]=\\frac{1}{s^2}\\,Y$ geschrieben: Das wäre die Faltung, nicht das Produkt\n- am Ende vergessen, durch $t$ zu teilen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Integralgleichung ist ein verstecktes AWP",
+     "aufgabe": "Gegeben ist die Integralgleichung\n\n$$y(t)=1+2t+4\\int_0^t(t-\\tau)\\,y(\\tau)\\,d\\tau.$$\n\na) Löse sie mit der Laplace-Transformation.\n\nb) Leite die Gleichung zweimal ab. Welches Anfangswertproblem löst $y$? Kontrolliere damit a).",
+     "ergebnis": "a) $y(t)=e^{2t}$\n\nb) $y''=4y$, $y(0)=1$, $y'(0)=2$",
+     "loesung": [
+      {
+       "titel": "a) Transformieren",
+       "text": "Das Integral ist die Faltung $t*y$, im Bildbereich $\\frac{1}{s^2}Y(s)$:\n\n$$Y(s)=\\frac1s+\\frac{2}{s^2}+\\frac{4}{s^2}\\,Y(s)$$"
+      },
+      {
+       "titel": "a) Auflösen",
+       "text": "$Y$ nach links und ausklammern:\n\n$$Y\\cdot\\frac{s^2-4}{s^2}=\\frac{s+2}{s^2}$$\n\nDer Nenner $s^2$ kürzt sich auf beiden Seiten:\n\n$$Y(s)=\\frac{s+2}{s^2-4}$$"
+      },
+      {
+       "titel": "a) Erst faktorisieren, dann kürzen",
+       "text": "Nicht sofort PBZ machen! $s^2-4=(s-2)(s+2)$:\n\n$$Y(s)=\\frac{s+2}{(s-2)(s+2)}=\\frac{1}{s-2}$$\n\n$$y(t)=e^{2t}$$"
+      },
+      {
+       "titel": "b) Einmal ableiten",
+       "text": "Schreibe das Integral zuerst ohne $t$ im Kern: $\\int_0^t(t-\\tau)y\\,d\\tau=t\\int_0^ty\\,d\\tau-\\int_0^t\\tau y\\,d\\tau$. Ableiten mit der Produktregel:\n\n$$\\int_0^ty\\,d\\tau+t\\,y(t)-t\\,y(t)=\\int_0^ty\\,d\\tau$$\n\nAlso $y'(t)=2+4\\int_0^ty(\\tau)\\,d\\tau$."
+      },
+      {
+       "titel": "b) Noch einmal ableiten, Anfangswerte",
+       "text": "$$y''(t)=4\\,y(t)$$\n\nDie Anfangswerte stehen in den Gleichungen selbst, wenn du $t=0$ einsetzt (Integrale werden null):\n\n- $y(0)=1+0+0=1$\n- $y'(0)=2+0=2$"
+      },
+      {
+       "titel": "b) Kontrolle",
+       "text": "$y=e^{2t}$: $y''=4e^{2t}=4y$, $y(0)=1$, $y'(0)=2$. Alles erfüllt. Nach dem Eindeutigkeitssatz (lineare DGL 2. Ordnung, zwei Anfangswerte) ist es die einzige Lösung."
+      },
+      {
+       "titel": "Was du mitnehmen sollst",
+       "text": "Integralgleichung mit Faltungskern und DGL mit Anfangswerten sind zwei Schreibweisen für dasselbe. Die Integralgleichung enthält die Anfangswerte schon."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 5, b) 3 Punkte.\n\n- $1+2t$ als $\\frac{1}{s}+2s$ transformiert\n- nicht gekürzt und dann eine PBZ mit einem Koeffizienten 0 gerechnet. Nicht falsch, aber langsam\n- in b) nur die DGL ohne Anfangswerte angegeben"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK11",
+   "titel": "GGP und Stabilität, nichtlinear",
+   "gruppe": "Stabilität",
+   "info": "in 10 von 13 Klausuren · 5–14 P",
+   "rezept": "DR33",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Produktform: zwei GGP, einer ein Sattel",
+     "aufgabe": "Bestimme alle Gleichgewichtspunkte (GGP) des Systems\n\n$$\\begin{aligned}x'&=(x+1)(y-4)\\\\y'&=(x-3)(y-3)\\end{aligned}$$\n\nund untersuche ihre Stabilität.",
+     "ergebnis": "$(-1,3)$: asymptotisch stabil (Eigenwerte $-1$ und $-4$)\n\n$(3,4)$: instabil (Eigenwerte $\\pm2$)",
+     "loesung": [
+      {
+       "titel": "Was ist gesucht?",
+       "text": "Ein GGP ist ein Punkt, in dem das System stehen bleibt: $x'=0$ **und** $y'=0$. Danach linearisierst du in jedem GGP und liest die Stabilität an den Eigenwerten ab."
+      },
+      {
+       "titel": "GGP bestimmen: Fälle durchgehen",
+       "text": "Erste Gleichung: $(x+1)(y-4)=0$, also $x=-1$ **oder** $y=4$. Jeden Fall einzeln in die zweite Gleichung einsetzen:\n\n- Fall $x=-1$: $-4\\,(y-3)=0$, also $y=3$. GGP $(-1,3)$.\n- Fall $y=4$: $(x-3)\\cdot1=0$, also $x=3$. GGP $(3,4)$.\n\nAchtung: $(-1,4)$ ist **kein** GGP. Dort ist nur die erste Gleichung null."
+      },
+      {
+       "titel": "Jacobi-Matrix",
+       "text": "Jacobi-Matrix: In der ersten Zeile stehen die Ableitungen der ersten Gleichung, erst nach $x$, dann nach $y$. In der zweiten Zeile dasselbe für die zweite Gleichung.\n\n$$F'(x,y)=\\begin{pmatrix}y-4&x+1\\\\y-3&x-3\\end{pmatrix}$$"
+      },
+      {
+       "titel": "Stabilität von (−1, 3)",
+       "text": "$$F'(-1,3)=\\begin{pmatrix}-1&0\\\\0&-4\\end{pmatrix}$$\n\nDiagonalmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=-1$ und $\\lambda_2=-4$. Alle Realteile sind negativ, also ist $(-1,3)$ **asymptotisch stabil**."
+      },
+      {
+       "titel": "Stabilität von (3, 4)",
+       "text": "$$F'(3,4)=\\begin{pmatrix}0&4\\\\1&0\\end{pmatrix}$$\n\nSpur $0$, Determinante $-4$, also\n\n$$\\lambda^2-4=0$$\n\n$$\\lambda_{1,2}=\\pm2$$\n\nEin Eigenwert hat positiven Realteil, also ist $(3,4)$ **instabil** (Sattelpunkt, die Determinante ist negativ).\n\nSchnelltest: Ist die Determinante einer 2x2-Matrix negativ, haben die Eigenwerte verschiedene Vorzeichen. Dann ist der GGP immer ein Sattel und instabil, ganz ohne Rechnung."
+      },
+      {
+       "titel": "Den Satz nennen",
+       "text": "Satz über die Linearisierung: Haben **alle** Eigenwerte der Jacobi-Matrix im GGP negativen Realteil, ist der GGP asymptotisch stabil. Hat **einer** positiven Realteil, ist er instabil. Ist der größte Realteil genau 0, sagt der Satz nichts. Schreib einen Satz wie „laut Stabilitätssatz“ dazu, sonst fehlt die Begründung."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 3, Jacobi-Matrix 2, Eigenwerte 2, Stabilität mit Begründung 2 Punkte.\n\n- Nullstellen der beiden Gleichungen wild kombiniert\n- Jacobi-Matrix nicht im GGP ausgewertet, sondern mit $x$ und $y$ weitergerechnet\n- bei $\\pm2$ „stabil“ gesagt, weil einer negativ ist: Ein positiver genügt für instabil"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Ausklammern: drei GGP, einmal komplexe EW",
+     "aufgabe": "Das folgende System beschreibt Beute $x$ und Räuber $y$:\n\n$$\\begin{aligned}x'&=8x-2x^2-xy\\\\y'&=xy-2y\\end{aligned}$$\n\na) Bestimme alle Gleichgewichtspunkte.\n\nb) Untersuche ihre Stabilität.\n\nc) Beschreibe die Bahnen nahe dem GGP mit $x>0$, $y>0$.",
+     "ergebnis": "a) $(0,0)$, $(4,0)$, $(2,4)$\n\nb) $(0,0)$ instabil ($8$ und $-2$), $(4,0)$ instabil ($-8$ und $2$), $(2,4)$ asymptotisch stabil ($-2\\pm2i$)\n\nc) Strudel nach innen: Beute und Räuber schwingen gedämpft in das Gleichgewicht.",
+     "loesung": [
+      {
+       "titel": "a) Erst ausklammern",
+       "text": "Nie durch $x$ oder $y$ teilen, dabei gehen GGP verloren. Stattdessen:\n\n$$\\begin{aligned}x\\,(8-2x-y)&=0\\\\y\\,(x-2)&=0\\end{aligned}$$"
+      },
+      {
+       "titel": "a) Fälle",
+       "text": "Starte mit der einfacheren, zweiten Gleichung: $y=0$ oder $x=2$.\n\n- Fall $y=0$: $x(8-2x)=0$, also $x=0$ oder $x=4$. GGP $(0,0)$ und $(4,0)$.\n- Fall $x=2$: $2\\,(8-4-y)=0$, also $y=4$. GGP $(2,4)$."
+      },
+      {
+       "titel": "b) Jacobi-Matrix",
+       "text": "Zum Ableiten die ausmultiplizierte Form nehmen:\n\n$$F'(x,y)=\\begin{pmatrix}8-4x-y&-x\\\\y&x-2\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) (0, 0)",
+       "text": "$$F'(0,0)=\\begin{pmatrix}8&0\\\\0&-2\\end{pmatrix}$$\n\nDiagonalmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=8$ und $\\lambda_2=-2$. Ein Eigenwert hat positiven Realteil, also ist $(0,0)$ **instabil** (Sattelpunkt, die Determinante ist negativ)."
+      },
+      {
+       "titel": "b) (4, 0)",
+       "text": "$$F'(4,0)=\\begin{pmatrix}-8&-4\\\\0&2\\end{pmatrix}$$\n\nDreiecksmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=-8$ und $\\lambda_2=2$. Ein Eigenwert hat positiven Realteil, also ist $(4,0)$ **instabil** (Sattelpunkt, die Determinante ist negativ)."
+      },
+      {
+       "titel": "b) (2, 4)",
+       "text": "$$F'(2,4)=\\begin{pmatrix}-4&-2\\\\4&0\\end{pmatrix}$$\n\nSpur $-4$, Determinante $8$, also\n\n$$\\lambda^2+4\\lambda+8=0$$\n\n$$\\lambda_{1,2}=-2\\pm\\sqrt{4-8}=-2\\pm2\\,i$$\n\nAlle Realteile sind negativ, also ist $(2,4)$ **asymptotisch stabil**."
+      },
+      {
+       "titel": "c) Bild dazu",
+       "text": "Der Realteil $-2$ ist negativ, der Imaginärteil nicht null: Die Bahnen laufen als **Strudel** in $(2,4)$ hinein. Links unten in der Matrix steht $4>0$, also drehen sie gegen den Uhrzeigersinn.\n\n![Phasenporträt: Strudel in (2, 4), Sattel in (0, 0) und (4, 0)](img/k2a-raeuber.svg)\n\nOhne Beute sterben die Räuber aus, ohne Räuber wächst die Beute bis 4. Das sind genau die Achsenrichtungen der beiden Sattelpunkte."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 4, Jacobi-Matrix 2, Eigenwerte und Stabilität 4, Beschreibung 1 Punkt.\n\n- $(0,0)$ vergessen, weil durch $y$ geteilt wurde\n- $\\partial_x(x\\,y)=y$ und $\\partial_y(x\\,y)=x$ vertauscht\n- bei $-2\\pm2i$ den Betrag statt des Realteils angesehen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Einsetzen statt Fälle, Spur und Determinante",
+     "aufgabe": "Bestimme alle Gleichgewichtspunkte von\n\n$$\\begin{aligned}x'&=y-x^3\\\\y'&=4x-y\\end{aligned}$$\n\nund entscheide über ihre Stabilität. Die Eigenwerte musst du nur so weit bestimmen, wie du sie brauchst.",
+     "ergebnis": "$(0,0)$ instabil\n\n$(2,8)$ und $(-2,-8)$ asymptotisch stabil",
+     "loesung": [
+      {
+       "titel": "GGP: eine Gleichung auflösen",
+       "text": "Hier steht kein Produkt, also keine Fallunterscheidung. Löse eine Gleichung auf und setze ein. Aus der zweiten: $y=4x$. In die erste:\n\n$$4x-x^3=x\\,(4-x^2)=0$$\n\nAlso $x=0$, $x=2$ oder $x=-2$. Den $y$-Wert **immer** aus $y=4x$ holen:\n\nGGP $(0,0)$, $(2,8)$ und $(-2,-8)$."
+      },
+      {
+       "titel": "Jacobi-Matrix",
+       "text": "$$F'(x,y)=\\begin{pmatrix}-3x^2&1\\\\4&-1\\end{pmatrix}$$\n\n$y$ kommt nicht vor, $x$ nur als $x^2$. Deshalb haben $(2,8)$ und $(-2,-8)$ dieselbe Matrix."
+      },
+      {
+       "titel": "Schnelltest mit Spur und Determinante",
+       "text": "Für 2x2-Matrizen gilt: Summe der Eigenwerte = Spur, Produkt = Determinante. Daraus folgt:\n\n- Determinante negativ: verschiedene Vorzeichen, also instabil (Sattel)\n- Determinante positiv und Spur negativ: alle Realteile negativ, also asymptotisch stabil\n- Determinante positiv und Spur positiv: instabil"
+      },
+      {
+       "titel": "(0, 0)",
+       "text": "$$F'(0,0)=\\begin{pmatrix}0&1\\\\4&-1\\end{pmatrix}$$\n\nDeterminante $0\\cdot(-1)-1\\cdot4=-4$, also negativ: **instabil** (Sattel)."
+      },
+      {
+       "titel": "(2, 8) und (−2, −8)",
+       "text": "$$F'(\\pm2,\\pm8)=\\begin{pmatrix}-12&1\\\\4&-1\\end{pmatrix}$$\n\nSpur $-12-1=-13$, Determinante $(-12)\\cdot(-1)-1\\cdot4=8$. Determinante positiv, Spur negativ: beide **asymptotisch stabil**.\n\nDie Eigenwerte wären $\\frac{-13\\pm\\sqrt{137}}{2}$. Ohne Taschenrechner unschön, und du brauchst sie nicht."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 3, Jacobi-Matrix 2, Stabilität mit Begründung 4 Punkte.\n\n- nur $x=2$ gefunden: $x^2=4$ hat zwei Lösungen\n- $x$ ausgekürzt und $(0,0)$ verloren\n- Schnelltest benutzt, aber nicht hingeschrieben, warum er gilt. Ein Satz reicht: „Produkt der Eigenwerte = Determinante“"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "e-Faktor wird nie null",
+     "aufgabe": "Gegeben ist das System\n\n$$\\begin{aligned}x'&=e^{2x-y}\\,(x^2-x-6)\\\\y'&=x-y\\end{aligned}$$\n\na) Bestimme alle Gleichgewichtspunkte.\n\nb) Untersuche ihre Stabilität.",
+     "ergebnis": "a) $(3,3)$ und $(-2,-2)$\n\nb) $(3,3)$ instabil (Eigenwerte $5e^{3}$ und $-1$), $(-2,-2)$ asymptotisch stabil (Eigenwerte $-5e^{-2}$ und $-1$)",
+     "loesung": [
+      {
+       "titel": "a) GGP",
+       "text": "Die Exponentialfunktion ist **nie** null: $e^{2x-y}>0$ für alle $x$ und $y$. Sie spielt für die GGP keine Rolle. Es bleibt:\n\n$$x^2-x-6=(x-3)(x+2)=0$$\n\nAlso $x=3$ oder $x=-2$. Die zweite Gleichung sagt $y=x$.\n\nGGP: $(3,3)$ und $(-2,-2)$."
+      },
+      {
+       "titel": "b) Jacobi-Matrix geschickt berechnen",
+       "text": "$x'$ ist ein Produkt $u\\cdot v$ mit $u=e^{2x-y}$ und $v=x^2-x-6$. Produktregel nach $x$:\n\n$$2e^{2x-y}(x^2-x-6)+e^{2x-y}(2x-1)$$\n\nNach $y$: $-e^{2x-y}(x^2-x-6)$.\n\nIm GGP ist $x^2-x-6=0$. Alle Terme mit diesem Faktor **fallen weg**. Also in jedem GGP:\n\n$$F'=\\begin{pmatrix}e^{2x-y}(2x-1)&0\\\\1&-1\\end{pmatrix}$$\n\nDas ist der Trick bei allen Aufgaben mit e-Faktor: Erst ableiten, dann den GGP einsetzen, fast alles wird null."
+      },
+      {
+       "titel": "b) (3, 3)",
+       "text": "$e^{2\\cdot3-3}=e^{3}$ und $2\\cdot3-1=5$:\n\n$$F'(3,3)=\\begin{pmatrix}5 e^{3}&0\\\\1&-1\\end{pmatrix}$$\n\nDreiecksmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=5 e^{3}$ und $\\lambda_2=-1$. Ein Eigenwert hat positiven Realteil, also ist $(3,3)$ **instabil** (Sattelpunkt, die Determinante ist negativ)."
+      },
+      {
+       "titel": "b) (−2, −2)",
+       "text": "$e^{-4+2}=e^{-2}$ und $2\\cdot(-2)-1=-5$:\n\n$$F'(-2,-2)=\\begin{pmatrix}- 5e^{-2}&0\\\\1&-1\\end{pmatrix}$$\n\nDreiecksmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=- 5e^{-2}$ und $\\lambda_2=-1$. Alle Realteile sind negativ, also ist $(-2,-2)$ **asymptotisch stabil**.\n\n$e^{-2}$ ist zwar klein, aber positiv. Nur das Vorzeichen von $-5$ entscheidet. Ausrechnen musst du $e^{3}$ und $e^{-2}$ nicht."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 3 (mit „$e^{2x-y}\\neq0$“), Jacobi-Matrix 3, Eigenwerte und Stabilität 3 Punkte.\n\n- nicht erwähnt, warum der e-Faktor wegfällt\n- $e^{2x-y}$ beim Ableiten nach $x$ ohne den Faktor 2\n- $-5e^{-2}$ für positiv gehalten, weil der Exponent negativ ist"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Unendlich viele GGP: gerade, ungerade k",
+     "aufgabe": "Bestimme **alle** Gleichgewichtspunkte von\n\n$$\\begin{aligned}x'&=-(x-1)(y^4+2)\\\\y'&=e^{x}\\sin(\\pi y)\\end{aligned}$$\n\nund untersuche die Stabilität jedes einzelnen.",
+     "ergebnis": "GGP: $(1,k)$ mit $k\\in\\mathbb{Z}$, Eigenwerte $-(k^4+2)$ und $(-1)^k\\,e\\,\\pi$\n\n$k$ gerade: instabil, $k$ ungerade: asymptotisch stabil",
+     "loesung": [
+      {
+       "titel": "Was hier zusammenspielt",
+       "text": "Zwei Faktoren, die nie null werden ($y^4+2$ und $e^x$), und eine Sinusfunktion mit unendlich vielen Nullstellen."
+      },
+      {
+       "titel": "GGP bestimmen",
+       "text": "Erste Gleichung: $y^4+2\\ge2>0$, also muss $x=1$ sein.\n\nZweite Gleichung: $e^x>0$, also $\\sin(\\pi y)=0$. Der Sinus ist null bei ganzzahligen Vielfachen von $\\pi$: $\\pi y=k\\pi$, also $y=k$.\n\nGGP sind alle Punkte $(1,k)$ mit $k\\in\\mathbb{Z}$, auch negative und $k=0$."
+      },
+      {
+       "titel": "Jacobi-Matrix",
+       "text": "$$F'(x,y)=\\begin{pmatrix}-(y^4+2)&-4y^3(x-1)\\\\e^x\\sin(\\pi y)&\\pi e^x\\cos(\\pi y)\\end{pmatrix}$$\n\nDie innere Ableitung $\\pi$ beim Sinus nicht vergessen."
+      },
+      {
+       "titel": "GGP einsetzen",
+       "text": "Mit $x=1$, $y=k$ wird $x-1=0$ und $\\sin(\\pi k)=0$. Beide Einträge neben der Diagonalen verschwinden. Außerdem ist $\\cos(\\pi k)=(-1)^k$, also $+1$ für gerade und $-1$ für ungerade $k$:\n\n$$F'(1,k)=\\begin{pmatrix}-(k^4+2)&0\\\\0&(-1)^k\\,e\\,\\pi\\end{pmatrix}$$"
+      },
+      {
+       "titel": "Stabilität",
+       "text": "Erster Eigenwert $-(k^4+2)$: immer negativ. Der zweite entscheidet:\n\n- $k$ **gerade** ($\\dots,-2,0,2,\\dots$): $e\\pi>0$, also **instabil**.\n- $k$ **ungerade** ($\\dots,-1,1,3,\\dots$): $-e\\pi<0$, beide negativ, also **asymptotisch stabil**.\n\n![Phasenporträt: stabile und instabile GGP wechseln sich auf der Geraden x = 1 ab](img/k2a-unendlich.svg)"
+      },
+      {
+       "titel": "Schnelle Kontrolle an y′",
+       "text": "Auf der Geraden $x=1$ ist $y'=e\\sin(\\pi y)$. Für $0<y<1$ ist das positiv, die Bewegung geht von 0 weg und auf 1 zu. Das passt: 0 instabil, 1 stabil."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP vollständig 3, Jacobi-Matrix 2, Einsetzen mit $(-1)^k$ 2, Stabilität in beiden Fällen 2 Punkte.\n\n- nur $(1,0)$ und $(1,1)$ angegeben\n- $\\cos(\\pi k)=1$ für alle $k$ gesetzt\n- $y=k\\pi$ geschrieben: Das wäre richtig bei $\\sin y$, hier steht $\\sin(\\pi y)$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Eigenwert 0: Satz macht keine Aussage",
+     "aufgabe": "Gegeben ist das System\n\n$$\\begin{aligned}x'&=y-x\\\\y'&=2y^2-y^3\\end{aligned}$$\n\na) Bestimme alle Gleichgewichtspunkte.\n\nb) Was sagt die Linearisierung über ihre Stabilität?\n\nc) Entscheide mit der zweiten Gleichung allein, ob $(0,0)$ stabil ist.",
+     "ergebnis": "a) $(0,0)$ und $(2,2)$\n\nb) $(2,2)$ asymptotisch stabil ($-1$ und $-4$); bei $(0,0)$ keine Aussage ($-1$ und $0$)\n\nc) $(0,0)$ ist instabil: Für kleine $y>0$ ist $y'>0$, die Lösung läuft weg.",
+     "loesung": [
+      {
+       "titel": "a) GGP",
+       "text": "Zweite Gleichung: $y^2(2-y)=0$, also $y=0$ oder $y=2$. Erste Gleichung: $x=y$.\n\nGGP: $(0,0)$ und $(2,2)$."
+      },
+      {
+       "titel": "b) Jacobi-Matrix",
+       "text": "$$F'(x,y)=\\begin{pmatrix}-1&1\\\\0&4y-3y^2\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) (2, 2)",
+       "text": "$4\\cdot2-3\\cdot4=-4$.\n\n$$F'(2,2)=\\begin{pmatrix}-1&1\\\\0&-4\\end{pmatrix}$$\n\nDreiecksmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=-1$ und $\\lambda_2=-4$. Alle Realteile sind negativ, also ist $(2,2)$ **asymptotisch stabil**."
+      },
+      {
+       "titel": "b) (0, 0)",
+       "text": "$$F'(0,0)=\\begin{pmatrix}-1&1\\\\0&0\\end{pmatrix}$$\n\nDreiecksmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=-1$ und $\\lambda_2=0$. Der größte Realteil ist genau 0. Dann macht der Satz über die Linearisierung **keine Aussage**. Schreib genau das hin: nicht „stabil“ und nicht „instabil“.\n\nVorsicht: Bei einem **linearen** System $x'=Ax$ würde der einfache Eigenwert 0 „stabil“ bedeuten. Für ein nichtlineares System gilt das nicht, weil die vernachlässigten Terme ($2y^2$) jetzt den Ausschlag geben."
+      },
+      {
+       "titel": "c) Genauer hinsehen",
+       "text": "Die zweite Gleichung enthält $x$ nicht, du kannst sie allein betrachten: $y'=y^2(2-y)$.\n\nFür $0<y<2$ ist $y^2>0$ und $2-y>0$, also $y'>0$. Startest du mit einem noch so kleinen $y>0$, wächst $y$ und läuft bis 2. Die Lösung bleibt also nicht in der Nähe von $(0,0)$: **instabil**.\n\nDass Lösungen mit $y<0$ auf 0 zulaufen (auch dort ist $y'>0$), hilft nicht. Stabil verlangt, dass **alle** nahen Startpunkte in der Nähe bleiben."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 3, b) 4, c) 2 Punkte.\n\n- bei $(0,0)$ „stabil, weil $-1$ und $0$ nicht positiv sind“. Das gilt nur für lineare Systeme\n- $y^2$ gekürzt und $(0,0)$ verloren"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "EW ±2i beim nichtlinearen System",
+     "aufgabe": "Bestimme alle Gleichgewichtspunkte von\n\n$$\\begin{aligned}x'&=(x+1)(2-y)\\\\y'&=y\\,(x-1)\\end{aligned}$$\n\nWas lässt sich mit der Linearisierung über ihre Stabilität sagen? Begründe genau.",
+     "ergebnis": "$(-1,0)$: instabil (Eigenwerte $2$ und $-2$)\n\n$(1,2)$: Eigenwerte $\\pm2i$, der Satz über die Linearisierung macht **keine Aussage**",
+     "loesung": [
+      {
+       "titel": "GGP",
+       "text": "Erste Gleichung: $x=-1$ oder $y=2$.\n\n- $x=-1$ in die zweite: $-2y=0$, also $(-1,0)$.\n- $y=2$ in die zweite: $2(x-1)=0$, also $(1,2)$."
+      },
+      {
+       "titel": "Jacobi-Matrix",
+       "text": "$$F'(x,y)=\\begin{pmatrix}2-y&-(x+1)\\\\y&x-1\\end{pmatrix}$$"
+      },
+      {
+       "titel": "(−1, 0)",
+       "text": "$$F'(-1,0)=\\begin{pmatrix}2&0\\\\0&-2\\end{pmatrix}$$\n\nDiagonalmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=2$ und $\\lambda_2=-2$. Ein Eigenwert hat positiven Realteil, also ist $(-1,0)$ **instabil** (Sattelpunkt, die Determinante ist negativ)."
+      },
+      {
+       "titel": "(1, 2)",
+       "text": "$$F'(1,2)=\\begin{pmatrix}0&-2\\\\2&0\\end{pmatrix}$$\n\nSpur $0$, Determinante $4$, also\n\n$$\\lambda^2+4=0$$\n\n$$\\lambda_{1,2}=\\pm2\\,i$$\n\nDie Eigenwerte sind rein imaginär, der Realteil ist 0. Also **keine Aussage möglich**."
+      },
+      {
+       "titel": "Warum keine Aussage?",
+       "text": "Das linearisierte System hat hier ein Zentrum, seine Bahnen sind geschlossene Kurven. Das nichtlineare System weicht davon ein wenig ab. Schon eine winzige Abweichung kann aus der geschlossenen Kurve eine langsam nach innen oder nach außen laufende Spirale machen. Beides ist mit $\\pm2i$ verträglich.\n\nGenau deshalb verlangt der Satz **echt** negative oder einen **echt** positiven Realteil.\n\nWeiterhelfen würde eine Erhaltungsgröße. Danach ist hier nicht gefragt. „Keine Aussage“ **mit** Begründung ist hier die vollständige Antwort."
+      },
+      {
+       "titel": "Der Unterschied, den du kennen musst",
+       "text": "| | Re < 0 | ein Re > 0 | größter Re = 0 |\n|---|---|---|---|\n| linear | as. stabil | instabil | Vielfachheiten prüfen |\n| nichtlinear | as. stabil | instabil | keine Aussage |"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 3, Jacobi-Matrix 2, Eigenwerte 2, Aussagen 2 Punkte.\n\n- $(1,2)$ als „stabil“ bezeichnet. Das gilt nur für das **lineare** System $\\vec{x}\\,'=A\\vec{x}$\n- $\\partial_y\\bigl((x+1)(2-y)\\bigr)=x+1$ ohne Minus"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Erst faktorisieren: xy−3x+2y−6",
+     "aufgabe": "Bestimme alle Gleichgewichtspunkte des Systems und untersuche ihre Stabilität:\n\n$$\\begin{aligned}x'&=xy-3x+2y-6\\\\y'&=xy-x-6y+6\\end{aligned}$$",
+     "ergebnis": "$(-2,1)$: asymptotisch stabil (Eigenwerte $-2$ und $-8$)\n\n$(6,3)$: instabil (Eigenwerte $\\pm4$)",
+     "loesung": [
+      {
+       "titel": "Versteckter erster Schritt",
+       "text": "So sieht man keine Nullstellen. Je zwei Terme zusammenfassen und ausklammern:\n\n$$\\begin{aligned}xy-3x+2y-6&=x(y-3)+2(y-3)\\\\&=(x+2)(y-3)\\end{aligned}$$\n\n$$\\begin{aligned}xy-x-6y+6&=x(y-1)-6(y-1)\\\\&=(x-6)(y-1)\\end{aligned}$$\n\nKontrolle: Die Konstanten müssen passen, $2\\cdot(-3)=-6$ und $(-6)\\cdot(-1)=6$."
+      },
+      {
+       "titel": "GGP",
+       "text": "Erste Gleichung null: $x=-2$ oder $y=3$.\n\n- $x=-2$: $-8\\,(y-1)=0$, also $(-2,1)$.\n- $y=3$: $(x-6)\\cdot2=0$, also $(6,3)$."
+      },
+      {
+       "titel": "Jacobi-Matrix",
+       "text": "Aus der ausmultiplizierten Form ist das schnell:\n\n$$F'(x,y)=\\begin{pmatrix}y-3&x+2\\\\y-1&x-6\\end{pmatrix}$$"
+      },
+      {
+       "titel": "(−2, 1)",
+       "text": "$$F'(-2,1)=\\begin{pmatrix}-2&0\\\\0&-8\\end{pmatrix}$$\n\nDiagonalmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=-2$ und $\\lambda_2=-8$. Alle Realteile sind negativ, also ist $(-2,1)$ **asymptotisch stabil**."
+      },
+      {
+       "titel": "(6, 3)",
+       "text": "$$F'(6,3)=\\begin{pmatrix}0&8\\\\2&0\\end{pmatrix}$$\n\nSpur $0$, Determinante $-16$, also\n\n$$\\lambda^2-16=0$$\n\n$$\\lambda_{1,2}=\\pm4$$\n\nEin Eigenwert hat positiven Realteil, also ist $(6,3)$ **instabil** (Sattelpunkt, die Determinante ist negativ)."
+      },
+      {
+       "titel": "Anderer Weg ohne Faktorisieren",
+       "text": "Ziehe die Gleichungen voneinander ab. Das Produkt $xy$ verschwindet:\n\n$$\\begin{aligned}&(xy-3x+2y-6)-(xy-x-6y+6)\\\\&=-2x+8y-12\\end{aligned}$$\n\nIm GGP sind beide Klammern null, also auch die Differenz.\n\nAlso $x=4y-6$. Einsetzen in eine der Gleichungen gibt eine quadratische Gleichung für $y$ mit den Lösungen 1 und 3. Dauert länger, führt aber auch ans Ziel."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 4, Jacobi-Matrix 2, Eigenwerte und Stabilität 3 Punkte.\n\n- $(-2,3)$ oder $(6,1)$ als GGP angegeben: Dort ist nur **eine** Gleichung zweimal null\n- $x=-2$ „erraten“ und den zweiten GGP übersehen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Können alle GGP asymptotisch stabil sein?",
+     "aufgabe": "Gegeben ist mit reellen Parametern $\\alpha$ und $\\beta$, $\\alpha\\neq0$, $\\alpha\\neq\\beta$:\n\n$$\\begin{aligned}x'&=x\\,(\\alpha-x-y)\\\\y'&=y\\,(x-\\beta)\\end{aligned}$$\n\na) Bestimme die drei Gleichgewichtspunkte.\n\nb) Gibt es $\\alpha$ und $\\beta$, für die alle drei gleichzeitig asymptotisch stabil sind? Begründe.\n\nc) Untersuche die Stabilität aller drei GGP für $0<\\beta<\\alpha$.",
+     "ergebnis": "a) $(0,0)$, $(\\alpha,0)$, $(\\beta,\\alpha-\\beta)$\n\nb) Nein: $(0,0)$ verlangt $\\alpha<0$, $(\\alpha,0)$ verlangt $\\alpha>0$.\n\nc) $(0,0)$ und $(\\alpha,0)$ instabil, $(\\beta,\\alpha-\\beta)$ asymptotisch stabil",
+     "loesung": [
+      {
+       "titel": "Was hier zusammenspielt",
+       "text": "GGP mit Fallunterscheidung, Jacobi-Matrix mit Buchstaben und ein kurzer Widerspruchsbeweis. Rechne einfach mit $\\alpha$ und $\\beta$ wie mit Zahlen."
+      },
+      {
+       "titel": "a) GGP",
+       "text": "Zweite Gleichung: $y=0$ oder $x=\\beta$.\n\n- $y=0$: $x(\\alpha-x)=0$, also $(0,0)$ und $(\\alpha,0)$.\n- $x=\\beta$: $\\beta\\,(\\alpha-\\beta-y)=0$, also $y=\\alpha-\\beta$ (falls $\\beta\\neq0$). GGP $(\\beta,\\alpha-\\beta)$.\n\nFür $\\beta=0$ ist $x=0$ und die erste Gleichung erfüllt jedes $y$. Dann gibt es sogar eine ganze Gerade von GGP. Für b) und c) ändert das nichts."
+      },
+      {
+       "titel": "b) Jacobi-Matrix",
+       "text": "$$F'(x,y)=\\begin{pmatrix}\\alpha-2x-y&-x\\\\y&x-\\beta\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) Bedingungen aufschreiben",
+       "text": "$$F'(0,0)=\\begin{pmatrix}\\alpha&0\\\\0&-\\beta\\end{pmatrix}$$\n\nEigenwerte $\\alpha$ und $-\\beta$. Asymptotisch stabil nur, wenn $\\alpha<0$ (und $\\beta>0$).\n\n$$F'(\\alpha,0)=\\begin{pmatrix}-\\alpha&-\\alpha\\\\0&\\alpha-\\beta\\end{pmatrix}$$\n\nEigenwerte $-\\alpha$ und $\\alpha-\\beta$. Asymptotisch stabil nur, wenn $\\alpha>0$ (und $\\alpha<\\beta$)."
+      },
+      {
+       "titel": "b) Widerspruch",
+       "text": "$\\alpha<0$ und $\\alpha>0$ geht nicht gleichzeitig. Also können schon die ersten beiden GGP nie zusammen asymptotisch stabil sein, alle drei erst recht nicht. **Nein.**\n\nDen dritten GGP musst du dafür gar nicht untersuchen. Such bei solchen Fragen immer zuerst nach zwei Bedingungen, die sich widersprechen."
+      },
+      {
+       "titel": "c) Fall 0 < β < α",
+       "text": "- $(0,0)$: Eigenwert $\\alpha>0$, also **instabil**.\n- $(\\alpha,0)$: Eigenwert $\\alpha-\\beta>0$, also **instabil**.\n- $(\\beta,\\alpha-\\beta)$: In der ersten Zeile ist $\\alpha-2\\beta-(\\alpha-\\beta)=-\\beta$, also\n\n$$F'(\\beta,\\alpha-\\beta)=\\begin{pmatrix}-\\beta&-\\beta\\\\\\alpha-\\beta&0\\end{pmatrix}$$\n\nSpur $-\\beta<0$, Determinante $\\beta(\\alpha-\\beta)>0$. Produkt der Eigenwerte positiv, Summe negativ: alle Realteile negativ, also **asymptotisch stabil**."
+      },
+      {
+       "titel": "c) Bedeutung",
+       "text": "Beute $x$, Räuber $y$: $\\alpha$ ist die Beutemenge ohne Räuber, $\\beta$ die Menge, die Räuber zum Überleben brauchen. Ist $\\beta<\\alpha$, leben beide zusammen. Passt zur Stabilität."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 3, b) 4, c) 3 Punkte.\n\n- in b) ein Zahlenbeispiel gerechnet. Für „geht nie“ brauchst du ein allgemeines Argument\n- in c) die Eigenwerte mit pq-Formel ausgerechnet: Spur und Determinante reichen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Satz schweigt, der Abstand entscheidet",
+     "aufgabe": "Gegeben ist für $a=1$ und für $a=-1$ das System\n\n$$\\begin{aligned}x'&=y+a\\,x^3\\\\y'&=-x+a\\,y^3\\end{aligned}$$\n\na) Zeige, dass $(0,0)$ der einzige Gleichgewichtspunkt ist.\n\nb) Was liefert die Linearisierung?\n\nc) Berechne die Ableitung von $r^2=x^2+y^2$ entlang einer Lösung. Was folgt daraus für $a=-1$ und für $a=1$?",
+     "ergebnis": "a) Einsetzen führt auf $x\\,(1+x^8)=0$, also $x=0$ und $y=0$.\n\nb) Eigenwerte $\\pm i$ für beide $a$: keine Aussage\n\nc) $(r^2)'=2a\\,(x^4+y^4)$. Für $a=-1$ asymptotisch stabil, für $a=1$ instabil.",
+     "loesung": [
+      {
+       "titel": "Was hier zusammenspielt",
+       "text": "GGP durch Einsetzen, die Lücke im Linearisierungssatz und die Idee der Erhaltungsgröße: Statt einer Größe, die konstant bleibt, nimmst du eine, deren Vorzeichen der Änderung du kennst."
+      },
+      {
+       "titel": "a) GGP",
+       "text": "Erste Gleichung: $y=-a\\,x^3$. In die zweite, mit $a^2=1$:\n\n$$a\\,y^3=a\\cdot(-a\\,x^3)^3=-a^4\\,x^9=-x^9$$\n\nAus $-x+a\\,y^3=0$ wird $-x-x^9=0$, also\n\n$$x\\,(1+x^8)=0$$\n\nWeil $1+x^8\\ge1$ ist, bleibt nur $x=0$ und damit $y=0$."
+      },
+      {
+       "titel": "b) Linearisierung",
+       "text": "$$F'(x,y)=\\begin{pmatrix}3a\\,x^2&1\\\\-1&3a\\,y^2\\end{pmatrix}$$\n\n$$F'(0,0)=\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix}$$\n\n$\\lambda^2+1=0$, also $\\lambda=\\pm i$. Realteil 0: **keine Aussage**, und zwar für beide Werte von $a$. Die Linearisierung sieht $a$ gar nicht."
+      },
+      {
+       "titel": "c) Abstand ableiten",
+       "text": "$r^2=x^2+y^2$ ist das Quadrat des Abstands vom Ursprung. Kettenregel:\n\n$$(r^2)'=2x\\,x'+2y\\,y'$$\n\nDie DGL einsetzen:\n\n$$\\begin{aligned}(r^2)'&=2x(y+a\\,x^3)+2y(-x+a\\,y^3)\\\\&=2xy+2a\\,x^4-2xy+2a\\,y^4\\\\&=2a\\,(x^4+y^4)\\end{aligned}$$\n\nDie Terme $2xy$ heben sich weg. Außer im Ursprung ist $x^4+y^4>0$, also entscheidet das Vorzeichen von $a$."
+      },
+      {
+       "titel": "c) Folgerung",
+       "text": "- $a=-1$: $(r^2)'<0$. Der Abstand nimmt ständig ab, und er kann nicht bei einem Wert größer 0 hängen bleiben, weil dort die Abnahme weitergeht. Alle Bahnen laufen nach $(0,0)$: **asymptotisch stabil**.\n- $a=1$: $(r^2)'>0$. Jede Bahn entfernt sich: **instabil**."
+      },
+      {
+       "titel": "Was du mitnehmen sollst",
+       "text": "Zweimal dieselbe Linearisierung, zweimal ein anderes Ergebnis. Genau deshalb darfst du bei $\\pm i$ im nichtlinearen Fall nichts behaupten. Das ist das beste Gegenbeispiel für eine Wahr/falsch-Frage."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 3, b) 3, c) 4 Punkte.\n\n- bei b) „Zentrum, also stabil“ geschrieben\n- $(x^2)'=2x$ statt $2x\\,x'$: $x$ hängt von $t$ ab"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "DGL 2. Ordnung erst als System schreiben",
+     "aufgabe": "Eine Kugel rollt gedämpft in einer Schale mit zwei Mulden. Für ihren Ort $x(t)$ gilt\n\n$$x''+3x'+x^3-x=0.$$\n\na) Schreibe die DGL als System 1. Ordnung.\n\nb) Bestimme alle Gleichgewichtspunkte und ihre Stabilität.\n\nc) Wo kann die Kugel liegen bleiben?",
+     "ergebnis": "a) Mit $y=x'$: $x'=y$, $y'=x-x^3-3y$\n\nb) $(0,0)$ instabil, $(1,0)$ und $(-1,0)$ asymptotisch stabil (Eigenwerte $-1$ und $-2$)\n\nc) In den Mulden bei $x=1$ und $x=-1$, nicht auf dem Hügel bei $x=0$",
+     "loesung": [
+      {
+       "titel": "a) Als System",
+       "text": "Neue Variable für die Geschwindigkeit: $y=x'$. Dann ist $y'=x''$, und die DGL nach $x''$ aufgelöst gibt $x''=x-x^3-3x'$:\n\n$$\\begin{aligned}x'&=y\\\\y'&=x-x^3-3y\\end{aligned}$$"
+      },
+      {
+       "titel": "b) GGP",
+       "text": "Erste Gleichung: $y=0$. Das ist bei jeder umgeschriebenen DGL 2. Ordnung so: Im Gleichgewicht ist die Geschwindigkeit null.\n\nZweite Gleichung mit $y=0$: $x-x^3=x(1-x^2)=0$, also $x=0$, $x=1$, $x=-1$.\n\nGGP: $(0,0)$, $(1,0)$, $(-1,0)$."
+      },
+      {
+       "titel": "b) Jacobi-Matrix",
+       "text": "$$F'(x,y)=\\begin{pmatrix}0&1\\\\1-3x^2&-3\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) (0, 0)",
+       "text": "$$F'(0,0)=\\begin{pmatrix}0&1\\\\1&-3\\end{pmatrix}$$\n\nDeterminante $0\\cdot(-3)-1\\cdot1=-1$, also negativ. Die Eigenwerte haben verschiedene Vorzeichen: **instabil** (Sattel). Die Eigenwerte selbst enthalten $\\sqrt{13}$, die brauchst du nicht."
+      },
+      {
+       "titel": "b) (1, 0) und (−1, 0)",
+       "text": "Wegen $x^2=1$ ist die Matrix in beiden Punkten gleich.\n\n$$F'(1,0)=\\begin{pmatrix}0&1\\\\-2&-3\\end{pmatrix}$$\n\nSpur $-3$, Determinante $2$, also\n\n$$\\lambda^2+3\\lambda+2=0$$\n\n$$\\lambda_{1,2}=-\\tfrac{3}{2}\\pm\\sqrt{\\tfrac{9}{4}-2}=-\\tfrac{3}{2}\\pm\\tfrac{1}{2}$$\n\nDas sind $-1$ und $-2$, beide negativ: **asymptotisch stabil**, ebenso $(-1,0)$."
+      },
+      {
+       "titel": "c) Deutung",
+       "text": "Auf dem Hügel ($x=0$) kann die Kugel theoretisch liegen, aber jede winzige Störung lässt sie wegrollen. In den Mulden ($x=\\pm1$) kommt sie wegen der Dämpfung zur Ruhe."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 2, GGP 2, Jacobi-Matrix 1, Stabilität 3, c) 1 Punkt.\n\n- GGP als $x=0$, $x=\\pm1$ angegeben, ohne die zweite Koordinate 0\n- $\\partial_x(x-x^3)=1-3x$ statt $1-3x^2$\n- Vorzeichen beim Umstellen: aus $+x^3-x$ wird rechts $x-x^3$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Pendel mit Dämpfung D ≥ 0",
+     "aufgabe": "Ein Pendel mit Reibung ($x$ ist der Auslenkwinkel, $D\\ge0$ die Dämpfung):\n\n$$x''+D\\,x'+4\\sin x=0.$$\n\na) Schreibe ein System 1. Ordnung und bestimme alle Gleichgewichtspunkte.\n\nb) Untersuche die Stabilität in Abhängigkeit von $D\\ge0$.\n\nc) Für welche $D$ laufen die Bahnen als Strudel in die Ruhelage $(0,0)$?",
+     "ergebnis": "a) $x'=y$, $y'=-4\\sin x-D\\,y$; GGP $(k\\pi,0)$, $k\\in\\mathbb{Z}$\n\nb) $k$ ungerade: immer instabil. $k$ gerade: asymptotisch stabil für $D>0$, für $D=0$ macht der Satz keine Aussage.\n\nc) $0<D<4$",
+     "loesung": [
+      {
+       "titel": "Was hier zusammenspielt",
+       "text": "Umschreiben als System, unendlich viele GGP mit $(-1)^k$ und eine Fallunterscheidung nach dem Parameter $D$."
+      },
+      {
+       "titel": "a) System und GGP",
+       "text": "Mit $y=x'$:\n\n$$\\begin{aligned}x'&=y\\\\y'&=-4\\sin x-D\\,y\\end{aligned}$$\n\n$y=0$ und $\\sin x=0$, also $x=k\\pi$. GGP: $(k\\pi,0)$ mit $k\\in\\mathbb{Z}$. Gerade $k$: Pendel hängt unten. Ungerade $k$: Pendel steht senkrecht nach oben."
+      },
+      {
+       "titel": "b) Jacobi-Matrix im GGP",
+       "text": "Mit $\\cos(k\\pi)=(-1)^k$:\n\n$$F'(k\\pi,0)=\\begin{pmatrix}0&1\\\\-4(-1)^k&-D\\end{pmatrix}$$\n\nSpur $-D$, Determinante $4\\,(-1)^k$."
+      },
+      {
+       "titel": "b) k ungerade",
+       "text": "Determinante $-4<0$: Die Eigenwerte haben verschiedene Vorzeichen, also **instabil** für jedes $D\\ge0$. Das Pendel kippt aus der oberen Lage immer um, Reibung hilft nicht."
+      },
+      {
+       "titel": "b) k gerade",
+       "text": "Determinante $4>0$, Spur $-D$.\n\n- $D>0$: Spur negativ, Determinante positiv, also **asymptotisch stabil**.\n- $D=0$: $\\lambda^2+4=0$, $\\lambda=\\pm2i$. Realteil 0, das System ist nichtlinear: **keine Aussage** durch den Satz.\n\nDen Grenzfall $D=0$ musst du extra nennen, er wird leicht vergessen."
+      },
+      {
+       "titel": "c) Strudel oder Knoten",
+       "text": "Für gerade $k$: $\\lambda^2+D\\lambda+4=0$, also\n\n$$\\lambda_{1,2}=-\\frac D2\\pm\\sqrt{\\frac{D^2}{4}-4}$$\n\nStrudel heißt komplexe Eigenwerte mit negativem Realteil: $\\frac{D^2}{4}<4$, also $D^2<16$. Zusammen mit $D>0$: $0<D<4$. Das Pendel schwingt mit kleiner werdendem Ausschlag.\n\nFür $D\\ge4$ sind beide Eigenwerte reell und negativ. Das Pendel kriecht in die Ruhelage, ohne durchzuschwingen.\n\n![Phasenporträt des Pendels mit D = 1: Strudel bei 0 und ±2π, Sattel bei ±π](img/k2a-pendel.svg)"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 3, b) 4, c) 2 Punkte.\n\n- nur $(0,0)$ und $(\\pi,0)$ angegeben\n- bei $D=0$ „stabil“ aus $\\pm2i$ geschlossen. Es stimmt beim reibungsfreien Pendel zwar (Energie bleibt erhalten), folgt aber **nicht** aus der Linearisierung\n- $D$ und $-D$ in der Spur verwechselt"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Definitionsbereich: ln x streicht einen GGP",
+     "aufgabe": "Gegeben ist das System\n\n$$\\begin{aligned}x'&=(y+2)\\ln x\\\\y'&=x^2-y-6\\end{aligned}$$\n\na) Für welche $(x,y)$ ist es definiert?\n\nb) Bestimme alle Gleichgewichtspunkte und untersuche ihre Stabilität.",
+     "ergebnis": "a) Nur für $x>0$\n\nb) $(1,-5)$ asymptotisch stabil (Eigenwerte $-3$ und $-1$), $(2,-2)$ instabil",
+     "loesung": [
+      {
+       "titel": "a) Definitionsbereich",
+       "text": "$\\ln x$ gibt es nur für $x>0$. $y$ ist beliebig. Notiere das sofort, es entscheidet gleich über einen GGP."
+      },
+      {
+       "titel": "b) GGP",
+       "text": "Ein Produkt ist null, wenn ein Faktor null ist: $y=-2$ oder $\\ln x=0$, also $x=1$.\n\n- $x=1$: $1-y-6=0$, also $y=-5$. GGP $(1,-5)$.\n- $y=-2$: $x^2+2-6=0$, also $x^2=4$ und $x=\\pm2$.\n\n$x=-2$ liegt **außerhalb** des Definitionsbereichs und wird gestrichen. Es bleibt $(2,-2)$."
+      },
+      {
+       "titel": "b) Jacobi-Matrix",
+       "text": "Nach $x$: $(y+2)\\cdot\\frac1x$. Nach $y$: $\\ln x$.\n\n$$F'(x,y)=\\begin{pmatrix}\\frac{y+2}{x}&\\ln x\\\\2x&-1\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) (1, −5)",
+       "text": "Es ist $\\ln1=0$ und $\\frac{-5+2}{1}=-3$.\n\n$$F'(1,-5)=\\begin{pmatrix}-3&0\\\\2&-1\\end{pmatrix}$$\n\nDreiecksmatrix: Die Eigenwerte stehen auf der Diagonalen, $\\lambda_1=-3$ und $\\lambda_2=-1$. Alle Realteile sind negativ, also ist $(1,-5)$ **asymptotisch stabil**."
+      },
+      {
+       "titel": "b) (2, −2)",
+       "text": "$$F'(2,-2)=\\begin{pmatrix}0&\\ln 2\\\\4&-1\\end{pmatrix}$$\n\nDeterminante $0\\cdot(-1)-4\\ln2=-4\\ln2$. Weil $\\ln2>0$ ist, ist die Determinante negativ: **instabil** (Sattel). Den Zahlenwert von $\\ln2$ brauchst du nicht, nur das Vorzeichen: $\\ln x>0$ für $x>1$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 1, GGP 4, Jacobi-Matrix 2, Stabilität 2 Punkte.\n\n- $(-2,-2)$ als dritten GGP mitgenommen\n- $\\ln x=0$ mit $x=0$ beantwortet. Richtig ist $x=1$, denn $e^0=1$\n- $\\partial_x\\bigl((y+2)\\ln x\\bigr)=\\ln x$: verwechselt mit der Ableitung nach $y$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "e hoch etwas gleich 1",
+     "aufgabe": "Bestimme alle Gleichgewichtspunkte des Systems und untersuche ihre Stabilität:\n\n$$\\begin{aligned}x'&=e^{\\,y-x^2}-1\\\\y'&=3x-y-2\\end{aligned}$$",
+     "ergebnis": "$(1,1)$: instabil (Sattel)\n\n$(2,4)$: asymptotisch stabil",
+     "loesung": [
+      {
+       "titel": "GGP",
+       "text": "$e^{y-x^2}-1=0$ heißt $e^{y-x^2}=1$. Eine e-Funktion ist genau dann 1, wenn der **Exponent null** ist: $y=x^2$.\n\nEinsetzen in die zweite Gleichung:\n\n$$3x-x^2-2=-(x-1)(x-2)=0$$\n\nAlso $x=1$, $y=1$ und $x=2$, $y=4$. GGP: $(1,1)$ und $(2,4)$."
+      },
+      {
+       "titel": "Jacobi-Matrix",
+       "text": "Kettenregel: Die innere Ableitung von $y-x^2$ nach $x$ ist $-2x$, nach $y$ ist sie 1.\n\n$$F'(x,y)=\\begin{pmatrix}-2x\\,e^{y-x^2}&e^{y-x^2}\\\\3&-1\\end{pmatrix}$$\n\nIn jedem GGP ist $e^{y-x^2}=1$, also bleibt einfach\n\n$$\\begin{pmatrix}-2x&1\\\\3&-1\\end{pmatrix}$$"
+      },
+      {
+       "titel": "(1, 1)",
+       "text": "$$F'(1,1)=\\begin{pmatrix}-2&1\\\\3&-1\\end{pmatrix}$$\n\nDeterminante $(-2)\\cdot(-1)-1\\cdot3=-1$, negativ: verschiedene Vorzeichen, also **instabil** (Sattel)."
+      },
+      {
+       "titel": "(2, 4)",
+       "text": "$$F'(2,4)=\\begin{pmatrix}-4&1\\\\3&-1\\end{pmatrix}$$\n\nDeterminante $(-4)\\cdot(-1)-1\\cdot3=1$, Spur $-4-1=-5$. Produkt der Eigenwerte positiv, Summe negativ: beide Realteile negativ, also **asymptotisch stabil**.\n\nMit der pq-Formel kämen $\\frac{-5\\pm\\sqrt{21}}{2}$ heraus. Weil $\\sqrt{21}<5$ ist, sind beide negativ, gleiches Ergebnis."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 3, Jacobi-Matrix 3, Stabilität 3 Punkte.\n\n- gesagt, $e^{\\dots}-1$ werde nie null: Das gilt für $e^{\\dots}$ allein, nicht für $e^{\\dots}-1$\n- $e^{y-x^2}$ in $e^y-e^{x^2}$ zerlegt. Richtig wäre $\\frac{e^y}{e^{x^2}}$\n- innere Ableitung $-2x$ vergessen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zu jedem GGP das passende Bild",
+     "aufgabe": "Gegeben ist das System\n\n$$\\begin{aligned}x'&=y-1\\\\y'&=x^2-5x-2y+2\\end{aligned}$$\n\na) Bestimme die Gleichgewichtspunkte und die Eigenwerte der Linearisierung.\n\nb) Welches der Bilder A bis D zeigt die Bahnen des linearisierten Systems in der Nähe des jeweiligen GGP (GGP in der Mitte)? Begründe.\n\n![Vier Phasenporträts A bis D](img/k2a-wahl-lokal.svg)",
+     "ergebnis": "a) $(0,1)$ mit $-1\\pm2i$, $(5,1)$ mit $-1\\pm\\sqrt6$\n\nb) $(0,1)$: Bild B (Strudel nach innen, im Uhrzeigersinn). $(5,1)$: Bild C (Sattel).",
+     "loesung": [
+      {
+       "titel": "a) GGP",
+       "text": "Erste Gleichung: $y=1$. In die zweite: $x^2-5x-2+2=x(x-5)=0$, also $x=0$ oder $x=5$.\n\nGGP: $(0,1)$ und $(5,1)$."
+      },
+      {
+       "titel": "a) Jacobi-Matrix und Eigenwerte",
+       "text": "$$F'(x,y)=\\begin{pmatrix}0&1\\\\2x-5&-2\\end{pmatrix}$$\n\nIm Punkt $(0,1)$:\n\n$$F'(0,1)=\\begin{pmatrix}0&1\\\\-5&-2\\end{pmatrix}$$\n\nSpur $-2$, Determinante $5$, also\n\n$$\\lambda^2+2\\lambda+5=0$$\n\n$$\\lambda_{1,2}=-1\\pm\\sqrt{1-5}=-1\\pm2\\,i$$\n\nKomplex mit negativem Realteil: asymptotisch stabil.\n\nIm Punkt $(5,1)$:\n\n$$F'(5,1)=\\begin{pmatrix}0&1\\\\5&-2\\end{pmatrix}$$\n\nSpur $-2$, Determinante $-5$, also\n\n$$\\lambda^2+2\\lambda-5=0$$\n\n$$\\lambda_{1,2}=-1\\pm\\sqrt{1+5}=-1\\pm\\sqrt{6}$$\n\nWeil $\\sqrt6>1$ ist, hat ein Eigenwert positives und einer negatives Vorzeichen: instabil."
+      },
+      {
+       "titel": "b) (0, 1): Strudel, aber welcher?",
+       "text": "Komplexe Eigenwerte heißt Strudel, Realteil $-1<0$ heißt nach innen. Das können A und B sein. Es entscheidet der **Drehsinn**.\n\nSetze den Punkt $(1,0)$ in die Matrix ein (gemessen vom GGP aus). Die Geschwindigkeit dort ist die erste Spalte: $(0,-5)$. Rechts vom GGP zeigt der Pfeil also nach **unten**: Uhrzeigersinn. Das ist **Bild B**."
+      },
+      {
+       "titel": "b) (5, 1): Sattel",
+       "text": "Zwei reelle Eigenwerte mit verschiedenen Vorzeichen: Sattel. Nur **Bild C** zeigt Bahnen, die erst herankommen und dann wieder weglaufen.\n\nBild D zeigt einen stabilen Knoten. Dazu müssten beide Eigenwerte reell und negativ sein."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 2, Eigenwerte 4, Zuordnung mit Begründung 3 Punkte.\n\n- A und B geraten: Der Drehsinn kostet nur einen Blick auf die Zahl links unten. Negativ heißt Uhrzeigersinn, positiv heißt dagegen\n- nur das Bild genannt: Verlangt ist die Begründung mit Realteil und Drehsinn"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Gemeinsamer Faktor: ganze Gerade von GGP",
+     "aufgabe": "Gegeben ist das System\n\n$$\\begin{aligned}x'&=(x-2)(y-x)\\\\y'&=(x-2)(x+y)\\end{aligned}$$\n\na) Bestimme alle Gleichgewichtspunkte.\n\nb) Für welche von ihnen liefert die Linearisierung eine Aussage über die Stabilität, und welche?",
+     "ergebnis": "a) $(0,0)$ und alle Punkte $(2,c)$ mit $c\\in\\mathbb{R}$\n\nb) $(0,0)$ instabil ($\\pm2\\sqrt2$). $(2,c)$ hat die Eigenwerte $c-2$ und $0$: instabil für $c>2$, keine Aussage für $c\\le2$.",
+     "loesung": [
+      {
+       "titel": "a) GGP: der gemeinsame Faktor",
+       "text": "$x-2$ steht in **beiden** Gleichungen. Ist $x=2$, sind beide null, egal wie groß $y$ ist. Also sind alle Punkte $(2,c)$ GGP, eine ganze senkrechte Gerade.\n\nIst $x\\neq2$, müssen beide Klammern null sein: $y=x$ und $x+y=0$. Einsetzen gibt $2x=0$, also $(0,0)$."
+      },
+      {
+       "titel": "b) Jacobi-Matrix",
+       "text": "Produktregel:\n\n$$F'(x,y)=\\begin{pmatrix}(y-x)-(x-2)&x-2\\\\(x+y)+(x-2)&x-2\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) (0, 0)",
+       "text": "$$F'(0,0)=\\begin{pmatrix}2&-2\\\\-2&-2\\end{pmatrix}$$\n\nSpur $0$, Determinante $-8$, also\n\n$$\\lambda^2-8=0$$\n\n$$\\lambda_{1,2}=\\pm2 \\sqrt{2}$$\n\nEin Eigenwert hat positiven Realteil, also ist $(0,0)$ **instabil** (Sattelpunkt, die Determinante ist negativ)."
+      },
+      {
+       "titel": "b) Die Gerade (2, c)",
+       "text": "Mit $x=2$ ist jedes $x-2$ null, es bleibt:\n\n$$F'(2,c)=\\begin{pmatrix}c-2&0\\\\c+2&0\\end{pmatrix}$$\n\nDreiecksmatrix: Eigenwerte $c-2$ und $0$. Der Eigenwert 0 gehört zur Richtung **entlang** der Geraden: Dort bewegt sich nichts, weil jeder Nachbarpunkt auch ein GGP ist.\n\n- $c>2$: Eigenwert $c-2>0$, also **instabil**.\n- $c\\le2$: Der größte Realteil ist 0, also **keine Aussage**. Das gilt auch für $c<2$, obwohl der andere Eigenwert negativ ist."
+      },
+      {
+       "titel": "b) Kann ein (2, c) asymptotisch stabil sein?",
+       "text": "Nein, nie, das geht sogar ohne Satz: Beliebig nah liegt ein anderer GGP, und wer dort startet, bleibt dort stehen und kommt nie bei $(2,c)$ an.\n\n![Phasenporträt: senkrechte Gerade aus Gleichgewichtspunkten bei x = 2, Sattel im Ursprung](img/k2a-gerade.svg)"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 4, Jacobi-Matrix 2, b) 4 Punkte.\n\n- $x-2$ gekürzt und nur $(0,0)$ gefunden\n- nur $(2,2)$ und $(2,-2)$ angegeben\n- für $c<2$ „asymptotisch stabil“ behauptet und den Eigenwert 0 übersehen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK12",
+   "titel": "Lineare Systeme: Parameter, Bild",
+   "gruppe": "Stabilität",
+   "info": "in 4 von 13 Klausuren · 5–10 P",
+   "rezept": "DR34",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Strudel: Drehsinn entscheidet",
+     "aufgabe": "Gegeben ist das System\n\n$$\\vec{x}\\,'=\\begin{pmatrix}1&-2\\\\4&-3\\end{pmatrix}\\,\\vec{x}.$$\n\na) Bestimme alle Gleichgewichtspunkte und ihre Stabilität.\n\nb) Welches der Phasenporträts A bis D gehört zum System? Begründe, auch warum die anderen nicht passen.\n\n![Vier Phasenporträts A bis D](img/k2a-wahl-strudel.svg)",
+     "ergebnis": "a) Nur $(0,0)$, asymptotisch stabil (Eigenwerte $-1\\pm2i$)\n\nb) Bild C: Strudel nach innen, gegen den Uhrzeigersinn",
+     "loesung": [
+      {
+       "titel": "a) Gleichgewichtspunkte",
+       "text": "GGP eines linearen Systems lösen $A\\vec{x}=\\vec{0}$. Es ist $\\det A=1\\cdot(-3)-(-2)\\cdot4=5\\neq0$. Dann gibt es nur die Lösung $(0,0)$."
+      },
+      {
+       "titel": "a) Eigenwerte und Stabilität",
+       "text": "Spur $-2$, Determinante $5$, also\n\n$$\\lambda^2+2\\lambda+5=0$$\n\n$$\\lambda_{1,2}=-1\\pm\\sqrt{1-5}=-1\\pm2\\,i$$\n\nBeide Realteile sind $-1<0$: **asymptotisch stabil**."
+      },
+      {
+       "titel": "b) Was das Bild zeigen muss",
+       "text": "- Imaginärteil ungleich 0: Die Bahnen drehen sich, also ein Strudel.\n- Realteil negativ: Die Pfeile laufen nach innen.\n\nDamit fallen weg: Bild B (Pfeile nach außen, Realteil positiv) und Bild D (geschlossene Bahnen, Realteil 0)."
+      },
+      {
+       "titel": "b) Drehsinn",
+       "text": "Drehsinn: Im Punkt $(1,0)$ ist die Geschwindigkeit die erste Spalte von $A$. Ist die Zahl links unten positiv, zeigt der Pfeil dort nach oben (gegen den Uhrzeigersinn), ist sie negativ, nach unten (im Uhrzeigersinn).\n\nHier steht links unten $4>0$, also gegen den Uhrzeigersinn. Bild A dreht im Uhrzeigersinn, Bild C dagegen. Richtig ist **Bild C**."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 1, Eigenwerte 3, Stabilität mit Begründung 2, Bild mit Begründung 3 Punkte.\n\n- nur „Strudel“ geschrieben und zwischen A und C geraten\n- beim charakteristischen Polynom $-(-2)\\cdot4$ mit falschem Vorzeichen: Kontrolle über Spur $-2$ und Determinante 5"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Parameter: Grenzfall 0 doppelt, 1 EV",
+     "aufgabe": "Untersuche die Stabilität des Gleichgewichtspunkts $(0,0,0)$ von\n\n$$\\vec{x}\\,'=\\begin{pmatrix}0&1&4\\\\0&\\alpha+2&1\\\\0&0&-3\\end{pmatrix}\\vec{x}$$\n\nfür alle $\\alpha\\in\\mathbb{R}$.",
+     "ergebnis": "$\\alpha<-2$: stabil, aber nicht asymptotisch stabil\n\n$\\alpha=-2$: instabil (0 ist doppelter Eigenwert mit nur einem Eigenvektor)\n\n$\\alpha>-2$: instabil",
+     "loesung": [
+      {
+       "titel": "Eigenwerte ablesen",
+       "text": "Obere Dreiecksmatrix: Die Eigenwerte stehen auf der Diagonalen, ohne Rechnung:\n\n$$\\lambda_1=0,\\quad\\lambda_2=\\alpha+2,\\quad\\lambda_3=-3$$\n\n$\\lambda_3$ ist immer negativ, $\\lambda_1$ immer 0. Entscheidend ist $\\lambda_2$. Sein Vorzeichen wechselt bei $\\alpha=-2$. Das gibt drei Fälle."
+      },
+      {
+       "titel": "Der Satz für lineare Systeme",
+       "text": "Für $\\vec{x}\\,'=A\\vec{x}$ gilt:\n\n- alle Realteile negativ: asymptotisch stabil\n- ein Realteil positiv: instabil\n- größter Realteil gleich 0: Schau die Eigenwerte mit Realteil 0 an. Haben **alle** so viele Eigenvektoren, wie ihre Vielfachheit verlangt ($m_g=m_a$), ist das System stabil, aber nicht asymptotisch. Fehlt einem ein Eigenvektor ($m_g<m_a$), ist es instabil."
+      },
+      {
+       "titel": "Fall α > −2",
+       "text": "$\\lambda_2=\\alpha+2>0$: ein positiver Eigenwert genügt, **instabil**."
+      },
+      {
+       "titel": "Fall α < −2",
+       "text": "$\\lambda_2<0$, $\\lambda_3<0$ und $\\lambda_1=0$. Die 0 ist **einfacher** Eigenwert, hat also einen Eigenvektor: $m_a=m_g=1$. Daher **stabil**. Asymptotisch stabil ist es nicht, denn in Richtung des Eigenvektors zu 0 bleibt die Lösung einfach stehen."
+      },
+      {
+       "titel": "Grenzfall α = −2",
+       "text": "Jetzt ist 0 **doppelter** Eigenwert, $m_a=2$. Wie viele Eigenvektoren gibt es? Löse $A\\vec{v}=\\vec{0}$:\n\n$$\\begin{pmatrix}0&1&4\\\\0&0&1\\\\0&0&-3\\end{pmatrix}\\begin{pmatrix}v_1\\\\v_2\\\\v_3\\end{pmatrix}=\\begin{pmatrix}0\\\\0\\\\0\\end{pmatrix}$$\n\nZeile 2: $v_3=0$. Zeile 1: $v_2+4v_3=0$, also $v_2=0$. Nur $v_1$ ist frei: ein Eigenvektor $(1,0,0)$, $m_g=1<2=m_a$. Also **instabil**.\n\nGrund: Es fehlt ein Eigenvektor, dafür gibt es einen Hauptvektor $\\vec{h}$ und die Lösung $\\vec{h}+t\\,\\vec{v}$. Der Faktor $t$ wächst, und kein $e^{\\lambda t}$ bremst ihn, weil $e^{0t}=1$ ist."
+      },
+      {
+       "titel": "Hinweis zur Vorlesung",
+       "text": "**Vorsicht, Fehler in den Folien:** In VL8 steht als Kurzformel „Realteil 0 und algebraische gleich geometrische Vielfachheit ⇒ instabil“. Das ist vertauscht. Richtig ist: **Gleichheit ⇒ stabil**, geometrische **kleiner** als algebraische Vielfachheit ⇒ instabil. So steht es auch im ausführlichen Satz darüber. Schreib die richtige Fassung auf dein Blatt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Eigenwerte 1, drei Fälle 3, Grenzfall mit Vielfachheit 4, Begründung mit Satz 1 Punkt.\n\n- Grenzfall $\\alpha=-2$ vergessen oder mit $\\alpha<-2$ zusammengeworfen\n- bei $\\alpha<-2$ „asymptotisch stabil“ geschrieben: Der Eigenwert 0 ist immer dabei"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Parameter: Grenzfall 0 doppelt, 2 EV",
+     "aufgabe": "Gegeben ist für $\\alpha\\in\\mathbb{R}$ das System\n\n$$\\vec{x}\\,'=\\begin{pmatrix}0&\\alpha&0\\\\0&\\alpha&0\\\\1&0&-1\\end{pmatrix}\\vec{x}.$$\n\na) Bestimme die Eigenwerte.\n\nb) Untersuche die Stabilität des Ursprungs für alle $\\alpha$.\n\nc) Gib für $\\alpha=0$ alle Gleichgewichtspunkte an.",
+     "ergebnis": "a) $0$, $\\alpha$, $-1$\n\nb) $\\alpha<0$ und $\\alpha=0$: stabil, nicht asymptotisch stabil; $\\alpha>0$: instabil\n\nc) Alle Punkte $(a,b,a)$ mit $a,b\\in\\mathbb{R}$, eine Ebene",
+     "loesung": [
+      {
+       "titel": "a) Eigenwerte",
+       "text": "Die Matrix ist keine Dreiecksmatrix. Entwickle $\\det(A-\\lambda I)$ nach der dritten Spalte, dort steht nur ein Eintrag:\n\n$$\\begin{aligned}&\\det\\begin{pmatrix}-\\lambda&\\alpha&0\\\\0&\\alpha-\\lambda&0\\\\1&0&-1-\\lambda\\end{pmatrix}\\\\&=(-1-\\lambda)\\cdot(-\\lambda)(\\alpha-\\lambda)\\end{aligned}$$\n\nNullstellen: $\\lambda=-1$, $\\lambda=0$, $\\lambda=\\alpha$."
+      },
+      {
+       "titel": "b) Fall α > 0",
+       "text": "Ein positiver Eigenwert: **instabil**."
+      },
+      {
+       "titel": "b) Fall α < 0",
+       "text": "Eigenwerte $0$, $\\alpha<0$ und $-1<0$. Die 0 ist einfach, also automatisch $m_g=m_a=1$: **stabil**, aber wegen der 0 nicht asymptotisch."
+      },
+      {
+       "titel": "b) Grenzfall α = 0",
+       "text": "Jetzt ist 0 doppelt, $m_a=2$. Setze $\\alpha=0$ in die Matrix ein und zähle die Eigenvektoren, also die Lösungen von $A\\vec{v}=\\vec{0}$:\n\n$$\\begin{pmatrix}0&0&0\\\\0&0&0\\\\1&0&-1\\end{pmatrix}\\begin{pmatrix}v_1\\\\v_2\\\\v_3\\end{pmatrix}=\\begin{pmatrix}0\\\\0\\\\v_1-v_3\\end{pmatrix}$$\n\nEs bleibt nur **eine** Bedingung, $v_1=v_3$. Frei wählbar sind $v_1$ und $v_2$, also zwei unabhängige Eigenvektoren: $(1,0,1)$ und $(0,1,0)$. Damit $m_g=2=m_a$ und der Ursprung ist **stabil**.\n\nKein Hauptvektor, kein Faktor $t$, nichts wächst. Die Lösungen sind Konstanten plus ein Anteil mit $e^{-t}$."
+      },
+      {
+       "titel": "b) Warum nicht immer instabil?",
+       "text": "Doppelter Eigenwert 0 heißt **nicht** automatisch instabil. Du musst die Eigenvektoren zählen. Derselbe Rechenweg kann also „stabil“ oder „instabil“ ergeben, je nach Matrix.\n\n**Vorsicht, Fehler in den Folien:** In VL8 steht als Kurzformel „Realteil 0 und algebraische gleich geometrische Vielfachheit ⇒ instabil“. Das ist vertauscht. Richtig ist: **Gleichheit ⇒ stabil**, geometrische **kleiner** als algebraische Vielfachheit ⇒ instabil. So steht es auch im ausführlichen Satz darüber. Schreib die richtige Fassung auf dein Blatt. Bei dieser Aufgabe würdest du mit der Kurzformel genau das falsche Ergebnis bekommen."
+      },
+      {
+       "titel": "c) Alle GGP für α = 0",
+       "text": "GGP sind die Lösungen von $A\\vec{x}=\\vec{0}$, also genau die Eigenvektoren zu 0: $x_1=x_3$, $x_2$ beliebig. Das sind alle Punkte $(a,b,a)$, eine Ebene durch den Ursprung."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 3, b) 5, c) 1 Punkt.\n\n- $\\alpha$ auf der Diagonalen gesehen und „Dreiecksmatrix“ gesagt, ohne zu prüfen. Hier stimmen die Werte zufällig, die Begründung nicht\n- im Grenzfall mit der allgemeinen Matrix weitergerechnet, statt $\\alpha=0$ einzusetzen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "2x2 mit Parameter: Spur und Determinante",
+     "aufgabe": "Gegeben ist für $\\alpha\\in\\mathbb{R}$\n\n$$\\vec{x}\\,'=\\begin{pmatrix}1&\\alpha\\\\-1&-3\\end{pmatrix}\\vec{x}.$$\n\na) Für welche $\\alpha$ ist $(0,0)$ asymptotisch stabil, stabil, instabil?\n\nb) Für welche $\\alpha$ drehen sich die Bahnen um den Ursprung (Strudel)?",
+     "ergebnis": "a) $\\alpha>3$: asymptotisch stabil; $\\alpha=3$: stabil, nicht asymptotisch; $\\alpha<3$: instabil\n\nb) für $\\alpha>4$, Eigenwerte $-1\\pm i\\sqrt{\\alpha-4}$",
+     "loesung": [
+      {
+       "titel": "a) Charakteristisches Polynom",
+       "text": "Spur: $1-3=-2$. Determinante: $1\\cdot(-3)-\\alpha\\cdot(-1)=\\alpha-3$.\n\n$$\\lambda^2+2\\lambda+(\\alpha-3)=0$$\n\n$$\\lambda_{1,2}=-1\\pm\\sqrt{1-(\\alpha-3)}=-1\\pm\\sqrt{4-\\alpha}$$"
+      },
+      {
+       "titel": "a) Wo wechselt etwas?",
+       "text": "Die Spur ist immer $-2$. Das Vorzeichen der Determinante wechselt bei $\\alpha=3$.\n\n- $\\alpha>3$: Determinante positiv, Spur negativ. Beide Realteile negativ: **asymptotisch stabil**.\n- $\\alpha<3$: Determinante negativ. Ein positiver und ein negativer Eigenwert: **instabil** (Sattel)."
+      },
+      {
+       "titel": "a) Grenzfall α = 3",
+       "text": "$$\\lambda_{1,2}=-1\\pm\\sqrt{4-3}$$\n\nAlso $\\lambda=0$ und $\\lambda=-2$. Die 0 ist **einfach**, hat also einen Eigenvektor ($m_g=m_a$): **stabil**, aber nicht asymptotisch stabil. Das System ist linear, deshalb darfst du das sagen."
+      },
+      {
+       "titel": "b) Wann komplex?",
+       "text": "Strudel gibt es genau bei komplexen Eigenwerten, also wenn unter der Wurzel etwas Negatives steht: $4-\\alpha<0$, also $\\alpha>4$. Dann\n\n$$\\lambda_{1,2}=-1\\pm i\\sqrt{\\alpha-4}$$\n\nRealteil $-1$: Der Strudel läuft nach innen. Drehsinn: links unten steht $-1<0$, also im Uhrzeigersinn."
+      },
+      {
+       "titel": "b) Überblick",
+       "text": "| $\\alpha$ | Eigenwerte | Bild |\n|---|---|---|\n| $<3$ | verschiedene Vorzeichen | Sattel |\n| $3$ | $0$ und $-2$ | Gerade von GGP |\n| $3$ bis $4$ | beide negativ, reell | Knoten |\n| $4$ | $-1$ doppelt | Knoten, eine Eigenrichtung |\n| $>4$ | $-1\\pm i\\sqrt{\\alpha-4}$ | Strudel nach innen |"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Polynom 2, Fälle 4, Grenzfall 2, Teil b 2 Punkte.\n\n- $\\det=-3-\\alpha$: Vorzeichen bei $-\\alpha\\cdot(-1)$\n- $\\alpha=3$ bei „asymptotisch stabil“ mit $\\ge$ eingeschlossen\n- $\\sqrt{4-\\alpha}$ für alle $\\alpha$ als reell behandelt"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Rein imaginär: stabil, nicht asymptotisch",
+     "aufgabe": "Gegeben ist\n\n$$\\vec{x}\\,'=\\begin{pmatrix}2&-5\\\\1&-2\\end{pmatrix}\\,\\vec{x}.$$\n\na) Ist der Ursprung asymptotisch stabil, stabil oder instabil?\n\nb) Wie sehen die Bahnen aus, und in welche Richtung werden sie durchlaufen?\n\nc) Ein **nichtlineares** System hat in einem GGP genau diese Jacobi-Matrix. Was folgt?",
+     "ergebnis": "a) stabil, aber nicht asymptotisch stabil (Eigenwerte $\\pm i$)\n\nb) geschlossene Kurven (Ellipsen) um den Ursprung, gegen den Uhrzeigersinn\n\nc) nichts, der Satz macht keine Aussage",
+     "loesung": [
+      {
+       "titel": "a) Eigenwerte",
+       "text": "Spur $0$, Determinante $1$, also\n\n$$\\lambda^2+1=0$$\n\n$$\\lambda_{1,2}=\\pm\\,i$$\n\nBeide Realteile sind 0."
+      },
+      {
+       "titel": "a) Stabilität",
+       "text": "Beim **linearen** System entscheidet bei Realteil 0 die Vielfachheit. $i$ und $-i$ sind verschieden, jeder ist einfach, also hat jeder genau einen Eigenvektor ($m_g=m_a=1$). Damit ist der Ursprung **stabil**.\n\nAsymptotisch stabil ist er nicht: Die Lösungen bestehen aus $\\cos t$ und $\\sin t$. Sie bleiben beschränkt, gehen aber nicht gegen 0.\n\n**Vorsicht, Fehler in den Folien:** In VL8 steht als Kurzformel „Realteil 0 und algebraische gleich geometrische Vielfachheit ⇒ instabil“. Das ist vertauscht. Richtig ist: **Gleichheit ⇒ stabil**, geometrische **kleiner** als algebraische Vielfachheit ⇒ instabil. So steht es auch im ausführlichen Satz darüber. Schreib die richtige Fassung auf dein Blatt."
+      },
+      {
+       "titel": "b) Phasenporträt",
+       "text": "$\\cos t$ und $\\sin t$ haben die Periode $2\\pi$. Nach dieser Zeit ist jede Lösung wieder am Start: geschlossene Kurven, ein **Zentrum**. Es sind Ellipsen.\n\nDrehsinn: Im Punkt $(1,0)$ ist die Geschwindigkeit die erste Spalte von $A$. Ist die Zahl links unten positiv, zeigt der Pfeil dort nach oben (gegen den Uhrzeigersinn), ist sie negativ, nach unten (im Uhrzeigersinn). Hier steht links unten 1, also **gegen den Uhrzeigersinn**."
+      },
+      {
+       "titel": "c) Nichtlinear",
+       "text": "Der Satz über die Linearisierung braucht alle Realteile echt negativ oder einen echt positiven. Beides ist nicht erfüllt: **keine Aussage**. Das nichtlineare System kann dort stabil oder instabil sein."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 4, b) 3, c) 2 Punkte.\n\n- a) mit „keine Aussage“ beantwortet. Das gilt nur für nichtlineare Systeme\n- a) „asymptotisch stabil“, weil nichts wächst: Es müsste auch alles gegen 0 gehen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Konstantes b: GGP liegt nicht im Ursprung",
+     "aufgabe": "Gegeben ist das inhomogene System\n\n$$\\vec{x}\\,'=\\begin{pmatrix}-3&1\\\\1&-3\\end{pmatrix}\\,\\vec{x}+\\begin{pmatrix}7\\\\-5\\end{pmatrix}.$$\n\na) Bestimme den Gleichgewichtspunkt und seine Stabilität.\n\nb) Welches der Bilder A bis D passt? Begründe.\n\n![Vier Phasenporträts A bis D](img/k2a-wahl-knoten.svg)",
+     "ergebnis": "a) GGP $(2,-1)$, asymptotisch stabil (Eigenwerte $-2$ und $-4$)\n\nb) Bild B: stabiler Knoten um $(2,-1)$",
+     "loesung": [
+      {
+       "titel": "a) GGP",
+       "text": "Im GGP ist $\\vec{x}\\,'=\\vec{0}$, also $A\\vec{x}_0=-\\vec{b}$:\n\n$$\\begin{aligned}-3x+y&=-7\\\\x-3y&=5\\end{aligned}$$\n\nAus der zweiten: $x=5+3y$. In die erste: $-15-9y+y=-7$, also $-8y=8$, $y=-1$ und $x=2$. GGP $(2,-1)$.\n\n**Vorzeichen prüfen:** Rechts steht $-\\vec{b}$, nicht $\\vec{b}$."
+      },
+      {
+       "titel": "a) Warum b für die Stabilität egal ist",
+       "text": "Verschiebe den Nullpunkt in den GGP: $\\vec{z}=\\vec{x}-\\vec{x}_0$. Dann ist $\\vec{z}\\,'=A\\vec{x}+\\vec{b}=A\\vec{z}$, weil $A\\vec{x}_0+\\vec{b}=\\vec{0}$ ist. Die Konstante verschiebt nur das Bild, sie ändert es nicht. Es zählen die Eigenwerte von $A$."
+      },
+      {
+       "titel": "a) Eigenwerte",
+       "text": "Spur $-6$, Determinante $8$, also\n\n$$\\lambda^2+6\\lambda+8=0$$\n\n$$\\lambda_{1,2}=-3\\pm\\sqrt{9-8}=-3\\pm1$$\n\nAlso $-2$ und $-4$, beide negativ: **asymptotisch stabil**."
+      },
+      {
+       "titel": "b) Bild auswählen",
+       "text": "Gesucht ist ein Knoten (zwei reelle Eigenwerte mit gleichem Vorzeichen) mit Pfeilen nach innen und Mittelpunkt $(2,-1)$.\n\n- A: Knoten nach innen, aber um $(0,0)$. Passt nicht.\n- B: Knoten nach innen um $(2,-1)$. **Passt.**\n- C: Sattel. Dazu wären verschiedene Vorzeichen nötig.\n- D: Pfeile nach außen. Dazu wären positive Eigenwerte nötig."
+      },
+      {
+       "titel": "b) Zusatzkontrolle: Eigenrichtungen",
+       "text": "Zu $-2$ gehört $(1,1)$, zu $-4$ gehört $(1,-1)$:\n\n$$\\begin{pmatrix}-3&1\\\\1&-3\\end{pmatrix}\\begin{pmatrix}1\\\\1\\end{pmatrix}=\\begin{pmatrix}-2\\\\-2\\end{pmatrix}$$\n\nDer Anteil mit $e^{-4t}$ verschwindet schneller. Nahe am GGP kommen die Bahnen deshalb entlang der **langsamen** Richtung $(1,1)$ an. Genau das zeigt Bild B."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: GGP 3, Eigenwerte und Stabilität 3, Bild mit Begründung 3 Punkte.\n\n- $A\\vec{x}_0=\\vec{b}$ gelöst: dann kommt $(-2,1)$ heraus\n- den GGP $(0,0)$ genannt, weil das bei $\\vec{x}\\,'=A\\vec{x}$ immer so ist"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Keines der Bilder passt",
+     "aufgabe": "Zum System\n\n$$\\vec{x}\\,'=\\begin{pmatrix}-2&2\\\\1&-3\\end{pmatrix}\\,\\vec{x}$$\n\nwerden drei Phasenporträts angeboten. Entscheide für **jedes** Bild mit Begründung, ob es passt.\n\n![Drei Phasenporträts A bis C](img/k2a-wahl-keins.svg)",
+     "ergebnis": "Keines passt. Eigenwerte $-1$ und $-4$: gesucht wäre ein Knoten mit Pfeilen nach **innen**. A zeigt einen instabilen Knoten, B einen Sattel, C einen Strudel.",
+     "loesung": [
+      {
+       "titel": "Eigenwerte zuerst",
+       "text": "Nicht vom Bild ausgehen, sondern von der Matrix:\n\nSpur $-5$, Determinante $4$, also\n\n$$\\lambda^2+5\\lambda+4=0$$\n\n$$\\lambda_{1,2}=-\\tfrac{5}{2}\\pm\\sqrt{\\tfrac{25}{4}-4}=-\\tfrac{5}{2}\\pm\\tfrac{3}{2}$$\n\nAlso $-1$ und $-4$."
+      },
+      {
+       "titel": "Was das Bild zeigen müsste",
+       "text": "Beide reell: keine Drehung. Beide negativ: Alle Bahnen laufen in den Ursprung. Gesucht ist ein **stabiler Knoten**."
+      },
+      {
+       "titel": "Eigenrichtungen",
+       "text": "Zu $-1$: $(A+I)\\vec{v}=\\vec{0}$ mit $\\begin{pmatrix}-1&2\\\\1&-2\\end{pmatrix}$, also $\\vec{v}=(2,1)$.\n\nZu $-4$: $(A+4I)\\vec{v}=\\vec{0}$ mit $\\begin{pmatrix}2&2\\\\1&1\\end{pmatrix}$, also $\\vec{v}=(-1,1)$.\n\nAuf diesen beiden Geraden laufen die Lösungen geradlinig."
+      },
+      {
+       "titel": "Bilder prüfen",
+       "text": "- **A:** Die Eigenrichtungen stimmen, aber die Pfeile zeigen nach außen. Das gehört zu positiven Eigenwerten (zur Matrix $-A$ mit $1$ und $4$). Passt nicht.\n- **B:** Auf einer Richtung hinein, auf der anderen hinaus: Sattel, verschiedene Vorzeichen. Passt nicht.\n- **C:** Strudel, dafür bräuchte man komplexe Eigenwerte. Passt nicht.\n\n**Keines passt.** Auch das ist eine erlaubte Antwort, in zwei Altklausuren war sie die richtige."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Eigenwerte 3, Verhalten 2, Begründung je Bild 3 Punkte.\n\n- Bild A gewählt, weil Form und Richtungen passen. Immer zuletzt die **Pfeile** kontrollieren\n- aus Unsicherheit das „ähnlichste“ Bild genommen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "det A = 0: ganze Gerade von GGP",
+     "aufgabe": "Gegeben ist\n\n$$\\vec{x}\\,'=\\begin{pmatrix}-2&4\\\\1&-2\\end{pmatrix}\\,\\vec{x}.$$\n\na) Bestimme alle Gleichgewichtspunkte.\n\nb) Ist der Ursprung asymptotisch stabil, stabil oder instabil?\n\nc) Wohin läuft die Lösung mit $\\vec{x}(0)=(4,0)$ für $t\\to\\infty$?",
+     "ergebnis": "a) alle Punkte $(2c,c)$ mit $c\\in\\mathbb{R}$\n\nb) stabil, aber nicht asymptotisch stabil (Eigenwerte $0$ und $-4$)\n\nc) gegen $(2,1)$",
+     "loesung": [
+      {
+       "titel": "a) GGP",
+       "text": "$\\det A=(-2)\\cdot(-2)-4\\cdot1=0$. Dann hat $A\\vec{x}=\\vec{0}$ unendlich viele Lösungen. Beide Zeilen sagen dasselbe: $x=2y$.\n\nGGP sind alle Punkte $(2c,c)$, eine Gerade durch den Ursprung."
+      },
+      {
+       "titel": "b) Eigenwerte",
+       "text": "Spur $-4$, Determinante 0: $\\lambda^2+4\\lambda=\\lambda(\\lambda+4)=0$, also $0$ und $-4$."
+      },
+      {
+       "titel": "b) Stabilität",
+       "text": "Der größte Realteil ist 0. Das System ist linear, also zählt die Vielfachheit: Die 0 ist einfach, $m_g=m_a=1$, also **stabil**.\n\nNicht asymptotisch stabil: Beliebig nah am Ursprung liegen weitere GGP. Wer dort startet, bleibt dort.\n\n**Vorsicht, Fehler in den Folien:** In VL8 steht als Kurzformel „Realteil 0 und algebraische gleich geometrische Vielfachheit ⇒ instabil“. Das ist vertauscht. Richtig ist: **Gleichheit ⇒ stabil**, geometrische **kleiner** als algebraische Vielfachheit ⇒ instabil. So steht es auch im ausführlichen Satz darüber. Schreib die richtige Fassung auf dein Blatt."
+      },
+      {
+       "titel": "c) Allgemeine Lösung",
+       "text": "Eigenvektoren: zu 0 gehört $(2,1)$, zu $-4$ gehört $(2,-1)$, denn\n\n$$\\begin{pmatrix}-2&4\\\\1&-2\\end{pmatrix}\\begin{pmatrix}2\\\\-1\\end{pmatrix}=\\begin{pmatrix}-8\\\\4\\end{pmatrix}$$\n\nAlso\n\n$$\\vec{x}(t)=c_1\\begin{pmatrix}2\\\\1\\end{pmatrix}+c_2\\,e^{-4t}\\begin{pmatrix}2\\\\-1\\end{pmatrix}$$"
+      },
+      {
+       "titel": "c) Startwert und Grenzwert",
+       "text": "$\\vec{x}(0)=(4,0)$: $2c_1+2c_2=4$ und $c_1-c_2=0$, also $c_1=c_2=1$.\n\nFür $t\\to\\infty$ verschwindet der Teil mit $e^{-4t}$. Übrig bleibt $(2,1)$, ein Punkt auf der Geraden aus a). Der Grenzwert hängt also vom Startwert ab, typisch für „stabil, nicht asymptotisch“.\n\n![Phasenporträt: parallele Bahnen laufen auf die Gerade der Gleichgewichtspunkte zu](img/k2a-detnull.svg)"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 2, b) 4, c) 3 Punkte.\n\n- nur $(0,0)$ als GGP genannt\n- „instabil, weil es nicht gegen 0 geht“. Instabil heißt: Lösungen laufen **weg**. Hier bleiben sie in der Nähe"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehraufgabe: Matrix aus dem Bild",
+     "aufgabe": "Das Bild zeigt Bahnen eines Systems $\\vec{x}\\,'=A\\vec{x}$. Die dicken Geraden gehen durch $(2,1)$ und $(-1,1)$. Auf der ersten laufen die Lösungen wie $e^{2t}$ nach außen, auf der zweiten wie $e^{-t}$ nach innen.\n\n![Sattel mit zwei geradlinigen Bahnen durch (2, 1) und (−1, 1)](img/k2a-umkehr.svg)\n\na) Gib Eigenwerte und Eigenvektoren an. Ist der Ursprung stabil?\n\nb) Bestimme die Matrix $A$.\n\nc) Gib zusätzlich **eine** Matrix an, deren Bahnen Kreise um den Ursprung sind, im Uhrzeigersinn, mit Umlaufzeit $\\pi$.",
+     "ergebnis": "a) $\\lambda_1=2$ mit $(2,1)$, $\\lambda_2=-1$ mit $(-1,1)$; instabil (Sattel)\n\nb) $A=\\begin{pmatrix}1&2\\\\1&0\\end{pmatrix}$\n\nc) $\\begin{pmatrix}0&2\\\\-2&0\\end{pmatrix}$",
+     "loesung": [
+      {
+       "titel": "a) Vom Bild zu den Eigenwerten",
+       "text": "Geradlinige Bahnen durch den Ursprung liegen immer auf Eigenrichtungen, dort ist $\\vec{x}(t)=c\\,e^{\\lambda t}\\vec{v}$. Nach außen heißt $\\lambda>0$, nach innen $\\lambda<0$. Also:\n\n- $\\lambda_1=2$, $\\vec{v}_1=(2,1)$\n- $\\lambda_2=-1$, $\\vec{v}_2=(-1,1)$\n\nEin positiver Eigenwert: **instabil**, ein Sattel."
+      },
+      {
+       "titel": "b) Bedingungen für A",
+       "text": "$A$ ist eindeutig festgelegt durch $A\\vec{v}_1=2\\vec{v}_1$ und $A\\vec{v}_2=-\\vec{v}_2$:\n\n$$A\\begin{pmatrix}2\\\\1\\end{pmatrix}=\\begin{pmatrix}4\\\\2\\end{pmatrix},\\quad A\\begin{pmatrix}-1\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) Ausrechnen",
+       "text": "Mit $A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ ergibt die erste Zeile $2a+b=4$ und $-a+b=1$. Subtrahieren: $3a=3$, also $a=1$, $b=2$.\n\nZweite Zeile: $2c+d=2$ und $-c+d=-1$. Subtrahieren: $3c=3$, also $c=1$, $d=0$.\n\n$$A=\\begin{pmatrix}1&2\\\\1&0\\end{pmatrix}$$\n\nGleichwertig: $A=PDP^{-1}$ mit den Eigenvektoren als Spalten von $P$."
+      },
+      {
+       "titel": "b) Kontrolle",
+       "text": "Spur: $1+0=1$, und $2+(-1)=1$. Determinante: $1\\cdot0-2\\cdot1=-2$, und $2\\cdot(-1)=-2$. Beides passt."
+      },
+      {
+       "titel": "c) Kreise",
+       "text": "Kreise heißt: rein imaginäre Eigenwerte $\\pm i\\omega$ und gleiche Beträge neben der Diagonalen. Umlaufzeit $\\frac{2\\pi}{\\omega}=\\pi$, also $\\omega=2$. Im Uhrzeigersinn: links unten muss eine **negative** Zahl stehen:\n\n$$\\begin{pmatrix}0&2\\\\-2&0\\end{pmatrix}$$\n\nKontrolle: $\\lambda^2+4=0$, also $\\pm2i$. Im Punkt $(1,0)$ ist die Geschwindigkeit $(0,-2)$, zeigt also nach unten. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 3, b) 4, c) 2 Punkte.\n\n- Eigenwerte vertauscht: immer Pfeilrichtung ansehen\n- in b) $A\\vec{v}_2=\\vec{v}_2$ ohne Minus\n- in c) $\\omega=\\pi$ gesetzt: Umlaufzeit und Frequenz verwechselt"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Bild gegeben, richtige Matrix wählen",
+     "aufgabe": "Das Bild zeigt das Phasenporträt eines Systems $\\vec{x}\\,'=A\\vec{x}$.\n\n![Strudel nach außen im Uhrzeigersinn](img/k2a-bildmatrix.svg)\n\nWelche der vier Matrizen gehört dazu? Begründe und gib für die anderen an, was ihr Bild zeigen würde.\n\n$$A_1=\\begin{pmatrix}3&-2\\\\4&-1\\end{pmatrix},\\quad A_2=\\begin{pmatrix}1&4\\\\-2&-3\\end{pmatrix}$$\n\n$$A_3=\\begin{pmatrix}3&4\\\\-2&-1\\end{pmatrix},\\quad A_4=\\begin{pmatrix}0&4\\\\-1&0\\end{pmatrix}$$",
+     "ergebnis": "$A_3$ (Eigenwerte $1\\pm2i$, links unten negativ)\n\n$A_1$: Strudel nach außen, gegen den Uhrzeigersinn; $A_2$: Strudel nach innen; $A_4$: Zentrum",
+     "loesung": [
+      {
+       "titel": "Bild lesen",
+       "text": "Zwei Dinge notieren:\n\n- Die Bahnen drehen sich und die Pfeile zeigen nach **außen**: komplexe Eigenwerte mit positivem Realteil.\n- Rechts vom Ursprung, auf der positiven x-Achse, zeigt der Pfeil nach **unten**: Uhrzeigersinn."
+      },
+      {
+       "titel": "Was das für A heißt",
+       "text": "Der Realteil komplexer Eigenwerte ist die halbe Spur. Also muss die Spur positiv sein.\n\nDrehsinn: Im Punkt $(1,0)$ ist die Geschwindigkeit die erste Spalte von $A$. Ist die Zahl links unten positiv, zeigt der Pfeil dort nach oben (gegen den Uhrzeigersinn), ist sie negativ, nach unten (im Uhrzeigersinn). Gesucht ist also eine Matrix mit positiver Spur und **negativer** Zahl links unten."
+      },
+      {
+       "titel": "Vier Matrizen prüfen",
+       "text": "| | Spur | det | Eigenwerte | links unten |\n|---|---|---|---|---|\n| $A_1$ | $2$ | $5$ | $1\\pm2i$ | positiv |\n| $A_2$ | $-2$ | $5$ | $-1\\pm2i$ | negativ |\n| $A_3$ | $2$ | $5$ | $1\\pm2i$ | negativ |\n| $A_4$ | $0$ | $4$ | $\\pm2i$ | negativ |\n\nNur $A_3$ hat positive Spur **und** eine negative Zahl links unten."
+      },
+      {
+       "titel": "Rechnung für A₃",
+       "text": "Spur $2$, Determinante $5$, also\n\n$$\\lambda^2-2\\lambda+5=0$$\n\n$$\\lambda_{1,2}=1\\pm\\sqrt{1-5}=1\\pm2\\,i$$\n\nRealteil $1>0$: nach außen. Im Punkt $(1,0)$ ist die Geschwindigkeit die erste Spalte $(3,-2)$, also nach rechts unten. Passt zum Bild."
+      },
+      {
+       "titel": "Die anderen",
+       "text": "- $A_1$: gleiche Eigenwerte, aber links unten $4>0$. Strudel nach außen **gegen** den Uhrzeigersinn.\n- $A_2$: Realteil $-1$. Strudel nach innen, im Uhrzeigersinn.\n- $A_4$: Realteil 0. Geschlossene Ellipsen, im Uhrzeigersinn."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: Bild deuten 2, Eigenwerte 4, Begründung und andere Matrizen 3 Punkte.\n\n- $A_1$ gewählt, weil die Eigenwerte stimmen. Eigenwerte verraten **nicht** den Drehsinn"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Doppelter EW: Stern oder eine Richtung",
+     "aufgabe": "Zwei Systeme $\\vec{x}\\,'=A\\vec{x}$ und $\\vec{x}\\,'=B\\vec{x}$ mit\n\n$$A=\\begin{pmatrix}-1&0\\\\0&-1\\end{pmatrix},\\quad B=\\begin{pmatrix}1&4\\\\-1&-3\\end{pmatrix}$$\n\na) Bestimme Eigenwerte und Eigenvektoren beider Matrizen.\n\nb) Ordne die Bilder 1 und 2 zu und begründe.\n\nc) Wie stabil ist der Ursprung jeweils? Gib die allgemeine Lösung für $B$ an.\n\n![Zwei Phasenporträts: Stern und Knoten mit einer Eigenrichtung](img/k2a-wahl-doppelt.svg)",
+     "ergebnis": "a) beide $\\lambda=-1$ doppelt; $A$: jeder Vektor ist Eigenvektor, $B$: nur Vielfache von $(2,-1)$\n\nb) $A$: Bild 2 (Stern), $B$: Bild 1 (eine Eigenrichtung)\n\nc) beide asymptotisch stabil; für $B$:\n\n$$\\begin{aligned}\\vec{x}(t)=\\;&c_1\\,e^{-t}\\begin{pmatrix}2\\\\-1\\end{pmatrix}\\\\&+c_2\\,e^{-t}\\left(\\begin{pmatrix}1\\\\0\\end{pmatrix}+t\\begin{pmatrix}2\\\\-1\\end{pmatrix}\\right)\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "a) Eigenwerte",
+       "text": "$A$ ist diagonal: $\\lambda=-1$ doppelt. Für $B$:\n\nSpur $-2$, Determinante $1$, also\n\n$$\\lambda^2+2\\lambda+1=0$$\n\nDas ist $(\\lambda+1)^2=0$, also $\\lambda=-1$ doppelt.\n\nDie Eigenwerte sind also **gleich**. Trotzdem sehen die Bilder verschieden aus, und das liegt an den Eigenvektoren."
+      },
+      {
+       "titel": "a) Eigenvektoren",
+       "text": "$A+I$ ist die Nullmatrix. Jeder Vektor $\\vec{v}\\neq\\vec{0}$ ist Eigenvektor, $m_g=2$.\n\n$$B+I=\\begin{pmatrix}2&4\\\\-1&-2\\end{pmatrix}$$\n\n$2v_1+4v_2=0$, also $v_1=-2v_2$: nur Vielfache von $(2,-1)$, $m_g=1$."
+      },
+      {
+       "titel": "b) Bilder zuordnen",
+       "text": "Geradlinige Bahnen liegen auf Eigenrichtungen.\n\n- $A$: Jede Richtung ist Eigenrichtung, alle Bahnen sind gerade Strahlen in den Ursprung. Das ist der **Sternknoten**, Bild 2. Er kommt nur bei $A=\\lambda I$ vor.\n- $B$: Nur eine gerade Linie, durch $(2,-1)$. Alle anderen Bahnen biegen sich und schmiegen sich an diese Richtung an. Bild 1."
+      },
+      {
+       "titel": "c) Stabilität",
+       "text": "Beide Male ist der Realteil $-1<0$: **asymptotisch stabil**. Bei negativem Realteil spielt die Vielfachheit keine Rolle, denn $t\\,e^{-t}$ geht trotzdem gegen 0. Sie zählt nur bei Realteil 0."
+      },
+      {
+       "titel": "c) Allgemeine Lösung für B",
+       "text": "Es fehlt ein Eigenvektor, also Hauptvektor $\\vec{h}$ mit $(B+I)\\vec{h}=\\vec{v}$. Mit $\\vec{v}=(2,-1)$ passt $\\vec{h}=(1,0)$:\n\n$$\\begin{pmatrix}2&4\\\\-1&-2\\end{pmatrix}\\begin{pmatrix}1\\\\0\\end{pmatrix}=\\begin{pmatrix}2\\\\-1\\end{pmatrix}$$\n\n$$\\begin{aligned}\\vec{x}(t)=\\;&c_1\\,e^{-t}\\begin{pmatrix}2\\\\-1\\end{pmatrix}\\\\&+c_2\\,e^{-t}\\left(\\begin{pmatrix}1\\\\0\\end{pmatrix}+t\\begin{pmatrix}2\\\\-1\\end{pmatrix}\\right)\\end{aligned}$$\n\nFür große $t$ überwiegt der Term mit $t$. Deshalb kommen alle Bahnen aus der Richtung $(2,-1)$ an."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 3, b) 3, c) 3 Punkte.\n\n- „doppelter Eigenwert, also Hauptvektor“ auch bei $A$. Dort gibt es zwei Eigenvektoren und **kein** $t$\n- Bild 1 mit einem Strudel verwechselt: Es gibt keine Drehung um den Ursprung, nur einen Bogen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Parameter mit zwei Grenzfällen",
+     "aufgabe": "Gegeben ist für $\\alpha\\in\\mathbb{R}$\n\n$$\\vec{x}\\,'=\\begin{pmatrix}-1&2\\\\2-\\alpha&\\alpha-3\\end{pmatrix}\\vec{x}.$$\n\na) Für welche $\\alpha$ ist der Ursprung asymptotisch stabil?\n\nb) Untersuche die beiden Grenzfälle genau.\n\nc) Für welche $\\alpha$ ist er instabil?",
+     "ergebnis": "a) für $1<\\alpha<4$\n\nb) $\\alpha=1$: Eigenwerte $0$ und $-3$, stabil; $\\alpha=4$: Eigenwerte $\\pm i\\sqrt3$, stabil (beide nicht asymptotisch)\n\nc) für $\\alpha<1$ und für $\\alpha>4$",
+     "loesung": [
+      {
+       "titel": "a) Spur und Determinante",
+       "text": "Spur: $-1+(\\alpha-3)=\\alpha-4$.\n\nDeterminante:\n\n$$\\begin{aligned}(-1)(\\alpha-3)-2(2-\\alpha)&=-\\alpha+3-4+2\\alpha\\\\&=\\alpha-1\\end{aligned}$$"
+      },
+      {
+       "titel": "a) Zwei Bedingungen",
+       "text": "Bei einer 2x2-Matrix sind beide Realteile genau dann negativ, wenn **Spur negativ und Determinante positiv** ist. (Spur = Summe, Determinante = Produkt der Eigenwerte.)\n\n- Spur negativ: $\\alpha-4<0$, also $\\alpha<4$\n- Determinante positiv: $\\alpha-1>0$, also $\\alpha>1$\n\nZusammen: $1<\\alpha<4$. Damit musst du keine Wurzel mit Parameter untersuchen."
+      },
+      {
+       "titel": "b) Grenzfall α = 1",
+       "text": "Determinante 0, Spur $-3$: $\\lambda^2+3\\lambda=0$, also $0$ und $-3$.\n\nRealteil 0 kommt nur beim einfachen Eigenwert 0 vor, $m_g=m_a=1$: **stabil**, nicht asymptotisch. Hier gibt es eine ganze Gerade von Gleichgewichtspunkten."
+      },
+      {
+       "titel": "b) Grenzfall α = 4",
+       "text": "Spur 0, Determinante 3: $\\lambda^2+3=0$, also $\\lambda=\\pm i\\sqrt3$.\n\nZwei verschiedene, einfache Eigenwerte mit Realteil 0, $m_g=m_a=1$: **stabil**, nicht asymptotisch. Die Bahnen sind geschlossen (Zentrum)."
+      },
+      {
+       "titel": "b) Zwei Arten, die Stabilität zu verlieren",
+       "text": "Am linken Rand wandert ein **reeller** Eigenwert durch 0, am rechten Rand ein **komplexes Paar** durch die imaginäre Achse. Beide Male liegt der größte Realteil bei 0, aber die Bilder sind völlig verschieden.\n\n**Vorsicht, Fehler in den Folien:** In VL8 steht als Kurzformel „Realteil 0 und algebraische gleich geometrische Vielfachheit ⇒ instabil“. Das ist vertauscht. Richtig ist: **Gleichheit ⇒ stabil**, geometrische **kleiner** als algebraische Vielfachheit ⇒ instabil. So steht es auch im ausführlichen Satz darüber. Schreib die richtige Fassung auf dein Blatt."
+      },
+      {
+       "titel": "c) Instabil",
+       "text": "- $\\alpha<1$: Determinante negativ, ein Eigenwert positiv (Sattel).\n- $\\alpha>4$: Determinante positiv, Spur positiv, beide Realteile positiv.\n\nIn beiden Fällen **instabil**. Damit sind alle $\\alpha$ abgedeckt: $<1$, $1$, dazwischen, $4$, $>4$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ungefähr: a) 4, b) 3, c) 2 Punkte.\n\n- nur die Determinante untersucht und $\\alpha>1$ geantwortet. Für $\\alpha>4$ ist das falsch\n- Grenzfälle weggelassen\n- in b) „instabil, weil Realteil 0“"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

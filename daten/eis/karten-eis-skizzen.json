@@ -1,0 +1,307 @@
+{
+ "art": "karten",
+ "id": "eis-skizzen",
+ "name": "Skizzenregeln",
+ "reihenfolge": 3,
+ "standard": true,
+ "fehlerTitel": "Typische Fehler",
+ "karten": [
+  {
+   "id": "EK051",
+   "gruppe": "Temperaturprofile",
+   "frage": "Wie sieht das Temperaturprofil aus, wenn in einem gedämmten Kupferrohr kaltes Wasser fließt und außen warme Luft ist?",
+   "antwort": "![Temperaturprofil vom Wasser durch Kupfer und Dämmung in die Luft](img/ek-rohr-iso.svg)\n\n\n**Reihenfolge beim Zeichnen**\n\n1. Mitte des Wassers: waagerecht auf $\\vartheta_i$. Ganz außen: waagerecht auf $\\vartheta_U$.\n2. Kupfer: fast waagerecht (λ sehr groß).\n3. Dämmung: hier fällt der größte Teil ab. Innen steiler als außen.\n4. Grenzschichten: direkt an der Wand am steilsten, dann abflachen.\n5. Vergleich: Bei $\\alpha_i>\\alpha_{\\text{Luft}}$ ist der Abfall in der Luft größer als im Wasser.",
+   "pflicht": [
+    "Wasser: waagerecht in der Mitte, zur Wand steiler",
+    "Kupfer: kleiner Abfall",
+    "Dämmung: großer Abfall, innen steiler",
+    "Luft: an der Wand steil, läuft aus",
+    "Abfall Luft > Abfall Wasser",
+    "keine Sprünge, nur Knicke"
+   ],
+   "fehler": [
+    "Dämmung als Gerade zeichnen. Das gilt nur für dünne Wände."
+   ],
+   "info": "SoSe 25 · 6 P"
+  },
+  {
+   "id": "EK052",
+   "gruppe": "Temperaturprofile",
+   "frage": "Heißes Fluid im Rohr, außen kalt. Zeichne zwei Profile in ein Bild: Rohrwand mit großem und mit kleinem λ.",
+   "antwort": "![Zwei Profile in der Rohrwand, sie kreuzen sich](img/ek-rohr-zwei.svg)\n\n\n**Kleines λ (gestrichelt) gegen großes λ:**\n\n- in der Wand **steiler**\n- innere Wandtemperatur **höher**\n- äußere Wandtemperatur **tiefer**\n- Abfälle in beiden Grenzschichten **kleiner**, weil weniger Wärme fließt\n\nDie Kurven kreuzen sich genau **einmal** in der Wand. Weit weg von der Wand treffen sich beide auf denselben Fluidtemperaturen.",
+   "pflicht": [
+    "Reihenfolge der Wandtemperaturen innen und außen",
+    "steiler bei kleinem λ",
+    "Krümmung: innen steiler",
+    "gleiche Fluidtemperaturen"
+   ],
+   "fehler": [
+    "Beide Kurven an derselben Wandtemperatur starten lassen."
+   ],
+   "info": "2× in Teil 1 · bis 6 P"
+  },
+  {
+   "id": "EK053",
+   "gruppe": "Temperaturprofile",
+   "frage": "Ebene Hauswand: Wie unterscheiden sich die Profile mit gutem und mit schlechtem Dämmstoff?",
+   "antwort": "![Profile mit gutem und schlechtem Dämmstoff](img/ek-platte-daemm.svg)\n\n\n- In der ebenen Wand sind beide Verläufe **Geraden**.\n- **Guter Dämmstoff:** steile Gerade, Wandoberflächen fast auf Lufttemperatur, kleine Abfälle in den Grenzschichten.\n- **Schlechter Dämmstoff:** flache Gerade, große Abfälle außerhalb.\n- Bei gleichem α innen und außen schneiden sich die Geraden in der Mitte.\n\n**Alltag:** An schlecht gedämmten Wänden ist es innen kalt. Deshalb zieht es dort und es bildet sich Schimmel.\n\n**Dickere statt bessere Dämmung** wirkt genauso: mehr Abfall in der Wand, weniger überall sonst.",
+   "pflicht": [
+    "Geraden in der Wand",
+    "guter Dämmstoff steiler",
+    "Wandtemperaturen näher am Fluid",
+    "Grenzschichtform"
+   ],
+   "info": "2× in Teil 1 · 4–5 P"
+  },
+  {
+   "id": "EK054",
+   "gruppe": "Temperaturprofile",
+   "frage": "Eine dünne Heizfolie sitzt zwischen zwei Glasscheiben, außen liegt Eis auf, auf beiden Seiten ist kalte Luft. Wie sieht das Profil aus?",
+   "antwort": "![Profil mit Spitze an der Heizfolie](img/ek-heizfolie.svg)\n\n\n- **Spitze an der Folie:** Dort entsteht die Wärme und fließt nach **beiden** Seiten weg.\n- In jeder festen Schicht eine Gerade.\n- **Das schmelzende Eis sitzt am Glas auf 0 °C.**\n- Außen Grenzschichten, die auf die Lufttemperaturen auslaufen.\n\n**Bilanz um die Folie:** Die Leistung teilt sich auf.\n\n$$\\dot w_{\\text{Folie}}=|\\dot q_{\\text{links}}|+|\\dot q_{\\text{rechts}}|$$\n\nDie steilere Seite bekommt mehr Wärme (bei gleichem λ).",
+   "pflicht": [
+    "Maximum an der Folie",
+    "Geraden, Knicke an den Schichtgrenzen",
+    "0 °C zwischen Eis und Glas"
+   ],
+   "fehler": [
+    "Profil durchgehend fallend zeichnen, als käme die Wärme von einer Seite."
+   ],
+   "info": "WiSe 17/18 Teil 2 · 5 P"
+  },
+  {
+   "id": "EK055",
+   "gruppe": "Temperaturprofile",
+   "frage": "Lies aus diesem Profil Nu, Bi und das Verhältnis der Leitfähigkeiten ab. Die Wand ist 5 cm dick ($L_0$ = 5 cm).",
+   "antwort": "![Tangente im Fluid und verlängerte Wandgerade treffen die Fluidtemperatur](img/ek-nu-bi.svg)\n\n\n**Nu aus der Tangente im Fluid.** Sie trifft $\\vartheta_\\infty$ nach 1,25 cm $=\\lambda_F/\\alpha$:\n\n$$Nu=\\frac{L_0}{\\lambda_F/\\alpha}=\\frac{5}{1{,}25}=4$$\n\n**Bi aus der verlängerten Wandgeraden.** Sie trifft $\\vartheta_\\infty$ erst nach 10 cm $=\\lambda_W/\\alpha$:\n\n$$Bi=\\frac{L_0}{\\lambda_W/\\alpha}=\\frac{5}{10}=0{,}5$$\n\n**Leitfähigkeiten:** aus dem Verhältnis der Strecken (oder Steigungen)\n\n$$\\frac{\\lambda_W}{\\lambda_F}=\\frac{10}{1{,}25}=8=\\frac{Nu}{Bi}$$",
+   "pflicht": [
+    "Tangente im Fluid für Nu",
+    "Wandgerade verlängern für Bi",
+    "Steigungen verhalten sich umgekehrt wie λ"
+   ],
+   "fehler": [
+    "Beide Strecken vertauschen."
+   ],
+   "info": "SoSe 18 · 8 P"
+  },
+  {
+   "id": "EK056",
+   "gruppe": "Phasengrenze und Verdunstung",
+   "frage": "Welche Konzentrationsprofile an einer Phasengrenze sind möglich, welche nicht?",
+   "antwort": "![Vier Profile, eins davon unmöglich](img/ek-moeglich.svg)\n\n\n**Prüfe nur eine Sache: Zeigen beide Steigungen in dieselbe Richtung?**\n\n- Beide fallen nach rechts → Stoffstrom nach rechts.\n- Beide steigen nach rechts → Stoffstrom nach links.\n- Beide waagerecht → kein Strom.\n- Einmal so, einmal so → unmöglich, außer A reagiert an der Grenze.\n\n**Der Sprung ist egal.** Nach oben, nach unten, groß oder klein: erlaubt ist alles, er hängt nur von $k_H/p$ ab.",
+   "pflicht": [
+    "Urteil möglich/unmöglich",
+    "Richtung aus den Steigungen"
+   ],
+   "fehler": [
+    "Ein Profil ablehnen, nur weil es an der Grenze springt.",
+    "Richtung aus „links höher als rechts“ ableiten."
+   ],
+   "info": "SoSe 25 · 1 P je Bild"
+  },
+  {
+   "id": "EK057",
+   "gruppe": "Phasengrenze und Verdunstung",
+   "frage": "$k_H$ = 2 bar, $p$ = 1 bar. A wandert von der Flüssigkeit ins Gas. Zeichne das Profil.",
+   "antwort": "![Henry-Sprung mit doppeltem Wert auf der Gasseite](img/ek-henry.svg)\n\n\n1. Verhältnis ausrechnen: $\\tilde y_I/\\tilde x_I=k_H/p=2$.\n2. Grenzwerte einzeichnen: Gasseite **doppelt so hoch** wie Flüssigseite, zum Beispiel 0,30 und 0,15. Mit dem Lineal abmessen.\n3. Richtung: In den Klausuren ist die Flüssigkeit **links**, das Gas rechts. A läuft also nach rechts. In beiden Phasen muss die Kurve nach rechts **fallen**.\n4. An der Grenze steil, im Kern waagerecht.\n\nHier steigt der Molanteil beim Übertritt von 0,15 auf 0,30. Das ist kein Fehler: Für den Transport zählt der Abstand zum Gleichgewicht, nicht der Molanteil selbst.",
+   "pflicht": [
+    "Verhältnis der Grenzwerte stimmt",
+    "beide Gradienten in dieselbe Richtung",
+    "Kernwerte waagerecht"
+   ],
+   "info": "2× in Teil 1 · 2–3 P"
+  },
+  {
+   "id": "EK058",
+   "gruppe": "Phasengrenze und Verdunstung",
+   "frage": "Die Flüssigkeit ist unendlich groß, $k_H/p$ = 2. Wie sehen die Profile am Ende (Gleichgewicht) aus?",
+   "antwort": "![Anfang und Gleichgewicht](img/ek-endzustand.svg)\n\n\n- **Flüssigkeit:** überall $\\tilde x_\\infty$, so wie am Anfang im Kern. Sie ist so groß, dass sich ihr Wert nicht ändert.\n- **Gas:** überall $\\tilde y=\\tilde x_\\infty\\cdot k_H/p=2\\,\\tilde x_\\infty$.\n- Beide Seiten **waagerecht**, denn am Ende fließt nichts mehr.\n- **Der Sprung bleibt.** Gleichgewicht heißt Henry, nicht „gleiche Molanteile“.",
+   "pflicht": [
+    "beide waagerecht",
+    "Flüssigkeit auf $\\tilde x_\\infty$",
+    "Gas auf $\\tilde x_\\infty k_H/p$"
+   ],
+   "fehler": [
+    "Am Ende beide Seiten auf denselben Wert zeichnen."
+   ],
+   "info": "SoSe 19 · 2 P"
+  },
+  {
+   "id": "EK059",
+   "gruppe": "Phasengrenze und Verdunstung",
+   "frage": "Wie sehen die Profile aus, wenn A genau an der Phasengrenze entsteht oder verbraucht wird?",
+   "antwort": "![Profile mit Reaktion an der Grenzfläche](img/ek-grenzreaktion.svg)\n\n\n- **A entsteht an der Grenze:** höchste Werte direkt an der Grenze, beide Kurven fallen nach außen. A läuft in beide Phasen weg.\n- **A wird dort verbraucht:** tiefste Werte an der Grenze, A kommt von beiden Seiten.\n\nOhne Reaktion wäre beides unmöglich. Wenn in der Aufgabe steht „Transport zur Grenzfläche von beiden Seiten“, ist das der Hinweis auf eine Reaktion dort.",
+   "pflicht": [
+    "Extremwert an der Grenze",
+    "Pfeile weg bzw. hin"
+   ],
+   "info": "SoSe 17 · Ankreuzen"
+  },
+  {
+   "id": "EK060",
+   "gruppe": "Phasengrenze und Verdunstung",
+   "frage": "Wasser verdunstet in ruhende Luft. Zeichne alle Stromdichte-Pfeile an der Oberfläche ($H_1$) und weiter oben ($H_2$).",
+   "antwort": "![Pfeile der Stromdichten in zwei Höhen](img/ek-pfeile.svg)\n\n\n**Wasserdampf:** $\\dot n_W=u\\,c_W+{}^{u}j_W$. Gesamtpfeil so lang wie die beiden Teile zusammen.\n\n**Luft:** $\\dot n_{Lu}=0$. Strömung hoch und Diffusion runter sind **gleich lang**.\n\n**Überall:** ${}^{u}j_W$ und ${}^{u}j_{Lu}$ sind gleich lang und entgegengesetzt.\n\n**Nach oben hin:**\n\n| Pfeil | von $H_1$ nach $H_2$ |\n|---|---|\n| $\\dot n_W$ | gleich |\n| $u$ | gleich |\n| $u\\,c_W$ | kürzer (weniger Dampf) |\n| ${}^{u}j_W$ | länger |\n| $u\\,c_{Lu}$, ${}^{u}j_{Lu}$ | beide länger |",
+   "pflicht": [
+    "Luft: zwei gleich lange Gegenpfeile",
+    "$|j_W|=|j_{Lu}|$",
+    "$\\dot n_W$ in beiden Höhen gleich",
+    "oben: Konvektion des Dampfs kürzer, Diffusion länger"
+   ],
+   "fehler": [
+    "Einen Pfeil für $\\dot n_{Lu}$ zeichnen. Er ist null."
+   ],
+   "info": "SoSe 25 · 6 P"
+  },
+  {
+   "id": "EK061",
+   "gruppe": "Phasengrenze und Verdunstung",
+   "frage": "Ein feuchter Feststoff trocknet, A wandert durch eine Luftschicht der Höhe H. Wie sehen $c_A(y)$ und $c_{\\text{Luft}}(y)$ aus?",
+   "antwort": "![Konzentrationen über der Höhe, Achsen vertauscht](img/ek-trocknung.svg)\n\n\n**Achtung, Achsen vertauscht:** $y$ nach oben, $c$ nach rechts.\n\n- $c_A$: unten groß (Sättigung), nach oben **immer schneller** fallend, oben 0 (trockene Luft).\n- $c_{\\text{Luft}}$: spiegelbildlich, oben $c_{\\text{ges}}$.\n- **Summe in jeder Höhe gleich** $c_{\\text{ges}}=p/(\\tilde RT)$.\n\n**Warum immer schneller?** Der Gesamtstrom ist überall gleich. Nach oben hin trägt die Strömung weniger Dampf ($c_A\\,u$ wird kleiner). Den Rest muss die Diffusion übernehmen, also wird der Gradient größer.\n\nDas gilt auch **für die Luft**: Sie hat ein Gefälle, obwohl sie insgesamt steht.",
+   "pflicht": [
+    "Randwerte",
+    "Krümmung",
+    "Summe konstant"
+   ],
+   "fehler": [
+    "Am oberen Rand eine waagerechte (verschwindende) Steigung zeichnen. Dort ist der Gradient am größten."
+   ],
+   "info": "2× in Teil 1 · 3–4 P"
+  },
+  {
+   "id": "EK062",
+   "gruppe": "Phasengrenze und Verdunstung",
+   "frage": "Gefäße mit reinem A (links) und reinem B (rechts) sind über ein Rohr mit Membran verbunden. Wie verläuft $\\tilde x_A$, wenn beide, nur A oder nur B durch die Membran können?",
+   "antwort": "![Molanteil von A: nur A darf durch, und A gesperrt](img/ek-membran.svg)\n\n\n**Erste Frage immer: Wer wandert, wer steht?**\n\n**Beide dürfen durch (äquimolar):** eine **Gerade** von 1 auf 0, ohne Sprung.\n\n**Nur A darf durch:**\n\n- Links kommt nie B an, dort ist reines A: $\\tilde x_A=1$, waagerecht.\n- **Sprung** an der Membran.\n- Rechts wandert A durch ruhendes B: fällt **immer steiler** auf 0.\n\n**A ist gesperrt, B wandert** (so ist es in der Musterlösung gezeichnet):\n\n- Links steht A, B strömt ihm entgegen: $\\tilde x_A$ startet bei 1 **steiler als die Gerade** und wird zur Membran hin flacher, bis auf einen Restwert.\n- **Sprung**, dahinter kein A: $\\tilde x_A=0$.\n\nBeide einseitigen Bilder sind dasselbe, um 180° gedreht. Beide wurden gewertet.",
+   "pflicht": [
+    "äquimolar: Gerade 1 → 0 ohne Sprung",
+    "einseitig: Sprung an der Membran",
+    "einseitig: gekrümmt, am Gefäß am steilsten, nirgends ein Nullgradient im gekrümmten Teil"
+   ],
+   "fehler": [
+    "Krümmung und gesperrten Stoff nicht zusammenpassen lassen. Merke: Der **wandernde** Stoff fällt in seiner Laufrichtung immer steiler, der **stehende** steigt in dieser Richtung spiegelbildlich an."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum ist links überall $\\tilde x_A=1$, wenn nur A durchkommt?",
+     "a": "B müsste durch die Membran, um dorthin zu gelangen. Ohne B ist alles A. Reines A strömt einfach zur Membran, dafür braucht es kein Konzentrationsgefälle."
+    }
+   ],
+   "info": "SoSe 18 · 6 P"
+  },
+  {
+   "id": "EK063",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Gegenstrom: Zeichne die Profile für $\\dot C_1<\\dot C_2$ und für $\\dot C_1>\\dot C_2$.",
+   "antwort": "![Gegenstromprofile für beide Verhältnisse](img/ek-gegenstrom.svg)\n\n\n**Beide Male fallen beide Kurven nach rechts** (Strom 1 läuft nach rechts und kühlt ab, Strom 2 läuft nach links und wird warm).\n\n**So findest du die Form:**\n\n1. Welcher Strom hat das kleinere $\\dot C$? Er ändert sich **stärker**.\n2. An seinem **Austritt** ist die enge Seite.\n3. Zur engen Seite hin werden beide Kurven **flacher**.\n\n- $\\dot C_1<\\dot C_2$: Strom 1 ändert sich stärker, eng rechts, links steil.\n- $\\dot C_1>\\dot C_2$: Strom 2 ändert sich stärker, eng links, rechts steil.",
+   "pflicht": [
+    "Strömungspfeile gegeneinander",
+    "ϑ₁′, ϑ₁″, ϑ₂′, ϑ₂″ an der richtigen Stelle",
+    "kleineres $\\dot C$ mit größerer Änderung",
+    "richtige Krümmung"
+   ],
+   "fehler": [
+    "ϑ₂′ links eintragen. Im Gegenstrom tritt Strom 2 rechts ein."
+   ],
+   "info": "SoSe 25 · 2 P je Bild"
+  },
+  {
+   "id": "EK064",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Gleichstrom: Wie sehen die Profile über der Länge und über dem übertragenen Wärmestrom aus?",
+   "antwort": "![Gleichstromprofile über Länge und Wärmestrom](img/ek-gleichstrom.svg)\n\n\n**Über der Länge $x$:**\n\n- beide Ströme treten links ein, Abstand dort am größten\n- sie laufen immer langsamer aufeinander zu\n- sie treffen sich nicht, rechts bleibt ein Abstand\n\n**Über $\\dot Q$:** immer **Geraden**, denn $\\dot Q=\\dot C\\,\\Delta\\vartheta$ ist linear.\n\n- Steigung Strom 1: $-1/\\dot C_1$\n- Steigung Strom 2: $+1/\\dot C_2$ (im Gegenstrom auch negativ gezeichnet)\n- kleineres $\\dot C$ → steiler\n- Phasenwechsel → waagerecht",
+   "pflicht": [
+    "Abstand links am größten",
+    "kein Schnittpunkt",
+    "ϑ-Q̇: Geraden, kleines $\\dot C$ steiler"
+   ],
+   "fehler": [
+    "Im ϑ-Q̇-Bild gekrümmte Kurven zeichnen."
+   ],
+   "info": "SoSe 25 · 2 P je Bild"
+  },
+  {
+   "id": "EK065",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Dampf kondensiert im Wärmeübertrager. Wie sieht das Profil bei gesättigtem und bei überhitztem Eintritt aus?",
+   "antwort": "![Profile mit Kondensation](img/ek-phasenwechsel.svg)\n\n\n**Gesättigt:** Der Dampf bleibt auf Siedetemperatur, also **waagerecht**. Das Kühlwasser nähert sich mit einer e-Funktion an.\n\n**Überhitzt:** Erst kühlt der Dampf ab (kurzes, steiles Stück), dann kondensiert er (waagerecht).\n\n**Der Knick steht in beiden Kurven am selben Ort.** In der Kondensationszone ist der Wärmeübergang besser, dort ändert sich auch das Wasser schneller.\n\n**Umgekehrt beim Verdampfen:** unterkühlte Flüssigkeit wird erst wärmer, dann waagerecht.\n\nKondensation gegen Verdampfung: zwei waagerechte Linien.",
+   "pflicht": [
+    "Phasenwechsel waagerecht",
+    "Knick beim Übergang, in beiden Strömen",
+    "Vorgänge benannt (Enthitzung, Kondensation)"
+   ],
+   "fehler": [
+    "Beim Kondensieren die Temperatur fallen lassen."
+   ],
+   "info": "5× in Teil 1 · bis 10 P"
+  },
+  {
+   "id": "EK066",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Welche Wärmeübertrager-Profile sind unmöglich? Begründe.",
+   "antwort": "![Drei unmögliche Profile](img/ek-unmoeglich.svg)\n\n\n- **Kurven berühren sich bei endlicher Länge:** Am Berührungspunkt ist der Antrieb null. So weit kommt man nur mit unendlich großer Fläche.\n- **Kurven kreuzen sich:** Danach müsste Wärme vom kälteren zum wärmeren Strom fließen.\n- **Knick nur in einem Strom:** Ändert sich bei einem Strom die Wärmeabgabe, merkt es der andere an derselben Stelle.\n- **Waagerecht ohne Phasenwechsel**, obwohl ein Temperaturabstand da ist.\n\n**Im Gleichstrom** kann Strom 2 nie wärmer austreten als Strom 1. Im **Gegenstrom** schon: $\\vartheta_2''>\\vartheta_1''$ ist dort normal.",
+   "pflicht": [
+    "Antrieb null nur bei unendlicher Fläche",
+    "Wärme nur von warm nach kalt"
+   ],
+   "info": "SoSe 18 · Teil von 8 P"
+  },
+  {
+   "id": "EK067",
+   "gruppe": "Rippe",
+   "frage": "Kühlrippe mit fester Fußtemperatur: Zeichne das Temperaturprofil für kleines und für großes α.",
+   "antwort": "![Temperatur längs der Rippe für zwei Wärmeübergangskoeffizienten](img/ek-rippe.svg)\n\n\n1. Beide starten am Fuß bei $\\vartheta_0$.\n2. Zur Spitze hin abflachend fallen.\n3. **An der Spitze waagerecht**, weil dort (fast) keine Wärme mehr ankommt, die weitergeleitet werden müsste.\n4. Die Spitze bleibt **über** $\\vartheta_U$.\n5. **Großes α:** liegt überall tiefer, weil unterwegs mehr Wärme verloren geht.\n\n**Gleiche Wirkung** wie großes α haben: kleines λ, kleiner Durchmesser, lange Rippe. Alles macht $mL=\\sqrt{4\\alpha/(\\lambda d)}\\,L$ größer.\n\nAm Fuß ist die Kurve mit großem α **steiler**: Dort geht mehr Wärme in die Rippe hinein.",
+   "pflicht": [
+    "gemeinsamer Startwert",
+    "waagerechtes Ende",
+    "großes α liegt tiefer",
+    "über $\\vartheta_U$"
+   ],
+   "fehler": [
+    "Die Rippe bis $\\vartheta_U$ fallen lassen oder an der Spitze abknicken."
+   ],
+   "info": "SoSe 25 · 2 P"
+  },
+  {
+   "id": "EK068",
+   "gruppe": "Zeitliche Verläufe",
+   "frage": "Platte, am Anfang überall $c_0$. Links Stoffübergang an Luft (β), rechts wird $c_0$ festgehalten. Zeichne vier Zeitpunkte.",
+   "antwort": "![Profile in der Platte mit gemeinsamem Fixpunkt](img/ek-rb3-rb1.svg)\n\n\n- $t_0$: waagerecht auf $c_0$\n- $t_1$: nur links abgesenkt, rechts noch unberührt\n- $t_2$: überall gekrümmt\n- $t_\\infty$: **Gerade** vom abgesenkten linken Rand zu $c_0$ rechts\n\n**Hilfspunkt links außerhalb:** im Abstand $D/\\beta$, auf der Höhe $c_\\infty$. **Alle Randtangenten gehen durch ihn.** Erst den Punkt setzen, dann die Tangenten, dann die Kurven.\n\nDer Randwert sinkt mit der Zeit, die Randsteigung wird **flacher**: Es geht immer weniger Stoff weg.",
+   "pflicht": [
+    "$t_0$ waagerecht",
+    "rechts fester Wert in allen Kurven",
+    "Tangenten durch einen Punkt",
+    "Endzustand Gerade"
+   ],
+   "fehler": [
+    "Den linken Randwert sofort auf $c_\\infty$ setzen. Das wäre RB 1. Art."
+   ],
+   "info": "SoSe 25 · 5 P"
+  },
+  {
+   "id": "EK069",
+   "gruppe": "Zeitliche Verläufe",
+   "frage": "Links ist der Randwert fest. Rechts ist die Wand (a) dicht bzw. isoliert, (b) mit konstantem Strom. Was ist anders?",
+   "antwort": "![Profile mit dichter Wand und mit konstantem Randstrom](img/ek-dicht-strom.svg)\n\n\n**(a) rechts dicht (Gradient 0):**\n\n- alle Kurven kommen rechts **waagerecht** an\n- früher Zeitpunkt: innen noch $c_0$\n- Ende: überall $c_S$, waagerecht\n\n**(b) rechts konstanter Abstrom (RB 2. Art):**\n\n- alle Kurven ab $t>0$ haben rechts **dieselbe Steigung** (parallele Tangenten)\n- Ende: Gerade mit genau dieser Steigung\n\n**Merke:** Die Randbedingung muss in **jeder** Kurve zu sehen sein, nicht nur am Ende.",
+   "pflicht": [
+    "(a) waagerecht am dichten Rand, Ende waagerecht",
+    "(b) parallele Randtangenten, Ende Gerade"
+   ],
+   "fehler": [
+    "Bei (b) am Ende eine waagerechte Linie zeichnen. Der Strom hört ja nicht auf."
+   ],
+   "info": "4× in Teil 1 · 5–7 P"
+  },
+  {
+   "id": "EK070",
+   "gruppe": "Zeitliche Verläufe",
+   "frage": "Eine Wand wird rechts bestrahlt und gibt dort Wärme an Luft ab. Wie laufen die Profile, wenn die Rückseite isoliert ist, wie, wenn sie kalt gehalten wird?",
+   "antwort": "![Bestrahlte Wand mit isolierter und mit fester Rückseite](img/ek-bestrahlt.svg)\n\n\n**Am Anfang gleich:** Die bestrahlte Seite wird warm, der Rest merkt noch nichts. Fast alles geht in die Wand.\n\n**Später:** Die Oberfläche wird heißer, also geht immer mehr in die Luft. Wandsteigung nimmt ab, Steigung in der Luft nimmt zu.\n\n$$\\dot q_{\\text{Strahlung}}=\\dot q_{\\text{Wand}}+\\alpha(\\vartheta_W-\\vartheta_U)$$\n\n**Ende:**\n\n- Rückseite isoliert: Wand **waagerecht**, alle Wärme geht in die Luft.\n- Rückseite fest auf $\\vartheta_U$: **Gerade** mit Gefälle, Wärme fließt ständig hindurch.\n\nAlle Tangenten in der Luft treffen $\\vartheta_U$ nach derselben Strecke $\\lambda_F/\\alpha$.",
+   "pflicht": [
+    "Rückseite: waagerecht bzw. fester Wert in allen Kurven",
+    "Maximum an der bestrahlten Seite",
+    "richtiger Endzustand"
+   ],
+   "info": "2× in Teil 1 · 6–13 P"
+  }
+ ]
+}

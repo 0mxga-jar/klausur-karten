@@ -1,0 +1,365 @@
+{
+ "art": "karten",
+ "id": "dgl-formeln",
+ "name": "Formeln",
+ "reihenfolge": 2,
+ "standard": true,
+ "karten": [
+  {
+   "id": "DF01",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Löse sofort: $x'=ax$, $x(t_0)=x_0$.",
+   "antwort": "$$x(t)=x_0\\,e^{a(t-t_0)}$$\n\nBei $t_0=0$ wird daraus $x_0e^{at}$.\n\n**Beispiel:** $x'=-2x$, $x(1)=3$: $\\;x=3e^{-2(t-1)}$\n\n**Verdopplung und Halbierung:** Beides dauert $\\dfrac{\\ln2}{|a|}$, egal bei welchem Wert du anfängst.\n\n**$a$ aus zwei Messwerten:** $\\;a=\\dfrac{\\ln(x_1/x_0)}{t_1-t_0}$\n\n**Eingabe am Rechner:** Malzeichen und Klammern schreiben, zum Beispiel `3*exp(-2*(t-1))`.",
+   "fehler": [
+    "$t-t_0$ vergessen. Probe: Für $t=t_0$ muss der Exponent null sein."
+   ],
+   "info": "Test: Frage 1"
+  },
+  {
+   "id": "DF02",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Löse $x'=a(t)\\,x$ (homogen, veränderlicher Koeffizient). Was ergibt sich für $a=3t^2$, $\\frac2t$, $-\\frac1t$, $\\cos t$, $-\\tan t$?",
+   "antwort": "$$x=C\\,e^{A(t)},\\qquad A(t)=\\int a(t)\\,dt$$\n\n| $a(t)$ | $A(t)$ | $x$ |\n|---|---|---|\n| $3t^2$ | $t^3$ | $Ce^{t^3}$ |\n| $\\frac2t$ | $2\\ln t$ | $Ct^2$ |\n| $-\\frac1t$ | $-\\ln t$ | $\\frac Ct$ |\n| $\\cos t$ | $\\sin t$ | $Ce^{\\sin t}$ |\n| $-\\tan t$ | $\\ln\\cos t$ | $C\\cos t$ |\n\n(für $t>0$ bzw. $\\cos t>0$)\n\n**Der Handgriff dahinter:** $e^{k\\ln t}=t^k$. Erst das $k$ in den Logarithmus ziehen, dann heben sich $e$ und $\\ln$ auf.",
+   "fehler": [
+    "$e^{2\\ln t}=2t$. Richtig ist $t^2$.",
+    "$e^{-\\ln t}=-t$. Richtig ist $\\frac1t$."
+   ],
+   "info": "Klausur SS15, SS18"
+  },
+  {
+   "id": "DF03",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Formel: Variation der Konstanten für $x'=a(t)x+b(t)$.",
+   "antwort": "1. Homogene Lösung: $x_h=C\\,e^{A(t)}$ mit $A'=a$\n2. $C$ durch $C(t)$ ersetzen. Es bleibt immer:\n\n$$C'(t)=b(t)\\,e^{-A(t)}$$\n\n3. Integrieren und zurück einsetzen:\n\n$$x=\\Big(C_0+\\int b\\,e^{-A}\\,dt\\Big)\\,e^{A}$$\n\n**Beispiel** $x'=2tx+t$: $A=t^2$, $C'=t\\,e^{-t^2}$, $C(t)=-\\frac12e^{-t^2}+C_0$\n\n$$x=\\big(C_0-\\tfrac12e^{-t^2}\\big)e^{t^2}=C_0e^{t^2}-\\tfrac12$$\n\nBeim Ausmultiplizieren kürzt sich $e^{-t^2}e^{t^2}=1$. (In der Mitschrift zu Vorlesung 2 steht am Ende ein überflüssiges $e^{-t^2}$, das ist ein Schreibfehler.)",
+   "fehler": [
+    "Das Minus im Exponenten vergessen: In $C'$ steht $e^{-A}$, in der Lösung $e^{+A}$.",
+    "$C_0$ erst ganz am Schluss anhängen. Es gehört in die Klammer und wird mit $e^A$ malgenommen."
+   ],
+   "info": "Vorlesung 1 und 2 · Klausur SS18"
+  },
+  {
+   "id": "DF04",
+   "gruppe": "Integrale, die du brauchst",
+   "frage": "Integriere ohne langes Überlegen: $\\displaystyle\\int\\frac{g'(x)}{g(x)}\\,dx$. Und was ist $\\displaystyle\\int\\frac{2y}{-5-y^2}\\,dy$?",
+   "antwort": "$$\\int\\frac{g'(x)}{g(x)}\\,dx=\\ln|g(x)|+c$$\n\n**Erkennen:** Oben steht die Ableitung von unten, bis auf einen Zahlenfaktor.\n\n$$\\begin{aligned}\\int\\frac{2y}{-5-y^2}\\,dy&=-\\int\\frac{2y}{5+y^2}\\,dy\\\\&=-\\ln(5+y^2)+c\\end{aligned}$$\n\nKein Betrag nötig, weil $5+y^2$ immer positiv ist.\n\n**Weitere, die oft vorkommen:**\n\n- $\\int\\frac{2t}{t^2+1}dt=\\ln(t^2+1)$\n- $\\int\\frac{1}{3-x}dx=-\\ln|3-x|$\n- $\\int\\tan t\\,dt=-\\ln|\\cos t|$\n- $\\int\\cot t\\,dt=\\ln|\\sin t|$",
+   "fehler": [
+    "$\\int\\frac1{3-x}dx=\\ln|3-x|$. Das Minus der inneren Ableitung fehlt."
+   ],
+   "info": "Test: Frage 2"
+  },
+  {
+   "id": "DF05",
+   "gruppe": "Integrale, die du brauchst",
+   "frage": "Der häufigste Klausurtyp: $x'=f(t)\\,e^{-kx}$.\n\nWie lautet die Lösung?",
+   "antwort": "Trennen: $e^{kx}\\,dx=f(t)\\,dt$. Links kommt $\\frac1k$ davor:\n\n$$\\frac1k\\,e^{kx}=F(t)+C$$\n\nMit $k$ malnehmen, **dann** logarithmieren:\n\n$$x=\\frac1k\\,\\ln\\big(k\\,F(t)+K\\big),\\quad K=kC$$\n\n**$K$ sofort aus dem Startwert:** Bei $t_0$ ist $e^{kx_0}=k\\,F(t_0)+K$.\n\n**Beispiel** $x'=4t\\,e^{-2x}$, $x(0)=0$: $F=2t^2$, $K=e^0=1$\n\n$$x=\\tfrac12\\ln(4t^2+1)$$\n\nDas Argument ist immer positiv, also existiert die Lösung auf ganz $\\mathbb R$.",
+   "fehler": [
+    "Den Faktor $\\frac1k$ beim Integrieren vergessen.",
+    "$\\ln(4t^2+1)$ in $\\ln4t^2+\\ln1$ zerlegen."
+   ],
+   "info": "Klausur: 5 von 13, zuletzt 2022"
+  },
+  {
+   "id": "DF06",
+   "gruppe": "Integrale, die du brauchst",
+   "frage": "Welche Stammfunktionen mit $\\arctan$ und $\\arcsin$ brauchst du für separable DGL? Und wie löst du danach nach $x$ auf?",
+   "antwort": "$$\\int\\frac{dx}{1+x^2}=\\arctan x$$\n\n$$\\int\\frac{dx}{\\sqrt{1-x^2}}=\\arcsin x$$\n\n**Auflösen:**\n\n- $\\arctan x=F(t)+C\\;\\Rightarrow\\;x=\\tan(F(t)+C)$\n- $\\arcsin x=F(t)+C\\;\\Rightarrow\\;x=\\sin(F(t)+C)$\n\nDas $C$ bleibt **im** Tangens.\n\n**Beispiel** $x'=2t(1+x^2)$, $x(0)=1$: $\\arctan x=t^2+C$, $C=\\arctan1=\\frac\\pi4$\n\n$$x=\\tan\\big(t^2+\\tfrac\\pi4\\big)$$\n\n**Intervall:** Der Tangens hat einen Pol bei $\\frac\\pi2$, also $t^2<\\frac\\pi4$, das heißt $]-\\frac{\\sqrt\\pi}2,\\frac{\\sqrt\\pi}2[$.",
+   "fehler": [
+    "$\\tan(t^2)+\\frac\\pi4$ schreiben."
+   ],
+   "info": "Klausur WS15/16, SS16 · Vorlesung 2"
+  },
+  {
+   "id": "DF07",
+   "gruppe": "Integrale, die du brauchst",
+   "frage": "Was ist $\\displaystyle\\int t\\,e^{at}\\,dt$?",
+   "antwort": "$$\\int t\\,e^{at}\\,dt=\\Big(\\frac ta-\\frac1{a^2}\\Big)e^{at}+c$$\n\n**Die zwei Fälle, die fast immer kommen:**\n\n$$\\begin{aligned}\\int t\\,e^{t}\\,dt&=(t-1)\\,e^{t}\\\\\\int t\\,e^{-t}\\,dt&=-(t+1)\\,e^{-t}\\end{aligned}$$\n\n**Woher?** Partielle Integration: $t$ ableiten (verschwindet), $e^{at}$ integrieren.\n\n**Nicht verwechseln:** $\\int t\\,e^{t^2}dt=\\frac12e^{t^2}$ geht durch Substitution, weil $t$ (fast) die innere Ableitung ist. Bei $t\\,e^{at}$ ist die innere Ableitung nur eine Zahl.\n\n**Probe durch Ableiten** dauert zehn Sekunden: $\\big(-(t+1)e^{-t}\\big)'=-e^{-t}+(t+1)e^{-t}=t\\,e^{-t}$. Stimmt.",
+   "info": "kommt bei Variation der Konstanten"
+  },
+  {
+   "id": "DF08",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Euler-Verfahren: Formel, und zwei Schritte für $x'=x+t$, $x(0)=1$, $h=\\frac12$.",
+   "antwort": "$$x_{i+1}=x_i+h\\cdot G(t_i,x_i),\\qquad t_{i+1}=t_i+h$$\n\nIn Worten: neuer Wert = alter Wert + Schrittweite mal Steigung **am alten Punkt**.\n\n| $t_i$ | $x_i$ | Steigung $x_i+t_i$ | $x_{i+1}$ |\n|---|---|---|---|\n| 0 | 1 | 1 | 1,5 |\n| 0,5 | 1,5 | 2 | 2,5 |\n\n![Euler-Polygonzug und exakte Lösung](img/dk-euler.svg)\n\nDie exakte Lösung $2e^t-t-1$ hat bei $t=1$ den Wert $3{,}44$. Euler liegt darunter, weil die Kurve nach oben wegbiegt. Kleineres $h$ macht den Fehler kleiner.",
+   "fehler": [
+    "Die Steigung am neuen Punkt berechnen. Es zählt $G(t_i,x_i)$.",
+    "$t_i$ beim zweiten Schritt nicht weiterzählen."
+   ],
+   "info": "Test: Frage 4"
+  },
+  {
+   "id": "DF09",
+   "gruppe": "Lineare Systeme",
+   "frage": "$\\vec x\\,'=A\\vec x$, zwei verschiedene reelle Eigenwerte. Wie lautet die allgemeine Lösung, und wie setzt du den Anfangswert ein?",
+   "antwort": "$$\\vec x=c_1e^{\\lambda_1t}\\vec v_1+c_2e^{\\lambda_2t}\\vec v_2$$\n\n**Beispiel** $A=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$: $\\lambda_1=3$ mit $\\vec v_1=\\begin{pmatrix}1\\\\1\\end{pmatrix}$, $\\lambda_2=-1$ mit $\\vec v_2=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$.\n\n$$\\vec x=c_1e^{3t}\\begin{pmatrix}1\\\\1\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}$$\n\n**Anfangswert** $\\vec x(0)=(4,0)$: Alle e-Terme werden $1$, übrig bleibt ein kleines Gleichungssystem.\n\n$$c_1+c_2=4,\\;\\;c_1-c_2=0\\;\\Rightarrow\\;c_1=c_2=2$$\n\n**Proben:** Summe der Eigenwerte = Spur ($3-1=2$). Produkt = Determinante ($-3$). Und $A\\vec v=\\lambda\\vec v$ nachrechnen.",
+   "fehler": [
+    "Eigenvektor und Eigenwert vertauscht zuordnen."
+   ],
+   "info": "Test: Frage 8 · Klausur 12 von 13"
+  },
+  {
+   "id": "DF10",
+   "gruppe": "Lineare Systeme",
+   "frage": "Komplexer Eigenwert $\\lambda=\\alpha+i\\beta$ mit Eigenvektor $\\vec v=\\vec u+i\\vec w$. Wie lauten die zwei **reellen** Lösungen?",
+   "antwort": "$$\\begin{aligned}\\vec x_1&=e^{\\alpha t}\\big(\\cos\\beta t\\;\\vec u-\\sin\\beta t\\;\\vec w\\big)\\\\\\vec x_2&=e^{\\alpha t}\\big(\\sin\\beta t\\;\\vec u+\\cos\\beta t\\;\\vec w\\big)\\end{aligned}$$\n\n**Beispiel** $A=\\begin{pmatrix}-1&2\\\\-2&-1\\end{pmatrix}$: $\\lambda=-1+2i$, $\\vec v=(1,i)$, also $\\vec u=(1,0)$ und $\\vec w=(0,1)$.\n\n$$\\vec x_1=e^{-t}\\begin{pmatrix}\\cos2t\\\\-\\sin2t\\end{pmatrix},\\;\\;\\vec x_2=e^{-t}\\begin{pmatrix}\\sin2t\\\\\\cos2t\\end{pmatrix}$$\n\n**Merkhilfe:** Das ist nur Real- und Imaginärteil von $e^{\\alpha t}(\\cos\\beta t+i\\sin\\beta t)(\\vec u+i\\vec w)$. Das Minus kommt von $i\\cdot i=-1$.\n\nDer konjugierte Eigenwert $\\alpha-i\\beta$ liefert **dieselben** zwei Lösungen. Einer genügt.",
+   "fehler": [
+    "$e^{\\alpha t}$ vergessen.",
+    "$\\vec u$ und $\\vec w$ vertauschen oder das Minus an die falsche Stelle setzen."
+   ],
+   "info": "Test: Frage 12 · Klausur 4 von 13"
+  },
+  {
+   "id": "DF11",
+   "gruppe": "Lineare Systeme",
+   "frage": "Doppelter Eigenwert $\\lambda$, nur ein Eigenvektor $\\vec v$. Formel für beide Lösungen?",
+   "antwort": "Hauptvektor $\\vec h$ aus $(A-\\lambda I)\\vec h=\\vec v$, dann\n\n$$\\begin{aligned}\\vec x_1&=e^{\\lambda t}\\,\\vec v\\\\\\vec x_2&=e^{\\lambda t}\\big(\\vec h+t\\,\\vec v\\big)\\end{aligned}$$\n\n**Beispiel** $A=\\begin{pmatrix}1&4\\\\-1&-3\\end{pmatrix}$: Spur $-2$, Determinante $1$, also $(\\lambda+1)^2=0$, $\\lambda=-1$.\n\n$$A+I=\\begin{pmatrix}2&4\\\\-1&-2\\end{pmatrix}$$\n\n$$\\vec v=\\begin{pmatrix}2\\\\-1\\end{pmatrix},\\quad\\vec h=\\begin{pmatrix}1\\\\0\\end{pmatrix}$$\n\n$$\\vec x_2=e^{-t}\\begin{pmatrix}1+2t\\\\-t\\end{pmatrix}$$\n\n**Schnelle Wahl:** Probier $\\vec h=(1,0)$. Die erste Spalte von $A-\\lambda I$ ist dann automatisch der passende Eigenvektor $\\vec v$.",
+   "fehler": [
+    "$e^{\\lambda t}(\\vec v+t\\,\\vec h)$: $t$ am falschen Vektor."
+   ],
+   "info": "Test: Frage 10 · Klausur 9 von 13"
+  },
+  {
+   "id": "DF12",
+   "gruppe": "Lineare Systeme",
+   "frage": "Dreifacher Eigenwert, nur **ein** Eigenvektor. Wie sehen die drei Lösungen aus?",
+   "antwort": "Kette bauen: $\\;(A-\\lambda I)\\vec v_2=\\vec v_1$, $\\;(A-\\lambda I)\\vec v_3=\\vec v_2$ mit dem Eigenvektor $\\vec v_1$.\n\n$$\\begin{aligned}\\vec x_1&=e^{\\lambda t}\\vec v_1\\\\\\vec x_2&=e^{\\lambda t}(\\vec v_2+t\\,\\vec v_1)\\\\\\vec x_3&=e^{\\lambda t}\\big(\\vec v_3+t\\,\\vec v_2+\\tfrac{t^2}2\\vec v_1\\big)\\end{aligned}$$\n\n**Muster:** Jede Stufe wird eine Potenz von $t$ weiter nach unten gereicht. Vor $t^2$ steht $\\frac1{2!}$, wie in der Reihe von $e^t$.\n\n**Bequem von hinten:** Nimm irgendein $\\vec v_3$ mit $(A-\\lambda I)^2\\vec v_3\\neq\\vec0$ und rechne $\\vec v_2=(A-\\lambda I)\\vec v_3$ und $\\vec v_1=(A-\\lambda I)\\vec v_2$. Dann musst du kein Gleichungssystem lösen.",
+   "fehler": [
+    "Den Faktor $\\frac12$ bei $t^2$ vergessen."
+   ],
+   "info": "Vorlesung 5 und 6"
+  },
+  {
+   "id": "DF13",
+   "gruppe": "Lineare Systeme",
+   "frage": "Variation der Konstanten für Systeme $\\vec x\\,'=A\\vec x+\\vec b(t)$: Welche Formel?",
+   "antwort": "Wronski-Matrix $W(t)$: Lösungen der homogenen Gleichung als Spalten. Ansatz $\\vec x_p=W(t)\\,\\vec c(t)$. Übrig bleibt\n\n$$W(t)\\,\\vec c\\,'(t)=\\vec b(t)$$\n\n**Ablauf:**\n\n1. $\\vec c\\,'=W^{-1}\\vec b$ ausrechnen (bei $2\\times2$ mit der Inversen oder direkt als Gleichungssystem)\n2. jede Komponente integrieren, ohne Konstanten\n3. $\\vec x_p=W\\,\\vec c$\n\n**Komplett in einer Formel:**\n\n$$\\vec x=W(t)\\Big(\\vec c_0+\\int W^{-1}\\vec b\\,dt\\Big)$$\n\nDas ist dieselbe Formel wie bei einer Gleichung, nur steht $W$ für $e^{A(t)}$.",
+   "fehler": [
+    "Reihenfolge vertauschen: $W^{-1}\\vec b$, nicht $\\vec b\\,W^{-1}$.",
+    "Nach dem Integrieren das Zurückmultiplizieren mit $W$ vergessen."
+   ],
+   "info": "Klausur SS15, SS16 · Tutorium 5"
+  },
+  {
+   "id": "DF14",
+   "gruppe": "Lineare Systeme",
+   "frage": "Inverse einer $2\\times2$-Matrix $\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$?",
+   "antwort": "$$\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}^{-1}=\\frac1{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$$\n\n**In Worten:** Diagonale tauschen, die anderen beiden bekommen ein Minus, durch die Determinante teilen.\n\n**Mit e-Funktionen,** typisch bei Variation der Konstanten:\n\n$$W=\\begin{pmatrix}e^{t}&e^{-t}\\\\e^{t}&-e^{-t}\\end{pmatrix},\\quad\\det W=-1-1=-2$$\n\n$$\\begin{aligned}W^{-1}&=-\\frac12\\begin{pmatrix}-e^{-t}&-e^{-t}\\\\-e^{t}&e^{t}\\end{pmatrix}\\\\&=\\frac12\\begin{pmatrix}e^{-t}&e^{-t}\\\\e^{t}&-e^{t}\\end{pmatrix}\\end{aligned}$$\n\nBei der Determinante gilt $e^t\\cdot e^{-t}=1$. Sie ist deshalb oft nur eine Zahl.",
+   "fehler": [
+    "Die Nebendiagonale tauschen statt ihr ein Minus zu geben."
+   ],
+   "info": "Klausur SS16 (verlangt)"
+  },
+  {
+   "id": "DF15",
+   "gruppe": "DGL 2. und höherer Ordnung",
+   "frage": "Wie sieht die Wronski-Determinante bei einer skalaren DGL 2. Ordnung aus? Rechne für $e^{-t}$ und $e^{2t}$ bei $t=0$.",
+   "antwort": "$$\\det W=\\det\\begin{pmatrix}x_1&x_2\\\\x_1'&x_2'\\end{pmatrix}=x_1x_2'-x_1'x_2$$\n\nOben die Funktionen, unten die Ableitungen. Bei Ordnung 3 kommt eine Zeile mit $x''$ dazu.\n\n$$\\det\\begin{pmatrix}1&1\\\\-1&2\\end{pmatrix}=2-(-1)=3\\neq0$$\n\nAlso linear unabhängig.\n\n**Merke für e-Funktionen:** Bei $t=0$ steht in der ersten Zeile $1,1$ und darunter stehen einfach die Exponenten. Die Determinante ist $\\lambda_2-\\lambda_1$.\n\n**Für $e^{\\lambda t}$ und $t\\,e^{\\lambda t}$:** bei $t=0$ $\\det\\begin{pmatrix}1&0\\\\\\lambda&1\\end{pmatrix}=1$.",
+   "info": "Test: Frage 7 · Klausur"
+  },
+  {
+   "id": "DF16",
+   "gruppe": "DGL 2. und höherer Ordnung",
+   "frage": "Variation der Konstanten für $x''+a_1x'+a_0x=b(t)$: Was sind $c_1'$ und $c_2'$?",
+   "antwort": "Fundamentalsystem $x_1,x_2$ und Ansatz $x_p=c_1(t)x_1+c_2(t)x_2$. Dann gilt\n\n$$\\begin{pmatrix}x_1&x_2\\\\x_1'&x_2'\\end{pmatrix}\\begin{pmatrix}c_1'\\\\c_2'\\end{pmatrix}=\\begin{pmatrix}0\\\\b(t)\\end{pmatrix}$$\n\nAufgelöst mit $w=x_1x_2'-x_1'x_2$:\n\n$$c_1'=-\\frac{x_2\\,b}{w},\\qquad c_2'=\\frac{x_1\\,b}{w}$$\n\n**Beispiel** $x''+x=\\dfrac1{\\cos t}$: $x_1=\\cos t$, $x_2=\\sin t$, $w=1$\n\n$$c_1'=-\\tan t,\\quad c_2'=1$$\n\n$$x_p=\\cos t\\cdot\\ln(\\cos t)+t\\sin t$$\n\nVor $x''$ muss eine $1$ stehen, sonst erst teilen.",
+   "fehler": [
+    "$b(t)$ in die obere Zeile schreiben. Oben steht immer $0$.",
+    "Nicht normiert: Bei $t\\,x''+\\dots=b$ ist die rechte Seite $\\frac bt$."
+   ],
+   "info": "Klausur WS13/14 · Vorlesung 6"
+  },
+  {
+   "id": "DF17",
+   "gruppe": "DGL 2. und höherer Ordnung",
+   "frage": "Von den Nullstellen des charakteristischen Polynoms zum Fundamentalsystem: Wie lautet die Tabelle?",
+   "antwort": "| Nullstelle | Beitrag zum Fundamentalsystem |\n|---|---|\n| $\\lambda$ reell, einfach | $e^{\\lambda t}$ |\n| $\\lambda$ reell, doppelt | $e^{\\lambda t},\\;t\\,e^{\\lambda t}$ |\n| $\\lambda=0$, doppelt | $1,\\;t$ |\n| $\\alpha\\pm i\\omega$ | $e^{\\alpha t}\\cos\\omega t,\\;e^{\\alpha t}\\sin\\omega t$ |\n| $\\alpha\\pm i\\omega$, doppelt | beide, und beide mal $t$ |\n\n**$k$-fach** heißt: mal $1,t,\\dots,t^{k-1}$.\n\n**Beispiele:**\n\n- $x''+2x'+x=0$: $(\\lambda+1)^2$, also $e^{-t},\\;te^{-t}$\n- $x''+4x=0$: $\\pm2i$, also $\\cos2t,\\;\\sin2t$\n- $x''+3x'=0$: $0,-3$, also $1,\\;e^{-3t}$\n\n**Kontrolle:** Die Anzahl der Funktionen muss gleich der Ordnung sein.",
+   "fehler": [
+    "Bei Nullstelle $0$ die Lösung $1$ vergessen. $e^{0\\cdot t}=1$."
+   ],
+   "info": "Test: Frage 13 · Klausur 10 von 13"
+  },
+  {
+   "id": "DF18",
+   "gruppe": "Stabilität",
+   "frage": "$2\\times2$-Matrix: Wie bekommst du Eigenwerte und Stabilität nur aus Spur und Determinante?",
+   "antwort": "$$\\lambda^2-(\\text{Spur})\\,\\lambda+\\det=0$$\n\n**Ohne die Eigenwerte auszurechnen:**\n\n- $\\det<0$: Sattel, instabil\n- $\\det>0$ und Spur $<0$: asymptotisch stabil\n- $\\det>0$ und Spur $>0$: instabil\n- $\\det>0$ und Spur $=0$: rein imaginär\n\n![Stabilitätskarte in der Ebene aus Spur und Determinante](img/dk-spur-det.svg)\n\n**Strudel oder Knoten?** Spur$^2<4\\det$: komplex, also Strudel. Das ist das Vorzeichen unter der Wurzel.\n\n**Beispiel** $\\begin{pmatrix}-1&-1\\\\2&0\\end{pmatrix}$: Spur $-1$, Determinante $2$. Asymptotisch stabil, und $1<8$, also Strudel.",
+   "fehler": [
+    "Vorzeichen: Im Polynom steht **minus** Spur."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und wenn ein Parameter drinsteht, z. B. $\\begin{pmatrix}\\alpha&1\\\\0&-2\\end{pmatrix}$?",
+     "a": "Eigenwerte $\\alpha$ und $-2$. Suche, wo ein Realteil das Vorzeichen wechselt: $\\alpha<0$ asymptotisch stabil, $\\alpha>0$ instabil. Den Grenzfall $\\alpha=0$ **extra** behandeln: $0$ ist einfach, also stabil, nicht asymptotisch."
+    }
+   ],
+   "info": "spart Zeit in jeder Klausur"
+  },
+  {
+   "id": "DF19",
+   "gruppe": "Stabilität",
+   "frage": "Komplexe Eigenwerte: In welche Richtung dreht sich der Strudel von $\\vec x\\,'=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\vec x$?",
+   "antwort": "**Trick:** Schau dir den Punkt $(1,0)$ an. Dort zeigt der Pfeil nach $A\\begin{pmatrix}1\\\\0\\end{pmatrix}=\\begin{pmatrix}a\\\\c\\end{pmatrix}$, also die **erste Spalte**.\n\n- $c>0$: Pfeil nach oben, **gegen** den Uhrzeigersinn\n- $c<0$: Pfeil nach unten, **im** Uhrzeigersinn\n\n![Pfeil im Punkt (1,0) für c < 0 und c > 0](img/dk-drehsinn.svg)\n\n**Beispiel** $\\begin{pmatrix}-1&2\\\\-2&-1\\end{pmatrix}$: $c=-2$, also im Uhrzeigersinn. Realteil $-1$, also nach innen.\n\nDamit kannst du zwischen zwei sonst gleichen Strudel-Bildern sicher wählen.",
+   "fehler": [
+    "Den Drehsinn aus dem Vorzeichen des Imaginärteils ablesen. Das geht nicht, weil immer beide Vorzeichen vorkommen."
+   ],
+   "info": "hilft beim Phasenporträt"
+  },
+  {
+   "id": "DF20",
+   "gruppe": "Stabilität",
+   "frage": "Wie stellst du die **Jacobi-Matrix** auf? Beispiel: $x'=x(3-x-y)$, $y'=y(x-1)$ im Punkt $(1,2)$.",
+   "antwort": "$$F'(x,y)=\\begin{pmatrix}f_x&f_y\\\\g_x&g_y\\end{pmatrix}$$\n\n**Zeile = Gleichung, Spalte = Variable.**\n\nErst ausmultiplizieren: $f=3x-x^2-xy$, $g=xy-y$\n\n$$F'=\\begin{pmatrix}3-2x-y&-x\\\\y&x-1\\end{pmatrix}$$\n\n**Punkt einsetzen**, $x=1$, $y=2$:\n\n$$\\begin{pmatrix}-1&-1\\\\2&0\\end{pmatrix}$$\n\nSpur $-1$, Determinante $2$: $\\;\\lambda=-\\frac12\\pm\\frac{\\sqrt7}2i$. Beide Realteile negativ, also asymptotisch stabil.",
+   "fehler": [
+    "Zeilen und Spalten vertauschen.",
+    "Eigenwerte ausrechnen, bevor der Punkt eingesetzt ist."
+   ],
+   "info": "Klausur: 10 von 13"
+  },
+  {
+   "id": "DF21",
+   "gruppe": "Laplace-Tabelle",
+   "frage": "Laplace: Definition, und was ist $\\mathcal{L}[e^{at}]$?",
+   "antwort": "$$\\mathcal{L}[f](s)=F(s)=\\int_0^\\infty f(t)\\,e^{-st}\\,dt$$\n\n$$\\mathcal{L}[e^{at}]=\\frac1{s-a}\\qquad(\\mathrm{Re}\\,s>\\mathrm{Re}\\,a)$$\n\n**Nachgerechnet:**\n\n$$\\begin{aligned}\\int_0^\\infty e^{(a-s)t}dt&=\\Big[\\frac{e^{(a-s)t}}{a-s}\\Big]_0^\\infty\\\\&=0-\\frac1{a-s}=\\frac1{s-a}\\end{aligned}$$\n\nOben wird es null, weil $s>a$ ist.\n\n**Linear:** $\\mathcal{L}[2f-3g]=2F-3G$.\n\n**Beispiele:** $\\mathcal{L}[e^{-2t}]=\\frac1{s+2}$, $\\;\\mathcal{L}[5]=\\frac5s$, $\\;\\mathcal{L}[e^{t+1}]=\\frac{e}{s-1}$.",
+   "fehler": [
+    "Vorzeichen: $e^{-2t}$ gehört zu $\\frac1{s+2}$, nicht $\\frac1{s-2}$."
+   ],
+   "info": "Grundlage · aufs A4-Blatt"
+  },
+  {
+   "id": "DF22",
+   "gruppe": "Laplace-Tabelle",
+   "frage": "Laplace-Paare mit Potenzen: $t^n$, $t^ne^{at}$, und rückwärts $\\dfrac1{(s-a)^k}$?",
+   "antwort": "$$\\mathcal{L}[t^n]=\\frac{n!}{s^{n+1}}\\qquad\\mathcal{L}[t^ne^{at}]=\\frac{n!}{(s-a)^{n+1}}$$\n\n**Rückwärts** (so brauchst du es meistens):\n\n$$\\mathcal{L}^{-1}\\Big[\\frac1{(s-a)^k}\\Big]=\\frac{t^{k-1}}{(k-1)!}\\,e^{at}$$\n\n| $F(s)$ | $f(t)$ |\n|---|---|\n| $\\frac1s$ | $1$ |\n| $\\frac1{s^2}$ | $t$ |\n| $\\frac1{s^3}$ | $\\frac{t^2}2$ |\n| $\\frac1{(s+1)^2}$ | $t\\,e^{-t}$ |\n| $\\frac2{(s+1)^3}$ | $t^2e^{-t}$ |\n\n**Merke:** Exponent unten ist eins höher als die Potenz von $t$.",
+   "fehler": [
+    "Die Fakultät vergessen: $\\frac1{s^3}$ ist $\\frac{t^2}2$, nicht $t^2$."
+   ],
+   "info": "Klausur · aufs A4-Blatt"
+  },
+  {
+   "id": "DF23",
+   "gruppe": "Laplace-Tabelle",
+   "frage": "Laplace-Paare für $\\sin\\omega t$, $\\cos\\omega t$ und gedämpft $e^{bt}\\sin\\omega t$, $e^{bt}\\cos\\omega t$?",
+   "antwort": "$$\\mathcal{L}[\\sin\\omega t]=\\frac{\\omega}{s^2+\\omega^2}\\qquad\\mathcal{L}[\\cos\\omega t]=\\frac{s}{s^2+\\omega^2}$$\n\nMit $e^{bt}$ davor wird **jedes** $s$ zu $s-b$:\n\n$$\\mathcal{L}[e^{bt}\\sin\\omega t]=\\frac{\\omega}{(s-b)^2+\\omega^2}$$\n\n$$\\mathcal{L}[e^{bt}\\cos\\omega t]=\\frac{s-b}{(s-b)^2+\\omega^2}$$\n\n**Merkhilfe:** Cosinus hat das $s$ im Zähler. Probe mit $t=0$: $s\\cdot F(s)$ geht für $s\\to\\infty$ gegen $f(0)$. Bei $\\cos$ ist das $1$, bei $\\sin$ ist es $0$.\n\n**Beispiel:** $\\mathcal{L}^{-1}\\big[\\frac1{s^2+9}\\big]=\\frac13\\sin3t$",
+   "fehler": [
+    "Den Faktor $\\frac1\\omega$ beim Zurückgehen vergessen.",
+    "Bei $e^{bt}\\cos$ im Zähler $s$ statt $s-b$ schreiben."
+   ],
+   "info": "Klausur · aufs A4-Blatt"
+  },
+  {
+   "id": "DF24",
+   "gruppe": "Laplace-Tabelle",
+   "frage": "Laplace-Paare, die selten sind, aber schon gefragt wurden: $\\sinh$, $\\cosh$, $t\\sin at$, $t\\cos at$?",
+   "antwort": "$$\\mathcal{L}[\\sinh at]=\\frac a{s^2-a^2}$$\n\n$$\\mathcal{L}[\\cosh at]=\\frac s{s^2-a^2}$$\n\n$$\\mathcal{L}[t\\sin at]=\\frac{2as}{(s^2+a^2)^2}$$\n\n$$\\mathcal{L}[t\\cos at]=\\frac{s^2-a^2}{(s^2+a^2)^2}$$\n\n**Rückwärts, Resonanz im Bildbereich:**\n\n$$\\mathcal{L}^{-1}\\Big[\\frac s{(s^2+a^2)^2}\\Big]=\\frac{t\\sin at}{2a}$$\n\n$$\\mathcal{L}^{-1}\\Big[\\frac1{(s^2+a^2)^2}\\Big]=\\frac{\\sin at-at\\cos at}{2a^3}$$\n\n**Woran erkennst du das?** $(s^2+a^2)$ **quadriert** im Nenner heißt: ein Faktor $t$ vor $\\sin$ oder $\\cos$. Genau wie beim doppelten Pol.",
+   "info": "Klausur SS16 · aufs A4-Blatt"
+  },
+  {
+   "id": "DF25",
+   "gruppe": "Laplace-Sätze",
+   "frage": "Was sagt der **Dämpfungssatz**? Berechne $\\mathcal{L}[e^{-3t}\\cos2t]$ und $\\mathcal{L}[e^{2t}t^3]$.",
+   "antwort": "$$\\mathcal{L}[e^{at}f(t)](s)=F(s-a)$$\n\nMultiplizieren mit $e^{at}$ im Zeitbereich heißt: $s$ durch $s-a$ ersetzen, **überall**.\n\n- $\\mathcal{L}[\\cos2t]=\\dfrac s{s^2+4}$, also $\\mathcal{L}[e^{-3t}\\cos2t]=\\dfrac{s+3}{(s+3)^2+4}$\n- $\\mathcal{L}[t^3]=\\dfrac6{s^4}$, also $\\mathcal{L}[e^{2t}t^3]=\\dfrac6{(s-2)^4}$\n\n**Nicht verwechseln:** Beim Dämpfungssatz steht die e-Funktion im **Zeitbereich**. Beim Verschiebungssatz steht $e^{-\\tau s}$ im **Bildbereich** und heißt „später einschalten“.\n\n| Zeitbereich | Bildbereich |\n|---|---|\n| $e^{at}f(t)$ | $F(s-a)$ |\n| $u_\\tau(t)\\,f(t-\\tau)$ | $e^{-\\tau s}F(s)$ |",
+   "fehler": [
+    "Das $s$ im Zähler vergessen zu ersetzen."
+   ],
+   "info": "Vorlesung 9 · Tutorium 9"
+  },
+  {
+   "id": "DF26",
+   "gruppe": "Laplace-Sätze",
+   "frage": "Was passiert im Bildbereich, wenn du $f(t)$ mit $t$ malnimmst?",
+   "antwort": "**Multiplikationssatz:**\n\n$$\\mathcal{L}[t\\,f(t)]=-F'(s)$$\n\nMal $t$ heißt: nach $s$ ableiten und Minus davor.\n\n**Beispiel** $\\mathcal{L}[t\\sin at]$: $F=\\dfrac a{s^2+a^2}$\n\n$$-F'(s)=\\frac{2as}{(s^2+a^2)^2}$$\n\n**Zweites Beispiel** $\\mathcal{L}[t\\,e^{3t}]$: $F=\\frac1{s-3}$, $-F'=\\frac1{(s-3)^2}$. Passt zur Tabelle.\n\n**Mehrmals:** $\\mathcal{L}[t^2f(t)]=F''(s)$, denn zweimal Minus hebt sich auf.\n\n**Gegenstück:** Ableiten in $t$ gibt mal $s$ (Ableitungssatz). Mal $t$ gibt Ableiten in $s$.",
+   "fehler": [
+    "Das Minus vergessen."
+   ],
+   "info": "Klausur SS16 (5 P) · Vorlesung 9"
+  },
+  {
+   "id": "DF27",
+   "gruppe": "Laplace-Sätze",
+   "frage": "Ableitungssatz: Was sind $\\mathcal{L}[x']$ und $\\mathcal{L}[x'']$?",
+   "antwort": "$$\\mathcal{L}[x']=s\\,X(s)-x(0)$$\n\n$$\\mathcal{L}[x'']=s^2X(s)-s\\,x(0)-x'(0)$$\n\n**Alle** Anfangswerte bekommen ein **Minus**. Der zuerst gegebene Wert $x(0)$ bekommt die höhere Potenz von $s$.\n\n**Beispiel** $x''+3x'+2x=0$, $x(0)=1$, $x'(0)=4$:\n\n$$(s^2X-s-4)+3(sX-1)+2X=0$$\n\n$$X=\\frac{s+7}{s^2+3s+2}=\\frac6{s+1}-\\frac5{s+2}$$\n\n$$x=6e^{-t}-5e^{-2t}$$\n\n**Probe:** $x(0)=1$ ✓ und $x'(0)=-6+10=4$ ✓\n\nDer Nenner ist immer das charakteristische Polynom.",
+   "fehler": [
+    "Bei $a\\,x'$ das $a$ nicht auf $x(0)$ anwenden: $3x'$ gibt $3sX-3x(0)$.",
+    "$+x'(0)$ statt $-x'(0)$."
+   ],
+   "info": "Klausur: 12 von 13"
+  },
+  {
+   "id": "DF28",
+   "gruppe": "Laplace-Sätze",
+   "frage": "Wie lauten die Ansätze der Partialbruchzerlegung? Nimm $\\dfrac{1}{s(s+1)^2}$ und $\\dfrac{1}{s(s^2+4)}$.",
+   "antwort": "| Faktor im Nenner | Ansatz |\n|---|---|\n| $(s-a)$ | $\\frac A{s-a}$ |\n| $(s-a)^2$ | $\\frac A{s-a}+\\frac B{(s-a)^2}$ |\n| $s^2+ps+q$ ohne reelle Nullstelle | $\\frac{As+B}{s^2+ps+q}$ |\n\n$$\\frac1{s(s+1)^2}=\\frac1s-\\frac1{s+1}-\\frac1{(s+1)^2}$$\n\n$$\\frac1{s(s^2+4)}=\\frac14\\Big(\\frac1s-\\frac s{s^2+4}\\Big)$$\n\n**Schnell mit Zuhalten:** Faktor zuhalten, seine Nullstelle in den Rest einsetzen. Das liefert bei einfachen Polen den Zähler, bei mehrfachen Polen **nur** den Zähler der höchsten Potenz. Der Rest kommt durch Einsetzen eines bequemen $s$.\n\n**Vorher prüfen:** Lässt sich etwas kürzen?",
+   "fehler": [
+    "Beim doppelten Pol den Term $\\frac A{s-a}$ weglassen.",
+    "Über $s^2+4$ nur eine Zahl ansetzen."
+   ],
+   "info": "Klausur: in fast jeder Laplace-Aufgabe"
+  },
+  {
+   "id": "DF29",
+   "gruppe": "Laplace-Sätze",
+   "frage": "Wie gehst du zurück bei $X(s)=\\dfrac{s+5}{s^2+2s+5}$?",
+   "antwort": "Nenner hat keine reellen Nullstellen ($4-20<0$), also **quadratisch ergänzen:**\n\n$$s^2+2s+5=(s+1)^2+4$$\n\nAlso $b=-1$ und $\\omega=2$.\n\n**Zähler genauso umschreiben**, erst der Cosinus-Teil $s+1$, dann der Rest als Vielfaches von $\\omega=2$:\n\n$$s+5=(s+1)+2\\cdot2$$\n\n$$X=\\frac{s+1}{(s+1)^2+4}+2\\cdot\\frac2{(s+1)^2+4}$$\n\n$$x=e^{-t}\\big(\\cos2t+2\\sin2t\\big)$$\n\n**Reihenfolge merken:** 1. Nenner ergänzen. 2. $s+1$ im Zähler bilden. 3. Rest durch $\\omega$ teilen, das ist der Faktor vor dem Sinus.",
+   "fehler": [
+    "$s+5$ direkt als $\\cos$ lesen. Im Zähler muss genau $s+1$ stehen.",
+    "Rest $4$ ohne Faktor $\\omega$: Vor dem Sinus steht $\\frac42=2$."
+   ],
+   "info": "Vorlesung 10 · Klausurtyp"
+  },
+  {
+   "id": "DF30",
+   "gruppe": "Sprung, Stoß, Faltung",
+   "frage": "Was ist $u_\\tau(t)$, was ist $\\mathcal{L}[u_\\tau]$, und wie schreibst du stückweise Funktionen damit?",
+   "antwort": "**Sprungfunktion** (Heaviside): $u_\\tau(t)=0$ für $t<\\tau$ und $1$ für $t\\ge\\tau$.\n\n$$\\mathcal{L}[u_\\tau(t)]=\\frac{e^{-\\tau s}}s$$\n\n![Sprungfunktion und Rechteckimpuls](img/dk-sprung.svg)\n\n**Rechteck** von $1$ bis $3$: einschalten minus ausschalten, $u_1(t)-u_3(t)$.\n\n**Allgemein:** Wechselt die Funktion bei $t=\\tau$ von $f$ zu $g$, dann schreib\n\n$$f(t)+u_\\tau(t)\\,\\big(g(t)-f(t)\\big)$$\n\n**Beispiel:** $\\sin t$ bis $\\pi$, danach $0$: $\\;\\sin t-u_\\pi(t)\\sin t$.",
+   "fehler": [
+    "Beim Umschalten nur $u_\\tau g$ addieren und vergessen, $f$ auszuschalten."
+   ],
+   "info": "Klausur: 6 von 13 · Vorlesung 10"
+  },
+  {
+   "id": "DF31",
+   "gruppe": "Sprung, Stoß, Faltung",
+   "frage": "Verschiebungssatz hin und zurück. Was ist $\\mathcal{L}^{-1}\\Big[\\dfrac{e^{-2s}}{s+3}\\Big]$?",
+   "antwort": "$$\\mathcal{L}[u_\\tau(t)\\,g(t-\\tau)]=e^{-\\tau s}G(s)$$\n\n**Zurück in drei Schritten:**\n\n1. $e^{-2s}$ beiseitelegen: $\\tau=2$\n2. Rest normal zurück: $\\frac1{s+3}\\to g(t)=e^{-3t}$\n3. $u_2(t)$ davor **und** jedes $t$ durch $t-2$ ersetzen\n\n$$u_2(t)\\,e^{-3(t-2)}$$\n\n![Originalkurve und um 2 verschobene Kurve](img/dk-verschieben.svg)\n\n**Hin:** Vorher muss alles in $(t-\\tau)$ stehen. $u_1(t)\\,t=u_1(t)\\,[(t-1)+1]$, also\n\n$$\\mathcal{L}[u_1(t)\\,t]=e^{-s}\\Big(\\frac1{s^2}+\\frac1s\\Big)$$",
+   "fehler": [
+    "$u_2(t)\\,e^{-3t}$ schreiben, also $t$ nicht ersetzen.",
+    "Bei mehreren Termen nur im ersten $t$ ersetzen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist $\\mathcal{L}^{-1}\\big[e^{-2\\pi s}\\frac s{s^2+1}\\big]$?",
+     "a": "$u_{2\\pi}(t)\\cos(t-2\\pi)=u_{2\\pi}(t)\\cos t$. Verschieben um eine volle Periode ändert $\\cos$ und $\\sin$ nicht. Das wurde im SS16 gebraucht."
+    }
+   ],
+   "info": "Klausur: 12 von 13"
+  },
+  {
+   "id": "DF32",
+   "gruppe": "Sprung, Stoß, Faltung",
+   "frage": "Was ist $\\mathcal{L}[\\delta_\\tau]$, und was macht $\\delta_\\tau$ im Integral?",
+   "antwort": "$$\\mathcal{L}[\\delta_\\tau(t)]=e^{-\\tau s},\\qquad\\mathcal{L}[\\delta_0]=1$$\n\n**Dirac-Stoß:** unendlich kurz, Gesamtstärke $1$. Er pickt im Integral den Wert an der Stelle $\\tau$ heraus:\n\n$$\\int_0^\\infty f(t)\\,\\delta_\\tau(t)\\,dt=f(\\tau)$$\n\nMit $f=e^{-st}$ folgt sofort die Transformierte.\n\n**Beispiel** $x'+3x=2\\delta_1$, $x(0)=0$:\n\n$$X=\\frac{2e^{-s}}{s+3}\\;\\Rightarrow\\;x=2u_1(t)\\,e^{-3(t-1)}$$\n\n**Stoß vor dem Start:** $\\delta_{-1}$ liegt vor $t=0$ und hat auf $[0,\\infty[$ keine Wirkung. Sein Beitrag ist $0$.",
+   "fehler": [
+    "$\\mathcal{L}[\\delta_\\tau]=\\frac{e^{-\\tau s}}s$. Das ist der **Sprung**. Der Stoß hat kein $s$ im Nenner."
+   ],
+   "info": "Klausur: 8 von 13"
+  },
+  {
+   "id": "DF33",
+   "gruppe": "Sprung, Stoß, Faltung",
+   "frage": "Faltung: Definition, Satz und die drei nützlichsten Sonderfälle?",
+   "antwort": "$$(f*g)(t)=\\int_0^tf(\\tau)\\,g(t-\\tau)\\,d\\tau$$\n\n$$\\mathcal{L}[f*g]=F(s)\\cdot G(s)$$\n\n**Sonderfälle:**\n\n- $1*f=\\int_0^tf(\\tau)\\,d\\tau$, im Bildbereich $\\frac{F(s)}s$\n- $f*\\delta_\\tau=u_\\tau(t)\\,f(t-\\tau)$: Falten mit einem Stoß **verschiebt** nur\n- $f*g=g*f$\n\n**Integralfrei rechnen:** $e^t*e^{2t}$\n\n$$\\frac1{(s-1)(s-2)}=\\frac1{s-2}-\\frac1{s-1}\\;\\Rightarrow\\;e^{2t}-e^t$$\n\n**Erkennen in Aufgaben:** Ein Integral von $0$ bis $t$ mit $t-\\tau$ im Inneren **ist** eine Faltung.",
+   "fehler": [
+    "$t*t=t^2$. Richtig: $\\frac1{s^2}\\cdot\\frac1{s^2}=\\frac1{s^4}$, also $\\frac{t^3}6$."
+   ],
+   "info": "Klausur: 9 von 13 (auch wahr/falsch)"
+  },
+  {
+   "id": "DF34",
+   "gruppe": "Sprung, Stoß, Faltung",
+   "frage": "Was ist die **Green'sche Funktion** (Impulsantwort), und wie löst du damit ein AWP?",
+   "antwort": "DGL $P\\big(\\tfrac d{dt}\\big)x=h(t)$ mit **allen Anfangswerten null**. Im Bildbereich:\n\n$$X(s)=\\frac1{P(s)}\\cdot H(s)$$\n\nDabei ist $P$ das charakteristische Polynom. Mit\n\n$$K(t)=\\mathcal{L}^{-1}\\Big[\\frac1{P(s)}\\Big]$$\n\ngilt\n\n$$x=K*h$$\n\n**Beispiel** $x''+4x=h(t)$: $K=\\frac12\\sin2t$, also\n\n$$x=\\frac12\\int_0^t\\sin\\big(2(t-\\tau)\\big)\\,h(\\tau)\\,d\\tau$$\n\n**Vorteil:** Einmal $K$ bestimmen, dann gilt die Formel für jede Störung $h$. $K$ ist die Antwort auf einen Stoß $\\delta_0$.",
+   "fehler": [
+    "Anwenden, obwohl die Anfangswerte nicht null sind. Dann kommt noch die homogene Lösung dazu."
+   ],
+   "info": "Vorlesung 10 · Tutorium 10"
+  }
+ ]
+}

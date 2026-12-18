@@ -1,0 +1,1772 @@
+{
+ "art": "aufgaben",
+ "id": "dgl-klausur-2b",
+ "name": "Klausur: PDE & Verknüpftes",
+ "reihenfolge": 21,
+ "typen": [
+  {
+   "id": "DK13",
+   "titel": "Partielle DGL, Produktansatz",
+   "gruppe": "Partielle DGL",
+   "info": "10 P · kommt voraussichtlich noch",
+   "rezept": "DR36",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Standard",
+     "aufgabe": "Gegeben ist die partielle DGL $u_t=4u_{xx}-u$ für $u(x,t)$ mit $t\\ge 0$.\n\na) Bestimme mit dem Produktansatz $u(x,t)=X(x)\\,T(t)$ reelle Lösungen, die in $x$ periodisch und nicht konstant sind.\n\nb) Welche dieser Lösungen erfüllen $u(0,t)=u(\\pi,t)=0$ für alle $t\\ge 0$?\n\nc) Löse die PDE mit den Randbedingungen aus b) und der Anfangsbedingung $u(x,0)=3\\sin x-2\\sin 3x$.\n\nd) Welcher Anteil deiner Lösung verschwindet schneller? Begründe mit der PDE.",
+     "ergebnis": "a) $u=e^{-(4\\omega^2+1)t}\\left(c_1\\cos\\omega x+c_2\\sin\\omega x\\right)$ mit $\\omega>0$\n\nb) $u_n=c_n\\,e^{-(4n^2+1)t}\\sin(nx)$, $n=1,2,3,\\dots$\n\nc) $$u(x,t)=3e^{-5t}\\sin x-2e^{-37t}\\sin 3x$$\n\nd) der Anteil mit $\\sin 3x$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Gesucht ist eine Funktion von zwei Variablen. Der Produktansatz macht aus einer partiellen DGL zwei gewöhnliche: eine für $X(x)$, eine für $T(t)$. Der Ablauf ist immer gleich:\n\n1. Ansatz einsetzen und trennen\n2. $X$ lösen, dann $T$ lösen\n3. Randbedingung wählt die erlaubten Frequenzen aus\n4. Anfangsbedingung liefert die Koeffizienten"
+      },
+      {
+       "titel": "a) Ansatz einsetzen und trennen",
+       "text": "Mit $u=X(x)T(t)$ ist $u_t=X\\,T'$ (nach $t$ ableiten, $X$ bleibt stehen) und $u_{xx}=X''\\,T$. Einsetzen:\n\n$$X\\,T'=4X''\\,T-X\\,T$$\n\nDurch $X\\,T$ teilen und alles mit $t$ nach links bringen:\n\n$$\\frac{T'}{T}+1=4\\,\\frac{X''}{X}\\quad\\Rightarrow\\quad\\frac{T'+T}{4T}=\\frac{X''}{X}=\\lambda$$\n\n**Diesen Satz brauchst du für die Punkte:** Links steht nur $t$, rechts nur $x$. Änderst du nur $t$, dann ändert sich die rechte Seite nicht. Also sind beide Seiten gleich einer Konstanten $\\lambda$."
+      },
+      {
+       "titel": "a) Gleichung für X lösen",
+       "text": "$X''=\\lambda X$. Das Vorzeichen von $\\lambda$ entscheidet:\n\n- $\\lambda>0$: $e^{\\pm\\sqrt{\\lambda}x}$, nicht periodisch\n- $\\lambda=0$: $c_1+c_2x$, höchstens konstant, sonst nicht periodisch\n- $\\lambda<0$: Sinus und Cosinus, periodisch\n\nVerlangt ist „periodisch und nicht konstant“, also $\\lambda<0$. Schreibe $\\lambda=-\\omega^2$ mit $\\omega>0$:\n\n$$X(x)=c_1\\cos\\omega x+c_2\\sin\\omega x$$"
+      },
+      {
+       "titel": "a) Gleichung für T lösen",
+       "text": "Aus $\\frac{T'+T}{4T}=-\\omega^2$ wird\n\n$$T'=-(4\\omega^2+1)\\,T$$\n\nDas ist die einfachste lineare DGL 1. Ordnung, also\n\n$$T(t)=C\\,e^{-(4\\omega^2+1)t}$$\n\nDie Konstante $C$ steckst du in $c_1,c_2$. Der Zusatzterm $-u$ in der PDE macht den Exponenten um 1 kleiner, sonst ändert er nichts."
+      },
+      {
+       "titel": "b) Randbedingungen",
+       "text": "$u(0,t)=X(0)T(t)=0$ für alle $t$. $T$ ist nie null, also $X(0)=0$: Das gibt $c_1=0$, der Cosinus fällt weg.\n\n$u(\\pi,t)=0$ heißt $X(\\pi)=c_2\\sin(\\omega\\pi)=0$. Mit $c_2\\neq0$ muss $\\sin(\\omega\\pi)=0$ sein, also $\\omega=n=1,2,3,\\dots$\n\n$$u_n(x,t)=c_n\\,e^{-(4n^2+1)t}\\sin(nx)$$"
+      },
+      {
+       "titel": "c) Superposition und Koeffizienten",
+       "text": "Die PDE ist linear und homogen, die Randbedingungen sind null. Deshalb ist jede Summe der $u_n$ wieder eine Lösung. Bei $t=0$ sind alle e-Faktoren 1:\n\n$$u(x,0)=c_1\\sin x+c_2\\sin 2x+c_3\\sin 3x+\\dots$$\n\nDer Vergleich mit $3\\sin x-2\\sin 3x$ gibt $c_1=3$, $c_3=-2$, alle anderen sind 0. Du brauchst keine unendliche Summe.\n\nExponenten: $-(4\\cdot1^2+1)=-5$ und $-(4\\cdot3^2+1)=-37$.\n\n$$u(x,t)=3e^{-5t}\\sin x-2e^{-37t}\\sin 3x$$"
+      },
+      {
+       "titel": "d) Welcher Anteil verschwindet schneller?",
+       "text": "$\\sin 3x$ hat den Faktor $e^{-37t}$, $\\sin x$ nur $e^{-5t}$. Der Grund steht in der PDE: $u_{xx}$ ist bei $\\sin(nx)$ gleich $-n^2\\sin(nx)$. Je mehr Wellen auf der Strecke, desto stärker gekrümmt, desto schneller gleicht sich alles aus."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** am ersten Anteil: $u=3e^{-5t}\\sin x$ gibt $u_t=-5u$ und $4u_{xx}-u=-4u-u=-5u$. Passt.\n\n**Punkte (von 10):** Trennen mit Begründung 2, $X$ und $T$ 3, Rand 2, Anfangswert 2, d) 1.\n\n**Typische Fehler**\n\n- „beide Seiten konstant“ nicht begründet\n- $e^{-4\\cdot3t}$ statt $e^{-4\\cdot3^2t}$: $n$ wird quadriert\n- den Zusatzterm $-u$ im Exponenten vergessen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Falsches Vorzeichen: Lösung wächst in t",
+     "aufgabe": "Gegeben ist $u_{xx}+u_t+4u=0$ für $u(x,t)$, $t\\ge0$.\n\na) Bestimme mit dem Produktansatz reelle, in $x$ periodische und nicht konstante Lösungen.\n\nb) Löse die PDE mit $u(0,t)=u(\\pi,t)=0$ und $u(x,0)=\\sin x+5\\sin 2x-\\sin 3x$.\n\nc) Beschreibe für jeden der drei Anteile, was für $t\\to\\infty$ passiert. Was ist hier anders als bei der Wärmeleitungsgleichung $u_t=u_{xx}$?",
+     "ergebnis": "a) $u=e^{(\\omega^2-4)t}\\left(c_1\\cos\\omega x+c_2\\sin\\omega x\\right)$, $\\omega>0$\n\nb) $$u(x,t)=e^{-3t}\\sin x+5\\sin 2x-e^{5t}\\sin 3x$$\n\nc) $\\sin x$ klingt ab, $\\sin 2x$ bleibt konstant, $\\sin 3x$ wächst unbegrenzt",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Gleiches Schema wie bei der Wärmeleitung, aber $u_t$ steht auf derselben Seite wie $u_{xx}$. Löst du nach $u_t$ auf, siehst du das „falsche“ Vorzeichen:\n\n$$u_t=-u_{xx}-4u$$\n\nGenau darauf achtet die Aufgabe: Wer aus Gewohnheit $e^{-n^2t}$ schreibt, verliert den zweiten Teil."
+      },
+      {
+       "titel": "a) Trennen",
+       "text": "$u=XT$ einsetzen: $X''T+XT'+4XT=0$. Durch $XT$ teilen:\n\n$$\\frac{X''}{X}=-\\frac{T'}{T}-4=\\lambda$$\n\nLinks steht nur $x$, rechts nur $t$. Beide Seiten müssen also dieselbe Konstante $\\lambda$ sein."
+      },
+      {
+       "titel": "a) X und T lösen",
+       "text": "Periodisch und nicht konstant geht bei $X''=\\lambda X$ nur für $\\lambda<0$. Mit $\\lambda=-\\omega^2$, $\\omega>0$:\n\n$$X(x)=c_1\\cos\\omega x+c_2\\sin\\omega x$$\n\nFür $T$: $-\\frac{T'}{T}-4=-\\omega^2$, also $\\frac{T'}{T}=\\omega^2-4$ und\n\n$$T'=(\\omega^2-4)\\,T\\quad\\Rightarrow\\quad T(t)=C\\,e^{(\\omega^2-4)t}$$\n\nDas Minus vor $T'$ dreht das Vorzeichen um. Deshalb steht hier $+\\omega^2$ im Exponenten."
+      },
+      {
+       "titel": "b) Randbedingungen",
+       "text": "$X(0)=0$ gibt $c_1=0$. $X(\\pi)=0$ gibt $\\sin(\\omega\\pi)=0$, also $\\omega=n\\in\\{1,2,3,\\dots\\}$:\n\n$$u_n=c_n\\,e^{(n^2-4)t}\\sin(nx)$$"
+      },
+      {
+       "titel": "b) Anfangsbedingung",
+       "text": "Lineare homogene PDE mit Rand null: Summen sind erlaubt. Vergleich bei $t=0$: $c_1=1$, $c_2=5$, $c_3=-1$. Die Exponenten:\n\n$$1^2-4=-3,\\quad 2^2-4=0,\\quad 3^2-4=5$$\n\n$$u(x,t)=e^{-3t}\\sin x+5\\sin 2x-e^{5t}\\sin 3x$$"
+      },
+      {
+       "titel": "c) Verhalten für große t",
+       "text": "- $e^{-3t}\\sin x\\to0$\n- $5\\sin 2x$ hängt nicht von $t$ ab und bleibt stehen\n- $-e^{5t}\\sin 3x$ wird beliebig groß\n\nBei $u_t=u_{xx}$ steht $-n^2$ im Exponenten, alles klingt ab. Hier ist das Vorzeichen von $u_{xx}$ umgedreht: Je feiner die Welle, desto schneller wächst sie. Nur der Term $-4u$ dämpft und reicht für $n=1$."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** für $u=-e^{5t}\\sin 3x$: $u_{xx}=-9u$, $u_t=5u$, also $-9u+5u+4u=0$. Passt.\n\n**Punkte (von 10):** a) 5, b) 3, c) 2.\n\n**Typische Fehler**\n\n- $T'/T=-\\omega^2-4$ durch einen Vorzeichenfehler beim Auflösen\n- $e^{0\\cdot t}$ für $n=2$ weglassen, statt „konstant in $t$“ zu erkennen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Intervall bis 2π: halbe Frequenzen",
+     "aufgabe": "Gesucht ist $u(x,t)$ für $0\\le x\\le 2\\pi$, $t\\ge0$, mit\n\n$$u_t=4u_{xx}$$\n\nund $u(0,t)=u(2\\pi,t)=0$.\n\na) Bestimme alle nicht trivialen Lösungen der Form $u=X(x)T(t)$. Begründe dabei, welche Werte der Trennungskonstanten erlaubt sind.\n\nb) Löse das Problem mit der Anfangsbedingung $u(x,0)=3\\sin\\frac{x}{2}-\\sin 2x$.",
+     "ergebnis": "a) $$u_n=c_n\\,e^{-n^2t}\\sin\\frac{nx}{2},\\quad n=1,2,3,\\dots$$\n\nb) $$u(x,t)=3e^{-t}\\sin\\frac{x}{2}-e^{-16t}\\sin 2x$$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Die Strecke ist diesmal $2\\pi$ lang, nicht $\\pi$. Dann passen auch halbe Wellenzahlen hinein. Außerdem steht nicht da, dass die Lösung periodisch sein soll. Du musst die Fälle $\\lambda\\ge0$ also selbst ausschließen."
+      },
+      {
+       "titel": "a) Trennen",
+       "text": "$XT'=4X''T$, geteilt durch $4XT$:\n\n$$\\frac{T'}{4T}=\\frac{X''}{X}=\\lambda$$\n\nLinks nur $t$, rechts nur $x$, also beide konstant."
+      },
+      {
+       "titel": "a) Fälle für λ",
+       "text": "Aus den Randbedingungen folgt $X(0)=X(2\\pi)=0$, weil $T$ nicht überall null ist.\n\n- $\\lambda=0$: $X=c_1+c_2x$. $X(0)=0$ gibt $c_1=0$, $X(2\\pi)=0$ gibt $c_2=0$. Nur die Nulllösung.\n- $\\lambda=\\mu^2>0$: $X=c_1e^{\\mu x}+c_2e^{-\\mu x}$. $X(0)=0$ gibt $c_2=-c_1$. Dann ist $X(2\\pi)=c_1(e^{2\\pi\\mu}-e^{-2\\pi\\mu})$ nur für $c_1=0$ null.\n- $\\lambda=-\\omega^2<0$: $X=c_1\\cos\\omega x+c_2\\sin\\omega x$ mit $c_1=0$ und $\\sin(2\\pi\\omega)=0$."
+      },
+      {
+       "titel": "a) Erlaubte Frequenzen",
+       "text": "Der Sinus ist null bei Vielfachen von $\\pi$. Also $2\\pi\\omega=n\\pi$ und damit\n\n$$\\omega=\\frac{n}{2},\\quad n=1,2,3,\\dots$$\n\nFür $T$: $T'=4\\lambda T=-4\\cdot\\frac{n^2}{4}\\,T=-n^2T$, also $T=Ce^{-n^2t}$. Der Faktor 4 aus der PDE und die 4 aus $(n/2)^2$ kürzen sich."
+      },
+      {
+       "titel": "b) Koeffizienten ablesen",
+       "text": "Superposition ist erlaubt (linear, homogen, Rand null). Jetzt die Zuordnung, hier liegt die Falle:\n\n- $\\sin\\frac{x}{2}$ gehört zu $n=1$, Exponent $-1$\n- $\\sin 2x=\\sin\\frac{4x}{2}$ gehört zu $n=4$, Exponent $-16$\n\n$$u(x,t)=3e^{-t}\\sin\\frac{x}{2}-e^{-16t}\\sin 2x$$"
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** für $\\sin 2x$: $4u_{xx}=4\\cdot(-4)u=-16u=u_t$. Passt.\n\n**Allgemein:** Rand bei $0$ und $L$ gibt $\\omega=n\\pi/L$. $L=\\pi$: $n$. $L=2\\pi$: $n/2$. $L=1$: $n\\pi$.\n\n**Punkte (von 10):** Trennen 2, Fälle 3, Frequenzen und $T$ 2, b) 3.\n\n**Typische Fehler**\n\n- bei $\\sin 2x$ einfach $n=2$ einsetzen und $e^{-4t}$ schreiben\n- $\\lambda\\ge0$ stillschweigend weglassen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wellentyp u_tt: cos oder sin in t",
+     "aufgabe": "Gegeben ist $u_{tt}=u_{xx}-8u$ mit den Randbedingungen $u(0,t)=u(\\pi,t)=0$.\n\na) Bestimme mit dem Produktansatz alle Lösungen $X(x)T(t)$, die die Randbedingungen erfüllen. Du darfst verwenden, dass dafür $X''/X$ negativ sein muss.\n\nb) Löse das Problem mit $u(x,0)=5\\sin x-\\sin 2x$ und $u_t(x,0)=0$.\n\nc) Wie lautet die Lösung $w(x,t)$ derselben PDE mit denselben Randbedingungen, wenn stattdessen $w(x,0)=0$ und $w_t(x,0)=6\\sin x$ gilt?",
+     "ergebnis": "a) $$u_n=\\sin(nx)\\left(a_n\\cos(\\omega_nt)+b_n\\sin(\\omega_nt)\\right)$$ mit $\\omega_n=\\sqrt{n^2+8}$\n\nb) $$u(x,t)=5\\cos(3t)\\sin x-\\cos(2\\sqrt3\\,t)\\sin 2x$$\n\nc) $$w(x,t)=2\\sin(3t)\\sin x$$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Hier steht die **zweite** Ableitung nach $t$. Deshalb klingt nichts ab, sondern $T$ schwingt. Und weil $T$ eine DGL 2. Ordnung erfüllt, brauchst du zwei Anfangsbedingungen: $u(x,0)$ und $u_t(x,0)$."
+      },
+      {
+       "titel": "a) Trennen und X lösen",
+       "text": "$XT''=X''T-8XT$, geteilt durch $XT$:\n\n$$\\frac{T''}{T}+8=\\frac{X''}{X}=\\lambda$$\n\nLinks nur $t$, rechts nur $x$, also beide konstant. Mit $\\lambda<0$ ist $X$ eine Schwingung. $X(0)=0$ lässt nur den Sinus übrig, $X(\\pi)=0$ verlangt ganze Zahlen:\n\n$$X_n=\\sin(nx),\\quad\\lambda=-n^2,\\quad n=1,2,3,\\dots$$"
+      },
+      {
+       "titel": "a) T lösen",
+       "text": "$T''=(\\lambda-8)T=-(n^2+8)T$. Das ist die Schwingungsgleichung mit $\\omega_n=\\sqrt{n^2+8}$:\n\n$$T_n=a_n\\cos(\\omega_nt)+b_n\\sin(\\omega_nt)$$\n\nZum Einordnen: $\\omega_1=\\sqrt9=3$ und $\\omega_2=\\sqrt{12}=2\\sqrt3$. Die Wurzel gehört über $n^2+8$ zusammen, nicht $n+\\sqrt8$."
+      },
+      {
+       "titel": "b) Anfangsbedingungen",
+       "text": "Ableitung bei $t=0$: $T_n'(0)=b_n\\omega_n$. Aus $u_t(x,0)=0$ folgt also $b_n=0$ für alle $n$, nur der Cosinus bleibt.\n\n$u(x,0)=\\sum a_n\\sin(nx)$ vergleichen mit $5\\sin x-\\sin2x$: $a_1=5$, $a_2=-1$.\n\n$$u(x,t)=5\\cos(3t)\\sin x-\\cos(2\\sqrt3\\,t)\\sin 2x$$"
+      },
+      {
+       "titel": "c) Andere Anfangsbedingungen",
+       "text": "Jetzt ist $w(x,0)=0$, also $a_n=0$, nur der Sinus bleibt. Die Geschwindigkeit bei $t=0$:\n\n$$w_t(x,0)=\\sum b_n\\,\\omega_n\\sin(nx)=6\\sin x$$\n\nAlso $3b_1=6$, $b_1=2$. Hier vergisst man leicht, durch $\\omega_1=3$ zu teilen.\n\n$$w(x,t)=2\\sin(3t)\\sin x$$"
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** für c): $w_{tt}=-9w$ und $w_{xx}-8w=-w-8w=-9w$. Passt.\n\n**Punkte (von 10):** a) 5, b) 3, c) 2.\n\n**Typische Fehler**\n\n- $e^{-\\dots t}$ schreiben, obwohl $u_{tt}$ dasteht\n- in c) $6\\sin(3t)\\sin x$ angeben\n- $\\sqrt{n^2+8}$ falsch zerlegen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Nur erste Ableitungen: e-Funktionen",
+     "aufgabe": "Gegeben ist $u_t=2u_x+3u$.\n\na) Bestimme mit dem Produktansatz eine Familie von Lösungen, die von einem reellen Parameter abhängt.\n\nb) Löse die PDE mit der Anfangsbedingung $u(x,0)=4e^{-x}+e^{2x}$.\n\nc) Gibt es nicht konstante Produktlösungen, die gar nicht von $t$ abhängen? Wenn ja, welche?",
+     "ergebnis": "a) $$u=C\\,e^{\\lambda t+\\frac{\\lambda-3}{2}x},\\quad\\lambda\\in\\mathbb{R}$$\n\nb) $$u(x,t)=4e^{-x+t}+e^{2x+7t}$$\n\nc) ja, $u=C\\,e^{-3x/2}$ (das ist $\\lambda=0$)",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Nur erste Ableitungen, keine Randbedingung, keine Periodizität. Dann gibt es auch keinen Sinus und kein $n$. Beide Funktionen $X$ und $T$ sind e-Funktionen und $\\lambda$ darf jede reelle Zahl sein. Welche $\\lambda$ du brauchst, sagt dir die Anfangsbedingung."
+      },
+      {
+       "titel": "a) Trennen",
+       "text": "$XT'=2X'T+3XT$, geteilt durch $XT$:\n\n$$\\frac{T'}{T}=2\\,\\frac{X'}{X}+3=\\lambda$$\n\nLinks nur $t$, rechts nur $x$, also beide konstant."
+      },
+      {
+       "titel": "a) Beide DGL lösen",
+       "text": "$T'=\\lambda T$ gibt $T=C_1e^{\\lambda t}$.\n\n$2\\frac{X'}{X}=\\lambda-3$, also $X'=\\frac{\\lambda-3}{2}X$ und $X=C_2e^{\\frac{\\lambda-3}{2}x}$.\n\nZusammen, mit einer gemeinsamen Konstanten $C=C_1C_2$:\n\n$$u(x,t)=C\\,e^{\\lambda t+\\frac{\\lambda-3}{2}x}$$\n\nDass $u$ die PDE löst, siehst du sofort: $u_t=2u_x+3u$, denn $\\lambda=2\\cdot\\frac{\\lambda-3}{2}+3$."
+      },
+      {
+       "titel": "b) Passende λ suchen",
+       "text": "Bei $t=0$ bleibt $Ce^{\\frac{\\lambda-3}{2}x}$. Der Exponent muss zu jedem Term der Anfangsbedingung passen:\n\n- $e^{-x}$: $\\frac{\\lambda-3}{2}=-1$, also $\\lambda=1$\n- $e^{2x}$: $\\frac{\\lambda-3}{2}=2$, also $\\lambda=7$\n\nDie PDE ist linear und homogen, deshalb darfst du addieren. Vorfaktoren: 4 und 1.\n\n$$u(x,t)=4e^{-x+t}+e^{2x+7t}$$"
+      },
+      {
+       "titel": "c) Lösungen ohne t",
+       "text": "Unabhängig von $t$ heißt $T$ konstant, also $\\lambda=0$. Dann ist $X=Ce^{-3x/2}$:\n\n$$u(x,t)=C\\,e^{-3x/2}$$\n\nKontrolle: $2u_x+3u=0$ und $u_t=0$."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** für $e^{2x+7t}$: links $7u$, rechts $2\\cdot2u+3u=7u$. Passt.\n\n**Punkte (von 10):** a) 5, b) 4, c) 1.\n\n**Typische Fehler**\n\n- aus Gewohnheit $\\sin(nx)$ schreiben\n- für beide Terme dasselbe $\\lambda$ nehmen: Jeder Term bekommt sein eigenes\n- $\\lambda=-1$ und $\\lambda=2$ direkt aus den Exponenten ablesen. Dort steht aber $\\frac{\\lambda-3}{2}$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "t im Koeffizienten: t² im Exponenten",
+     "aufgabe": "Gegeben ist $u_t+2t\\,u-3u_x=0$ für $u(x,t)$, $t\\ge0$.\n\na) Bestimme mit einem Produktansatz eine möglichst große Familie von Lösungen.\n\nb) Bestimme die Lösung mit $u(x,0)=5e^{2x}-e^{-x}$.\n\nc) Wie verhält sich diese Lösung bei festem $x$ für $t\\to\\infty$?",
+     "ergebnis": "a) $$u=C\\,e^{\\frac{\\lambda}{3}x+\\lambda t-t^2},\\quad\\lambda\\in\\mathbb{R}$$\n\nb) $$u(x,t)=5e^{2x+6t-t^2}-e^{-x-3t-t^2}$$\n\nc) $u\\to0$, weil $-t^2$ gegen $6t$ gewinnt",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Hier kommt $t$ als Koeffizient vor. Das stört nicht: Beim Trennen wandert alles mit $t$ auf eine Seite, auch das $2t$. Die $T$-Gleichung ist dann eine lineare DGL 1. Ordnung mit $t$-abhängigem Koeffizienten. Das ist Stoff aus den ersten Vorlesungen."
+      },
+      {
+       "titel": "a) Trennen",
+       "text": "$XT'+2tXT-3X'T=0$, geteilt durch $XT$:\n\n$$\\frac{T'}{T}+2t=3\\,\\frac{X'}{X}=\\lambda$$\n\nLinks kommt nur $t$ vor (das $2t$ gehört dazu), rechts nur $x$. Also sind beide Seiten konstant."
+      },
+      {
+       "titel": "a) X und T lösen",
+       "text": "$X'=\\frac{\\lambda}{3}X$ gibt $X=e^{\\lambda x/3}$.\n\n$T'=(\\lambda-2t)\\,T$. Homogene lineare DGL $T'=a(t)T$ mit $a(t)=\\lambda-2t$. Lösung ist $Ce^{A(t)}$ mit einer Stammfunktion $A$:\n\n$$\\int(\\lambda-2t)\\,dt=\\lambda t-t^2$$\n\n$$T(t)=C\\,e^{\\lambda t-t^2}$$\n\n$$u(x,t)=C\\,e^{\\frac{\\lambda}{3}x+\\lambda t-t^2}$$"
+      },
+      {
+       "titel": "b) λ aus der Anfangsbedingung",
+       "text": "Bei $t=0$ ist $u(x,0)=Ce^{\\lambda x/3}$.\n\n- $e^{2x}$: $\\lambda/3=2$, also $\\lambda=6$, $C=5$\n- $e^{-x}$: $\\lambda/3=-1$, also $\\lambda=-3$, $C=-1$\n\nSuperposition ist erlaubt, weil die PDE linear und homogen ist. Dass ein Koeffizient von $t$ abhängt, ändert daran nichts.\n\n$$u(x,t)=5e^{2x+6t-t^2}-e^{-x-3t-t^2}$$"
+      },
+      {
+       "titel": "c) Verhalten für große t",
+       "text": "Im ersten Exponenten steht $6t-t^2=t(6-t)$. Er wächst bis $t=3$ und geht danach gegen $-\\infty$. Der zweite Exponent fällt sowieso. Beide Anteile gehen also gegen 0, der erste wird zwischendurch aber groß."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** für $w=e^{2x+6t-t^2}$: $w_t=(6-2t)w$, $w_x=2w$. Einsetzen: $(6-2t)w+2tw-6w=0$. Passt.\n\n**Punkte (von 10):** Trennen mit Begründung 3, $X$ und $T$ 4, b) 2, c) 1.\n\n**Typische Fehler**\n\n- $2t$ auf der $x$-Seite stehen lassen. Dann ist die Trennung falsch\n- $e^{(\\lambda-2t)t}$ statt $e^{\\lambda t-t^2}$: Erst integrieren, dann in den Exponenten"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Alle drei Fälle von λ untersuchen",
+     "aufgabe": "Gegeben ist $u_t=u_{xx}+u$ mit der einen Randbedingung $u(0,t)=0$ für alle $t$.\n\na) Bestimme **alle** reellen Lösungen der Form $u=X(x)T(t)$. Über Periodizität ist nichts vorausgesetzt.\n\nb) Welche dieser Lösungen hängen nicht von $t$ ab?\n\nc) Welche bleiben für $t\\to\\infty$ an jeder Stelle $x$ beschränkt?",
+     "ergebnis": "a) $\\lambda=0$: $u=c\\,x\\,e^{t}$\n\n$\\lambda=\\mu^2>0$: $u=c\\,(e^{\\mu x}-e^{-\\mu x})\\,e^{(\\mu^2+1)t}$\n\n$\\lambda=-\\omega^2<0$: $u=c\\,\\sin(\\omega x)\\,e^{(1-\\omega^2)t}$\n\nb) $u=c\\sin x$ (und $u=0$)\n\nc) die Lösungen mit $\\sin(\\omega x)$ für $\\omega\\ge1$ (und $u=0$)",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "In den meisten Klausuren steht „periodisch und nicht konstant“. Dann bleibt nur $\\lambda<0$. Fehlt dieser Hinweis, musst du alle drei Fälle durchgehen: $\\lambda=0$, $\\lambda>0$, $\\lambda<0$. Jeder Fall gibt eigene Punkte."
+      },
+      {
+       "titel": "a) Trennen",
+       "text": "$XT'=X''T+XT$, geteilt durch $XT$:\n\n$$\\frac{T'}{T}-1=\\frac{X''}{X}=\\lambda$$\n\nLinks nur $t$, rechts nur $x$, also beide konstant. Daraus $T'=(\\lambda+1)T$ und in jedem Fall\n\n$$T(t)=e^{(\\lambda+1)t}$$\n\nAus $u(0,t)=0$ wird $X(0)=0$."
+      },
+      {
+       "titel": "a) Fall λ = 0",
+       "text": "$X''=0$ gibt $X=c_1+c_2x$. $X(0)=0$ gibt $c_1=0$. Mit $T=e^{t}$:\n\n$$u(x,t)=C\\,x\\,e^{t}$$\n\nProbe: $u_t=u_{xx}+u$, denn $u_{xx}=0$."
+      },
+      {
+       "titel": "a) Fall λ > 0",
+       "text": "Schreibe $\\lambda=\\mu^2$ mit $\\mu>0$. $X=c_1e^{\\mu x}+c_2e^{-\\mu x}$, aus $X(0)=0$ folgt $c_2=-c_1$:\n\n$$u=c\\left(e^{\\mu x}-e^{-\\mu x}\\right)e^{(\\mu^2+1)t}$$\n\nDie Klammer ist $2\\sinh(\\mu x)$. Beide Schreibweisen sind richtig."
+      },
+      {
+       "titel": "a) Fall λ < 0",
+       "text": "Schreibe $\\lambda=-\\omega^2$ mit $\\omega>0$. $X=c_1\\cos\\omega x+c_2\\sin\\omega x$, aus $X(0)=0$ folgt $c_1=0$:\n\n$$u(x,t)=C\\sin(\\omega x)\\,e^{(1-\\omega^2)t}$$\n\nEine zweite Randbedingung gibt es nicht. Deshalb darf $\\omega$ jede positive Zahl sein, nicht nur $n$."
+      },
+      {
+       "titel": "b) Unabhängig von t",
+       "text": "Der Exponent $(\\lambda+1)t$ muss verschwinden, also $\\lambda=-1$. Das ist der dritte Fall mit $\\omega=1$:\n\n$$u(x,t)=C\\sin x$$\n\nKontrolle: $u_{xx}+u=0$ und $u_t=0$."
+      },
+      {
+       "titel": "c) Beschränkt für t → ∞",
+       "text": "Entscheidend ist das Vorzeichen von $\\lambda+1$:\n\n- $\\lambda=0$ und $\\lambda>0$: Exponent positiv, $u$ wächst\n- $\\lambda=-\\omega^2$: Exponent $1-\\omega^2$. Für $\\omega>1$ klingt $u$ ab, für $\\omega=1$ bleibt $u$ stehen, für $\\omega<1$ wächst $u$\n\nBeschränkt bleiben also genau die Lösungen mit $\\omega\\ge1$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 10):** Trennen 2, je Fall 2, b) 1, c) 1.\n\n**Typische Fehler**\n\n- nur $\\lambda<0$ behandeln\n- bei $\\lambda=0$ „konstant“ schreiben und $c_2x$ vergessen\n- $\\omega=n$ setzen, obwohl es keine zweite Randbedingung gibt"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Rand nicht null erzwingt λ = 0",
+     "aufgabe": "Gegeben ist die Wärmeleitungsgleichung $u_t=3u_{xx}$ für $0\\le x\\le\\pi$.\n\na) Begründe: Eine Lösung der Form $u=X(x)T(t)$ mit $u(0,t)=1$ und $u(\\pi,t)=1+2\\pi$ für alle $t$ kann nicht von $t$ abhängen. Bestimme sie.\n\nb) Sei $s(x)$ die Lösung aus a). Zeige: Ist $w$ eine Lösung der PDE mit $w(0,t)=w(\\pi,t)=0$, dann löst $u=s+w$ die PDE mit den Randwerten aus a).\n\nc) Löse die PDE mit den Randwerten aus a) und $u(x,0)=1+2x+4\\sin 2x$.",
+     "ergebnis": "a) $u(x,t)=1+2x$\n\nb) siehe Lösungsweg (Ableitungen und Randwerte addieren sich)\n\nc) $$u(x,t)=1+2x+4e^{-12t}\\sin 2x$$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Die Randwerte sind hier nicht null. Dann funktioniert „Sinus-Lösungen addieren“ nicht direkt, denn Randwerte addieren sich mit. Der Trick: erst eine zeitunabhängige Lösung mit den richtigen Randwerten, dann eine Korrektur mit Randwerten null."
+      },
+      {
+       "titel": "a) Der Rand macht T konstant",
+       "text": "$u(0,t)=X(0)\\,T(t)=1$ für **alle** $t$. Dann ist $X(0)\\neq0$ und\n\n$$T(t)=\\frac{1}{X(0)}$$\n\nhängt nicht von $t$ ab. Also $T'=0$. Aus $\\frac{T'}{3T}=\\frac{X''}{X}=\\lambda$ folgt $\\lambda=0$ und $X''=0$.\n\n$u$ ist damit eine Gerade in $x$: $u=c_1+c_2x$. $u(0,t)=1$ gibt $c_1=1$, $u(\\pi,t)=1+\\pi c_2=1+2\\pi$ gibt $c_2=2$.\n\n$$s(x,t)=1+2x$$"
+      },
+      {
+       "titel": "b) Warum man addieren darf",
+       "text": "Die PDE ist linear und homogen:\n\n$$s_t=0=3s_{xx}$$\n\nAlso löst $s$ die PDE, $w$ auch, und damit die Summe:\n\n$$s_t+w_t=3s_{xx}+3w_{xx}$$\n\nAm Rand: $u(0,t)=s(0)+0=1$ und $u(\\pi,t)=s(\\pi)+0=1+2\\pi$. Der Teil $w$ stört die Randwerte nicht, weil er dort null ist."
+      },
+      {
+       "titel": "c) Anfangsbedingung zerlegen",
+       "text": "Gesucht ist $u=s+w$. Für $w$ bleibt bei $t=0$\n\n$$\\begin{aligned}w(x,0)&=1+2x+4\\sin 2x-(1+2x)\\\\&=4\\sin 2x\\end{aligned}$$\n\n$w$ hat Randwerte null, also gilt das übliche Schema: $\\sin(nx)$ mit $T'=-3n^2T$. Für $n=2$ ist der Exponent $-3\\cdot2^2=-12$:\n\n$$w(x,t)=4e^{-12t}\\sin 2x$$\n\n$$u(x,t)=1+2x+4e^{-12t}\\sin 2x$$"
+      },
+      {
+       "titel": "Deutung, Punkte, typische Fehler",
+       "text": "**Deutung:** Ein Stab, dessen Enden auf festen Temperaturen gehalten werden. Für $t\\to\\infty$ bleibt der lineare Verlauf $1+2x$ übrig, die Störung verschwindet.\n\n**Punkte (von 10):** a) 4, b) 2, c) 4.\n\n**Typische Fehler**\n\n- in a) trotzdem mit $\\sin$ und $\\cos$ rechnen\n- in c) $1+2x$ bei $w$ nicht abziehen\n- $e^{-12t}$ auch vor $1+2x$ schreiben"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Summenansatz X(x) + T(t)",
+     "aufgabe": "Gegeben ist $u_t=2u_x-4u$.\n\na) Bestimme mit dem Produktansatz $u=X(x)T(t)$ eine Familie von Lösungen.\n\nb) Bestimme mit dem **Summenansatz** $u=X(x)+T(t)$ ebenfalls Lösungen.\n\nc) Finde eine Lösung mit $w(x,0)=3e^{2x}+5$.",
+     "ergebnis": "a) $$u(x,t)=C\\,e^{(\\lambda-4)t+\\frac{\\lambda}{2}x},\\quad\\lambda\\in\\mathbb{R}$$\n\nb) $$u(x,t)=C\\,e^{-4t}+D\\,e^{2x}$$\n\nc) $$w(x,t)=5e^{-4t}+3e^{2x}$$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Beide Ansätze nutzen dieselbe Idee: eine Seite nur mit $t$, die andere nur mit $x$. Beim Produkt teilst du dafür durch $XT$. Bei der Summe teilst du **nicht**, sondern sortierst nur."
+      },
+      {
+       "titel": "a) Produktansatz",
+       "text": "$XT'=2X'T-4XT$, geteilt durch $XT$:\n\n$$\\frac{T'}{T}+4=2\\,\\frac{X'}{X}=\\lambda$$\n\nBeide Seiten sind konstant, weil links nur $t$ und rechts nur $x$ steht. $T'=(\\lambda-4)T$ und $X'=\\frac{\\lambda}{2}X$:\n\n$$u(x,t)=C\\,e^{(\\lambda-4)t+\\frac{\\lambda}{2}x}$$\n\nProbe: $u_t=2u_x-4u$."
+      },
+      {
+       "titel": "b) Summenansatz einsetzen",
+       "text": "$u=X(x)+T(t)$: Jetzt ist $u_t=T'$ und $u_x=X'$. Einsetzen:\n\n$$T'=2X'-4(X+T)$$\n\nSortieren:\n\n$$T'+4T=2X'-4X=\\lambda$$\n\nLinks nur $t$, rechts nur $x$, also wieder konstant. Das Argument ist dasselbe wie beim Produkt."
+      },
+      {
+       "titel": "b) Zwei inhomogene lineare DGL",
+       "text": "$T'+4T=\\lambda$: homogene Lösung $Ce^{-4t}$, konstante partikuläre Lösung $\\frac{\\lambda}{4}$.\n\n$$T(t)=\\frac{\\lambda}{4}+C\\,e^{-4t}$$\n\n$2X'-4X=\\lambda$: homogen $X'=2X$, also $De^{2x}$, konstante partikuläre Lösung $-\\frac{\\lambda}{4}$.\n\n$$X(x)=-\\frac{\\lambda}{4}+D\\,e^{2x}$$\n\nBeim Addieren hebt sich $\\lambda$ weg:\n\n$$u(x,t)=C\\,e^{-4t}+D\\,e^{2x}$$"
+      },
+      {
+       "titel": "c) Konstanten anpassen",
+       "text": "Bei $t=0$: $u(x,0)=C+De^{2x}$. Vergleich mit $3e^{2x}+5$: $D=3$, $C=5$.\n\n$$w(x,t)=5e^{-4t}+3e^{2x}$$\n\nMit dem Produktansatz geht es auch: $\\lambda=0$ liefert $e^{-4t}$ und $\\lambda=4$ liefert $e^{2x}$. Beide Wege führen zum gleichen Ergebnis."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe:** $w_t=-20e^{-4t}$ und $2w_x-4w=12e^{2x}-20e^{-4t}-12e^{2x}$. Passt.\n\n**Punkte (von 10):** a) 4, b) 4, c) 2.\n\n**Typische Fehler**\n\n- bei $u_t$ das $X$ mitschleppen: Beim Summenansatz fällt es beim Ableiten weg\n- durch $X+T$ teilen, das trennt nichts"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Lösungsformel gegeben, nur ablesen",
+     "aufgabe": "Für jedes $\\mu\\le0$ und alle $A,B\\in\\mathbb{R}$ ist\n\n$$\\begin{aligned}v(x,t)=e^{2\\mu t}\\big(&A\\cos(\\sqrt{-\\mu}\\,x)\\\\&+B\\sin(\\sqrt{-\\mu}\\,x)\\big)\\end{aligned}$$\n\neine Lösung von $u_t=2u_{xx}$.\n\na) Bestätige das durch Einsetzen.\n\nb) Bestimme die Lösung mit $u(x,0)=7\\sin 3x+2\\cos 5x-4$, ohne noch einmal einen Produktansatz zu rechnen. Begründe, warum dein Vorgehen erlaubt ist.\n\nc) Wogegen geht diese Lösung für $t\\to\\infty$?",
+     "ergebnis": "b) $$u(x,t)=7e^{-18t}\\sin 3x+2e^{-50t}\\cos 5x-4$$\n\nc) gegen $-4$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "So war es 2022: Die Arbeit des Produktansatzes ist schon erledigt. Du musst nur noch $\\mu$, $A$ und $B$ für jeden Term passend wählen und das Stichwort „Superposition“ begründen."
+      },
+      {
+       "titel": "a) Einsetzen",
+       "text": "Nach $t$ ableiten: nur der e-Faktor hängt von $t$ ab.\n\n$$v_t=2\\mu\\,v$$\n\nZweimal nach $x$ ableiten: $\\cos$ und $\\sin$ geben jeweils $-(\\sqrt{-\\mu})^2=-(-\\mu)=\\mu$ als Faktor.\n\n$$v_{xx}=\\mu\\,v$$\n\nAlso $2v_{xx}=2\\mu\\,v=v_t$. Damit ist die PDE erfüllt."
+      },
+      {
+       "titel": "b) μ für jeden Term",
+       "text": "Bei $t=0$ ist der e-Faktor 1. Für jeden Term der Anfangsbedingung muss die Frequenz $\\sqrt{-\\mu}$ stimmen:\n\n- $7\\sin 3x$: $\\sqrt{-\\mu}=3$, also $\\mu=-9$, $A=0$, $B=7$, Faktor $e^{2\\cdot(-9)t}=e^{-18t}$\n- $2\\cos 5x$: $\\sqrt{-\\mu}=5$, also $\\mu=-25$, $A=2$, $B=0$, Faktor $e^{2\\cdot(-25)t}=e^{-50t}$\n- $-4$: $\\mu=0$, $A=-4$, Faktor $e^{0}=1$. Wegen $\\cos0=1$ ist die Konstante erlaubt"
+      },
+      {
+       "titel": "b) Zusammensetzen mit Begründung",
+       "text": "$u_t=2u_{xx}$ ist linear und homogen. Nach dem Superpositionsprinzip ist die Summe von Lösungen wieder eine Lösung. Bei $t=0$ ergibt sie genau die Anfangsbedingung.\n\n$$u(x,t)=7e^{-18t}\\sin 3x+2e^{-50t}\\cos 5x-4$$"
+      },
+      {
+       "titel": "c) Grenzwert",
+       "text": "Beide e-Faktoren gehen gegen 0, übrig bleibt die Konstante $-4$. Ohne Randbedingung (unendlich langer Stab) gleicht sich die Temperatur auf ihren Mittelwert aus."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 10):** a) 3, b) 6, c) 1.\n\n**Typische Fehler**\n\n- $\\mu=-3$ statt $\\mu=-9$: Im Exponenten steht $\\mu$, nicht die Wurzel\n- den Faktor 2 in $e^{2\\mu t}$ vergessen\n- für alle Terme dasselbe $\\mu$ nehmen\n- das Wort „linear“ nicht hinschreiben. Es ist die Begründung"
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Kandidaten durch Einsetzen prüfen",
+     "aufgabe": "a) Welche der folgenden Funktionen lösen $u_{tt}-4u_{xx}=0$?\n\n- $f_1=e^{x+2t}$\n- $f_2=\\sin x\\cos 2t$\n- $f_3=x^2+4t^2$\n- $f_4=e^{2x+t}$\n- $f_5=(x-2t)^3$\n\nb) Gib ohne neue Rechnung eine Lösung mit $u(x,0)=3e^{x}-2x^2$ an und begründe, warum es eine ist.",
+     "ergebnis": "a) $f_1,f_2,f_3,f_5$ lösen die PDE, $f_4$ nicht\n\nb) $$u=3e^{x+2t}-2(x^2+4t^2)$$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Ob eine Funktion eine PDE löst, prüfst du immer durch Einsetzen. Dafür brauchst du keinen Ansatz. Beim Ableiten nach $t$ ist $x$ eine Konstante und umgekehrt. Solche Fragen kommen als Wahr/falsch-Aussagen vor."
+      },
+      {
+       "titel": "a) f₁ und f₄: e-Funktionen",
+       "text": "$f_1=e^{x+2t}$: Jede $t$-Ableitung bringt den Faktor 2, jede $x$-Ableitung den Faktor 1.\n\n$$4f_1-4\\cdot f_1=0$$\n\nPasst. $f_4=e^{2x+t}$: zweimal nach $t$ gibt Faktor 1, zweimal nach $x$ gibt Faktor 4.\n\n$$f_4-4\\cdot4f_4=-15f_4$$\n\nDas ist nicht null, also keine Lösung."
+      },
+      {
+       "titel": "a) f₂: Schwingung",
+       "text": "$f_{2tt}=-4\\sin x\\cos 2t$ und $f_{2xx}=-\\sin x\\cos2t$. Damit\n\n$$-4f_2-4\\cdot(-f_2)=0$$\n\nPasst."
+      },
+      {
+       "titel": "a) f₃ und f₅: Polynome",
+       "text": "$f_3=x^2+4t^2$: zweite $t$-Ableitung 8, zweite $x$-Ableitung 2. $8-4\\cdot2=0$. Passt.\n\n$f_5=(x-2t)^3$ mit Kettenregel, $z=x-2t$: nach $t$ kommt jedes Mal der Faktor $-2$ dazu.\n\n- zweite $t$-Ableitung: $6z\\cdot(-2)^2=24z$\n- zweite $x$-Ableitung: $6z$\n\n$24z-4\\cdot6z=0$. Passt. Das klappt für **jede** zweimal differenzierbare Funktion von $x-2t$ oder $x+2t$."
+      },
+      {
+       "titel": "b) Superposition",
+       "text": "Die PDE ist linear und homogen. Also ist jede Kombination von Lösungen wieder eine Lösung. Bei $t=0$ ist $f_1=e^x$ und $f_3=x^2$:\n\n$$u=3f_1-2f_3=3e^{x+2t}-2(x^2+4t^2)$$\n\n$u(x,0)=3e^{x}-2x^2$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 10):** a) je 1,5 mit Rechnung, b) 2,5.\n\n**Typische Fehler**\n\n- innere Ableitung vergessen: bei $(x-2t)^3$ der Faktor $(-2)^2=4$\n- nur „ja“ oder „nein“ schreiben. Ohne eingesetzte Ableitungen gibt es keine Punkte"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Neumann-Rand: cos und konstanter Term",
+     "aufgabe": "Die Temperatur $u(x,t)$ in einem Stab der Länge $\\pi$ erfüllt $u_t=4u_{xx}$. Die Enden sind isoliert, das heißt $u_x(0,t)=0$ und $u_x(\\pi,t)=0$.\n\na) Bestimme alle Produktlösungen, die diese Randbedingungen erfüllen. Vergiss den Fall $\\lambda=0$ nicht.\n\nb) Löse das Problem mit $w(x,0)=5-2\\cos 3x$.\n\nc) Löse das Problem mit $u(x,0)=6\\cos^2x$.\n\nd) Welche Temperatur stellt sich in c) am Ende ein? Warum ist das plausibel?",
+     "ergebnis": "a) $u_n=c_n\\,e^{-4n^2t}\\cos(nx)$ mit $n=0,1,2,\\dots$\n\nb) $$w(x,t)=5-2e^{-36t}\\cos 3x$$\n\nc) $$u(x,t)=3+3e^{-16t}\\cos 2x$$\n\nd) überall 3, der Mittelwert der Anfangstemperatur",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Bisher war der Wert am Rand null, dann überlebt der Sinus. Hier ist die **Ableitung** am Rand null. Dann überlebt der Cosinus, und zusätzlich die Konstante ($n=0$)."
+      },
+      {
+       "titel": "a) Trennen, Fall λ < 0",
+       "text": "$\\frac{T'}{4T}=\\frac{X''}{X}=\\lambda$ (links nur $t$, rechts nur $x$). Aus $u_x(0,t)=X'(0)T(t)=0$ folgt $X'(0)=0$, genauso $X'(\\pi)=0$.\n\n$\\lambda=-\\omega^2$: $X=c_1\\cos\\omega x+c_2\\sin\\omega x$ mit\n\n$$X'=-c_1\\omega\\sin\\omega x+c_2\\omega\\cos\\omega x$$\n\n$X'(0)=c_2\\omega=0$, also $c_2=0$. $X'(\\pi)=-c_1\\omega\\sin(\\omega\\pi)=0$, also $\\omega=n=1,2,3,\\dots$"
+      },
+      {
+       "titel": "a) Fälle λ = 0 und λ > 0",
+       "text": "$\\lambda=0$: $X=c_1+c_2x$, $X'=c_2=0$. Die Konstante bleibt übrig, sie ist hier eine echte Lösung.\n\n$\\lambda=\\mu^2>0$: $X'(0)=\\mu(c_1-c_2)=0$ gibt $c_1=c_2$, dann ist $X'(\\pi)=c_1\\mu(e^{\\mu\\pi}-e^{-\\mu\\pi})$ nur für $c_1=0$ null.\n\nAlles zusammen mit $T=e^{-4n^2t}$:\n\n$$u_n=c_n\\,e^{-4n^2t}\\cos(nx),\\quad n=0,1,2,\\dots$$"
+      },
+      {
+       "titel": "b) Direkt ablesen",
+       "text": "$5$ gehört zu $n=0$ und ändert sich nie. $-2\\cos3x$ gehört zu $n=3$, Exponent $-4\\cdot3^2=-36$:\n\n$$w(x,t)=5-2e^{-36t}\\cos 3x$$"
+      },
+      {
+       "titel": "c) Erst umformen",
+       "text": "$\\cos^2x$ ist keine der Funktionen $\\cos(nx)$. Mit dem Additionstheorem\n\n$$\\cos^2x=\\frac{1+\\cos2x}{2}$$\n\nwird daraus $6\\cos^2x=3+3\\cos2x$. Jetzt stehen $n=0$ und $n=2$ da, Exponent $-4\\cdot2^2=-16$:\n\n$$u(x,t)=3+3e^{-16t}\\cos 2x$$"
+      },
+      {
+       "titel": "d) Endtemperatur",
+       "text": "Für $t\\to\\infty$ bleibt 3. Das ist der Mittelwert der Anfangstemperatur:\n\n$$\\frac{1}{\\pi}\\int_0^{\\pi}6\\cos^2x\\,dx=3$$\n\nDurch isolierte Enden geht keine Wärme verloren. Sie verteilt sich nur gleichmäßig."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 10):** a) 5, b) 1, c) 3, d) 1.\n\n**Typische Fehler**\n\n- aus Gewohnheit $\\sin(nx)$ nehmen\n- $n=0$ vergessen, dann lässt sich die 5 nicht darstellen\n- $6e^{\\dots t}\\cos^2x$ schreiben. $\\cos^2x$ muss zuerst zerlegt werden"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Anfangswert mit sin³ und sin·cos umformen",
+     "aufgabe": "Gegeben ist $u_t=2u_{xx}$ mit $u(0,t)=u(\\pi,t)=0$ und der Anfangsbedingung\n\n$$u(x,0)=4\\sin^3x+6\\sin x\\cos x$$\n\na) Bestimme mit dem Produktansatz die Lösungen, die die Randbedingungen erfüllen und nicht null sind. (Du darfst verwenden, dass $X''/X<0$ sein muss.)\n\nb) Zeige $\\sin^3x=\\frac{3}{4}\\sin x-\\frac14\\sin3x$.\n\nc) Bestimme $u(x,t)$.",
+     "ergebnis": "a) $u_n=c_n\\,e^{-2n^2t}\\sin(nx)$, $n=1,2,3,\\dots$\n\nc) $$\\begin{aligned}u(x,t)&=3e^{-2t}\\sin x+3e^{-8t}\\sin 2x\\\\&\\quad-e^{-18t}\\sin 3x\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Der PDE-Teil ist Standard. Schwer ist nur die Anfangsbedingung: Sie steht nicht als Summe von $\\sin(nx)$ da. Hier spielen Produktansatz, Superposition und Additionstheoreme zusammen. **Regel:** Erst umformen, dann Koeffizienten ablesen."
+      },
+      {
+       "titel": "a) Produktansatz",
+       "text": "$XT'=2X''T$ gibt\n\n$$\\frac{T'}{2T}=\\frac{X''}{X}=\\lambda$$\n\nLinks nur $t$, rechts nur $x$, also beide konstant. Mit $\\lambda=-\\omega^2$: $X=c_1\\cos\\omega x+c_2\\sin\\omega x$. $X(0)=0$ gibt $c_1=0$, $X(\\pi)=0$ gibt $\\omega=n$. $T'=-2n^2T$:\n\n$$u_n=c_n\\,e^{-2n^2t}\\sin(nx)$$"
+      },
+      {
+       "titel": "b) sin³ zerlegen",
+       "text": "Zerlege $\\sin3x=\\sin(2x+x)$ mit dem Additionstheorem:\n\n$$\\sin 3x=\\sin 2x\\cos x+\\cos2x\\sin x$$\n\nSetze $\\sin2x=2\\sin x\\cos x$ und $\\cos2x=1-2\\sin^2x$ ein:\n\n$$\\begin{aligned}\\sin3x&=2\\sin x\\cos^2x+\\sin x-2\\sin^3x\\\\&=2\\sin x\\,(1-\\sin^2x)+\\sin x-2\\sin^3x\\\\&=3\\sin x-4\\sin^3x\\end{aligned}$$\n\nNach $\\sin^3x$ auflösen:\n\n$$\\sin^3x=\\frac{3\\sin x-\\sin3x}{4}$$"
+      },
+      {
+       "titel": "c) Anfangsbedingung als Summe",
+       "text": "$4\\sin^3x=3\\sin x-\\sin3x$ und $6\\sin x\\cos x=3\\sin2x$. Also\n\n$$u(x,0)=3\\sin x+3\\sin 2x-\\sin 3x$$\n\nJetzt ablesen: $c_1=3$, $c_2=3$, $c_3=-1$."
+      },
+      {
+       "titel": "c) Lösung hinschreiben",
+       "text": "Die PDE ist linear und homogen, also darfst du addieren. Exponenten $-2n^2$: $-2$, $-2\\cdot2^2=-8$, $-2\\cdot3^2=-18$.\n\n$$\\begin{aligned}u(x,t)&=3e^{-2t}\\sin x+3e^{-8t}\\sin 2x\\\\&\\quad-e^{-18t}\\sin 3x\\end{aligned}$$"
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** bei $t=0$, $x=\\frac{\\pi}{2}$: Formel $3\\cdot1+3\\cdot0-(-1)=4$. Anfangsbedingung $4\\cdot1+6\\cdot1\\cdot0=4$. Passt.\n\n**Punkte (von 10):** a) 4, b) 3, c) 3.\n\n**Typische Fehler**\n\n- $4e^{-2t}\\sin^3x$ schreiben. Das löst die PDE nicht, denn $\\sin^3x$ ist keine Eigenfunktion\n- $6\\sin x\\cos x=6\\sin2x$: Der Faktor $\\frac12$ fehlt\n\n**Gut zu wissen:** $\\sin^2x$ und $\\cos^2x$ werden mit $\\cos2x$ zerlegt, $\\sin x\\cos x$ mit $\\sin2x$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Randwertproblem: wie viele Lösungen?",
+     "aufgabe": "Betrachte $X''+4X=0$ für $X(x)$.\n\na) Wie viele Lösungen gibt es jeweils? Begründe.\n\n- (i) $X(0)=0$ und $X(\\pi)=0$\n- (ii) $X(0)=0$ und $X(\\pi)=1$\n- (iii) $X(0)=0$ und $X(\\frac{\\pi}{4})=3$\n- (iv) $X(0)=0$ und $X'(0)=0$\n\nb) Für welche $\\omega>0$ hat $X''+\\omega^2X=0$ mit $X(0)=0$ und $X(\\pi)=0$ Lösungen, die nicht überall null sind?\n\nc) Wo brauchst du b) beim Lösen einer partiellen DGL?",
+     "ergebnis": "a) (i) unendlich viele, $X=C\\sin2x$ · (ii) keine · (iii) genau eine, $X=3\\sin2x$ · (iv) genau eine, $X=0$\n\nb) genau für $\\omega=1,2,3,\\dots$\n\nc) bei der Randbedingung nach dem Produktansatz",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Ein **Anfangswertproblem** gibt beide Werte an derselben Stelle vor. Dafür gilt der Existenz- und Eindeutigkeitssatz: genau eine Lösung. Ein **Randwertproblem** gibt Werte an zwei verschiedenen Stellen vor. Dafür sagt der Satz nichts, es kann keine, eine oder unendlich viele Lösungen geben."
+      },
+      {
+       "titel": "a) Allgemeine Lösung",
+       "text": "Charakteristisches Polynom $\\lambda^2+4=0$, also $\\lambda=\\pm2i$:\n\n$$X(x)=A\\cos2x+B\\sin2x$$\n\nIn allen vier Fällen ist $X(0)=A=0$. Es bleibt $X=B\\sin2x$, jetzt entscheidet die zweite Bedingung über $B$."
+      },
+      {
+       "titel": "a) Zweite Bedingung",
+       "text": "- (i) $X(\\pi)=B\\sin2\\pi=0$ gilt für **jedes** $B$. Unendlich viele Lösungen.\n- (ii) $X(\\pi)=B\\sin2\\pi=0$ soll 1 sein. Unmöglich, keine Lösung.\n- (iii) $X(\\frac{\\pi}{4})=B\\sin\\frac{\\pi}{2}=B=3$. Genau eine Lösung: $X(x)=3\\sin2x$.\n- (iv) $X'(0)=2B=0$, also $B=0$. Genau eine Lösung, nämlich $X=0$. Das ist ein Anfangswertproblem, hier garantiert es schon der Satz."
+      },
+      {
+       "titel": "b) Welche ω sind erlaubt?",
+       "text": "Allgemein $X=A\\cos\\omega x+B\\sin\\omega x$. $X(0)=0$ gibt $A=0$. $X(\\pi)=B\\sin(\\omega\\pi)=0$ mit $B\\neq0$ verlangt\n\n$$\\sin(\\omega\\pi)=0\\quad\\Rightarrow\\quad\\omega=1,2,3,\\dots$$\n\nFür alle anderen $\\omega>0$ gibt es nur $X=0$."
+      },
+      {
+       "titel": "c) Verbindung zur PDE",
+       "text": "Bei $u_t=u_{xx}$ mit $u(0,t)=u(\\pi,t)=0$ liefert der Produktansatz genau dieses Randwertproblem für $X$. Die Randbedingung wählt die erlaubten $\\omega=n$ aus, zu jedem gehört $\\lambda=-n^2$ und ein Zeitfaktor $e^{-n^2t}$. Fall (i) ist also der erwünschte: Nur weil $B$ frei bleibt, hast du später Koeffizienten für die Anfangsbedingung."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 10):** a) 6, b) 3, c) 1.\n\n**Typische Fehler**\n\n- bei (i) „zwei Bedingungen, zwei Konstanten, also eindeutig“ schreiben. Das gilt nur für Anfangswerte\n- in b) $\\omega=0$ oder negative $n$ dazunehmen. $\\omega>0$ war verlangt, und $\\sin(-nx)=-\\sin(nx)$ bringt nichts Neues"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK14",
+   "titel": "Erhaltungsgröße und Modelle",
+   "gruppe": "Stabilität",
+   "info": "in 2 von 13 Klausuren · 6 P",
+   "rezept": "DR37",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Summenansatz E = X(x) + Y(y)",
+     "aufgabe": "Gegeben ist das System $x'=3y^2$, $y'=-2x$.\n\na) Bestimme mit dem Ansatz $E(x,y)=X(x)+Y(y)$ eine nicht konstante Erhaltungsgröße.\n\nb) Eine Lösung startet in $(1,2)$. An welchen Stellen kann ihre Bahn die $x$-Achse schneiden?",
+     "ergebnis": "a) $$E(x,y)=x^2+y^3$$ (oder jedes Vielfache, auch plus Konstante)\n\nb) bei $x=3$ oder $x=-3$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Eine Erhaltungsgröße $E(x,y)$ ändert ihren Wert entlang einer Lösung nicht. Du prüfst das mit der Kettenregel, ohne die Lösung zu kennen:\n\n$$\\frac{d}{dt}E(x(t),y(t))=E_x\\,x'+E_y\\,y'=0$$"
+      },
+      {
+       "titel": "a) Ansatz einsetzen und trennen",
+       "text": "$E=X(x)+Y(y)$ hat $E_x=X'(x)$ und $E_y=Y'(y)$. Einsetzen:\n\n$$X'(x)\\cdot3y^2+Y'(y)\\cdot(-2x)=0$$\n\nAlles mit $x$ nach links, alles mit $y$ nach rechts:\n\n$$\\frac{X'(x)}{2x}=\\frac{Y'(y)}{3y^2}=\\lambda$$\n\nLinks steht nur $x$, rechts nur $y$, also sind beide Seiten konstant. Das ist derselbe Gedanke wie beim Produktansatz."
+      },
+      {
+       "titel": "a) Integrieren",
+       "text": "$X'=2\\lambda x$ gibt $X=\\lambda x^2$. $Y'=3\\lambda y^2$ gibt $Y=\\lambda y^3$. Eine Konstante $\\lambda\\neq0$ darfst du frei wählen, am einfachsten $\\lambda=1$:\n\n$$E(x,y)=x^2+y^3$$\n\nProbe: $E_x\\,x'+E_y\\,y'=2x\\cdot3y^2+3y^2\\cdot(-2x)=0$."
+      },
+      {
+       "titel": "b) Wert von E benutzen",
+       "text": "Am Start ist $E(1,2)=1+8=9$. Auf der ganzen Bahn gilt also $x^2+y^3=9$.\n\nAuf der $x$-Achse ist $y=0$. Dann bleibt $x^2=9$, also $x=\\pm3$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 6):** Bedingung $E_xx'+E_yy'=0$ 1, Trennen mit Begründung 2, $E$ 1, b) 2.\n\n**Typische Fehler**\n\n- $x'$ und $y'$ vertauscht einsetzen: $E_x$ gehört zu $x'$\n- das Minus von $y'=-2x$ verlieren und $x^2-y^3$ angeben. Die Probe deckt das auf"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "E gegeben, passendes System bauen",
+     "aufgabe": "Gegeben ist $E(x,y)=x^3+e^{2y}$.\n\na) Gib ein System $x'=f(x,y)$, $y'=g(x,y)$ an, für das $E$ eine Erhaltungsgröße ist und bei dem nicht überall $f=g=0$ gilt. Weise es nach.\n\nb) Gib ein zweites, anderes System mit derselben Erhaltungsgröße an.\n\nc) Hat dein System aus a) Gleichgewichtspunkte?\n\nd) Wie kann eine Bahn laufen, auf der $E=1$ ist: Welche $x$-Werte kommen vor?",
+     "ergebnis": "a) zum Beispiel $x'=2e^{2y}$, $y'=-3x^2$\n\nb) zum Beispiel beide Seiten mit $-1$ malnehmen: $x'=-2e^{2y}$, $y'=3x^2$\n\nc) nein, $2e^{2y}$ ist nie null\n\nd) nur $x<1$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Umkehraufgabe: Nicht $E$ ist gesucht, sondern das System. So war es im Probezwischentest als Ankreuzfrage. Der Schlüssel ist die Bedingung $E_x\\,f+E_y\\,g=0$. Sie ist erfüllt, wenn $(f,g)$ senkrecht auf $(E_x,E_y)$ steht."
+      },
+      {
+       "titel": "a) Partielle Ableitungen",
+       "text": "$$E_x=3x^2,\\quad E_y=2e^{2y}$$\n\nEinen senkrechten Vektor bekommst du, indem du die Einträge vertauschst und ein Vorzeichen umdrehst: $f=E_y$, $g=-E_x$.\n\n$$x'=2e^{2y},\\quad y'=-3x^2$$\n\nNachweis:\n\n$$E_x\\,f+E_y\\,g=3x^2\\cdot2e^{2y}-2e^{2y}\\cdot3x^2=0$$"
+      },
+      {
+       "titel": "b) Weitere Systeme",
+       "text": "Multiplizierst du $f$ und $g$ mit derselben Zahl oder derselben Funktion $h(x,y)$, bleibt die Summe null. Zum Beispiel $h=-1$: dieselben Bahnen, rückwärts durchlaufen. Deshalb können in einer Ankreuzfrage auch Vielfache richtig sein."
+      },
+      {
+       "titel": "c) Gleichgewichtspunkte",
+       "text": "Dafür müssten $2e^{2y}=0$ **und** $-3x^2=0$ sein. Eine e-Funktion ist nie null. Also gibt es keinen Gleichgewichtspunkt."
+      },
+      {
+       "titel": "d) Schranke aus der e-Funktion",
+       "text": "$x^3+e^{2y}=1$, also $x^3=1-e^{2y}$. Weil $e^{2y}>0$ ist, gilt $x^3<1$ und damit $x<1$. Nach unten gibt es keine Grenze, weil $e^{2y}$ beliebig groß werden kann."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 6):** a) 3, b) 1, c) 1, d) 1.\n\n**Typische Fehler**\n\n- $f=E_x$, $g=E_y$ nehmen. Dann ist $E_xf+E_yg=E_x^2+E_y^2$, das ist nicht null\n- beide Vorzeichen gleich lassen\n- bei $e^{2y}$ die innere Ableitung 2 vergessen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "E nachprüfen: Pendel und größter Ausschlag",
+     "aufgabe": "Ein reibungsfreies Pendel mit Winkel $\\varphi(t)$ erfüllt $\\varphi''=-4\\sin\\varphi$.\n\na) Schreibe die DGL als System für $x=\\varphi$, $y=\\varphi'$.\n\nb) Zeige, dass $E(x,y)=\\frac{y^2}{2}-4\\cos x$ eine Erhaltungsgröße ist.\n\nc) Das Pendel startet bei $\\varphi(0)=0$ mit $\\varphi'(0)=2$. Wie groß wird der Winkel höchstens?\n\nd) Ab welcher Startgeschwindigkeit $\\varphi'(0)>0$ bei $\\varphi(0)=0$ überschlägt sich das Pendel?\n\ne) Mit Reibung lautet die DGL $\\varphi''=-4\\sin\\varphi-d\\,\\varphi'$ mit $d>0$. Ist $E$ noch eine Erhaltungsgröße?",
+     "ergebnis": "a) $x'=y$, $y'=-4\\sin x$\n\nc) $\\varphi_{\\max}=\\frac{\\pi}{3}$\n\nd) für $\\varphi'(0)>4$\n\ne) nein, $E$ nimmt ab: $\\frac{d}{dt}E=-d\\,y^2\\le0$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Hier spielen zusammen: Umschreiben als System, Erhaltungsgröße und ein Argument ohne Lösungsformel. Die Pendelgleichung kannst du nicht elementar lösen. Mit $E$ beantwortest du die Fragen trotzdem. $E$ ist die Energie: $\\frac{y^2}{2}$ ist die Bewegungsenergie, $-4\\cos x$ die Lageenergie."
+      },
+      {
+       "titel": "a) Als System",
+       "text": "$x=\\varphi$ gibt $x'=\\varphi'=y$. $y=\\varphi'$ gibt $y'=\\varphi''=-4\\sin\\varphi$:\n\n$$x'=y,\\quad y'=-4\\sin x$$"
+      },
+      {
+       "titel": "b) Nachweis",
+       "text": "$$E_x=4\\sin x,\\quad E_y=y$$\n\n$$\\begin{aligned}E_x\\,x'+E_y\\,y'&=4\\sin x\\cdot y+y\\cdot(-4\\sin x)\\\\&=0\\end{aligned}$$\n\nAlso ist $E$ entlang jeder Lösung konstant."
+      },
+      {
+       "titel": "c) Größter Winkel",
+       "text": "Start in $(0,2)$: $E(0,2)=\\frac{4}{2}-4\\cdot1=-2$.\n\nAm größten Ausschlag steht das Pendel kurz still, also $y=0$. Dort gilt $-4\\cos x=-2$, also $\\cos x=\\frac12$ und\n\n$$x=\\frac{\\pi}{3}\\quad(60^\\circ)$$"
+      },
+      {
+       "titel": "d) Überschlag",
+       "text": "Überschlagen heißt: Das Pendel kommt oben bei $x=\\pi$ mit Schwung an. Oben ist $E(\\pi,y)=\\frac{y^2}{2}+4$.\n\nDamit dort noch $y\\neq0$ ist, muss $E>4$ sein. Am Start ist $E(0,y)=\\frac{y^2}{2}-4$. Also\n\n$$\\frac{y^2}{2}-4>4\\quad\\Rightarrow\\quad y^2>16\\quad\\Rightarrow\\quad y>4$$\n\nFür genau $y=4$ nähert es sich der oberen Lage, erreicht sie aber nie: Dort ist ein Gleichgewichtspunkt, und Lösungen kreuzen sich nicht."
+      },
+      {
+       "titel": "e) Mit Reibung",
+       "text": "Jetzt ist $y'=-4\\sin x-dy$. Also\n\n$$E_x\\,y+E_y\\,(-4\\sin x-dy)=-d\\,y^2$$\n\nDas ist nicht null, sondern $\\le0$. $E$ ist keine Erhaltungsgröße mehr, sie nimmt ab. Das Pendel verliert Energie und kommt zur Ruhe."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 6):** a) 1, b) 1, c) 2, d) 1, e) 1.\n\n**Typische Fehler**\n\n- Ableitung von $-4\\cos x$ ist $+4\\sin x$, nicht $-4\\sin x$\n- in c) den größten Winkel bei $y=2$ suchen statt bei $y=0$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Ansatz mit Parametern, dann DGL lösen",
+     "aufgabe": "a) Gegeben ist das System $x'=6y\\,e^{xy}$, $y'=-e^{xy}$. Bestimme mit dem Ansatz $E(x,y)=ay^2+bx$ eine Erhaltungsgröße mit $\\nabla E\\neq\\vec 0$ überall. Hat das System Gleichgewichtspunkte?\n\nb) Gegeben ist das System $x'=y$, $y'=y^2$. Für welches $k\\in\\mathbb{R}$ ist $F(x,y)=y^2e^{kx}$ eine Erhaltungsgröße?\n\nc) Benutze $F$ aus b), um die Lösung mit $x(0)=0$, $y(0)=1$ zu bestimmen. Wie groß ist ihr maximales Existenzintervall?",
+     "ergebnis": "a) $E=3y^2+x$ (oder ein Vielfaches); keine Gleichgewichtspunkte\n\nb) $k=-2$\n\nc) $x(t)=-\\ln(1-t)$, $y(t)=\\frac{1}{1-t}$ auf $]-\\infty,1[$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Hier spielen zusammen: Erhaltungsgröße, gemeinsamer e-Faktor und eine separable DGL. Eine Erhaltungsgröße spart dir eine Unbekannte: Aus zwei gekoppelten DGL wird eine einzige."
+      },
+      {
+       "titel": "a) Parameter bestimmen",
+       "text": "$E=ay^2+bx$ hat $E_x=b$, $E_y=2ay$. Bedingung:\n\n$$b\\cdot6y\\,e^{xy}+2ay\\cdot(-e^{xy})=0$$\n\n$$\\begin{aligned}&6by\\,e^{xy}-2ay\\,e^{xy}\\\\&\\quad=2y\\,e^{xy}\\,(3b-a)\\end{aligned}$$\n\nDas muss für alle $x,y$ null sein, also $a=3b$. Mit $b=1$, $a=3$:\n\n$$E(x,y)=3y^2+x$$\n\n$E_x=1$ ist nie null, also ist $\\nabla E$ nirgends der Nullvektor. Der Faktor $e^{xy}$ steht in beiden Gleichungen und kürzt sich: Er ändert nur das Tempo, nicht die Bahn.\n\nGleichgewichtspunkte gibt es nicht, weil $-e^{xy}$ nie null ist."
+      },
+      {
+       "titel": "b) k bestimmen",
+       "text": "$F=y^2e^{kx}$: $F_x=ky^2e^{kx}$ und $F_y=2ye^{kx}$.\n\n$$\\begin{aligned}&ky^2e^{kx}\\cdot y+2ye^{kx}\\cdot y^2\\\\&\\quad=(k+2)\\,y^3e^{kx}\\end{aligned}$$\n\nNull für alle $x,y$ nur bei $k=-2$, also\n\n$$F(x,y)=y^2e^{-2x}$$"
+      },
+      {
+       "titel": "c) Zwei DGL werden eine",
+       "text": "Am Start ist $F(0,1)=1$. Also gilt immer $y^2e^{-2x}=1$, das heißt $y^2=e^{2x}$. Wegen $y(0)=1>0$ bleibt die positive Wurzel:\n\n$$y=e^{x}$$\n\nEingesetzt in $x'=y$ entsteht eine separable DGL: $x'=e^{x}$ mit $x(0)=0$."
+      },
+      {
+       "titel": "c) Separable DGL lösen",
+       "text": "$$\\int e^{-x}\\,dx=\\int1\\,dt\\quad\\Rightarrow\\quad-e^{-x}=t+C$$\n\n$x(0)=0$ gibt $C=-1$. Also $e^{-x}=1-t$ und\n\n$$x(t)=-\\ln(1-t),\\quad y(t)=e^{x(t)}=\\frac{1}{1-t}$$\n\nDer Logarithmus braucht $1-t>0$. Das Intervall ist $]-\\infty,1[$: Bei $t=1$ läuft die Lösung nach unendlich."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe:** $x'=\\frac{1}{1-t}=y$ und $y'=\\frac{1}{(1-t)^2}=y^2$. Passt.\n\n**Punkte (von 6):** a) 2, b) 1, c) 3.\n\n**Typische Fehler**\n\n- bei $F_x$ den Faktor $k$ vergessen\n- das Vorzeichen der Wurzel nicht mit dem Startwert begründen\n- als Intervall $\\mathbb{R}\\setminus\\{1\\}$ angeben. Es muss zusammenhängend sein und $t_0=0$ enthalten"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Energie zu x'' und Stabilität aus E",
+     "aufgabe": "Eine Masse an einer Feder erfüllt $x''=-2x-4x^3$. Schreibe $v=x'$.\n\na) Bestimme eine Erhaltungsgröße der Form $E(x,v)=\\frac{v^2}{2}+\\varphi(x)$.\n\nb) Die Masse startet in $x(0)=0$ mit $v(0)=2$. Wie weit schwingt sie höchstens aus?\n\nc) Was sagt der Stabilitätssatz (Eigenwerte der Jacobi-Matrix) über den Gleichgewichtspunkt $(0,0)$?\n\nd) Was folgt aus der Erhaltungsgröße für die Stabilität von $(0,0)$?",
+     "ergebnis": "a) $E=\\frac{v^2}{2}+x^2+x^4$\n\nb) bis $|x|=1$\n\nc) nichts: Eigenwerte $\\pm\\sqrt2\\,i$, Realteil 0, System nichtlinear\n\nd) $(0,0)$ ist stabil, aber nicht asymptotisch stabil",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Hier spielen zusammen: Erhaltungsgröße, Jacobi-Matrix und der Grenzfall „Realteil null“. Genau dort, wo der Stabilitätssatz schweigt, hilft die Energie weiter."
+      },
+      {
+       "titel": "a) Energie bauen",
+       "text": "Als System: $x'=v$, $v'=-2x-4x^3$. Bedingung:\n\n$$E_x\\,x'+E_v\\,v'=\\varphi'(x)\\,v+v\\,(-2x-4x^3)=0$$\n\n$v$ ausklammern: $\\varphi'(x)=2x+4x^3$. Integrieren:\n\n$$\\varphi(x)=x^2+x^4$$\n\n**Merke:** Bei $x''=-k(x)$ ist $\\varphi$ die Stammfunktion von $k$."
+      },
+      {
+       "titel": "b) Größter Ausschlag",
+       "text": "Am Start: $E=\\frac{2^2}{2}+0=2$. Beim größten Ausschlag ist $v=0$:\n\n$$x^2+x^4=2$$\n\nMit $z=x^2$: $z^2+z-2=0$, also $z=1$ oder $z=-2$. Nur $z=1$ passt, weil $z=x^2\\ge0$. Also $x=\\pm1$."
+      },
+      {
+       "titel": "c) Stabilitätssatz",
+       "text": "$$J=\\begin{pmatrix}0&1\\\\-2-12x^2&0\\end{pmatrix}$$\n\n$$J(0,0)=\\begin{pmatrix}0&1\\\\-2&0\\end{pmatrix}$$\n\n$\\lambda^2+2=0$, also $\\lambda=\\pm\\sqrt2\\,i$. Der Realteil ist 0 und das System ist **nichtlinear**. Dann macht der Satz keine Aussage. „Stabil“ wäre hier falsch begründet."
+      },
+      {
+       "titel": "d) Stabilität aus E",
+       "text": "$E$ hat in $(0,0)$ den Wert 0 und ist überall sonst positiv: ein echtes Minimum. Auf der Bahn ist $E$ konstant. Startest du nah bei $(0,0)$, dann ist $E$ klein und bleibt klein. Dann bleiben auch\n\n$$x^2\\le E\\quad\\text{und}\\quad\\frac{v^2}{2}\\le E$$\n\nklein. Das heißt **stabil**.\n\nAsymptotisch stabil ist der Punkt nicht: Dafür müsste die Lösung gegen $(0,0)$ laufen und $E$ gegen 0 gehen. $E$ bleibt aber auf dem Startwert."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 6):** a) 2, b) 1, c) 2, d) 1.\n\n**Typische Fehler**\n\n- $\\varphi(x)=-x^2-x^4$: Das Minus aus $x''=-k(x)$ doppelt gezählt\n- in c) „Zentrum, also stabil“ schreiben. Das gilt nur für lineare Systeme"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Räuber-Beute: Mittelwerte und Gift",
+     "aufgabe": "$x(t)>0$ ist eine Beutepopulation, $y(t)>0$ die Zahl der Räuber (in Hundert):\n\n$$x'=4x-2xy,\\quad y'=xy-3y$$\n\na) Bestimme alle Gleichgewichtspunkte mit $x,y\\ge0$.\n\nb) Zeige, dass $E=3\\ln x+4\\ln y-x-2y$ für $x,y>0$ eine Erhaltungsgröße ist.\n\nc) Die Lösungen sind periodisch mit einer Periode $T$. Berechne die Mittelwerte von $x$ und $y$ über eine Periode.\n\nd) Ein Gift tötet zusätzlich pro Zeiteinheit den Anteil 1 von **beiden** Arten, es kommen also die Terme $-x$ und $-y$ dazu. Wie ändern sich die Mittelwerte? Warum ist das überraschend?",
+     "ergebnis": "a) $(0,0)$ und $(3,2)$\n\nc) $\\bar x=3$, $\\bar y=2$ (genau der Gleichgewichtspunkt)\n\nd) $\\bar x=4$, $\\bar y=\\frac32$: mehr Beute, weniger Räuber",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Das Lotka-Volterra-Modell. $4x$: Beute wächst von selbst. $-2xy$: Begegnungen kosten Beute. $xy$: Begegnungen ernähren Räuber. $-3y$: Räuber sterben ohne Futter. Hier spielen Gleichgewichtspunkte, Erhaltungsgröße und ein Integraltrick zusammen."
+      },
+      {
+       "titel": "a) Gleichgewichtspunkte",
+       "text": "Ausklammern: $x(4-2y)=0$ und $y(x-3)=0$.\n\n- $x=0$: Dann muss $-3y=0$ sein, also $(0,0)$.\n- $y=2$: Dann muss $x=3$ sein, also $(3,2)$.\n\nImmer prüfen, ob **beide** Gleichungen erfüllt sind. $(0,2)$ und $(3,0)$ fallen deshalb weg."
+      },
+      {
+       "titel": "b) Erhaltungsgröße prüfen",
+       "text": "$$E_x=\\frac3x-1,\\quad E_y=\\frac4y-2$$\n\n$$\\begin{aligned}E_x\\,x'&=\\frac{3-x}{x}\\cdot x(4-2y)\\\\&=(3-x)(4-2y)\\end{aligned}$$\n\n$$\\begin{aligned}E_y\\,y'&=\\frac{4-2y}{y}\\cdot y(x-3)\\\\&=(4-2y)(x-3)\\end{aligned}$$\n\nDie Summe ist null, weil $(3-x)=-(x-3)$ ist."
+      },
+      {
+       "titel": "c) Mittelwerte",
+       "text": "Teile die erste DGL durch $x$: $\\frac{x'}{x}=4-2y$. Links steht die Ableitung von $\\ln x$. Integriere über eine Periode:\n\n$$\\ln x(T)-\\ln x(0)=4T-2\\int_0^Ty\\,dt$$\n\nWegen der Periode ist $x(T)=x(0)$, links steht also 0:\n\n$$\\bar y=\\frac1T\\int_0^Ty\\,dt=\\frac42=2$$\n\nGenauso mit $\\frac{y'}{y}=x-3$: $\\bar x=3$."
+      },
+      {
+       "titel": "d) Mit Gift",
+       "text": "$x'=4x-x-2xy=3x-2xy$ und $y'=xy-3y-y=xy-4y$. Gleiche Rechnung mit neuen Zahlen:\n\n$$\\bar y=\\frac32,\\quad\\bar x=4$$\n\nÜberraschend: Obwohl das Gift beide tötet, gibt es im Mittel **mehr** Beute. Der Grund steht in den Gleichungen: Die Räuber sterben jetzt schneller und brauchen mehr Beute, um sich zu halten (4 statt 3). Die Beute wächst langsamer und verträgt nur noch weniger Räuber ($\\frac32$ statt 2). Wer Schädlinge (Beute) mit Gift bekämpft, das auch ihre Fressfeinde trifft, hilft ihnen also."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 6):** a) 1, b) 2, c) 2, d) 1.\n\n**Typische Fehler**\n\n- Mittelwerte vertauschen: Die **erste** Gleichung liefert $\\bar y$, die zweite $\\bar x$\n- in d) nur die Beutegleichung ändern\n- Allgemein bei $x'=ax-bxy$, $y'=cxy-dy$: $\\bar x=\\frac dc$, $\\bar y=\\frac ab$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Phasenbahnen als Niveaulinien lesen",
+     "aufgabe": "Für das System $x'=2y$, $y'=4x-4x^3$ zeigt das Bild einige Phasenbahnen (Pfeile fehlen absichtlich).\n\n![Phasenbahnen mit vier Kurven A bis D: eine große Kurve außen, eine liegende Acht, eine kleine Kurve rechts und eine kleine Kurve links](img/k2b-bahnen-frage.svg)\n\na) Zeige, dass $E=x^4-2x^2+y^2$ eine Erhaltungsgröße ist. Was haben die Kurven im Bild mit $E$ zu tun?\n\nb) Bestimme die Gleichgewichtspunkte.\n\nc) Auf welcher Kurve (A bis D) läuft die Lösung, die in $(0,1)$ startet? Auf welcher die mit Start in $(1,\\tfrac{1}{\\sqrt2})$?\n\nd) In welche Richtung werden die Kurven durchlaufen?\n\ne) Was passiert mit der Lösung, die in $(\\sqrt2,0)$ startet, für $t\\to\\infty$?",
+     "ergebnis": "b) $(0,0)$, $(1,0)$, $(-1,0)$\n\nc) Start $(0,1)$: Kurve A ($E=1$). Start $(1,\\frac1{\\sqrt2})$: Kurve C ($E=-\\frac12$, rechts)\n\nd) im Uhrzeigersinn um $(1,0)$ und $(-1,0)$: oben nach rechts, unten nach links\n\ne) sie läuft auf der Acht (Kurve B) gegen $(0,0)$, erreicht den Punkt aber nie",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Phasenbahnen sind Niveaulinien der Erhaltungsgröße. Wer $E$ am Startpunkt ausrechnet, weiß, auf welcher Kurve die Lösung läuft. Die Richtung liefert dann die DGL selbst."
+      },
+      {
+       "titel": "a) E prüfen",
+       "text": "$$E_x=4x^3-4x,\\quad E_y=2y$$\n\n$$\\begin{aligned}&E_x\\,x'+E_y\\,y'\\\\&=(4x^3-4x)\\,2y+2y\\,(4x-4x^3)\\\\&=0\\end{aligned}$$\n\nAuf jeder Bahn ist $E$ konstant. Jede Kurve im Bild gehört also zu einem festen Wert von $E$."
+      },
+      {
+       "titel": "b) Gleichgewichtspunkte",
+       "text": "$2y=0$ gibt $y=0$. $4x-4x^3=4x(1-x^2)=0$ gibt $x=0$, $x=1$, $x=-1$. Also $(0,0)$, $(1,0)$, $(-1,0)$.\n\nIm Bild: $(0,0)$ ist der Kreuzungspunkt der Acht, die beiden anderen liegen in der Mitte der kleinen Kurven."
+      },
+      {
+       "titel": "c) Startpunkte zuordnen",
+       "text": "$E(0,1)=1$. Das ist größer als $E(0,0)=0$, also liegt die Kurve außerhalb der Acht: **A**.\n\n$E(1,\\frac{1}{\\sqrt2})=1-2+\\frac12=-\\frac12$. Das liegt zwischen dem kleinsten Wert $E(1,0)=-1$ und 0, also eine kleine Kurve. Weil der Start rechts bei $x=1$ liegt: **C**. Auf D hat $E$ denselben Wert, aber die Bahn kann nicht durch die Acht springen."
+      },
+      {
+       "titel": "d) Laufrichtung",
+       "text": "$x'=2y$: In der oberen Hälfte ($y>0$) wächst $x$, die Bewegung geht nach rechts. Unten geht sie nach links. Das ist im Uhrzeigersinn. Ein einziger Punkt reicht für diese Entscheidung.\n\n![Dieselben Phasenbahnen mit Pfeilen: oben nach rechts, unten nach links, Gleichgewichtspunkte als Punkte](img/k2b-bahnen-loesung.svg)"
+      },
+      {
+       "titel": "e) Start auf der Acht",
+       "text": "$E(\\sqrt2,0)=4-4+0=0$, derselbe Wert wie im Gleichgewichtspunkt $(0,0)$. Die Bahn ist die rechte Schleife der Acht (Kurve B).\n\nSie läuft auf $(0,0)$ zu. Ankommen kann sie in endlicher Zeit nicht: Durch $(0,0)$ geht schon die konstante Lösung, und Lösungen schneiden sich nicht. Also $(x,y)\\to(0,0)$ für $t\\to\\infty$.\n\nPasst das zur Stabilität? Die Jacobi-Matrix in $(0,0)$ ist\n\n$$\\begin{pmatrix}0&2\\\\4&0\\end{pmatrix}$$\n\nmit $\\lambda=\\pm2\\sqrt2$. Ein Sattel, also instabil. Er hat trotzdem eine Richtung, auf der Lösungen hineinlaufen."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 6):** a) 1, b) 1, c) 2, d) 1, e) 1.\n\n**Typische Fehler**\n\n- „Die Kurve geht durch $(0,0)$, also ist die Lösung irgendwann dort“\n- Laufrichtung raten statt $x'$ in einem Punkt auszurechnen\n- bei $(1,0)$ mit dem Satz „stabil“ begründen: Die Eigenwerte sind dort $\\pm4i$, der Satz schweigt. Erst $E$ (Minimum) zeigt, dass der Punkt stabil ist"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Infektionsmodell mit Parameter",
+     "aufgabe": "$x(t)\\in[0,1]$ ist der Anteil der Infizierten in einer Bevölkerung. Mit Ansteckungsrate $k>0$ und Heilungsrate $\\alpha>0$ gilt\n\n$$x'=k\\,x(1-x)-\\alpha x$$\n\na) Bestimme die Gleichgewichtspunkte in $[0,1]$ abhängig von $k$ und $\\alpha$.\n\nb) Untersuche ihre Stabilität für $k>\\alpha$.\n\nc) Löse die DGL für $k=2$, $\\alpha=1$, $x(0)=\\frac14$ und bestimme den Grenzwert für $t\\to\\infty$.\n\nd) Was passiert für $k<\\alpha$, was im Grenzfall $k=\\alpha$?",
+     "ergebnis": "a) $x=0$ immer; für $k>\\alpha$ zusätzlich $b=1-\\frac{\\alpha}{k}$\n\nb) $0$ instabil, $b$ asymptotisch stabil\n\nc) $$x(t)=\\frac{1}{2+2e^{-t}}$$ Grenzwert $\\frac12$\n\nd) In beiden Fällen geht $x(t)\\to0$, im Grenzfall aber nur langsam (kein e-Abfall)",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Das ist eine verkleidete logistische DGL mit Parameter. Es spielen zusammen: konstante Lösungen, Stabilität in einer Dimension, Trennung der Variablen mit Partialbruchzerlegung und ein Grenzfall."
+      },
+      {
+       "titel": "a) Gleichgewichtspunkte",
+       "text": "$g(x)=kx(1-x)-\\alpha x$. Ausklammern:\n\n$$g(x)=x\\,(k-\\alpha-kx)=0$$\n\nAlso $x=0$ oder $x=\\frac{k-\\alpha}{k}=1-\\frac{\\alpha}{k}$. Der zweite Wert liegt nur für $k>\\alpha$ im Bereich $]0,1[$. Für $k\\le\\alpha$ bleibt allein $x=0$."
+      },
+      {
+       "titel": "b) Stabilität in einer Dimension",
+       "text": "Die „Jacobi-Matrix“ ist hier nur die Zahl $g'(x)=k-\\alpha-2kx$.\n\n- $g'(0)=k-\\alpha>0$: instabil. Schon wenige Infizierte lösen eine Welle aus.\n- $g'(b)=k-\\alpha-2(k-\\alpha)=-(k-\\alpha)$, das ist negativ: asymptotisch stabil.\n\n![Zwei Kurven von x' über x: für k größer alpha zwei Nullstellen mit Pfeilen hin zur rechten, für k kleiner alpha nur die Nullstelle 0 mit Pfeilen dorthin](img/k2b-infektion.svg)"
+      },
+      {
+       "titel": "c) Trennen mit Partialbruchzerlegung",
+       "text": "$k=2$, $\\alpha=1$: $x'=2x\\,(1-x)-x=x\\,(1-2x)$. Für $0<x<\\frac12$:\n\n$$\\frac{1}{x\\,(1-2x)}=\\frac1x+\\frac{2}{1-2x}$$\n\nIntegrieren (beim zweiten Bruch hebt sich die 2 mit der inneren Ableitung $-2$ weg, das Minus bleibt):\n\n$$\\ln x-\\ln(1-2x)=t+c$$\n\n$$\\frac{x}{1-2x}=K\\,e^{t}$$"
+      },
+      {
+       "titel": "c) Auflösen",
+       "text": "$x(0)=\\frac14$ gibt $K=\\frac{1/4}{1-1/2}=\\frac12$. Nach $x$ auflösen:\n\n$$x=\\tfrac12e^{t}(1-2x)\\quad\\Rightarrow\\quad x\\,(1+e^{t})=\\tfrac12e^{t}$$\n\n$$x(t)=\\frac{e^{t}}{2(1+e^{t})}=\\frac{1}{2+2e^{-t}}$$\n\nFür $t\\to\\infty$ geht $e^{-t}\\to0$, also $x\\to\\frac12$. Das ist genau $1-\\frac{\\alpha}{k}=\\frac12$. Die Hälfte der Bevölkerung bleibt dauerhaft infiziert."
+      },
+      {
+       "titel": "d) Kleines k und Grenzfall",
+       "text": "$k<\\alpha$: Einziger Gleichgewichtspunkt ist 0 mit $g'(0)=k-\\alpha<0$, also asymptotisch stabil. Die Krankheit stirbt aus.\n\n$k=\\alpha$: $x'=-kx^2$. Jetzt ist $g'(0)=0$, der Satz sagt nichts. Aber die DGL ist separabel. Mit $x(0)=\\frac12$ zum Beispiel ist\n\n$$x(t)=\\frac{1}{kt+2},\\quad x'=-k\\,x^2$$\n\nAuch das geht gegen 0, nur viel langsamer als eine e-Funktion."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 6):** a) 1, b) 2, c) 2, d) 1.\n\n**Typische Fehler**\n\n- beim Teilen durch $x$ die Lösung $x=0$ verlieren\n- $\\int\\frac{2}{1-2x}dx=+\\ln(1-2x)$: Das Minus der inneren Ableitung fehlt\n- im Grenzfall „keine Aussage“ schreiben und aufhören. Der Satz schweigt, die DGL lässt sich trotzdem lösen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK15",
+   "titel": "Wahr oder falsch, 5 Aussagen",
+   "gruppe": "Verstehen & Verknüpfen",
+   "info": "in 6 von 13 Klausuren · 10 P",
+   "rezept": "DR38",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Grundregeln aus fünf Kapiteln",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) Sind $x_1$ und $x_2$ Lösungen von $x'-3x=6$, dann ist auch $x_1+x_2$ eine Lösung.\n\nb) Jedes lineare System $\\vec x\\,'=A\\vec x$ hat mindestens einen Gleichgewichtspunkt.\n\nc) Die DGL $x'=x^2+t$ ist autonom.\n\nd) Für die Faltung gilt $t*1=\\frac{t^2}{2}$.\n\ne) $u(x,y)=x^3-3xy^2$ löst die PDE $u_{xx}+u_{yy}=0$.",
+     "ergebnis": "a) **falsch**: Einsetzen ergibt 12 statt 6, die DGL ist inhomogen\n\nb) **wahr**: $\\vec x=\\vec0$ erfüllt immer $A\\vec x=\\vec0$\n\nc) **falsch**: $t$ steht ausdrücklich auf der rechten Seite\n\nd) **wahr**: $\\int_0^t\\tau\\,d\\tau=\\frac{t^2}{2}$\n\ne) **wahr**: $u_{xx}=6x$, $u_{yy}=-6x$, Summe 0",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Lies zuerst, ob die Aussage etwas für **alle** Fälle behauptet oder nur, dass es **einen** Fall gibt. Gegen „alle“ reicht ein Gegenbeispiel. Für „es gibt“ reicht ein Beispiel."
+      },
+      {
+       "titel": "a) Falsch: Superposition braucht homogen",
+       "text": "Setze die Summe ein und sortiere:\n\n$$(x_1'-3x_1)+(x_2'-3x_2)=6+6=12$$\n\nVerlangt ist 6. Superposition gilt nur für lineare **homogene** DGL. Die **Differenz** $x_1-x_2$ löst dagegen $x'-3x=0$."
+      },
+      {
+       "titel": "b) Wahr: der Nullpunkt geht immer",
+       "text": "Gleichgewichtspunkt heißt $A\\vec x=\\vec0$. Das gilt für $\\vec x=\\vec0$ bei jeder Matrix $A$. Weitere gibt es nur, wenn $\\det A=0$ ist."
+      },
+      {
+       "titel": "c) Falsch: t steht auf der rechten Seite",
+       "text": "Autonom heißt: Die rechte Seite hängt nur von $x$ ab, nicht ausdrücklich von $t$. Hier steht $+t$. Autonom wäre zum Beispiel $x'=x^2+1$."
+      },
+      {
+       "titel": "d) Wahr: Falten mit 1 heißt integrieren",
+       "text": "Nenne das Ergebnis $h(t)$:\n\n$$h(t)=\\int_0^t\\tau\\cdot1\\,d\\tau=\\frac{t^2}{2}$$\n\nIm Bildbereich: $\\frac{1}{s^2}\\cdot\\frac1s=\\frac{1}{s^3}$, und dazu gehört $\\frac{t^2}{2}$. Beachte: $t*1$ ist nicht $t$."
+      },
+      {
+       "titel": "e) Wahr: einsetzen genügt",
+       "text": "Zweimal nach $x$ ableiten ($y$ ist dabei konstant): $u_{xx}=6x$. Zweimal nach $y$: $u_{yy}=-6x$.\n\n$$u_{xx}+u_{yy}=6x-6x=0$$"
+      },
+      {
+       "titel": "Merke",
+       "text": "Jede Aussage gibt 2 Punkte: 1 für das richtige Urteil **mit** passender Begründung, 1 für die saubere Rechnung. Ein bloßes „wahr“ bringt 0."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mindestordnung, Vielfache, Sattel",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) Es gibt eine lineare homogene DGL 3. Ordnung mit konstanten reellen Koeffizienten, die $x(t)=t\\sin2t$ als Lösung hat.\n\nb) $\\sin2t$ und $\\sin t\\cos t$ bilden ein Fundamentalsystem von $x''+4x=0$.\n\nc) Das Anfangswertproblem $x'=(x-1)\\,e^{tx}$, $x(0)=1$ hat genau eine Lösung.\n\nd) Das Phasenporträt zu $A=\\begin{pmatrix}1&3\\\\3&1\\end{pmatrix}$ zeigt einen Strudel.\n\ne) Es gibt eine stetige Funktion $f$ mit $f*f=t\\,e^{2t}$.",
+     "ergebnis": "a) **falsch**: nötig sind $\\pm2i$ je doppelt, also Ordnung 4\n\nb) **falsch**: $\\sin2t=2\\sin t\\cos t$, also linear abhängig\n\nc) **wahr**: rechte Seite glatt auf $\\mathbb{R}^2$; die Lösung ist $x=1$\n\nd) **falsch**: Eigenwerte $4$ und $-2$, also ein Sattel\n\ne) **wahr**: $f=e^{2t}$",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Bei Aussagen über lineare DGL hilft fast immer die Frage: Welche Nullstellen (mit Vielfachheit) gehören zu den genannten Funktionen?"
+      },
+      {
+       "titel": "a) Falsch: doppeltes Paar braucht Ordnung 4",
+       "text": "$\\sin2t$ gehört zu den Nullstellen $\\pm2i$. Der Faktor $t$ verlangt, dass sie doppelt vorkommen. Das sind vier Nullstellen, also mindestens Ordnung 4: $(\\lambda^2+4)^2=0$."
+      },
+      {
+       "titel": "b) Falsch: Vielfache voneinander",
+       "text": "Beide Funktionen lösen die DGL. Aber nach dem Additionstheorem ist\n\n$$\\sin2t=2\\sin t\\cos t$$\n\nDie eine ist ein Vielfaches der anderen. Ein Fundamentalsystem braucht zwei **unabhängige** Lösungen, zum Beispiel $\\sin2t$ und $\\cos2t$."
+      },
+      {
+       "titel": "c) Wahr: Satz anwenden, Lösung raten",
+       "text": "$G(t,x)=(x-1)e^{tx}$ ist stetig differenzierbar auf $\\mathbb{R}^2$. Nach dem Existenz- und Eindeutigkeitssatz gibt es genau eine maximale Lösung.\n\nMan kennt sie sogar: $x(t)=1$ für alle $t$, denn dann ist die rechte Seite 0 und $x'=0$."
+      },
+      {
+       "titel": "d) Falsch: Vorzeichen der Determinante",
+       "text": "$$\\det\\begin{pmatrix}1&3\\\\3&1\\end{pmatrix}=1-9=-8$$\n\nNegative Determinante heißt: ein positiver und ein negativer Eigenwert, also ein **Sattel**. Genauer: $(1-\\lambda)^2=9$ gibt $\\lambda=4$ und $\\lambda=-2$. Ein Strudel braucht komplexe Eigenwerte."
+      },
+      {
+       "titel": "e) Wahr: Beispiel im Bildbereich finden",
+       "text": "Im Bildbereich: $F(s)^2=\\frac{1}{(s-2)^2}$. Also passt $F=\\frac{1}{s-2}$, das ist $f=e^{2t}$. Probe:\n\n$$\\int_0^te^{2(t-\\tau)}\\,e^{2\\tau}\\,d\\tau=e^{2t}\\int_0^t1\\,d\\tau=t\\,e^{2t}$$\n\nBei „es gibt“ reicht dieses eine Beispiel."
+      },
+      {
+       "titel": "Merke",
+       "text": "**Schnelltest 2x2:** $\\det A<0$ bedeutet immer Sattel. Das spart dir die Eigenwerte."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Resonanz, Erhaltung, Realteil null",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) $x''-4x=t\\,e^{2t}$ hat eine Lösung der Form $(At^2+Bt)\\,e^{2t}$.\n\nb) $x''+x'=2t$ hat eine Lösung der Form $At+B$.\n\nc) $E(x,y)=x^2+4y^2$ ist eine Erhaltungsgröße von $x'=4y$, $y'=-x$.\n\nd) $\\mathcal{L}[t\\,e^{t}]=\\mathcal{L}[t]\\cdot\\mathcal{L}[e^{t}]$\n\ne) Hat die Jacobi-Matrix in einem Gleichgewichtspunkt eines nichtlinearen Systems die Eigenwerte $\\pm3i$, dann ist der Punkt stabil.",
+     "ergebnis": "a) **wahr**: $2$ ist einfache Nullstelle, also Faktor $t$: $A=\\frac18$, $B=-\\frac1{16}$\n\nb) **falsch**: $0$ ist Nullstelle; $x'=A$ wäre gleich $2t$\n\nc) **wahr**: $2x\\cdot4y+8y\\cdot(-x)=0$\n\nd) **falsch**: links $\\frac{1}{(s-1)^2}$, rechts $\\frac{1}{s^2(s-1)}$\n\ne) **falsch**: Realteil 0: Der Satz macht keine Aussage, es gibt instabile Beispiele",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Bei „hat eine Lösung der Form …“ prüfst du zuerst, ob die Störfunktion selbst homogene Lösung ist. Dann fehlt oft ein Faktor $t$."
+      },
+      {
+       "titel": "a) Wahr: richtiger Ansatz bei Resonanz",
+       "text": "$\\lambda^2-4=0$ hat die Nullstellen $\\pm2$. Die Störfunktion gehört zu $\\lambda=2$, einfach. Der normale Ansatz $(At+B)e^{2t}$ bekommt also einen Faktor $t$.\n\nMit $x=p(t)e^{2t}$ bleibt $p''+4p'=t$, also $2A+4(2At+B)=t$. Daraus $A=\\frac18$, $B=-\\frac1{16}$.\n\n$$\\begin{aligned}x(t)&=\\left(\\frac{t^2}{8}-\\frac{t}{16}\\right)e^{2t}\\\\x''-4x&=t\\,e^{2t}\\end{aligned}$$"
+      },
+      {
+       "titel": "b) Falsch: die Nullstelle 0 macht Resonanz",
+       "text": "Einsetzen: $x''=0$, $x'=A$. Es müsste $A=2t$ gelten, unmöglich für eine Konstante.\n\nGrund: $\\lambda^2+\\lambda=\\lambda(\\lambda+1)$ hat die Nullstelle 0, und ein Polynom gehört zu $e^{0t}$. Also Faktor $t$: $x=t^2-2t$ ist eine Lösung, denn $x''+x'=2+2t-2=2t$."
+      },
+      {
+       "titel": "c) Wahr: Bedingung einsetzen",
+       "text": "$$E_x\\,x'+E_y\\,y'=2x\\cdot4y+8y\\cdot(-x)=0$$\n\nDie Bahnen liegen auf Ellipsen $x^2+4y^2=$ konstant."
+      },
+      {
+       "titel": "d) Falsch: Produkt im Zeitbereich ist nicht Produkt im Bildbereich",
+       "text": "Links: Dämpfungssatz, $\\mathcal{L}[te^{t}]=\\frac{1}{(s-1)^2}$. Rechts: $\\frac{1}{s^2}\\cdot\\frac{1}{s-1}$. Für $s=2$ ist das links 1 und rechts $\\frac14$.\n\nDas Produkt rechts gehört zur **Faltung** $t*e^{t}$."
+      },
+      {
+       "titel": "e) Falsch: der Satz schweigt",
+       "text": "Beim **linearen** System wäre es wahr. Beim nichtlinearen entscheidet bei Realteil 0 der Rest, den die Linearisierung weglässt.\n\nGegenbeispiel: $x'=3y+x^3$, $y'=-3x+y^3$ hat in $(0,0)$ die Eigenwerte $\\pm3i$. Für den Abstand $r^2=x^2+y^2$ gilt\n\n$$2x\\,x'+2y\\,y'=2x^4+2y^4$$\n\nDas ist positiv, die Lösungen laufen weg. Der Punkt ist instabil."
+      },
+      {
+       "titel": "Merke",
+       "text": "„Keine Aussage möglich“ ist etwas anderes als „instabil“. Die Aussage in e) ist falsch, weil sie eine Sicherheit behauptet, die es nicht gibt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wie viele Lösungen gibt es?",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) $x''+x=0$ mit $x(0)=0$ und $x(\\pi)=0$ hat nur die Lösung $x=0$.\n\nb) $x'''+x'=t$ mit $x(0)=0$ und $x'(0)=1$ hat genau eine Lösung.\n\nc) $u(x,t)=e^{2x+3t}$ löst $u_t=u_x+u$.\n\nd) Sind $x_1$ und $x_2$ zwei Lösungen von $x'=a(t)\\,x+b(t)$, dann löst $x_1-x_2$ die DGL $x'=a(t)\\,x$.\n\ne) $x'=\\sqrt{|x|}$ mit $x(0)=4$ hat in jeder kleinen Umgebung von $t=0$ mehrere Lösungen.",
+     "ergebnis": "a) **falsch**: auch $x=C\\sin t$ für jedes $C$\n\nb) **falsch**: 3. Ordnung braucht drei Werte, also unendlich viele Lösungen\n\nc) **wahr**: $u_t=3u$ und $u_x+u=2u+u=3u$\n\nd) **wahr**: $b(t)$ hebt sich beim Abziehen weg\n\ne) **falsch**: bei $x=4$ ist $\\sqrt{x}$ glatt, der Satz garantiert genau eine",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Zähle zuerst die Bedingungen: Eine DGL $n$-ter Ordnung braucht $n$ Werte **an einer Stelle**. Werte an verschiedenen Stellen sind ein Randwertproblem, dafür gilt der Eindeutigkeitssatz nicht."
+      },
+      {
+       "titel": "a) Falsch: Randwertproblem",
+       "text": "Allgemein $x=A\\cos t+B\\sin t$. $x(0)=0$ gibt $A=0$. $x(\\pi)=B\\sin\\pi=0$ gilt für jedes $B$. Es gibt unendlich viele Lösungen.\n\nDas ist kein Widerspruch zum Eindeutigkeitssatz: Der gilt für $x(0)$ und $x'(0)$."
+      },
+      {
+       "titel": "b) Falsch: ein Anfangswert fehlt",
+       "text": "Für eine DGL 3. Ordnung brauchst du $x(0)$, $x'(0)$ und $x''(0)$. Hier fehlt $x''(0)$. Zu jeder Zahl $x''(0)$ gehört eine eigene Lösung, also gibt es unendlich viele."
+      },
+      {
+       "titel": "c) Wahr: Kettenregel und einsetzen",
+       "text": "$$u_t=3u,\\quad u_x+u=2u+u=3u$$\n\nBeide Seiten sind gleich."
+      },
+      {
+       "titel": "d) Wahr: Differenz löst die homogene DGL",
+       "text": "$$\\begin{aligned}x_1'-x_2'&=a\\,x_1+b-(a\\,x_2+b)\\\\&=a\\,(x_1-x_2)\\end{aligned}$$\n\nDaraus folgt die Struktur $x=x_h+x_p$: Zwei Lösungen unterscheiden sich immer nur um eine homogene Lösung."
+      },
+      {
+       "titel": "e) Falsch: auf den Startpunkt kommt es an",
+       "text": "$\\sqrt{|x|}$ ist nur bei $x=0$ nicht differenzierbar. Der Startwert ist 4. Auf dem Gebiet $x>0$ ist $G(t,x)=\\sqrt{x}$ stetig differenzierbar, also gibt es dort genau eine Lösung.\n\nSie lautet $x(t)=\\left(\\frac t2+2\\right)^2$, mit $x'(t)=\\frac t2+2$. Probleme gäbe es nur beim Startwert 0."
+      },
+      {
+       "titel": "Merke",
+       "text": "Bei jeder Begründung mit dem Existenz- und Eindeutigkeitssatz gehören drei Dinge hin: die Funktion $G$, das Gebiet, auf dem sie glatt ist, und dass der Startpunkt darin liegt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Vielfachheit und Vorzeichen der Eigenwerte",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) Ist $0$ ein Eigenwert von $A$, dann ist $\\vec0$ für $\\vec x\\,'=A\\vec x$ instabil.\n\nb) Hat eine 2x2-Matrix einen doppelten Eigenwert, dann braucht man immer einen Hauptvektor.\n\nc) Ist $A$ eine reelle 2x2-Matrix mit $\\det A<0$, dann ist $\\vec0$ für $\\vec x\\,'=A\\vec x$ instabil.\n\nd) $(0,0)$ ist ein asymptotisch stabiler Gleichgewichtspunkt von $x'=-x+y^2$, $y'=-2y\\,e^{x}$.\n\ne) Das System $x'=x\\,(y^2+1)$, $y'=-y\\,e^{x}$ hat genau einen Gleichgewichtspunkt.",
+     "ergebnis": "a) **falsch**: $A=\\begin{pmatrix}0&0\\\\0&-1\\end{pmatrix}$ ist stabil\n\nb) **falsch**: $2I$ hat zwei unabhängige Eigenvektoren\n\nc) **wahr**: ein Eigenwert ist positiv, denn $\\det A=\\lambda_1\\lambda_2<0$\n\nd) **wahr**: Jacobi-Matrix in $(0,0)$ hat die Eigenwerte $-1$ und $-2$\n\ne) **wahr**: $y^2+1$ und $e^{x}$ sind nie null, also nur $(0,0)$",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Zeichne dir bei Stabilitätsaussagen zuerst die drei Schubladen: alle Realteile negativ, einer positiv, Grenzfall mit Realteil 0."
+      },
+      {
+       "titel": "a) Falsch: Grenzfall braucht die Vielfachheiten",
+       "text": "Gegenbeispiel: $x'=0$, $y'=-y$ hat die Lösungen $(c_1,\\,c_2e^{-t})$. Sie bleiben in der Nähe von $\\vec0$, also ist $\\vec0$ **stabil** (nicht asymptotisch).\n\nInstabil wird es bei Realteil 0 erst, wenn Eigenvektoren fehlen. Dann entsteht ein Faktor $t$."
+      },
+      {
+       "titel": "b) Falsch: erst die Eigenvektoren zählen",
+       "text": "Gegenbeispiel $A=\\begin{pmatrix}2&0\\\\0&2\\end{pmatrix}$: Eigenwert 2 doppelt, aber $(1,0)$ und $(0,1)$ sind beide Eigenvektoren. Die Lösung ist $e^{2t}\\vec c$, ganz ohne $t$.\n\nEin Hauptvektor ist nur nötig, wenn es weniger Eigenvektoren gibt als die Vielfachheit verlangt."
+      },
+      {
+       "titel": "c) Wahr: Determinante ist Produkt der Eigenwerte",
+       "text": "$\\det A=\\lambda_1\\lambda_2<0$. Ein konjugiert komplexes Paar hätte das Produkt $|\\lambda|^2>0$. Also sind beide Eigenwerte reell und haben verschiedene Vorzeichen. Einer ist positiv, und das genügt für instabil (Sattel)."
+      },
+      {
+       "titel": "d) Wahr: Linearisieren genügt hier",
+       "text": "$(0,0)$ macht beide rechten Seiten null. Jacobi-Matrix:\n\n$$J=\\begin{pmatrix}-1&2y\\\\-2y\\,e^{x}&-2e^{x}\\end{pmatrix}$$\n\n$$J(0,0)=\\begin{pmatrix}-1&0\\\\0&-2\\end{pmatrix}$$\n\nEigenwerte $-1$ und $-2$, beide negativ. Nach dem Stabilitätssatz asymptotisch stabil. Dass das System nichtlinear ist, stört nicht, weil kein Realteil 0 ist."
+      },
+      {
+       "titel": "e) Wahr: Faktoren, die nie null werden",
+       "text": "$x(y^2+1)=0$: Der zweite Faktor ist mindestens 1, also $x=0$. $-ye^{x}=0$: Die e-Funktion ist nie null, also $y=0$. Es bleibt nur $(0,0)$."
+      },
+      {
+       "titel": "Merke",
+       "text": "Der Merksatz „Realteil 0, dann instabil“ ist falsch. Richtig für lineare Systeme: Bei Realteil 0 gleich viele Eigenvektoren wie die Vielfachheit, dann stabil. Zu wenige, dann instabil."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Laplace, Faltung und Stoß",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) $\\mathcal{L}[u_2(t)\\,t]=\\frac{e^{-2s}}{s^2}$\n\nb) $1*\\cos t=\\sin t$\n\nc) Es gibt eine stetige Funktion $f\\neq0$ mit $f*f=f$.\n\nd) Ist $x$ die Lösung von $x''+x=\\delta_{\\pi}(t)$ mit $x(0)=x'(0)=0$, dann ist $x$ bei $t=\\pi$ stetig und $x'$ springt dort um 1.\n\ne) $f(t)=e^{t^2}$ besitzt eine Laplace-Transformierte für genügend große $s$.",
+     "ergebnis": "a) **falsch**: $t=(t-2)+2$, richtig ist $e^{-2s}\\left(\\frac1{s^2}+\\frac2s\\right)$\n\nb) **wahr**: $\\int_0^t\\cos\\tau\\,d\\tau=\\sin t$\n\nc) **falsch**: $F^2=F$ verlangt $F=0$ oder $F=1$, und $F=1$ gehört zu $\\delta_0$\n\nd) **wahr**: $x=u_\\pi(t)\\sin(t-\\pi)$ ist bei $\\pi$ null, die Ableitung springt von 0 auf 1\n\ne) **falsch**: $e^{t^2-st}$ wächst für jedes $s$ unbeschränkt, das Integral divergiert",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Zwei Schnelltests: Eine Faltung ist bei $t=0$ immer null. Und $F(s)\\to0$ für $s\\to\\infty$ bei jeder gewöhnlichen Funktion."
+      },
+      {
+       "titel": "a) Falsch: nicht in (t−2) geschrieben",
+       "text": "Der Verschiebungssatz gilt für $u_2(t)\\,g(t-2)$. Schreibe $t=(t-2)+2$, also $g(t)=t+2$ mit $G(s)=\\frac{1}{s^2}+\\frac2s$. Damit\n\n$$\\mathcal{L}[u_2(t)\\,t]=e^{-2s}\\left(\\frac1{s^2}+\\frac2s\\right)$$\n\n$\\frac{e^{-2s}}{s^2}$ gehört zu $u_2(t)(t-2)$."
+      },
+      {
+       "titel": "b) Wahr: Falten mit 1 heißt integrieren",
+       "text": "$$\\int_0^t\\cos\\tau\\,d\\tau=\\sin t$$\n\nBildbereich: $\\frac1s\\cdot\\frac{s}{s^2+1}=\\frac{1}{s^2+1}$. Passt."
+      },
+      {
+       "titel": "c) Falsch: Gleichung im Bildbereich",
+       "text": "$f*f=f$ wird zu $F(s)^2=F(s)$, also $F(s)\\,(F(s)-1)=0$. Übrig bleiben $F=0$ und $F=1$.\n\n$F=0$ gibt $f=0$. $F=1$ ist die Transformierte des Dirac-Stoßes $\\delta_0$, und der ist keine stetige Funktion. Für jede stetige Funktion mit Laplace-Transformierter gilt ja $F(s)\\to0$."
+      },
+      {
+       "titel": "d) Wahr: Stoß ändert die Geschwindigkeit",
+       "text": "$(s^2+1)X=e^{-\\pi s}$, also $x(t)=u_\\pi(t)\\sin(t-\\pi)$.\n\nVor $\\pi$ ist $x=0$. Ab $\\pi$ ist $x=\\sin(t-\\pi)$, das startet bei 0: kein Sprung. Die Ableitung $\\cos(t-\\pi)$ startet bei 1: Sprung um 1."
+      },
+      {
+       "titel": "e) Falsch: wächst zu schnell",
+       "text": "$\\int_0^\\infty e^{t^2-st}\\,dt$: Der Exponent $t^2-st=t(t-s)$ geht für jedes feste $s$ gegen $+\\infty$, sobald $t>s$ ist. Das Integral existiert also nie.\n\nAnders gesagt: $e^{t^2}$ ist nicht von exponentieller Ordnung. Es gibt kein $\\gamma$ mit $e^{t^2}\\le Ce^{\\gamma t}$."
+      },
+      {
+       "titel": "Merke",
+       "text": "Bei „es gibt $f$ mit …“ zu Faltungen immer in den Bildbereich wechseln. Dort steht eine gewöhnliche Gleichung für $F$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Behauptungen über das Langzeitverhalten",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) Liegt bei einer linearen DGL Resonanz vor, dann ist jede Lösung für $t\\to\\infty$ unbeschränkt.\n\nb) Eine Lösung von $x'=t^2x+e^{t}$ kann nach endlicher Zeit gegen unendlich laufen.\n\nc) Die Lösung von $x'=x^2-9$, $x(0)=1$ bleibt für alle $t$ zwischen $-3$ und $3$.\n\nd) Hat ein System eine nicht konstante Erhaltungsgröße, dann sind alle seine Bahnen geschlossen.\n\ne) $u(x,t)=e^{4t}\\sin2x$ löst das Problem $u_t=u_{xx}$ mit $u(0,t)=u(\\pi,t)=0$.",
+     "ergebnis": "a) **falsch**: $x''+2x'+x=e^{-t}$ hat die Lösung $\\frac{t^2}{2}e^{-t}\\to0$\n\nb) **falsch**: linear mit stetigen Koeffizienten auf $\\mathbb{R}$: jede Lösung existiert auf ganz $\\mathbb{R}$\n\nc) **wahr**: $\\pm3$ sind konstante Lösungen, Lösungen kreuzen sich nicht\n\nd) **falsch**: $x'=x$, $y'=-y$ hat $E=xy$, die Bahnen sind Hyperbeln\n\ne) **falsch**: $u_t=4u$, aber $u_{xx}=-4u$; richtig ist $e^{-4t}\\sin2x$",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Hier klingt jede Aussage plausibel, weil sie oft stimmt. Suche den Sonderfall, in dem sie nicht stimmt. Genau danach fragen die neueren Klausuren."
+      },
+      {
+       "titel": "a) Falsch: der e-Faktor entscheidet",
+       "text": "Resonanz bringt nur einen Faktor $t^k$. Bei negativem Realteil gewinnt die e-Funktion trotzdem:\n\n$$x(t)=\\frac{t^2}{2}e^{-t}$$ \n\nlöst $x''+2x'+x=e^{-t}$ und geht gegen 0. Unbeschränkt wird es bei Realteil 0, zum Beispiel $x''+x=\\sin t$."
+      },
+      {
+       "titel": "b) Falsch: lineare DGL explodieren nicht",
+       "text": "Für lineare DGL $x'=a(t)x+b(t)$ mit stetigen $a,b$ auf einem Intervall gibt es jede Lösung auf dem **ganzen** Intervall. Hier ist das $\\mathbb{R}$.\n\nDie Lösung kann sehr schnell wachsen (wie $e^{t^3/3}$), aber zu jedem Zeitpunkt ist sie endlich. Explodieren können nur nichtlineare DGL, zum Beispiel $x'=x^2$."
+      },
+      {
+       "titel": "c) Wahr: konstante Lösungen sind Wände",
+       "text": "$x=3$ und $x=-3$ sind konstante Lösungen. $x^2-9$ ist stetig differenzierbar, also gilt der Eindeutigkeitssatz: Zwei Lösungen können sich nicht treffen. Wer bei 1 startet, bleibt zwischen den Wänden.\n\nWeil die Lösung beschränkt bleibt, existiert sie auch für alle $t$."
+      },
+      {
+       "titel": "d) Falsch: Niveaulinien können offen sein",
+       "text": "Gegenbeispiel $x'=x$, $y'=-y$ mit $E=xy$:\n\n$$E_x\\,x'+E_y\\,y'=y\\cdot x+x\\cdot(-y)=0$$\n\nDie Bahnen liegen auf Hyperbeln $xy=$ konstant. Die sind offen, die Lösungen $(c_1e^{t},c_2e^{-t})$ laufen weg. Geschlossen sind Bahnen nur, wenn die Niveaulinien geschlossen sind."
+      },
+      {
+       "titel": "e) Falsch: Randwerte stimmen, PDE nicht",
+       "text": "Die Randwerte stimmen: $\\sin0=\\sin2\\pi=0$. Aber\n\n$$u_t=4u,\\quad u_{xx}=-4u$$\n\nVerlangt ist $u_t=u_{xx}$. Richtig wäre $e^{-4t}\\sin2x$. Auch von der Anschauung her: Wärme gleicht sich aus, sie schaukelt sich nicht auf."
+      },
+      {
+       "titel": "Merke",
+       "text": "Wörter wie „jede“, „alle“, „immer“ sind ein Signal: Suche ein Gegenbeispiel. Ein einziges genügt, und es darf so einfach wie möglich sein."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Fast richtig: kleine Fehler finden",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) Der Realteil von $e^{t+it^2}$ ist $e^{t}\\cos(t^2)$.\n\nb) Die Wronski-Determinante von $t$ und $t^2$ ist bei $t=0$ null. Also sind die beiden Funktionen linear abhängig.\n\nc) Ist $t\\,e^{2t}$ die erste Komponente einer Lösung von $\\vec x\\,'=A\\vec x$ mit einer reellen 2x2-Matrix $A$, dann ist 2 ein doppelter Eigenwert von $A$.\n\nd) $x^{2/3}$ ist bei $x=0$ nicht differenzierbar. Aus dem Existenz- und Eindeutigkeitssatz folgt deshalb, dass $x'=3x^{2/3}$, $x(0)=0$ mehrere Lösungen hat.\n\ne) Gilt $u_x\\cdot u_y=0$ überall, dann ist $u(x,y)$ konstant.",
+     "ergebnis": "a) **wahr**: $e^{t+it^2}=e^{t}(\\cos t^2+i\\sin t^2)$\n\nb) **falsch**: $\\det W=t^2$; $t$ und $t^2$ sind keine Vielfachen voneinander\n\nc) **wahr**: ein Faktor $t$ entsteht nur bei doppeltem Eigenwert mit Hauptvektor\n\nd) **falsch**: Der Satz sagt dann **gar nichts**; mehrere Lösungen muss man angeben\n\ne) **falsch**: $u=x$ erfüllt $1\\cdot0=0$",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Diese Aussagen enthalten je einen Gedanken, der an einer anderen Stelle richtig wäre. Prüfe die Voraussetzungen der Sätze, nicht nur das Ergebnis."
+      },
+      {
+       "titel": "a) Wahr: Euler-Formel mit verschachteltem Exponenten",
+       "text": "$$e^{t+it^2}=e^{t}\\cdot e^{i t^2}=e^{t}\\left(\\cos(t^2)+i\\sin(t^2)\\right)$$\n\nDie Euler-Formel $e^{i\\varphi}=\\cos\\varphi+i\\sin\\varphi$ gilt für jedes reelle $\\varphi$, auch für $\\varphi=t^2$."
+      },
+      {
+       "titel": "b) Falsch: der Satz gilt nur für Lösungen einer gemeinsamen DGL",
+       "text": "$$\\det\\begin{pmatrix}t&t^2\\\\1&2t\\end{pmatrix}=2t^2-t^2=t^2$$\n\nBei $t=0$ ist das null, bei $t=1$ nicht. Wären die Funktionen abhängig, müsste die Determinante überall null sein.\n\n„Einmal null, also abhängig“ gilt nur, wenn beide Funktionen Lösungen **derselben** linearen DGL mit stetigen Koeffizienten auf dem ganzen Intervall sind. Um $t=0$ herum gibt es so eine DGL für $t$ und $t^2$ nicht."
+      },
+      {
+       "titel": "c) Wahr: woher kommt ein Faktor t?",
+       "text": "Hätte $A$ zwei verschiedene Eigenwerte, dann wären alle Komponenten nur Kombinationen von $e^{\\lambda_1t}$ und $e^{\\lambda_2t}$, ohne $t$ davor. Ein Term $t\\,e^{\\lambda t}$ entsteht nur über einen Hauptvektor, und dafür muss $\\lambda=2$ doppelt sein.\n\nBeispiel: $A=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}$ mit der Lösung $e^{2t}(t,1)$."
+      },
+      {
+       "titel": "d) Falsch: verletzte Voraussetzung beweist nichts",
+       "text": "Ein Satz der Form „wenn glatt, dann eindeutig“ sagt nichts, wenn die Voraussetzung fehlt. Die Folgerung in der Aussage ist falsch, auch wenn es hier tatsächlich mehrere Lösungen gibt.\n\nRichtig begründest du das so: $x=0$ und $x=t^3$ lösen beide das Anfangswertproblem. Für $x=t^3$ ist $x'=3t^2=3\\left(t^3\\right)^{2/3}$."
+      },
+      {
+       "titel": "e) Falsch: Produkt null ist nicht Summe der Quadrate null",
+       "text": "Ein Produkt ist schon null, wenn **ein** Faktor null ist. $u(x,y)=x$ hat $u_x=1$ und $u_y=0$, das Produkt ist 0, aber $u$ ist nicht konstant.\n\nWahr wäre die Aussage mit $(u_x)^2+(u_y)^2=0$: Eine Summe von Quadraten ist nur null, wenn beide null sind."
+      },
+      {
+       "titel": "Merke",
+       "text": "Typische Umkehrfehler: „Aus A folgt B“ heißt nicht „aus nicht A folgt nicht B“. Bei Sätzen mit Voraussetzungen ist das die häufigste Falle."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Parameter und Modelle",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) Für jedes $\\alpha>0$ ist $(0,0)$ beim System zu $x''+\\alpha x'+x=0$ asymptotisch stabil.\n\nb) Beim Räuber-Beute-Modell $x'=x(2-y)$, $y'=y(x-3)$ ist $(3,2)$ asymptotisch stabil.\n\nc) Die Lösung von $x'=x(4-2x)$, $x(0)=5$ geht für $t\\to\\infty$ gegen 2.\n\nd) Es gibt ein $\\alpha\\in\\mathbb{R}$, für das $x''+\\alpha x'+4x=0$ die Lösung $t\\,e^{-2t}$ hat.\n\ne) Ist $\\det A=0$, dann hat $\\vec x\\,'=A\\vec x+\\vec b$ mit konstantem $\\vec b$ keinen Gleichgewichtspunkt.",
+     "ergebnis": "a) **wahr**: Spur $-\\alpha<0$, Determinante $1>0$\n\nb) **falsch**: Eigenwerte $\\pm\\sqrt6\\,i$; die Erhaltungsgröße verhindert, dass Lösungen dorthin laufen\n\nc) **wahr**: logistisch mit Grenzwert $\\frac ab=\\frac42$, auch von oben\n\nd) **wahr**: $\\alpha=4$, dann ist $\\lambda=-2$ doppelt\n\ne) **falsch**: $\\vec b=\\vec0$ hat immer den Punkt $\\vec0$, bei $\\det A=0$ sogar unendlich viele",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Bei Parametern: Suche den Wert, bei dem sich ein Vorzeichen ändert, und prüfe ihn extra. Bei „es gibt ein $\\alpha$“ reicht ein einziger Wert."
+      },
+      {
+       "titel": "a) Wahr: Spur und Determinante",
+       "text": "Als System: $A=\\begin{pmatrix}0&1\\\\-1&-\\alpha\\end{pmatrix}$ mit Spur $-\\alpha<0$ und $\\det\\begin{pmatrix}0&1\\\\-1&-\\alpha\\end{pmatrix}=1$.\n\nBei $\\det A>0$ und negativer Spur haben beide Eigenwerte negativen Realteil. Das gilt für kleine $\\alpha$ (gedämpfte Schwingung) genauso wie für große (kein Schwingen mehr)."
+      },
+      {
+       "titel": "b) Falsch: Bahnen kreisen, sie laufen nicht hinein",
+       "text": "Jacobi-Matrix $J=\\begin{pmatrix}2-y&-x\\\\y&x-3\\end{pmatrix}$, also $J(3,2)=\\begin{pmatrix}0&-3\\\\2&0\\end{pmatrix}$ und $\\lambda^2+6=0$, $\\lambda=\\pm\\sqrt6\\,i$. Der Satz macht keine Aussage.\n\nDie Erhaltungsgröße $E=3\\ln x+2\\ln y-x-y$ entscheidet es: Lösungen bleiben auf ihrer Niveaulinie und kreisen um $(3,2)$. Sie kommen dem Punkt nicht näher. Der Punkt ist stabil, aber nicht asymptotisch stabil.\n\nKontrolle: $E_x\\,f+E_y\\,g=0$."
+      },
+      {
+       "titel": "c) Wahr: Grenzwert auch von oben",
+       "text": "Konstante Lösungen: $x=0$ und $x=2$. Für $x>2$ ist $4-2x<0$, also $x'<0$: Die Lösung fällt. Unter 2 kann sie nicht, weil dort die konstante Lösung eine Wand ist.\n\nSie fällt also gegen einen Grenzwert $\\ge2$, und das kann nur ein Gleichgewichtspunkt sein. Es bleibt 2."
+      },
+      {
+       "titel": "d) Wahr: Grenzfall doppelte Nullstelle",
+       "text": "$t\\,e^{-2t}$ verlangt $\\lambda=-2$ als doppelte Nullstelle, also\n\n$$(\\lambda+2)^2=\\lambda^2+4\\lambda+4$$\n\nDer Vergleich mit $\\lambda^2+\\alpha\\lambda+4$ gibt $\\alpha=4$. Dass die 4 am Ende passt, ist nötig: Bei $x''+\\alpha x'+5x=0$ wäre die Aussage falsch."
+      },
+      {
+       "titel": "e) Falsch: Gegenbeispiel mit b = 0",
+       "text": "Gesucht ist $A\\vec x=-\\vec b$. Bei $\\det A=0$ ist dieses Gleichungssystem entweder unlösbar **oder** hat unendlich viele Lösungen.\n\nBeispiel: $x'=1$, $y'=0$ hat keinen Gleichgewichtspunkt. Aber $x'=x-1$, $y'=0$ hat die ganze Gerade $x=1$. Beide Matrizen haben Determinante 0."
+      },
+      {
+       "titel": "Merke",
+       "text": "Kommt ein Parameter vor, lohnt sich eine kleine Tabelle: Wertebereich, Vorzeichen, Ergebnis. Dann siehst du, ob „für alle“ stimmt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Definitionen genau nehmen",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) Die DGL $x''=-\\sin x$ ist linear, weil $x''$ nur in erster Potenz vorkommt.\n\nb) $x''=-\\sin x$ mit $(x(0))^2=1$ und $x'(0)=0$ hat genau zwei maximale Lösungen.\n\nc) $x(t)=e^{2\\ln t}$ löst $x'=\\frac{2x}{t}$ für $t>0$.\n\nd) Für jede Funktion $f$ mit Laplace-Transformierter $F$ gilt $\\mathcal{L}[f'](s)=s\\,F(s)$.\n\ne) Ist $x(t)=x_0$ (konstant) eine Lösung von $\\vec x\\,'=F(\\vec x)$, dann ist $x_0$ ein Gleichgewichtspunkt.",
+     "ergebnis": "a) **falsch**: $\\sin x$ ist keine lineare Funktion von $x$\n\nb) **wahr**: $x(0)=\\pm1$ gibt zwei Anfangswertprobleme mit je genau einer Lösung\n\nc) **wahr**: $e^{2\\ln t}=t^2$ und $(t^2)'=2t=\\frac{2t^2}{t}$\n\nd) **falsch**: es fehlt $-f(0)$\n\ne) **wahr**: Ableitung einer Konstanten ist null, also $F(x_0)=0$",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Diese fünf Aussagen prüfen Definitionen. Schreib jeweils zuerst hin, was der Begriff bedeutet, und setze dann ein."
+      },
+      {
+       "titel": "a) Falsch: alle Terme zählen",
+       "text": "Linear heißt: $x$ und **alle** Ableitungen kommen nur in erster Potenz und nicht in anderen Funktionen vor. $\\sin x$ verletzt das.\n\nDagegen ist $t^2x''+\\sin(t)\\,x=0$ linear: Koeffizienten dürfen beliebig von $t$ abhängen."
+      },
+      {
+       "titel": "b) Wahr: Bedingung in Anfangswerte übersetzen",
+       "text": "$(x(0))^2=1$ heißt $x(0)=1$ oder $x(0)=-1$. Als System $x_1'=x_2$, $x_2'=-\\sin x_1$ ist die rechte Seite überall stetig differenzierbar. Also gehört zu jedem der beiden Startpaare genau eine Lösung. Zusammen genau zwei."
+      },
+      {
+       "titel": "c) Wahr: e und ln heben sich auf",
+       "text": "Zuerst vereinfachen: $e^{2\\ln t}=\\left(e^{\\ln t}\\right)^2=t^2$. (Nicht $2t$!) Dann einsetzen:\n\n$$x'=2t=\\frac{2t^2}{t}=\\frac{2x}{t}$$"
+      },
+      {
+       "titel": "d) Falsch: der Anfangswert fehlt",
+       "text": "Der Ableitungssatz lautet $\\mathcal{L}[f']=sF(s)-f(0)$. Gegenbeispiel $f=1$: $f'=0$, also links 0. Rechts $s\\cdot\\frac1s=1$.\n\nNur wenn $f(0)=0$ ist, stimmt die kurze Form. Genau dieser Term baut bei der Laplace-Methode die Anfangswerte ein."
+      },
+      {
+       "titel": "e) Wahr: konstante Lösung und Gleichgewichtspunkt sind dasselbe",
+       "text": "Setze ein: Links steht die Ableitung einer Konstanten, also $\\vec0$. Rechts $F(x_0)$. Damit $F(x_0)=\\vec0$, und das ist die Definition eines Gleichgewichtspunkts.\n\nDie Umkehrung gilt auch: Jeder Gleichgewichtspunkt ist eine konstante Lösung."
+      },
+      {
+       "titel": "Merke",
+       "text": "Definitionsaussagen sind schnelle Punkte, wenn die Definition auf deinem A4-Blatt steht: linear, autonom, homogen, Gleichgewichtspunkt, Fundamentalsystem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK16",
+   "titel": "Verknüpfte Aufgaben",
+   "gruppe": "Verstehen & Verknüpfen",
+   "info": "wie die neuesten Klausuren · 9 P",
+   "rezept": "DR39",
+   "varianten": [
+    {
+     "stufe": 3,
+     "spielart": "Resonanz, die trotzdem abklingt",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x''+2x'+5x=4e^{-t}\\cos2t$$\n\nmit $x(0)=1$, $x'(0)=-1$.\n\na) Bestimme die allgemeine Lösung der homogenen DGL. Liegt Resonanz vor?\n\nb) Löse das Anfangswertproblem.\n\nc) Jemand sagt: „Resonanz bedeutet, dass die Lösung unbegrenzt wächst.“ Stimmt das hier? Begründe.",
+     "ergebnis": "a) $x_h=e^{-t}(c_1\\cos2t+c_2\\sin2t)$; ja, Resonanz\n\nb) $$x(t)=e^{-t}\\left(\\cos2t+t\\sin2t\\right)$$\n\nc) nein, $x(t)\\to0$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** charakteristisches Polynom mit komplexen Nullstellen, Resonanz, ein geschickter Ansatz und das Verhalten für $t\\to\\infty$.\n\nDer rote Faden ist $e^{-t}$: Es steckt in der homogenen Lösung und in der Störfunktion. Deshalb lohnt es sich, diesen Faktor ganz am Anfang abzuspalten."
+      },
+      {
+       "titel": "a) Homogene Lösung",
+       "text": "$\\lambda^2+2\\lambda+5=0$, also\n\n$$\\lambda=-1\\pm\\sqrt{1-5}=-1\\pm2i$$\n\nRealteil $-1$ gibt $e^{-t}$, Imaginärteil 2 gibt $\\cos2t$ und $\\sin2t$:\n\n$$x_h=e^{-t}(c_1\\cos2t+c_2\\sin2t)$$\n\nDie Störfunktion $4e^{-t}\\cos2t$ gehört zur Zahl $-1+2i$. Das ist genau eine Nullstelle. Also **Resonanz**: Die Störfunktion ist selbst eine homogene Lösung. Ein Ansatz ohne Faktor $t$ ergäbe links 0."
+      },
+      {
+       "titel": "b) Trick: den e-Faktor abspalten",
+       "text": "Setze $x=e^{-t}z(t)$. Produktregel:\n\n$$x'=e^{-t}(z'-z)$$\n\n$$x''=e^{-t}(z''-2z'+z)$$\n\nEinsetzen und $e^{-t}$ kürzen:\n\n$$(z''-2z'+z)+2(z'-z)+5z=4\\cos2t$$\n\nDie $z'$ heben sich weg, übrig bleibt\n\n$$z''+4z=4\\cos2t$$\n\nOhne Trick geht es auch: Ansatz $x_p=t\\,e^{-t}(A\\cos2t+B\\sin2t)$. Das ist dasselbe, nur mit mehr Schreibarbeit."
+      },
+      {
+       "titel": "b) Partikuläre Lösung für z",
+       "text": "Resonanz bei $\\pm2i$, also $z_p=t(A\\cos2t+B\\sin2t)$. Beim zweimaligen Ableiten heben sich alle Terme mit $t$ gegen $4z_p$ weg. Übrig bleibt nur das, was vom Ableiten des Faktors $t$ kommt:\n\n$$z_p''+4z_p=-4A\\sin2t+4B\\cos2t$$\n\nVergleich mit $4\\cos2t$: $A=0$, $B=1$. Also\n\n$$z_p=t\\sin2t,\\quad z_p''+4z_p=4\\cos2t$$"
+      },
+      {
+       "titel": "b) Anfangswerte umrechnen und einsetzen",
+       "text": "$z=e^{t}x$ gibt $z(0)=x(0)=1$ und $z'(0)=x'(0)+x(0)=-1+1=0$.\n\n$$z=c_1\\cos2t+c_2\\sin2t+t\\sin2t$$\n\n$z(0)=c_1=1$. Ableitung bei 0: $z'(0)=2c_2+0=0$, also $c_2=0$.\n\n$$x(t)=e^{-t}\\left(\\cos2t+t\\sin2t\\right)$$"
+      },
+      {
+       "titel": "c) Wächst die Lösung?",
+       "text": "Resonanz heißt nur: Es kommt ein Faktor $t$ dazu. Ob die Lösung wächst, entscheidet der e-Faktor davor. Hier ist\n\n$$|x(t)|\\le e^{-t}(1+t)\\to0$$\n\nweil $e^{-t}$ schneller fällt, als $t$ wächst. Unbegrenzt wächst Resonanz zum Beispiel bei $x''+4x=4\\cos2t$. Dort ist der Realteil 0 und die Lösung $t\\sin2t$ hat keinen dämpfenden Faktor."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 3, b) 5, c) 1.\n\n**Typische Fehler**\n\n- Ansatz ohne $t$: ergibt $0=4\\cos2t$\n- nur $\\cos2t$ ansetzen, obwohl am Ende der Sinus gebraucht wird\n- Anfangswerte in $x_h$ einsetzen statt in $x_h+x_p$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "e-Funktion in der e-Funktion",
+     "aufgabe": "Gegeben ist die lineare DGL\n\n$$x'=-e^{t}\\,x+e^{t-e^{t}}$$\n\na) Bestimme die allgemeine Lösung.\n\nb) Bestimme die Lösung mit $x(0)=0$ und ihren Grenzwert für $t\\to\\infty$.\n\nc) An welcher Stelle $t\\ge0$ ist die Lösung aus b) am größten, und wie groß ist sie dort?",
+     "ergebnis": "a) $$x(t)=\\left(e^{t}+C\\right)e^{-e^{t}}$$\n\nb) $x(t)=(e^{t}-1)\\,e^{-e^{t}}$, Grenzwert 0\n\nc) bei $t=\\ln2$ mit $x(\\ln2)=e^{-2}$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Variation der Konstanten, Rechenregeln für verschachtelte e-Funktionen und eine Substitution beim Maximum.\n\nNichts davon ist schwer, wenn du $e^{t-e^{t}}=e^{t}\\cdot e^{-e^{t}}$ sofort zerlegst. Wer das nicht macht, bleibt beim Integral hängen."
+      },
+      {
+       "titel": "a) Homogene Lösung",
+       "text": "$x'=a(t)x$ mit $a(t)=-e^{t}$. Stammfunktion $A(t)=-e^{t}$, also\n\n$$x_h=C\\,e^{-e^{t}}$$\n\nAchtung: $e^{-e^{t}}$ ist nicht $e^{-t}$ und nicht $e^{t}\\cdot e^{-1}$. Der ganze Exponent ist $-e^{t}$."
+      },
+      {
+       "titel": "a) Variation der Konstanten",
+       "text": "Ansatz $x=C(t)e^{-e^{t}}$. Dann gilt $C'(t)=b(t)\\,e^{-A(t)}$, hier\n\n$$C'(t)=e^{t-e^{t}}\\cdot e^{+e^{t}}=e^{t}$$\n\nIm Exponenten steht $t-e^{t}+e^{t}=t$. Die verschachtelte e-Funktion kürzt sich vollständig. Integrieren: $C(t)=e^{t}+C$.\n\n$$x(t)=(e^{t}+C)\\,e^{-e^{t}}$$"
+      },
+      {
+       "titel": "b) Anfangswert",
+       "text": "$x(0)=(1+C)\\,e^{-1}$ soll 0 sein, also $C=-1$. (Denk daran: $e^{0}=1$, deshalb steht $e^{-1}$ da, nicht 1.)\n\n$$x(t)=(e^{t}-1)\\,e^{-e^{t}}$$"
+      },
+      {
+       "titel": "b) Grenzwert",
+       "text": "Setze $w=e^{t}$. Für $t\\to\\infty$ geht auch $w\\to\\infty$, und\n\n$$x=(w-1)\\,e^{-w}\\to0$$\n\nDie e-Funktion gewinnt gegen jedes Polynom."
+      },
+      {
+       "titel": "c) Maximum",
+       "text": "Mit derselben Substitution ist $h(w)=(w-1)e^{-w}$ für $w\\ge1$:\n\n$$h'(w)=e^{-w}-(w-1)\\,e^{-w}=(2-w)\\,e^{-w}$$\n\nNull nur für $w=2$, weil $e^{-w}\\neq0$. Davor positiv, danach negativ: ein Maximum. $w=e^{t}=2$ heißt $t=\\ln2$.\n\n$$x(\\ln2)=(2-1)\\,e^{-2}=e^{-2}$$\n\nDas sind etwa 0,14."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** bei $t=0$: $x(0)=0$, also sagt die DGL $x'(0)=e^{0-1}=e^{-1}$. Aus der Formel: $x'=e^{t}h'(e^t)$, bei $t=0$ ist das $1\\cdot(2-1)e^{-1}$. Passt.\n\n**Punkte (von 9):** a) 5, b) 2, c) 2.\n\n**Typische Fehler**\n\n- $e^{t-e^{t}}=e^{t}-e^{e^{t}}$: Eine Differenz im Exponenten wird zum Produkt, nicht zur Differenz\n- $x(0)$ mit $e^{-e^0}=1$ rechnen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Anzahl der Lösungen, dann trennen",
+     "aufgabe": "Gegeben ist die DGL $x'=e^{t+x}$.\n\na) Wie viele Lösungen erfüllen die Bedingung\n\n$$\\left(e^{x(0)}-1\\right)\\left(e^{x(0)}-2\\right)=0\\,?$$\n\nBegründe mit dem Existenz- und Eindeutigkeitssatz.\n\nb) Bestimme alle diese Lösungen mit ihrem maximalen Existenzintervall.\n\nc) Warum existiert die Lösung mit dem größeren Startwert kürzer?",
+     "ergebnis": "a) genau zwei: $x(0)=0$ und $x(0)=\\ln2$\n\nb) $x_1(t)=-\\ln(2-e^{t})$ auf $]-\\infty,\\ln2[$\n\n$x_2(t)=-\\ln\\left(\\frac32-e^{t}\\right)$ auf $]-\\infty,\\ln\\frac32[$\n\nc) Die Steigung $e^{t+x}$ wächst mit $x$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** eine verkleidete Anfangsbedingung, der Existenz- und Eindeutigkeitssatz (EES), Trennen der Variablen und das maximale Intervall.\n\nDie Frage „wie viele Lösungen?“ kam 2022 mit $(x(1))^2=4$. Der Trick ist immer gleich: Die Bedingung zuerst nach $x(0)$ auflösen."
+      },
+      {
+       "titel": "a) Bedingung auflösen",
+       "text": "Ein Produkt ist null, wenn ein Faktor null ist:\n\n- $e^{x(0)}=1$, also $x(0)=0$\n- $e^{x(0)}=2$, also $x(0)=\\ln2$\n\nDas sind zwei verschiedene Anfangswertprobleme."
+      },
+      {
+       "titel": "a) Eindeutigkeitssatz",
+       "text": "$G(t,x)=e^{t+x}$ hat die partiellen Ableitungen $G_t=G_x=e^{t+x}$. Beide sind stetig auf ganz $\\mathbb{R}^2$. Also gibt es durch jeden Punkt $(0,x_0)$ genau eine maximale Lösung.\n\nZwei Anfangswerte, je genau eine Lösung: zusammen **genau zwei**. Verschieden sind sie, weil sie bei $t=0$ verschiedene Werte haben."
+      },
+      {
+       "titel": "b) Trennen der Variablen",
+       "text": "$e^{t+x}=e^{t}\\cdot e^{x}$, deshalb ist die DGL separabel. Konstante Lösungen gibt es nicht, weil $e^{x}\\neq0$ ist.\n\n$$\\int e^{-x}\\,dx=\\int e^{t}\\,dt$$\n\n$$-e^{-x}=e^{t}+C$$"
+      },
+      {
+       "titel": "b) Konstanten und Auflösen",
+       "text": "Die Lösung mit $x(0)=0$ heißt jetzt $x_1$, die mit $x(0)=\\ln2$ heißt $x_2$.\n\nFür $x_1$: $-1=1+C$, also $C=-2$ und $e^{-x_1}=2-e^{t}$:\n\n$$x_1(t)=-\\ln(2-e^{t})$$\n\nFür $x_2$: $-\\frac12=1+C$, also $C=-\\frac32$ und $e^{-x_2}=\\frac32-e^{t}$:\n\n$$x_2(t)=-\\ln\\left(\\tfrac32-e^{t}\\right)$$\n\nProbe: $x_1(0)=0$ und $x_2(0)=-\\ln\\frac12=\\ln2$."
+      },
+      {
+       "titel": "b) Maximales Intervall",
+       "text": "Das Argument des Logarithmus muss positiv sein.\n\n- $2-e^{t}>0$, also $t<\\ln2$: Intervall $]-\\infty,\\ln2[$\n- $\\frac32-e^{t}>0$, also $t<\\ln\\frac32$: Intervall $]-\\infty,\\ln\\frac32[$\n\nBeide enthalten $t_0=0$. Am rechten Rand läuft die Lösung nach $+\\infty$."
+      },
+      {
+       "titel": "c) Warum kürzer?",
+       "text": "$x'=e^{t+x}$: Je größer $x$, desto steiler geht es nach oben. Wer höher startet, ist früher bei unendlich. Das passt: $\\ln\\frac32\\approx0{,}41$ ist kleiner als $\\ln2\\approx0{,}69$.\n\n![Zwei Lösungskurven, die obere mit Start ln 2 läuft schon bei t gleich 0,41 nach unendlich, die untere mit Start 0 erst bei 0,69](img/k2b-blowup.svg)"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 4 (davon 2 für die Begründung), b) 4, c) 1.\n\n**Typische Fehler**\n\n- „Zwei Bedingungen in einem Produkt, also muss beides gelten“: Es reicht ein Faktor\n- $\\ln(2-e^{t})$ in $\\ln2-t$ zerlegen. Das ist falsch\n- das Minus bei $-e^{-x}$ verlieren"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Doppelte Nullstelle und System",
+     "aufgabe": "Gegeben ist $x''+4x'+4x=b(t)$.\n\na) Bestimme die allgemeine reelle Lösung für $b(t)=0$.\n\nb) Schreibe die homogene DGL als System $\\vec x\\,'=A\\vec x$ und gib die allgemeine Lösung des Systems an. Eigenwerte musst du dafür nicht neu ausrechnen.\n\nc) Wo findest du in b) den Eigenvektor und den Hauptvektor von $A$ wieder?\n\nd) Bestimme eine partikuläre Lösung für $b(t)=6e^{-2t}+8t$.",
+     "ergebnis": "a) $x_h=(c_1+c_2t)\\,e^{-2t}$\n\nb) $A=\\begin{pmatrix}0&1\\\\-4&-4\\end{pmatrix}$, $$\\vec x=c_1e^{-2t}\\begin{pmatrix}1\\\\-2\\end{pmatrix}+c_2e^{-2t}\\begin{pmatrix}t\\\\1-2t\\end{pmatrix}$$\n\nc) Eigenvektor $(1,-2)$, Hauptvektor $(0,1)$\n\nd) $x(t)=3t^2e^{-2t}+2t-2$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** doppelte Nullstelle, Umschreiben als System, Hauptvektor und doppelte Resonanz beim Ansatz.\n\nAufbau wie Aufgabe 1 von 2022 (dort mit komplexen Nullstellen). Die Teile b) und c) kosten fast keine Zeit, wenn du weißt, dass die Systemlösung einfach aus $x$ und $x'$ besteht."
+      },
+      {
+       "titel": "a) Homogene Lösung",
+       "text": "$\\lambda^2+4\\lambda+4=(\\lambda+2)^2=0$, also $\\lambda=-2$ doppelt. Eine doppelte Nullstelle liefert $e^{-2t}$ und $t\\,e^{-2t}$:\n\n$$x_h=(c_1+c_2t)\\,e^{-2t}$$"
+      },
+      {
+       "titel": "b) System aufstellen",
+       "text": "$x_1=x$, $x_2=x'$. Dann ist $x_1'=x_2$ und $x_2'=x''=-4x-4x'=-4x_1-4x_2$:\n\n$$A=\\begin{pmatrix}0&1\\\\-4&-4\\end{pmatrix}$$\n\nDie allgemeine Lösung des Systems ist $(x,x')$ mit der Lösung aus a). Ableiten:\n\n$$\\begin{aligned}x_h&=(c_1+c_2t)\\,e^{-2t}\\\\x_h'&=\\left(-2c_1+c_2(1-2t)\\right)e^{-2t}\\end{aligned}$$\n\nNach $c_1,c_2$ sortiert:\n\n$$\\vec x=c_1e^{-2t}\\begin{pmatrix}1\\\\-2\\end{pmatrix}+c_2e^{-2t}\\begin{pmatrix}t\\\\1-2t\\end{pmatrix}$$"
+      },
+      {
+       "titel": "c) Eigenvektor und Hauptvektor",
+       "text": "Der Teil mit $c_1$ ist $e^{\\lambda t}\\vec v$, also $\\vec v=(1,-2)$. Der Teil mit $c_2$ hat die Form $e^{\\lambda t}(\\vec h+t\\vec v)$:\n\n$$\\begin{pmatrix}t\\\\1-2t\\end{pmatrix}=\\begin{pmatrix}0\\\\1\\end{pmatrix}+t\\begin{pmatrix}1\\\\-2\\end{pmatrix}$$\n\nAlso $\\vec h=(0,1)$. Probe, $(A+2I)\\vec h=\\vec v$:\n\n$$\\begin{pmatrix}2&1\\\\-4&-2\\end{pmatrix}\\begin{pmatrix}0\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\-2\\end{pmatrix}$$\n\nDoppelte Nullstelle und Hauptvektor sind dasselbe Phänomen."
+      },
+      {
+       "titel": "d) Ansatz für jeden Term einzeln",
+       "text": "- $6e^{-2t}$: $-2$ ist **doppelte** Nullstelle, also Faktor $t^2$: $At^2e^{-2t}$\n- $8t$: 0 ist keine Nullstelle, also volles Polynom $Bt+D$\n\nZum ersten Term: Mit $x=u(t)e^{-2t}$ bleibt bei doppelter Nullstelle nur $u''e^{-2t}$ übrig. Also $u''=6$, $u=3t^2$, $A=3$.\n\nZum zweiten Term: $x=Bt+D$, $x'=B$, $x''=0$:\n\n$$4B+4Bt+4D=8t$$\n\n$B=2$ und $4B+4D=0$, also $D=-2$.\n\n$$x(t)=3t^2e^{-2t}+2t-2$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 2, b) 2, c) 1, d) 4.\n\n**Typische Fehler**\n\n- bei doppelter Resonanz nur $t$ statt $t^2$\n- beim Polynom nur $Bt$ ansetzen und $D$ vergessen\n- die letzte Zeile von $A$ mit falschen Vorzeichen oder in falscher Reihenfolge: zuerst der Koeffizient von $x$, dann der von $x'$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Sprung mal e-Funktion, erst verschieben",
+     "aufgabe": "Gegeben ist\n\n$$x'+x=u_1(t)\\,e^{-t}$$\n\nmit $x(0)=3$. Dabei ist $u_1(t)=0$ für $t<1$ und $u_1(t)=1$ für $t\\ge1$.\n\na) Bestimme $X(s)=\\mathcal{L}[x(t)](s)$.\n\nb) Bestimme $x(t)$.\n\nc) Schreibe $x$ abschnittsweise ohne $u_1$. Ist $x$ bei $t=1$ stetig? Ist $x$ dort differenzierbar?",
+     "ergebnis": "a) $$X(s)=\\frac{3}{s+1}+\\frac{e^{-1}\\,e^{-s}}{(s+1)^2}$$\n\nb) $$x(t)=3e^{-t}+u_1(t)\\,(t-1)\\,e^{-t}$$\n\nc) $x(t)=3e^{-t}$ für $t<1$, $x(t)=(t+2)e^{-t}$ für $t\\ge1$; stetig, aber mit Knick",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Laplace mit Sprungfunktion, die Regel $e^{a+b}=e^ae^b$ und ein doppelter Pol (Resonanz).\n\nDie Falle: Der Verschiebungssatz gilt nur für $u_1(t)\\,g(t-1)$. Hier steht aber $u_1(t)\\,e^{-t}$. Zuerst alles durch $t-1$ ausdrücken."
+      },
+      {
+       "titel": "a) Störfunktion umschreiben",
+       "text": "$t=(t-1)+1$, also\n\n$$e^{-t}=e^{-1}\\cdot e^{-(t-1)}$$\n\nDamit ist $u_1(t)e^{-t}=e^{-1}\\,u_1(t)\\,g(t-1)$ mit $g(t)=e^{-t}$ und\n\n$$\\mathcal{L}[u_1(t)e^{-t}]=e^{-1}\\cdot\\frac{e^{-s}}{s+1}$$"
+      },
+      {
+       "titel": "a) Transformieren und auflösen",
+       "text": "Ableitungssatz: $\\mathcal{L}[x']=sX-x(0)=sX-3$.\n\n$$(s+1)X-3=\\frac{e^{-1}e^{-s}}{s+1}$$\n\n$$X(s)=\\frac{3}{s+1}+\\frac{e^{-1}\\,e^{-s}}{(s+1)^2}$$\n\nEine Partialbruchzerlegung ist nicht nötig, beide Teile stehen schon in der Tabelle."
+      },
+      {
+       "titel": "b) Zurück",
+       "text": "$\\frac{3}{s+1}$ gehört zu $3e^{-t}$. $\\frac{1}{(s+1)^2}$ gehört zu $t\\,e^{-t}$. Der Faktor $e^{-s}$ heißt: $u_1(t)$ davor und **jedes** $t$ durch $t-1$ ersetzen:\n\n$$e^{-1}\\cdot u_1(t)\\,(t-1)\\,e^{-(t-1)}$$\n\n$e^{-1}\\cdot e^{-(t-1)}=e^{-t}$, also\n\n$$x(t)=3e^{-t}+u_1(t)\\,(t-1)\\,e^{-t}$$"
+      },
+      {
+       "titel": "c) Abschnittsweise",
+       "text": "Für $t<1$ ist $u_1=0$:\n\n$$x(t)=3e^{-t}$$\n\nFür $t\\ge1$:\n\n$$x(t)=3e^{-t}+(t-1)\\,e^{-t}=(t+2)\\,e^{-t}$$\n\n**Stetig?** Beide Formeln bei $t=1$: links $3e^{-1}$, rechts $(1+2)\\,e^{-1}=3e^{-1}$. Gleich, also stetig.\n\n**Differenzierbar?** Ableitungen: links $x'=-3e^{-t}$, rechts $x'=-(t+1)\\,e^{-t}$. Bei $t=1$ sind das $-3e^{-1}$ und $-2e^{-1}$. Verschieden, also ein Knick. Das passt zur DGL: Die rechte Seite springt bei $t=1$ um $e^{-1}$, und genau um so viel springt $x'$.\n\n![Lösungskurve mit einem Knick bei t gleich 1; gestrichelt der Verlauf ohne Störung](img/k2b-knick.svg)"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 4, b) 3, c) 2.\n\n**Typische Fehler**\n\n- $\\mathcal{L}[u_1(t)e^{-t}]=\\frac{e^{-s}}{s+1}$: Der Faktor $e^{-1}$ fehlt\n- bei der Rücktransformation nur $u_1(t)$ davorschreiben, aber $t\\,e^{-t}$ nicht verschieben"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Hauptvektor und Resonanz im System",
+     "aufgabe": "Gegeben ist $\\vec x\\,'=A\\vec x+\\vec b(t)$ mit\n\n$$A=\\begin{pmatrix}1&4\\\\-1&-3\\end{pmatrix}$$\n\na) Bestimme ein Fundamentalsystem der homogenen DGL.\n\nb) Bestimme mit Variation der Konstanten eine partikuläre Lösung für\n\n$$\\vec b(t)=e^{-t}\\begin{pmatrix}2\\\\-1\\end{pmatrix}$$\n\nc) Bestimme ebenso eine partikuläre Lösung für\n\n$$\\vec b(t)=e^{-t}\\begin{pmatrix}1\\\\0\\end{pmatrix}$$\n\nd) In b) kommt $t$ vor, in c) sogar $t^2$. Wie hängt das mit Eigenvektor und Hauptvektor zusammen?",
+     "ergebnis": "a) $e^{-t}\\begin{pmatrix}2\\\\-1\\end{pmatrix}$ und $e^{-t}\\begin{pmatrix}1+2t\\\\-t\\end{pmatrix}$\n\nb) $\\vec x_p=t\\,e^{-t}\\begin{pmatrix}2\\\\-1\\end{pmatrix}$\n\nc) $\\vec x_p=e^{-t}\\begin{pmatrix}t+t^2\\\\-t^2/2\\end{pmatrix}$\n\nd) Störung entlang des Eigenvektors gibt $t$, entlang des Hauptvektors $t^2$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** doppelter Eigenwert mit Hauptvektor, Variation der Konstanten mit $W^{-1}$ und Resonanz.\n\nEs sieht nach viel Rechnung aus. Aber alle Faktoren $e^{-t}$ kürzen sich, und die Integrale sind reine Polynome."
+      },
+      {
+       "titel": "a) Eigenwert und Eigenvektor",
+       "text": "$$\\begin{aligned}\\det\\begin{pmatrix}1-\\lambda&4\\\\-1&-3-\\lambda\\end{pmatrix}&=\\lambda^2+2\\lambda+1\\\\&=(\\lambda+1)^2\\end{aligned}$$\n\n$\\lambda=-1$ doppelt. Eigenvektor aus $(A+I)\\vec v=\\vec0$:\n\n$$\\begin{pmatrix}2&4\\\\-1&-2\\end{pmatrix}\\vec v=\\vec0\\quad\\Rightarrow\\quad\\vec v=\\begin{pmatrix}2\\\\-1\\end{pmatrix}$$\n\nNur ein unabhängiger Eigenvektor, aber doppelter Eigenwert. Also brauchst du einen Hauptvektor."
+      },
+      {
+       "titel": "a) Hauptvektor",
+       "text": "$(A+I)\\vec h=\\vec v$. Mit $\\vec h=(1,0)$:\n\n$$\\begin{pmatrix}2&4\\\\-1&-2\\end{pmatrix}\\begin{pmatrix}1\\\\0\\end{pmatrix}=\\begin{pmatrix}2\\\\-1\\end{pmatrix}$$\n\nZweite Lösung $e^{-t}(\\vec h+t\\vec v)$. Beide als Spalten:\n\n$$W(t)=e^{-t}\\begin{pmatrix}2&1+2t\\\\-1&-t\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) Inverse von W",
+       "text": "Determinante der Matrix ohne e-Faktor: $2\\cdot(-t)-(1+2t)\\cdot(-1)=1$. Damit\n\n$$W(t)^{-1}=e^{t}\\begin{pmatrix}-t&-1-2t\\\\1&2\\end{pmatrix}$$\n\n(Diagonale tauschen, Nebendiagonale Vorzeichen umdrehen, durch die Determinante teilen. Aus $e^{-t}$ wird $e^{t}$.)"
+      },
+      {
+       "titel": "b) Variation der Konstanten",
+       "text": "Ansatz $\\vec x_p=W\\vec c(t)$ führt auf $\\vec c\\,'=W^{-1}\\vec b$. Die Faktoren $e^{t}$ und $e^{-t}$ kürzen sich:\n\n$$\\begin{pmatrix}-t&-1-2t\\\\1&2\\end{pmatrix}\\begin{pmatrix}2\\\\-1\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\end{pmatrix}$$\n\nIntegrieren: $\\vec c=(t,0)$. Also\n\n$$\\vec x_p=W\\begin{pmatrix}t\\\\0\\end{pmatrix}=t\\,e^{-t}\\begin{pmatrix}2\\\\-1\\end{pmatrix}$$"
+      },
+      {
+       "titel": "c) Zweite Störung",
+       "text": "$$\\begin{pmatrix}-t&-1-2t\\\\1&2\\end{pmatrix}\\begin{pmatrix}1\\\\0\\end{pmatrix}=\\begin{pmatrix}-t\\\\1\\end{pmatrix}$$\n\nIntegrieren: $\\vec c=(-\\frac{t^2}{2},\\,t)$.\n\n$$\\begin{aligned}&\\begin{pmatrix}2&1+2t\\\\-1&-t\\end{pmatrix}\\begin{pmatrix}-t^2/2\\\\t\\end{pmatrix}\\\\&\\quad=\\begin{pmatrix}t+t^2\\\\-t^2/2\\end{pmatrix}\\end{aligned}$$\n\n$$\\vec x_p=e^{-t}\\begin{pmatrix}t+t^2\\\\-t^2/2\\end{pmatrix}$$"
+      },
+      {
+       "titel": "d) Warum t und t²?",
+       "text": "In b) ist die Störung $e^{-t}\\vec v$, also selbst eine homogene Lösung. Das ist einfache Resonanz: ein Faktor $t$.\n\nIn c) ist sie $e^{-t}\\vec h$. Der Hauptvektor braucht schon ohne Störung einen Faktor $t$, jetzt kommt noch einer dazu:\n\n$$\\begin{pmatrix}t+t^2\\\\-t^2/2\\end{pmatrix}=t\\begin{pmatrix}1\\\\0\\end{pmatrix}+\\frac{t^2}{2}\\begin{pmatrix}2\\\\-1\\end{pmatrix}$$\n\nDas ist dasselbe wie die doppelte Resonanz $t^2e^{\\lambda t}$ bei skalaren DGL."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** zu b) bei $t=0$: $\\vec x_p(0)=\\vec0$, also muss $\\vec x_p\\,'(0)=\\vec b(0)=(2,-1)$ sein. Ableiten: $(1-t)e^{-t}(2,-1)$ ergibt bei 0 genau $(2,-1)$. Passt.\n\n**Punkte (von 9):** a) 3, b) 3, c) 2, d) 1.\n\n**Typische Fehler**\n\n- beim Invertieren $e^{-t}$ stehen lassen statt $e^{t}$\n- $\\vec c$ ausrechnen und vergessen, am Ende mit $W$ malzunehmen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Parameter, e-Faktor und Grenzfall",
+     "aufgabe": "Gegeben ist das System mit einem Parameter $\\alpha\\in\\mathbb{R}$:\n\n$$x'=(1-x)\\,e^{y},\\quad y'=\\alpha y-xy$$\n\na) Bestimme alle Gleichgewichtspunkte in Abhängigkeit von $\\alpha$.\n\nb) Untersuche ihre Stabilität. Für welche $\\alpha$ macht der Stabilitätssatz keine Aussage?\n\nc) Gib für $\\alpha=1$ die Lösung mit $x(0)=1$, $y(0)=5$ an.",
+     "ergebnis": "a) $\\alpha\\neq1$: nur $(1,0)$. $\\alpha=1$: alle Punkte $(1,y)$ mit $y\\in\\mathbb{R}$\n\nb) $\\alpha<1$ asymptotisch stabil, $\\alpha>1$ instabil, $\\alpha=1$ keine Aussage\n\nc) konstant: $x(t)=1$, $y(t)=5$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Gleichgewichtspunkte mit einem e-Faktor, Jacobi-Matrix, Parameter mit Fallunterscheidung und der Grenzfall „Eigenwert 0“.\n\nBei Parameteraufgaben steckt der wichtigste Punkt fast immer in dem einen Sonderwert, bei dem sich etwas ändert. Den suchst du zuerst."
+      },
+      {
+       "titel": "a) Gleichgewichtspunkte",
+       "text": "Beide rechten Seiten müssen null sein.\n\n1. $(1-x)e^{y}=0$. Eine e-Funktion ist nie null, also $x=1$.\n2. $\\alpha y-xy=y(\\alpha-x)=0$. Mit $x=1$: $y\\,(\\alpha-1)=0$.\n\nJetzt die Fallunterscheidung:\n\n- $\\alpha\\neq1$: dann muss $y=0$ sein. Einziger Punkt $(1,0)$.\n- $\\alpha=1$: die zweite Gleichung gilt für **jedes** $y$. Die ganze Gerade $x=1$ besteht aus Gleichgewichtspunkten."
+      },
+      {
+       "titel": "b) Jacobi-Matrix",
+       "text": "Zeile = Gleichung, Spalte = Variable:\n\n$$J(x,y)=\\begin{pmatrix}-e^{y}&(1-x)e^{y}\\\\-y&\\alpha-x\\end{pmatrix}$$\n\nIn $(1,0)$ ist $e^{0}=1$ und $1-x=0$:\n\n$$J(1,0)=\\begin{pmatrix}-1&0\\\\0&\\alpha-1\\end{pmatrix}$$\n\nDiagonalmatrix, die Eigenwerte stehen da: $-1$ und $\\alpha-1$."
+      },
+      {
+       "titel": "b) Fälle für α",
+       "text": "- $\\alpha<1$: beide Eigenwerte negativ, also **asymptotisch stabil**.\n- $\\alpha>1$: ein Eigenwert positiv, also **instabil** (Sattel).\n- $\\alpha=1$: In jedem Punkt $(1,y)$ ist\n\n$$J(1,y)=\\begin{pmatrix}-e^{y}&0\\\\-y&0\\end{pmatrix}$$\n\nmit den Eigenwerten $-e^{y}<0$ und $0$. Kein positiver Realteil, aber auch nicht alle negativ. Das System ist nichtlinear, also macht der Satz **keine Aussage**.\n\nDie Regel mit algebraischer und geometrischer Vielfachheit hilft hier nicht. Sie gilt nur für lineare Systeme."
+      },
+      {
+       "titel": "c) Konstante Lösung erkennen",
+       "text": "Für $\\alpha=1$ ist $(1,5)$ ein Gleichgewichtspunkt. Jeder Gleichgewichtspunkt ist eine konstante Lösung, und nach dem Eindeutigkeitssatz gibt es keine zweite mit diesem Startwert:\n\n$$x(t)=1,\\quad y(t)=5$$\n\nHier ist nichts zu rechnen. Wer losrechnet, verliert Zeit."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 3, b) 5, c) 1.\n\n**Typische Fehler**\n\n- den Fall $\\alpha=1$ nicht sehen, weil man durch $(\\alpha-1)$ teilt\n- $(\\alpha,\\dots)$ als Gleichgewichtspunkt angeben: $x=\\alpha$ erfüllt die erste Gleichung nur für $\\alpha=1$\n- beim Ableiten von $(1-x)e^{y}$ nach $x$ das Minus vergessen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Faltung mit der Greenschen Funktion",
+     "aufgabe": "Gegeben ist $x''+4x'+4x=6t\\,e^{-2t}$ mit $x(0)=0$, $x'(0)=0$.\n\na) Bestimme die Green'sche Funktion $K(t)$, also $K=\\mathcal{L}^{-1}\\left[\\frac{1}{P(s)}\\right]$ mit dem charakteristischen Polynom $P$.\n\nb) Berechne $x(t)$ mit einem Faltungsintegral.\n\nc) Überprüfe dein Ergebnis im Bildbereich.\n\nd) Gib ohne neue Rechnung die Lösung an, wenn die rechte Seite durch $\\delta_3(t)$ ersetzt wird.",
+     "ergebnis": "a) $K(t)=t\\,e^{-2t}$\n\nb) $x(t)=t^3e^{-2t}$\n\nd) $x(t)=u_3(t)\\,(t-3)\\,e^{-2(t-3)}$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** charakteristisches Polynom, Faltung, doppelter Pol und der Dirac-Stoß.\n\nDie Green'sche Funktion ist die Antwort auf einen Stoß bei $t=0$. Kennst du sie einmal, bekommst du für **jede** rechte Seite $h$ die Lösung als $x=K*h$, solange die Anfangswerte null sind."
+      },
+      {
+       "titel": "a) Green'sche Funktion",
+       "text": "$P(s)=s^2+4s+4=(s+2)^2$. Doppelter Pol bei $-2$:\n\n$$\\frac{1}{(s+2)^2}\\quad\\longleftrightarrow\\quad t\\,e^{-2t}$$\n\n$$K(t)=t\\,e^{-2t}$$\n\nKontrolle: $K(0)=0$, $K'(0)=1$ und $K''+4K'+4K=0$. So muss es bei einer DGL 2. Ordnung sein."
+      },
+      {
+       "titel": "b) Faltungsintegral aufstellen",
+       "text": "$$x(t)=\\int_0^tK(t-\\tau)\\,h(\\tau)\\,d\\tau$$\n\nmit $h(t)=6t\\,e^{-2t}$. Einsetzen:\n\n$$\\int_0^t(t-\\tau)\\,e^{-2(t-\\tau)}\\cdot6\\tau\\,e^{-2\\tau}\\,d\\tau$$\n\nDie e-Funktionen zusammenfassen: $-2(t-\\tau)-2\\tau=-2t$. Das hängt nicht von $\\tau$ ab und darf vor das Integral:\n\n$$x(t)=6e^{-2t}\\int_0^t(t-\\tau)\\,\\tau\\,d\\tau$$"
+      },
+      {
+       "titel": "b) Integral berechnen",
+       "text": "$t$ ist beim Integrieren nach $\\tau$ eine Konstante:\n\n$$\\int_0^t(t\\tau-\\tau^2)\\,d\\tau=\\frac{t^3}{2}-\\frac{t^3}{3}=\\frac{t^3}{6}$$\n\n$$x(t)=6e^{-2t}\\cdot\\frac{t^3}{6}=t^3e^{-2t}$$"
+      },
+      {
+       "titel": "c) Kontrolle im Bildbereich",
+       "text": "$\\mathcal{L}[6te^{-2t}]=\\frac{6}{(s+2)^2}$. Faltung wird zum Produkt:\n\n$$X(s)=\\frac{1}{(s+2)^2}\\cdot\\frac{6}{(s+2)^2}=\\frac{6}{(s+2)^4}$$\n\nTabelle: $\\frac{3!}{(s+2)^4}$ gehört zu $t^3e^{-2t}$. Wegen $3!=6$ passt es genau.\n\nDie Vielfachheit erklärt auch $t^3$: zwei Pole aus der DGL und zwei aus der Störung, zusammen ein vierfacher Pol."
+      },
+      {
+       "titel": "d) Stoß bei t = 3",
+       "text": "$\\delta_3$ ist der Stoß, nur um 3 verschoben. Die Antwort ist die Green'sche Funktion, ebenfalls um 3 verschoben und vorher null:\n\n$$x(t)=u_3(t)\\,(t-3)\\,e^{-2(t-3)}$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 2, b) 4, c) 2, d) 1.\n\n**Typische Fehler**\n\n- $K\\cdot h$ statt $K*h$ rechnen\n- $t$ im Integral wie eine Integrationsvariable behandeln\n- die Methode benutzen, obwohl die Anfangswerte nicht null sind. Dann kommt noch eine homogene Lösung dazu"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Integralgleichung mit dreifachem Pol",
+     "aufgabe": "Gesucht ist die stetige Funktion $y(t)$, $t\\ge0$, mit\n\n$$y(t)+2\\int_0^t\\cos(t-\\tau)\\,y(\\tau)\\,d\\tau=e^{-t}$$\n\na) Welchen Wert hat $y(0)$? Lies ihn direkt aus der Gleichung ab.\n\nb) Bestimme $Y(s)=\\mathcal{L}[y(t)](s)$.\n\nc) Bestimme $y(t)$.\n\nd) Zeige, dass $y(t)\\ge0$ für alle $t\\ge0$ ist, und bestimme die Nullstelle.",
+     "ergebnis": "a) $y(0)=1$\n\nb) $$Y(s)=\\frac{s^2+1}{(s+1)^3}$$\n\nc) $$y(t)=(1-t)^2e^{-t}$$\n\nd) Quadrat mal e-Funktion; null nur bei $t=1$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Faltung, Auflösen im Bildbereich und ein dreifacher Pol, dessen Zähler du geschickt umschreibst.\n\nDas Integral $\\int_0^t\\cos(t-\\tau)y(\\tau)d\\tau$ ist eine Faltung: Eine Funktion mit $t-\\tau$, die andere mit $\\tau$. Im Bildbereich wird daraus ein Produkt, und die Gleichung lässt sich nach $Y$ auflösen."
+      },
+      {
+       "titel": "a) Startwert",
+       "text": "Bei $t=0$ geht das Integral von 0 bis 0 und ist null. Übrig bleibt $y(0)=e^{0}=1$. Diesen Wert brauchst du nicht zum Rechnen, aber später für die Probe."
+      },
+      {
+       "titel": "b) Transformieren",
+       "text": "$\\mathcal{L}[\\cos t]=\\frac{s}{s^2+1}$ und $\\mathcal{L}[e^{-t}]=\\frac{1}{s+1}$:\n\n$$Y+2\\cdot\\frac{s}{s^2+1}\\,Y=\\frac{1}{s+1}$$\n\n$Y$ ausklammern, auf einen Nenner bringen:\n\n$$1+\\frac{2s}{s^2+1}=\\frac{s^2+2s+1}{s^2+1}=\\frac{(s+1)^2}{s^2+1}$$\n\nIm Zähler entsteht eine binomische Formel. Umstellen:\n\n$$Y(s)=\\frac{s^2+1}{(s+1)^3}$$"
+      },
+      {
+       "titel": "c) Zähler nach (s+1) entwickeln",
+       "text": "Statt einer Partialbruchzerlegung mit drei Unbekannten: Setze $p=s+1$, also $s=p-1$:\n\n$$(p-1)^2+1=p^2-2p+2$$\n\nDurch $p^3$ teilen:\n\n$$\\frac{s^2+1}{(s+1)^3}=\\frac{1}{s+1}-\\frac{2}{(s+1)^2}+\\frac{2}{(s+1)^3}$$"
+      },
+      {
+       "titel": "c) Zurücktransformieren",
+       "text": "- $\\frac{1}{s+1}$ gehört zu $e^{-t}$\n- $\\frac{1}{(s+1)^2}$ gehört zu $t\\,e^{-t}$\n- $\\frac{2}{(s+1)^3}$ gehört zu $t^2e^{-t}$ (Tabelle: $\\frac{2!}{(s+1)^3}$)\n\n$$y(t)=e^{-t}(1-2t+t^2)=(1-t)^2e^{-t}$$\n\nProbe mit a): $y(0)=1$. Passt."
+      },
+      {
+       "titel": "d) Vorzeichen",
+       "text": "$(1-t)^2\\ge0$ als Quadrat und $e^{-t}>0$. Also ist das Produkt nie negativ. Null wird es nur, wenn das Quadrat null ist: $t=1$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 1, b) 3, c) 4, d) 1.\n\n**Typische Fehler**\n\n- die Faltung nicht erkennen und versuchen, die Gleichung abzuleiten\n- $\\mathcal{L}\\left[\\int\\dots\\right]=\\frac{s}{s^2+1}+Y$: Es ist ein Produkt\n- bei $\\frac{2}{(s+1)^3}$ die Fakultät vergessen und $2t^2e^{-t}$ schreiben"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Schranken und Monotonie ohne Lösungsformel",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'=(x^2-4)\\,e^{-x^2t},\\quad x(0)=0$$\n\nDie DGL lässt sich nicht elementar lösen. Beantworte trotzdem:\n\na) Warum gibt es genau eine maximale Lösung?\n\nb) Zeige, dass diese Lösung immer zwischen $-2$ und $2$ bleibt.\n\nc) Zeige, dass sie streng monoton fällt.\n\nd) Existiert sie für alle $t\\ge0$? Was kannst du über $\\lim_{t\\to\\infty}x(t)$ sagen?",
+     "ergebnis": "a) Die rechte Seite ist stetig differenzierbar auf $\\mathbb{R}^2$, also gilt der Eindeutigkeitssatz\n\nb) $x=2$ und $x=-2$ sind konstante Lösungen, Lösungen kreuzen sich nicht\n\nc) $x^2-4<0$ und $e^{\\dots}>0$, also $x'<0$\n\nd) ja; der Grenzwert existiert und liegt in $[-2,0[$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Existenz- und Eindeutigkeitssatz (EES), konstante Lösungen als Schranken und das Vorzeichen einer e-Funktion.\n\nDie DGL ist weder linear noch separabel, denn $t$ und $x$ stecken gemeinsam im Exponenten. Wer hier trennt, verliert Zeit. Gefragt sind nur **Aussagen** über die Lösung. Eine ähnliche Frage gab es im WS 17/18."
+      },
+      {
+       "titel": "a) Genau eine Lösung",
+       "text": "$G(t,x)=(x^2-4)\\,e^{-x^2t}$ ist aus Polynomen und einer e-Funktion zusammengesetzt. Also ist $G$ stetig differenzierbar auf ganz $\\mathbb{R}^2$, insbesondere um den Punkt $(0,0)$. Nach dem EES gibt es genau eine maximale Lösung.\n\nFür die Punkte gehören drei Dinge hin: welches $G$, auf welchem Gebiet es glatt ist, und dass der Startpunkt darin liegt."
+      },
+      {
+       "titel": "b) Konstante Lösungen als Wände",
+       "text": "Suche zuerst konstante Lösungen: $x^2-4=0$ gibt $x=2$ und $x=-2$. Beide lösen die DGL, denn links steht 0 und rechts auch.\n\nAngenommen, unsere Lösung erreicht irgendwann den Wert 2, sagen wir bei $t_1$. Dann gehen durch den Punkt $(t_1,2)$ zwei Lösungen: unsere und die konstante. Das verbietet der EES. Genauso bei $-2$.\n\nDie Lösung ist stetig und startet bei 0, also zwischen den Wänden. Ohne Überqueren bleibt sie dort: $-2<x(t)<2$."
+      },
+      {
+       "titel": "c) Streng monoton fallend",
+       "text": "Aus b) folgt $x(t)^2<4$, also $x(t)^2-4<0$ für alle $t$. Der zweite Faktor $e^{-x^2t}$ ist immer positiv, egal was im Exponenten steht. Damit\n\n$$x'(t)=\\underbrace{(x^2-4)}_{<0}\\cdot\\underbrace{e^{-x^2t}}_{>0}<0$$\n\nDie Lösung fällt streng."
+      },
+      {
+       "titel": "d) Für alle t ≥ 0 und Grenzwert",
+       "text": "Eine maximale Lösung endet nur dann bei einem endlichen Zeitpunkt, wenn sie gegen unendlich läuft oder den Definitionsbereich von $G$ verlässt. Beides passiert nicht: Sie bleibt in $]-2,2[$ und $G$ ist überall definiert. Also existiert sie für alle $t\\ge0$.\n\nSie fällt und ist nach unten durch $-2$ beschränkt. Eine monotone beschränkte Funktion hat einen Grenzwert. Weil sie bei 0 startet und streng fällt, liegt er in $[-2,0[$.\n\n![Lösungskurve startet bei 0 und fällt, zwei waagrechte Linien bei 2 und minus 2 werden nicht erreicht](img/k2b-schranken.svg)"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 2, b) 3, c) 2, d) 2.\n\n**Typische Fehler**\n\n- in c) nur „$x'<0$, weil $x^2-4$ negativ ist“ schreiben, ohne b) zu benutzen. Für $|x|>2$ stimmt das nicht\n- „Grenzwert ist $-2$, weil das die Schranke ist“: Eine Schranke muss nicht erreicht werden. Hier bremst der Faktor $e^{-x^2t}$ die Lösung vorher aus. Ein Computer liefert als Grenzwert etwa $-1{,}58$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Anzahl der Lösungen bei 2. Ordnung",
+     "aufgabe": "Gegeben ist die DGL $x''=e^{x}+t\\,x'$. Wie viele maximale Lösungen erfüllen jeweils die Bedingungen? Begründe.\n\na) $x(0)=1$ und $(x'(0))^2=4$\n\nb) nur $x(0)=1$\n\nc) $x(0)=1$, $x'(0)=2$ und $x''(0)=5$\n\nd) Für welchen Wert von $x''(0)$ gibt es in c) statt dessen eine Lösung? Wie viele sind es dann?",
+     "ergebnis": "a) genau zwei\n\nb) unendlich viele\n\nc) keine\n\nd) für $x''(0)=e$, dann genau eine",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Umschreiben als System, der Existenz- und Eindeutigkeitssatz (EES) und Zählen.\n\nDie DGL ist nichtlinear und nicht lösbar. Das ist Absicht: Gefragt ist nur die **Anzahl**. Regel: Eine DGL 2. Ordnung braucht genau zwei Werte an einer Stelle, nämlich $x(t_0)$ und $x'(t_0)$."
+      },
+      {
+       "titel": "a) Vorbereitung: EES für 2. Ordnung",
+       "text": "Als System mit $x_1=x$, $x_2=x'$:\n\n$$x_1'=x_2,\\quad x_2'=e^{x_1}+t\\,x_2$$\n\nDie rechte Seite ist stetig differenzierbar auf ganz $\\mathbb{R}^3$ (Variablen $t,x_1,x_2$). Also gibt es zu **jedem** Paar $(x(0),x'(0))$ genau eine maximale Lösung. Dieser Satz trägt alle vier Teilaufgaben."
+      },
+      {
+       "titel": "a) Bedingung übersetzen",
+       "text": "$(x'(0))^2=4$ heißt $x'(0)=2$ **oder** $x'(0)=-2$. Das sind zwei Anfangswertprobleme:\n\n- $x(0)=1$, $x'(0)=2$: genau eine Lösung\n- $x(0)=1$, $x'(0)=-2$: genau eine Lösung\n\nSie sind verschieden, weil ihre Steigungen bei $t=0$ verschieden sind. Zusammen **genau zwei**."
+      },
+      {
+       "titel": "b) Ein Wert fehlt",
+       "text": "$x'(0)$ darf frei gewählt werden. Zu jeder reellen Zahl $p=x'(0)$ gehört eine eigene Lösung. Also **unendlich viele**."
+      },
+      {
+       "titel": "c) Ein Wert zu viel",
+       "text": "$x(0)=1$ und $x'(0)=2$ legen die Lösung schon fest. Dann ist $x''(0)$ nicht mehr frei, die DGL sagt es dir:\n\n$$G(0,1,2)=e^{1}+0\\cdot2=e$$\n\nVerlangt ist 5. Wegen $e\\approx2{,}72\\neq5$ ist das ein Widerspruch: **keine Lösung**."
+      },
+      {
+       "titel": "d) Passender Wert",
+       "text": "Nur für $x''(0)=e$ widerspricht die dritte Bedingung der DGL nicht. Dann bringt sie aber auch nichts Neues, und es bleibt bei **genau einer** Lösung."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 4, b) 2, c) 2, d) 1.\n\n**Typische Fehler**\n\n- „Drei Bedingungen, also erst recht eindeutig“\n- in a) nur $x'(0)=2$ nehmen und $-2$ vergessen\n- bei b) „keine Aussage möglich“ schreiben. Der EES liefert hier sogar unendlich viele Lösungen, zu jedem $x'(0)$ eine\n- $e^{x(0)}$ mit $e^{0}=1$ rechnen, obwohl $x(0)=1$ ist"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "DGL zu doppeltem komplexen Paar bauen",
+     "aufgabe": "Gesucht ist die homogene lineare DGL **kleinster** Ordnung mit konstanten reellen Koeffizienten, die\n\n$$x(t)=t\\,e^{-2t}\\sin t+3$$\n\nals Lösung hat.\n\na) Welche Nullstellen mit welcher Vielfachheit braucht das charakteristische Polynom? Welche Ordnung hat die DGL?\n\nb) Stelle die DGL auf.\n\nc) Schreibe ihre allgemeine reelle Lösung hin.\n\nd) Du schreibst die DGL als System $\\vec x\\,'=A\\vec x$. Gib die letzte Zeile von $A$ an.",
+     "ergebnis": "a) $-2\\pm i$ je doppelt und $0$ einfach, Ordnung 5\n\nb) $$x^{(5)}+8x^{(4)}+26x'''+40x''+25x'=0$$\n\nc) $e^{-2t}\\left((c_1+c_2t)\\cos t+(c_3+c_4t)\\sin t\\right)+c_5$\n\nd) $(0,\\,-25,\\,-40,\\,-26,\\,-8)$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Vielfachheit, komplexe Nullstellen, das charakteristische Polynom rückwärts und das Umschreiben als System.\n\nNormalerweise gehst du von der DGL zu den Nullstellen und dann zur Lösung. Hier läufst du diesen Weg rückwärts. Solche Teilaufgaben gibt es 2022 und 2016 für 4 bis 5 Punkte."
+      },
+      {
+       "titel": "a) Nullstellen ablesen",
+       "text": "Jeder Baustein verrät eine Nullstelle:\n\n- $e^{-2t}\\sin t$ gehört zu $\\lambda=-2\\pm i$. Weil die DGL reelle Koeffizienten hat, kommt immer das ganze Paar vor.\n- Der Faktor $t$ davor verlangt **doppelte** Vielfachheit.\n- Die Konstante $3=3e^{0t}$ gehört zu $\\lambda=0$, einfach.\n\nZählen: $2\\cdot2+1=5$. Kleinste Ordnung ist 5."
+      },
+      {
+       "titel": "b) Quadratischer Faktor",
+       "text": "Das Paar $-2\\pm i$ gibt\n\n$$(\\lambda+2)^2+1=\\lambda^2+4\\lambda+5$$\n\nMerkhilfe: Realteil $-2$ wird zu $(\\lambda+2)^2$, Imaginärteil 1 wird zu $+1^2$."
+      },
+      {
+       "titel": "b) Ausmultiplizieren",
+       "text": "$$\\begin{aligned}&(\\lambda^2+4\\lambda+5)^2\\\\&\\;=\\lambda^4+8\\lambda^3+26\\lambda^2+40\\lambda+25\\end{aligned}$$\n\nWie kommt die 26 zustande? $4\\lambda\\cdot4\\lambda=16\\lambda^2$ und zweimal $5\\cdot\\lambda^2$, zusammen $16+10=26$.\n\nNoch mit $\\lambda$ malnehmen (Nullstelle 0):\n\n$$\\lambda^5+8\\lambda^4+26\\lambda^3+40\\lambda^2+25\\lambda$$\n\nJede Potenz $\\lambda^k$ wird zur $k$-ten Ableitung:\n\n$$x^{(5)}+8x^{(4)}+26x'''+40x''+25x'=0$$\n\n$x$ selbst kommt nicht vor. Das muss so sein, weil die Konstante eine Lösung ist."
+      },
+      {
+       "titel": "c) Allgemeine Lösung",
+       "text": "Zu jeder Nullstelle so viele Funktionen wie ihre Vielfachheit:\n\n$$\\begin{aligned}x={}&e^{-2t}(c_1+c_2t)\\cos t\\\\&+e^{-2t}(c_3+c_4t)\\sin t+c_5\\end{aligned}$$\n\nFünf Konstanten bei Ordnung 5. Für ein eindeutiges Anfangswertproblem brauchst du also fünf Werte, von $x(0)$ bis $x^{(4)}(0)$."
+      },
+      {
+       "titel": "d) Systemmatrix",
+       "text": "$x_1=x$, $x_2=x'$, …, $x_5=x^{(4)}$. Die ersten vier Zeilen sagen nur $x_1'=x_2$ und so weiter. Die letzte löst die DGL nach $x^{(5)}$ auf:\n\n$$x_5'=0\\cdot x_1-25x_2-40x_3-26x_4-8x_5$$\n\nLetzte Zeile: $(0,-25,-40,-26,-8)$. Reihenfolge: vom Koeffizienten von $x$ bis zum Koeffizienten von $x^{(4)}$, alle mit umgedrehtem Vorzeichen."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 3, b) 3, c) 2, d) 1.\n\n**Typische Fehler**\n\n- nur Ordnung 3 angeben, weil der Faktor $t$ übersehen wird\n- die Konstante 3 vergessen. Dann fehlt der Faktor $\\lambda$\n- $(\\lambda-2)^2+1$ statt $(\\lambda+2)^2+1$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "PDE mit e-Funktion als Koeffizient",
+     "aufgabe": "Gegeben ist die partielle DGL\n\n$$u_t=e^{-t}\\,u_x$$\n\na) Bestimme mit dem Produktansatz $u=X(x)T(t)$ eine Familie von Lösungen.\n\nb) Bestimme die Lösung mit $u(x,0)=5e^{2x}$.\n\nc) Wogegen geht die Lösung aus b) bei festem $x$ für $t\\to\\infty$?\n\nd) Gib eine Lösung mit $w(x,0)=5e^{2x}+3$ an.",
+     "ergebnis": "a) $$u=C\\,e^{\\lambda x-\\lambda e^{-t}},\\quad\\lambda\\in\\mathbb{R}$$\n\nb) $$u(x,t)=5\\,e^{2x+2-2e^{-t}}$$\n\nc) gegen $5e^{2x+2}$\n\nd) $w=5\\,e^{2x+2-2e^{-t}}+3$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Produktansatz, lineare DGL 1. Ordnung mit $t$-abhängigem Koeffizienten und eine e-Funktion im Exponenten einer e-Funktion.\n\n2022 stand $4t$ als Koeffizient in der PDE. Hier steht $e^{-t}$. Das Schema bleibt gleich, nur die Stammfunktion ist eine andere."
+      },
+      {
+       "titel": "a) Trennen",
+       "text": "$XT'=e^{-t}X'T$, geteilt durch $XT$:\n\n$$\\frac{T'}{T}=e^{-t}\\,\\frac{X'}{X}$$\n\nRechts stehen noch $t$ und $x$ gemischt. Mit $e^{t}$ malnehmen:\n\n$$e^{t}\\,\\frac{T'}{T}=\\frac{X'}{X}=\\lambda$$\n\nJetzt steht links nur $t$, rechts nur $x$. Also sind beide Seiten konstant."
+      },
+      {
+       "titel": "a) X und T lösen",
+       "text": "$X'=\\lambda X$ gibt $X=e^{\\lambda x}$.\n\n$T'=\\lambda e^{-t}\\,T$ ist homogen linear. Stammfunktion des Koeffizienten:\n\n$$\\int\\lambda e^{-t}\\,dt=-\\lambda e^{-t}$$\n\n$$T(t)=C\\,e^{-\\lambda e^{-t}}$$\n\nZusammen $u=C\\,e^{\\lambda x-\\lambda e^{-t}}$. Eine Randbedingung oder Periodizität gibt es nicht, $\\lambda$ bleibt frei."
+      },
+      {
+       "titel": "b) Anfangsbedingung",
+       "text": "Vorsicht bei $t=0$: $e^{-0}=1$, also ist der Zeitfaktor dort **nicht** 1, sondern $e^{-\\lambda}$:\n\n$$u(x,0)=C\\,e^{\\lambda x-\\lambda}$$\n\nVergleich mit $5e^{2x}$: $\\lambda=2$ und $C\\,e^{-2}=5$, also $C=5e^{2}$.\n\n$$u(x,t)=5e^{2}\\cdot e^{2x-2e^{-t}}=5\\,e^{2x+2-2e^{-t}}$$"
+      },
+      {
+       "titel": "c) Grenzwert",
+       "text": "$e^{-t}\\to0$, also geht der Exponent gegen $2x+2$ und\n\n$$u(x,t)\\to5e^{2x+2}$$\n\nDer Koeffizient $e^{-t}$ in der PDE wird immer kleiner, deshalb ändert sich $u$ am Ende nicht mehr."
+      },
+      {
+       "titel": "d) Konstante dazunehmen",
+       "text": "$\\lambda=0$ liefert die konstante Lösung. Die PDE ist linear und homogen, also darfst du addieren:\n\n$$w(x,t)=u(x,t)+3$$"
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe:** Kettenregel beim Exponenten $2x+2-2e^{-t}$. Nach $t$: $+2e^{-t}$. Nach $x$: $2$. Also $u_t=2e^{-t}u$ und $e^{-t}u_x=2e^{-t}u$. Passt.\n\n**Punkte (von 9):** a) 4, b) 3, c) 1, d) 1.\n\n**Typische Fehler**\n\n- $C=5$ setzen, weil „bei $t=0$ alle e-Faktoren 1 sind“. Das gilt nur für $e^{\\lambda t}$\n- $T=e^{\\lambda e^{-t}t}$: Erst integrieren, dann in den Exponenten\n- bei der Stammfunktion von $e^{-t}$ das Minus vergessen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Schranke für x(t) aus der Erhaltungsgröße",
+     "aufgabe": "Gegeben ist das System $x'=2y$, $y'=-e^{x}$.\n\na) Bestimme mit dem Summenansatz $E(x,y)=X(x)+Y(y)$ eine Erhaltungsgröße.\n\nb) Hat das System Gleichgewichtspunkte?\n\nc) Eine Lösung startet in $(x(0),y(0))=(0,1)$. Wie groß kann $x(t)$ höchstens werden? Zwischen welchen Werten liegt $y(t)$?\n\nd) Kann diese Lösung periodisch sein? Begründe mit dem Vorzeichen von $y'$.",
+     "ergebnis": "a) $E(x,y)=e^{x}+y^2$\n\nb) nein, $e^{x}\\neq0$\n\nc) $x(t)\\le\\ln2$ und $-\\sqrt2<y(t)\\le1$ für $t\\ge0$\n\nd) nein, $y$ fällt streng",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Erhaltungsgröße, Gleichgewichtspunkte, Abschätzen mit $e^{x}>0$ und Monotonie.\n\nNichts muss gelöst werden. Die Erhaltungsgröße zeigt dir die Bahn, das Vorzeichen der DGL die Richtung."
+      },
+      {
+       "titel": "a) Summenansatz",
+       "text": "$E_x\\,x'+E_y\\,y'=X'(x)\\cdot2y-Y'(y)\\,e^{x}=0$. Sortieren:\n\n$$\\frac{X'(x)}{e^{x}}=\\frac{Y'(y)}{2y}=\\lambda$$\n\nLinks nur $x$, rechts nur $y$, also konstant. Mit $\\lambda=1$: $X'=e^{x}$, $Y'=2y$:\n\n$$E(x,y)=e^{x}+y^2$$\n\nProbe: $E_x\\,x'+E_y\\,y'=e^{x}\\cdot2y+2y\\cdot(-e^{x})=0$."
+      },
+      {
+       "titel": "b) Gleichgewichtspunkte",
+       "text": "Dafür müsste $y'=-e^{x}=0$ sein. Das geht nie. Also gibt es keinen Gleichgewichtspunkt und damit keine konstante Lösung."
+      },
+      {
+       "titel": "c) Schranken",
+       "text": "Am Start ist $E(0,1)=1+1=2$. Also gilt auf der ganzen Bahn\n\n$$e^{x}+y^2=2$$\n\n- $y^2\\ge0$, also $e^{x}\\le2$ und $x\\le\\ln2$. Gleichheit, wenn $y=0$ ist.\n- $e^{x}>0$, also $y^2<2$ und $|y|<\\sqrt2$.\n\n$y$ startet bei 1 und fällt, also liegt es für $t\\ge0$ zwischen $-\\sqrt2$ und 1.\n\n![Bahn im x-y-Bild: nach links offene Kurve mit dem Scheitel bei x gleich ln 2, Pfeil von oben nach unten](img/k2b-bahn-exp.svg)"
+      },
+      {
+       "titel": "d) Periodisch?",
+       "text": "$y'=-e^{x}<0$ immer. Also fällt $y$ streng und kommt nie auf seinen Startwert zurück. Eine periodische Lösung müsste das aber. Also **nein**.\n\nMerke: „$E$ ist konstant“ bedeutet nicht, dass die Bahn geschlossen ist. Hier ist sie nach links offen."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 4, b) 1, c) 3, d) 1.\n\n**Typische Fehler**\n\n- das Minus aus $y'=-e^{x}$ verlieren und $e^{x}-y^2$ angeben\n- $x\\le2$ statt $x\\le\\ln2$\n- aus „konstantes $E$“ auf „periodisch“ schließen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Substitution führt auf Resonanz",
+     "aufgabe": "Gegeben ist $x'=-x+e^{t}x^2$ mit $x(0)=1$.\n\na) Zeige: Mit $u=\\frac1x$ wird daraus $u'=u-e^{t}$.\n\nb) Bestimme $u(t)$ und daraus $x(t)$.\n\nc) Gib das maximale Existenzintervall an.\n\nd) Welche Lösung der ursprünglichen DGL geht durch die Substitution verloren?",
+     "ergebnis": "b) $u(t)=(1-t)\\,e^{t}$, also $$x(t)=\\frac{e^{-t}}{1-t}$$\n\nc) $]-\\infty,1[$\n\nd) die konstante Lösung $x=0$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Substitution bei einer nichtlinearen DGL (Bernoulli-Typ), Kettenregel, eine lineare DGL mit Resonanz und das maximale Intervall.\n\nDie Substitution ist in Klausuren immer angegeben. Deine Aufgabe: sauber umformen, linear lösen, zurückrechnen."
+      },
+      {
+       "titel": "a) Substitution nachrechnen",
+       "text": "$u=\\frac1x$ ableiten (Kettenregel), dann $x'$ ersetzen:\n\n$$u'=-\\frac{x'}{x^2}=-\\frac{-x+e^{t}x^2}{x^2}=\\frac1x-e^{t}$$\n\n$\\frac1x$ ist $u$. Also\n\n$$u'=u-e^{t}$$\n\nAnfangswert mit umrechnen: $u(0)=\\frac{1}{x(0)}=1$."
+      },
+      {
+       "titel": "b) Lineare DGL mit Resonanz",
+       "text": "Homogen: $u'=u$ gibt $u_h=Ce^{t}$. Die Störung $-e^{t}$ ist selbst eine homogene Lösung, also Resonanz. Variation der Konstanten:\n\n$$C'(t)=-e^{t}\\cdot e^{-t}=-1$$\n\nIntegrieren gibt $C(t)=-t+C$ und damit\n\n$$u(t)=(C-t)\\,e^{t}$$\n\nals allgemeine Lösung für $u$. $u(0)=C=1$, also $u(t)=(1-t)\\,e^{t}$."
+      },
+      {
+       "titel": "b) Zurückrechnen",
+       "text": "$$x(t)=\\frac{1}{u(t)}=\\frac{e^{-t}}{1-t}$$\n\nAus $\\frac{1}{e^{t}}$ wird $e^{-t}$ im Zähler."
+      },
+      {
+       "titel": "c) Intervall",
+       "text": "$e^{-t}$ macht keine Probleme. Der Nenner wird bei $t=1$ null, dort läuft $x$ gegen $+\\infty$. Das größte zusammenhängende Intervall, das $t_0=0$ enthält, ist $]-\\infty,1[$.\n\nIn der $u$-Welt gibt es diese Grenze nicht: $u$ ist auf ganz $\\mathbb{R}$ definiert und hat bei $t=1$ einfach eine Nullstelle. Genau dort ist $x=1/u$ nicht mehr erklärt."
+      },
+      {
+       "titel": "d) Verlorene Lösung",
+       "text": "$u=\\frac1x$ setzt $x\\neq0$ voraus. $x=0$ löst die ursprüngliche DGL aber auch: $0=-0+e^{t}\\cdot0$. Diese konstante Lösung fehlt in der Formel.\n\nFür unser Anfangswertproblem ist das egal. Wegen der Eindeutigkeit kann eine Lösung mit $x(0)=1$ nie null werden."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** bei $t=0$: DGL sagt $x'(0)=-1+1=0$. Aus der Formel: $x'(0)=0$. Passt.\n\n**Punkte (von 9):** a) 3, b) 4, c) 1, d) 1.\n\n**Typische Fehler**\n\n- $u'=\\frac{1}{x'}$ statt $-\\frac{x'}{x^2}$\n- $u$ ausrechnen und vergessen, zu $x$ zurückzugehen\n- $x(0)=1$ in $x$-Form einsetzen, obwohl man gerade mit $u$ rechnet (hier zufällig beides 1)"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Doppelter Pol, Resonanz und Stoß",
+     "aufgabe": "Löse mit der Laplace-Transformation\n\n$$x''+2x'+x=e^{-t}+\\delta_2(t)$$\n\nmit $x(0)=0$, $x'(0)=1$.\n\na) Bestimme $X(s)$.\n\nb) Bestimme $x(t)$. Warum brauchst du keine Partialbruchzerlegung?\n\nc) Was passiert mit $x$ und mit $x'$ bei $t=2$?",
+     "ergebnis": "a) $$X(s)=\\frac{1}{(s+1)^2}+\\frac{1}{(s+1)^3}+\\frac{e^{-2s}}{(s+1)^2}$$\n\nb) $$\\begin{aligned}x(t)&=t\\,e^{-t}+\\frac{t^2}{2}e^{-t}\\\\&\\quad+u_2(t)\\,(t-2)\\,e^{-(t-2)}\\end{aligned}$$\n\nc) $x$ bleibt stetig, $x'$ springt um 1 nach oben",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Ableitungssatz, mehrfacher Pol, Resonanz und der Dirac-Stoß mit Verschiebung.\n\n$s=-1$ ist doppelte Nullstelle des charakteristischen Polynoms und gleichzeitig der Pol der Störfunktion $e^{-t}$. Deshalb entsteht ein **dreifacher** Pol, und der gibt $t^2$."
+      },
+      {
+       "titel": "a) Transformieren",
+       "text": "Ableitungssätze mit $x(0)=0$, $x'(0)=1$:\n\n$$\\mathcal{L}[x']=sX-0,\\quad\\mathcal{L}[x'']=s^2X-s\\cdot0-1$$\n\nRechte Seite: $\\mathcal{L}[e^{-t}]=\\frac{1}{s+1}$, $\\mathcal{L}[\\delta_2]=e^{-2s}$. Einsetzen:\n\n$$(s^2+2s+1)\\,X-1=\\frac{1}{s+1}+e^{-2s}$$"
+      },
+      {
+       "titel": "a) Nach X auflösen",
+       "text": "$s^2+2s+1=(s+1)^2$. Die $-1$ nach rechts bringen und durch $(s+1)^2$ teilen:\n\n$$X(s)=\\frac{1}{(s+1)^2}+\\frac{1}{(s+1)^3}+\\frac{e^{-2s}}{(s+1)^2}$$"
+      },
+      {
+       "titel": "b) Zurücktransformieren",
+       "text": "Keine Partialbruchzerlegung nötig: In jedem Nenner steht nur eine Potenz von $(s+1)$, das ist schon die Tabellenform $\\frac{1}{(s-a)^k}\\leftrightarrow\\frac{t^{k-1}}{(k-1)!}e^{at}$.\n\n- $k=2$: $t\\,e^{-t}$\n- $k=3$: $\\frac{t^2}{2}e^{-t}$\n- mit $e^{-2s}$: $u_2(t)$ davor, jedes $t$ durch $t-2$ ersetzen\n\n$$\\begin{aligned}x(t)&=t\\,e^{-t}+\\frac{t^2}{2}e^{-t}\\\\&\\quad+u_2(t)\\,(t-2)\\,e^{-(t-2)}\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Verhalten bei t = 2",
+       "text": "Nenne den neuen Term $y(t)=(t-2)\\,e^{-(t-2)}$. Er ist bei $t=2$ null, also bleibt $x$ stetig. Seine Ableitung ist\n\n$$y'(t)=(3-t)\\,e^{-(t-2)}$$\n\nund bei $t=2$ gleich 1. Also springt $x'$ um 1. Das ist typisch: Ein Stoß ändert bei 2. Ordnung schlagartig die **Geschwindigkeit**, nicht den Ort. Bei 1. Ordnung würde $x$ selbst springen."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 4, b) 4, c) 1.\n\n**Typische Fehler**\n\n- $\\frac{1}{(s+1)^3}$ mit $t^2e^{-t}$ übersetzen: Der Faktor $\\frac{1}{2!}$ fehlt\n- im verschobenen Term nur das $t$ im Exponenten ersetzen\n- $x'(0)=1$ mit falschem Vorzeichen nach rechts bringen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Für welche Startwerte geht x gegen 0?",
+     "aufgabe": "Gegeben ist $\\vec x\\,'=A\\vec x$ mit\n\n$$A=\\begin{pmatrix}-1&2&0\\\\-2&-1&0\\\\0&0&3\\end{pmatrix}$$\n\na) Bestimme ein reelles Fundamentalsystem.\n\nb) Bestimme die Lösung mit $\\vec x(0)=(1,0,0)$.\n\nc) Für welche Startwerte $\\vec x(0)$ gilt $\\vec x(t)\\to\\vec0$ für $t\\to\\infty$?\n\nd) Ist $\\vec0$ stabil? Wie passt das zu c)?",
+     "ergebnis": "a) $$e^{-t}\\begin{pmatrix}\\cos2t\\\\-\\sin2t\\\\0\\end{pmatrix},\\; e^{-t}\\begin{pmatrix}\\sin2t\\\\\\cos2t\\\\0\\end{pmatrix},\\; e^{3t}\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}$$\n\nb) $\\vec x=e^{-t}(\\cos2t,\\,-\\sin2t,\\,0)$\n\nc) genau dann, wenn $x_3(0)=0$\n\nd) instabil, weil $3>0$ Eigenwert ist",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Blockstruktur, komplexe Eigenwerte mit reellen Lösungen, ein Anfangswertproblem und der Unterschied zwischen „manche Lösungen gehen gegen 0“ und „stabil“.\n\nDie Matrix zerfällt: Die dritte Gleichung $x_3'=3x_3$ hat mit den anderen nichts zu tun. Nutze das, statt ein Polynom dritten Grades auszurechnen."
+      },
+      {
+       "titel": "a) Entkoppelte Komponente",
+       "text": "$x_3'=3x_3$ gibt $x_3=c_3e^{3t}$, also den Eigenwert 3 mit Eigenvektor $(0,0,1)$."
+      },
+      {
+       "titel": "a) 2x2-Block",
+       "text": "$$\\begin{vmatrix}-1-\\lambda&2\\\\-2&-1-\\lambda\\end{vmatrix}=(\\lambda+1)^2+4$$\n\nNull für $\\lambda=-1\\pm2i$. Eigenvektor zu $-1+2i$:\n\n$$\\begin{pmatrix}-2i&2\\\\-2&-2i\\end{pmatrix}\\vec v=\\vec0\\quad\\Rightarrow\\quad\\vec v=\\begin{pmatrix}1\\\\i\\end{pmatrix}$$\n\nProbe: $-2i\\cdot1+2\\cdot i=0$ und $-2\\cdot1-2i\\cdot i=0$."
+      },
+      {
+       "titel": "a) Reelle Lösungen",
+       "text": "$\\vec v=\\vec u+i\\vec w$ mit $\\vec u=(1,0)$, $\\vec w=(0,1)$. Die Formeln:\n\n- Realteil: $e^{-t}(\\cos2t\\cdot\\vec u-\\sin2t\\cdot\\vec w)$\n- Imaginärteil: $e^{-t}(\\sin2t\\cdot\\vec u+\\cos2t\\cdot\\vec w)$\n\n$$e^{-t}\\begin{pmatrix}\\cos2t\\\\-\\sin2t\\end{pmatrix},\\quad e^{-t}\\begin{pmatrix}\\sin2t\\\\\\cos2t\\end{pmatrix}$$\n\nMit einer Null als dritter Komponente sind das zwei Lösungen, dazu kommt $e^{3t}(0,0,1)$. Bei $t=0$ stehen die drei Einheitsvektoren da, also sind sie unabhängig."
+      },
+      {
+       "titel": "b) Anfangswertproblem",
+       "text": "Weil bei $t=0$ die Einheitsvektoren herauskommen, sind die Konstanten einfach die Startwerte: $c_1=1$, $c_2=0$, $c_3=0$.\n\n$$\\vec x(t)=e^{-t}\\begin{pmatrix}\\cos2t\\\\-\\sin2t\\\\0\\end{pmatrix}$$"
+      },
+      {
+       "titel": "c) Startwerte mit Grenzwert 0",
+       "text": "Allgemein ist $c_1=x_1(0)$, $c_2=x_2(0)$, $c_3=x_3(0)$. Die ersten beiden Anteile haben $e^{-t}$ und gehen immer gegen 0. Der dritte ist $x_3(0)\\,e^{3t}$ und geht nur gegen 0, wenn $x_3(0)=0$ ist.\n\nAlso genau für alle Startwerte in der $x_1$-$x_2$-Ebene."
+      },
+      {
+       "titel": "d) Stabilität",
+       "text": "Ein Eigenwert mit positivem Realteil genügt: $\\vec0$ ist **instabil**.\n\nKein Widerspruch zu c): „Stabil“ verlangt, dass **alle** Lösungen mit Start nahe $\\vec0$ in der Nähe bleiben. Schon $x_3(0)=0{,}001$ reicht, und $e^{3t}$ trägt die Lösung davon."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** a) 5, b) 1, c) 2, d) 1.\n\n**Typische Fehler**\n\n- $e^{-t}$ bei einer der beiden reellen Lösungen vergessen\n- Vorzeichen: Das Minus gehört zum Realteil ($-\\sin2t\\cdot\\vec w$)\n- aus c) auf „stabil“ schließen"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Fünf Aussagen rund um die e-Funktion",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort kurz. Ohne Begründung gibt es keine Punkte.\n\na) $x'=e^{t+x}$ ist separabel, $x'=e^{t}+e^{x}$ dagegen nicht.\n\nb) $\\mathcal{L}[u_1(t)\\,e^{-t}](s)=\\frac{e^{-s}}{s+1}$\n\nc) $e^{-t}*e^{-t}=e^{-2t}$\n\nd) Das System $x'=e^{y}$, $y'=-x$ hat keinen Gleichgewichtspunkt.\n\ne) $x''-x=e^{-t}$ hat eine Lösung der Form $A\\,e^{-t}$.",
+     "ergebnis": "a) **wahr**: $e^{t+x}=e^{t}e^{x}$ ist ein Produkt, $e^{t}+e^{x}$ nicht\n\nb) **falsch**: es fehlt der Faktor $e^{-1}$\n\nc) **falsch**: es ist $t\\,e^{-t}$\n\nd) **wahr**: $e^{y}$ ist nie null\n\ne) **falsch**: $-1$ ist Nullstelle, nötig ist $A\\,t\\,e^{-t}$ mit $A=-\\frac12$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** fünf Kapitel, aber immer dieselbe Funktion. Die e-Funktion steckt in fast jeder Klausuraufgabe. Wer ihre Rechenregeln sicher kann, erkennt die Fallen sofort."
+      },
+      {
+       "titel": "a) Wahr: Produkt oder Summe?",
+       "text": "Separabel heißt $x'=f(t)\\cdot g(x)$. Eine Summe im **Exponenten** wird zum Produkt:\n\n$$e^{t+x}=e^{t}\\cdot e^{x}$$\n\nBei $e^{t}+e^{x}$ steht die Summe außerhalb. Wäre das ein Produkt $f(t)g(x)$, dann wäre der Quotient für $x=0$ und $x=1$ unabhängig von $t$. $\\frac{e^{t}+e}{e^{t}+1}$ hängt aber von $t$ ab."
+      },
+      {
+       "titel": "b) Falsch: erst verschieben",
+       "text": "Der Verschiebungssatz braucht $u_1(t)\\,g(t-1)$. Umschreiben:\n\n$$u_1(t)\\,e^{-t}=e^{-1}\\,u_1(t)\\,e^{-(t-1)}$$\n\nRichtig ist also $e^{-1}\\cdot\\frac{e^{-s}}{s+1}=\\frac{e^{-(s+1)}}{s+1}$. Die angegebene Transformierte gehört zu $u_1(t)e^{-(t-1)}$."
+      },
+      {
+       "titel": "c) Falsch: Faltung ist kein Produkt",
+       "text": "Direkt mit dem Integral. Im Exponenten steht $-(t-\\tau)-\\tau=-t$:\n\n$$\\int_0^te^{-(t-\\tau)}\\,e^{-\\tau}\\,d\\tau=\\int_0^te^{-t}\\,d\\tau=t\\,e^{-t}$$\n\nSchnelltest ohne Rechnung: Eine Faltung ist bei $t=0$ immer 0 (Integral von 0 bis 0). $e^{-2t}$ ist dort 1. Das kann nicht stimmen."
+      },
+      {
+       "titel": "d) Wahr: e-Funktion nie null",
+       "text": "Ein Gleichgewichtspunkt braucht $x'=0$, also $e^{y}=0$. Das ist für kein reelles $y$ möglich. Die zweite Gleichung musst du gar nicht mehr ansehen."
+      },
+      {
+       "titel": "e) Falsch: Resonanz",
+       "text": "Einsetzen: $x''-x=A\\,e^{-t}-A\\,e^{-t}=0$. Das ist nie $e^{-t}$.\n\nGrund: $\\lambda^2-1=0$ hat die Nullstellen $\\pm1$, und $-1$ gehört zur Störfunktion. Richtig ist $A\\,t\\,e^{-t}$ mit $A=-\\frac12$:\n\n$$x(t)=-\\tfrac12t\\,e^{-t},\\quad x''-x=e^{-t}$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 9):** knapp 2 je Aussage, nur mit Begründung.\n\n**Muster:** Bei „falsch“ zusätzlich das richtige Ergebnis nennen. Das zeigt, dass du nicht geraten hast, und kostet meist nur eine Zeile."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

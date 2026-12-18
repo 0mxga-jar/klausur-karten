@@ -1,0 +1,1408 @@
+{
+ "art": "aufgaben",
+ "id": "eis-rechnen-basis-2",
+ "name": "Teil 2: Stoff rechnen",
+ "reihenfolge": 6,
+ "typen": [
+  {
+   "id": "ER05",
+   "titel": "Verdunstung, einseitige Diffusion",
+   "gruppe": "Teil 2: Stoff",
+   "info": "in 4 von 10 Klausuren · 7–18 P",
+   "rezept": "EZ25",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Standard",
+     "aufgabe": "Ein Standzylinder (Innendurchmesser $d=8\\,\\mathrm{cm}$) steht offen im Labor und ist teilweise mit Wasser gefüllt. Zwischen Wasseroberfläche und Zylinderrand liegen $\\Delta y=10\\,\\mathrm{cm}$ ruhende Luft. Über den Rand streicht trockene Luft.\n\n![Offenes Gefäß mit ruhender Luftschicht](img/er2-gefaess.svg)\n\n**Annahmen:** stationär, ideale Gase, Wasser ist mit Luft gesättigt, direkt über dem Wasser ist die Luft mit Dampf gesättigt.\n\n**Daten:** $\\vartheta =25\\,\\mathrm{^{\\circ}C}$, $p=1\\,\\mathrm{bar}$, $p_{\\mathrm{sat}}=3169\\,\\mathrm{Pa}$, $D=2{,}5\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$, $\\tilde{R}=8{,}314\\,\\mathrm{J/(mol\\,K)}$\n\nBerechne die Stoffstromdichte $\\dot{n}_W$ und die Wassermenge, die an einem Tag verdunstet. (4 P)",
+     "ergebnis": "$\\dot{n}_W=3{,}25\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\,s)}$, also 2,5 g Wasser pro Tag",
+     "loesung": [
+      {
+       "titel": "Welcher Vorgang?",
+       "text": "Wasserdampf wandert durch ruhende Luft nach oben. Das Wasser hat schon so viel Luft gelöst, wie es kann. Es nimmt also **keine Luft mehr auf**: $\\dot{n}_{\\mathrm{Luft}}=0$. Nur ein Stoff wandert, das ist **einseitige Diffusion**. Dafür gilt:\n\n$$\\dot{n}_W=\\frac{c\\cdot D}{\\Delta y}\\cdot \\ln\\frac{1-\\tilde{x}_2}{1-\\tilde{x}_1}$$\n\nIndex 1 = Wasseroberfläche (Start), Index 2 = Gefäßrand (Ziel)."
+      },
+      {
+       "titel": "Randwerte und Gesamtkonzentration",
+       "text": "Unten ist die Luft gesättigt, oben wird der Dampf sofort weggeblasen:\n\n$$\\tilde{x}_1=\\frac{p_{\\mathrm{sat}}}{p}=\\frac{3169}{100000}=0{,}0317,\\quad \\tilde{x}_2=0$$\n\nDruck in **Pascal**, Temperatur in **Kelvin**:\n\n$$\\begin{aligned}c&=\\frac{p}{\\tilde{R}T}=\\frac{10^5\\,\\mathrm{Pa}}{8{,}314\\cdot 298{,}15\\,\\mathrm{J/mol}}\\\\&=40{,}34\\,\\mathrm{mol/m^3}\\end{aligned}$$"
+      },
+      {
+       "titel": "Stoffstromdichte",
+       "text": "$$\\begin{aligned}\\dot{n}_W&=\\frac{40{,}34\\cdot 2{,}5\\cdot 10^{-5}}{0{,}10}\\cdot \\ln\\frac{1}{1-0{,}0317}\\\\&=3{,}25\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$\n\nEinheit: $\\frac{mol}{m^3}\\cdot \\frac{m^2}{s}\\cdot \\frac{1}{m}=\\frac{mol}{m^2 s}$. Passt."
+      },
+      {
+       "titel": "Masse pro Tag",
+       "text": "Stromdichte mal Fläche mal Molmasse. Die Molmasse in **kg/mol** einsetzen:\n\n$$A=\\frac{\\pi}{4}\\cdot (0{,}08\\,\\mathrm{m})^2=5{,}03\\cdot10^{-3}\\,\\mathrm{m^2}$$\n\n$$\\begin{aligned}\\dot{M}_W&=0{,}018\\cdot 3{,}25\\cdot10^{-4}\\cdot 5{,}03\\cdot10^{-3}\\\\&=2{,}94\\cdot10^{-8}\\,\\mathrm{kg/s}\\end{aligned}$$\n\nEin Tag hat 86 400 s: $2{,}94\\cdot10^{-8}\\cdot 86\\,400=2{,}5\\cdot10^{-3}\\,\\mathrm{kg}$, also **2,5 g**."
+      },
+      {
+       "titel": "Plausibilität und Punkte",
+       "text": "Etwa ein halber Teelöffel Wasser am Tag, das passt zur Erfahrung mit einem halbvollen Glas.\n\n**Punkte:** Formel mit $\\dot{n}_{\\mathrm{Luft}}=0$ begründet 1, Randwerte 1, $c$ 1, Ergebnis mit Einheit 1.\n\n**Typisch falsch:** $p_{\\mathrm{sat}}$ in hPa stehen lassen, Temperatur in °C, g statt kg."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "ln-Formel selbst herleiten",
+     "aufgabe": "In einer Werkhalle steht ein offenes Kühlwasserbecken. Das Wasser liegt $\\Delta y=15\\,\\mathrm{cm}$ unter dem Beckenrand. Ein Deckenlüfter bläst trockene Luft über den Rand.\n\n![Offenes Gefäß mit ruhender Luftschicht](img/er2-gefaess.svg)\n\n**Annahmen:** Füllstand und Temperatur bleiben konstant. Alle Gase sind ideal. Das Wasser ist jederzeit mit Luft gesättigt. Die Luft an der Wasseroberfläche ist mit Wasserdampf gesättigt. Der Luftstrom über dem Rand ist trocken und viel größer als der Dampfstrom.\n\n**Daten**\n\n| Größe | Wert |\n|---|---|\n| Wasseroberfläche | $A=24\\,\\mathrm{m^2}$ |\n| Wassertiefe | $H=1{,}8\\,\\mathrm{m}$ |\n| Temperatur überall | $\\vartheta =35\\,\\mathrm{^{\\circ}C}$ |\n| Umgebungsdruck | $p=1\\,\\mathrm{bar}$ |\n| Sättigungsdruck bei 35 °C | $p_{\\mathrm{sat}}=56{,}28\\,\\mathrm{mbar}$ |\n| Diffusionskoeffizient | $D=2{,}7\\cdot 10^{-5}\\,\\mathrm{m^2/s}$ |\n| Molmasse Wasser | $\\tilde{M}_W=18\\,\\mathrm{g/mol}$ |\n| Verdampfungsenthalpie | $\\Delta h_{\\mathrm{lv}}=2418\\,\\mathrm{kJ/kg}$ |\n\na) Welcher Transportvorgang läuft in der Luftschicht ab? Begründe mit den Annahmen. (2 P)\n\nb) Skizziere alle Teilströme von Wasserdampf und Luft direkt über der Wasseroberfläche als beschriftete Pfeile. (3 P)\n\nc) Leite eine Gleichung für $\\dot{n}_W$ her und berechne den Massenstrom $\\dot{M}_W$. (5 P)\n\nd) Welcher Energiestrom verlässt das Becken mit dem Dampf? (1 P)\n\ne) Das Becken soll weniger Wasser verlieren, Temperatur und Fläche bleiben gleich. Mach einen begründeten Vorschlag. (1 P)",
+     "ergebnis": "a) einseitige Diffusion\nc) $\\dot{M}_W=1{,}76\\cdot10^{-4}\\,\\mathrm{kg/s}$ (etwa 0,63 kg/h)\nd) $\\dot{H}=425\\,\\mathrm{W}$\ne) Abstand zum Rand vergrößern oder abdecken",
+     "loesung": [
+      {
+       "titel": "a) Vorgang benennen und begründen (2 P)",
+       "text": "Es ist **einseitige Diffusion** (1 P).\n\nBegründung (1 P): Das Wasser ist **mit Luft gesättigt**. Luft kann nicht ins Wasser hinein, also ist der Nettostrom der Luft null, $\\dot{n}_{\\mathrm{Luft}}=0$. Nur der Wasserdampf wandert.\n\nÄquimolare Diffusion wäre es, wenn für jedes Wassermolekül ein Luftmolekül zurückkäme. Dafür müsste die Luft im Wasser verschwinden können."
+      },
+      {
+       "titel": "b) Teilströme skizzieren (3 P)",
+       "text": "![Pfeile für Wasserdampf und Luft an der Oberfläche](img/er2-pfeile.svg)\n\nJeder Gesamtstrom besteht aus Diffusion plus Mitschleppen: $\\dot{n}={}^{u}j+c\\cdot u$.\n\n- **Wasser:** Diffusion ${}^{u}j_W$ nach oben, dazu ein kleiner Anteil $u\\cdot c_W$ nach oben. Summe = $\\dot{n}_W$.\n- **Luft:** Sie diffundiert nach unten (${}^{u}j_L$), weil oben mehr Luft ist. Der Aufwärtsstrom $u\\cdot c_L$ trägt genau so viel wieder hoch. Summe = 0.\n- Immer gilt ${}^{u}j_W=-{}^{u}j_L$. Diese zwei Pfeile sind gleich lang.\n\n**Muss erkennbar sein:** Pfeile benannt, Luftpfeile gleich lang und entgegengesetzt, $u\\cdot c_W$ klein gegen ${}^{u}j_W$ (Molanteil nur 5,6 %). Die Längen sind nicht maßstäblich."
+      },
+      {
+       "titel": "c) Gleichung herleiten (5 P)",
+       "text": "**Ansatz.** Aus $\\dot{n}_W={}^{u}j_W+c_W\\cdot u$ und $\\dot{n}_L=0$ folgt $u=\\dot{n}_W/c$. Einsetzen und nach $\\dot{n}_W$ auflösen:\n\n$$\\dot{n}_W=\\frac{{}^{u}j_W}{1-\\tilde{x}_W}=\\frac{-c\\cdot D}{1-\\tilde{x}_W}\\cdot \\frac{d\\tilde{x}_W}{dy}$$\n\n(1 P)\n\n**Trennung der Variablen.** $\\dot{n}_W$ ist konstant: stationär, gleiche Fläche, keine Reaktion. Also darf es vor das Integral:\n\n$$\\dot{n}_W\\int_0^{\\Delta y}dy=-c\\cdot D\\int_{\\tilde{x}_1}^{\\tilde{x}_2}\\frac{d\\tilde{x}_W}{1-\\tilde{x}_W}$$\n\nDas rechte Integral ist $-\\ln(1-\\tilde{x}_W)$. Die zwei Minuszeichen heben sich auf:\n\n$$\\dot{n}_W=\\frac{c\\cdot D}{\\Delta y}\\cdot \\ln\\frac{1-\\tilde{x}_2}{1-\\tilde{x}_1}$$\n\n(1 P)"
+      },
+      {
+       "titel": "Randwerte und Zahlen",
+       "text": "- Unten gesättigt: $\\tilde{x}_1=\\frac{p_{\\mathrm{sat}}}{p}=\\frac{5628\\,\\mathrm{Pa}}{10^5\\,\\mathrm{Pa}}=0{,}05628$ (1 P)\n- Oben trocken und gut weggeblasen: $\\tilde{x}_2=0$\n- $c=\\frac{p}{\\tilde{R}T}=\\frac{10^5}{8{,}314\\cdot 308{,}15}=39{,}03\\,\\mathrm{mol/m^3}$ (1 P)\n\n$$\\begin{aligned}\\dot{n}_W&=\\frac{39{,}03\\cdot 2{,}7\\cdot 10^{-5}}{0{,}15}\\cdot \\ln\\frac{1}{1-0{,}05628}\\\\&=4{,}07\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$\n\n$$\\dot{M}_W=\\tilde{M}_W\\,\\dot{n}_W\\,A=0{,}018\\cdot 4{,}07\\cdot10^{-4}\\cdot 24$$\n\n$$\\dot{M}_W=1{,}76\\cdot10^{-4}\\,\\mathrm{kg/s}$$\n\n(1 P) Das sind 0,63 kg pro Stunde. Die Wassertiefe 1,8 m wird nirgends gebraucht."
+      },
+      {
+       "titel": "d) Energiestrom mit dem Dampf (1 P)",
+       "text": "Jedes Kilogramm Dampf nimmt die Verdampfungsenthalpie mit:\n\n$$\\begin{aligned}\\dot{H}&=\\dot{M}_W\\cdot \\Delta h_{\\mathrm{lv}}\\\\&=1{,}76\\cdot10^{-4}\\,\\mathrm{kg/s}\\cdot 2{,}418\\cdot 10^6\\,\\mathrm{J/kg}\\end{aligned}$$\n\n$$\\dot{H}=425\\,\\mathrm{W}$$\n\nDiese Wärme fehlt dem Wasser. Deshalb kühlt Verdunstung, auch ohne Temperaturunterschied zur Luft."
+      },
+      {
+       "titel": "e) Vorschlag mit Begründung (1 P)",
+       "text": "In $\\dot{n}_W=\\frac{c\\cdot D}{\\Delta y}\\ln\\frac{1}{1-\\tilde{x}_1}$ sind $c$, $D$ und $\\tilde{x}_1$ durch Druck und Temperatur festgelegt. Übrig bleibt $\\Delta y$: **Wasserspiegel absenken oder Rand erhöhen.** $\\dot{n}_W$ fällt mit $1/\\Delta y$. Bei 40 cm statt 15 cm blieben nur 37 % übrig. Auch richtig: Becken abdecken, dann sättigt sich die Luft darunter und $\\tilde{x}_2$ steigt bis $\\tilde{x}_1$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "5 der 12 Punkte gibt es hier für Worte und die Skizze. Schreib die Begründung immer mit dem Satz aus den Annahmen.\n\n**Typisch falsch:** mbar nicht in Pa umgerechnet (1 mbar = 100 Pa), $\\tilde{x}_1$ und $\\tilde{x}_2$ vertauscht (dann wird $\\dot{n}_W$ negativ), $\\tilde{M}_W$ in g/mol, Ansatz $\\dot{n}_W=-cD\\,d\\tilde{x}/dy$ ohne den Nenner.\n\n**Plausibel?** Bei kleinem $\\tilde{x}_1$ muss fast das Ergebnis ohne Nenner herauskommen: $\\tilde{x}_1=0{,}0563$ gegen $\\ln\\frac{1}{1-\\tilde{x}_1}=0{,}0579$, also 2,9 % mehr."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Großer Molanteil: Näherung versagt",
+     "aufgabe": "Metallteile werden in einer offenen Wanne mit Dichlormethan (Stoff A) entfettet. Die Flüssigkeit steht $\\Delta y=12\\,\\mathrm{cm}$ unter dem Wannenrand. Über den Rand streicht saubere Luft (B). Das Lösemittel ist mit Luft gesättigt. Alles ist stationär, isotherm und ideal.\n\n![Offenes Gefäß mit ruhender Luftschicht](img/er2-gefaess.svg)\n\n**Daten:** $\\vartheta =20\\,\\mathrm{^{\\circ}C}$, $p=1\\,\\mathrm{bar}$, $p_{\\mathrm{sat},A}=470\\,\\mathrm{mbar}$, $D_{AB}=1{,}0\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, $A=0{,}25\\,\\mathrm{m^2}$, $\\tilde{M}_A=84{,}9\\,\\mathrm{g/mol}$\n\na) Bestimme Gesamtkonzentration und Molanteil von A an der Oberfläche. (2 P)\n\nb) Berechne den Verlust an Lösemittel in g/h. (3 P)\n\nc) Ein Kollege rechnet nur mit dem Fickschen Gesetz ohne Strömung, $\\dot{n}_A=c\\cdot D\\cdot \\Delta \\tilde{x}/\\Delta y$. Wie groß ist sein Fehler, und warum liegt er darunter? (2 P)\n\nd) Skizziere $\\tilde{x}_A(y)$ und $\\tilde{x}_B(y)$ in der Luftschicht. (3 P)\n\ne) Wie groß ist $\\tilde{x}_A$ auf halber Höhe? (2 P)",
+     "ergebnis": "a) $c=41{,}03\\,\\mathrm{mol/m^3}$, $\\tilde{x}_{A1}=0{,}47$\nb) 166 g/h\nc) sein Wert ist 26 % zu klein\ne) $\\tilde{x}_A=0{,}272$ statt 0,235",
+     "loesung": [
+      {
+       "titel": "a) Gesamtkonzentration und Molanteil (2 P)",
+       "text": "Ideales Gas, Druck in Pa und Temperatur in K:\n\n$$c=\\frac{p}{\\tilde{R}T}=\\frac{10^5}{8{,}314\\cdot 293{,}15}=41{,}03\\,\\mathrm{mol/m^3}$$\n\nDirekt über der Flüssigkeit ist die Luft gesättigt, dort gilt $p_A=p_{\\mathrm{sat}}$:\n\n$$\\tilde{x}_{A1}=\\frac{p_{\\mathrm{sat}}}{p}=\\frac{470}{1000}=0{,}47$$\n\nFast die Hälfte aller Teilchen ist hier Lösemitteldampf. Bei Wasser mit 25 °C wären es nur 3 %. Das ist der Grund, warum diese Aufgabe anders läuft."
+      },
+      {
+       "titel": "b) Verlust in g/h (3 P)",
+       "text": "Luft kann nicht in das gesättigte Lösemittel: $\\dot{n}_B=0$, also einseitige Diffusion. Am Rand wird der Dampf weggeblasen, $\\tilde{x}_{A2}=0$.\n\n$$\\dot{n}_A=\\frac{c\\cdot D}{\\Delta y}\\cdot \\ln\\frac{1-0}{1-0{,}47}$$\n\nDer Logarithmus ist $\\ln(1/0{,}53)=0{,}6349$.\n\n$$\\begin{aligned}\\dot{n}_A&=\\frac{41{,}03\\cdot 10^{-5}}{0{,}12}\\cdot 0{,}6349\\\\&=2{,}17\\cdot10^{-3}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$\n\n$$\\begin{aligned}\\dot{M}_A&=0{,}0849\\cdot 2{,}17\\cdot10^{-3}\\cdot 0{,}25\\\\&=4{,}61\\cdot10^{-5}\\,\\mathrm{kg/s}\\end{aligned}$$\n\nMal 3600 s/h und 1000 g/kg: **166 g/h**."
+      },
+      {
+       "titel": "c) Fehler der einfachen Rechnung (2 P)",
+       "text": "Der Kollege setzt $\\Delta \\tilde{x}=0{,}47$ statt 0,6349 ein:\n\n$$\\frac{\\dot{n}_{\\mathrm{Fick}}}{\\dot{n}_A}=\\frac{0{,}47}{0{,}6349}=0{,}740$$\n\nEr liegt **26 % zu tief** (1 P).\n\nGrund (1 P): Wenn nur A wandert, entsteht insgesamt eine Strömung nach oben (Stefan-Strom, Geschwindigkeit $u=\\dot{n}_A/c$). Sie trägt zusätzlich Dampf mit: $\\dot{n}_A={}^{u}j_A+c_A u$. Dieser Anteil ist $\\tilde{x}_A\\cdot \\dot{n}_A$, an der Oberfläche also 47 % des ganzen Stroms. Bei kleinem $\\tilde{x}_A$ fällt er weg."
+      },
+      {
+       "titel": "d) Profile skizzieren (3 P)",
+       "text": "![Molanteile von Dampf und Luft über der Höhe](img/er2-profil-gross.svg)\n\n**Muss erkennbar sein**\n\n- $\\tilde{x}_A$ startet bei 0,47 und endet bei 0.\n- Die Kurve wird nach oben **immer steiler** (nach oben gewölbt). Grund: Unten hilft die Strömung kräftig mit. Oben ist kaum Dampf da, den sie mitnehmen könnte. Dort muss die Diffusion fast allein arbeiten, und dafür braucht sie mehr Gefälle.\n- $\\tilde{x}_B$ ist das Spiegelbild, Summe überall 1.\n\nDie gestrichelte Gerade wäre äquimolare Diffusion."
+      },
+      {
+       "titel": "e) Molanteil auf halber Höhe (2 P)",
+       "text": "$\\dot{n}_A$ ist in jeder Höhe gleich. Darum gilt die ln-Formel auch nur für die untere Hälfte, mit $\\Delta y/2$ und dem unbekannten $\\tilde{x}_m$:\n\n$$\\frac{cD}{\\Delta y/2}\\ln\\frac{1-\\tilde{x}_m}{1-\\tilde{x}_1}=\\frac{cD}{\\Delta y}\\ln\\frac{1}{1-\\tilde{x}_1}$$\n\n$cD/\\Delta y$ kürzt sich. Übrig bleibt $(1-\\tilde{x}_m)^2=1-\\tilde{x}_1$:\n\n$$\\tilde{x}_m=1-\\sqrt{0{,}53}=0{,}272$$\n\nDie Gerade hätte 0,235. Der wahre Wert liegt darüber, das passt zur Wölbung in d)."
+      },
+      {
+       "titel": "Was du mitnimmst",
+       "text": "Faustregel: Bis etwa $\\tilde{x}=0{,}05$ ist der Unterschied unter 3 %. Ab etwa 0,2 musst du die ln-Formel nehmen. In der Klausur nimmst du sie bei einseitiger Diffusion immer, sie kostet nichts extra.\n\n**Typisch falsch:** $\\ln(1-\\tilde{x}_1)$ ohne Kehrwert, dann ist das Ergebnis negativ. Profil falsch herum gewölbt. Waagerechte Tangente am Rand (die gibt es hier nicht)."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zeit, bis 5 % verdunstet sind",
+     "aufgabe": "Eine Reinigungswanne (30 cm × 40 cm) ist $H=10\\,\\mathrm{cm}$ hoch mit Isopropanol gefüllt. Bis zum Rand bleiben $\\Delta y=8\\,\\mathrm{cm}$ ruhende Luft. Über den Rand streicht frische Luft. Sobald 5 % des Isopropanols verdunstet sind, muss nachgefüllt werden.\n\n![Offenes Gefäß mit ruhender Luftschicht](img/er2-gefaess.svg)\n\n**Annahmen:** isotherm, ideale Gase, Isopropanol ist mit Luft gesättigt und nimmt kein Wasser auf, Luft an der Oberfläche ist gesättigt, quasistationär.\n\n**Daten:** $\\vartheta =20\\,\\mathrm{^{\\circ}C}$, $p=1\\,\\mathrm{bar}$, $p_{\\mathrm{sat}}=43\\,\\mathrm{mbar}$, $D=1{,}0\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, $\\tilde{M}=60{,}1\\,\\mathrm{g/mol}$, $\\rho =785\\,\\mathrm{kg/m^3}$\n\na) Gib die Molanteile an der Oberfläche und am Rand an und begründe beide Werte. (2 P)\n\nb) Berechne die Stoffstromdichte. (3 P)\n\n**Zwischeneinstieg:** Fehlt dir der Wert, rechne ab hier mit $\\dot{n}=2{,}25\\cdot 10^{-4}\\,\\mathrm{mol/(m^2\\,s)}$ weiter.\n\nc) Stelle die Massenbilanz für die Flüssigkeit auf und berechne die Zeit bis zum Nachfüllen. (4 P)\n\nd) Warum darf man hier mit konstantem Strom rechnen, obwohl der Spiegel sinkt? (1 P)\n\ne) Es kommt eine doppelt so große Wanne mit gleicher Füllhöhe zum Einsatz. Ändert sich die Zeit? (1 P)",
+     "ergebnis": "a) $\\tilde{x}_1=0{,}043$; $\\tilde{x}_2=0$\nb) $\\dot{n}=2{,}25\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\,s)}$\nc) $t=289\\,719\\,\\mathrm{s}$, rund 3,4 Tage\nd) Luftweg wächst nur um 6 %\ne) nein",
+     "loesung": [
+      {
+       "titel": "a) Randwerte (2 P)",
+       "text": "- **Oberfläche:** Flüssigkeit und Dampf stehen im Gleichgewicht, die Luft ist gesättigt. $\\tilde{x}_1=p_{\\mathrm{sat}}/p=43/1000=0{,}043$ (1 P).\n- **Rand:** Der frische Luftstrom ist viel größer als der Dampfstrom und nimmt alles sofort mit. $\\tilde{x}_2=0$ (1 P)."
+      },
+      {
+       "titel": "b) Stoffstromdichte (3 P)",
+       "text": "Die Flüssigkeit ist mit Luft gesättigt, also $\\dot{n}_{\\mathrm{Luft}}=0$: einseitige Diffusion (1 P).\n\n$$c=\\frac{10^5}{8{,}314\\cdot 293{,}15}=41{,}03\\,\\mathrm{mol/m^3}$$\n\n$$\\begin{aligned}\\dot{n}&=\\frac{c\\cdot D}{\\Delta y}\\cdot \\ln\\frac{1-\\tilde{x}_2}{1-\\tilde{x}_1}\\\\&=\\frac{41{,}03\\cdot 10^{-5}}{0{,}08}\\cdot \\ln\\frac{1}{0{,}957}\\\\&=2{,}25\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Massenbilanz und Zeit (4 P)",
+       "text": "**Bilanzraum:** nur die Flüssigkeit. Nichts kommt dazu, nichts reagiert, oben geht Dampf weg:\n\n$$\\frac{dM}{dt}=\\dot{M}_{\\mathrm{zu}}-\\dot{M}_{\\mathrm{ab}}+\\dot{W}=-\\dot{M}$$\n\nMit $M=\\rho \\cdot A\\cdot h$ und $\\dot{M}=\\tilde{M}\\cdot \\dot{n}\\cdot A$:\n\n$$\\rho \\cdot A\\cdot \\frac{dh}{dt}=-\\tilde{M}\\cdot \\dot{n}\\cdot A$$\n\nDie Fläche kürzt sich. Die rechte Seite ist konstant, also sinkt der Spiegel gleichmäßig:\n\n$$t=\\frac{\\rho \\cdot \\Delta h}{\\tilde{M}\\cdot \\dot{n}}$$\n\n5 % von 10 cm sind $\\Delta h=5\\,\\mathrm{mm}$. Damit:\n\n$$t=\\frac{785\\cdot 0{,}005}{0{,}0601\\cdot 2{,}25\\cdot10^{-4}}=289\\,719\\,\\mathrm{s}$$\n\nDas sind **3,4 Tage**. Es fehlen dann 471 g."
+      },
+      {
+       "titel": "d) Warum quasistationär? (1 P)",
+       "text": "Der Luftweg wächst in dieser Zeit nur von 8,0 auf 8,5 cm. $\\dot{n}$ sinkt dabei um $1-8/8{,}5=5{,}9$ %. Das ist klein, konstant rechnen ist erlaubt.\n\nWürde fast alles verdunsten, wäre das falsch. Dann muss $\\Delta y$ als Veränderliche in die Bilanz (Stefan-Rohr, $L^2$ wächst linear mit $t$)."
+      },
+      {
+       "titel": "e) Doppelte Fläche (1 P)",
+       "text": "**Nein**, die Zeit bleibt gleich. Doppelte Fläche heißt doppelter Strom, aber auch doppelte Menge. In $t=\\rho \\Delta h/(\\tilde{M}\\dot{n})$ kommt $A$ nicht vor."
+      },
+      {
+       "titel": "Verknüpfung, Punkte, Fallen",
+       "text": "Zwei Themen hängen zusammen: Die Diffusion liefert den **Strom**, die integrale Bilanz macht daraus eine **Zeit**. Das ist das häufigste Muster nach einer Verdunstungsaufgabe.\n\n**Typisch falsch:** 5 % der 8 cm Luftweg statt der 10 cm Füllhöhe nehmen. Die Molmasse vergessen (links kg, rechts mol). Dampfdichte statt Flüssigkeitsdichte einsetzen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Strom nicht konstant: DGL mit Endwert",
+     "aufgabe": "Eine frisch verputzte Wand trocknet. Der Lehmputz ist $\\delta =15\\,\\mathrm{mm}$ dick, hinten liegt eine dichte Folie. Vorn streicht Raumluft vorbei.\n\n**Annahmen:** Die Feuchte im Putz ist örtlich konstant. Temperatur überall 20 °C. Luft dringt nicht in den Putz ein. Der Übergang an die Luft wird mit $\\beta $ beschrieben. Zwischen Putz und der Luft direkt an der Oberfläche gilt $c_{W,\\mathrm{Putz}}=F\\cdot c_{W,0}$ mit festem Faktor $F$. Am Anfang ist die Luft an der Oberfläche gesättigt.\n\n**Daten**\n\n| Größe | Wert |\n|---|---|\n| Partialdichte Wasser im Putz, Anfang | $80\\,\\mathrm{kg/m^3}$ |\n| gewünschte Partialdichte | $44\\,\\mathrm{kg/m^3}$ |\n| Stoffübergangskoeffizient | $\\beta =5\\cdot 10^{-3}\\,\\mathrm{m/s}$ |\n| Sättigungsdruck bei 20 °C | $p_{\\mathrm{sat}}=2339\\,\\mathrm{Pa}$ |\n| relative Feuchte im Raum | 50 % |\n| Molmasse | $\\tilde{M}_W=18\\,\\mathrm{g/mol}$ |\n\na) Berechne die Wasserkonzentrationen im Putz, an der Oberfläche und im Raum am Anfang sowie den Faktor $F$. (4 P)\n\nb) Skizziere den Bilanzraum mit allen Strömen und stelle die Bilanz für das Wasser auf. (3 P)\n\nc) Leite die DGL für $c_{W,\\mathrm{Putz}}(t)$ her und löse sie. (5 P)\n\nd) Nach welcher Zeit ist der Zielwert erreicht? (2 P)\n\ne) Welche Partialdichte bleibt nach sehr langer Zeit im Putz? Was folgt daraus für das Ziel „30 kg/m³“? (2 P)",
+     "ergebnis": "a) $F=4631$, $c_{W,0}=0{,}960$ und $c_{W,\\infty}=0{,}480\\,\\mathrm{mol/m^3}$\nd) $t=31\\,991\\,\\mathrm{s}$ = 8,9 h\ne) 40 kg/m³, darunter geht es nur mit trockenerer Luft",
+     "loesung": [
+      {
+       "titel": "a) Konzentrationen und Faktor F (4 P)",
+       "text": "**Im Putz:** Partialdichte durch Molmasse (in kg/mol):\n\n$$c_{W,\\mathrm{Putz}}=\\frac{80}{0{,}018}=4444\\,\\mathrm{mol/m^3}$$\n\n**An der Oberfläche** gesättigte Luft, ideales Gas:\n\n$$\\begin{aligned}c_{W,0}&=\\frac{p_{\\mathrm{sat}}}{\\tilde{R}T}=\\frac{2339}{8{,}314\\cdot 293{,}15}\\\\&=0{,}9597\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\n**Im Raum** nur 50 % davon:\n\n$$c_{W,\\infty}=0{,}5\\cdot 0{,}9597=0{,}4798\\,\\mathrm{mol/m^3}$$\n\n**Faktor:**\n\n$$F=\\frac{c_{W,\\mathrm{Putz}}}{c_{W,0}}=\\frac{4444}{0{,}9597}=4631$$\n\nIm Putz steckt also mehrere tausendmal so viel Wasser je m³ wie in der Luft davor. Deshalb dauert Trocknen so lange."
+      },
+      {
+       "titel": "b) Bilanzraum und Bilanz (3 P)",
+       "text": "![Bilanzraum um den Putz](img/er2-lehm-bilanz.svg)\n\nBilanzraum ist der **Putz** (Fläche $A$, Volumen $A\\cdot \\delta $). Hinten dicht, also nur ein Strom nach vorn. Kein Zufluss, keine Reaktion:\n\n$$\\frac{dN_W}{dt}=\\dot{N}_{\\mathrm{zu}}-\\dot{N}_{\\mathrm{ab}}+\\dot{W}=-\\dot{N}_{\\mathrm{ab}}$$\n\nPunkte: Systemgrenze 1, Strom benannt 1, Gleichung 1."
+      },
+      {
+       "titel": "c) DGL aufstellen (5 P)",
+       "text": "Einsetzen: $N_W=c_{W,\\mathrm{Putz}}\\cdot A\\cdot \\delta $ und $\\dot{N}_{\\mathrm{ab}}=\\beta \\cdot A\\cdot (c_{W,0}-c_{W,\\infty})$.\n\n$$A\\cdot \\delta \\cdot \\frac{dc_{W,\\mathrm{Putz}}}{dt}=-\\beta \\cdot A\\cdot (c_{W,0}-c_{W,\\infty})$$\n\nRechts steht die Konzentration in der **Luft**, links die im **Putz**. Zwei Unbekannte in einer DGL gehen nicht. Darum $c_{W,0}=c_{W,\\mathrm{Putz}}/F$ einsetzen (der entscheidende Schritt):\n\n$$\\frac{dc_{W,\\mathrm{Putz}}}{dt}=-\\frac{\\beta}{\\delta \\cdot F}\\cdot (c_{W,\\mathrm{Putz}}-F\\cdot c_{W,\\infty})$$\n\n$F\\cdot c_{W,\\infty}$ ist die Konzentration, bei der nichts mehr trocknet. Nenne sie $c_{\\mathrm{gl}}$."
+      },
+      {
+       "titel": "DGL lösen",
+       "text": "Mit $\\theta =c_{W,\\mathrm{Putz}}-c_{\\mathrm{gl}}$ wird daraus $d\\theta /dt=-\\theta /\\tau $ mit $\\tau =\\delta F/\\beta $. Trennung der Variablen:\n\n$$\\int_{\\theta_0}^{\\theta}\\frac{d\\theta}{\\theta}=-\\frac{1}{\\tau}\\int_0^t dt\\quad\\Rightarrow \\quad \\theta =\\theta_0\\cdot e^{-t/\\tau}$$\n\n$$c_{W,\\mathrm{Putz}}(t)=c_{\\mathrm{gl}}+(c_{W,\\mathrm{Putz},0}-c_{\\mathrm{gl}})\\cdot e^{-t/\\tau}$$\n\n$$\\tau =\\frac{0{,}015\\cdot 4631}{5\\cdot 10^{-3}}=13\\,893\\,\\mathrm{s}$$"
+      },
+      {
+       "titel": "d) Zeit bis zum Zielwert (2 P)",
+       "text": "Alle Konzentrationen im Putz haben denselben Faktor $1/\\tilde{M}$. Man darf also direkt mit Partialdichten rechnen. $\\rho_{\\mathrm{gl}}=0{,}5\\cdot 80=40\\,\\mathrm{kg/m^3}$:\n\n$$t=\\tau \\cdot \\ln\\frac{80-40}{44-40}=13\\,893\\cdot \\ln 10=31\\,991\\,\\mathrm{s}$$\n\nDas sind **8,9 Stunden**.\n\nMit konstantem Anfangsstrom käme man auf $3{,}5$ h. Das ist viel zu wenig, weil der Antrieb $(c-c_{\\mathrm{gl}})$ ständig kleiner wird."
+      },
+      {
+       "titel": "e) Endwert (2 P)",
+       "text": "Für $t\\to \\infty $ bleibt $c_{\\mathrm{gl}}=F\\cdot c_{W,\\infty}$, das sind **40 kg/m³**. Der Putz steht dann im Gleichgewicht mit der Raumluft.\n\n30 kg/m³ sind bei 50 % Feuchte **nie erreichbar**. Dafür muss die relative Feuchte unter $30/80=37{,}5$ % liegen. Lüften mit trockener Luft oder ein Bautrockner hilft, ein stärkerer Ventilator (größeres $\\beta $) macht es nur schneller, nicht trockener."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Ideales Gas + Stoffübergang mit $\\beta $ + integrale Bilanz + DGL 1. Ordnung mit Endwert ungleich null. Mathematisch ist das „Kalter Kaffee“ mit Feuchte statt Temperatur.\n\n**Typisch falsch:** $c_{W,0}$ als konstant ansehen. Den Faktor $F$ an die falsche Seite schreiben (Probe: im Putz muss die große Zahl stehen). Den Endwert vergessen und $\\ln(80/44)$ rechnen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Gesperrt ist A, es wandert B",
+     "aufgabe": "Ein Gassensor hat eine poröse Keramikplatte (Dicke $\\delta =2\\,\\mathrm{mm}$). Links ($x=0$) strömt reiner Stickstoff (A), rechts ($x=\\delta $) reiner Wasserstoff (B). Auf der rechten Seite der Platte liegt eine hauchdünne Schicht, die nur Wasserstoff durchlässt.\n\n![Poröse Platte mit selektiver Schicht](img/er2-poroes.svg)\n\n**Annahmen:** stationär, eindimensional, ideale Gase, Gesamtkonzentration in der Platte konstant. Direkt an der Innenseite der selektiven Schicht ist der Molanteil $\\tilde{x}_{A,S}=0{,}6$.\n\n**Daten:** $p=1{,}2\\,\\mathrm{bar}$, $\\vartheta =80\\,\\mathrm{^{\\circ}C}$, Diffusionskoeffizient in der Platte $D=4\\cdot 10^{-6}\\,\\mathrm{m^2/s}$\n\na) Wie groß ist die Stoffstromdichte $\\dot{n}_A$ in der Platte? Begründe. (2 P)\n\nb) Skizziere $\\tilde{x}_A(x)$ und $\\tilde{x}_B(x)$. (3 P)\n\nc) Leite die Gleichung für $\\dot{n}_B$ her und berechne den Wert. Was bedeutet das Vorzeichen? (5 P)\n\nd) Wie groß ist die diffusive Stromdichte ${}^{u}j_A$ bei $x=0$ und bei $x=\\delta $? Warum ist sie nicht null, obwohl $\\dot{n}_A$ null ist? (3 P)",
+     "ergebnis": "a) $\\dot{n}_A=0$\nc) $\\dot{n}_B=-0{,}0418\\,\\mathrm{mol/(m^2\\,s)}$ (nach links)\nd) ${}^{u}j_A=+0{,}0418$ bei $x=0$ und $+0{,}0251\\,\\mathrm{mol/(m^2\\,s)}$ bei $x=\\delta $",
+     "loesung": [
+      {
+       "titel": "a) Nettostrom von A (2 P)",
+       "text": "**$\\dot{n}_A=0$.** Die Schicht rechts lässt A nicht durch. Stationär kann sich A in der Platte auch nicht ansammeln. Also darf netto nirgends A fließen, an jeder Stelle $x$.\n\nDas ist wieder einseitige Diffusion. Nur ist diesmal der Stoff gesperrt, der links rein vorliegt."
+      },
+      {
+       "titel": "b) Profile (3 P)",
+       "text": "![Molanteile in der porösen Platte](img/er2-poroes-profil.svg)\n\n**Muss erkennbar sein**\n\n- $\\tilde{x}_A$ fällt von 1 auf 0,6, $\\tilde{x}_B$ steigt von 0 auf 0,4.\n- Summe überall 1 (Spiegelbilder).\n- Leicht gekrümmt, A wird nach rechts flacher. Bei dieser kleinen Änderung ist es fast eine Gerade.\n- Rechts der Schicht springt $\\tilde{x}_B$ auf 1. Der Sprung liegt in der selektiven Schicht."
+      },
+      {
+       "titel": "c) Gleichung und Zahlenwert (5 P)",
+       "text": "Für den wandernden Stoff B gilt wie immer:\n\n$$\\dot{n}_B=\\frac{{}^{u}j_B}{1-\\tilde{x}_B}=-\\frac{c\\cdot D}{1-\\tilde{x}_B}\\frac{d\\tilde{x}_B}{dx}$$\n\nMit $1-\\tilde{x}_B=\\tilde{x}_A$ und $d\\tilde{x}_B=-d\\tilde{x}_A$ wird es einfacher:\n\n$$\\dot{n}_B=\\frac{c\\cdot D}{\\tilde{x}_A}\\cdot \\frac{d\\tilde{x}_A}{dx}$$\n\nTrennung der Variablen ($\\dot{n}_B$ ist konstant):\n\n$$\\begin{aligned}&\\dot{n}_B\\int_0^\\delta  dx=c\\cdot D\\int_{1}^{\\tilde{x}_{A,S}}\\frac{d\\tilde{x}_A}{\\tilde{x}_A}\\\\&\\Rightarrow\\;\\dot{n}_B=\\frac{c\\cdot D}{\\delta}\\ln\\frac{\\tilde{x}_{A,S}}{1}\\end{aligned}$$\n\nMerke: Im Logarithmus steht immer der **gesperrte** Stoff."
+      },
+      {
+       "titel": "Zahlen einsetzen",
+       "text": "$$c=\\frac{1{,}2\\cdot 10^5}{8{,}314\\cdot 353{,}15}=40{,}87\\,\\mathrm{mol/m^3}$$\n\n$$\\begin{aligned}\\dot{n}_B&=\\frac{40{,}87\\cdot 4\\cdot 10^{-6}}{2\\cdot 10^{-3}}\\cdot \\ln 0{,}6\\\\&=-0{,}0418\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$\n\nDas **Minus** heißt: B wandert gegen die $x$-Richtung, also von rechts (reiner Wasserstoff) nach links. Das passt, denn dort ist $\\tilde{x}_B=0$."
+      },
+      {
+       "titel": "d) Diffusiver Anteil von A (3 P)",
+       "text": "$\\dot{n}_A={}^{u}j_A+c_A\\cdot u=0$ bedeutet ${}^{u}j_A=-c_A\\cdot u$. Die mittlere Geschwindigkeit kommt vom einzigen Nettostrom: $u=\\dot{n}_B/c$. Damit:\n\n$${}^{u}j_A=-\\tilde{x}_A\\cdot \\dot{n}_B$$\n\n- $x=0$ mit $\\tilde{x}_A=1$: ${}^{u}j_A=0{,}0418\\,\\mathrm{mol/(m^2\\,s)}$\n- $x=\\delta $ mit $\\tilde{x}_A=0{,}6$: ${}^{u}j_A=0{,}0251\\,\\mathrm{mol/(m^2\\,s)}$\n\nA diffundiert nach rechts, weil links mehr A ist. Gleichzeitig drückt der Wasserstoffstrom alles nach links. Beides hebt sich genau auf. Deshalb ist die Diffusion da, aber der Nettostrom ist null."
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "Kontrolle: ${}^{u}j_A+{}^{u}j_B=0$ muss gelten. Bei $x=0$ ist $\\tilde{x}_B=0$, also $\\dot{n}_B={}^{u}j_B$ und damit ${}^{u}j_A=-\\dot{n}_B$. Stimmt mit oben überein.\n\n**Typisch falsch:** ${}^{u}j_A=0$ schreiben, weil $\\dot{n}_A=0$ ist. $c$ mit 80 statt 353,15 K. Den Sprung an der selektiven Schicht für unmöglich halten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Feuchte Umgebungsluft, mm pro Tag",
+     "aufgabe": "Ein Freibadbecken ($A=250\\,\\mathrm{m^2}$) liegt an einem warmen Abend ruhig da. Über dem Wasser bildet sich eine ruhende Luftschicht von $\\delta =4\\,\\mathrm{mm}$. Darüber hat die Luft 50 % relative Feuchte. Wasser und Luft haben beide 27 °C, das Wasser ist mit Luft gesättigt.\n\n**Daten:** $p=1{,}013\\,\\mathrm{bar}$, $p_{\\mathrm{sat}}(27\\,\\mathrm{^{\\circ}C})=35{,}67\\,\\mathrm{mbar}$, $D=2{,}6\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$, $\\rho_W=997\\,\\mathrm{kg/m^3}$, $\\Delta h_{\\mathrm{lv}}=2437\\,\\mathrm{kJ/kg}$\n\na) Bestimme die Molanteile des Wasserdampfs auf beiden Seiten der Luftschicht. (2 P)\n\nb) Wie viele Millimeter sinkt der Wasserspiegel pro Tag? (5 P)\n\n**Zwischeneinstieg:** Fehlt dir der Wert, rechne ab hier mit $\\dot{m}_W=8{,}6\\cdot 10^{-5}\\,\\mathrm{kg/(m^2\\,s)}$ weiter.\n\nc) Um wie viel Prozent weicht die äquimolare Rechnung ab? Warum so wenig? (2 P)\n\nd) Welche Heizleistung ersetzt die Verdunstungswärme? (2 P)\n\ne) Bei welcher relativen Feuchte halbiert sich der Verlust? (2 P)",
+     "ergebnis": "b) 7,4 mm pro Tag\nc) 2,6 % zu wenig\nd) 52 kW\ne) etwa 75 %",
+     "loesung": [
+      {
+       "titel": "a) Molanteile (2 P)",
+       "text": "An der Wasseroberfläche gesättigt:\n\n$$\\tilde{x}_1=\\frac{35{,}67}{1013}=0{,}03521$$\n\nRelative Feuchte heißt: Anteil am Sättigungsdruck. Wasser und Luft sind gleich warm, also:\n\n$$\\tilde{x}_2=0{,}5\\cdot 0{,}03521=0{,}01761$$\n\nAnders als bei „trockener Luft“ ist $\\tilde{x}_2$ hier **nicht null**."
+      },
+      {
+       "titel": "b) Pegelverlust pro Tag (5 P)",
+       "text": "Einseitige Diffusion, weil das Wasser keine Luft mehr aufnimmt (1 P). Gesamtkonzentration (1 P):\n\n$$c=\\frac{1{,}013\\cdot 10^5}{8{,}314\\cdot 300{,}15}=40{,}59\\,\\mathrm{mol/m^3}$$\n\nStoffstromdichte (2 P), beide Randwerte einsetzen:\n\n$$\\begin{aligned}\\dot{n}_W&=\\frac{c\\cdot D}{\\delta}\\ln\\frac{1-0{,}01761}{1-0{,}03521}\\\\&=\\frac{40{,}59\\cdot 2{,}6\\cdot 10^{-5}}{0{,}004}\\cdot 0{,}01808\\\\&=4{,}77\\cdot10^{-3}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$\n\nUmrechnen in Höhe (1 P): $\\dot{m}=\\tilde{M}\\dot{n}=8{,}59\\cdot10^{-5}\\,\\mathrm{kg/(m^2\\,s)}$. Geteilt durch die Dichte gibt das m/s, mal 86 400 s:\n\n$$\\Delta h=\\frac{8{,}59\\cdot10^{-5}\\cdot 86\\,400}{997}=7{,}44\\cdot10^{-3}\\,\\mathrm{m}$$\n\nAlso **7,4 mm pro Tag** oder $1861$ Liter für das ganze Becken."
+      },
+      {
+       "titel": "c) Vergleich mit äquimolar (2 P)",
+       "text": "Äquimolar stünde statt des Logarithmus die Differenz $\\tilde{x}_1-\\tilde{x}_2=0{,}01761$:\n\n$$\\frac{\\dot{n}_{\\text{äq}}}{\\dot{n}_W}=\\frac{0{,}01761}{0{,}01808}=0{,}974$$\n\nNur **2,6 %** weniger. Der Zusatzstrom ist $\\tilde{x}\\cdot \\dot{n}_W$, und $\\tilde{x}$ ist höchstens 0,035. Für kleine $\\tilde{x}$ gilt $\\ln(1-\\tilde{x})\\approx -\\tilde{x}$, dann fallen beide Formeln zusammen.\n\nPhysikalisch bleibt es trotzdem einseitige Diffusion."
+      },
+      {
+       "titel": "d) Heizleistung (2 P)",
+       "text": "$$\\begin{aligned}\\dot{Q}&=\\dot{m}\\cdot A\\cdot \\Delta h_{\\mathrm{lv}}\\\\&=8{,}59\\cdot10^{-5}\\cdot 250\\cdot 2{,}437\\cdot 10^6\\end{aligned}$$\n\n$$\\dot{Q}=52\\,\\mathrm{kW}$$\n\nDeshalb bekommen Freibäder nachts eine Plane."
+      },
+      {
+       "titel": "e) Feuchte für halben Verlust (2 P)",
+       "text": "Der Logarithmus muss halb so groß werden:\n\n$$\\begin{aligned}&\\ln\\frac{1-\\tilde{x}_2}{1-\\tilde{x}_1}=\\frac{0{,}01808}{2}\\\\&\\Rightarrow\\;\\tilde{x}_2=1-(1-\\tilde{x}_1)\\cdot e^{9{,}04\\cdot10^{-3}}\\end{aligned}$$\n\n$$\\tilde{x}_2=0{,}02645,\\quad \\varphi =\\frac{\\tilde{x}_2}{\\tilde{x}_1}=75\\,\\mathrm{\\%}$$\n\nSchneller im Kopf: Bei kleinem $\\tilde{x}$ zählt nur die Differenz $1-\\varphi $. Von 50 % auf 25 % Abstand zur Sättigung, also $\\varphi \\approx 75$ %."
+      },
+      {
+       "titel": "Plausibilität und Fallen",
+       "text": "Freibäder verlieren real einige Millimeter pro Tag. Das passt.\n\n**Typisch falsch:** $\\tilde{x}_2=0{,}5$ setzen (relative Feuchte ist nicht der Molanteil). Zähler und Nenner im Logarithmus vertauschen. 4 mm nicht in Meter umrechnen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Äquimolar statt einseitig erkennen",
+     "aufgabe": "Zwei sehr große Gasbehälter sind durch ein dünnes Rohr verbunden. Links ist ein Gemisch aus 60 % Helium (A) und 40 % Stickstoff (B), rechts reiner Stickstoff. Beide Behälter haben denselben Druck und dieselbe Temperatur.\n\n![Zwei Behälter mit Verbindungsrohr](img/er2-rohr-aequimolar.svg)\n\n**Daten:** $p=1\\,\\mathrm{bar}$, $\\vartheta =20\\,\\mathrm{^{\\circ}C}$, Rohrlänge $L=0{,}8\\,\\mathrm{m}$, Innendurchmesser $d=20\\,\\mathrm{mm}$, $D_{AB}=6{,}9\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, $\\tilde{M}_{\\mathrm{He}}=4\\,\\mathrm{g/mol}$, $\\tilde{M}_{N2}=28\\,\\mathrm{g/mol}$\n\na) Ist das einseitige oder äquimolare Diffusion? Begründe. (2 P)\n\nb) Skizziere $\\tilde{x}_A$ und $\\tilde{x}_B$ im Rohr. (2 P)\n\nc) Berechne den Stoffstrom an Helium. (3 P)\n\nd) Berechne die Massenströme beider Gase. Bewegt sich insgesamt Masse, und wohin? (3 P)\n\ne) Vor den rechten Behälter kommt eine Membran, die nur Helium durchlässt. Der Molanteil von Helium direkt davor ist weiter null. Um welchen Faktor ändert sich der Heliumstrom? (2 P)",
+     "ergebnis": "a) äquimolar\nc) $\\dot{N}_A=6{,}67\\cdot10^{-7}\\,\\mathrm{mol/s}$\nd) He $2{,}67\\cdot10^{-9}$, N₂ $1{,}87\\cdot10^{-8}\\,\\mathrm{kg/s}$; netto nach links\ne) Faktor 1,53",
+     "loesung": [
+      {
+       "titel": "a) Vorgang (2 P)",
+       "text": "**Äquimolare Gegendiffusion.** Beide Gase können sich frei bewegen, keine Seite ist gesperrt. Druck und Temperatur sind überall gleich. Bei idealen Gasen ist dann auch $c=p/(\\tilde{R}T)$ überall gleich. Für jedes Heliumteilchen, das nach rechts geht, muss also ein Stickstoffteilchen zurück, sonst würde rechts der Druck steigen:\n\n$$\\dot{n}_A=-\\dot{n}_B\\quad\\Rightarrow \\quad u=0$$\n\nEinseitig wäre es nur, wenn ein Stoff an einem Ende nicht weiterkann (gesättigte Flüssigkeit, Membran)."
+      },
+      {
+       "titel": "b) Profile (2 P)",
+       "text": "![Lineare Molanteile bei äquimolarer Diffusion](img/er2-aequimolar-profil.svg)\n\nOhne Strömung bleibt nur das Ficksche Gesetz, $\\dot{n}_A=-c\\cdot D\\cdot d\\tilde{x}_A/dx$. $\\dot{n}_A$, $c$ und $D$ sind konstant, also ist auch die Steigung konstant: **zwei Geraden**, Summe überall 1. $\\tilde{x}_A$ geht von 0,6 auf 0, $\\tilde{x}_B$ von 0,4 auf 1."
+      },
+      {
+       "titel": "c) Stoffstrom (3 P)",
+       "text": "$$c=\\frac{10^5}{8{,}314\\cdot 293{,}15}=41{,}03\\,\\mathrm{mol/m^3}$$\n\n$$A=\\frac{\\pi}{4}\\cdot 0{,}02^2=3{,}142\\cdot10^{-4}\\,\\mathrm{m^2}$$\n\n$$\\begin{aligned}\\dot{N}_A&=\\frac{c\\cdot D\\cdot A}{L}\\cdot (\\tilde{x}_{A1}-\\tilde{x}_{A2})\\\\&=\\frac{41{,}03\\cdot 6{,}9\\cdot 10^{-5}\\cdot 3{,}142\\cdot10^{-4}}{0{,}8}\\cdot 0{,}6\\\\&=6{,}67\\cdot10^{-7}\\,\\mathrm{mol/s}\\end{aligned}$$"
+      },
+      {
+       "titel": "d) Massenströme (3 P)",
+       "text": "Gleich viele **Teilchen**, aber verschieden schwer:\n\n$$\\dot{M}_{\\mathrm{He}}=0{,}004\\cdot 6{,}67\\cdot10^{-7}=2{,}67\\cdot10^{-9}\\,\\mathrm{kg/s}$$\n\n$$\\dot{M}_{N2}=0{,}028\\cdot 6{,}67\\cdot10^{-7}=1{,}87\\cdot10^{-8}\\,\\mathrm{kg/s}$$\n\nHelium geht nach rechts, Stickstoff nach links. Netto wandern $1{,}60\\cdot10^{-8}\\,\\mathrm{kg/s}$ **nach links**. Die Teilchen stehen im Mittel ($u=0$), die Masse nicht."
+      },
+      {
+       "titel": "e) Mit Membran (2 P)",
+       "text": "Stickstoff kann am rechten Ende nicht mehr herein: $\\dot{n}_B=0$. Jetzt ist es einseitige Diffusion:\n\n$$\\dot{n}_A=\\frac{c\\cdot D}{L}\\cdot \\ln\\frac{1-0}{1-0{,}6}$$\n\n$$\\frac{\\dot{n}_{A,\\mathrm{einseitig}}}{\\dot{n}_{A,\\text{äq}}}=\\frac{\\ln 2{,}5}{0{,}6}=1{,}53$$\n\nDer Heliumstrom wird um 53 % **größer**. Grund: Es kommt kein Stickstoff mehr entgegen, stattdessen schiebt eine Strömung nach rechts mit."
+      },
+      {
+       "titel": "Merksatz und Fallen",
+       "text": "Frage dich immer zuerst: **Kann der zweite Stoff am Rand weg?** Ja → äquimolar, Gerade. Nein → einseitig, ln-Formel.\n\n**Typisch falsch:** aus „zwei Gase“ automatisch die ln-Formel machen. $d$ statt $d^2$ in der Fläche. Aus $\\dot{n}_A=-\\dot{n}_B$ auf gleiche Massenströme schließen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mit β statt Schichtdicke, Kühlleistung",
+     "aufgabe": "Ein unglasierter Tonkrug kühlt Trinkwasser. Durch die Poren sickert etwas Wasser, die Außenfläche ($A=0{,}12\\,\\mathrm{m^2}$) ist ständig nass und hat gerade 18 °C. Die Luft hat 30 °C und 30 % relative Feuchte.\n\n**Annahmen:** ideale Gase, Luft an der nassen Fläche ist gesättigt, kleiner Dampfanteil (Mitschleppen vernachlässigbar), Strahlung vernachlässigbar, Wasser im Krug ideal durchmischt.\n\n**Daten:** $\\beta =8\\cdot 10^{-3}\\,\\mathrm{m/s}$, $\\alpha =8\\,\\mathrm{W/(m^2\\,K)}$, $p_{\\mathrm{sat}}(18\\,\\mathrm{^{\\circ}C})=2064\\,\\mathrm{Pa}$, $p_{\\mathrm{sat}}(30\\,\\mathrm{^{\\circ}C})=4246\\,\\mathrm{Pa}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$, $\\Delta h_{\\mathrm{lv}}=2458\\,\\mathrm{kJ/kg}$, Wasserinhalt 2 kg mit $c_W=4200\\,\\mathrm{J/(kg\\,K)}$\n\na) Berechne die Dampfkonzentration an der Oberfläche und in der Luft. (3 P)\n\nb) Wie viel Gramm Wasser verdunsten pro Stunde? (3 P)\n\n**Zwischeneinstieg:** Fehlt dir der Wert, rechne ab hier mit $\\dot{M}_W=6{,}0\\cdot 10^{-6}\\,\\mathrm{kg/s}$ weiter.\n\nc) Stelle die Energiebilanz für den Krug auf und entscheide: Kühlt er weiter ab oder erwärmt er sich? (4 P)\n\nd) Wie schnell ändert sich die Wassertemperatur gerade, in K pro Stunde? (1 P)",
+     "ergebnis": "a) $c_S=0{,}853$ und $c_\\infty =0{,}505\\,\\mathrm{mol/m^3}$\nb) 21,6 g/h\nc) Verdunstung 14,8 W, Wärme aus der Luft 11,5 W: er kühlt weiter ab\nd) −1,4 K/h",
+     "loesung": [
+      {
+       "titel": "a) Dampfkonzentrationen (3 P)",
+       "text": "Jede Konzentration mit **ihrem** Druck und **ihrer** Temperatur:\n\n$$\\begin{aligned}c_S&=\\frac{p_{\\mathrm{sat}}(18\\,\\mathrm{^{\\circ}C})}{\\tilde{R}\\cdot T_S}=\\frac{2064}{8{,}314\\cdot 291{,}15}\\\\&=0{,}8527\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nIn der Luft herrschen 30 % des Sättigungsdrucks bei **30 °C**:\n\n$$p_{W,\\infty}=0{,}3\\cdot 4246=1274\\,\\mathrm{Pa}$$\n\n$$c_\\infty =\\frac{1274}{8{,}314\\cdot 303{,}15}=0{,}5054\\,\\mathrm{mol/m^3}$$"
+      },
+      {
+       "titel": "b) Verdunstungsrate (3 P)",
+       "text": "Hier ist keine ruhende Schicht mit bekannter Dicke gegeben, sondern ein Übergangskoeffizient. Also Stoffübergang, so wie $\\dot{q}=\\alpha \\Delta \\vartheta $ bei Wärme:\n\n$$\\dot{n}_W=\\beta \\cdot (c_S-c_\\infty )=8\\cdot 10^{-3}\\cdot 0{,}347$$\n\n$$\\dot{n}_W=2{,}78\\cdot10^{-3}\\,\\mathrm{mol/(m^2\\,s)}$$\n\n$$\\begin{aligned}\\dot{M}_W&=0{,}018\\cdot 2{,}78\\cdot10^{-3}\\cdot 0{,}12\\\\&=6{,}00\\cdot10^{-6}\\,\\mathrm{kg/s}\\end{aligned}$$\n\nDas sind **21,6 g/h**. Die ln-Formel brauchst du nicht: $\\beta $ enthält Schichtdicke und $D$ schon, und der Molanteil ist nur 2 %."
+      },
+      {
+       "titel": "c) Energiebilanz (4 P)",
+       "text": "Bilanzraum ist der ganze Krug. Die Luft ist wärmer, sie **liefert** Wärme. Der Dampf **nimmt** Energie mit:\n\n$$\\frac{dU}{dt}=\\dot{Q}_{\\mathrm{Luft}}-\\dot{H}_{\\mathrm{Dampf}}$$\n\n$$\\begin{aligned}\\dot{Q}_{\\mathrm{Luft}}&=\\alpha \\cdot A\\cdot (\\vartheta_L-\\vartheta_S)=8\\cdot 0{,}12\\cdot 12\\\\&=11{,}5\\,\\mathrm{W}\\end{aligned}$$\n\n$$\\begin{aligned}\\dot{H}_{\\mathrm{Dampf}}&=\\dot{M}_W\\cdot \\Delta h_{\\mathrm{lv}}\\\\&=6{,}00\\cdot10^{-6}\\cdot 2{,}458\\cdot 10^6=14{,}8\\,\\mathrm{W}\\end{aligned}$$\n\nEs geht mehr weg als dazukommt: $dU/dt=-3{,}23\\,\\mathrm{W}$. Der Krug **kühlt weiter ab**, obwohl er schon 12 K kälter ist als die Luft.\n\nPunkte: Bilanz 1, beide Ströme je 1, Schluss mit Begründung 1."
+      },
+      {
+       "titel": "d) Abkühlrate (1 P)",
+       "text": "$$\\begin{aligned}\\frac{d\\vartheta}{dt}&=\\frac{-3{,}23\\,\\mathrm{W}}{2\\,\\mathrm{kg}\\cdot 4200\\,\\mathrm{J/(kg\\,K)}}\\\\&=-3{,}85\\cdot10^{-4}\\,\\mathrm{K/s}\\end{aligned}$$\n\nDas sind $-1{,}4$ K pro Stunde. Die Rate wird kleiner, je kälter der Krug wird: Dann sinkt $p_{\\mathrm{sat}}$, und die Luft liefert mehr Wärme. Irgendwann sind beide Ströme gleich, das ist die tiefste erreichbare Temperatur."
+      },
+      {
+       "titel": "Verknüpfung und Fallen",
+       "text": "Stoffübergang und Wärmeübergang laufen gleichzeitig über dieselbe Fläche. Der Stoffstrom liefert über $\\Delta h_{\\mathrm{lv}}$ einen Term in der Energiebilanz.\n\n**Typisch falsch:** 30 % vom Sättigungsdruck bei 18 °C nehmen. Dampfterm mit falschem Vorzeichen. Behaupten, ein Körper könne nicht kälter als die Umgebung werden. Mit Verdunstung kann er das."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Beharrungstemperatur aus zwei Bilanzen",
+     "aufgabe": "Ein Rechenzentrum kühlt Zuluft mit nassen Matten. Die Luft (32 °C, 40 % relative Feuchte) strömt an den ständig nassen Matten vorbei. Wasser wird nicht vorgekühlt. Nach kurzer Zeit stellt sich an der nassen Oberfläche eine feste Temperatur $\\vartheta_W$ ein.\n\n**Annahmen:** stationär, Matten haben überall $\\vartheta_W$, Strahlung vernachlässigbar, Dampfanteil klein, ideale Gase, Zustand der Luft entlang der Matte konstant.\n\n**Daten:** $\\alpha =25\\,\\mathrm{W/(m^2\\,K)}$, $\\beta =0{,}022\\,\\mathrm{m/s}$, $p_{\\mathrm{sat}}(32\\,\\mathrm{^{\\circ}C})=4759\\,\\mathrm{Pa}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$, $\\Delta h_{\\mathrm{lv}}=2450\\,\\mathrm{kJ/kg}$\n\n| ϑ_W in °C | 16 | 18 | 20 | 22 | 24 |\n|---|---|---|---|---|---|\n| p_sat in Pa | 1818 | 2064 | 2339 | 2645 | 2985 |\n\na) Skizziere die Matte mit den beiden Energieströmen und stelle die stationäre Energiebilanz je m² auf. (3 P)\n\nb) Setze die Transportansätze ein. Warum lässt sich die Gleichung nicht direkt nach $\\vartheta_W$ auflösen? (3 P)\n\nc) Bestimme $\\vartheta_W$ mit der Tabelle. (5 P)\n\nd) Die Matten sollen der Luft 12 kW entziehen. Welche Mattenfläche und wie viel Wasser pro Stunde braucht man? (3 P)\n\ne) Wie ändert sich $\\vartheta_W$ bei 100 % relativer Feuchte? (1 P)",
+     "ergebnis": "c) $\\vartheta_W\\approx 21{,}2\\,\\mathrm{^{\\circ}C}$\nd) $A=44\\,\\mathrm{m^2}$ und 17,6 kg Wasser pro Stunde\ne) $\\vartheta_W=32\\,\\mathrm{^{\\circ}C}$, keine Kühlung mehr",
+     "loesung": [
+      {
+       "titel": "a) Skizze und Energiebilanz (3 P)",
+       "text": "![Nasse Matte: Wärme hinein, Dampf hinaus](img/er2-matte.svg)\n\nStationär ändert sich die Energie der Matte nicht: $dU/dt=0$. Das heißt nicht, dass nichts fließt. Es heißt: Was hineingeht, geht auch hinaus.\n\n$$\\dot{q}_{\\mathrm{Luft}}=\\dot{h}_{\\mathrm{Dampf}}$$\n\nDie Luft gibt Wärme ab, und diese Wärme steckt komplett im Verdampfen."
+      },
+      {
+       "titel": "b) Ansätze einsetzen (3 P)",
+       "text": "$$\\alpha \\cdot (\\vartheta_L-\\vartheta_W)=\\beta \\cdot (c_S-c_\\infty )\\cdot \\tilde{M}_W\\cdot \\Delta h_{\\mathrm{lv}}$$\n\n$$\\begin{aligned}&c_S=\\frac{p_{\\mathrm{sat}}(\\vartheta_W)}{\\tilde{R}\\cdot T_W},\\\\&c_\\infty =\\frac{0{,}4\\cdot 4759}{8{,}314\\cdot 305{,}15}=0{,}7503\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\n$\\vartheta_W$ steht links **und** rechts, rechts versteckt in $p_{\\mathrm{sat}}(\\vartheta_W)$. Der Sättigungsdruck steigt etwa exponentiell und ist nur als Tabelle gegeben. Deshalb: **beide Seiten für mehrere Temperaturen ausrechnen und den Schnittpunkt suchen.**"
+      },
+      {
+       "titel": "c) Beide Seiten vergleichen (5 P)",
+       "text": "Beispiel für 20 °C: $c_S=\\frac{2339}{8{,}314\\cdot 293{,}15}=0{,}9597\\,\\mathrm{mol/m^3}$\n\n$$\\begin{aligned}\\dot{h}&=0{,}022\\cdot 0{,}209\\cdot 0{,}018\\cdot 2{,}45\\cdot 10^6\\\\&=203\\,\\mathrm{W/m^2}\\end{aligned}$$\n\n$$\\dot{q}=25\\cdot (32-20)=300\\,\\mathrm{W/m^2}$$\n\n| ϑ_W in °C | Wärme aus Luft in W/m² | Verdampfen in W/m² |\n|---|---|---|\n| 18 | 350 | 99 |\n| 20 | 300 | 203 |\n| 22 | 250 | 318 |\n| 24 | 200 | 444 |\n\nBei 20 °C kommt noch mehr Wärme an, als verdampft: Die Matte würde wärmer. Bei 22 °C ist es umgekehrt. Dazwischen liegt der Schnittpunkt."
+      },
+      {
+       "titel": "Schnittpunkt bestimmen",
+       "text": "![Beide Energieströme über der Oberflächentemperatur](img/er2-kuehlgrenze.svg)\n\nLinear zwischen 20 und 22 °C. Überschuss bei 20 °C: $+97$, bei 22 °C: $-68\\,\\mathrm{W/m^2}$.\n\n$$\\vartheta_W=20+2\\cdot \\frac{97}{165}=21{,}2\\,\\mathrm{^{\\circ}C}$$\n\nAblesen aus einer Zeichnung oder 21 °C ohne Interpolation sind genauso in Ordnung."
+      },
+      {
+       "titel": "d) Fläche und Wasserverbrauch (3 P)",
+       "text": "$$\\begin{aligned}&\\dot{q}=25\\cdot (32-21{,}2)=271\\,\\mathrm{W/m^2},\\\\&A=\\frac{12\\,000}{271}=44\\,\\mathrm{m^2}\\end{aligned}$$\n\nAlle 12 kW werden zum Verdampfen gebraucht:\n\n$$\\begin{aligned}\\dot{M}_W&=\\frac{12\\,000\\,\\mathrm{W}}{2{,}45\\cdot 10^6\\,\\mathrm{J/kg}}=4{,}90\\cdot10^{-3}\\,\\mathrm{kg/s}\\\\&=17{,}6\\,\\mathrm{kg/h}\\end{aligned}$$"
+      },
+      {
+       "titel": "e) Gesättigte Luft (1 P)",
+       "text": "Bei 100 % Feuchte ist $c_\\infty =c_S$ genau dann, wenn $\\vartheta_W=\\vartheta_L$ ist. Nur dann sind beide Seiten null. Also $\\vartheta_W=32\\,\\mathrm{^{\\circ}C}$: **keine Verdunstung, keine Kühlung.** Deshalb funktioniert das Verfahren in trockenem Klima gut und in tropischem schlecht."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Wärmeübergang, Stoffübergang, ideales Gas, Sättigungsdruck und eine stationäre Energiebilanz. Keine DGL, aber eine Gleichung, die man nur durch Probieren löst.\n\n**Plausibel:** $\\vartheta_W$ muss unter 32 °C liegen und über 16 °C (dort wäre $c_S=c_\\infty $, es würde nichts mehr verdunsten). Passt.\n\n**Typisch falsch:** 40 % auf $p_{\\mathrm{sat}}(\\vartheta_W)$ statt auf $p_{\\mathrm{sat}}(32\\,\\mathrm{^{\\circ}C})$ anwenden. „Stationär“ mit „keine Ströme“ verwechseln."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "D aus gemessenem Pegelverlust",
+     "aufgabe": "In einem dünnen Glasrohr steht Ethanol. Oben streicht trockene Luft über die Öffnung. Der Flüssigkeitsspiegel liegt am Anfang $L=60\\,\\mathrm{mm}$ unter der Öffnung und sinkt in 24 Stunden um $\\Delta h=3{,}3\\,\\mathrm{mm}$.\n\n![Rohr mit verdunstender Flüssigkeit](img/er2-stefan.svg)\n\n**Annahmen:** isotherm, ideale Gase, Ethanol ist mit Luft gesättigt, keine Konvektion im Rohr, quasistationär mit konstantem Luftweg $L$.\n\n**Daten:** $\\vartheta =25\\,\\mathrm{^{\\circ}C}$, $p=1\\,\\mathrm{bar}$, $p_{\\mathrm{sat}}=78{,}7\\,\\mathrm{mbar}$, $\\tilde{M}=46{,}1\\,\\mathrm{g/mol}$, $\\rho_{\\mathrm{fl}}=785\\,\\mathrm{kg/m^3}$\n\na) Warum ist hier einseitige Diffusion der richtige Ansatz? (1 P)\n\nb) Bestimme aus dem Pegelverlust über eine Bilanz die Stoffstromdichte. (4 P)\n\n**Zwischeneinstieg:** Fehlt dir der Wert, rechne ab hier mit $\\dot{n}=6{,}5\\cdot 10^{-4}\\,\\mathrm{mol/(m^2\\,s)}$ weiter.\n\nc) Bestimme daraus den Diffusionskoeffizienten von Ethanol in Luft. (4 P)\n\nd) Wie groß wäre der Fehler, wenn man die Strömung vergisst und nur mit Fick rechnet? (1 P)\n\ne) Der Versuch lief in Wirklichkeit bei 27 °C. Ist das gefundene $D$ zu groß oder zu klein? Begründe ohne Rechnung. (2 P)",
+     "ergebnis": "b) $\\dot{n}=6{,}50\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\,s)}$\nc) $D=1{,}18\\cdot10^{-5}\\,\\mathrm{m^2/s}$\nd) 4,2 % zu groß\ne) zu groß",
+     "loesung": [
+      {
+       "titel": "a) Ansatz (1 P)",
+       "text": "Das Ethanol ist mit Luft gesättigt, Luft geht netto nicht hinein: $\\dot{n}_{\\mathrm{Luft}}=0$. Nur Ethanol wandert, also einseitige Diffusion."
+      },
+      {
+       "titel": "b) Stoffstromdichte aus dem Pegel (4 P)",
+       "text": "**Bilanz um die Flüssigkeit.** Kein Zufluss, keine Reaktion, oben geht Dampf weg:\n\n$$\\frac{dN}{dt}=-\\dot{n}\\cdot A,\\quad N=\\frac{\\rho_{\\mathrm{fl}}\\cdot A\\cdot h}{\\tilde{M}}$$\n\nDie Fläche kürzt sich (deshalb ist der Rohrdurchmesser nicht gegeben):\n\n$$\\dot{n}=\\frac{\\rho_{\\mathrm{fl}}}{\\tilde{M}}\\cdot \\frac{\\Delta h}{\\Delta t}=\\frac{785}{0{,}0461}\\cdot \\frac{0{,}0033}{86\\,400}$$\n\n$$\\dot{n}=6{,}50\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\,s)}$$\n\nPunkte: Bilanz 2, Einsetzen 1, Ergebnis 1."
+      },
+      {
+       "titel": "c) Diffusionskoeffizient (4 P)",
+       "text": "$$\\dot{n}=\\frac{c\\cdot D}{L}\\cdot \\ln\\frac{1-\\tilde{x}_2}{1-\\tilde{x}_1}\\quad\\Rightarrow \\quad D=\\frac{\\dot{n}\\cdot L}{c\\cdot \\ln\\frac{1}{1-\\tilde{x}_1}}$$\n\nmit $\\tilde{x}_2=0$ (trockene Luft) und\n\n$$\\begin{aligned}&\\tilde{x}_1=\\frac{78{,}7}{1000}=0{,}0787,\\\\&c=\\frac{10^5}{8{,}314\\cdot 298{,}15}=40{,}34\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nDer Logarithmus ist $\\ln(1/0{,}9213)=0{,}08197$.\n\n$$D=\\frac{6{,}50\\cdot10^{-4}\\cdot 0{,}06}{40{,}34\\cdot 0{,}08197}=1{,}18\\cdot10^{-5}\\,\\mathrm{m^2/s}$$\n\nGase liegen bei Normaldruck immer um $10^{-5}\\,\\mathrm{m^2/s}$. Passt."
+      },
+      {
+       "titel": "d) Ohne Strömung gerechnet (1 P)",
+       "text": "Dann stünde $\\tilde{x}_1=0{,}0787$ statt $0{,}08197$ im Nenner:\n\n$$D_{\\mathrm{falsch}}=1{,}23\\cdot10^{-5}\\,\\mathrm{m^2/s}$$\n\nDas ist 4,2 % **zu groß**. Der Effekt der Strömung würde fälschlich der Diffusion zugeschrieben."
+      },
+      {
+       "titel": "e) Falsche Temperatur (2 P)",
+       "text": "Bei 27 °C ist der wahre Sättigungsdruck höher, also auch $\\tilde{x}_1$. Ein Teil des gemessenen Stroms kommt vom größeren Antrieb. In der Auswertung steht aber der zu kleine Wert für 25 °C im Nenner. Darum wird $D$ **zu groß**.\n\n$c=p/(\\tilde{R}T)$ ändert sich nur um 0,7 %, der Sättigungsdruck dagegen um etwa 12 %. Der zweite Effekt gewinnt klar."
+      },
+      {
+       "titel": "Was hier anders ist",
+       "text": "Umkehraufgabe: Der Strom ist gemessen, der Stoffwert gesucht. Der Rechenweg ist derselbe wie sonst, nur rückwärts. Stelle erst nach der gesuchten Größe um, dann setze Zahlen ein.\n\n**Kleine Ungenauigkeit:** $L$ wächst während der Messung auf 63,3 mm. Mit dem Mittelwert 61,65 mm käme $D=1{,}21\\cdot10^{-5}\\,\\mathrm{m^2/s}$ heraus, also 3 % mehr.\n\n**Typisch falsch:** $\\Delta h$ für $L$ einsetzen, Dampfdichte statt Flüssigkeitsdichte, 24 h nicht in Sekunden."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Sinkender Spiegel: L² wächst linear",
+     "aufgabe": "Im Gäste-WC wird die Dusche nie benutzt. Das Wasser im Siphon verdunstet, bis kein Sperrwasser mehr da ist und Kanalgeruch hochkommt. Vereinfachtes Modell: senkrechtes Rohr mit festem Querschnitt, nur nach oben zum Raum offen. Am Anfang steht das Wasser $L_0=60\\,\\mathrm{mm}$ unter der Öffnung. Wenn der Spiegel um 50 mm gesunken ist, ist die Sperre weg.\n\n![Rohr mit verdunstender Flüssigkeit](img/er2-stefan.svg)\n\n**Daten:** $\\vartheta =22\\,\\mathrm{^{\\circ}C}$, $p=1\\,\\mathrm{bar}$, $p_{\\mathrm{sat}}=2645\\,\\mathrm{Pa}$, relative Feuchte im Raum 40 %, $D=2{,}5\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, $\\rho_W=1000\\,\\mathrm{kg/m^3}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$\n\n**Annahmen:** ideale Gase, isotherm, Wasser mit Luft gesättigt, im Rohr keine Luftbewegung. In jedem Moment gilt die stationäre Diffusionsgleichung mit dem aktuellen Luftweg $L(t)$.\n\na) Stelle eine Gleichung für $\\dot{n}_W$ in Abhängigkeit von $L$ auf und berechne den Wert am Anfang und am Ende. (5 P)\n\nb) Stelle mit einer Bilanz um das Wasser die DGL für $L(t)$ auf. (4 P)\n\nc) Löse die DGL und berechne die Zeit, bis die Sperre weg ist. (4 P)\n\nd) Wie falsch wäre die Rechnung mit dem konstanten Anfangsstrom? (1 P)\n\ne) Skizziere $L(t)$ und gib an, was am meisten hilft: doppelt so hohe Anfangsdistanz $L_0$ oder doppelt so hohe Raumfeuchte. (2 P)",
+     "ergebnis": "a) $\\dot{n}_W=2{,}75\\cdot10^{-4}$ am Anfang, $1{,}50\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\,s)}$ am Ende\nc) $t=1{,}43\\cdot10^{7}\\,\\mathrm{s}$, rund 166 Tage\nd) 117 Tage, 29 % zu kurz",
+     "loesung": [
+      {
+       "titel": "a) Strom abhängig vom Luftweg (5 P)",
+       "text": "Einseitige Diffusion, weil das gesättigte Wasser keine Luft aufnimmt:\n\n$$\\dot{n}_W(L)=\\frac{c\\cdot D}{L}\\cdot \\ln\\frac{1-\\tilde{x}_2}{1-\\tilde{x}_1}$$\n\nRandwerte (Raum hat 40 % Feuchte):\n\n$$\\begin{aligned}&\\tilde{x}_1=\\frac{2645}{10^5}=0{,}02645,\\\\&\\tilde{x}_2=0{,}4\\cdot \\tilde{x}_1=0{,}01058\\end{aligned}$$\n\n$$c=\\frac{10^5}{8{,}314\\cdot 295{,}15}=40{,}75\\,\\mathrm{mol/m^3}$$\n\nAlles außer $L$ ist konstant, also zusammenfassen:\n\n$$\\begin{aligned}K&=c\\cdot D\\cdot \\ln\\frac{1-0{,}01058}{1-0{,}02645}\\\\&=1{,}65\\cdot10^{-5}\\,\\mathrm{mol/(m\\,s)}\\end{aligned}$$\n\n$$\\begin{aligned}&\\dot{n}_W=\\frac{K}{L}:\\quad 2{,}75\\cdot10^{-4}\\;(L_0),\\\\&1{,}50\\cdot10^{-4}\\;(L_1)\\end{aligned}$$\n\nBeides in mol/(m²·s). Der Strom fällt fast auf die Hälfte."
+      },
+      {
+       "titel": "b) Bilanz und DGL (4 P)",
+       "text": "**Bilanzraum:** das Wasser im Rohr. Kein Zufluss, keine Reaktion:\n\n$$\\frac{dN_W}{dt}=-\\dot{n}_W\\cdot A$$\n\nSinkt der Spiegel, wird $L$ größer: $dN_W=-c_{\\mathrm{fl}}\\cdot A\\cdot dL$ mit der Konzentration im flüssigen Wasser\n\n$$c_{\\mathrm{fl}}=\\frac{\\rho_W}{\\tilde{M}_W}=\\frac{1000}{0{,}018}=55\\,556\\,\\mathrm{mol/m^3}$$\n\n$A$ kürzt sich, das Minus auch:\n\n$$c_{\\mathrm{fl}}\\cdot \\frac{dL}{dt}=\\frac{K}{L}$$\n\n**Quasistationär** ist erlaubt, weil Wasser über 1000-mal so viele Teilchen je m³ hat wie die Luft. Der Spiegel sinkt also extrem langsam, das Profil in der Luft kommt immer nach."
+      },
+      {
+       "titel": "c) DGL lösen (4 P)",
+       "text": "Trennung der Variablen: $L$ zu $dL$, Rest zu $dt$.\n\n$$\\begin{aligned}&\\int_{L_0}^{L_1}L\\,dL=\\frac{K}{c_{\\mathrm{fl}}}\\int_0^t dt\\\\&\\Rightarrow\\;\\frac{L_1^2-L_0^2}{2}=\\frac{K}{c_{\\mathrm{fl}}}\\cdot t\\end{aligned}$$\n\n**Nicht $L$, sondern $L^2$ wächst linear mit der Zeit.** Nach $t$:\n\n$$t=\\frac{c_{\\mathrm{fl}}\\cdot (L_1^2-L_0^2)}{2K}$$\n\nmit $L_1=60+50=110\\,\\mathrm{mm}$:\n\n$$t=\\frac{55\\,556\\cdot (0{,}11^2-0{,}06^2)}{2\\cdot 1{,}65\\cdot10^{-5}}=1{,}43\\cdot10^{7}\\,\\mathrm{s}$$\n\nDas sind **166 Tage**, gut fünf Monate."
+      },
+      {
+       "titel": "d) Mit konstantem Anfangsstrom (1 P)",
+       "text": "$$t_{\\mathrm{konst}}=\\frac{c_{\\mathrm{fl}}\\cdot 0{,}05\\cdot L_0}{K}=117\\,\\mathrm{Tage}$$\n\nDas ist 29 % zu kurz, weil der Luftweg wächst und der Strom abnimmt.\n\nTrick: Mit dem **Mittelwert** $\\bar L=85\\,\\mathrm{mm}$ ist es exakt, denn $\\frac{L_1^2-L_0^2}{2}=(L_1-L_0)\\cdot \\frac{L_1+L_0}{2}$."
+      },
+      {
+       "titel": "e) Skizze und Vergleich (2 P)",
+       "text": "![Luftweg über der Zeit](img/er2-stefan-l.svg)\n\nDie Kurve ist eine **liegende Parabel**: am Anfang am steilsten, dann immer flacher (1 P).\n\n- $L_0$ verdoppelt (120 mm), 50 mm Sperrwasser: $\\bar L=145$ statt 85 mm, Faktor 1,71.\n- Feuchte 80 statt 40 %: Der Antrieb $1-\\varphi $ sinkt von 0,6 auf 0,2, Faktor **3**.\n\nDie Feuchte hilft mehr (1 P). Am einfachsten ist: alle paar Wochen Wasser nachgießen."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Einseitige Diffusion + integrale Bilanz + DGL mit Trennung der Variablen. Neu ist, dass der Widerstand selbst mit der Zeit wächst. Dasselbe Muster ($L^2\\propto t$) steckt in Rostschichten und Eisdicken.\n\n**Plausibel:** In echten Bädern geht es schneller (Wochen bis Monate), weil Luftbewegung im Abfluss dazukommt.\n\n**Typisch falsch:** $L_1=50$ statt 110 mm. $c$ der Luft statt $c_{\\mathrm{fl}}$ in die Bilanz. Beim Integrieren das $\\frac12$ vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verdunstung + Bilanz: Salz sammelt sich an",
+     "aufgabe": "Ein Zierteich in einem Gewächshaus hat $V=30\\,\\mathrm{m^3}$ Wasser und $A=40\\,\\mathrm{m^2}$ Oberfläche. Ein Schwimmerventil hält den Füllstand mit Leitungswasser konstant. Leitungswasser enthält $\\rho_{S,\\mathrm{zu}}=0{,}4\\,\\mathrm{kg/m^3}$ gelöste Salze. Mit genau diesem Wasser wurde der Teich am Anfang gefüllt.\n\n![Teich mit Verdunstung, Nachspeisung und Ablauf](img/er2-eindicken.svg)\n\n**Annahmen:** ideal durchmischt, Salz verdunstet nicht, Dichte des Wassers konstant, Wasser ist mit Luft gesättigt. Über dem Wasser ruht eine Luftschicht von $\\delta =5\\,\\mathrm{mm}$, darüber hat die Luft 50 % relative Feuchte.\n\n**Daten:** überall 25 °C, $p=1\\,\\mathrm{bar}$, $p_{\\mathrm{sat}}=3169\\,\\mathrm{Pa}$, $D=2{,}5\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$, $\\rho_W=1000\\,\\mathrm{kg/m^3}$\n\na) Wie viel Wasser verdunstet pro Tag? (5 P)\n\nb) Es gibt zuerst keinen Ablauf. Stelle die Bilanz für das **Salz** auf und leite $\\rho_S(t)$ her. (4 P)\n\nc) Nach wie vielen Tagen hat sich der Salzgehalt verdoppelt? (2 P)\n\nd) Der Salzgehalt soll dauerhaft höchstens $1{,}2\\,\\mathrm{kg/m^3}$ betragen. Dafür wird ständig etwas Teichwasser abgelassen. Wie groß müssen Ablauf und Nachspeisung sein? (4 P)\n\ne) Warum würde ein Filter, der nur Schwebstoffe entfernt, das Salzproblem nicht lösen? (1 P)",
+     "ergebnis": "a) 204 kg pro Tag\nb) $\\rho_S(t)=\\rho_{S,\\mathrm{zu}}\\cdot (1+\\frac{\\dot{V}_W}{V}t)$\nc) 147 Tage\nd) Ablauf 102 und Nachspeisung 305 Liter pro Tag",
+     "loesung": [
+      {
+       "titel": "a) Verdunstung (5 P)",
+       "text": "Einseitige Diffusion (Wasser mit Luft gesättigt, $\\dot{n}_{\\mathrm{Luft}}=0$). Randwerte:\n\n$$\\begin{aligned}&\\tilde{x}_1=\\frac{3169}{10^5}=0{,}03169,\\\\&\\tilde{x}_2=0{,}5\\cdot \\tilde{x}_1=0{,}01585\\end{aligned}$$\n\n$$c=\\frac{10^5}{8{,}314\\cdot 298{,}15}=40{,}34\\,\\mathrm{mol/m^3}$$\n\n$$\\begin{aligned}\\dot{n}_W&=\\frac{40{,}34\\cdot 2{,}5\\cdot 10^{-5}}{0{,}005}\\cdot \\ln\\frac{1-0{,}01585}{1-0{,}03169}\\\\&=3{,}27\\cdot10^{-3}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$\n\n$$\\begin{aligned}\\dot{M}_W&=0{,}018\\cdot 3{,}27\\cdot10^{-3}\\cdot 40\\\\&=2{,}36\\cdot10^{-3}\\,\\mathrm{kg/s}\\end{aligned}$$\n\nPro Tag sind das **204 kg**, also 204 Liter."
+      },
+      {
+       "titel": "b) Salzbilanz ohne Ablauf (4 P)",
+       "text": "Bilanzraum: das Teichwasser, $V$ konstant. Salz kommt mit der Nachspeisung. Salz verdunstet nicht, reagiert nicht, und einen Ablauf gibt es nicht:\n\n$$\\frac{dM_S}{dt}=\\dot{M}_{S,\\mathrm{zu}}-0+0$$\n\nDie Nachspeisung ersetzt genau die Verdunstung (Gesamtbilanz mit $dM/dt=0$): $\\dot{V}_{\\mathrm{zu}}=\\dot{V}_W=\\dot{M}_W/\\rho_W$. Mit $M_S=\\rho_S\\cdot V$:\n\n$$V\\cdot \\frac{d\\rho_S}{dt}=\\dot{V}_W\\cdot \\rho_{S,\\mathrm{zu}}$$\n\nRechts steht eine **Konstante**, also einfach integrieren:\n\n$$\\rho_S(t)=\\rho_{S,0}+\\rho_{S,\\mathrm{zu}}\\cdot \\frac{\\dot{V}_W}{V}\\cdot t$$\n\nEine Gerade, keine e-Funktion: Es gibt keinen Abfluss, der mit $\\rho_S$ wächst. Das Salz steigt ohne Grenze."
+      },
+      {
+       "titel": "c) Verdopplungszeit (2 P)",
+       "text": "Am Anfang ist $\\rho_{S,0}=\\rho_{S,\\mathrm{zu}}$. Verdoppelt heißt $\\frac{\\dot{V}_W}{V}t=1$:\n\n$$\\dot{V}_W=\\frac{2{,}36\\cdot10^{-3}}{1000}=2{,}36\\cdot10^{-6}\\,\\mathrm{m^3/s}$$\n\n$$\\begin{aligned}t&=\\frac{V}{\\dot{V}_W}=\\frac{30}{2{,}36\\cdot10^{-6}}=1{,}27\\cdot10^{7}\\,\\mathrm{s}\\\\&=147\\,\\mathrm{Tage}\\end{aligned}$$\n\nAnschaulich: Es muss einmal das ganze Teichvolumen verdunsten."
+      },
+      {
+       "titel": "d) Ablauf für den Grenzwert (4 P)",
+       "text": "Jetzt gibt es **zwei** stationäre Bilanzen.\n\nWasser: $\\dot{V}_{\\mathrm{zu}}=\\dot{V}_W+\\dot{V}_{\\mathrm{ab}}$ (1 P)\n\nSalz: $\\dot{V}_{\\mathrm{zu}}\\cdot \\rho_{S,\\mathrm{zu}}=\\dot{V}_{\\mathrm{ab}}\\cdot \\rho_S$ (1 P), denn ideal durchmischt heißt: Im Ablauf ist dieselbe Dichte wie im Teich.\n\nEinsetzen und nach $\\dot{V}_{\\mathrm{ab}}$ auflösen:\n\n$$\\dot{V}_{\\mathrm{ab}}=\\frac{\\dot{V}_W}{\\rho_S/\\rho_{S,\\mathrm{zu}}-1}=\\frac{\\dot{V}_W}{1{,}2/0{,}4-1}=\\frac{\\dot{V}_W}{2}$$\n\n$$\\dot{V}_{\\mathrm{ab}}=102\\,\\mathrm{l/d},\\quad \\dot{V}_{\\mathrm{zu}}=305\\,\\mathrm{l/d}$$\n\nProbe Salz pro Tag: hinein $305\\cdot 0{,}4=122$ g, hinaus $102\\cdot 1{,}2=122$ g. Stimmt."
+      },
+      {
+       "titel": "e) Filter (1 P)",
+       "text": "In der Salzbilanz zählt nur, was das Salz aus dem Bilanzraum **hinausbringt**. Gelöste Ionen laufen durch einen Schwebstofffilter hindurch und kommen zurück. Es bleibt bei $dM_S/dt>0$."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Einseitige Diffusion liefert den Wasserverlust, danach kommen zwei integrale Bilanzen (Wasser und Salz). So ist auch die Klausur im SoSe 2025 aufgebaut: erst Verdunstung, dann Becken. Jeder Kühlturm wird so „abgesalzt“.\n\n**Typisch falsch:** Dem Dampf Salz mitgeben. In d) $\\dot{V}_{\\mathrm{zu}}=\\dot{V}_{\\mathrm{ab}}$ setzen, obwohl Wasser verdunstet. In b) reflexhaft eine e-Funktion hinschreiben."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Umkehr: Schichtdicke gesucht",
+     "aufgabe": "Ein offener Behälter ($A=0{,}05\\,\\mathrm{m^2}$) mit Ethanol darf höchstens 5 g pro Stunde verlieren. Wie weit muss der Flüssigkeitsspiegel mindestens unter dem Rand liegen? (4 P)\n\n![Offenes Gefäß mit ruhender Luftschicht](img/er2-gefaess.svg)\n\n**Annahmen:** stationär, ideale Gase, Ethanol ist mit Luft gesättigt, über den Rand streicht ethanolfreie Luft.\n\n**Daten:** $\\vartheta =20\\,\\mathrm{^{\\circ}C}$, $p=1\\,\\mathrm{bar}$, $p_{\\mathrm{sat}}=58\\,\\mathrm{mbar}$, $D=1{,}15\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, $\\tilde{M}=46{,}1\\,\\mathrm{g/mol}$",
+     "ergebnis": "mindestens $\\Delta y=4{,}7\\,\\mathrm{cm}$",
+     "loesung": [
+      {
+       "titel": "Erlaubte Stoffstromdichte",
+       "text": "Erst den erlaubten Massenstrom in SI-Einheiten:\n\n$$\\dot{M}=\\frac{0{,}005\\,\\mathrm{kg}}{3600\\,\\mathrm{s}}=1{,}39\\cdot10^{-6}\\,\\mathrm{kg/s}$$\n\nDurch Molmasse und Fläche teilen:\n\n$$\\begin{aligned}\\dot{n}&=\\frac{\\dot{M}}{\\tilde{M}\\cdot A}=\\frac{1{,}39\\cdot10^{-6}}{0{,}0461\\cdot 0{,}05}\\\\&=6{,}03\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$"
+      },
+      {
+       "titel": "Formel nach der Schichtdicke umstellen",
+       "text": "Luft bleibt netto stehen (Ethanol ist mit Luft gesättigt), also einseitige Diffusion. Am Rand ist $\\tilde{x}_2=0$:\n\n$$\\begin{aligned}&\\dot{n}=\\frac{c\\cdot D}{\\Delta y}\\ln\\frac{1}{1-\\tilde{x}_1}\\\\&\\Rightarrow\\;\\Delta y=\\frac{c\\cdot D}{\\dot{n}}\\ln\\frac{1}{1-\\tilde{x}_1}\\end{aligned}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned}&\\tilde{x}_1=\\frac{58}{1000}=0{,}058,\\\\&c=\\frac{10^5}{8{,}314\\cdot 293{,}15}=41{,}03\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\n$$\\begin{aligned}\\Delta y&=\\frac{41{,}03\\cdot 1{,}15\\cdot 10^{-5}}{6{,}03\\cdot10^{-4}}\\cdot \\ln\\frac{1}{0{,}942}\\\\&=0{,}0468\\,\\mathrm{m}\\end{aligned}$$\n\nAlso mindestens **4,7 cm**."
+      },
+      {
+       "titel": "Plausibilität und Punkte",
+       "text": "Mehr Abstand heißt mehr Widerstand und weniger Verlust. Deshalb ist das Ergebnis ein **Mindest**abstand.\n\n**Punkte:** erlaubte Stromdichte 1, Ansatz mit Begründung 1, $c$ und $\\tilde{x}_1$ 1, Ergebnis 1.\n\n**Typisch falsch:** g/h direkt einsetzen. Molmasse in g/mol lassen. Nach dem Umstellen $\\dot{n}$ in den Zähler schreiben."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ER06",
+   "titel": "Reaktor: Stoffbilanz mit Reaktion",
+   "gruppe": "Teil 2: Stoff",
+   "info": "in 3 von 10 Klausuren · 9–19 P",
+   "rezept": "EZ26",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Standard, nur stationär",
+     "aufgabe": "Durch einen Kontaktbehälter ($V=8\\,\\mathrm{m^3}$, ideal durchmischt, immer gleich voll) fließen $\\dot{V}=0{,}004\\,\\mathrm{m^3/s}$ Wasser. Der Zulauf enthält $c_{A,\\mathrm{zu}}=0{,}2\\,\\mathrm{mol/m^3}$ Ozon. Im Behälter zerfällt Ozon nach 1. Ordnung, $\\dot{\\gamma}_A=-k_1 c_A$ mit $k_1=1{,}5\\cdot 10^{-3}\\,\\mathrm{1/s}$.\n\nWelche Ozonkonzentration hat der Ablauf im stationären Zustand? Stelle zuerst die Bilanz auf. (4 P)",
+     "ergebnis": "$c_A=0{,}050\\,\\mathrm{mol/m^3}$",
+     "loesung": [
+      {
+       "titel": "Bilanz aufstellen",
+       "text": "Bilanzraum ist der Behälterinhalt. Speicher = rein − raus + Quelle:\n\n$$\\frac{dN_A}{dt}=\\dot{N}_{A,\\mathrm{zu}}-\\dot{N}_{A,\\mathrm{ab}}+\\dot{W}_A$$\n\nStationär: Der Inhalt ändert sich nicht, $dN_A/dt=0$. Die Ströme bleiben stehen, sie sind **nicht** null."
+      },
+      {
+       "titel": "Terme einsetzen",
+       "text": "- Zulauf: $\\dot{N}_{A,\\mathrm{zu}}=\\dot{V}\\cdot c_{A,\\mathrm{zu}}$\n- Ablauf: $\\dot{N}_{A,\\mathrm{ab}}=\\dot{V}\\cdot c_A$. Ideal durchmischt heißt: Aus dem Behälter kommt genau das, was drin ist.\n- Reaktion: $\\dot{W}_A=-k_1\\cdot c_A\\cdot V$. Minus, weil A verbraucht wird.\n\n$$0=\\dot{V}\\cdot c_{A,\\mathrm{zu}}-\\dot{V}\\cdot c_A-k_1\\cdot c_A\\cdot V$$"
+      },
+      {
+       "titel": "Auflösen und rechnen",
+       "text": "$$c_A=\\frac{c_{A,\\mathrm{zu}}}{1+k_1 V/\\dot{V}}$$\n\n$$\\frac{k_1V}{\\dot{V}}=\\frac{1{,}5\\cdot 10^{-3}\\cdot 8}{0{,}004}=3{,}0$$\n\n$$c_A=\\frac{0{,}2}{1+3}=0{,}050\\,\\mathrm{mol/m^3}$$"
+      },
+      {
+       "titel": "Probe und Punkte",
+       "text": "Zulauf $8{,}00\\cdot10^{-4}$, Ablauf $2{,}00\\cdot10^{-4}$, Zerfall $6{,}00\\cdot10^{-4}\\,\\mathrm{mol/s}$. Zulauf = Ablauf + Zerfall, stimmt.\n\nDie Zahl $k_1V/\\dot{V}$ ist Verweilzeit mal Reaktionsgeschwindigkeit. Bei 3 bleibt ein Viertel übrig.\n\n**Punkte:** Bilanz 1, Terme 1, Umstellen 1, Ergebnis 1. **Typisch falsch:** Für die Reaktion $c_{A,\\mathrm{zu}}$ statt $c_A$ nehmen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Klausurablauf: DGL, c(t), Maßnahme",
+     "aufgabe": "Das Abwasser einer Fischzucht enthält Ammonium (Stoff A). Es läuft durch ein Becken mit Bakterien, die A abbauen: $\\dot{\\gamma}_A=-k_1\\cdot c_A$. Am Anfang ist das Becken mit sauberem Wasser gefüllt ($c_A=0$). Der Füllstand bleibt konstant, das Becken ist ideal durchmischt.\n\n![Durchströmtes Becken mit Rührer](img/er2-reaktor.svg)\n\n**Daten**\n\n| Größe | Wert |\n|---|---|\n| Volumen | $V=40\\,\\mathrm{m^3}$ |\n| Wassertiefe | $H=1{,}6\\,\\mathrm{m}$ |\n| Zulauf = Ablauf | $\\dot{V}=0{,}02\\,\\mathrm{m^3/s}$ |\n| Konzentration im Zulauf | $c_{A,\\mathrm{zu}}=1{,}5\\,\\mathrm{mol/m^3}$ |\n| Reaktionskoeffizient | $k_1=2\\cdot 10^{-3}\\,\\mathrm{1/s}$ |\n| Sollwert im Ablauf | $c_{A,\\mathrm{soll}}=0{,}2\\,\\mathrm{mol/m^3}$ |\n\na) Welcher Stoffstrom an A kommt mit dem Zulauf? (1 P)\n\nb) Zeichne eine Skizze mit Systemgrenze und allen Stoffströmen und stelle die Bilanz für A auf. (3 P)\n\nc) Leite die DGL für $c_A(t)$ her. Mit welchem Verfahren löst man sie? (3 P)\n\n**Zwischeneinstieg:** Rechne mit dieser Lösung weiter:\n\n$$c_A(t)=\\frac{c_{A,\\mathrm{zu}}}{1+k_1\\frac{V}{\\dot{V}}}\\left(1-e^{-\\left(\\frac{\\dot{V}}{V}+k_1\\right)t}\\right)$$\n\nd) Zeige, dass die Lösung zur Anfangsbedingung passt, und berechne $c_A$ nach 10 Minuten. (2 P)\n\ne) Welche Konzentration stellt sich auf Dauer ein? Schlage bei festem $k_1$ begründet vor, welche Prozessgrößen man wie ändern muss, um den Sollwert zu erreichen. (3 P)\n\nf) Auf welchen Wert müsste $\\dot{V}$ eingestellt werden? (2 P)",
+     "ergebnis": "a) $\\dot{N}_{A,\\mathrm{zu}}=0{,}030\\,\\mathrm{mol/s}$\nd) $c_A(600\\,\\mathrm{s})=0{,}233\\,\\mathrm{mol/m^3}$\ne) $0{,}30\\,\\mathrm{mol/m^3}$, zu hoch: $\\dot{V}$ kleiner oder $V$ größer\nf) $\\dot{V}=0{,}0123\\,\\mathrm{m^3/s}$",
+     "loesung": [
+      {
+       "titel": "a) Stoffstrom im Zulauf (1 P)",
+       "text": "$$\\dot{N}_{A,\\mathrm{zu}}=\\dot{V}\\cdot c_{A,\\mathrm{zu}}=0{,}02\\cdot 1{,}5=0{,}030\\,\\mathrm{mol/s}$$"
+      },
+      {
+       "titel": "b) Skizze und Bilanz (3 P)",
+       "text": "![Bilanzraum mit Zulauf, Ablauf und Reaktion](img/er2-reaktor-bilanz.svg)\n\n**Muss erkennbar sein:** gestrichelte Systemgrenze um das Wasser (1 P), beide Ströme und der Reaktionsterm benannt (1 P).\n\nDie Bilanz (1 P):\n\n$$\\frac{dN_A}{dt}=\\dot{N}_{A,\\mathrm{zu}}-\\dot{N}_{A,\\mathrm{ab}}(t)+\\dot{W}_A(t)$$\n\nLinks steht der Speicher. Er bleibt stehen, weil das Becken erst anläuft (instationär)."
+      },
+      {
+       "titel": "c) DGL herleiten (3 P)",
+       "text": "Jeden Term einsetzen:\n\n- $N_A=V\\cdot c_A(t)$, $V$ ist konstant und darf vor die Ableitung\n- $\\dot{N}_{A,\\mathrm{ab}}=\\dot{V}\\cdot c_A(t)$ wegen idealer Durchmischung\n- $\\dot{W}_A=\\dot{\\gamma}_A\\cdot V=-k_1\\cdot c_A(t)\\cdot V$\n\n$$V\\frac{dc_A}{dt}=\\dot{V}c_{A,\\mathrm{zu}}-\\dot{V}c_A-k_1c_AV$$\n\n(1 P) Durch $V$ teilen und nach $c_A$ ordnen:\n\n$$\\frac{dc_A}{dt}=-\\left(\\frac{\\dot{V}}{V}+k_1\\right)c_A+\\frac{\\dot{V}}{V}c_{A,\\mathrm{zu}}$$\n\n(1 P)"
+      },
+      {
+       "titel": "Lösungsverfahren",
+       "text": "Lineare DGL 1. Ordnung mit konstantem Störglied, also **inhomogen**. Verfahren: homogene Lösung plus **partikulärer Ansatz** (oder Variation der Konstanten) (1 P).\n\nAuch richtig: $\\theta =c_A-c_{A,\\mathrm{stat}}$ einsetzen. Dann verschwindet das Störglied und es reicht Trennung der Variablen."
+      },
+      {
+       "titel": "d) Anfangsbedingung und Wert nach 10 min (2 P)",
+       "text": "$t=0$: $e^0=1$, die Klammer wird $1-1=0$, also $c_A(0)=0$. Passt (1 P).\n\n10 min = 600 s. Der Exponent:\n\n$$\\begin{aligned}\\frac{\\dot{V}}{V}+k_1&=5\\cdot 10^{-4}+2\\cdot 10^{-3}\\\\&=2{,}5\\cdot10^{-3}\\,\\mathrm{1/s}\\end{aligned}$$\n\n$$c_A=\\frac{1{,}5}{1+4}\\cdot (1-e^{-1{,}5})=0{,}233\\,\\mathrm{mol/m^3}$$\n\n(1 P) Dabei ist $k_1V/\\dot{V}=4$."
+      },
+      {
+       "titel": "e) Endwert und Maßnahmen (3 P)",
+       "text": "$t\\to \\infty $: Die e-Funktion geht gegen null.\n\n$$c_{A,\\mathrm{stat}}=\\frac{c_{A,\\mathrm{zu}}}{1+k_1V/\\dot{V}}=\\frac{1{,}5}{5}=0{,}30\\,\\mathrm{mol/m^3}$$\n\n(1 P) Das ist mehr als der Sollwert 0,2. Der Nenner muss größer werden. Bei festem $k_1$ geht das mit\n\n- **kleinerem Volumenstrom $\\dot{V}$** (1 P) oder\n- **größerem Beckenvolumen $V$** (1 P).\n\nGrund: In beiden Fällen steigt die Verweilzeit $V/\\dot{V}$, die Bakterien haben länger Zeit."
+      },
+      {
+       "titel": "f) Volumenstrom für den Sollwert (2 P)",
+       "text": "Stationäre Gleichung nach $\\dot{V}$ umstellen:\n\n$$\\frac{c_{A,\\mathrm{zu}}}{c_{\\mathrm{soll}}}=1+\\frac{k_1V}{\\dot{V}}\\quad\\Rightarrow \\quad \\dot{V}=\\frac{k_1V}{c_{A,\\mathrm{zu}}/c_{\\mathrm{soll}}-1}$$\n\n$$\\dot{V}=\\frac{2\\cdot 10^{-3}\\cdot 40}{7{,}5-1}=0{,}0123\\,\\mathrm{m^3/s}$$\n\nOder bei gleichem Volumenstrom ein Becken mit $65\\,\\mathrm{m^3}$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "So war die Aufgabe im SoSe 2025 aufgebaut: 3 Punkte für Skizze und Bilanz, 2 bis 3 für die DGL, nur 2 für reine Zahlen. Die Herleitung bringt also mehr als der Taschenrechner.\n\n**Typisch falsch:** Systemgrenze vergessen. $+k_1c_AV$ statt Minus. Als Verfahren „Trennung der Variablen“ nennen, ohne vorher das Störglied zu beseitigen. $\\dot{V}/V$ und $V/\\dot{V}$ verwechseln (Probe: $\\dot{V}/V$ hat die Einheit 1/s wie $k_1$)."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Volumen gesucht, Rechnung in g/m³",
+     "aufgabe": "Eine Fabrik leitet $\\dot{V}=12\\,\\mathrm{m^3/h}$ Abwasser mit Phenol (A) in einen Rührkessel. Dort bauen Mikroorganismen das Phenol ab. Die Rate ist massenbezogen angegeben: $\\dot{\\Gamma}_A=-k_1\\cdot \\rho_A$. Der Kessel ist ideal durchmischt und läuft stationär.\n\n**Daten:** $\\rho_{A,\\mathrm{zu}}=450\\,\\mathrm{g/m^3}$, Grenzwert im Ablauf $\\rho_{A,\\mathrm{soll}}=15\\,\\mathrm{g/m^3}$, $k_1=2{,}5\\,\\mathrm{1/h}$, vorhandener Kessel $V=100\\,\\mathrm{m^3}$, $\\tilde{M}_A=94\\,\\mathrm{g/mol}$\n\na) Skizziere den Bilanzraum und stelle die Massenbilanz für A auf. Welcher Term fällt weg und warum? (3 P)\n\nb) Welche Partialdichte hat der Ablauf beim vorhandenen Kessel? Reicht er aus? (2 P)\n\nc) Welches Volumen erreicht genau den Grenzwert? (2 P)\n\nd) Wie viel Phenol wird dann pro Stunde abgebaut? Prüfe den Wert auf zwei Wegen. (2 P)\n\ne) Rechne $\\rho_{A,\\mathrm{zu}}$ in mol/m³ und $k_1$ in 1/s um. Ändert sich durch die Rechnung in Molen etwas am nötigen Volumen? (2 P)",
+     "ergebnis": "b) $\\rho_{A,\\mathrm{ab}}=20{,}6\\,\\mathrm{g/m^3}$, reicht nicht\nc) $V=139\\,\\mathrm{m^3}$\nd) 5,22 kg/h\ne) $4{,}79\\,\\mathrm{mol/m^3}$, $6{,}94\\cdot10^{-4}\\,\\mathrm{1/s}$, Volumen bleibt gleich",
+     "loesung": [
+      {
+       "titel": "a) Bilanz (3 P)",
+       "text": "![Bilanzraum mit Zulauf, Ablauf und Reaktion](img/er2-reaktor-bilanz.svg)\n\nDas Bild gilt genauso für Massen, dann steht $\\dot{M}_A$ statt $\\dot{N}_A$ an den Pfeilen.\n\n$$\\frac{dM_A}{dt}=\\dot{M}_{A,\\mathrm{zu}}-\\dot{M}_{A,\\mathrm{ab}}+\\dot{\\Gamma}_A\\cdot V$$\n\n**Weg fällt der Speicherterm** $dM_A/dt$, weil der Kessel stationär läuft. Der Reaktionsterm bleibt: Phenol ist keine Erhaltungsgröße. Nur die **Gesamt**masse ist erhalten.\n\n$$0=\\dot{V}\\rho_{A,\\mathrm{zu}}-\\dot{V}\\rho_{A,\\mathrm{ab}}-k_1\\rho_{A,\\mathrm{ab}}V$$"
+      },
+      {
+       "titel": "b) Vorhandener Kessel (2 P)",
+       "text": "$$\\rho_{A,\\mathrm{ab}}=\\frac{\\rho_{A,\\mathrm{zu}}}{1+k_1V/\\dot{V}}$$\n\n$\\dot{V}$ in m³/h und $k_1$ in 1/h passen zusammen, die Stunden kürzen sich. Du musst nichts umrechnen:\n\n$$\\frac{k_1V}{\\dot{V}}=\\frac{2{,}5\\cdot 100}{12}=20{,}83$$\n\n$$\\rho_{A,\\mathrm{ab}}=\\frac{450}{1+20{,}83}=20{,}6\\,\\mathrm{g/m^3}$$\n\nDas ist mehr als 15 g/m³. **Der Kessel reicht nicht.**"
+      },
+      {
+       "titel": "c) Nötiges Volumen (2 P)",
+       "text": "Bilanz nach $V$ umstellen:\n\n$$V=\\frac{\\dot{V}}{k_1}\\left(\\frac{\\rho_{A,\\mathrm{zu}}}{\\rho_{A,\\mathrm{soll}}}-1\\right)=\\frac{12}{2{,}5}\\cdot (30-1)$$\n\n$$V=139\\,\\mathrm{m^3}$$\n\nDie letzten Gramm sind teuer: Von 20,6 auf 15 g/m³ braucht man 39 % mehr Volumen, weil die Rate mit $\\rho_A$ kleiner wird."
+      },
+      {
+       "titel": "d) Abgebaute Menge (2 P)",
+       "text": "**Über die Ströme:**\n\n$$\\dot{V}(\\rho_{A,\\mathrm{zu}}-\\rho_{A,\\mathrm{soll}})=12\\cdot 435=5220\\,\\mathrm{g/h}$$\n\n**Über die Reaktion:**\n\n$$k_1\\cdot \\rho_{A,\\mathrm{soll}}\\cdot V=2{,}5\\cdot 15\\cdot 139{,}2=5220\\,\\mathrm{g/h}$$\n\nBeide gleich, also 5,22 kg/h. Die Bilanz schließt."
+      },
+      {
+       "titel": "e) Umrechnen auf Mole (2 P)",
+       "text": "$$\\begin{aligned}c_{A,\\mathrm{zu}}&=\\frac{\\rho_{A,\\mathrm{zu}}}{\\tilde{M}_A}=\\frac{0{,}450\\,\\mathrm{kg/m^3}}{0{,}094\\,\\mathrm{kg/mol}}\\\\&=4{,}79\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\n$$k_1=\\frac{2{,}5}{3600}=6{,}94\\cdot10^{-4}\\,\\mathrm{1/s}$$\n\nFür die Raten gilt $\\dot{\\Gamma}_A=\\tilde{M}_A\\cdot \\dot{\\gamma}_A$. Die Molmasse steht in **jedem** Term der Bilanz und kürzt sich. Das Volumen bleibt gleich. Auch $k_1$ ist in beiden Schreibweisen derselbe Wert."
+      },
+      {
+       "titel": "Plausibilität und Fallen",
+       "text": "Verweilzeit $V/\\dot{V}=11{,}6$ h. Für 97 % Abbau in einem durchmischten Kessel ist $k_1V/\\dot{V}=29$ nötig, das passt.\n\n**Typisch falsch:** $\\dot{V}$ in m³/s und $k_1$ in 1/h mischen. Die Reaktion mit $\\rho_{A,\\mathrm{zu}}$ ansetzen. Das Wort „stationär“ nicht als Begründung hinschreiben."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Rücklauf in den Vorlagebehälter",
+     "aufgabe": "Giftiges Prozesswasser läuft erst in einen Vorlagebehälter (1) und von dort in einen Reaktor (2). Nur im Reaktor wird der Stoff A abgebaut, $\\dot{\\Gamma}_A=-k_1\\rho_A$. Ein Teil des behandelten Wassers wird aus Behälter 2 in Behälter 1 zurückgepumpt.\n\n![Fließbild mit Vorlage, Reaktor und Rücklauf](img/er2-ruecklauf.svg)\n\n**Annahmen:** stationär, beide Behälter ideal durchmischt, Dichte des Wassers konstant.\n\n**Daten:** $\\dot{V}=6\\,\\mathrm{l/s}$, $\\rho_{A,\\mathrm{zu}}=300\\,\\mathrm{g/m^3}$, $k_1=4\\cdot 10^{-3}\\,\\mathrm{1/s}$, $V_2=12\\,\\mathrm{m^3}$. Rücklaufverhältnis $R=\\dot{V}_R/\\dot{V}$.\n\na) Wähle einen Bilanzraum, mit dem du die Ablaufdichte $\\rho_{A,\\mathrm{ab}}$ direkt bekommst. Skizziere ihn und begründe, warum der Rücklauf darin nicht vorkommt. (3 P)\n\nb) Berechne $\\rho_{A,\\mathrm{ab}}$. (3 P)\n\nc) Die Bakterien sterben, wenn der Zulauf zum Reaktor mehr als $120\\,\\mathrm{g/m^3}$ A enthält. Welches $R$ ist nötig? Skizziere auch hier den Bilanzraum. (5 P)\n\nd) Zeige mit einer Bilanz nur um Behälter 2, dass $\\rho_{A,\\mathrm{ab}}$ nicht von $R$ abhängt. (3 P)\n\ne) Auf welchen Wert kann man $\\rho_{A,1}$ mit Rücklauf höchstens absenken? (1 P)",
+     "ergebnis": "b) $\\rho_{A,\\mathrm{ab}}=33{,}3\\,\\mathrm{g/m^3}$\nc) $R=2{,}08$, also $\\dot{V}_R=12{,}5\\,\\mathrm{l/s}$\ne) bis auf $\\rho_{A,\\mathrm{ab}}$, nie darunter",
+     "loesung": [
+      {
+       "titel": "a) Bilanzraum um die ganze Anlage (3 P)",
+       "text": "![Zwei Bilanzräume: Gesamtanlage und Vorlage](img/er2-ruecklauf-bilanz.svg)\n\nLeg die Grenze um **beide** Behälter samt Rücklaufleitung (Grenze I). Der Rücklauf beginnt und endet innerhalb. Er überquert die Grenze nie, also steht er nicht in der Bilanz.\n\nGeschnitten werden nur Zulauf und Ablauf. Aus der Gesamtmasse folgt sofort: Ablauf = Zulauf = 6 l/s."
+      },
+      {
+       "titel": "b) Ablaufdichte (3 P)",
+       "text": "$$\\frac{dM_A}{dt}=0=\\dot{V}\\rho_{A,\\mathrm{zu}}-\\dot{V}\\rho_{A,\\mathrm{ab}}-k_1\\rho_{A,\\mathrm{ab}}V_2$$\n\nDie Reaktion läuft nur in Behälter 2, deshalb $V_2$. Dort herrscht wegen idealer Durchmischung $\\rho_{A,\\mathrm{ab}}$.\n\n$$\\frac{k_1V_2}{\\dot{V}}=\\frac{4\\cdot 10^{-3}\\cdot 12}{6\\cdot 10^{-3}}=8$$\n\n$$\\rho_{A,\\mathrm{ab}}=\\frac{300}{1+8}=33{,}3\\,\\mathrm{g/m^3}$$\n\nAchtung Einheit: 6 l/s = $6\\cdot 10^{-3}\\,\\mathrm{m^3/s}$."
+      },
+      {
+       "titel": "c) Rücklaufverhältnis (5 P)",
+       "text": "Gesucht ist etwas **innerhalb** der Anlage. Also neue Grenze nur um Behälter 1 (Grenze II). Jetzt wird der Rücklauf geschnitten.\n\nGesamtmasse: hinein $\\dot{V}+R\\dot{V}$, also auch hinaus $(1+R)\\dot{V}$.\n\nStoff A (keine Reaktion in Behälter 1):\n\n$$0=\\dot{V}\\rho_{A,\\mathrm{zu}}+R\\dot{V}\\rho_{A,\\mathrm{ab}}-(1+R)\\dot{V}\\rho_{A,1}$$\n\n$\\dot{V}$ kürzt sich. Alle Terme mit $R$ auf eine Seite:\n\n$$R=\\frac{\\rho_{A,\\mathrm{zu}}-\\rho_{A,1}}{\\rho_{A,1}-\\rho_{A,\\mathrm{ab}}}=\\frac{300-120}{120-33{,}3}=2{,}08$$\n\nEs muss etwa doppelt so viel zurückgepumpt werden, wie frisch zuläuft: $12{,}5\\,\\mathrm{l/s}$.\n\nPunkte: Bilanzraum 1, Gesamtmasse 1, Stoffbilanz 1, Umstellen 1, Wert 1."
+      },
+      {
+       "titel": "d) Bilanz um Behälter 2 (3 P)",
+       "text": "$$\\begin{aligned}0=\\;&(1+R)\\dot{V}\\rho_{A,1}-(1+R)\\dot{V}\\rho_{A,\\mathrm{ab}}\\\\&-k_1\\rho_{A,\\mathrm{ab}}V_2\\end{aligned}$$\n\nAus der Bilanz von c) ist $(1+R)\\dot{V}\\rho_{A,1}=\\dot{V}\\rho_{A,\\mathrm{zu}}+R\\dot{V}\\rho_{A,\\mathrm{ab}}$. Einsetzen:\n\n$$\\begin{aligned}0=\\;&\\dot{V}\\rho_{A,\\mathrm{zu}}+R\\dot{V}\\rho_{A,\\mathrm{ab}}\\\\&-(1+R)\\dot{V}\\rho_{A,\\mathrm{ab}}-k_1\\rho_{A,\\mathrm{ab}}V_2\\end{aligned}$$\n\nDie Terme mit $R$ heben sich auf. Übrig bleibt **genau die Gleichung aus b)**. $R$ kommt nicht mehr vor.\n\nIn Worten: Der Rücklauf verdünnt den Zulauf zu Behälter 2, verkürzt aber im selben Maß die Verweilzeit dort.\n\nZahlenprobe: $2{,}22-0{,}615-1{,}60=0\\,\\mathrm{g/s}$. Stimmt."
+      },
+      {
+       "titel": "e) Grenzfall großer Rücklauf (1 P)",
+       "text": "Für $R\\to \\infty $ muss der Nenner $\\rho_{A,1}-\\rho_{A,\\mathrm{ab}}$ gegen null gehen: $\\rho_{A,1}\\to \\rho_{A,\\mathrm{ab}}=33{,}3\\,\\mathrm{g/m^3}$. Dann wirken beide Behälter wie ein einziger durchmischter Kessel. Darunter geht es nicht."
+      },
+      {
+       "titel": "Was du mitnimmst",
+       "text": "Der Trick der Aufgabe ist die Wahl des Bilanzraums: **Grenze so legen, dass sie nur bekannte Ströme und die gesuchte Größe schneidet.**\n\n**Typisch falsch:** In a) den Rücklauf mitzählen. Im Abfluss von Behälter 1 nur $\\dot{V}$ statt $(1+R)\\dot{V}$ schreiben. Behaupten, der Rücklauf mache das Wasser sauberer."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Auswaschen und Nachdosieren",
+     "aufgabe": "In einem Färbebottich ($V=1{,}8\\,\\mathrm{m^3}$, immer randvoll, ideal durchmischt) ist Natriumsulfat gelöst, $c_0=12\\,\\mathrm{mol/m^3}$. Versehentlich läuft reines Wasser mit $45\\,\\mathrm{l/min}$ hinein, gleich viel Lösung läuft über den Rand ab. Das Salz reagiert nicht. Molmasse $\\tilde{M}=142\\,\\mathrm{g/mol}$.\n\na) Skizziere das System mit Grenze und Strömen und stelle die Salzbilanz auf. Begründe, welche Terme wegfallen. (3 P)\n\nb) Leite die DGL für $c(t)$ her und löse sie. (4 P)\n\nc) Wie groß ist die Konzentration nach 25 min? (1 P)\n\nd) Das Wasser wird abgestellt. Wie viel Salz muss man nachgeben, um wieder auf $c_0$ zu kommen? (2 P)\n\ne) Später soll der Bottich gespült werden. Wie lange muss das Wasser laufen, bis von $12\\,\\mathrm{mol/m^3}$ nur noch $1\\,\\mathrm{mol/m^3}$ übrig ist, und wie viel Wasser verbraucht das? (2 P)",
+     "ergebnis": "b) $c(t)=c_0\\cdot e^{-\\dot{V}t/V}$\nc) $6{,}42\\,\\mathrm{mol/m^3}$\nd) 1,43 kg\ne) 99 min, 4,5 m³ Wasser",
+     "loesung": [
+      {
+       "titel": "a) Skizze und Bilanz (3 P)",
+       "text": "![Bilanzraum ohne Reaktion](img/er2-auswaschen.svg)\n\n$$\\frac{dN}{dt}=\\dot{N}_{\\mathrm{zu}}-\\dot{N}_{\\mathrm{ab}}+\\dot{W}$$\n\n- $\\dot{N}_{\\mathrm{zu}}=0$: Das Wasser aus der Leitung ist salzfrei.\n- $\\dot{W}=0$: Salz reagiert nicht, es ist eine Erhaltungsgröße.\n- $\\dot{N}_{\\mathrm{ab}}=\\dot{V}\\cdot c(t)$ bleibt: Der Überlauf hat die Konzentration des Bottichs.\n\nÜbrig: $dN/dt=-\\dot{V}\\cdot c(t)$."
+      },
+      {
+       "titel": "b) DGL und Lösung (4 P)",
+       "text": "Mit $N=V\\cdot c$ und konstantem $V$ (voll bleibt voll, also $\\dot{V}_{\\mathrm{ab}}=\\dot{V}_{\\mathrm{zu}}$):\n\n$$\\frac{dc}{dt}=-\\frac{\\dot{V}}{V}\\cdot c$$\n\n(1 P) Trennung der Variablen (1 P): alles mit $c$ nach links.\n\n$$\\int_{c_0}^{c}\\frac{dc}{c}=-\\frac{\\dot{V}}{V}\\int_0^t dt\\quad\\Rightarrow \\quad\\ln\\frac{c}{c_0}=-\\frac{\\dot{V}}{V}t$$\n\n$$c(t)=c_0\\cdot e^{-\\dot{V}t/V}$$\n\n(2 P) Die Abnahme ist am Anfang am schnellsten, weil dann am meisten Salz im Überlauf ist."
+      },
+      {
+       "titel": "c) Konzentration nach 25 min (1 P)",
+       "text": "$$\\dot{V}=\\frac{0{,}045\\,\\mathrm{m^3}}{60\\,\\mathrm{s}}=7{,}50\\cdot10^{-4}\\,\\mathrm{m^3/s}$$\n\nZeitkonstante $\\tau =V/\\dot{V}=2400\\,\\mathrm{s}=40\\,\\mathrm{min}$. Mit Minuten rechnet es sich leichter:\n\n$$c=12\\cdot e^{-25/40}=6{,}42\\,\\mathrm{mol/m^3}$$"
+      },
+      {
+       "titel": "d) Nachdosieren (2 P)",
+       "text": "Es fehlt die Differenz im ganzen Volumen, das Wasser steht jetzt:\n\n$$\\begin{aligned}m&=\\tilde{M}\\cdot V\\cdot (c_0-c)\\\\&=0{,}142\\cdot 1{,}8\\cdot (12-6{,}42)\\end{aligned}$$\n\n$$m=1{,}43\\,\\mathrm{kg}$$\n\nEinheit: $\\frac{kg}{mol}\\cdot m^3\\cdot \\frac{mol}{m^3}=kg$."
+      },
+      {
+       "titel": "e) Spülzeit und Wasserverbrauch (2 P)",
+       "text": "Nach $t$ umstellen. Das Minus verschwindet, wenn der Bruch umgedreht wird:\n\n$$t=\\tau \\cdot \\ln\\frac{c_0}{c}=40\\,\\mathrm{min}\\cdot \\ln 12=99\\,\\mathrm{min}$$\n\n$$V_{\\mathrm{Wasser}}=45\\,\\mathrm{l/min}\\cdot 99\\,\\mathrm{min}=4{,}5\\,\\mathrm{m^3}$$\n\nDas sind 2,5 Bottichfüllungen. Schneller und sparsamer wäre es, den Bottich abzulassen und neu zu füllen."
+      },
+      {
+       "titel": "Verknüpfung und Fallen",
+       "text": "Dieselbe Mathematik wie beim Abkühlen: $d\\theta /dt=-\\theta /\\tau $. Statt Temperatur steht hier die Konzentration, $\\tau $ ist die Verweilzeit.\n\n**Typisch falsch:** 45 l/min ohne /1000 oder /60. Im Zulauf $c_0$ ansetzen. In d) nur die Konzentration statt der Menge angeben. Glauben, nach 40 min (einmal Volumen durchgelaufen) sei alles Salz weg. Es bleiben 37 %."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Anfahren auf 95 %, V̇ gesucht",
+     "aufgabe": "Ein Trinkwasserspeicher ($V=50\\,\\mathrm{m^3}$, voll, ideal durchmischt) enthält am Anfang kein Desinfektionsmittel. Ab $t=0$ läuft Wasser mit der Konzentration $c_{\\mathrm{zu}}$ zu, genauso viel Wasser läuft ab.\n\na) Skizziere das System und stelle die Bilanz für das Mittel auf. Es reagiert zunächst nicht. (3 P)\n\nb) Leite die DGL her und löse sie mit der Übertemperatur-Idee $\\theta =c-c_{\\mathrm{zu}}$. (4 P)\n\nc) Nach 2 Stunden sollen im Speicher 95 % von $c_{\\mathrm{zu}}$ erreicht sein. Welcher Volumenstrom ist nötig? (2 P)\n\nd) In Wirklichkeit zerfällt das Mittel mit $k_1=10^{-4}\\,\\mathrm{1/s}$. Wie viel Prozent von $c_{\\mathrm{zu}}$ werden mit dem Volumenstrom aus c) auf Dauer und nach 2 Stunden erreicht? (3 P)\n\ne) Erkläre, warum der Endwert mit Zerfall schneller erreicht wird, obwohl er niedriger liegt. (1 P)",
+     "ergebnis": "b) $c(t)=c_{\\mathrm{zu}}(1-e^{-\\dot{V}t/V})$\nc) $\\dot{V}=0{,}0208\\,\\mathrm{m^3/s}$ = 75 m³/h\nd) auf Dauer 80,6 %, nach 2 h 78,7 %",
+     "loesung": [
+      {
+       "titel": "a) Skizze und Bilanz (3 P)",
+       "text": "![Bilanzraum mit Zulauf, Ablauf und Reaktion](img/er2-reaktor-bilanz.svg)\n\nIn a) bis c) gibt es keinen Reaktionsterm, dann entfällt der Pfeil $\\dot{W}_A$.\n\n$$\\frac{dN}{dt}=\\dot{N}_{\\mathrm{zu}}-\\dot{N}_{\\mathrm{ab}}=\\dot{V}c_{\\mathrm{zu}}-\\dot{V}c(t)$$\n\nPunkte: Grenze 1, Ströme 1, Gleichung 1."
+      },
+      {
+       "titel": "b) DGL aufstellen und lösen (4 P)",
+       "text": "Mit $N=V\\cdot c$:\n\n$$\\frac{dc}{dt}=\\frac{\\dot{V}}{V}(c_{\\mathrm{zu}}-c)=-\\frac{\\dot{V}}{V}(c-c_{\\mathrm{zu}})$$\n\nSetze $\\theta =c-c_{\\mathrm{zu}}$. $c_{\\mathrm{zu}}$ ist konstant, also $d\\theta =dc$:\n\n$$\\frac{d\\theta}{dt}=-\\frac{\\dot{V}}{V}\\theta \\quad\\Rightarrow \\quad \\theta =\\theta_0e^{-\\dot{V}t/V}$$\n\nAnfang: $c(0)=0$, also $\\theta_0=-c_{\\mathrm{zu}}$. Zurück einsetzen:\n\n$$c(t)=c_{\\mathrm{zu}}\\left(1-e^{-\\dot{V}t/V}\\right)$$"
+      },
+      {
+       "titel": "c) Volumenstrom (2 P)",
+       "text": "95 % erreicht heißt: Es fehlen noch 5 %.\n\n$$e^{-\\dot{V}t/V}=0{,}05\\quad\\Rightarrow \\quad\\frac{\\dot{V}t}{V}=\\ln 20=3{,}00$$\n\n$$\\dot{V}=\\frac{50\\cdot 3{,}00}{7200}=0{,}0208\\,\\mathrm{m^3/s}$$\n\nDas sind **75 m³/h**. Merke: 95 % dauert immer rund **drei** Zeitkonstanten."
+      },
+      {
+       "titel": "d) Mit Zerfall (3 P)",
+       "text": "Jetzt kommt $\\dot{W}=-k_1cV$ dazu. Die DGL behält ihre Form, nur die Konstanten ändern sich:\n\n$$\\frac{dc}{dt}=\\frac{\\dot{V}}{V}c_{\\mathrm{zu}}-\\left(\\frac{\\dot{V}}{V}+k_1\\right)c$$\n\n$\\frac{\\dot{V}}{V}=4{,}16\\cdot10^{-4}$ und $\\frac{\\dot{V}}{V}+k_1=5{,}16\\cdot10^{-4}\\,\\mathrm{1/s}$.\n\n**Auf Dauer** ($dc/dt=0$):\n\n$$\\frac{c_{\\mathrm{stat}}}{c_{\\mathrm{zu}}}=\\frac{\\dot{V}/V}{\\dot{V}/V+k_1}=\\frac{4{,}16}{5{,}16}=0{,}806$$\n\n**Nach 2 Stunden:**\n\n$$\\frac{c}{c_{\\mathrm{zu}}}=0{,}806\\cdot \\left(1-e^{-3{,}72}\\right)=0{,}787$$\n\n95 % sind damit **nie** erreichbar, egal wie lange man wartet."
+      },
+      {
+       "titel": "e) Warum schneller? (1 P)",
+       "text": "Die Zeitkonstante ist $\\tau =1/(\\dot{V}/V+k_1)$, hier 1938 statt 2403 s. Zwei Vorgänge bringen das System ins Gleichgewicht, Auswaschen und Zerfall. Außerdem ist der Weg kürzer: Der Endwert liegt näher am Startwert null."
+      },
+      {
+       "titel": "Was du mitnimmst",
+       "text": "Reaktion ändert **zwei** Dinge: Der Endwert wird kleiner und die Zeitkonstante auch.\n\n**Typisch falsch:** $e^{-\\dot{V}t/V}=0{,}95$ setzen. Den Endwert bei Zerfall weiter $c_{\\mathrm{zu}}$ nennen. Bei 2 h die Sekunden vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zulauf aus: zwei Wege zum Leeren",
+     "aufgabe": "Ein Rührkessel ($V=25\\,\\mathrm{m^3}$) baut einen Schadstoff nach 1. Ordnung ab, $k_1=8\\cdot 10^{-4}\\,\\mathrm{1/s}$. Er läuft seit Tagen stationär mit $\\dot{V}=0{,}01\\,\\mathrm{m^3/s}$ und $c_{\\mathrm{zu}}=36\\,\\mathrm{mol/m^3}$. Vor einer Wartung muss die Konzentration unter $1\\,\\mathrm{mol/m^3}$ sinken. Zwei Möglichkeiten:\n\n- **Weg 1:** Zulauf und Ablauf schließen, der Kessel bleibt voll.\n- **Weg 2:** Mit demselben Volumenstrom sauberes Wasser zuführen, Ablauf offen.\n\na) Welche Konzentration herrscht im stationären Betrieb? Beginne mit der Bilanz. (3 P)\n\n**Zwischeneinstieg:** Fehlt dir der Wert, rechne ab hier mit $c_0=12\\,\\mathrm{mol/m^3}$ weiter.\n\nb) Stelle für beide Wege die DGL auf und gib die Lösungen an. (4 P)\n\nc) Wie lange dauern die beiden Wege? (2 P)\n\nd) Skizziere $c(t)$ für beide Wege in ein Diagramm. (2 P)\n\ne) Wie viel Prozent des entfernten Stoffs werden bei Weg 2 wirklich abgebaut? Welchen Weg empfiehlst du, und warum? (3 P)",
+     "ergebnis": "a) $c_0=12\\,\\mathrm{mol/m^3}$\nc) Weg 1: 52 min, Weg 2: 35 min\ne) nur 67 % abgebaut, der Rest fließt unbehandelt ab",
+     "loesung": [
+      {
+       "titel": "a) Stationärer Betrieb (3 P)",
+       "text": "$$0=\\dot{V}c_{\\mathrm{zu}}-\\dot{V}c_0-k_1c_0V$$\n\n$$\\begin{aligned}c_0&=\\frac{c_{\\mathrm{zu}}}{1+k_1V/\\dot{V}}=\\frac{36}{1+\\frac{8\\cdot 10^{-4}\\cdot 25}{0{,}01}}=\\frac{36}{3}\\\\&=12\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nDas ist die Anfangsbedingung für alles Weitere."
+      },
+      {
+       "titel": "b) Zwei Differentialgleichungen (4 P)",
+       "text": "Immer dieselbe Bilanz, nur fallen verschiedene Terme weg.\n\n**Weg 1:** Zu- und Ablauf null, es bleibt die Reaktion.\n\n$$V\\frac{dc}{dt}=-k_1cV\\quad\\Rightarrow \\quad c=c_0e^{-k_1t}$$\n\n**Weg 2:** Zulauf vorhanden, aber $c_{\\mathrm{zu}}=0$. Der Ablauf trägt Stoff hinaus, die Reaktion läuft weiter.\n\n$$\\begin{aligned}&V\\frac{dc}{dt}=-\\dot{V}c-k_1cV\\\\&\\Rightarrow\\;c=c_0e^{-(\\dot{V}/V+k_1)t}\\end{aligned}$$\n\nBeide gelöst mit Trennung der Variablen und $c(0)=c_0$."
+      },
+      {
+       "titel": "c) Zeiten (2 P)",
+       "text": "$$t_1=\\frac{\\ln(12/1)}{k_1}=\\frac{2{,}48}{8\\cdot 10^{-4}}=3106\\,\\mathrm{s}$$\n\n$$t_2=\\frac{2{,}48}{4\\cdot 10^{-4}+8\\cdot 10^{-4}}=2071\\,\\mathrm{s}$$\n\nAlso 52 min gegen 35 min."
+      },
+      {
+       "titel": "d) Skizze (2 P)",
+       "text": "![Zwei Abklingkurven](img/er2-abschalten.svg)\n\n**Muss erkennbar sein:** gleicher Startwert 12, beide exponentiell fallend, Weg 2 überall darunter und am Anfang steiler, beide laufen auf null zu und berühren die Achse nicht."
+      },
+      {
+       "titel": "e) Abbau oder nur Ausspülen? (3 P)",
+       "text": "In jedem Moment verschwindet Stoff auf zwei Wegen: Reaktion $k_1cV$ und Ablauf $\\dot{V}c$. Das Verhältnis ist immer gleich, weil sich $c$ kürzt:\n\n$$\\frac{k_1V}{k_1V+\\dot{V}}=\\frac{8\\cdot 10^{-4}}{12\\cdot 10^{-4}}=0{,}667$$\n\nNur **67 %** werden abgebaut. Von den $(12-1)\\cdot 25=275$ mol gehen 92 mol unbehandelt in den Ablauf.\n\n**Empfehlung:** Weg 1. Er dauert 17 min länger, baut aber alles ab. Weg 2 nur, wenn es eilt und der Ablauf aufgefangen wird."
+      },
+      {
+       "titel": "Merksatz und Fallen",
+       "text": "Bei mehreren Senken **addieren sich die Raten** im Exponenten, nicht die Zeiten.\n\n**Typisch falsch:** Mit $c_{\\mathrm{zu}}=36$ als Startwert rechnen. Bei Weg 1 trotzdem $\\dot{V}/V$ im Exponenten lassen. Den Volumenstrom bei Weg 2 null setzen, nur weil kein Schadstoff kommt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Reaktion 0. Ordnung, c wird null",
+     "aufgabe": "Ein Kessel ($V=6\\,\\mathrm{m^3}$, ideal durchmischt, immer voll) wird mit $\\dot{V}=0{,}005\\,\\mathrm{m^3/s}$ durchströmt, $c_{A,\\mathrm{zu}}=15\\,\\mathrm{mol/m^3}$. Er ist am Anfang mit demselben Wasser gefüllt, $c_A(0)=15\\,\\mathrm{mol/m^3}$. Bei $t=0$ wird ein Enzym zugegeben. Es arbeitet an der Grenze seiner Leistung, deshalb hängt die Rate **nicht** von $c_A$ ab: $\\dot{\\gamma}_A=-k_0$ mit $k_0=0{,}02\\,\\mathrm{mol/(m^3\\,s)}$, solange noch A da ist.\n\na) Skizziere den Bilanzraum und stelle die Bilanz auf. (3 P)\n\nb) Leite die DGL her und löse sie ohne Zwischeneinstieg. (5 P)\n\nc) Welchen Endwert liefert die Formel? Was bedeutet er, und wann ist $c_A$ wirklich null? (3 P)\n\nd) Wie lange würde es dauern, wenn Zu- und Ablauf geschlossen wären? (1 P)\n\ne) Bis zu welchem Volumenstrom bleibt der Ablauf auf Dauer frei von A? Welche Konzentration stellt sich bei $0{,}01\\,\\mathrm{m^3/s}$ ein? (3 P)",
+     "ergebnis": "b) $c_A=c^*+(c_0-c^*)e^{-\\dot{V}t/V}$ mit $c^*=-9\\,\\mathrm{mol/m^3}$\nc) null nach 1177 s (20 min)\nd) 750 s\ne) bis $0{,}008\\,\\mathrm{m^3/s}$, bei 0,01 sind es $3\\,\\mathrm{mol/m^3}$",
+     "loesung": [
+      {
+       "titel": "a) Bilanzraum und Bilanz (3 P)",
+       "text": "![Bilanzraum mit Zulauf, Ablauf und Reaktion](img/er2-reaktor-bilanz.svg)\n\n$$\\frac{dN_A}{dt}=\\dot{V}c_{A,\\mathrm{zu}}-\\dot{V}c_A-k_0V$$\n\nDer Reaktionsterm ist hier eine **Konstante**: $k_0V=0{,}12\\,\\mathrm{mol/s}$. Bei 1. Ordnung stünde $k_1c_AV$ da. Das ist der ganze Unterschied, aber er ändert die Lösung."
+      },
+      {
+       "titel": "b) DGL und Lösung (5 P)",
+       "text": "Durch $V$ teilen:\n\n$$\\frac{dc_A}{dt}=-\\frac{\\dot{V}}{V}c_A+\\left(\\frac{\\dot{V}}{V}c_{A,\\mathrm{zu}}-k_0\\right)$$\n\nDie Klammer ist konstant: lineare inhomogene DGL. Den Endwert $c^*$ bekommst du aus $dc_A/dt=0$:\n\n$$\\begin{aligned}c^*&=c_{A,\\mathrm{zu}}-\\frac{k_0V}{\\dot{V}}=15-\\frac{0{,}12}{0{,}005}\\\\&=-9\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nMit $\\theta =c_A-c^*$ wird daraus $d\\theta /dt=-\\frac{\\dot{V}}{V}\\theta $. Trennung der Variablen:\n\n$$c_A(t)=c^*+(c_0-c^*)\\cdot e^{-\\dot{V}t/V}$$\n\n$$c_A(t)=-9+24\\cdot e^{-t/1200\\,\\mathrm{s}}$$\n\nPunkte: DGL 1, Verfahren 1, Endwert 1, Lösung 2."
+      },
+      {
+       "titel": "c) Was heißt der negative Endwert? (3 P)",
+       "text": "**−9 mol/m³ gibt es nicht.** Die Formel gilt nur, solange A vorhanden ist. Der negative Wert sagt: Das Enzym könnte mehr abbauen, als zuläuft. Also wird A irgendwann null.\n\n$$\\begin{aligned}&0=-9+24e^{-t/\\tau}\\\\&\\Rightarrow\\;t=1200\\cdot \\ln\\frac{24}{9}=1177\\,\\mathrm{s}\\end{aligned}$$\n\nDanach bleibt $c_A=0$. Das Enzym setzt dann nur noch um, was gerade ankommt: $\\dot{V}c_{A,\\mathrm{zu}}=0{,}075\\,\\mathrm{mol/s}$ statt der möglichen 0,12 mol/s.\n\n![Konzentration fällt auf null](img/er2-null-ordnung.svg)"
+      },
+      {
+       "titel": "d) Geschlossener Kessel (1 P)",
+       "text": "Ohne Ströme: $dc_A/dt=-k_0$, eine Gerade.\n\n$$t=\\frac{c_0}{k_0}=\\frac{15}{0{,}02}=750\\,\\mathrm{s}$$\n\nSchneller als oben, weil kein neues A nachkommt."
+      },
+      {
+       "titel": "e) Größter Volumenstrom (3 P)",
+       "text": "Grenzfall: Das Enzym schafft genau den Zulauf, $c^*=0$.\n\n$$\\begin{aligned}&\\dot{V}_{\\mathrm{max}}\\cdot c_{A,\\mathrm{zu}}=k_0V\\\\&\\Rightarrow\\;\\dot{V}_{\\mathrm{max}}=\\frac{0{,}12}{15}=0{,}008\\,\\mathrm{m^3/s}\\end{aligned}$$\n\nBei $0{,}01\\,\\mathrm{m^3/s}$ ist es zu viel:\n\n$$c_{A,\\mathrm{stat}}=15-\\frac{0{,}12}{0{,}01}=3\\,\\mathrm{mol/m^3}$$\n\nJetzt ist der Endwert positiv, die Formel gilt für alle Zeiten."
+      },
+      {
+       "titel": "0. gegen 1. Ordnung",
+       "text": "| | 0. Ordnung | 1. Ordnung |\n|---|---|---|\n| Rate | $-k_0$ | $-k_1c_A$ |\n| Einheit von $k$ | mol/(m³ s) | 1/s |\n| ohne Ströme | Gerade | e-Funktion |\n| wird null? | ja, nach endlicher Zeit | nie ganz |\n\n**Typisch falsch:** $k_0c_A$ schreiben. Den negativen Endwert als Ergebnis unterstreichen. In $(c_0-c^*)$ das Minus vor der $-9$ verlieren."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Umkehr: k₁ aus Messwerten",
+     "aufgabe": "Im Labor wird der Abbau eines Pestizids (A) in einem geschlossenen Gefäß gemessen:\n\n| t in min | 0 | 10 | 20 | 30 |\n|---|---|---|---|---|\n| c in mol/m³ | 40 | 28,7 | 20,5 | 14,7 |\n\na) Zeige mit den Messwerten, dass die Reaktion 1. Ordnung ist, und bestimme $k_1$. Gehe von einer Bilanz aus. (5 P)\n\nb) Wie groß ist die Halbwertszeit? (1 P)\n\nc) Ein durchströmter Rührkessel mit $V=3\\,\\mathrm{m^3}$ soll stationär 90 % abbauen. Welcher Volumenstrom ist erlaubt? (3 P)\n\nd) Im Betrieb mit $\\dot{V}=4\\cdot 10^{-4}\\,\\mathrm{m^3/s}$ und $c_{\\mathrm{zu}}=40\\,\\mathrm{mol/m^3}$ misst man im Ablauf $9{,}1\\,\\mathrm{mol/m^3}$. Welches $k_1$ folgt daraus? Nenne zwei mögliche Gründe für die Abweichung zum Labor. (4 P)",
+     "ergebnis": "a) $k_1=5{,}55\\cdot10^{-4}\\,\\mathrm{1/s}$\nb) 20,8 min\nc) $\\dot{V}=1{,}85\\cdot10^{-4}\\,\\mathrm{m^3/s}$ (rund 11 l/min)\nd) $k_1=4{,}53\\cdot10^{-4}\\,\\mathrm{1/s}$",
+     "loesung": [
+      {
+       "titel": "a) Bilanz um das Laborgefäß (5 P)",
+       "text": "Geschlossen: kein Zulauf, kein Ablauf. Nur die Reaktion bleibt (Annahme 1. Ordnung):\n\n$$V\\frac{dc}{dt}=-k_1cV\\quad\\Rightarrow \\quad\\ln\\frac{c_0}{c}=k_1\\cdot t$$\n\nWenn die Annahme stimmt, muss $\\ln(c_0/c)/t$ für jeden Messwert **gleich** sein."
+      },
+      {
+       "titel": "Messwerte prüfen",
+       "text": "| t in s | ln(c₀/c) | k₁ in 1/s |\n|---|---|---|\n| 600 | 0,332 | $5{,}53\\cdot10^{-4}$ |\n| 1200 | 0,668 | $5{,}57\\cdot10^{-4}$ |\n| 1800 | 1,00 | $5{,}56\\cdot10^{-4}$ |\n\nÜberall praktisch derselbe Wert, also **1. Ordnung** mit\n\n$$k_1=5{,}55\\cdot10^{-4}\\,\\mathrm{1/s}$$\n\nGegenprobe 0. Ordnung: Dann müsste $c$ in jeder 10-Minuten-Stufe gleich viel fallen. Es fällt aber um 11,3, dann 8,2, dann 5,8. Passt nicht."
+      },
+      {
+       "titel": "b) Halbwertszeit (1 P)",
+       "text": "$c/c_0=1/2$ einsetzen:\n\n$$t_{1/2}=\\frac{\\ln 2}{k_1}=1249\\,\\mathrm{s}=20{,}8\\,\\mathrm{min}$$\n\nPasst zur Tabelle: Nach 20 min sind es etwa 51 %."
+      },
+      {
+       "titel": "c) Erlaubter Volumenstrom (3 P)",
+       "text": "Durchströmt und stationär:\n\n$$\\begin{aligned}&0=\\dot{V}c_{\\mathrm{zu}}-\\dot{V}c-k_1cV\\\\&\\Rightarrow\\;\\frac{c_{\\mathrm{zu}}}{c}=1+\\frac{k_1V}{\\dot{V}}\\end{aligned}$$\n\n90 % abgebaut heißt $c=0{,}1\\cdot c_{\\mathrm{zu}}$, links steht 10:\n\n$$\\begin{aligned}\\dot{V}&=\\frac{k_1V}{9}=\\frac{5{,}55\\cdot10^{-4}\\cdot 3}{9}\\\\&=1{,}85\\cdot10^{-4}\\,\\mathrm{m^3/s}\\end{aligned}$$\n\nDas sind rund 11 l/min."
+      },
+      {
+       "titel": "d) k₁ aus dem Betrieb (4 P)",
+       "text": "Dieselbe Gleichung, jetzt nach $k_1$:\n\n$$k_1=\\frac{\\dot{V}}{V}\\left(\\frac{c_{\\mathrm{zu}}}{c}-1\\right)=\\frac{4\\cdot 10^{-4}}{3}\\cdot \\left(\\frac{40}{9{,}1}-1\\right)$$\n\n$$k_1=4{,}53\\cdot10^{-4}\\,\\mathrm{1/s}$$\n\nDas ist 18 % weniger als im Labor. Mit dem Laborwert wären 7,7 mol/m³ herausgekommen.\n\nMögliche Gründe (je 1 P):\n\n- Der Kessel ist **nicht ideal durchmischt** (Totzonen, Kurzschluss vom Zulauf zum Ablauf).\n- Das Wasser ist **kälter** als im Labor, $k_1$ hängt stark von der Temperatur ab.\n- Weniger aktive Bakterien oder Enzyme."
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "Zwei Versuchsarten, zwei Formeln: geschlossen → **e-Funktion**, durchströmt und stationär → **Bruch** $1/(1+k_1V/\\dot{V})$. Nicht mischen.\n\n**Typisch falsch:** $t$ in Minuten einsetzen und $k_1$ mit 1/s beschriften. Bei 90 % Abbau $c=0{,}9c_{\\mathrm{zu}}$ setzen. Nur einen Messpunkt auswerten, dann ist die Ordnung nicht gezeigt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Ein Kessel oder zwei hintereinander",
+     "aufgabe": "Ein Stoff A soll auf 5 % seiner Eintrittskonzentration abgebaut werden. Reaktion 1. Ordnung, $k_1=3\\cdot 10^{-3}\\,\\mathrm{1/s}$, $\\dot{V}=0{,}01\\,\\mathrm{m^3/s}$, $c_{\\mathrm{zu}}=10\\,\\mathrm{mol/m^3}$. Zur Wahl stehen ein Rührkessel, zwei gleich große Rührkessel hintereinander oder ein Strömungsrohr.\n\n![Ein Kessel und zwei Kessel in Reihe](img/er2-kaskade.svg)\n\n**Annahmen:** stationär, Kessel ideal durchmischt, im Rohr keine Vermischung in Strömungsrichtung, konstantes Volumen.\n\na) Welches Volumen braucht ein einzelner Kessel? Beginne mit der Bilanz. (3 P)\n\nb) Leite für zwei gleiche Kessel eine Gleichung für $c_2/c_{\\mathrm{zu}}$ her und berechne das Gesamtvolumen. (5 P)\n\nc) Wie groß ist die Konzentration zwischen den Kesseln? Begründe damit, warum zwei Kessel weniger Volumen brauchen. (3 P)\n\nd) Stelle für das Strömungsrohr eine differentielle Bilanz auf und berechne das nötige Volumen. (4 P)\n\ne) Was passiert, wenn man immer mehr, immer kleinere Kessel hintereinander schaltet? (1 P)",
+     "ergebnis": "a) $V=63{,}3\\,\\mathrm{m^3}$\nb) zusammen $23{,}1\\,\\mathrm{m^3}$, nur 37 % davon\nc) $c_1=2{,}24\\,\\mathrm{mol/m^3}$\nd) $9{,}99\\,\\mathrm{m^3}$",
+     "loesung": [
+      {
+       "titel": "a) Ein Kessel (3 P)",
+       "text": "$$\\begin{aligned}&0=\\dot{V}c_{\\mathrm{zu}}-\\dot{V}c-k_1cV\\\\&\\Rightarrow\\;\\frac{c}{c_{\\mathrm{zu}}}=\\frac{1}{1+k_1V/\\dot{V}}\\end{aligned}$$\n\nAuf 5 % heißt $c/c_{\\mathrm{zu}}=1/20$, also $k_1V/\\dot{V}=19$:\n\n$$V=\\frac{19\\cdot \\dot{V}}{k_1}=\\frac{19\\cdot 0{,}01}{3\\cdot 10^{-3}}=63{,}3\\,\\mathrm{m^3}$$"
+      },
+      {
+       "titel": "b) Zwei Kessel in Reihe (5 P)",
+       "text": "**Zwei Bilanzräume, einer je Kessel.** Der Ablauf von Kessel 1 ist der Zulauf von Kessel 2.\n\nKessel 1:\n\n$$c_1=\\frac{c_{\\mathrm{zu}}}{1+k_1V_1/\\dot{V}}$$\n\nKessel 2, jetzt mit $c_1$ als Zulauf:\n\n$$c_2=\\frac{c_1}{1+k_1V_1/\\dot{V}}$$\n\nEinsetzen, beide Volumen gleich:\n\n$$\\frac{c_2}{c_{\\mathrm{zu}}}=\\frac{1}{(1+k_1V_1/\\dot{V})^2}$$\n\nDie Faktoren **multiplizieren** sich. Mit $1/20$:\n\n$$\\begin{aligned}&1+\\frac{k_1V_1}{\\dot{V}}=\\sqrt{20}=4{,}472\\\\&\\Rightarrow\\;V_1=\\frac{3{,}472\\cdot 0{,}01}{3\\cdot 10^{-3}}=11{,}6\\,\\mathrm{m^3}\\end{aligned}$$\n\nBeide zusammen: **$23{,}1\\,\\mathrm{m^3}$**, das sind nur 37 % des Einzelkessels."
+      },
+      {
+       "titel": "c) Warum das Volumen spart (3 P)",
+       "text": "$$c_1=\\frac{10}{4{,}472}=2{,}24\\,\\mathrm{mol/m^3}$$\n\n(1 P) Die Reaktionsrate ist $k_1\\cdot c$. Entscheidend ist also, **bei welcher Konzentration** gearbeitet wird:\n\n- Einzelkessel: überall schon die niedrige Endkonzentration 0,5 mol/m³. Die Reaktion ist überall langsam.\n- Zwei Kessel: Im ersten herrschen 2,24 mol/m³, dort läuft die Reaktion 4,5-mal so schnell. Nur der zweite arbeitet bei 0,5 mol/m³.\n\n(2 P)"
+      },
+      {
+       "titel": "d) Strömungsrohr (4 P)",
+       "text": "Im Rohr ändert sich $c$ entlang des Weges. Deshalb eine dünne Scheibe mit Volumen $dV$ bilanzieren, stationär:\n\n$$0=\\dot{V}c(V)-\\dot{V}c(V+dV)-k_1c\\,dV$$\n\nTaylor: $c(V+dV)=c(V)+\\frac{dc}{dV}dV$. Einsetzen, kürzen:\n\n$$\\dot{V}\\frac{dc}{dV}=-k_1c$$\n\nTrennung der Variablen:\n\n$$\\begin{aligned}&\\ln\\frac{c_{\\mathrm{zu}}}{c_{\\mathrm{aus}}}=\\frac{k_1V}{\\dot{V}}\\\\&\\Rightarrow\\;V=\\frac{\\dot{V}}{k_1}\\ln 20=9{,}99\\,\\mathrm{m^3}\\end{aligned}$$\n\nDas Rohr braucht am wenigsten, weil jede Scheibe bei der höchstmöglichen Konzentration arbeitet."
+      },
+      {
+       "titel": "e) Viele kleine Kessel (1 P)",
+       "text": "Das Gesamtvolumen sinkt weiter (drei Kessel: $17{,}1\\,\\mathrm{m^3}$) und nähert sich dem **Strömungsrohr** mit $9{,}99\\,\\mathrm{m^3}$. Mathematisch: $(1+x/n)^n\\to e^x$."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Integrale Bilanz (Kessel) und differentielle Bilanz (Rohr) für dieselbe Reaktion. Im Kessel ein Bruch, im Rohr eine e-Funktion.\n\n**Plausibel:** Reihenfolge Rohr < zwei Kessel < ein Kessel muss immer stimmen.\n\n**Typisch falsch:** In Kessel 2 wieder $c_{\\mathrm{zu}}$ einsetzen. $k_1V/\\dot{V}$ mit dem Gesamtvolumen quadrieren. Für das Rohr die Kesselformel nehmen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Biofilm: Hatta-Zahl in der Bilanz",
+     "aufgabe": "In einem Becken wächst auf Kunststoffträgern (Gesamtfläche $A=150\\,\\mathrm{m^2}$) ein Biofilm der Dicke $\\delta =0{,}4\\,\\mathrm{mm}$. Ammonium (A) diffundiert aus dem Wasser in den Film und wird **nur dort** abgebaut, $\\dot{\\gamma}_A=-k_1c_A$. Das Wasser ist ideal durchmischt, alles ist stationär. An der Filmoberfläche herrscht dieselbe Konzentration $c_A$ wie im Wasser. Die Trägerwand ist undurchlässig.\n\n![Biofilm auf einem Träger](img/er2-biofilm.svg)\n\n**Daten:** $\\dot{V}=5\\cdot 10^{-4}\\,\\mathrm{m^3/s}$, $c_{A,\\mathrm{zu}}=4\\,\\mathrm{mol/m^3}$, Diffusionskoeffizient im Film $D=1{,}2\\cdot 10^{-9}\\,\\mathrm{m^2/s}$, $k_1=0{,}012\\,\\mathrm{1/s}$\n\na) Berechne die Hatta-Zahl. Was begrenzt den Abbau, Reaktion oder Diffusion? (2 P)\n\nb) Gib den Stoffstrom in den Biofilm als Funktion von $c_A$ an und berechne den Nutzungsgrad $\\eta_T$. (3 P)\n\nc) Stelle die Stoffbilanz für das Wasser auf (mit Skizze) und leite $c_A$ im Ablauf her. (5 P)\n\nd) Die Filmdicke wird verdoppelt. Um wie viel Prozent steigt der Stoffstrom bei gleichem $c_A$? Deute das Ergebnis. (2 P)\n\ne) Welche Trägerfläche ist für 90 % Abbau nötig (Film 0,4 mm)? (2 P)",
+     "ergebnis": "a) $Ha=1{,}26$, beide ähnlich wichtig\nb) $\\eta_T=0{,}674$\nc) $c_A=2{,}03\\,\\mathrm{mol/m^3}$\nd) nur 16 % mehr\ne) $A=1391\\,\\mathrm{m^2}$",
+     "loesung": [
+      {
+       "titel": "a) Hatta-Zahl (2 P)",
+       "text": "$$\\begin{aligned}Ha&=\\sqrt{\\frac{k_1}{D}}\\cdot \\delta =\\sqrt{\\frac{0{,}012}{1{,}2\\cdot 10^{-9}}}\\cdot 4\\cdot 10^{-4}\\\\&=1{,}26\\end{aligned}$$\n\nHa vergleicht Reaktion mit Diffusion. Unter 0,3 bremst nur die Reaktion, über 2 nur die Diffusion. Bei 1,26 sind **beide** beteiligt. Am Träger kommt noch $1/\\cosh(Ha)=52$ % der Randkonzentration an."
+      },
+      {
+       "titel": "b) Stoffstrom und Nutzungsgrad (3 P)",
+       "text": "Das Profil im Film ist dasselbe wie bei einer Rippe mit isolierter Spitze: $c=c_A\\cdot \\cosh[Ha(1-y/\\delta )]/\\cosh Ha$. Der Strom an der Oberfläche (aufs A4-Blatt!):\n\n$$\\begin{aligned}\\dot{N}_{\\mathrm{Film}}&=\\frac{D\\cdot Ha}{\\delta}\\cdot \\tanh(Ha)\\cdot A\\cdot c_A\\\\&=k_{\\mathrm{eff}}\\cdot A\\cdot c_A\\end{aligned}$$\n\n$$\\begin{aligned}k_{\\mathrm{eff}}&=\\frac{1{,}2\\cdot 10^{-9}\\cdot 1{,}26}{4\\cdot 10^{-4}}\\cdot 0{,}852\\\\&=3{,}23\\cdot10^{-6}\\,\\mathrm{m/s}\\end{aligned}$$\n\nDer Nutzungsgrad vergleicht mit einem Film, der überall $c_A$ hätte:\n\n$$\\eta_T=\\frac{\\tanh Ha}{Ha}=0{,}674$$\n\nEin Drittel der Filmleistung bleibt ungenutzt."
+      },
+      {
+       "titel": "c) Bilanz für das Wasser (5 P)",
+       "text": "![Bilanzraum Wasser mit Strom in den Biofilm](img/er2-biofilm-bilanz.svg)\n\nBilanzraum ist nur das **Wasser**. Dort gibt es keine Reaktion, $\\dot{W}=0$. Der Biofilm taucht als Strom über die Grenze auf:\n\n$$\\frac{dN_A}{dt}=0=\\dot{V}c_{A,\\mathrm{zu}}-\\dot{V}c_A-k_{\\mathrm{eff}}Ac_A$$\n\nDas hat dieselbe Form wie ein Kessel mit Reaktion, nur steht $k_{\\mathrm{eff}}A$ statt $k_1V$:\n\n$$c_A=\\frac{c_{A,\\mathrm{zu}}}{1+k_{\\mathrm{eff}}A/\\dot{V}}$$\n\n$$\\frac{k_{\\mathrm{eff}}A}{\\dot{V}}=\\frac{3{,}23\\cdot10^{-6}\\cdot 150}{5\\cdot 10^{-4}}=0{,}970$$\n\n$$c_A=\\frac{4}{1+0{,}970}=2{,}03\\,\\mathrm{mol/m^3}$$\n\nPunkte: Skizze mit Grenze 1, Ströme 1, Bilanz 1, Umstellen 1, Wert 1."
+      },
+      {
+       "titel": "d) Doppelte Filmdicke (2 P)",
+       "text": "$Ha$ verdoppelt sich auf 2,53. In $k_{\\mathrm{eff}}=\\sqrt{k_1D}\\cdot \\tanh(Ha)$ ändert sich nur der tanh:\n\n$$\\frac{\\tanh 2{,}53}{\\tanh 1{,}26}=\\frac{0{,}987}{0{,}852}=1{,}16$$\n\nDoppelt so viel Biomasse bringt nur **16 %** mehr. Die tiefen Schichten bekommen kaum Ammonium. Mehr Fläche ist besser als mehr Dicke."
+      },
+      {
+       "titel": "e) Fläche für 90 % Abbau (2 P)",
+       "text": "$c_A=0{,}1c_{A,\\mathrm{zu}}$ verlangt $k_{\\mathrm{eff}}A/\\dot{V}=9$:\n\n$$A=\\frac{9\\cdot 5\\cdot 10^{-4}}{3{,}23\\cdot10^{-6}}=1391\\,\\mathrm{m^2}$$\n\nDie 9,3-fache Fläche. Der letzte Rest ist teuer, weil der Strom mit $c_A$ sinkt."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Vertiefung trifft Basis: Reaktion mit Diffusion im Film (Mathematik der Rippe) liefert einen effektiven Koeffizienten, der dann in eine einfache integrale Bilanz geht.\n\n**Probe:** Abbau über die Ströme $9{,}85\\cdot10^{-4}\\,\\mathrm{mol/s}$, über den Film $\\eta_T\\cdot k_1\\cdot A\\cdot \\delta \\cdot c_A=9{,}85\\cdot10^{-4}\\,\\mathrm{mol/s}$. Stimmt.\n\n**Typisch falsch:** Reaktion im Wasser **und** im Film ansetzen (doppelt gezählt). $\\delta $ in mm einsetzen. In e) die Fläche linear hochrechnen (aus 49 % Abbau wird mit doppelter Fläche nicht 98 %)."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Zuläufe, bringt Verdünnen etwas?",
+     "aufgabe": "In einen ideal durchmischten Reaktor ($V=16\\,\\mathrm{m^3}$, Füllstand konstant) münden zwei Abwasserströme mit demselben Schadstoff A. Er wird nach 1. Ordnung abgebaut, $k_1=1{,}5\\cdot 10^{-3}\\,\\mathrm{1/s}$.\n\n| | Volumenstrom | Konzentration |\n|---|---|---|\n| Zulauf 1 | 6 l/s | 80 mol/m³ |\n| Zulauf 2 | 2 l/s | 20 mol/m³ |\n\na) Skizziere den Bilanzraum mit allen Strömen und stelle die Bilanz für A auf. Wie groß ist der Ablaufvolumenstrom? (4 P)\n\nb) Berechne die Konzentration im Ablauf im stationären Betrieb. (2 P)\n\nc) Schreibe die DGL für das Anfahren auf und gib die Zeitkonstante an. (3 P)\n\nd) Zulauf 2 wird abgeschaltet. Schätze erst, dann rechne: Wie ändert sich die Ablaufkonzentration? Erkläre das Ergebnis. (3 P)\n\ne) Beide Zuläufe laufen wieder. Welches Volumen bräuchte man für $15\\,\\mathrm{mol/m^3}$? (2 P)",
+     "ergebnis": "b) $c=16{,}25\\,\\mathrm{mol/m^3}$\nc) $\\tau =500\\,\\mathrm{s}$\nd) $16{,}0\\,\\mathrm{mol/m^3}$, fast unverändert\ne) $V=17{,}8\\,\\mathrm{m^3}$",
+     "loesung": [
+      {
+       "titel": "a) Bilanz mit zwei Zuläufen (4 P)",
+       "text": "![Bilanzraum mit zwei Zuläufen](img/er2-zwei-zulaeufe.svg)\n\n**Wasser:** Der Füllstand ist konstant, also $\\dot{V}_{\\mathrm{ab}}=\\dot{V}_1+\\dot{V}_2=8\\,\\mathrm{l/s}$ (1 P).\n\n**Stoff A:** Jeder Strom, der die Grenze schneidet, bekommt einen eigenen Term:\n\n$$V\\frac{dc}{dt}=\\dot{V}_1c_1+\\dot{V}_2c_2-(\\dot{V}_1+\\dot{V}_2)c-k_1cV$$\n\n(Skizze 2 P, Gleichung 1 P)"
+      },
+      {
+       "titel": "b) Stationäre Konzentration (2 P)",
+       "text": "$dc/dt=0$ setzen und nach $c$ auflösen:\n\n$$c=\\frac{\\dot{V}_1c_1+\\dot{V}_2c_2}{\\dot{V}_1+\\dot{V}_2+k_1V}$$\n\n$$\\begin{aligned}c&=\\frac{0{,}006\\cdot 80+0{,}002\\cdot 20}{0{,}008+1{,}5\\cdot 10^{-3}\\cdot 16}=\\frac{0{,}52}{0{,}0320}\\\\&=16{,}25\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nZweiter Weg: Mischkonzentration $65\\,\\mathrm{mol/m^3}$ geteilt durch $1+k_1V/\\dot{V}_{\\mathrm{ab}}=1+3$."
+      },
+      {
+       "titel": "c) DGL und Zeitkonstante (3 P)",
+       "text": "$$\\frac{dc}{dt}=-\\left(\\frac{\\dot{V}_{\\mathrm{ab}}}{V}+k_1\\right)c+\\frac{\\dot{V}_1c_1+\\dot{V}_2c_2}{V}$$\n\nLinear und inhomogen, der letzte Term ist konstant. Zwei Zuläufe ändern nur diese Konstante, nicht die Form.\n\n$$\\begin{aligned}\\tau &=\\frac{1}{\\dot{V}_{\\mathrm{ab}}/V+k_1}=\\frac{1}{5\\cdot 10^{-4}+1{,}5\\cdot 10^{-3}}\\\\&=500\\,\\mathrm{s}\\end{aligned}$$\n\nNach $3\\tau =25$ min ist der Reaktor praktisch stationär."
+      },
+      {
+       "titel": "d) Ohne Zulauf 2 (3 P)",
+       "text": "$$c=\\frac{0{,}006\\cdot 80}{0{,}006+0{,}024}=16{,}0\\,\\mathrm{mol/m^3}$$\n\nFast derselbe Wert (16,25 vorher)! Zwei Effekte heben sich beinahe auf:\n\n- Die Mischkonzentration steigt von 65 auf 80 (schlechter).\n- Der Volumenstrom sinkt, die Verweilzeit steigt von 2000 auf 2667 s (besser).\n\nVerdünnen mit schwach belastetem Wasser hilft dem Reaktor also nicht. Im Ablauf ist die Konzentration kaum anders, die abgegebene **Menge** $\\dot{V}_{\\mathrm{ab}}\\cdot c$ ist mit Verdünnung sogar größer ($0{,}130$ statt $0{,}0960\\,\\mathrm{mol/s}$)."
+      },
+      {
+       "titel": "e) Nötiges Volumen (2 P)",
+       "text": "$$\\begin{aligned}V&=\\frac{\\dot{V}_{\\mathrm{ab}}}{k_1}\\left(\\frac{c_{\\mathrm{misch}}}{c_{\\mathrm{soll}}}-1\\right)\\\\&=\\frac{0{,}008}{1{,}5\\cdot 10^{-3}}\\cdot \\left(\\frac{65}{15}-1\\right)\\end{aligned}$$\n\n$$V=17{,}8\\,\\mathrm{m^3}$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Bei mehreren Strömen zuerst die Wasserbilanz, dann die Stoffbilanz.\n\n**Typisch falsch:** Konzentrationen addieren ($80+20$) oder einfach mitteln (50). Es werden **Ströme** addiert. Den Ablauf mit nur 6 l/s ansetzen. l/s nicht umrechnen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Dritte Senke: Stoff geht in die Luft",
+     "aufgabe": "Ein belüftetes Becken ($V=50\\,\\mathrm{m^3}$, ideal durchmischt, konstant voll) nimmt Abwasser mit Ammoniak (A) auf. A verlässt das Wasser auf drei Wegen: mit dem Ablauf, durch biologischen Abbau ($\\dot{\\gamma}_A=-k_1c_A$) und durch Stoffübergang an die aufsteigenden Luftblasen. Die Blasen haben zusammen die Oberfläche $A_B=400\\,\\mathrm{m^2}$. Ihr Ammoniakgehalt ist vernachlässigbar.\n\n**Daten:** $\\dot{V}=0{,}01\\,\\mathrm{m^3/s}$, $c_{A,\\mathrm{zu}}=8\\,\\mathrm{mol/m^3}$, $k_1=10^{-4}\\,\\mathrm{1/s}$, $\\beta =2\\cdot 10^{-5}\\,\\mathrm{m/s}$ (Wasserseite), $\\tilde{M}_A=17\\,\\mathrm{g/mol}$. Am Anfang ist kein A im Becken.\n\na) Skizziere den Bilanzraum und stelle die Bilanz auf. Gib jeden Term mit Transportansatz an. (4 P)\n\nb) Leite die DGL her und löse sie (kein Zwischeneinstieg). (5 P)\n\nc) Berechne die stationäre Konzentration und die Zeit bis zu 95 % davon. (3 P)\n\nd) Wie verteilt sich das zulaufende Ammoniak auf die drei Wege? (2 P)\n\ne) Wie viel Ammoniak geht pro Stunde in die Luft? Der Betreiber will die Belüftung abschalten, um das zu vermeiden. Was passiert mit dem Ablaufwert? (2 P)",
+     "ergebnis": "c) $3{,}48\\,\\mathrm{mol/m^3}$, 95 % nach 109 min\nd) Ablauf 43,5 %, Abbau 21,7 %, Luft 34,8 %\ne) 1,70 kg/h; ohne Belüftung steigt der Ablauf auf $5{,}33\\,\\mathrm{mol/m^3}$",
+     "loesung": [
+      {
+       "titel": "a) Bilanz mit drei Senken (4 P)",
+       "text": "![Bilanzraum mit Ablauf, Abbau und Stoffübergang](img/er2-strippen.svg)\n\nBilanzraum ist das **Wasser ohne die Blasen**. Dann ist die Blasenoberfläche ein Teil der Systemgrenze, und der Übergang dorthin ist ein Abstrom.\n\n$$\\frac{dN_A}{dt}=\\dot{N}_{\\mathrm{zu}}-\\dot{N}_{\\mathrm{ab}}-\\dot{N}_{\\mathrm{Luft}}+\\dot{W}_A$$\n\n- $\\dot{N}_{\\mathrm{zu}}=\\dot{V}c_{A,\\mathrm{zu}}$\n- $\\dot{N}_{\\mathrm{ab}}=\\dot{V}c_A$\n- $\\dot{N}_{\\mathrm{Luft}}=\\beta \\cdot A_B\\cdot (c_A-0)$\n- $\\dot{W}_A=-k_1c_AV$\n\nPunkte: Grenze 1, alle Ströme 1, Übergangsterm 1, Reaktionsterm 1."
+      },
+      {
+       "titel": "b) DGL aufstellen (5 P)",
+       "text": "$N_A=Vc_A$ einsetzen und durch $V$ teilen:\n\n$$\\frac{dc_A}{dt}=\\frac{\\dot{V}}{V}c_{A,\\mathrm{zu}}-\\left(\\frac{\\dot{V}}{V}+k_1+\\frac{\\beta A_B}{V}\\right)c_A$$\n\nAlle drei Senken sind proportional zu $c_A$, deshalb addieren sich ihre Raten:\n\n$$\\frac{\\dot{V}}{V}=2{,}0,\\quad k_1=1{,}0,\\quad\\frac{\\beta A_B}{V}=1{,}6$$\n\njeweils mal $10^{-4}\\,\\mathrm{1/s}$. Summe $s=4{,}60\\cdot10^{-4}\\,\\mathrm{1/s}$."
+      },
+      {
+       "titel": "DGL lösen",
+       "text": "Inhomogen mit konstantem Störglied. Endwert aus $dc_A/dt=0$: $c_{\\mathrm{stat}}=\\frac{\\dot{V}}{V}c_{A,\\mathrm{zu}}/s$. Mit $\\theta =c_A-c_{\\mathrm{stat}}$:\n\n$$\\frac{d\\theta}{dt}=-s\\theta \\quad\\Rightarrow \\quad\\int_{\\theta_0}^{\\theta}\\frac{d\\theta}{\\theta}=-s\\int_0^tdt$$\n\n$$\\theta =\\theta_0e^{-st},\\quad \\theta_0=0-c_{\\mathrm{stat}}$$\n\n$$c_A(t)=c_{\\mathrm{stat}}\\left(1-e^{-st}\\right)$$\n\nProbe: $t=0$ gibt 0, $t\\to \\infty $ gibt $c_{\\mathrm{stat}}$."
+      },
+      {
+       "titel": "c) Endwert und Zeit (3 P)",
+       "text": "$$c_{\\mathrm{stat}}=\\frac{2{,}0\\cdot 8}{4{,}6}=3{,}48\\,\\mathrm{mol/m^3}$$\n\n$$\\begin{aligned}&0{,}05=e^{-st}\\\\&\\Rightarrow\\;t=\\frac{\\ln 20}{s}=\\frac{3{,}00}{4{,}60\\cdot10^{-4}}=6512\\,\\mathrm{s}\\end{aligned}$$\n\nDas sind 109 Minuten."
+      },
+      {
+       "titel": "d) Verteilung (2 P)",
+       "text": "Stationär geht alles wieder hinaus. Der Anteil ist Rate durch Summe der Raten:\n\n| Weg | Rate in 10⁻⁴ 1/s | Anteil |\n|---|---|---|\n| Ablauf | 2,0 | 43,5 % |\n| Abbau | 1,0 | 21,7 % |\n| Luft | 1,6 | 34,8 % |\n\nSumme 100 %."
+      },
+      {
+       "titel": "e) Emission und Abschalten (2 P)",
+       "text": "$$\\begin{aligned}\\dot{N}_{\\mathrm{Luft}}&=\\beta A_Bc_{\\mathrm{stat}}=2\\cdot 10^{-5}\\cdot 400\\cdot 3{,}48\\\\&=0{,}0278\\,\\mathrm{mol/s}\\end{aligned}$$\n\n$$\\dot{M}_{\\mathrm{Luft}}=0{,}0278\\cdot 0{,}017\\cdot 3600=1{,}70\\,\\mathrm{kg/h}$$\n\nOhne Belüftung fällt der dritte Term weg:\n\n$$c_{\\mathrm{stat}}=\\frac{2{,}0\\cdot 8}{3{,}0}=5{,}33\\,\\mathrm{mol/m^3}$$\n\nDas Wasser im Ablauf wird um 53 % schlechter. Außerdem brauchen die Bakterien den Sauerstoff, $k_1$ würde also auch noch sinken."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Stoffübergang mit $\\beta $, Reaktion 1. Ordnung und integrale Bilanz mit Anfahren. Jede Senke, die proportional zu $c_A$ ist, kommt einfach als Summand in den Exponenten.\n\n**Typisch falsch:** $\\beta \\cdot A_B$ und $k_1\\cdot V$ verwechseln (Fläche oder Volumen?). Den Übergang als Quellterm **und** als Strom zählen. Nur zwei der drei Raten addieren."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Nur Auswaschen, eine Formel",
+     "aufgabe": "In einer Lackierkabine ($75\\,\\mathrm{m^3}$) hängen nach dem Sprühen $800\\,\\mathrm{mg/m^3}$ Lösemitteldampf in der Luft. Die Lüftung bläst $300\\,\\mathrm{m^3/h}$ saubere Luft hinein, gleich viel Kabinenluft wird abgesaugt. Die Luft ist ideal durchmischt, nichts reagiert und nichts verdunstet nach.\n\nNach wie vielen Minuten sind $50\\,\\mathrm{mg/m^3}$ erreicht? Beginne mit der Bilanz. (4 P)",
+     "ergebnis": "42 min",
+     "loesung": [
+      {
+       "titel": "Bilanz",
+       "text": "$$\\frac{dM}{dt}=\\dot{M}_{\\mathrm{zu}}-\\dot{M}_{\\mathrm{ab}}+\\dot{W}$$\n\n$\\dot{M}_{\\mathrm{zu}}=0$ (saubere Luft), $\\dot{W}=0$ (keine Reaktion), $\\dot{M}_{\\mathrm{ab}}=\\dot{V}\\cdot \\rho (t)$. Mit $M=V\\cdot \\rho $:\n\n$$\\frac{d\\rho}{dt}=-\\frac{\\dot{V}}{V}\\cdot \\rho $$"
+      },
+      {
+       "titel": "Lösen und umstellen",
+       "text": "Trennung der Variablen ergibt $\\rho =\\rho_0e^{-\\dot{V}t/V}$, also\n\n$$t=\\frac{V}{\\dot{V}}\\cdot \\ln\\frac{\\rho_0}{\\rho}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$t=\\frac{75}{300}\\,\\mathrm{h}\\cdot \\ln\\frac{800}{50}=0{,}25\\,\\mathrm{h}\\cdot 2{,}77=0{,}693\\,\\mathrm{h}$$\n\nDas sind **42 Minuten**. Die mg/m³ kürzen sich im Logarithmus, umrechnen ist unnötig."
+      },
+      {
+       "titel": "Plausibilität und Punkte",
+       "text": "300 m³/h tauschen die Luft 4-mal pro Stunde, eine Zeitkonstante sind 15 min. Von 800 auf 50 sind es vier Halbierungen, jede dauert $15\\cdot \\ln 2=10{,}4$ min. Passt.\n\n**Punkte:** Bilanz 1, DGL 1, Lösung 1, Zahl 1. **Typisch falsch:** linear rechnen („nach 15 min ist die Luft einmal getauscht, also sauber“)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ER07",
+   "titel": "Stoffübergang und Permeation",
+   "gruppe": "Teil 2: Stoff",
+   "info": "in 3 von 10 Klausuren · 10–17 P",
+   "rezept": "EZ27",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "β aus Sh, zwei Widerstände",
+     "aufgabe": "Ein Duftspender ist mit einer runden Silikonmembran verschlossen. Duftöl (A) diffundiert hindurch und wird außen von der Luft mitgenommen. In der Membran herrscht an der Innenseite immer die Konzentration $c_{A,i}=0{,}10\\,\\mathrm{mol/m^3}$, weit weg in der Luft ist $c_{A,\\infty}=0$.\n\n**Annahmen:** stationär, in der Membran reine Diffusion, kein Konzentrationssprung an der Außenseite, nur die Membran lässt Öl durch.\n\n**Daten**\n\n| Größe | Wert |\n|---|---|\n| Durchmesser = charakteristische Länge | $d=6\\,\\mathrm{cm}$ |\n| Membrandicke | $\\delta =0{,}05\\,\\mathrm{mm}$ |\n| Diffusionskoeffizient Membran | $D_M=2{,}5\\cdot 10^{-9}\\,\\mathrm{m^2/s}$ |\n| Diffusionskoeffizient Luft | $D_L=6\\cdot 10^{-6}\\,\\mathrm{m^2/s}$ |\n| Sherwood-Zahl außen | $Sh=9$ |\n| Ölvorrat | 8 ml, $\\rho =840\\,\\mathrm{kg/m^3}$, $\\tilde{M}=136\\,\\mathrm{g/mol}$ |\n\na) Skizziere $c_A$ von der Innenseite der Membran bis weit in die Luft. (3 P)\n\nb) Berechne den Stoffübergangskoeffizienten $\\beta $. (2 P)\n\n**Zwischeneinstieg:** Fehlt dir der Wert, rechne ab hier mit $\\beta =9\\cdot 10^{-4}\\,\\mathrm{m/s}$ weiter.\n\nc) Zeichne das Ersatzschaltbild und berechne den Stoffstrom $\\dot{N}_A$. (5 P)\n\nd) Wie groß ist die Konzentration an der Außenseite der Membran? (1 P)\n\ne) Wie viele Tage reicht das Öl? (2 P)\n\nf) Was verlängert die Zeit stärker: doppelte Membrandicke oder Windschutz mit halbem $\\beta $? (1 P)",
+     "ergebnis": "b) $\\beta =9{,}00\\cdot10^{-4}\\,\\mathrm{m/s}$\nc) $\\dot{N}_A=1{,}34\\cdot10^{-8}\\,\\mathrm{mol/s}$\nd) $c_{A,a}=5{,}26\\cdot10^{-3}\\,\\mathrm{mol/m^3}$\ne) 43 Tage\nf) doppelte Dicke",
+     "loesung": [
+      {
+       "titel": "a) Konzentrationsverlauf (3 P)",
+       "text": "![Konzentration in Membran und Luft](img/er2-deckel-profil.svg)\n\n**Muss erkennbar sein**\n\n- In der Membran eine **Gerade** (stationär, eben, keine Reaktion).\n- An der Außenseite kein Sprung, aber ein Knick.\n- In der Luft eine Grenzschicht: an der Wand am steilsten, dann waagerecht auf null.\n\nDer große Abfall gehört in die Membran, weil dort der größere Widerstand sitzt (siehe c)."
+      },
+      {
+       "titel": "b) β aus der Sherwood-Zahl (2 P)",
+       "text": "$$Sh=\\frac{\\beta \\cdot d}{D_L}\\quad\\Rightarrow \\quad \\beta =\\frac{Sh\\cdot D_L}{d}$$\n\nDas $D$ ist das der **Luft**, denn dort liegt die Grenzschicht:\n\n$$\\beta =\\frac{9\\cdot 6\\cdot 10^{-6}}{0{,}06}=9{,}00\\cdot10^{-4}\\,\\mathrm{m/s}$$"
+      },
+      {
+       "titel": "c) Ersatzschaltbild und Stoffstrom (5 P)",
+       "text": "![Zwei Widerstände in Reihe](img/er2-deckel-ersatz.svg)\n\nDerselbe Strom geht nacheinander durch Membran und Grenzschicht, also **Reihenschaltung**. Je m² Fläche:\n\n$$\\frac{\\delta}{D_M}=\\frac{5\\cdot 10^{-5}}{2{,}5\\cdot 10^{-9}}=20\\,000\\,\\mathrm{s/m}$$\n\n$$\\frac{1}{\\beta}=\\frac{1}{9{,}00\\cdot10^{-4}}=1111\\,\\mathrm{s/m}$$\n\n$$\\begin{aligned}\\dot{n}_A&=\\frac{c_{A,i}-c_{A,\\infty}}{\\delta /D_M+1/\\beta}=\\frac{0{,}10}{21\\,111}\\\\&=4{,}74\\cdot10^{-6}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$\n\n$$\\dot{N}_A=\\dot{n}_A\\cdot \\frac{\\pi}{4}\\cdot 0{,}06^2=1{,}34\\cdot10^{-8}\\,\\mathrm{mol/s}$$\n\nPunkte: Schaltbild 1, zwei Widerstände 2, Ansatz 1, Ergebnis 1."
+      },
+      {
+       "titel": "d) Konzentration außen (1 P)",
+       "text": "Vom bekannten Ende (Luft, null) aus mit dem Teilwiderstand der Grenzschicht:\n\n$$\\begin{aligned}c_{A,a}&=\\frac{\\dot{n}_A}{\\beta}=\\frac{4{,}74\\cdot10^{-6}}{9{,}00\\cdot10^{-4}}\\\\&=5{,}26\\cdot10^{-3}\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nNur 5,3 % des gesamten Abfalls liegen in der Luft."
+      },
+      {
+       "titel": "e) Reichweite des Vorrats (2 P)",
+       "text": "$$N_A=\\frac{\\rho \\cdot V}{\\tilde{M}}=\\frac{840\\cdot 8\\cdot 10^{-6}}{0{,}136}=0{,}0494\\,\\mathrm{mol}$$\n\nDer Strom ist konstant (solange flüssiges Öl da ist), also einfach teilen:\n\n$$\\begin{aligned}t&=\\frac{N_A}{\\dot{N}_A}=\\frac{0{,}0494}{1{,}34\\cdot10^{-8}}=3{,}69\\cdot10^{6}\\,\\mathrm{s}\\\\&=43\\,\\mathrm{Tage}\\end{aligned}$$"
+      },
+      {
+       "titel": "f) Was hilft mehr? (1 P)",
+       "text": "Der größte Widerstand bestimmt. **Doppelte Dicke** verdoppelt 20 000 auf 40 000 s/m, das gibt die 1,95-fache Zeit. Halbes $\\beta $ ändert nur die kleinen 1111 s/m, das bringt gerade 5,3 %."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Verknüpft:** Kennzahl → $\\beta $ → Reihenschaltung → Vorratsbilanz.\n\n**Typisch falsch:** $D_M$ statt $D_L$ in die Sherwood-Zahl. δ in mm. Radius statt Durchmesser als Länge, obwohl $d$ angegeben ist. Im Profil den Knick vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Kugeltank mit Sperrschicht innen",
+     "aufgabe": "In einem Satelliten lagert Helium bei $p=200\\,\\mathrm{bar}$ und 20 °C in einem Kugeltank aus Faserverbund. Um den Verlust zu senken, kann der Tank innen mit einer dünnen Metallschicht (S) ausgekleidet werden.\n\n**Annahmen:** stationär, Helium ideal, kein Konzentrationssprung an den Grenzflächen, außen ist $c_{\\mathrm{He}}=0$, Heliumanteil in der Wand sehr klein, Übergangswiderstände vernachlässigbar.\n\n**Daten:** Verbundwand $r_1=0{,}300\\,\\mathrm{m}$ bis $r_2=0{,}320\\,\\mathrm{m}$ mit $D_W=4\\cdot 10^{-12}\\,\\mathrm{m^2/s}$. Sperrschicht von $r_0=0{,}298\\,\\mathrm{m}$ bis $r_1$ mit $D_S=2\\cdot 10^{-13}\\,\\mathrm{m^2/s}$.\n\na) Skizziere $c_{\\mathrm{He}}(r)$ vom Tankinneren bis in die Umgebung, einmal ohne und einmal mit Sperrschicht. (4 P)\n\nb) Berechne den Verluststoffstrom ohne Sperrschicht. (4 P)\n\nc) Berechne ihn mit Sperrschicht. Auf wie viel Prozent sinkt er? (4 P)\n\nd) Welche Konzentration herrscht zwischen Sperrschicht und Verbund? Prüfe damit deine Skizze. (2 P)",
+     "ergebnis": "b) $\\dot{N}=1{,}98\\cdot10^{-6}\\,\\mathrm{mol/s}$\nc) $\\dot{N}=6{,}29\\cdot10^{-7}\\,\\mathrm{mol/s}$, noch 32 %\nd) $2607\\,\\mathrm{mol/m^3}$",
+     "loesung": [
+      {
+       "titel": "a) Profile (4 P)",
+       "text": "![Konzentration im Tank ohne und mit Sperrschicht](img/er2-kugeltank.svg)\n\n**Muss erkennbar sein**\n\n- Innen im Gas waagerecht, außen null.\n- Ohne Schicht: ein Verlauf über die Wand, fast gerade, weil die Wand dünn gegen den Radius ist.\n- Mit Schicht: **Knick** bei $r_1$. In der Sperrschicht viel steiler, weil $D_S$ 20-mal kleiner ist.\n- In der Verbundwand ist die Kurve mit Sperrschicht flacher als ohne. Flacher heißt weniger Strom."
+      },
+      {
+       "titel": "b) Ohne Sperrschicht (4 P)",
+       "text": "Konzentration im Gas (1 P), bar in Pa:\n\n$$c=\\frac{p}{\\tilde{R}T}=\\frac{200\\cdot 10^5}{8{,}314\\cdot 293{,}15}=8206\\,\\mathrm{mol/m^3}$$\n\nAnalogie zur Wärmeleitung durch eine Kugelschale: $\\lambda \\to D$, $\\Delta \\vartheta \\to \\Delta c$ (2 P). Der kleine Heliumanteil erlaubt es, die Mitführung wegzulassen:\n\n$$\\dot{N}=D_W\\cdot \\frac{4\\pi r_1r_2}{r_2-r_1}\\cdot (c-0)$$\n\n$$\\begin{aligned}\\dot{N}&=4\\cdot 10^{-12}\\cdot \\frac{4\\pi \\cdot 0{,}3\\cdot 0{,}32}{0{,}02}\\cdot 8206\\\\&=1{,}98\\cdot10^{-6}\\,\\mathrm{mol/s}\\end{aligned}$$\n\nDie mittlere Fläche $4\\pi r_1r_2$ liegt zwischen Innen- und Außenfläche. Einfach $4\\pi r_1^2$ zu nehmen, wäre 6 % zu klein."
+      },
+      {
+       "titel": "c) Mit Sperrschicht (4 P)",
+       "text": "Zwei Widerstände in Reihe, je $R=\\frac{\\Delta r}{D\\cdot 4\\pi r_ir_a}$:\n\n$$\\begin{aligned}R_W&=\\frac{0{,}02}{4\\cdot 10^{-12}\\cdot 4\\pi \\cdot 0{,}3\\cdot 0{,}32}\\\\&=4{,}14\\cdot10^{9}\\,\\mathrm{s/m^3}\\end{aligned}$$\n\n$$\\begin{aligned}R_S&=\\frac{0{,}002}{2\\cdot 10^{-13}\\cdot 4\\pi \\cdot 0{,}298\\cdot 0{,}3}\\\\&=8{,}90\\cdot10^{9}\\,\\mathrm{s/m^3}\\end{aligned}$$\n\n$$\\begin{aligned}\\dot{N}&=\\frac{c}{R_W+R_S}=\\frac{8206}{1{,}30\\cdot10^{10}}\\\\&=6{,}29\\cdot10^{-7}\\,\\mathrm{mol/s}\\end{aligned}$$\n\nDas sind **32 %** des alten Werts. Die Sperrschicht ist zehnmal dünner und hat trotzdem den doppelten Widerstand. Ja, die Reduktion ist deutlich."
+      },
+      {
+       "titel": "d) Konzentration an der Grenze (2 P)",
+       "text": "Von außen her ($c=0$) mit dem Widerstand der Verbundwand:\n\n$$\\begin{aligned}c_{1}&=\\dot{N}\\cdot R_W=6{,}29\\cdot10^{-7}\\cdot 4{,}14\\cdot10^{9}\\\\&=2607\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nÜber die 2 mm Sperrschicht fallen also $68$ % der Konzentration ab. In der Skizze muss die Kurve in der Sperrschicht auf etwa ein Drittel fallen."
+      },
+      {
+       "titel": "Plausibilität und Fallen",
+       "text": "Im Tank sind $928$ mol. Der Verlust beträgt ohne Schicht 6,7 % pro Jahr, mit Schicht 2,1 %.\n\n**Typisch falsch:** 200 bar nicht in Pa. Die Formel für das Rohr mit $\\ln$ nehmen. Widerstände parallel statt in Reihe. Bei $r_1$ einen Sprung zeichnen, obwohl die Annahme ihn ausschließt."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Konstanter Strom, Zeit bis zur Grenze",
+     "aufgabe": "Kaffee ist unter Vakuum in eine Verbundfolie eingeschweißt. Durch die Folie ($A=0{,}08\\,\\mathrm{m^2}$, $\\delta =80\\,\\mathrm{\\mu m}$) wandert langsam Sauerstoff (A) ein. In der Folie ist außen $c_{A,a}=1{,}5\\,\\mathrm{mol/m^3}$, innen wird jeder Sauerstoff sofort vom Kaffee verbraucht. $D=2\\cdot 10^{-14}\\,\\mathrm{m^2/s}$, $\\tilde{M}_{O2}=32\\,\\mathrm{g/mol}$.\n\nNach wie vielen Tagen sind 10 mg Sauerstoff eingedrungen? (4 P)",
+     "ergebnis": "nach rund 121 Tagen",
+     "loesung": [
+      {
+       "titel": "Stoffstrom durch die Folie",
+       "text": "Stationär, ebene Folie, keine Reaktion **in** der Folie: lineares Profil. Innen wird Sauerstoff sofort verbraucht, also $c_{A,i}=0$.\n\n$$\\dot{n}_A=\\frac{D}{\\delta}(c_{A,a}-c_{A,i})=\\frac{2\\cdot 10^{-14}\\cdot 1{,}5}{80\\cdot 10^{-6}}$$\n\n$$\\dot{n}_A=3{,}75\\cdot10^{-10}\\,\\mathrm{mol/(m^2\\,s)}$$\n\n$$\\dot{N}_A=\\dot{n}_A\\cdot A=3{,}00\\cdot10^{-11}\\,\\mathrm{mol/s}$$"
+      },
+      {
+       "titel": "Erlaubte Menge in mol",
+       "text": "$$N_A=\\frac{10\\cdot 10^{-6}\\,\\mathrm{kg}}{0{,}032\\,\\mathrm{kg/mol}}=3{,}13\\cdot10^{-4}\\,\\mathrm{mol}$$"
+      },
+      {
+       "titel": "Zeit",
+       "text": "Der Strom hängt nicht von der Zeit ab, weil beide Randwerte fest sind. Also einfach teilen, keine e-Funktion:\n\n$$t=\\frac{N_A}{\\dot{N}_A}=\\frac{3{,}13\\cdot10^{-4}}{3{,}00\\cdot10^{-11}}=1{,}04\\cdot10^{7}\\,\\mathrm{s}$$\n\nDas sind **121 Tage**."
+      },
+      {
+       "titel": "Plausibilität und Punkte",
+       "text": "Rund vier Monate: Das passt zu Haltbarkeitsangaben von Kaffee.\n\n**Punkte:** Ansatz mit $c_{A,i}=0$ 1, Strom 1, Menge in mol 1, Zeit 1.\n\n**Typisch falsch:** 10 mg als 0,01 kg einsetzen (es sind $10^{-5}\\,\\mathrm{kg}$). µm vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verlust ∝ Restmenge: e-Funktion",
+     "aufgabe": "Eine PET-Flasche (1 Liter, Wandfläche $A=0{,}07\\,\\mathrm{m^2}$, Wanddicke $\\delta =0{,}3\\,\\mathrm{mm}$) enthält Mineralwasser mit $c_0=136\\,\\mathrm{mol/m^3}$ CO₂. CO₂ (A) diffundiert durch die Wand nach außen. An der Innenseite der Wand ist die Konzentration immer das 0,25-Fache der Konzentration im Wasser, $c_{W,i}=K\\cdot c(t)$ mit $K=0{,}25$. Außen ist $c_A\\approx 0$. Diffusionskoeffizient in PET: $D=5\\cdot 10^{-13}\\,\\mathrm{m^2/s}$.\n\n**Annahmen:** Wasser ideal durchmischt, Wand dünn gegen den Radius, Profil in der Wand quasistationär, kein Kopfraum.\n\na) Skizziere den Bilanzraum und stelle die Bilanz für CO₂ auf. (3 P)\n\nb) Leite $c(t)$ her. (4 P)\n\nc) Das Wasser gilt als schal, wenn 15 % des CO₂ weg sind. Nach wie vielen Tagen ist das so? Vergleiche mit der Rechnung mit konstantem Anfangsstrom. (3 P)\n\nd) Wie dick müsste die Wand für 100 Tage sein? (2 P)\n\ne) Eine Halbliterflasche hat dieselbe Form und Wanddicke. Bleibt das Wasser länger oder kürzer spritzig? Um welchen Faktor? (3 P)",
+     "ergebnis": "b) $c=c_0e^{-t/\\tau}$ mit $\\tau =\\frac{V\\delta}{DAK}=397$ Tage\nc) 64 Tage (linear 60)\nd) 0,47 mm\ne) kürzer, Faktor 0,79",
+     "loesung": [
+      {
+       "titel": "a) Bilanzraum und Bilanz (3 P)",
+       "text": "![Bilanzraum Flasche mit Verluststrom](img/er2-pet-bilanz.svg)\n\nBilanzraum ist der Inhalt der Flasche. Kein Zulauf, keine Reaktion, nur der Verlust durch die Wand:\n\n$$\\frac{dN_A}{dt}=-\\dot{N}_A(t)$$\n\n**Der Strom ist nicht konstant.** Mit jedem Molekül, das geht, sinkt der Antrieb."
+      },
+      {
+       "titel": "b) DGL und Lösung (4 P)",
+       "text": "Ebene Wand, weil $\\delta $ viel kleiner als der Radius ist:\n\n$$\\dot{N}_A=\\frac{D\\cdot A}{\\delta}\\cdot (c_{W,i}-0)=\\frac{D\\cdot A\\cdot K}{\\delta}\\cdot c(t)$$\n\nMit $N_A=V\\cdot c$:\n\n$$\\frac{dc}{dt}=-\\frac{DAK}{V\\delta}\\cdot c=-\\frac{c}{\\tau}$$\n\nTrennung der Variablen mit $c(0)=c_0$:\n\n$$c(t)=c_0\\cdot e^{-t/\\tau},\\quad \\tau =\\frac{V\\cdot \\delta}{D\\cdot A\\cdot K}$$\n\n$$\\begin{aligned}\\tau &=\\frac{10^{-3}\\cdot 3\\cdot 10^{-4}}{5\\cdot 10^{-13}\\cdot 0{,}07\\cdot 0{,}25}=3{,}43\\cdot10^{7}\\,\\mathrm{s}\\\\&=397\\,\\mathrm{Tage}\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Haltbarkeit (3 P)",
+       "text": "15 % weg heißt $c/c_0=0{,}85$:\n\n$$t=\\tau \\cdot \\ln\\frac{1}{0{,}85}=397\\cdot 0{,}163=64{,}5\\,\\mathrm{Tage}$$\n\nMit konstantem Anfangsstrom ($\\dot{N}_0=3{,}97\\cdot10^{-9}\\,\\mathrm{mol/s}$) käme $0{,}15\\cdot \\tau =59{,}5$ Tage heraus.\n\nDie lineare Rechnung ist 8 % zu kurz. Bei kleinen Verlusten ist sie eine gute Näherung, weil $\\ln(1/0{,}85)\\approx 0{,}15$. Bei 50 % Verlust wäre sie 28 % daneben."
+      },
+      {
+       "titel": "d) Wanddicke für 100 Tage (2 P)",
+       "text": "$\\tau $ und damit $t$ sind proportional zu $\\delta $:\n\n$$\\delta =0{,}3\\,\\mathrm{mm}\\cdot \\frac{100}{64{,}5}=0{,}465\\,\\mathrm{mm}$$\n\nDas sind 55 % mehr Plastik. Hersteller nehmen lieber eine dünne Sperrschicht mit kleinem $D$."
+      },
+      {
+       "titel": "e) Kleine Flasche (3 P)",
+       "text": "In $\\tau =\\frac{V\\delta}{DAK}$ zählt das Verhältnis $V/A$. Bei gleicher Form gilt $V\\propto L^3$ und $A\\propto L^2$, also $V/A\\propto V^{1/3}$:\n\n$$\\frac{\\tau_{0,5}}{\\tau_{1}}=\\left(\\frac{1}{2}\\right)^{1/3}=0{,}794$$\n\nDie kleine Flasche wird **früher schal**, nach $64\\cdot 0{,}794=51$ Tagen. Kleine Körper haben mehr Oberfläche je Inhalt, deshalb kühlt auch eine kleine Tasse schneller ab."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Diffusion durch eine Wand (wie Wärmeleitung) + integrale Bilanz + dieselbe DGL wie beim Abkühlen. $\\tau $ ist hier Speicher $V$ mal Widerstand $\\delta /(DAK)$.\n\n**Typisch falsch:** Konstanten Strom annehmen, ohne es zu begründen. $K$ vergessen. $\\ln(0{,}15)$ statt $\\ln(1/0{,}85)$. Faktor 2 statt $2^{1/3}$ in e)."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Schrumpfende Kugel, r linear in t",
+     "aufgabe": "Ein Wirkstoffkügelchen (Radius $r_0=1{,}5\\,\\mathrm{mm}$, reiner Feststoff mit $\\rho_S=1300\\,\\mathrm{kg/m^3}$) löst sich im Magen auf. Direkt an der Oberfläche ist die Flüssigkeit gesättigt, $\\rho_{\\mathrm{sat}}=40\\,\\mathrm{kg/m^3}$. Weit weg ist praktisch kein Wirkstoff gelöst. Der Stoffübergangskoeffizient $\\beta =2\\cdot 10^{-5}\\,\\mathrm{m/s}$ wird als konstant angenommen. Das Kügelchen bleibt eine Kugel. Molmasse des Wirkstoffs: $\\tilde{M}=300\\,\\mathrm{g/mol}$.\n\na) Berechne die Massenstromdichte von der Oberfläche in die Flüssigkeit. Warum ist sie zeitlich konstant? (2 P)\n\n**Zwischeneinstieg:** Fehlt dir der Wert, rechne ab hier mit $\\dot{m}=8\\cdot 10^{-4}\\,\\mathrm{kg/(m^2\\,s)}$ weiter.\n\nb) Skizziere den Bilanzraum und leite aus der Massenbilanz die DGL für $r(t)$ her. (5 P)\n\nc) Nach welcher Zeit ist das Kügelchen verschwunden? (2 P)\n\nd) Welcher Anteil der Masse ist nach der halben Zeit noch da? (2 P)\n\ne) Statt eines großen Kügelchens gibt man dieselbe Masse als 8 gleich große kleine. Wie ändert sich die Zeit? (2 P)",
+     "ergebnis": "a) $\\dot{m}=8{,}0\\cdot10^{-4}\\,\\mathrm{kg/(m^2\\,s)}$\nc) 2438 s = 41 min\nd) 1/8 der Masse\ne) halbe Zeit",
+     "loesung": [
+      {
+       "titel": "a) Massenstromdichte (2 P)",
+       "text": "$$\\begin{aligned}\\dot{m}&=\\beta \\cdot (\\rho_{\\mathrm{sat}}-\\rho_\\infty )=2\\cdot 10^{-5}\\cdot (40-0)\\\\&=8{,}0\\cdot10^{-4}\\,\\mathrm{kg/(m^2\\,s)}\\end{aligned}$$\n\nAlle drei Größen sind fest: $\\beta $ laut Annahme, $\\rho_{\\mathrm{sat}}$ durch das Gleichgewicht an der Oberfläche, $\\rho_\\infty \\approx 0$. Also ist die Strom**dichte** konstant. Der Strom $\\dot{M}=\\dot{m}\\cdot A$ ist es nicht, weil die Oberfläche schrumpft."
+      },
+      {
+       "titel": "b) Bilanz und DGL (5 P)",
+       "text": "![Kugel mit Bilanzraum und Radius über der Zeit](img/er2-tablette.svg)\n\nBilanzraum ist der Feststoff. Nichts kommt dazu, nichts reagiert (2 P mit Skizze):\n\n$$\\frac{dM}{dt}=-\\dot{m}\\cdot A$$\n\nMasse und Fläche der Kugel (1 P):\n\n$$M=\\rho_S\\cdot \\frac{4}{3}\\pi r^3,\\quad A=4\\pi r^2$$\n\nAbleiten mit Kettenregel (1 P):\n\n$$\\frac{dM}{dt}=\\rho_S\\cdot 4\\pi r^2\\cdot \\frac{dr}{dt}$$\n\nEinsetzen, $4\\pi r^2$ kürzt sich auf beiden Seiten (1 P):\n\n$$\\rho_S\\frac{dr}{dt}=-\\dot{m}\\quad\\Rightarrow \\quad r(t)=r_0-\\frac{\\dot{m}}{\\rho_S}\\cdot t$$\n\nDer Radius nimmt **linear** ab. Anschaulich: Jede Schicht ist gleich dick, egal wie groß die Kugel gerade ist."
+      },
+      {
+       "titel": "c) Auflösezeit (2 P)",
+       "text": "$r=0$ setzen:\n\n$$t=\\frac{\\rho_S\\cdot r_0}{\\dot{m}}=\\frac{1300\\cdot 1{,}5\\cdot 10^{-3}}{8{,}0\\cdot10^{-4}}=2438\\,\\mathrm{s}$$\n\nAlso rund **41 Minuten**. Die Molmasse braucht man nicht.\n\nDie schnelle falsche Rechnung $M_0/(\\dot{m}\\cdot A_0)$ gibt nur ein Drittel davon (812 s), weil sie die Anfangsfläche festhält."
+      },
+      {
+       "titel": "d) Halbe Zeit (2 P)",
+       "text": "Nach der halben Zeit ist $r=r_0/2$. Die Masse geht mit $r^3$:\n\n$$\\frac{M}{M_0}=\\left(\\frac{1}{2}\\right)^3=\\frac{1}{8}$$\n\n87,5 % sind schon gelöst. Am Anfang geht es schnell, der kleine Rest braucht die zweite Hälfte der Zeit. 90 % sind nach 22 min gelöst."
+      },
+      {
+       "titel": "e) Acht kleine Kügelchen (2 P)",
+       "text": "Gleiche Gesamtmasse auf 8 Stück: jedes hat $M_0/8$, also den halben Radius ($\\sqrt[3]{1/8}=1/2$). Die Zeit ist proportional zum Anfangsradius: **halbe Zeit**, gut 20 min.\n\nDeshalb wirken Granulate schneller als große Tabletten."
+      },
+      {
+       "titel": "Verknüpfung und Fallen",
+       "text": "Stoffübergang + Massenbilanz + Kugelgeometrie. Der Trick ist $dV=A\\cdot dr$, dadurch kürzt sich die Fläche. Dieselbe Rechnung gilt für einen Ballon, der Gas verliert, oder einen schmelzenden Hagelkorn.\n\n**Typisch falsch:** $\\rho_{\\mathrm{sat}}$ statt $\\rho_S$ in der Bilanz. $\\dot{M}$ konstant setzen. Eine e-Funktion ansetzen, obwohl der Antrieb konstant ist."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Auftrieb + Diffusion + schrumpfende Kugel",
+     "aufgabe": "Ein kugelförmiger Werbeballon ($r_0=0{,}25\\,\\mathrm{m}$) ist mit Helium gefüllt und trägt ein Banner. Helium diffundiert langsam durch die Haut, der Ballon schrumpft, bis er nicht mehr schwebt.\n\n**Annahmen:** Innendruck konstant, also konstante Heliumdichte. Hautdicke bleibt gleich und ist klein gegen den Radius. Der Heliumanteil in der Haut ist sehr klein. Außen kein Helium. Luft dringt nicht ein. An der Innenseite der Haut gilt $\\rho_{\\mathrm{He},i}=\\rho_{\\mathrm{He}}$. Vorgänge in der Haut quasistationär.\n\n**Daten**\n\n| Größe | Wert |\n|---|---|\n| Masse der Haut | 12 g |\n| Masse des Banners | 20 g |\n| Dichte Luft | $\\rho_L=1{,}204\\,\\mathrm{kg/m^3}$ |\n| Dichte Helium | $\\rho_{\\mathrm{He}}=0{,}166\\,\\mathrm{kg/m^3}$ |\n| Hautdicke | $\\delta =40\\,\\mathrm{\\mu m}$ |\n| Diffusionskoeffizient He in der Haut | $D=10^{-10}\\,\\mathrm{m^2/s}$ |\n\na) Bei welchem Radius $r_K$ schwebt der Ballon gerade noch? (3 P)\n\nb) Gib die allgemeine Gleichung für die Massenstromdichte von Helium in der Haut an. Vereinfache sie mit Begründung und berechne den Wert. (4 P)\n\nc) Skizziere die Partialdichte des Heliums von der Ballonmitte bis in die Luft. (2 P)\n\nd) Wie lange kann der Ballon schweben? Leite die Gleichung aus einer Bilanz her. (5 P)\n\ne) Eine doppelt so dicke Haut wiegt 24 g statt 12 g. Wie lange schwebt der Ballon dann? Lohnt es sich? (3 P)",
+     "ergebnis": "a) $r_K=0{,}195\\,\\mathrm{m}$\nb) $\\dot{m}=4{,}15\\cdot10^{-7}\\,\\mathrm{kg/(m^2\\,s)}$\nd) 6,2 h\ne) 7,5 h, nur 21 % länger",
+     "loesung": [
+      {
+       "titel": "a) Kritischer Radius (3 P)",
+       "text": "Schweben: Die Masse von Ballon, Banner und Helium ist gleich der Masse der verdrängten Luft.\n\n$$m_{\\mathrm{Haut}}+m_{\\mathrm{Banner}}+\\rho_{\\mathrm{He}}V=\\rho_LV$$\n\n$$V_K=\\frac{0{,}032}{1{,}204-0{,}166}=0{,}0308\\,\\mathrm{m^3}$$\n\n$$r_K=\\sqrt[3]{\\frac{3V_K}{4\\pi}}=0{,}195\\,\\mathrm{m}$$\n\nZum Vergleich: Bei $r_0$ könnte der Ballon 68 g tragen."
+      },
+      {
+       "titel": "b) Massenstromdichte (4 P)",
+       "text": "Allgemein besteht der Strom aus Diffusion und Mitführung:\n\n$$\\dot{m}_{\\mathrm{He}}=-D\\frac{d\\rho_{\\mathrm{He}}}{dr}+\\rho_{\\mathrm{He}}\\cdot w$$\n\nVereinfachungen:\n\n- **Mitführung fällt weg**, weil der Heliumanteil in der Haut sehr klein ist. Der Faktor $1/(1-\\xi )$ ist praktisch 1.\n- **Gerades Profil**, weil die Haut dünn gegen den Radius ist (wie eine ebene Wand), keine Reaktion abläuft und der Zustand quasistationär ist.\n\n$$\\begin{aligned}\\dot{m}_{\\mathrm{He}}&=\\frac{D}{\\delta}(\\rho_{\\mathrm{He}}-0)=\\frac{10^{-10}\\cdot 0{,}166}{4\\cdot 10^{-5}}\\\\&=4{,}15\\cdot10^{-7}\\,\\mathrm{kg/(m^2\\,s)}\\end{aligned}$$\n\nPunkte: Gleichung 1, zwei Begründungen 2, Wert 1."
+      },
+      {
+       "titel": "c) Profil (2 P)",
+       "text": "![Partialdichte von Helium im Ballon](img/er2-ballon.svg)\n\nInnen waagerecht $\\rho_{\\mathrm{He}}$, in der Haut eine Gerade auf null, außen null."
+      },
+      {
+       "titel": "d) Schwebezeit (5 P)",
+       "text": "Bilanz um das Helium im Ballon (1 P):\n\n$$\\frac{d(\\rho_{\\mathrm{He}}V)}{dt}=-\\dot{m}_{\\mathrm{He}}\\cdot A$$\n\n$\\rho_{\\mathrm{He}}$ ist konstant, und für jede Kugel gilt $dV=4\\pi r^2dr=A\\,dr$ (1 P). Damit kürzt sich $A$:\n\n$$\\frac{dr}{dt}=-\\frac{\\dot{m}_{\\mathrm{He}}}{\\rho_{\\mathrm{He}}}=-\\frac{D}{\\delta}$$\n\n(1 P) Die Heliumdichte fällt auch heraus. Integrieren von $r_0$ bis $r_K$:\n\n$$\\begin{aligned}t&=\\frac{(r_0-r_K)\\cdot \\delta}{D}\\\\&=\\frac{(0{,}25-0{,}1945)\\cdot 4\\cdot 10^{-5}}{10^{-10}}\\end{aligned}$$\n\n$$t=22\\,194\\,\\mathrm{s}=6{,}2\\,\\mathrm{h}$$\n\n(2 P)"
+      },
+      {
+       "titel": "e) Doppelte Haut (3 P)",
+       "text": "Zwei Effekte gegeneinander:\n\n1. Der Radius schrumpft nur halb so schnell: $D/\\delta =1{,}25\\cdot10^{-6}\\,\\mathrm{m/s}$.\n2. Der Ballon ist schwerer ($24+20=44$ g), $r_K$ steigt auf $0{,}216\\,\\mathrm{m}$. Er sinkt also früher.\n\n$$t=\\frac{0{,}25-0{,}2163}{1{,}25\\cdot10^{-6}}=26\\,960\\,\\mathrm{s}=7{,}5\\,\\mathrm{h}$$\n\nNur **21 % länger** statt doppelt so lang. Besser ist eine Haut mit kleinerem $D$ bei gleichem Gewicht (metallisierte Folie)."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Kräftegleichgewicht, Diffusion durch eine dünne Wand, Massenbilanz mit veränderlicher Geometrie. In e) entscheidet, dass eine Maßnahme zwei Wirkungen hat.\n\n**Plausibel:** Helium-Luftballons aus Gummi sinken nach einigen Stunden bis zu einem Tag.\n\n**Typisch falsch:** Das Banner oder das Helium in a) vergessen. $\\rho_L$ statt $\\rho_{\\mathrm{He}}$ in der Bilanz. Mit konstanter Oberfläche rechnen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Porenfläche ist nicht die Oberfläche",
+     "aufgabe": "Zellen wachsen in einem Kolben mit einem porösen Stopfen ($d=20\\,\\mathrm{mm}$, Dicke $\\delta =2\\,\\mathrm{mm}$). Nur 5 % der Stopfenfläche sind durchgehende, luftgefüllte Poren. Die Zellen verbrauchen $\\dot{N}_{O2}=2\\cdot 10^{-7}\\,\\mathrm{mol/s}$ Sauerstoff und geben gleich viel CO₂ ab.\n\n**Annahmen:** stationär, Gas im Kolben ideal durchmischt (innen kein Übergangswiderstand), gerade Poren, außen Übergang an die Raumluft über die ganze Stopfenfläche mit $\\beta =5\\cdot 10^{-3}\\,\\mathrm{m/s}$.\n\n**Daten:** $D_{O2,\\mathrm{Luft}}=2\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, $p=1\\,\\mathrm{bar}$, überall 37 °C, Sauerstoffanteil der Raumluft 21 %.\n\na) Warum darf man hier ohne die ln-Formel der einseitigen Diffusion rechnen? (2 P)\n\nb) Zeichne das Ersatzschaltbild und berechne die beiden Widerstände. Achte auf die Flächen. (5 P)\n\nc) Welche Sauerstoffkonzentration stellt sich im Kolben ein? Gib auch den Anteil am Außenwert an. (3 P)\n\nd) Was hilft mehr: ein Ventilator, der $\\beta $ verdoppelt, oder ein Stopfen mit doppelt so vielen Poren? (2 P)\n\ne) Wie viel Sauerstoff dürfen die Zellen höchstens verbrauchen, damit innen mindestens die Hälfte des Außenwerts bleibt? (2 P)",
+     "ergebnis": "b) Poren $6{,}37\\cdot10^{6}$, Übergang $6{,}37\\cdot10^{5}\\,\\mathrm{s/m^3}$\nc) $c_i=6{,}74\\,\\mathrm{mol/m^3}$, 83 % von außen\nd) mehr Poren\ne) $5{,}81\\cdot10^{-7}\\,\\mathrm{mol/s}$",
+     "loesung": [
+      {
+       "titel": "a) Kein einseitiger Transport (2 P)",
+       "text": "Für jedes O₂, das hineingeht, kommt ein CO₂ heraus: $\\dot{n}_{O2}=-\\dot{n}_{CO2}$. Der Stickstoff steht still. Insgesamt fließen netto keine Teilchen, also $u=0$. Das ist **äquimolare Gegendiffusion**, und dafür gilt das einfache Ficksche Gesetz mit geradem Profil."
+      },
+      {
+       "titel": "b) Ersatzschaltbild und Widerstände (5 P)",
+       "text": "![Widerstand der Poren und des Übergangs in Reihe](img/er2-stopfen-ersatz.svg)\n\nBeide Widerstände nacheinander, aber mit **verschiedenen Flächen**:\n\n$$A=\\frac{\\pi}{4}\\cdot 0{,}02^2=3{,}14\\cdot10^{-4}\\,\\mathrm{m^2}$$\n\n$$A_{\\mathrm{Poren}}=0{,}05\\cdot A=1{,}57\\cdot10^{-5}\\,\\mathrm{m^2}$$\n\nDiffusion nur durch die **Poren**:\n\n$$\\begin{aligned}R_P&=\\frac{\\delta}{D\\cdot A_{\\mathrm{Poren}}}=\\frac{2\\cdot 10^{-3}}{2\\cdot 10^{-5}\\cdot 1{,}57\\cdot10^{-5}}\\\\&=6{,}37\\cdot10^{6}\\,\\mathrm{s/m^3}\\end{aligned}$$\n\nÜbergang außen an der **ganzen** Fläche:\n\n$$\\begin{aligned}R_\\beta &=\\frac{1}{\\beta \\cdot A}=\\frac{1}{5\\cdot 10^{-3}\\cdot 3{,}14\\cdot10^{-4}}\\\\&=6{,}37\\cdot10^{5}\\,\\mathrm{s/m^3}\\end{aligned}$$\n\nPunkte: Schaltbild 1, Flächen 2, Widerstände 2."
+      },
+      {
+       "titel": "c) Konzentration im Kolben (3 P)",
+       "text": "Außen, ideales Gas bei 310,15 K:\n\n$$c_\\infty =0{,}21\\cdot \\frac{10^5}{8{,}314\\cdot 310{,}15}=8{,}14\\,\\mathrm{mol/m^3}$$\n\nDer Strom ist durch die Zellen vorgegeben. $\\dot{N}=\\Delta c/R_{\\mathrm{ges}}$ nach $c_i$ umstellen:\n\n$$c_i=c_\\infty -\\dot{N}\\cdot (R_P+R_\\beta )$$\n\n$$\\begin{aligned}c_i&=8{,}14-2\\cdot 10^{-7}\\cdot 7{,}00\\cdot10^{6}\\\\&=6{,}74\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nDas sind **83 %** des Außenwerts."
+      },
+      {
+       "titel": "d) Welche Maßnahme? (2 P)",
+       "text": "Die Poren haben den 10-fachen Widerstand des Übergangs. Dort muss man ansetzen.\n\n- $\\beta $ verdoppelt: $c_i$ steigt auf 84 % des Außenwerts.\n- Poren verdoppelt: $c_i$ steigt auf 91 %.\n\n**Mehr Poren** (oder ein dünnerer Stopfen) hilft deutlich mehr."
+      },
+      {
+       "titel": "e) Höchster Verbrauch (2 P)",
+       "text": "$$\\begin{aligned}\\dot{N}_{\\mathrm{max}}&=\\frac{c_\\infty -0{,}5c_\\infty}{R_P+R_\\beta}=\\frac{4{,}07}{7{,}00\\cdot10^{6}}\\\\&=5{,}81\\cdot10^{-7}\\,\\mathrm{mol/s}\\end{aligned}$$\n\nKnapp das Dreifache des jetzigen Verbrauchs."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Wie bei der Wand mit Dämmung: Widerstände in Reihe, der größte bestimmt. Neu sind nur die zwei Flächen.\n\n**Typisch falsch:** In beide Widerstände dieselbe Fläche einsetzen. $R$ je m² und $R$ absolut mischen. Sauerstoffpartialdruck 1 bar statt 0,21 bar."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Stoffdurchgang mit Henry, O₂ in Wasser",
+     "aufgabe": "Ein Fischteich wird belüftet. Sauerstoff (A) geht aus der Luft ($\\tilde{y}_{A,\\infty}=0{,}21$) in das Wasser, das im Kern $\\tilde{x}_{A,\\infty}=1{,}5\\cdot 10^{-6}$ enthält. An der Wasseroberfläche gilt das Henry-Gesetz. Stationär, keine Reaktion an der Grenzfläche.\n\n**Daten:** $p=1\\,\\mathrm{bar}$, 20 °C, $k_H=4\\cdot 10^4\\,\\mathrm{bar}$, Gasseite $Sh=15$ mit $L_0=0{,}03\\,\\mathrm{m}$ und $D_{O2,\\mathrm{Luft}}=2\\cdot 10^{-5}\\,\\mathrm{m^2/s}$, Flüssigseite $\\beta_F=1{,}2\\cdot 10^{-4}\\,\\mathrm{m/s}$, Wasser $c_F=55{,}4\\,\\mathrm{kmol/m^3}$.\n\na) Welcher Molanteil wäre im Wasser im Gleichgewicht mit der Luft? Geht Sauerstoff ins Wasser hinein oder heraus? (2 P)\n\nb) Berechne $\\beta_G$ und die Gesamtkonzentration im Gas. (2 P)\n\nc) Berechne den Stoffdurchgangskoeffizienten $k_F$. Welche Seite bestimmt? (4 P)\n\n**Zwischeneinstieg:** Fehlt dir der Wert, rechne ab hier mit $k_F=6{,}65\\,\\mathrm{mol/(m^2\\,s)}$ weiter.\n\nd) Berechne die Stoffstromdichte. Fische und Bakterien brauchen $2{,}6\\cdot 10^{-4}\\,\\mathrm{mol/s}$. Wie viel Oberfläche ist nötig? (3 P)\n\ne) Skizziere $\\tilde{y}_A$ und $\\tilde{x}_A$ auf beiden Seiten der Grenzfläche. (3 P)\n\nf) Statt Luft wird reiner Sauerstoff eingeblasen. Um welchen Faktor steigt der Strom? (1 P)",
+     "ergebnis": "a) $\\tilde{x}^*=5{,}25\\cdot10^{-6}$, Sauerstoff geht hinein\nc) $k_F=6{,}65\\,\\mathrm{mol/(m^2\\,s)}$, Flüssigseite bestimmt\nd) $|\\dot{n}|=2{,}49\\cdot10^{-5}\\,\\mathrm{mol/(m^2\\,s)}$, $A=10{,}4\\,\\mathrm{m^2}$\nf) Faktor 6,3",
+     "loesung": [
+      {
+       "titel": "a) Gleichgewicht und Richtung (2 P)",
+       "text": "Henry: $\\tilde{x}_A\\cdot k_H=\\tilde{y}_A\\cdot p$. Im Gleichgewicht mit der Luft wäre\n\n$$\\tilde{x}^*=\\frac{\\tilde{y}_{A,\\infty}\\cdot p}{k_H}=\\frac{0{,}21\\cdot 1}{4\\cdot 10^4}=5{,}25\\cdot10^{-6}$$\n\nDas Wasser hat nur $1{,}5\\cdot 10^{-6}$, also weniger. Sauerstoff geht **ins Wasser hinein**.\n\nNie $\\tilde{y}=0{,}21$ direkt mit $\\tilde{x}=1{,}5\\cdot 10^{-6}$ vergleichen. Verglichen wird immer mit dem Gleichgewichtswert. Probe: $\\tilde{x}^*$ entspricht 9,3 mg/l, das ist der bekannte Sättigungswert bei 20 °C."
+      },
+      {
+       "titel": "b) Gasseite (2 P)",
+       "text": "$$\\beta_G=\\frac{Sh\\cdot D}{L_0}=\\frac{15\\cdot 2\\cdot 10^{-5}}{0{,}03}=0{,}010\\,\\mathrm{m/s}$$\n\n$$c_G=\\frac{10^5}{8{,}314\\cdot 293{,}15}=41{,}0\\,\\mathrm{mol/m^3}$$"
+      },
+      {
+       "titel": "c) Stoffdurchgang (4 P)",
+       "text": "Zwei Widerstände in Reihe. Damit man sie addieren darf, muss die Gasseite mit Henry auf Molanteile im Wasser umgerechnet werden:\n\n$$\\frac{1}{k_F}=\\frac{1}{\\beta_Fc_F}+\\frac{1}{\\beta_Gc_G}\\cdot \\frac{p}{k_H}$$\n\n$$\\frac{1}{\\beta_Fc_F}=\\frac{1}{1{,}2\\cdot 10^{-4}\\cdot 55\\,400}=0{,}150$$\n\n$$\\begin{aligned}\\frac{1}{\\beta_Gc_G}\\cdot \\frac{p}{k_H}&=\\frac{1}{0{,}01\\cdot 41{,}0}\\cdot \\frac{1}{4\\cdot 10^4}\\\\&=6{,}09\\cdot10^{-5}\\end{aligned}$$\n\nbeide in m² s/mol. Summe: $k_F=6{,}65\\,\\mathrm{mol/(m^2\\,s)}$.\n\nDie Gasseite macht nur $0{,}040$ % aus. **Die Flüssigseite bestimmt**, weil Sauerstoff sich schlecht löst (großes $k_H$)."
+      },
+      {
+       "titel": "d) Stoffstromdichte und Fläche (3 P)",
+       "text": "Vorzeichen: positiv von der Flüssigkeit zum Gas.\n\n$$\\dot{n}_A=k_F\\left(\\tilde{x}_{A,\\infty}-\\frac{\\tilde{y}_{A,\\infty}p}{k_H}\\right)$$\n\n$$\\begin{aligned}\\dot{n}_A&=6{,}65\\cdot (1{,}5-5{,}25)\\cdot 10^{-6}\\\\&=-2{,}49\\cdot10^{-5}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$\n\nMinus heißt: vom Gas ins Wasser. Passt zu a).\n\n$$A=\\frac{2{,}6\\cdot 10^{-4}}{2{,}49\\cdot10^{-5}}=10{,}4\\,\\mathrm{m^2}$$\n\nDeshalb bläst man feine Blasen ein: viel Oberfläche auf wenig Raum."
+      },
+      {
+       "titel": "e) Profile (3 P)",
+       "text": "![Molanteile an der Phasengrenze](img/er2-henry-o2.svg)\n\n**Muss erkennbar sein**\n\n- Gasseite **praktisch waagerecht**: Dort ist kaum Widerstand, $\\tilde{y}_I\\approx 0{,}21$.\n- Sprung an der Grenze auf $\\tilde{x}_I\\approx 5{,}25\\cdot10^{-6}$ (Henry).\n- Flüssigseite: Grenzschicht, die von $\\tilde{x}_I$ auf $\\tilde{x}_{A,\\infty}$ abfällt.\n\nBeide Achsen haben verschiedene Maßstäbe, sonst wäre $\\tilde{x}$ nicht zu sehen."
+      },
+      {
+       "titel": "f) Reiner Sauerstoff (1 P)",
+       "text": "$\\tilde{y}=1$ gibt $\\tilde{x}^*=2{,}5\\cdot10^{-5}$. Nur die treibende Differenz ändert sich:\n\n$$\\frac{25-1{,}5}{5{,}25-1{,}5}=6{,}27$$\n\nMehr als Faktor $1/0{,}21=4{,}8$, weil der Wert im Wasser abgezogen wird."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ein stärkeres Gebläse (größeres $\\beta_G$) bringt nichts. Umwälzen und feine Blasen (größeres $\\beta_F$ und $A$) bringen alles.\n\n**Typisch falsch:** $p/k_H$ und $k_H/p$ vertauschen. Probe: Bei schlecht löslichem Gas muss der Gaswiderstand in $k_F$ winzig werden. $c_F$ in kmol statt mol. Den Antrieb als $\\tilde{y}-\\tilde{x}$ schreiben."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Wäscher: erst Durchgang, dann Fläche",
+     "aufgabe": "Abluft aus einem Stall (2 m³/s, 20 °C, 1 bar) enthält Ammoniak (A), $\\tilde{y}_{\\mathrm{ein}}=3\\cdot 10^{-3}$. In einem Wäscher strömt sie über nasse Füllkörper. Das Waschwasser wird so schnell erneuert, dass im Kern der Flüssigkeit überall $\\tilde{x}_{A,\\infty}=0$ gilt.\n\n**Annahmen:** stationär, isotherm, Henry-Gleichgewicht an der Grenzfläche, $\\tilde{y}_A\\ll 1$ (der Gasstrom $\\dot{N}_G$ bleibt konstant), Gas quer zur Strömung durchmischt.\n\n**Daten:** $\\beta_G=0{,}02\\,\\mathrm{m/s}$, $\\beta_F=5\\cdot 10^{-5}\\,\\mathrm{m/s}$, $c_F=55{,}4\\,\\mathrm{kmol/m^3}$, $k_H=0{,}8\\,\\mathrm{bar}$, Füllkörper mit 150 m² Oberfläche je m³\n\na) Berechne $k_G$. Welche Seite bremst, und warum ist das anders als bei Sauerstoff in Wasser? (4 P)\n\nb) Wie groß sind am Gaseintritt die Stoffstromdichte und die Molanteile $\\tilde{x}_I$, $\\tilde{y}_I$ an der Grenzfläche? (4 P)\n\nc) Stelle für ein Flächenelement $dA$ eine Bilanz für A im Gas auf und leite $\\tilde{y}_A(A)$ her. (5 P)\n\nd) Welche Fläche und welches Füllkörpervolumen braucht man für 90 % Abscheidung? (2 P)\n\ne) Dem Wasser wird Säure zugesetzt, Ammoniak reagiert sofort an der Grenzfläche weg. Wie viel Fläche spart das? (2 P)",
+     "ergebnis": "a) $k_G=0{,}663\\,\\mathrm{mol/(m^2\\,s)}$, Gasseite 81 %\nb) $\\dot{n}=1{,}99\\cdot10^{-3}\\,\\mathrm{mol/(m^2\\,s)}$, $\\tilde{x}_I=7{,}18\\cdot10^{-4}$, $\\tilde{y}_I=5{,}75\\cdot10^{-4}$\nc) $\\tilde{y}=\\tilde{y}_{\\mathrm{ein}}e^{-k_GA/\\dot{N}_G}$\nd) $A=285\\,\\mathrm{m^2}$, 1,9 m³\ne) 230 m², 19 % weniger",
+     "loesung": [
+      {
+       "titel": "a) Stoffdurchgangskoeffizient (4 P)",
+       "text": "Bezogen auf Gas-Molanteile:\n\n$$\\frac{1}{k_G}=\\frac{1}{\\beta_Gc_G}+\\frac{1}{\\beta_Fc_F}\\cdot \\frac{k_H}{p}$$\n\n$$c_G=\\frac{10^5}{8{,}314\\cdot 293{,}15}=41{,}0\\,\\mathrm{mol/m^3}$$\n\n$$\\frac{1}{\\beta_Gc_G}=\\frac{1}{0{,}02\\cdot 41{,}0}=1{,}22$$\n\n$$\\frac{1}{\\beta_Fc_F}\\cdot \\frac{k_H}{p}=\\frac{0{,}8}{5\\cdot 10^{-5}\\cdot 55\\,400}=0{,}289$$\n\nbeide in m² s/mol. $k_G=0{,}663\\,\\mathrm{mol/(m^2\\,s)}$. **Die Gasseite bremst** mit 81 %.\n\nGrund: Ammoniak löst sich sehr gut ($k_H=0{,}8$ bar), Sauerstoff sehr schlecht ($4\\cdot 10^4$ bar). Gut löslich → Gasseite, schlecht löslich → Flüssigseite."
+      },
+      {
+       "titel": "b) Werte an der Grenzfläche (4 P)",
+       "text": "Am Eintritt, in Richtung Wasser gezählt ($\\tilde{x}_{A,\\infty}=0$):\n\n$$\\begin{aligned}\\dot{n}_A&=k_G\\cdot \\tilde{y}_{\\mathrm{ein}}=0{,}663\\cdot 3\\cdot 10^{-3}\\\\&=1{,}99\\cdot10^{-3}\\,\\mathrm{mol/(m^2\\,s)}\\end{aligned}$$\n\nDerselbe Strom geht durch den Flüssigkeitsfilm:\n\n$$\\tilde{x}_I=\\frac{\\dot{n}_A}{\\beta_Fc_F}=\\frac{1{,}99\\cdot10^{-3}}{2{,}77}=7{,}18\\cdot10^{-4}$$\n\n$$\\tilde{y}_I=\\tilde{x}_I\\cdot \\frac{k_H}{p}=5{,}75\\cdot10^{-4}$$\n\nProbe Gasseite: $\\beta_Gc_G(\\tilde{y}_{\\mathrm{ein}}-\\tilde{y}_I)=1{,}99\\cdot10^{-3}$. Stimmt."
+      },
+      {
+       "titel": "c) Bilanz am Flächenelement (5 P)",
+       "text": "![Element des Wäschers mit Gasstrom und Übergang](img/er2-waescher.svg)\n\nDer Molanteil ändert sich entlang des Weges. Also nicht die ganze Kolonne, sondern ein Stück mit der Fläche $dA$ bilanzieren. Stationär, keine Reaktion im Gas:\n\n$$0=\\dot{N}_G\\tilde{y}(A)-\\dot{N}_G\\tilde{y}(A+dA)-\\dot{n}_A\\,dA$$\n\nTaylor $\\tilde{y}(A+dA)=\\tilde{y}+\\frac{d\\tilde{y}}{dA}dA$ und $\\dot{n}_A=k_G\\tilde{y}$:\n\n$$\\dot{N}_G\\frac{d\\tilde{y}}{dA}=-k_G\\tilde{y}$$\n\nTrennung der Variablen:\n\n$$\\ln\\frac{\\tilde{y}}{\\tilde{y}_{\\mathrm{ein}}}=-\\frac{k_GA}{\\dot{N}_G}\\quad\\Rightarrow \\quad \\tilde{y}=\\tilde{y}_{\\mathrm{ein}}e^{-k_GA/\\dot{N}_G}$$\n\nPunkte: Skizze 1, Bilanz 2, DGL 1, Lösung 1."
+      },
+      {
+       "titel": "d) Fläche für 90 % (2 P)",
+       "text": "$$\\dot{N}_G=\\dot{V}\\cdot c_G=2\\cdot 41{,}0=82{,}1\\,\\mathrm{mol/s}$$\n\n$$A=\\frac{\\dot{N}_G}{k_G}\\ln 10=\\frac{82{,}1}{0{,}663}\\cdot 2{,}303=285\\,\\mathrm{m^2}$$\n\nGeteilt durch 150 m²/m³: 1,9 m³ Füllkörper. Für 99 % wäre es genau doppelt so viel (570 m²)."
+      },
+      {
+       "titel": "e) Mit Säure (2 P)",
+       "text": "Sofortige Reaktion an der Grenzfläche heißt $\\tilde{x}_I=0$, also auch $\\tilde{y}_I=0$. Der Flüssigkeitsfilm bremst nicht mehr, übrig bleibt die Gasseite:\n\n$$k_G=\\beta_Gc_G=0{,}821\\quad\\Rightarrow \\quad A=230\\,\\mathrm{m^2}$$\n\nDas spart 19 %, so viel wie der Anteil der Flüssigseite am Widerstand."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Henry + Stoffdurchgang + differentielle Bilanz. $k_GA/\\dot{N}_G$ ist die **NTU** des Stofftransports: Die Lösung ist dieselbe wie beim Rohr mit konstanter Außentemperatur, Abscheidegrad $=1-e^{-NTU}$ mit $NTU=2{,}30$.\n\n**Typisch falsch:** Mit dem Eintrittswert über die ganze Fläche rechnen (dann braucht man scheinbar nur 111 m²). $k_H/p$ auf die falsche Seite. $\\tilde{y}_I=0$ auch ohne Säure annehmen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Umkehr: Sperrschichtdicke gesucht",
+     "aufgabe": "Eine Leitung aus Polyethylen ($r_i=45\\,\\mathrm{mm}$, $r_a=55\\,\\mathrm{mm}$, $L=500\\,\\mathrm{m}$) transportiert Wasserstoff bei 10 bar und 15 °C. Ein Teil diffundiert durch die Rohrwand.\n\n**Annahmen:** stationär, Wasserstoff ideal, kein Konzentrationssprung an der Wand, außen $c=0$, Anteil in der Wand sehr klein, Druck längs der Leitung konstant, Übergangswiderstände vernachlässigbar.\n\n**Daten:** $D_{PE}=2\\cdot 10^{-10}\\,\\mathrm{m^2/s}$, Sperrschicht $D_S=5\\cdot 10^{-13}\\,\\mathrm{m^2/s}$, $\\tilde{M}_{H2}=2{,}016\\,\\mathrm{g/mol}$\n\na) Leite den Stoffstrom durch die Wand eines Rohres der Länge $L$ her. Warum ist das Profil nicht gerade? (4 P)\n\nb) Wie viel Wasserstoff geht pro Jahr verloren? (2 P)\n\nc) Eine Sperrschicht auf der Außenseite soll den Verlust auf 10 % senken. Wie dick muss sie sein? (4 P)\n\nd) Welcher Anteil der Innenkonzentration herrscht dann noch zwischen Rohr und Sperrschicht? (1 P)",
+     "ergebnis": "b) $\\dot{N}=1{,}31\\cdot10^{-3}\\,\\mathrm{mol/s}$, rund 83 kg pro Jahr\nc) $\\delta_S=0{,}25\\,\\mathrm{mm}$\nd) 90 %",
+     "loesung": [
+      {
+       "titel": "a) Herleitung für das Rohr (4 P)",
+       "text": "Durch jede Zylinderfläche $A(r)=2\\pi rL$ geht derselbe Strom (stationär, keine Reaktion):\n\n$$\\dot{N}=-D\\cdot 2\\pi rL\\cdot \\frac{dc}{dr}$$\n\nNach außen wird die Fläche größer. Bei gleichem Strom wird die Stromdichte kleiner und damit auch die Steigung. Deshalb ist das Profil **innen steiler** und logarithmisch. Trennung der Variablen:\n\n$$\\dot{N}\\int_{r_i}^{r_a}\\frac{dr}{r}=-2\\pi LD\\int_{c_i}^{0}dc$$\n\n$$\\dot{N}=\\frac{2\\pi LD\\cdot c_i}{\\ln(r_a/r_i)}$$\n\nDieselbe Formel wie bei der Wärmeleitung, $\\lambda \\to D$ und $\\Delta \\vartheta \\to \\Delta c$."
+      },
+      {
+       "titel": "b) Jahresverlust (2 P)",
+       "text": "$$c_i=\\frac{10\\cdot 10^5}{8{,}314\\cdot 288{,}15}=417\\,\\mathrm{mol/m^3}$$\n\n$$\\begin{aligned}\\dot{N}&=\\frac{2\\pi \\cdot 500\\cdot 2\\cdot 10^{-10}\\cdot 417}{\\ln(55/45)}\\\\&=1{,}31\\cdot10^{-3}\\,\\mathrm{mol/s}\\end{aligned}$$\n\nMal $2{,}016\\cdot 10^{-3}\\,\\mathrm{kg/mol}$ und $3{,}156\\cdot 10^7\\,\\mathrm{s/a}$: rund **83 kg pro Jahr**."
+      },
+      {
+       "titel": "c) Dicke der Sperrschicht (4 P)",
+       "text": "Auf 10 % senken heißt: Der Gesamtwiderstand muss 10-mal so groß werden. Das Rohr liefert schon 1 Teil, die Sperrschicht muss **9 Teile** liefern (1 P):\n\n$$\\frac{\\ln(r_S/r_a)}{2\\pi LD_S}=9\\cdot \\frac{\\ln(r_a/r_i)}{2\\pi LD_{PE}}$$\n\n$2\\pi L$ kürzt sich (1 P):\n\n$$\\ln\\frac{r_S}{r_a}=9\\cdot 0{,}2007\\cdot \\frac{5\\cdot 10^{-13}}{2\\cdot 10^{-10}}=4{,}52\\cdot10^{-3}$$\n\n$$\\delta_S=r_a(e^{4{,}52\\cdot10^{-3}}-1)=2{,}49\\cdot10^{-4}\\,\\mathrm{m}$$\n\nAlso **0,25 mm** (2 P). Weil die Schicht so dünn ist, darf man sie auch als ebene Wand rechnen: $\\delta_S\\approx r_a\\cdot 4{,}52\\cdot10^{-3}=0{,}25$ mm."
+      },
+      {
+       "titel": "d) Konzentration dazwischen (1 P)",
+       "text": "Die Konzentration fällt im Verhältnis der Widerstände ab. Das Rohr hat 1 von 10 Teilen, also fallen dort nur 10 % ab. Zwischen Rohr und Sperrschicht bleiben **90 %** von $c_i$."
+      },
+      {
+       "titel": "Plausibilität und Fallen",
+       "text": "Eine Viertelmillimeter-Schicht leistet neunmal so viel wie 10 mm Polyethylen, weil ihr $D$ 400-mal kleiner ist.\n\n**Typisch falsch:** Faktor 10 statt 9 für die Sperrschicht. Durchmesser und Radius mischen (im Logarithmus egal, bei $\\delta_S$ nicht). Die Schichten parallel rechnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ER08",
+   "titel": "Strahlung in der Energiebilanz",
+   "gruppe": "Teil 2: Wärme",
+   "info": "nur Tutorium 7 und Übung 4",
+   "rezept": "EZ28",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Nur Strahlung, T in Kelvin",
+     "aufgabe": "Eine Thermoskanne hat eine doppelte Wand, der Spalt ist luftleer. Die innere Wand hat 90 °C, die äußere 20 °C. Beide sind versilbert, $\\varepsilon =0{,}04$. Die Fläche beträgt $A=0{,}05\\,\\mathrm{m^2}$, der Spalt ist so dünn, dass man mit parallelen Platten rechnen darf.\n\na) Warum spielt hier nur die Strahlung eine Rolle? (1 P)\n\nb) Berechne den Wärmestrom. (3 P)\n\nc) Wie groß wäre er bei lackierten Wänden mit $\\varepsilon =0{,}9$? (1 P)\n\n**Gegeben:** $C_S=5{,}67\\,\\mathrm{W/(m^2\\,K^4)}$ und $\\varepsilon_{12}=\\frac{1}{1/\\varepsilon_1+1/\\varepsilon_2-1}$ für parallele Platten",
+     "ergebnis": "b) $\\dot{Q}=0{,}58\\,\\mathrm{W}$\nc) $\\dot{Q}=23\\,\\mathrm{W}$, das 40-Fache",
+     "loesung": [
+      {
+       "titel": "a) Warum nur Strahlung? (1 P)",
+       "text": "Leitung und Konvektion brauchen einen Stoff im Spalt. Im Vakuum gibt es keinen. Strahlung braucht keinen Träger, sie ist der einzige Weg."
+      },
+      {
+       "titel": "b) Wärmestrom (3 P)",
+       "text": "Austauschzahl für zwei graue parallele Platten (1 P):\n\n$$\\varepsilon_{12}=\\frac{1}{\\frac{1}{0{,}04}+\\frac{1}{0{,}04}-1}=\\frac{1}{49}=0{,}0204$$\n\nTemperaturen in **Kelvin**, durch 100 geteilt, hoch vier (1 P):\n\n$$\\left(\\frac{363{,}15}{100}\\right)^4=173{,}9,\\quad\\left(\\frac{293{,}15}{100}\\right)^4=73{,}9$$\n\n$$\\dot{Q}=C_S\\cdot \\varepsilon_{12}\\cdot A\\cdot (173{,}9-73{,}9)$$\n\n$$\\dot{Q}=5{,}67\\cdot 0{,}0204\\cdot 0{,}05\\cdot 100{,}1=0{,}58\\,\\mathrm{W}$$\n\n(1 P)"
+      },
+      {
+       "titel": "c) Lackierte Wände (1 P)",
+       "text": "$$\\varepsilon_{12}=\\frac{1}{2/0{,}9-1}=0{,}818\\quad\\Rightarrow \\quad \\dot{Q}=23\\,\\mathrm{W}$$\n\nDie Silberschicht senkt den Verlust auf ein Vierzigstel."
+      },
+      {
+       "titel": "Plausibilität und Fallen",
+       "text": "Mit 0,58 W verliert 1 Liter Tee nur etwa $0{,}50$ K pro Stunde. Real geht es schneller, weil der Stopfen und der Flaschenhals Wärme leiten.\n\n**Typisch falsch:** Temperaturen in °C hoch vier nehmen. Erst die Differenz bilden und dann hoch vier ($70^4$). Für $\\varepsilon_{12}$ einfach 0,04 einsetzen, das wäre doppelt so viel."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Stationär: Temperatur durch Probieren",
+     "aufgabe": "Eine Infrarot-Wandheizung nimmt elektrisch $P=500\\,\\mathrm{W}$ auf. Die Platte ($A=0{,}6\\,\\mathrm{m^2}$) gibt die Wärme nur nach vorn ab, die Rückseite ist ideal gedämmt. Vorn wirken Konvektion ($\\alpha =6\\,\\mathrm{W/(m^2\\,K)}$) und Strahlung ($\\varepsilon =0{,}92$) gleichzeitig. Luft und alle Wände des Zimmers haben 20 °C. Plattendicke 15 mm, $C_S=5{,}67\\,\\mathrm{W/(m^2\\,K^4)}$.\n\na) Begründe, warum für den Strahlungsaustausch $\\varepsilon_{12}=\\varepsilon $ gilt. (1 P)\n\nb) Skizziere den Bilanzraum mit allen Energieströmen und stelle die stationäre Bilanz auf. (3 P)\n\nc) Zeige durch Einsetzen, dass die Oberflächentemperatur zwischen 80 und 85 °C liegt, und bestimme sie durch Interpolation. (4 P)\n\nd) Rechne mit 83 °C weiter. Wie groß ist der Strahlungsanteil? Berechne auch $\\alpha_{\\mathrm{Str}}$. (3 P)\n\ne) Was passiert mit Oberflächentemperatur und abgegebener Leistung, wenn die Platte statt matt lackiert blank poliert ist ($\\varepsilon =0{,}1$)? Begründe. (2 P)",
+     "ergebnis": "c) $\\vartheta \\approx 83\\,\\mathrm{^{\\circ}C}$\nd) Strahlung 55 %, $\\alpha_{\\mathrm{Str}}=7{,}21\\,\\mathrm{W/(m^2\\,K)}$\ne) Leistung bleibt 500 W, die Platte wird viel heißer (rund 139 °C)",
+     "loesung": [
+      {
+       "titel": "a) Austauschzahl (1 P)",
+       "text": "Die Platte ist klein gegen den Raum. Was sie abstrahlt, trifft die Wände, wird dort verschluckt oder so oft hin- und hergeworfen, dass praktisch nichts zu ihr zurückkommt. Der Raum wirkt wie ein schwarzer Körper. In der Formel: $A_1/A_2\\to 0$, also $\\varepsilon_{12}=\\varepsilon_1$."
+      },
+      {
+       "titel": "b) Bilanzraum und Bilanz (3 P)",
+       "text": "![Heizplatte mit Energieströmen](img/er2-heizplatte.svg)\n\n$$\\frac{dU}{dt}=0=P-\\dot{Q}_{\\mathrm{Konv}}-\\dot{Q}_{\\mathrm{Str}}$$\n\n$$\\begin{aligned}\\frac{P}{A}=\\;&\\alpha (\\vartheta -\\vartheta_U)\\\\&+C_S\\varepsilon \\left[\\left(\\tfrac{T}{100}\\right)^4-\\left(\\tfrac{T_U}{100}\\right)^4\\right]\\end{aligned}$$\n\nBeide Wärmeströme gehen von derselben Fläche in denselben Raum, sie laufen **parallel** und werden addiert. Die Plattendicke braucht man stationär nicht.\n\nPunkte: Skizze 1, Bilanz 1, beide Ansätze 1."
+      },
+      {
+       "titel": "c) Temperatur einkreisen (4 P)",
+       "text": "Links steht $500/0{,}6=833\\,\\mathrm{W/m^2}$. Wegen $T$ und $T^4$ lässt sich die Gleichung nicht auflösen. Also einsetzen:\n\n| ϑ in °C | Konvektion | Strahlung | Summe in W/m² |\n|---|---|---|---|\n| 80 | 360 | 426 | 786 |\n| 85 | 390 | 473 | 863 |\n\nBeispiel 80 °C: $5{,}67\\cdot 0{,}92\\cdot (155{,}5-73{,}9)=426\\,\\mathrm{W/m^2}$.\n\n786 ist zu wenig, 863 zu viel. Dazwischen linear:\n\n$$\\vartheta =80+5\\cdot \\frac{833-786}{863-786}=83{,}1\\,\\mathrm{^{\\circ}C}$$"
+      },
+      {
+       "titel": "d) Strahlungsanteil (3 P)",
+       "text": "Bei 83 °C: Konvektion $6\\cdot 63=378$, Strahlung $454\\,\\mathrm{W/m^2}$.\n\n$$\\frac{454}{832}=55\\,\\mathrm{\\%}$$\n\nStrahlung als Übergangskoeffizient geschrieben, damit man sie mit $\\alpha $ vergleichen kann:\n\n$$\\alpha_{\\mathrm{Str}}=\\frac{\\dot{q}_{\\mathrm{Str}}}{\\vartheta -\\vartheta_U}=\\frac{454}{63}=7{,}21\\,\\mathrm{W/(m^2\\,K)}$$\n\nGenauso kommt es aus der Formel $\\frac{C_S\\varepsilon}{100}(\\frac{T_1}{100}+\\frac{T_2}{100})[(\\frac{T_1}{100})^2+(\\frac{T_2}{100})^2]$."
+      },
+      {
+       "titel": "e) Blanke Platte (2 P)",
+       "text": "**Die Leistung bleibt 500 W** (1 P). Im stationären Zustand muss alles hinaus, was elektrisch hineingeht. Das bestimmt die Steckdose, nicht die Oberfläche.\n\n**Die Temperatur steigt** (1 P), hier auf rund 139 °C. Weil der Strahlungsweg fast wegfällt, muss die Konvektion alles übernehmen. Das geht nur mit größerem Temperaturunterschied. Deshalb sind Heizflächen matt lackiert."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Verknüpft:** stationäre Energiebilanz + Konvektion + Strahlung. Die Bilanz und die Begründungen bringen 7 der 13 Punkte.\n\n**Typisch falsch:** $T$ in °C. Mit $\\varepsilon_{12}$ für parallele Platten rechnen. Bei e) „weniger Wärme“ antworten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Abkühlen mit linearisierter Strahlung",
+     "aufgabe": "Ein Stahlblech ($\\delta =10\\,\\mathrm{mm}$ dick, große Fläche) kommt mit 140 °C aus einem Ofen und hängt frei in einer Halle (Luft und Wände 20 °C). Beide Seiten geben Wärme durch Konvektion und Strahlung ab. Nach welcher Zeit kann man es mit 50 °C anfassen?\n\n**Daten:** $\\rho =7850\\,\\mathrm{kg/m^3}$, $c=470\\,\\mathrm{J/(kg\\,K)}$, $\\lambda =45\\,\\mathrm{W/(m\\,K)}$, $\\alpha =10\\,\\mathrm{W/(m^2\\,K)}$, $\\varepsilon =0{,}85$, $C_S=5{,}67\\,\\mathrm{W/(m^2\\,K^4)}$\n\n**Hinweis:** $\\alpha_{\\mathrm{Str}}=\\frac{C_{12}}{100}\\left(\\frac{T_1}{100}+\\frac{T_2}{100}\\right)\\left[\\left(\\frac{T_1}{100}\\right)^2+\\left(\\frac{T_2}{100}\\right)^2\\right]$. Verwende für das Blech die mittlere Temperatur von 95 °C.\n\na) Berechne $\\alpha_{\\mathrm{Str}}$ und den gesamten Übergangskoeffizienten. (3 P)\n\n**Zwischeneinstieg:** Fehlt dir der Wert, rechne ab hier mit $\\alpha_{\\mathrm{ges}}=17\\,\\mathrm{W/(m^2\\,K)}$ weiter.\n\nb) Zeige mit der Biot-Zahl, dass die Temperatur im Blech örtlich konstant ist. (2 P)\n\nc) Stelle die Energiebilanz auf und leite $\\vartheta (t)$ her. (5 P)\n\nd) Berechne die Zeit. (1 P)\n\ne) Wie lange würde es ohne Strahlung dauern? (1 P)\n\nf) Warum ist der Mittelwert für $\\alpha_{\\mathrm{Str}}$ nur eine Näherung, und wann ist das Blech in Wirklichkeit schneller als berechnet? (2 P)",
+     "ergebnis": "a) $\\alpha_{\\mathrm{Str}}=7{,}06$, gesamt $17{,}1\\,\\mathrm{W/(m^2\\,K)}$\nb) $Bi=1{,}9\\cdot10^{-3}\\ll 0{,}1$\nd) $t=1499\\,\\mathrm{s}$, rund 25 min\ne) 43 min",
+     "loesung": [
+      {
+       "titel": "a) Übergangskoeffizient der Strahlung (3 P)",
+       "text": "Das Blech ist klein gegen die Halle, also $\\varepsilon_{12}=\\varepsilon $ und $C_{12}=5{,}67\\cdot 0{,}85=4{,}82\\,\\mathrm{W/(m^2\\,K^4)}$ (1 P).\n\n$T_1/100=3{,}681$ (95 °C) und $T_2/100=2{,}931$ (20 °C):\n\n$$\\alpha_{\\mathrm{Str}}=\\frac{4{,}82}{100}\\cdot 6{,}613\\cdot (13{,}55+8{,}59)$$\n\n$$\\alpha_{\\mathrm{Str}}=7{,}06\\,\\mathrm{W/(m^2\\,K)}$$\n\n(1 P) Konvektion und Strahlung laufen parallel, also addieren (1 P):\n\n$$\\alpha_{\\mathrm{ges}}=10+7{,}06=17{,}1\\,\\mathrm{W/(m^2\\,K)}$$"
+      },
+      {
+       "titel": "b) Biot-Zahl (2 P)",
+       "text": "Beidseitige Kühlung: Länge ist die **halbe** Dicke. Im Nenner steht $\\lambda $ des **Stahls**.\n\n$$Bi=\\frac{\\alpha_{\\mathrm{ges}}\\cdot \\delta /2}{\\lambda}=\\frac{17{,}1\\cdot 0{,}005}{45}=1{,}9\\cdot10^{-3}$$\n\nViel kleiner als 0,1. Der Widerstand im Blech ist gegen den Übergang außen bedeutungslos. Das Blech ist innen überall gleich warm und darf wie ein durchmischter Behälter gerechnet werden."
+      },
+      {
+       "titel": "c) Bilanz und DGL (5 P)",
+       "text": "Bilanzraum: das ganze Blech. Nichts strömt, nichts wird erzeugt, nur Wärme geht ab (Skizze: Rechteck, links und rechts je ein Pfeil $\\dot{Q}$):\n\n$$\\begin{aligned}\\frac{dU}{dt}&=-\\dot{Q}_{\\mathrm{links}}-\\dot{Q}_{\\mathrm{rechts}}\\\\&=-2\\cdot \\alpha_{\\mathrm{ges}}\\cdot A\\cdot (\\vartheta -\\vartheta_U)\\end{aligned}$$\n\nMit $U=\\rho A\\delta c\\cdot \\vartheta $ kürzt sich $A$:\n\n$$\\frac{d\\vartheta}{dt}=-\\frac{2\\alpha_{\\mathrm{ges}}}{\\rho c\\delta}(\\vartheta -\\vartheta_U)$$\n\nMit $\\theta =\\vartheta -\\vartheta_U$ und Trennung der Variablen:\n\n$$\\int_{\\theta_0}^{\\theta}\\frac{d\\theta}{\\theta}=-\\frac{1}{\\tau}\\int_0^tdt\\quad\\Rightarrow \\quad \\theta =\\theta_0e^{-t/\\tau}$$\n\n$$\\tau =\\frac{\\rho c\\delta}{2\\alpha_{\\mathrm{ges}}}=\\frac{7850\\cdot 470\\cdot 0{,}01}{2\\cdot 17{,}1}=1081\\,\\mathrm{s}$$\n\nPunkte: Bilanz 2, beide Seiten 1, Lösung 1, $\\tau $ 1."
+      },
+      {
+       "titel": "d) Zeit (1 P)",
+       "text": "$$t=\\tau \\cdot \\ln\\frac{140-20}{50-20}=1081\\cdot \\ln 4=1499\\,\\mathrm{s}$$\n\nRund **25 Minuten**."
+      },
+      {
+       "titel": "e) Ohne Strahlung (1 P)",
+       "text": "$$\\tau =\\frac{7850\\cdot 470\\cdot 0{,}01}{2\\cdot 10}=1845\\,\\mathrm{s},\\quad t=2557\\,\\mathrm{s}$$\n\n43 Minuten, also 71 % länger. Strahlung zu vergessen, ist hier ein grober Fehler, weil $\\alpha $ in ruhender Luft klein ist."
+      },
+      {
+       "titel": "f) Genauigkeit (2 P)",
+       "text": "$\\alpha_{\\mathrm{Str}}$ hängt von $T$ ab: am Anfang (140 °C) 8,74, am Ende (50 °C) 5,65 W/(m² K). Mit einem festen Wert macht man aus der $T^4$-Gleichung eine lineare DGL (1 P).\n\n**Am Anfang** kühlt das Blech schneller ab als berechnet, gegen Ende langsamer (1 P). Die Fehler heben sich fast auf: Die genaue Rechnung mit $T^4$ gibt 1529 s."
+      },
+      {
+       "titel": "Verknüpfung und Fallen",
+       "text": "Strahlung + Biot-Zahl + „Kalter Kaffee“. So könnte Strahlung auch für Modul D in Teil 2 auftauchen: als zusätzlicher Parallelweg in einer bekannten Bilanz.\n\n**Typisch falsch:** Nur eine Seite kühlen lassen. $\\delta $ statt $\\delta /2$ in der Biot-Zahl. $\\alpha_{\\mathrm{Str}}$ in Reihe statt parallel schalten."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Hohlwand: zwei Wege parallel, dann DGL",
+     "aufgabe": "Ein zylindrischer Milchtank aus Edelstahl hat eine doppelte Wand mit Luftspalt. Die Milch ist ideal durchmischt und hat anfangs 65 °C. Die innere Wand hat Milchtemperatur, die äußere Wand 20 °C. Boden und Deckel sind ideal gedämmt. Im engen Spalt steht die Luft still.\n\n**Daten**\n\n| Größe | Wert |\n|---|---|\n| innere Spaltwand | $r_i=0{,}40\\,\\mathrm{m}$ |\n| äußere Spaltwand | $r_a=0{,}44\\,\\mathrm{m}$ |\n| Füllhöhe = Spalthöhe | $H=1{,}0\\,\\mathrm{m}$ |\n| Wärmeleitfähigkeit Luft | $\\lambda =0{,}028\\,\\mathrm{W/(m\\,K)}$ |\n| Emissionsgrad beider Wände | $\\varepsilon =0{,}25$ |\n| Milch | $\\rho =1030\\,\\mathrm{kg/m^3}$, $c=3900\\,\\mathrm{J/(kg\\,K)}$ |\n| Strahlungskonstante | $C_S=5{,}67\\,\\mathrm{W/(m^2\\,K^4)}$ |\n\na) Auf welchen Wegen kommt Wärme durch den Spalt? Zeichne das Ersatzschaltbild. (2 P)\n\nb) Berechne den Wärmestrom durch Leitung. (2 P)\n\nc) Berechne den Wärmestrom durch Strahlung. (4 P)\n\nd) Stelle die Energiebilanz für die Milch auf, leite $\\vartheta (t)$ her und berechne die Temperatur nach 12 h. Fasse den Verlust dazu mit einem konstanten Wert $kA=\\dot{Q}_0/(\\vartheta_0-\\vartheta_a)$ zusammen. (6 P)\n\ne) Was bringt mehr: den Spalt luftleer zu pumpen oder die Wände zu versilbern ($\\varepsilon =0{,}04$)? (2 P)\n\nf) Bei einem breiteren Spalt beginnt die Luft zu zirkulieren, $\\alpha =4\\,\\mathrm{W/(m^2\\,K)}$ an beiden Wänden. Wie groß ist dann der Wärmestrom, der durch die Luft geht? (2 P)",
+     "ergebnis": "b) $\\dot{Q}_L=83{,}1\\,\\mathrm{W}$\nc) $\\dot{Q}_S=121\\,\\mathrm{W}$\nd) $\\vartheta (12\\,\\mathrm{h})=60{,}8\\,\\mathrm{^{\\circ}C}$\ne) versilbern: 100 W, Vakuum: 121 W Restverlust\nf) 237 W statt 83 W",
+     "loesung": [
+      {
+       "titel": "a) Zwei parallele Wege (2 P)",
+       "text": "![Leitung und Strahlung parallel durch den Spalt](img/er2-hohlwand.svg)\n\n- **Leitung** durch die ruhende Luft\n- **Strahlung** von Wand zu Wand (Luft lässt sie durch)\n\nBeide verbinden dieselben zwei Temperaturen, also **parallel**: Die Ströme addieren sich. In Reihe wären sie, wenn die Wärme erst durch das eine und dann durch das andere müsste."
+      },
+      {
+       "titel": "b) Leitung (2 P)",
+       "text": "Zylinderspalt, logarithmisches Profil:\n\n$$\\begin{aligned}\\dot{Q}_L&=\\frac{2\\pi \\lambda H(\\vartheta_i-\\vartheta_a)}{\\ln(r_a/r_i)}=\\frac{2\\pi \\cdot 0{,}028\\cdot 1\\cdot 45}{\\ln 1{,}1}\\\\&=83{,}1\\,\\mathrm{W}\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Strahlung (4 P)",
+       "text": "Körper 1 (innen) steckt in Körper 2 (außen), $A_i/A_a=r_i/r_a$ (2 P):\n\n$$\\begin{aligned}\\varepsilon_{12}&=\\frac{1}{\\frac{1}{\\varepsilon}+\\frac{r_i}{r_a}\\left(\\frac{1}{\\varepsilon}-1\\right)}=\\frac{1}{4+0{,}909\\cdot 3}\\\\&=0{,}149\\end{aligned}$$\n\nBezugsfläche ist die **innere**: $A_i=2\\pi r_iH=2{,}51\\,\\mathrm{m^2}$. In Kelvin:\n\n$$\\left(\\frac{338{,}15}{100}\\right)^4=130{,}7,\\quad\\left(\\frac{293{,}15}{100}\\right)^4=73{,}9$$\n\n$$\\dot{Q}_S=5{,}67\\cdot 0{,}149\\cdot 2{,}51\\cdot 56{,}9=121\\,\\mathrm{W}$$\n\n(2 P) Die Strahlung überträgt mehr als die Leitung, obwohl nur 65 °C herrschen."
+      },
+      {
+       "titel": "d) Energiebilanz und Lösung (6 P)",
+       "text": "Bilanzraum: die Milch. Kein Zulauf, keine Quelle, Wärme geht nur durch den Mantel (1 P):\n\n$$\\frac{dU}{dt}=-\\dot{Q}\\quad\\Rightarrow \\quad Mc\\frac{d\\vartheta}{dt}=-kA(\\vartheta -\\vartheta_a)$$\n\nZusammengefasster Verlust (1 P):\n\n$$kA=\\frac{83{,}1+120{,}5}{45}=4{,}52\\,\\mathrm{W/K}$$\n\nMasse: $M=1030\\cdot \\pi \\cdot 0{,}4^2\\cdot 1=518\\,\\mathrm{kg}$ (1 P).\n\nTrennung der Variablen mit $\\theta =\\vartheta -\\vartheta_a$ (1 P):\n\n$$\\begin{aligned}&\\theta (t)=\\theta_0e^{-t/\\tau},\\\\&\\tau =\\frac{Mc}{kA}=\\frac{518\\cdot 3900}{4{,}52}=446\\,305\\,\\mathrm{s}\\end{aligned}$$\n\nNach 12 h = 43 200 s (2 P):\n\n$$\\vartheta =20+45\\cdot e^{-43\\,200/446\\,305}=60{,}8\\,\\mathrm{^{\\circ}C}$$\n\nNur 4,2 K in 12 Stunden. $\\alpha_{\\mathrm{Str}}$ sinkt etwas mit der Temperatur, der wahre Wert liegt also minimal höher."
+      },
+      {
+       "titel": "e) Vakuum oder Silber? (2 P)",
+       "text": "- **Vakuum:** Leitung fällt weg, es bleiben 121 W.\n- **Versilbern:** $\\varepsilon_{12}=0{,}0214$, Strahlung nur noch 17 W, Leitung bleibt. Zusammen 100 W.\n\n**Versilbern bringt mehr**, weil die Strahlung der größere Teil ist. Immer beim stärkeren Weg ansetzen. Beides zusammen gibt eine Thermoskanne mit nur 17 W."
+      },
+      {
+       "titel": "f) Zirkulierende Luft (2 P)",
+       "text": "Jetzt wird die Wärme an der inneren Wand an die Luft übergeben und an der äußeren wieder abgegeben: **zwei Übergänge in Reihe**.\n\n$$\\dot{Q}=\\frac{45}{\\frac{1}{\\alpha A_i}+\\frac{1}{\\alpha A_a}}=\\frac{45}{\\frac{1}{4\\cdot 2{,}51}+\\frac{1}{4\\cdot 2{,}76}}=237\\,\\mathrm{W}$$\n\nFast dreimal so viel wie durch ruhende Luft. Ein breiter Spalt dämmt also nicht automatisch besser. Deshalb füllt man ihn mit Schaum: Die Luft kann nicht strömen und die Strahlung wird abgeschirmt."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Zylinder-Leitung + Strahlung zwischen zwei Flächen + Parallelschaltung + Abkühl-DGL.\n\n**Typisch falsch:** Leitung und Strahlung in Reihe schalten. $\\varepsilon_{12}$ mit umgekehrtem Flächenverhältnis. $A_a$ als Bezugsfläche. $\\varepsilon_{12}=\\varepsilon =0{,}25$ setzen, dann wird die Strahlung 68 % zu groß."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Himmelsstrahlung: kälter als die Luft",
+     "aufgabe": "In der persischen Wüste wurde schon vor 2000 Jahren Eis gemacht, obwohl die Luft nachts über 0 °C blieb. Ein flaches Becken mit 3 cm Wasser (12 °C) steht nachts unter klarem Himmel. Der Boden ist gedämmt. Die Luft hat 4 °C, der Himmel wirkt wie eine schwarze Fläche mit −25 °C.\n\n**Annahmen:** Wasser bis zum Gefrieren ideal durchmischt, Verdunstung vernachlässigt, Stoffwerte konstant.\n\n**Daten:** $\\alpha =5\\,\\mathrm{W/(m^2\\,K)}$ (windstill), $\\varepsilon =0{,}95$, $C_S=5{,}67\\,\\mathrm{W/(m^2\\,K^4)}$, Wasser $\\rho =1000\\,\\mathrm{kg/m^3}$, $c=4200\\,\\mathrm{J/(kg\\,K)}$, Eis $\\rho_E=917\\,\\mathrm{kg/m^3}$, Schmelzwärme $\\Delta h_s=334\\,\\mathrm{kJ/kg}$\n\na) Skizziere das Becken mit allen Wärmeströmen und stelle die Energiebilanz je m² auf. In welche Richtung geht die Konvektion, wenn das Wasser 0 °C hat? (4 P)\n\nb) Berechne $\\alpha_{\\mathrm{Str}}$ zwischen Wasser (Ansatz 0 °C) und Himmel. (2 P)\n\nc) Leite die DGL her. Welche Endtemperatur würde das Wasser ohne Gefrieren erreichen? Gib $\\vartheta (t)$ an. (5 P)\n\nd) Nach wie vielen Stunden sind 0 °C erreicht? (2 P)\n\ne) Die Nacht dauert 12 Stunden. Wie dick wird die Eisschicht? (3 P)\n\nf) Bis zu welcher Lufttemperatur kann überhaupt Eis entstehen? (1 P)",
+     "ergebnis": "b) $\\alpha_{\\mathrm{Str}}=3{,}82\\,\\mathrm{W/(m^2\\,K)}$\nc) Endwert $-8{,}57\\,\\mathrm{^{\\circ}C}$\nd) 3,5 h\ne) rund 8 mm\nf) bis etwa 19 °C",
+     "loesung": [
+      {
+       "titel": "a) Skizze und Energiebilanz (4 P)",
+       "text": "![Wasserbecken mit Konvektion und Himmelsstrahlung](img/er2-eisbecken.svg)\n\n$$\\frac{dU}{dt}=-\\dot{Q}_{\\mathrm{Konv}}-\\dot{Q}_{\\mathrm{Str}}$$\n\n$$\\rho c\\delta \\frac{d\\vartheta}{dt}=-\\alpha (\\vartheta -\\vartheta_L)-\\alpha_{\\mathrm{Str}}(\\vartheta -\\vartheta_H)$$\n\n**Zwei verschiedene Umgebungstemperaturen:** Konvektion geht an die Luft (4 °C), Strahlung an den Himmel (−25 °C).\n\nBei 0 °C ist das Wasser kälter als die Luft. Dann ist $\\dot{Q}_{\\mathrm{Konv}}$ negativ: Die Luft **heizt** das Wasser. Nur die Strahlung kühlt noch.\n\nPunkte: Skizze 1, Bilanz 1, beide Ansätze 1, Richtung 1."
+      },
+      {
+       "titel": "b) Strahlung linearisieren (2 P)",
+       "text": "Der Himmel umschließt die Fläche, also $\\varepsilon_{12}=\\varepsilon $ und $C_{12}=5{,}67\\cdot 0{,}95=5{,}39$. Kelvin: $273{,}15$ und $248{,}15$.\n\n$$\\alpha_{\\mathrm{Str}}=0{,}0539\\cdot 5{,}213\\cdot (7{,}46+6{,}16)$$\n\n$$\\alpha_{\\mathrm{Str}}=3{,}82\\,\\mathrm{W/(m^2\\,K)}$$"
+      },
+      {
+       "titel": "c) DGL und Endtemperatur (5 P)",
+       "text": "Nach $\\vartheta $ sortieren:\n\n$$\\frac{d\\vartheta}{dt}=-\\frac{\\alpha +\\alpha_{\\mathrm{Str}}}{\\rho c\\delta}\\cdot \\vartheta +\\frac{\\alpha \\vartheta_L+\\alpha_{\\mathrm{Str}}\\vartheta_H}{\\rho c\\delta}$$\n\nInhomogen mit konstantem Störglied. Endwert aus $d\\vartheta /dt=0$: das mit den $\\alpha $ **gewichtete Mittel** beider Temperaturen.\n\n$$\\begin{aligned}\\vartheta^*&=\\frac{\\alpha \\vartheta_L+\\alpha_{\\mathrm{Str}}\\vartheta_H}{\\alpha +\\alpha_{\\mathrm{Str}}}=\\frac{5\\cdot 4+3{,}82\\cdot (-25)}{8{,}82}\\\\&=-8{,}57\\,\\mathrm{^{\\circ}C}\\end{aligned}$$\n\n(2 P) Kälter als die Luft! Mit $\\theta =\\vartheta -\\vartheta^*$ gilt $d\\theta /dt=-\\theta /\\tau $, also\n\n$$\\vartheta (t)=\\vartheta^*+(\\vartheta_0-\\vartheta^*)e^{-t/\\tau}$$\n\n$$\\begin{aligned}\\tau &=\\frac{\\rho c\\delta}{\\alpha +\\alpha_{\\mathrm{Str}}}=\\frac{1000\\cdot 4200\\cdot 0{,}03}{8{,}82}\\\\&=14\\,279\\,\\mathrm{s}\\end{aligned}$$\n\n(3 P für Umformung, Lösung, $\\tau $)"
+      },
+      {
+       "titel": "d) Zeit bis 0 °C (2 P)",
+       "text": "$$\\begin{aligned}t&=\\tau \\ln\\frac{12-\\vartheta^*}{0-\\vartheta^*}=14\\,279\\cdot \\ln\\frac{20{,}6}{8{,}57}\\\\&=12\\,504\\,\\mathrm{s}\\end{aligned}$$\n\nRund **3,5 Stunden**."
+      },
+      {
+       "titel": "e) Eisdicke (3 P)",
+       "text": "Beim Gefrieren bleibt die Oberfläche bei 0 °C. Der Wärmestrom ist dann konstant (1 P):\n\n$$\\begin{aligned}\\dot{q}&=\\alpha_{\\mathrm{Str}}\\cdot 25-\\alpha \\cdot 4=95{,}6-20\\\\&=75{,}6\\,\\mathrm{W/m^2}\\end{aligned}$$\n\nDie Luft liefert 20 W/m² nach, der Rest muss aus dem Gefrieren kommen. Übrige Zeit: $12-3{,}5=8{,}5$ h (1 P).\n\n$$\\begin{aligned}s&=\\frac{\\dot{q}\\cdot t}{\\rho_E\\cdot \\Delta h_s}=\\frac{75{,}6\\cdot 30\\,696}{917\\cdot 334\\,000}\\\\&=7{,}6\\cdot10^{-3}\\,\\mathrm{m}\\end{aligned}$$\n\nAlso etwa **8 mm** Eis pro Nacht (1 P). Die dünne Eisschicht selbst bremst den Wärmestrom kaum, ihr Leitwiderstand ist viel kleiner als der Übergang an die Luft."
+      },
+      {
+       "titel": "f) Grenze der Lufttemperatur (1 P)",
+       "text": "Eis gibt es nur, wenn $\\vartheta^*<0$ ist. Grenzfall $\\vartheta^*=0$:\n\n$$\\begin{aligned}&\\alpha \\cdot \\vartheta_L=\\alpha_{\\mathrm{Str}}\\cdot 25\\\\&\\Rightarrow\\;\\vartheta_L=\\frac{3{,}82\\cdot 25}{5}=19\\,\\mathrm{^{\\circ}C}\\end{aligned}$$\n\nDas gilt nur bei Windstille. Mit Wind ist $\\alpha $ leicht viermal so groß, dann dürfte die Luft höchstens 5 °C haben. Deshalb standen hohe Mauern um die Becken."
+      },
+      {
+       "titel": "Welche Themen hier zusammenspielen",
+       "text": "Strahlung + Konvektion mit zwei Umgebungstemperaturen + inhomogene DGL + Schmelzenergie. Dasselbe Prinzip erklärt die vereiste Autoscheibe bei +3 °C.\n\n**Plausibel:** Die Verdunstung haben wir weggelassen. Sie würde zusätzlich kühlen, das Eis käme also eher früher.\n\n**Typisch falsch:** Beide Ströme auf dieselbe Umgebung beziehen. $\\vartheta^*$ muss zwischen −25 und 4 °C liegen, sonst ist ein Vorzeichen falsch. Nach Erreichen von 0 °C einfach mit der e-Funktion weiterrechnen."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

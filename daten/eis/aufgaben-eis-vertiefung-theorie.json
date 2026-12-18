@@ -1,0 +1,2016 @@
+{
+ "art": "aufgaben",
+ "id": "eis-vertiefung-theorie",
+ "name": "Teil 1: Vertiefung",
+ "reihenfolge": 2,
+ "typen": [
+  {
+   "id": "ET21",
+   "titel": "Instationäre Profile zeichnen",
+   "gruppe": "Teil 1: Vertiefung",
+   "info": "10 von 10 Klausuren · Ø 7 P",
+   "rezept": "EZ41",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Standard: RB 3. Art links, 1. Art rechts",
+     "aufgabe": "Eine ebene Gelschicht ($0 \\le x \\le L$) ist zu Beginn überall gleich stark mit einem Duftstoff A beladen: $c_{A0}$. Ab $t = 0$ strömt **links** Luft vorbei. Im Kern der Strömung ist die Konzentration $c_{A\\infty} < c_{A0}$, der Stoffübergangskoeffizient $\\beta$ ist endlich. **Rechts** grenzt die Schicht an einen Vorrat, der dort die Konzentration dauerhaft auf $c_{A0}$ hält. Im Gel findet reine Diffusion statt ($D$ konstant), an der linken Oberfläche gibt es keinen Konzentrationssprung.\n\na) Gib die Anfangsbedingung und beide Randbedingungen an und nenne jeweils die Art. (3 P)\n\nb) Zeichne die Profile für $t_0 = 0 < t_1 < t_2 < t \\to \\infty$. Bei $t_1$ soll die Annahme „halbunendlich“ noch gelten, bei $t_2$ nicht mehr. Achte auf die Steigungen an der linken Oberfläche. (5 P)\n\n\n![Leeres Diagramm: Fluid, Körper, Wand](img/evt-21-01-leer.svg)",
+     "ergebnis": "a) $c_A(x,0)=c_{A0}$; rechts 1. Art $c_A(L,t)=c_{A0}$; links 3. Art mit $\\beta$. b) Waagerechte, zwei gekrümmte Kurven, am Ende eine Gerade. Alle Randtangenten laufen durch den Punkt $c_{A\\infty}$ im Abstand $D/\\beta$ links vor der Oberfläche.",
+     "loesung": [
+      {
+       "titel": "a) Anfangsbedingung",
+       "text": "Die Anfangsbedingung sagt, wie es **überall im Körper** zum Zeitpunkt null aussieht:\n\n$$c_A(x,\\,t=0) = c_{A0}$$\n\nDu brauchst genau eine davon, weil die Diffusionsgleichung die Zeit nur einmal ableitet."
+      },
+      {
+       "titel": "a) Rechts: Randbedingung 1. Art",
+       "text": "Nach dem Ort wird zweimal abgeleitet, also brauchst du zwei Randbedingungen. Rechts ist der **Wert** selbst fest vorgegeben. Das ist die 1. Art:\n\n$$c_A(x=L,\\,t) = c_{A0}$$"
+      },
+      {
+       "titel": "a) Links: Randbedingung 3. Art",
+       "text": "Links kennst du weder den Wert noch die Steigung. Du weißt nur: Was durch Diffusion an der Oberfläche ankommt, trägt die Luft mit $\\beta$ weg. Das ist die 3. Art.\n\nSchreib sie so auf, dass beide Seiten **in dieselbe Richtung** zählen, hier in $+x$-Richtung (aus der Luft in das Gel):\n\n$$-D\\,\\frac{\\partial c_A}{\\partial x}\\bigg|_{x=0} = \\beta\\,\\big(c_{A\\infty} - c_A(0,t)\\big)$$\n\nKontrolle mit dem Bild: Das Gel gibt ab, also steigt $c_A$ nach rechts an, die linke Seite ist negativ. Rechts steht $c_{A\\infty} - c_A(0,t)$, auch negativ. Passt.\n\nOft liest man die Klammer andersherum. Das stimmt nur, wenn die Ableitung nach **außen** (hier nach $-x$) gemeint ist."
+      },
+      {
+       "titel": "b) Feste Punkte zuerst",
+       "text": "1. $t_0$: Waagerechte auf $c_{A0}$.\n2. Rechts enden **alle** Kurven auf $c_{A0}$ (1. Art).\n3. Links: Aus der 3. Art folgt ein fester Hilfspunkt. Stellst du sie nach der Steigung um, steht da\n\n$$\\frac{\\partial c_A}{\\partial x}\\bigg|_{0} = \\frac{c_A(0,t) - c_{A\\infty}}{D/\\beta}$$\n\nDas ist ein Steigungsdreieck: Höhe $c_A(0,t)-c_{A\\infty}$, Breite $D/\\beta$. Die Tangente am Rand trifft also die Linie $c_{A\\infty}$ immer im Abstand $D/\\beta$ **vor** der Oberfläche, egal zu welcher Zeit. Zeichne diesen Punkt zuerst."
+      },
+      {
+       "titel": "b) Die Kurven",
+       "text": "- $t_1$: Nur links ist die Konzentration abgesunken. Rechts liegt die Kurve noch auf $c_{A0}$, deshalb „halbunendlich“: Die Störung hat die andere Seite noch nicht erreicht.\n- $t_2$: Überall gekrümmt. Der Randwert ist weiter gesunken, also ist auch die Randsteigung kleiner.\n- $t \\to \\infty$: Keine Quelle, ebene Schicht, stationär: Das Profil ist eine **Gerade**. Sie verbindet den rechten Punkt $c_{A0}$ mit dem linken Randwert, und ihre Verlängerung geht durch den Hilfspunkt.\n\n![Musterskizze mit Hilfspunkt](img/evt-21-01.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein (5 P)",
+       "text": "- $t_0$: waagerecht auf $c_{A0}$ (1 P)\n- $t_1$: nur links abgesunken, rechts noch $c_{A0}$ (1 P)\n- $t_2$: im ganzen Körper gekrümmt, rechts $c_{A0}$ (1 P)\n- $t\\to\\infty$: Gerade, links höher als $c_{A\\infty}$ (1 P)\n- Randsteigungen passen zusammen: Tangenten durch einen Punkt, mit der Zeit flacher (1 P)"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Randwert links sofort auf $c_{A\\infty}$ gesetzt. Das wäre die 1. Art ($\\beta \\to \\infty$).\n- Endzustand waagerecht gezeichnet. Das passiert nur, wenn eine Seite dicht ist oder beide Seiten denselben Wert wollen.\n- Kurven kreuzen sich links: Dann stimmen die Steigungen nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Gespiegelt, mit Zahlen und Lineal",
+     "aufgabe": "Eine 10 cm dicke Platte ($\\lambda = 0{,}4\\ \\mathrm{W/(mK)}$) hat überall 20 °C. Ab $t=0$ strömt **rechts** Wasser mit 80 °C vorbei, $\\alpha = 8\\ \\mathrm{W/(m^2K)}$. Die **linke** Seite wird dauerhaft auf 20 °C gehalten. Keine Quellen, ebene Platte.\n\na) Schreib beide Randbedingungen mit Art auf. (2 P)\n\nb) Bestimme ohne Taschenrechner die Oberflächentemperatur rechts für $t \\to \\infty$. (2 P)\n\nc) Zeichne $t_0$, $t_1$ (halbunendlich gilt noch), $t_2$ und $t\\to\\infty$ in das Diagramm. (4 P)\n\n\n![Leeres Diagramm mit Temperaturskala](img/evt-21-02-leer.svg)",
+     "ergebnis": "b) $\\vartheta_O = 60\\,°\\mathrm{C}$. c) Endgerade von (0 cm | 20 °C) nach (10 cm | 60 °C), verlängert durch (15 cm | 80 °C).",
+     "loesung": [
+      {
+       "titel": "a) Randbedingungen",
+       "text": "Links ist der Wert fest, also **1. Art**:\n\n$$\\vartheta(0,t) = 20\\,°\\mathrm{C}$$\n\nRechts liegt ein Fluid mit endlichem $\\alpha$, also **3. Art**. Das Fluid liegt rechts, die Normale aus dem Körper heraus zeigt in $+x$, deshalb ohne Vorzeichenwechsel:\n\n$$-\\lambda\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{L} = \\alpha\\,\\big(\\vartheta(L,t) - \\vartheta_\\infty\\big)$$\n\nKontrolle: Die Platte wird wärmer, $\\vartheta$ steigt nach rechts, linke Seite negativ. $\\vartheta(L) < 80\\,°\\mathrm{C}$, rechte Seite auch negativ."
+      },
+      {
+       "titel": "b) Hilfspunkt bestimmen",
+       "text": "Der feste Punkt liegt im Abstand $\\lambda/\\alpha$ **außerhalb** der Oberfläche auf der Höhe der Fluidtemperatur:\n\n$$\\frac{\\lambda}{\\alpha} = \\frac{0{,}4}{8}\\,\\mathrm{m} = 0{,}05\\ \\mathrm{m} = 5\\ \\mathrm{cm}$$\n\nAlso bei $x = 15$ cm und 80 °C."
+      },
+      {
+       "titel": "b) Endtemperatur mit der Geraden",
+       "text": "Stationär ist das Profil eine Gerade. Sie startet links bei 20 °C und läuft verlängert durch den Hilfspunkt. Von 0 bis 15 cm steigt sie um 60 K, das sind 4 K je cm. An der Oberfläche bei 10 cm:\n\n$$\\vartheta(L) = 20 + 4\\cdot 10 = 60\\,°\\mathrm{C}$$\n\nProbe über die Ströme: Leitung $0{,}4\\cdot 40/0{,}1 = 160\\ \\mathrm{W/m^2}$, Übergang $8\\cdot(80-60) = 160\\ \\mathrm{W/m^2}$. Gleich, wie es stationär sein muss."
+      },
+      {
+       "titel": "c) Musterskizze",
+       "text": "Erst den Hilfspunkt (15 cm | 80 °C) setzen, dann die Endgerade mit dem Lineal, dann $t_1$ und $t_2$ so, dass ihre Randtangenten ebenfalls durch den Hilfspunkt gehen.\n\n![Musterskizze mit Hilfspunkt bei 15 cm](img/evt-21-02.svg)"
+      },
+      {
+       "titel": "c) Muss erkennbar sein (4 P)",
+       "text": "- $t_0$ waagerecht auf 20 °C, alle Kurven links bei 20 °C (1 P)\n- $t_1$: nur rechts erwärmt, links noch waagerecht auf 20 °C (1 P)\n- $t_2$: gekrümmt, zwischen $t_1$ und Endgerade, Öffnung nach oben (1 P)\n- Endgerade auf 60 °C, Randtangenten durch (15 cm | 80 °C) (1 P)"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Endgerade bis 80 °C gezogen. Die Oberfläche erreicht die Wassertemperatur hier nie, weil links dauernd Wärme abfließt.\n- $\\lambda/\\alpha$ in Metern gelassen und ins cm-Diagramm 0,05 eingetragen."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "RB 1. Art und isolierte Rückseite",
+     "aufgabe": "Eine ebene Wand hat überall die Temperatur $\\vartheta_0$. Bei $t=0$ springt die linke Oberfläche auf $\\vartheta_S > \\vartheta_0$ und bleibt dort. Die rechte Seite ist perfekt isoliert.\n\na) Wie lauten die Randbedingungen links und rechts? (2 P)\n\nb) Zeichne die Profile für $t_0$, $t_1$ (früh), $t_2$ (spät) und $t\\to\\infty$. (4 P)\n\n\n![Leeres Diagramm: Wand, rechts isoliert](img/evt-21-03-leer.svg)",
+     "ergebnis": "a) links $\\vartheta=\\vartheta_S$ (1. Art), rechts $\\partial\\vartheta/\\partial x = 0$ (2. Art mit Strom null). b) Alle Kurven starten links bei $\\vartheta_S$, enden rechts waagerecht; Ende: überall $\\vartheta_S$.",
+     "loesung": [
+      {
+       "titel": "a) Links und rechts",
+       "text": "Links ist der Wert fest (1. Art):\n\n$$\\vartheta(0,t) = \\vartheta_S$$\n\nRechts geht keine Wärme durch. Nach Fourier ist der Strom $-\\lambda\\,\\partial\\vartheta/\\partial x$. Er ist nur null, wenn die Steigung null ist (2. Art mit dem Wert null, „adiabat“):\n\n$$\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{L} = 0$$\n\nIn der Skizze heißt das: Jede Kurve kommt rechts **waagerecht** an."
+      },
+      {
+       "titel": "b) Kurven",
+       "text": "- $t_0$: waagerecht auf $\\vartheta_0$ (mit Sprung am linken Rand).\n- $t_1$: steil am linken Rand, läuft im Inneren auf $\\vartheta_0$ aus. Die Rückseite merkt noch nichts.\n- $t_2$: Auch die Rückseite ist wärmer als $\\vartheta_0$. Trotzdem endet die Kurve dort waagerecht.\n- $t\\to\\infty$: Links kommt Wärme herein, rechts kann keine heraus. Es fließt erst dann nichts mehr, wenn überall $\\vartheta_S$ herrscht.\n\n![Musterskizze](img/evt-21-03.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein (4 P)",
+       "text": "- $t_0$ waagerecht auf $\\vartheta_0$, $t\\to\\infty$ waagerecht auf $\\vartheta_S$ (1 P)\n- alle Kurven starten links bei $\\vartheta_S$ (1 P)\n- $t_1$ erreicht die Rückseite noch nicht (1 P)\n- $t_2$ kommt rechts waagerecht an und liegt dort über $\\vartheta_0$ (1 P)"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- $t_2$ läuft mit Steigung in die Isolierung. Das hieße, dass dort Wärme durchgeht.\n- Krümmung falsch herum: Beim Erwärmen hängt die Kurve durch (Öffnung nach oben)."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Abkühlen statt Erwärmen, symmetrisch",
+     "aufgabe": "Eine Metallplatte der Dicke $2R$ wird mit der einheitlichen Temperatur $\\vartheta_0$ in stark strömendes kaltes Wasser getaucht. Der Übergang ist so gut, dass beide Oberflächen sofort die Wassertemperatur $\\vartheta_W$ annehmen.\n\na) Welche Art haben die Randbedingungen außen, und was gilt in der Plattenmitte? (2 P)\n\nb) Zeichne $t_0$, $t_1$ (früh), $t_2$ (später), $t\\to\\infty$. (3 P)\n\n\n![Leeres Diagramm: Platte im Wasser](img/evt-21-04-leer.svg)",
+     "ergebnis": "a) außen 1. Art ($\\vartheta = \\vartheta_W$), in der Mitte $\\partial\\vartheta/\\partial x = 0$ (Symmetrie). b) Spiegelsymmetrische Bögen, nach oben gewölbt, Ende: überall $\\vartheta_W$.",
+     "loesung": [
+      {
+       "titel": "a) Außen und in der Mitte",
+       "text": "Außen ist der Wert fest, also auf beiden Seiten **1. Art**: $\\vartheta(0,t) = \\vartheta(2R,t) = \\vartheta_W$.\n\nPlatte und Kühlung sind links und rechts gleich. Deshalb ist auch das Profil spiegelbildlich, und in der Mitte kann keine Wärme von einer Hälfte in die andere fließen:\n\n$$\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{x=R} = 0$$\n\nPraktisch: Du musst nur eine Hälfte überlegen und spiegelst sie."
+      },
+      {
+       "titel": "b) Kurven",
+       "text": "- $t_0$: waagerecht auf $\\vartheta_0$.\n- $t_1$: an beiden Rändern steiler Abfall auf $\\vartheta_W$, in der Mitte noch ein flaches Stück auf $\\vartheta_0$.\n- $t_2$: ein Bogen, dessen Scheitel in der Mitte unter $\\vartheta_0$ liegt, oben waagerecht.\n- $t\\to\\infty$: überall $\\vartheta_W$.\n\nBeim **Abkühlen** ist die Kurve nach oben gewölbt, beim Erwärmen hängt sie durch. Das ist dieselbe Regel: $\\partial\\vartheta/\\partial t = a\\,\\partial^2\\vartheta/\\partial x^2$. Negative Krümmung bedeutet sinkende Temperatur.\n\n![Musterskizze](img/evt-21-04.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein (3 P)",
+       "text": "- Randwerte sofort und immer $\\vartheta_W$ (1 P)\n- $t_1$ mit flachem Stück auf $\\vartheta_0$ in der Mitte, $t_2$ mit waagerechtem Scheitel in der Mitte (1 P)\n- symmetrisch, Endzustand waagerecht auf $\\vartheta_W$ (1 P)"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Dreieck statt Bogen: In der Mitte darf kein Knick sein.\n- Randwerte wandern langsam nach unten. Das wäre die 3. Art."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Fester Wert links, fester Strom rechts",
+     "aufgabe": "Eine homogene ebene Wand (Dicke $L$, konstantes $D$, keine Reaktion) enthält überall $c_{A0}$. Ab $t = 0$ springt die Konzentration links auf den höheren Wert $c_{A,l}$ und bleibt dort. Gleichzeitig wird rechts ein **konstanter** Strom $\\dot n_{A,ab}$ abgezogen.\n\na) Gib Anfangs- und Randbedingungen mit Art an. (3 P)\n\nb) Zeichne $t_0$, $t_1$, $t_2$ und $t\\to\\infty$. (4 P)\n\nc) Wie groß darf $\\dot n_{A,ab}$ höchstens sein, damit die Wand stationär rechts nicht leer läuft? (1 P)\n\n\n![Leeres Diagramm: Wand mit Abstrom rechts](img/evt-21-05-leer.svg)",
+     "ergebnis": "a) rechts 2. Art: $-D\\,\\partial c_A/\\partial x|_L = \\dot n_{A,ab}$. b) Rechts haben alle Kurven ab $t>0$ dieselbe Steigung; Ende: Gerade mit genau dieser Steigung. c) $\\dot n_{A,ab} < D\\,c_{A,l}/L$.",
+     "loesung": [
+      {
+       "titel": "a) Bedingungen",
+       "text": "Anfang: $c_A(x,0) = c_{A0}$.\n\nLinks Wert fest, **1. Art**: $c_A(0,t) = c_{A,l}$.\n\nRechts ist der **Strom** vorgegeben, das ist die **2. Art**. Er fließt in $+x$-Richtung aus der Wand:\n\n$$-D\\,\\frac{\\partial c_A}{\\partial x}\\bigg|_{L} = \\dot n_{A,ab}$$\n\nUmgestellt: Die Steigung am rechten Rand ist $-\\dot n_{A,ab}/D$, also negativ und **zu allen Zeiten gleich**."
+      },
+      {
+       "titel": "b) Kurven",
+       "text": "1. Links Punkt bei $c_{A,l}$ für alle $t>0$.\n2. Rechts bei jeder Kurve dieselbe kurze, fallende Tangente anlegen (parallel verschoben).\n3. $t_1$: Links dringt A ein, rechts ist die Konzentration **unter** $c_{A0}$ gefallen, in der Mitte liegt die Kurve noch auf $c_{A0}$.\n4. $t_2$: Beide Störungen haben sich getroffen.\n5. $t \\to\\infty$: Stationär ist der Strom überall gleich. Es gilt also überall die Steigung $-\\dot n_{A,ab}/D$, und das Profil ist eine Gerade, die links bei $c_{A,l}$ startet.\n\n![Musterskizze mit parallelen Tangenten](img/evt-21-05.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein (4 P)",
+       "text": "- $t_0$ waagerecht, links ab $t>0$ immer $c_{A,l}$ (1 P)\n- rechte Randsteigung negativ und bei allen Kurven gleich (1 P)\n- $t_1$ fällt rechts unter $c_{A0}$ und ist in der Mitte noch unverändert (1 P)\n- Endzustand: Gerade, parallel zu den Randtangenten (1 P)"
+      },
+      {
+       "titel": "c) Grenze für den Abstrom",
+       "text": "Endwert rechts aus der Geraden:\n\n$$c_A(L) = c_{A,l} - \\frac{\\dot n_{A,ab}}{D}\\,L$$\n\nEr muss größer als null bleiben. Daraus folgt $\\dot n_{A,ab} < D\\,c_{A,l}/L$. Mehr kann durch die Wand nicht nachgeliefert werden."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Rechte Randsteigung wird mit der Zeit flacher. Das wäre die 3. Art.\n- Rechts am Anfang waagerecht gezeichnet. Das hieße „kein Strom“."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Heizstrom mit Zahlen, Steigung berechnen",
+     "aufgabe": "Eine 5 cm dicke Platte ($\\lambda = 0{,}5\\ \\mathrm{W/(mK)}$) hat überall 20 °C. Ab $t=0$ gibt rechts eine Heizmatte konstant $\\dot q_H = 200\\ \\mathrm{W/m^2}$ in die Platte. Links hält Kühlwasser die Oberfläche auf 20 °C.\n\na) Randbedingungen mit Art. (2 P)\n\nb) Wie groß ist die Steigung des Profils am rechten Rand in K/cm? (1 P)\n\nc) Zeichne $t_0$, $t_1$, $t_2$ und $t\\to\\infty$ maßstäblich, soweit möglich. (4 P)\n\nd) Was ändert sich am Endzustand, wenn $\\lambda$ doppelt so groß ist? (1 P)\n\n\n![Leeres Diagramm mit Skala](img/evt-21-06-leer.svg)",
+     "ergebnis": "b) $+4$ K/cm zu allen Zeiten $t>0$. c) Endgerade von 20 °C auf 40 °C. d) Steigung halb so groß, rechts nur 30 °C.",
+     "loesung": [
+      {
+       "titel": "a) Randbedingungen",
+       "text": "Links **1. Art**: $\\vartheta(0,t) = 20\\,°\\mathrm{C}$.\n\nRechts **2. Art**: Der Strom ist gegeben. Er fließt in die Platte hinein, also in $-x$-Richtung:\n\n$$-\\lambda\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{L} = -\\dot q_H \\quad\\Rightarrow\\quad \\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{L} = +\\frac{\\dot q_H}{\\lambda}$$\n\nPlausibel: Rechts wird geheizt, also steigt die Temperatur nach rechts."
+      },
+      {
+       "titel": "b) Steigung",
+       "text": "$$\\frac{\\dot q_H}{\\lambda} = \\frac{200}{0{,}5} = 400\\ \\frac{\\mathrm K}{\\mathrm m} = 4\\ \\frac{\\mathrm K}{\\mathrm{cm}}$$\n\nSie gilt für **jede** Kurve ab $t>0$, auch für den Endzustand."
+      },
+      {
+       "titel": "c) Musterskizze",
+       "text": "- Endzustand: Gerade mit 4 K/cm über 5 cm, also $20 + 20 = 40\\,°\\mathrm{C}$ rechts.\n- $t_1$: links und in der Mitte noch 20 °C, nur rechts hochgezogen, Randsteigung schon 4 K/cm.\n- $t_2$: dazwischen, überall gekrümmt (durchhängend, weil sich die Platte erwärmt).\n\n![Musterskizze, parallele Randtangenten](img/evt-21-06.svg)"
+      },
+      {
+       "titel": "c) Muss erkennbar sein (4 P)",
+       "text": "- $t_0$ waagerecht, links immer 20 °C (1 P)\n- Randsteigung rechts bei $t_1$, $t_2$, $t\\to\\infty$ gleich (1 P)\n- $t_1$ ist links noch ungestört (1 P)\n- Endgerade endet bei 40 °C (1 P)"
+      },
+      {
+       "titel": "d) Doppeltes λ",
+       "text": "Der Heizstrom bleibt gleich, die Steigung $\\dot q_H/\\lambda$ halbiert sich auf 2 K/cm. Rechts stellen sich $20 + 2\\cdot 5 = 30\\,°\\mathrm{C}$ ein. Der durchgesetzte Wärmestrom ist derselbe, er ist ja vorgegeben.\n\nBei vorgegebener **Temperatur** wäre es umgekehrt: gleiche Temperaturen, doppelter Strom."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Endzustand waagerecht gezeichnet. Solange geheizt und gekühlt wird, fließt Wärme, also bleibt eine Steigung.\n- K/m und K/cm verwechselt: 400 K/m sind 4 K/cm."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Dichte Nachbarwand = halbe Platte",
+     "aufgabe": "Zwei Wände stehen dicht aneinander, rechts von Wand 2 befindet sich reines Gas A. Am Anfang enthält keine der Wände A. An der Oberfläche von Wand 2 stellt sich sofort die Sättigungskonzentration $c_{A,S}$ ein.\n\na) Welche Eigenschaft muss Wand 1 haben, damit man Wand 2 (Dicke $R$) mit den fertigen Formeln für die **ebene Platte in homogener Umgebung** berechnen darf? Welche Dicke hat die gedachte Platte? (2 P)\n\nb) Gib beide Randbedingungen für Wand 2 an. (2 P)\n\nc) Zeichne die Profile in Wand 2 für $t_0$, $t_1$ (früh), $t_2$ (spät) und $t\\to\\infty$. (4 P)\n\n\n![Leeres Diagramm: Wand 1, Wand 2, Gas A](img/evt-21-07-leer.svg)",
+     "ergebnis": "a) Wand 1 muss für A undurchlässig sein; Wand 2 ist dann die halbe Platte der Dicke $2R$. b) $\\partial c_A/\\partial x|_0 = 0$ und $c_A(R,t)=c_{A,S}$. c) Links waagerechte Tangente, rechts fester Wert.",
+     "loesung": [
+      {
+       "titel": "a) Warum „undurchlässig“?",
+       "text": "Die Formeln für Platte, Zylinder und Kugel setzen eine **symmetrische** Aufnahme voraus. In der Mitte einer solchen Platte fließt nichts, die Steigung ist dort null.\n\nWenn Wand 1 kein A durchlässt, fließt auch bei $x=0$ nichts. Wand 2 merkt keinen Unterschied, ob dort eine dichte Wand steht oder eine gespiegelte zweite Hälfte. Also: Wand 2 = **halbe Platte**, gedachte Gesamtdicke $2R$. In die dimensionslosen Größen gehört dann die **volle** Dicke $R$ von Wand 2."
+      },
+      {
+       "titel": "b) Randbedingungen",
+       "text": "Links dicht (2. Art mit Strom null, gleiche Form wie die Symmetriebedingung):\n\n$$\\frac{\\partial c_A}{\\partial x}\\bigg|_{x=0} = 0$$\n\nRechts fester Wert (1. Art):\n\n$$c_A(x=R,\\,t) = c_{A,S}$$"
+      },
+      {
+       "titel": "c) Kurven",
+       "text": "- $t_0$: null.\n- $t_1$: A ist erst ein Stück von rechts eingedrungen. Links ist noch nichts angekommen.\n- $t_2$: Links liegt die Konzentration über null, die Kurve kommt dort waagerecht an.\n- $t\\to\\infty$: überall $c_{A,S}$. Es gibt keinen Ausgang für A, also füllt sich die Wand.\n\n![Musterskizze](img/evt-21-07.svg)"
+      },
+      {
+       "titel": "c) Muss erkennbar sein (4 P)",
+       "text": "- $t_0$: überall null (1 P)\n- rechts ab $t>0$ immer $c_{A,S}$ (1 P)\n- links waagerechte Tangente, bei $t_2$ über null (1 P)\n- $t\\to\\infty$: waagerecht auf $c_{A,S}$ (1 P)"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Das Profil in Wand 1 fortgesetzt. Dort ist und bleibt $c_A = 0$.\n- Endzustand als Gerade von 0 auf $c_{A,S}$ gezeichnet. Das gehört zu „links wird die Konzentration null gehalten“, nicht zu „links dicht“."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Eine Seite abgeklebt: gleiche Zeit, Faktor 4",
+     "aufgabe": "Zwei gleiche Kunststoffplatten (Dicke $L$, anfangs ohne A) kommen in dieselbe Atmosphäre. An jeder freien Oberfläche herrscht sofort $c_S$. Platte A ist beidseitig offen, bei Platte B ist die rechte Seite mit Alufolie abgeklebt.\n\na) Gib für beide Platten die Bedingung an der Stelle an, an der die Konzentration zuletzt steigt. (2 P)\n\nb) Zeichne in beide Diagramme die Profile zu denselben zwei Zeiten $t_1 < t_2$. Bei $t_1$ soll A die Mitte von Platte A gerade erreichen. (4 P)\n\nc) Platte A hat in der Mitte nach $t_2$ einen bestimmten Wert erreicht. Wie lange braucht Platte B, bis ihre langsamste Stelle denselben Wert hat? Begründe. (2 P)\n\n\n![Zwei leere Diagramme, offen und abgeklebt](img/evt-21-08-leer.svg)",
+     "ergebnis": "a) A: $\\partial c/\\partial x = 0$ bei $x=L/2$; B: $\\partial c/\\partial x = 0$ bei $x=L$. c) $4\\,t_2$, weil der Weg doppelt so lang ist und die Zeit mit dem Quadrat des Weges wächst.",
+     "loesung": [
+      {
+       "titel": "a) Wo steigt es zuletzt?",
+       "text": "Platte A wird von beiden Seiten beladen, die Mitte kommt zuletzt. Dort gilt aus Symmetrie $\\partial c_A/\\partial x = 0$ bei $x = L/2$.\n\nPlatte B wird nur von links beladen. Die Folie ist dicht, also gilt $\\partial c_A/\\partial x = 0$ bei $x=L$. Die dichte Seite übernimmt die Rolle der Mitte.\n\nAn den offenen Seiten gilt jeweils $c_A = c_S$ (1. Art)."
+      },
+      {
+       "titel": "b) Musterskizze",
+       "text": "Wichtig für den Vergleich: Solange die Störung von links die Mitte noch nicht erreicht hat, sieht die linke Hälfte **in beiden Platten gleich** aus. Platte B weiß nicht, ob rechts offen oder abgeklebt ist.\n\nBei $t_2$ haben sich in Platte A die beiden Fronten getroffen und heben die Mitte gemeinsam an. In Platte B ist die Front erst knapp am Ende.\n\n![Musterskizzen im Vergleich](img/evt-21-08.svg)\n\nDie gestrichelte Kurve gehört schon zu Teil c)."
+      },
+      {
+       "titel": "b) Muss erkennbar sein (4 P)",
+       "text": "- A: symmetrisch, beide Ränder auf $c_S$, Mitte waagerecht (1 P)\n- B: links $c_S$, an der Folie waagerecht (1 P)\n- linke Hälfte bei $t_1$ in beiden Diagrammen gleich (1 P)\n- bei $t_2$ liegt A in der Mitte deutlich höher als B an der Folie (1 P)"
+      },
+      {
+       "titel": "c) Faktor 4",
+       "text": "Beide Fälle sind dieselbe Aufgabe mit verschiedener Länge $R$ zwischen offener Seite und Nullgradient:\n\n| | A | B |\n|---|---|---|\n| $R$ | $L/2$ | $L$ |\n\nDas Profil hängt nur von $x/R$ und $t^+ = D\\,t/R^2$ ab. Gleicher Wert an der langsamsten Stelle heißt gleiches $t^+$:\n\n$$\\frac{D\\,t_A}{(L/2)^2} = \\frac{D\\,t_B}{L^2} \\;\\Rightarrow\\; t_B = 4\\,t_A$$\n\nAlso $4\\,t_2$. Das Profil in B zur Zeit $4t_2$ ist das doppelt so breit gezogene halbe Profil von A."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Hier treffen sich drei Themen: Randbedingung „dicht“, Symmetrie und die Regel „Zeit wächst mit dem Quadrat des Weges“. Typischer Fehler: Faktor 2 statt 4, weil man nur an die halbierte Oberfläche denkt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Bestrahlte Wand, Rückseite fest temperiert",
+     "aufgabe": "Eine frei stehende Wand hat morgens überall die Umgebungstemperatur $\\vartheta_U$. Ab $t = 0$ trifft von rechts ein konstanter Strahlungsstrom $\\dot q_S$ auf die Oberfläche und wird dort vollständig absorbiert. Die Luft rechts bleibt im Kern bei $\\vartheta_U$ ($\\alpha$ endlich). Die Rückseite (links) bleibt immer auf $\\vartheta_U$.\n\na) Zeichne $\\vartheta(x)$ in der Wand **und** in der Luft für $t_0$, $t_1$, $t_2$ und $t\\to\\infty$. (6 P)\n\nb) Stelle die Energiebilanz an der bestrahlten Oberfläche auf und gib damit die Oberflächentemperatur für $t \\to\\infty$ an. (3 P)\n\n\n![Leeres Diagramm: Wand und Umgebung](img/evt-21-09-leer.svg)",
+     "ergebnis": "a) Temperaturspitze an der Oberfläche, Rückseite fest $\\vartheta_U$, Ende: Gerade in der Wand, Grenzschicht in der Luft. b) $\\vartheta_O = \\vartheta_U + \\dot q_S/(\\alpha + \\lambda/L)$.",
+     "loesung": [
+      {
+       "titel": "a) Was passiert?",
+       "text": "Die Strahlung wird genau **an der Oberfläche** frei. Von dort geht die Wärme in zwei Richtungen weg: in die Wand (Leitung) und in die Luft (Konvektion). Deshalb liegt das Maximum immer bei $x=L$, und dort hat das Profil eine **Spitze**."
+      },
+      {
+       "titel": "a) Kurven",
+       "text": "- $t_0$: überall $\\vartheta_U$, auch in der Luft.\n- $t_1$: Nur die Wandschicht nahe der Oberfläche ist warm, dahinter noch $\\vartheta_U$. In der Luft eine flache Grenzschicht.\n- $t_2$: Oberfläche wärmer, Profil in der Wand durchhängend.\n- $t\\to\\infty$: In der Wand eine **Gerade** von $\\vartheta_U$ (Rückseite) zur Oberflächentemperatur. In der Luft die Grenzschicht: an der Wand am steilsten, dann waagerecht auf $\\vartheta_U$.\n\n![Musterskizze mit Spitze an der Oberfläche](img/evt-21-09.svg)"
+      },
+      {
+       "titel": "a) Muss erkennbar sein (6 P)",
+       "text": "- $t_0$ waagerecht auf $\\vartheta_U$ in Wand und Luft (1 P)\n- Rückseite bleibt bei allen Kurven auf $\\vartheta_U$ (1 P)\n- $t_1$: Anstieg nur nahe der Oberfläche (1 P)\n- $t\\to\\infty$: Gerade in der Wand, nicht waagerecht (1 P)\n- Luft: Grenzschicht, läuft waagerecht auf $\\vartheta_U$ aus (1 P)\n- Oberflächentemperatur steigt mit der Zeit, beide Gradienten an der Oberfläche passen (1 P)"
+      },
+      {
+       "titel": "b) Bilanz an der Oberfläche",
+       "text": "Die Oberfläche hat keine Masse und kann nichts speichern. Was ankommt, geht sofort weiter:\n\n$$\\dot q_S = \\lambda\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{L} + \\alpha\\,(\\vartheta_O - \\vartheta_U)$$\n\nDer erste Term ist positiv, weil $\\vartheta$ zur Oberfläche hin ansteigt und die Wärme nach links in die Wand fließt."
+      },
+      {
+       "titel": "b) Stationär",
+       "text": "Im Endzustand ist das Profil in der Wand gerade, die Steigung also $(\\vartheta_O-\\vartheta_U)/L$:\n\n$$\\dot q_S = \\Big(\\frac{\\lambda}{L} + \\alpha\\Big)(\\vartheta_O - \\vartheta_U)$$\n\n$$\\vartheta_O = \\vartheta_U + \\frac{\\dot q_S}{\\alpha + \\lambda/L}$$\n\nPlausibel: Ohne Wand ($\\lambda/L \\to 0$) bliebe $\\vartheta_U + \\dot q_S/\\alpha$. Die gekühlte Rückseite hilft, also ist die Oberfläche kühler."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Endzustand in der Wand waagerecht. Das gilt nur bei **isolierter** Rückseite.\n- Profil in der Luft vergessen, obwohl danach gefragt ist.\n- Kein Knick an der Oberfläche: Dann würde dort keine Strahlung ankommen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Bestrahlt, Rückseite isoliert, mit Verfahren",
+     "aufgabe": "Eine Wand (Dicke $L$, $\\lambda$) ist links ideal isoliert. Anfangs hat alles die Temperatur $\\vartheta_U$. Ab $t=0$ trifft rechts ein konstanter Strahlungsstrom $\\dot q_S$ auf und wird an der Oberfläche absorbiert. Gleichzeitig kühlt Luft mit $\\vartheta_U$ und konstantem $\\alpha$.\n\na) Gib beide Randbedingungen der Wand an. (3 P)\n\nb) Zeichne die Profile in Wand und Luft für $t_0$, $t_1$, $t_2$ und $t\\to\\infty$. Markiere, wo die Tangenten in der Luft $\\vartheta_U$ treffen. (5 P)\n\nc) Wohin geht die Strahlungswärme am Anfang, wohin im stationären Zustand? (2 P)\n\nd) Mit welchem Lösungsverfahren bekommst du das Profil für **alle** Zeiten? (1 P)\n\n\n![Leeres Diagramm: isolierte Wand, Luft, Strahlung](img/evt-21-10-leer.svg)",
+     "ergebnis": "a) links $\\partial\\vartheta/\\partial x=0$; rechts $\\dot q_S = \\lambda\\,\\partial\\vartheta/\\partial x|_L + \\alpha(\\vartheta(L,t)-\\vartheta_U)$. b) Ende: Wand waagerecht auf $\\vartheta_U + \\dot q_S/\\alpha$. c) anfangs fast alles in die Wand, stationär alles in die Luft. d) Separationsansatz (Reihenlösung).",
+     "loesung": [
+      {
+       "titel": "a) Links",
+       "text": "Ideal isoliert heißt: kein Strom, also keine Steigung (2. Art mit dem Wert null):\n\n$$\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{x=0} = 0$$"
+      },
+      {
+       "titel": "a) Rechts",
+       "text": "Bilanz an der masselosen Oberfläche: Strahlung hinein = Leitung in die Wand + Konvektion in die Luft.\n\n$$\\dot q_S = \\lambda\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{L} + \\alpha\\big(\\vartheta(L,t) - \\vartheta_U\\big)$$\n\nDas ist eine Mischung aus vorgegebenem Strom (2. Art) und Übergang (3. Art). Mit der gedachten Umgebungstemperatur $\\vartheta^* = \\vartheta_U + \\dot q_S/\\alpha$ wird daraus eine normale 3. Art:\n\n$$-\\lambda\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{L} = \\alpha\\big(\\vartheta(L,t) - \\vartheta^*\\big)$$\n\nDas ist nützlich: So passt der Fall in die fertigen Formeln."
+      },
+      {
+       "titel": "b) Musterskizze",
+       "text": "1. Links bei jeder Kurve eine waagerechte Tangente.\n2. Maximum an der Oberfläche, dort Knick.\n3. In der Luft ist $\\alpha$ konstant. Die Wandtangente der Luft trifft $\\vartheta_U$ deshalb immer im **gleichen Abstand** $\\lambda_F/\\alpha$ ($\\lambda_F$: Wärmeleitfähigkeit der Luft).\n4. Ende: Durch die isolierte Seite kann nichts weg. In der Wand fließt stationär keine Wärme mehr, also waagerecht.\n\n![Musterskizze mit Tangenten in der Luft](img/evt-21-10.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein (5 P)",
+       "text": "- $t_0$ überall $\\vartheta_U$ (1 P)\n- waagerechte Tangente links bei $t_1$ und $t_2$ (1 P)\n- $t\\to\\infty$: Wand waagerecht, Wert über $\\vartheta_U$ (1 P)\n- Wandgradient an der Oberfläche nimmt mit der Zeit ab, Luftgradient nimmt zu (1 P)\n- Lufttangenten treffen $\\vartheta_U$ im gleichen Abstand (1 P)"
+      },
+      {
+       "titel": "c) Aufteilung der Wärme",
+       "text": "Am Anfang ist die Oberfläche kaum wärmer als die Luft, $\\alpha(\\vartheta_O - \\vartheta_U)$ ist fast null. Fast alles geht in die Wand und wärmt sie auf.\n\nJe wärmer die Oberfläche wird, desto mehr übernimmt die Luft. Stationär ist der Gradient in der Wand null, also geht **alles** in die Luft:\n\n$$\\dot q_S = \\alpha(\\vartheta_O - \\vartheta_U) \\;\\Rightarrow\\; \\vartheta_O = \\vartheta_U + \\frac{\\dot q_S}{\\alpha}$$"
+      },
+      {
+       "titel": "d) Verfahren",
+       "text": "**Separationsansatz**, er liefert die unendliche Reihe und gilt für alle Zeiten. Die Kurzzeitlösung gilt nur, bis die Rückseite etwas merkt. Die „Langzeitlösung“ ist nur das erste Glied der Reihe und gilt erst ab $t^+ > 0{,}2$. Für „alle Zeiten“ ist sie deshalb die falsche Antwort."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Vorzeichen: Beide Terme rechts sind positive Ströme **weg** von der Oberfläche.\n- Endzustand als Gerade mit Steigung gezeichnet. Das gehört zur temperierten Rückseite, nicht zur isolierten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Profile in Körper und Fluid durch Punkte",
+     "aufgabe": "Ein schlecht leitender Körper (halbe Dicke $R$) wird in einem gut leitenden Fluid erwärmt. Am Übergang gilt eine Randbedingung 3. Art. Im Diagramm ist die rechte Hälfte gezeigt, $x=0$ ist die Mitte.\n\na) Zeichne das Profil zur Zeit $t_1$ in Körper **und** Fluid durch die beiden Punkte. (3 P)\n\nb) Zeichne das Profil zur späteren Zeit $t_2$. Bekannt ist nur der Wert in der Mitte (Kreuz). (3 P)\n\nc) Wie sieht das Profil für $t\\to\\infty$ aus? (1 P)\n\nd) Wie lautet die Symmetriebedingung, und was muss für sie erfüllt sein? (2 P)\n\n\n![Diagramm mit vorgegebenen Punkten](img/evt-21-11-leer.svg)",
+     "ergebnis": "a/b) In der Mitte waagerecht, an der Oberfläche im Körper steiler als im Fluid, Tangenten durch feste Punkte auf $\\vartheta_\\infty$. c) überall $\\vartheta_\\infty$. d) $\\partial\\vartheta/\\partial x|_{0}=0$, wenn Geometrie und Randbedingungen symmetrisch sind (oder die Fläche adiabat ist).",
+     "loesung": [
+      {
+       "titel": "a) Profil t₁ im Körper",
+       "text": "Start in der Mitte **waagerecht**, dann immer steiler bis zum Punkt an der Oberfläche. Ohne Quelle und beim Erwärmen hängt die Kurve durch."
+      },
+      {
+       "titel": "a) Profil t₁ im Fluid",
+       "text": "An der Oberfläche gibt es keinen Sprung, aber einen **Knick**. Der Wärmestrom ist auf beiden Seiten gleich:\n\n$$\\lambda_K\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{K} = \\lambda_F\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{F}$$\n\nDer Körper leitet schlecht ($\\lambda_K < \\lambda_F$), also ist er an der Oberfläche **steiler** als das Fluid. Im Fluid flacht die Kurve ab und läuft waagerecht auf $\\vartheta_\\infty$."
+      },
+      {
+       "titel": "b) Profil t₂ mit dem Tangententrick",
+       "text": "Du kennst nur den Mittelwert, aber du hast einen festen Punkt: Verlängere bei $t_1$ die Tangente des **Körpers** an der Oberfläche, bis sie $\\vartheta_\\infty$ trifft. Der Abstand ist $\\lambda_K/\\alpha$. Dasselbe mit der Tangente des **Fluids** gibt $\\lambda_F/\\alpha$.\n\nBeide Punkte bleiben für alle Zeiten stehen. Die Kurve $t_2$ muss an der Oberfläche auf diese Punkte zielen. Weil der Randwert höher liegt, sind beide Steigungen kleiner als bei $t_1$.\n\n![Musterskizze mit beiden Tangentenpunkten](img/evt-21-11.svg)"
+      },
+      {
+       "titel": "Muss erkennbar sein (a 3 P, b 3 P, c 1 P)",
+       "text": "- Nullgradient in der Mitte, bei $t_1$ und $t_2$\n- Knick an der Oberfläche, Körper steiler als Fluid\n- Fluid läuft waagerecht auf $\\vartheta_\\infty$ aus\n- $t_2$ überall höher als $t_1$, Steigungen an der Oberfläche kleiner\n- $t\\to\\infty$: waagerecht auf $\\vartheta_\\infty$ in Körper und Fluid"
+      },
+      {
+       "titel": "c) Endzustand",
+       "text": "Es gibt keine Quelle und keine zweite Temperatur. Am Ende hat alles die Temperatur $\\vartheta_\\infty$, in Körper und Fluid waagerecht."
+      },
+      {
+       "titel": "d) Symmetriebedingung",
+       "text": "$$\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{x=0} = 0$$\n\nSie gilt, wenn **beides** symmetrisch ist: die Geometrie (Körper links und rechts gleich, gleicher Stoff) und die Randbedingungen (gleiches $\\alpha$, gleiches $\\vartheta_\\infty$ auf beiden Seiten). Auch der Anfangszustand muss symmetrisch sein. Eine adiabate Fläche führt zur gleichen Gleichung."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Biot und Nusselt vertauscht: Die Tangente im Körper gehört zu $\\lambda_K$ (Bi), die im Fluid zu $\\lambda_F$ (Nu).\n- Nur „der Körper ist symmetrisch“ geschrieben. Die Randbedingungen gehören dazu."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Grenzfälle Bi → 0 und Bi → ∞",
+     "aufgabe": "Eine Platte der Dicke $2R$ mit der Anfangstemperatur $\\vartheta_0$ kühlt beidseitig in einem Fluid mit $\\vartheta_U$ ab.\n\na) Zeichne die Profile für $t_0 < t_1 < t_2 < t\\to\\infty$ in der Platte, links für $\\mathrm{Bi}\\to 0$, rechts für $\\mathrm{Bi}\\to\\infty$. (4 P)\n\nb) In welche Art geht die Randbedingung 3. Art bei $\\mathrm{Bi}\\to\\infty$ über? Begründe. (2 P)\n\nc) Ordne zu und begründe mit der Biot-Zahl: 2 cm dicke Kupferplatte ($\\lambda = 400$) an Luft ($\\alpha = 20$); 2 cm dickes Holzbrett ($\\lambda = 0{,}2$) in strömendem Wasser ($\\alpha = 2000$), alles in SI-Einheiten. (2 P)\n\n\n![Zwei leere Diagramme für Bi klein und groß](img/evt-21-12-leer.svg)",
+     "ergebnis": "a) Bi → 0: waagerechte Linien, die nach unten wandern; Bi → ∞: Randwerte sofort $\\vartheta_U$, Bögen im Inneren. b) 1. Art. c) Kupfer: Bi = 0,0005 (links), Holz: Bi = 100 (rechts).",
+     "loesung": [
+      {
+       "titel": "Was sagt Bi?",
+       "text": "$$\\mathrm{Bi} = \\frac{\\alpha R}{\\lambda_K} = \\frac{R/\\lambda_K}{1/\\alpha}$$\n\nBi vergleicht den Leitwiderstand **im Körper** mit dem Übergangswiderstand **außen**. Der Temperaturunterschied liegt dort, wo der größere Widerstand ist."
+      },
+      {
+       "titel": "a) Musterskizze",
+       "text": "- **Bi → 0:** Der Körper leitet so gut, dass es innen keine Unterschiede gibt. Jedes Profil ist waagerecht, der ganze Abfall liegt im Fluid.\n- **Bi → ∞:** Der Übergang ist kein Hindernis. Die Oberfläche hat sofort $\\vartheta_U$, der ganze Abfall liegt im Körper.\n\n![Musterskizzen für beide Grenzfälle](img/evt-21-12.svg)"
+      },
+      {
+       "titel": "a) Muss erkennbar sein (4 P)",
+       "text": "- links: alle Profile in der Platte waagerecht (1 P)\n- links: Höhe nimmt mit der Zeit ab, Sprung liegt in der Grenzschicht außen (1 P)\n- rechts: Randwerte ab $t>0$ sofort $\\vartheta_U$ (1 P)\n- rechts: Bögen mit waagerechter Tangente in der Mitte (1 P)"
+      },
+      {
+       "titel": "b) Übergang zur 1. Art",
+       "text": "Stell die 3. Art nach der Temperaturdifferenz um:\n\n$$\\vartheta_O - \\vartheta_U = -\\frac{\\lambda_K}{\\alpha}\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{O}$$\n\nFür $\\alpha\\to\\infty$ wird die rechte Seite null, also $\\vartheta_O = \\vartheta_U$. Das ist ein fester Wert, die **1. Art**."
+      },
+      {
+       "titel": "c) Zuordnung",
+       "text": "Mit $R = 0{,}01$ m (halbe Dicke, weil beidseitig gekühlt wird):\n\n$$\\mathrm{Bi}_{Cu} = \\frac{20\\cdot 0{,}01}{400} = 0{,}0005$$\n\n$$\\mathrm{Bi}_{Holz} = \\frac{2000\\cdot 0{,}01}{0{,}2} = 100$$\n\nKupfer: linkes Bild, hier reicht eine einfache Energiebilanz (ideal durchmischt, e-Funktion). Holz: rechtes Bild, hier braucht man Kurzzeit- oder Langzeitlösung."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- $\\lambda$ des Fluids eingesetzt. Das wäre die Nusselt-Zahl.\n- Bei kleinem Bi die Oberfläche sofort auf $\\vartheta_U$ gesetzt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Festkörper, Heizstrom links",
+     "aufgabe": "Körper I (Dicke $L$, $\\lambda_I$) wird links mit einem konstanten Wärmestrom $\\dot q_0$ beheizt. Rechts liegt er ohne Übergangswiderstand an Körper II (Dicke $L$) an. Körper II gibt rechts Wärme an ein Fluid mit $\\vartheta_U$ ab ($\\alpha$). Es gilt $\\lambda_I = 2{,}5\\,\\lambda_{II}$. Anfangs hat alles $\\vartheta_U$.\n\na) Gib die Randbedingungen für Körper I mit Gleichung und Art an. (4 P)\n\nb) Zeichne die Profile für $t_0$, $t_1$ und $t_2$ durch die Punkte, in beiden Körpern und im Fluid. (5 P)\n\nc) Ergänze $t\\to\\infty$ und gib die Temperatur an der Kontaktstelle als Formel an. (3 P)\n\n\n![Diagramm mit zwei Körpern und Punkten](img/evt-21-13-leer.svg)",
+     "ergebnis": "a) links 2. Art, Kontakt: gleiche Ströme (im Kurs 3. Art) und gleiche Temperatur. b) Links parallele Tangenten, am Kontakt Knick, II steiler. c) Zwei Geraden, $\\vartheta_{Kontakt} = \\vartheta_U + \\dot q_0\\,(1/\\alpha + L/\\lambda_{II})$.",
+     "loesung": [
+      {
+       "titel": "a) Linke Seite",
+       "text": "Der Strom ist gegeben, **2. Art**. Er fließt in $+x$-Richtung:\n\n$$-\\lambda_I\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{x=0} = \\dot q_0$$"
+      },
+      {
+       "titel": "a) Kontaktstelle",
+       "text": "Was Körper I abgibt, nimmt Körper II auf:\n\n$$-\\lambda_I\\,\\frac{\\partial\\vartheta_I}{\\partial x}\\bigg|_{L} = -\\lambda_{II}\\,\\frac{\\partial\\vartheta_{II}}{\\partial x}\\bigg|_{L}$$\n\nDazu gilt ohne Übergangswiderstand $\\vartheta_I(L,t) = \\vartheta_{II}(L,t)$.\n\nIm Kurs läuft diese Bedingung unter **3. Art** (der Strom hängt vom Nachbarn ab). In Lehrbüchern heißt sie oft 4. Art. Schreib die Gleichung hin, dann ist klar, was du meinst."
+      },
+      {
+       "titel": "b) Feste Regeln",
+       "text": "1. Bei $x=0$: **gleiche Steigung zu allen Zeiten** $t>0$, also parallele Tangenten.\n2. Bei $x=L$: kein Sprung, aber ein Knick. Aus der Stromgleichheit folgt\n\n$$\\frac{\\text{Steigung II}}{\\text{Steigung I}} = \\frac{\\lambda_I}{\\lambda_{II}} = 2{,}5$$\n\nKörper II ist an der Kontaktstelle 2,5-mal so steil.\n3. Im Fluid: Grenzschicht, läuft auf $\\vartheta_U$ aus."
+      },
+      {
+       "titel": "b) Musterskizze",
+       "text": "![Musterskizze zwei Festkörper](img/evt-21-13.svg)\n\n\nBei $t_1$ ist die Wärme gerade erst an der Kontaktstelle angekommen, Körper II und das Fluid sind noch auf $\\vartheta_U$. Bei $t_2$ ist auch das rechte Ende warm."
+      },
+      {
+       "titel": "b) Muss erkennbar sein (5 P)",
+       "text": "- $t_0$ überall $\\vartheta_U$ (1 P)\n- parallele Tangenten bei $x=0$ (1 P)\n- Kurven gehen durch die Punkte, kein Sprung am Kontakt (1 P)\n- Knick: Körper II steiler (1 P)\n- $t_1$ erreicht das rechte Ende nicht, $t_2$ mit Grenzschicht im Fluid (1 P)"
+      },
+      {
+       "titel": "c) Endzustand",
+       "text": "Stationär fließt überall derselbe Strom $\\dot q_0$. In jedem Körper liegt eine Gerade, II 2,5-mal so steil wie I. Von rechts nach links gerechnet:\n\n$$\\vartheta(2L) = \\vartheta_U + \\frac{\\dot q_0}{\\alpha}$$\n\n$$\\vartheta(L) = \\vartheta_U + \\dot q_0\\Big(\\frac{1}{\\alpha} + \\frac{L}{\\lambda_{II}}\\Big)$$\n\nDas ist der normale Wärmedurchgang: Jeder Widerstand kostet einen Teil der Temperaturdifferenz."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Der besser leitende Körper wird steiler gezeichnet. Es ist umgekehrt.\n- Linke Randsteigung wird mit der Zeit kleiner. Bei vorgegebenem Strom bleibt sie gleich."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Phasensprung, Bi und Sh ablesen",
+     "aufgabe": "Eine Gelplatte der Dicke $D$ wird in ein Gas aus A und B gehängt und nimmt auf beiden Seiten A auf. Im Kern des Gases herrscht immer $c_{A\\infty}$. Im Endzustand stellt sich in der Platte die Sättigungskonzentration $c_{A,sat} > c_{A\\infty}$ ein. Anfangs enthält die Platte $c_{A0}$. Gezeigt ist die rechte Hälfte.\n\na) Wie lautet das Henry-Gesetz, und was folgt daraus für die beiden Konzentrationen an der Oberfläche? (2 P)\n\nb) Zeichne die Profile in Platte und Gas für $t_0$, $t_1$, $t_2$ und $t \\to\\infty$. (5 P)\n\nc) Zeige, wie du aus der Skizze die Sherwood-Zahl und die Biot-Zahl abliest. (2 P)\n\n\n![Leeres Diagramm: halbe Platte und Fluid](img/evt-21-14-leer.svg)",
+     "ergebnis": "a) $\\tilde x_A k_H = \\tilde y_A p$: konstantes Verhältnis der Randwerte, hier $c_{A,sat}/c_{A\\infty}$. b) Sprung an der Oberfläche zu jeder Zeit $t>0$, Ende: Platte $c_{A,sat}$, Gas $c_{A\\infty}$. c) $\\mathrm{Sh} = L_0/s_F$, $\\mathrm{Bi} = L_0/s_K$ mit $L_0 = D/2$.",
+     "loesung": [
+      {
+       "titel": "a) Henry-Gesetz",
+       "text": "An der Grenzfläche herrscht immer Gleichgewicht:\n\n$$\\tilde x_A\\,k_H = \\tilde y_A\\,p$$\n\nBei festem Druck und fester Temperatur ist das **Verhältnis** der beiden Randwerte also konstant. Im Endzustand stehen $c_{A,sat}$ (Platte) und $c_{A\\infty}$ (Gas) im Gleichgewicht. Daher gilt zu jeder Zeit\n\n$$\\frac{c_{A,\\text{Platte}}}{c_{A,\\text{Gas}}}\\bigg|_{\\text{Rand}} = \\frac{c_{A,sat}}{c_{A\\infty}}$$"
+      },
+      {
+       "titel": "b) Musterskizze",
+       "text": "- $t_0$: Platte waagerecht $c_{A0}$, Gas waagerecht $c_{A\\infty}$.\n- $t_1$, $t_2$: In der Mitte Nullgradient, zum Rand hin Anstieg. Am Rand **Sprung nach unten** ins Gas, im Gas Anstieg bis $c_{A\\infty}$. Beide Kurven steigen nach rechts, denn A wandert nach links in die Platte.\n- $t\\to\\infty$: Platte waagerecht $c_{A,sat}$, Gas waagerecht $c_{A\\infty}$. Der Sprung bleibt, obwohl kein Strom mehr fließt.\n\n![Musterskizze mit Phasensprung und Tangenten](img/evt-21-14.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein (5 P)",
+       "text": "- Anfangszustand in Platte und Gas (1 P)\n- Nullgradient in der Plattenmitte (1 P)\n- Sprung am Rand, Gaswert kleiner als Plattenwert, Verhältnis immer gleich (1 P)\n- beide Gradienten gleiches Vorzeichen, $t_2$ über $t_1$ (1 P)\n- Endzustand: $c_{A,sat}$ in der Platte, $c_{A\\infty}$ im Gas (1 P)"
+      },
+      {
+       "titel": "c) Sherwood-Zahl",
+       "text": "Die Wandtangente **im Gas** trifft $c_{A\\infty}$ im Abstand $s_F = D_{AB,Gas}/\\beta$. Mit der charakteristischen Länge $L_0 = D/2$:\n\n$$\\mathrm{Sh} = \\frac{\\beta L_0}{D_{AB,Gas}} = \\frac{L_0}{s_F}$$"
+      },
+      {
+       "titel": "c) Biot-Zahl mit Sprung",
+       "text": "Die Tangente **in der Platte** verlängerst du bis zu $c_{A,sat}$ (nicht bis $c_{A\\infty}$), der Abstand ist $s_K$:\n\n$$\\mathrm{Bi} = \\frac{L_0}{s_K}$$\n\nWarum $c_{A,sat}$? Rechne den Gasrandwert in Plattenkonzentration um:\n\n$$\\begin{aligned} \\dot n_A &= \\beta\\,(c_{A\\infty} - c_{A,Gas}) \\\\ &= \\beta\\,\\frac{c_{A\\infty}}{c_{A,sat}}\\,(c_{A,sat} - c_{A,Pl}) \\end{aligned}$$\n\nDie treibende Differenz in der Platte endet bei $c_{A,sat}$. Streng genommen steckt in diesem Bi noch der Faktor $c_{A\\infty}/c_{A,sat}$. Ohne Sprung ist er 1, und es ist das gewohnte $\\mathrm{Bi}_D = \\beta L_0/D_{AB}$."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Konzentration an der Oberfläche stetig gezeichnet. Bei Temperatur richtig, hier nicht.\n- Endzustand in der Platte auf $c_{A\\infty}$ gesetzt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Kontakt zweier Halbräume",
+     "aufgabe": "Zwei sehr dicke Körper werden bei $t=0$ an den ebenen Flächen zusammengepresst. Körper 1 hat 80 °C, Körper 2 hat 20 °C. Der Wärmeeindringkoeffizient $b=\\sqrt{\\lambda\\varrho c}$ ist bei Körper 1 dreimal so groß wie bei Körper 2, die Wärmeleitfähigkeit viermal so groß. Kein Kontaktwiderstand.\n\nHinweis: Die Stromdichte an der Oberfläche eines Halbraums mit fester Oberflächentemperatur ist $\\dot q = b\\,(\\vartheta_S-\\vartheta_0)/\\sqrt{\\pi t}$.\n\na) Berechne die Kontakttemperatur $\\vartheta_K$. (2 P)\n\nb) Zeichne die Profile für $t_0$, $t_1$ und $t_2 > t_1$. (4 P)\n\nc) In welchem Körper ist das Profil an der Kontaktstelle steiler und um welchen Faktor? (1 P)\n\nd) Warum ändert sich $\\vartheta_K$ nicht mit der Zeit? (1 P)\n\n\n![Leeres Diagramm: zwei Körper](img/evt-21-15-leer.svg)",
+     "ergebnis": "a) $\\vartheta_K = 65\\,°\\mathrm{C}$. b) Beide Kurven laufen durch (0 | 65 °C) und greifen mit der Zeit tiefer. c) Körper 2, viermal so steil. d) Beide Ströme fallen gleich mit $1/\\sqrt t$.",
+     "loesung": [
+      {
+       "titel": "a) Kontakttemperatur",
+       "text": "An der Kontaktstelle ist $\\vartheta_K$ für beide Körper die Oberflächentemperatur. Was Körper 1 abgibt, nimmt Körper 2 auf:\n\n$$\\frac{b_1(\\vartheta_{01} - \\vartheta_K)}{\\sqrt{\\pi t}} = \\frac{b_2(\\vartheta_K - \\vartheta_{02})}{\\sqrt{\\pi t}}$$\n\n$\\sqrt{\\pi t}$ kürzt sich. Nach $\\vartheta_K$ aufgelöst ist das ein gewichteter Mittelwert:\n\n$$\\vartheta_K = \\frac{b_1\\vartheta_{01} + b_2\\vartheta_{02}}{b_1+b_2} = \\frac{3\\cdot 80 + 20}{4} = 65\\,°\\mathrm{C}$$\n\nSie liegt näher am Körper mit dem größeren $b$."
+      },
+      {
+       "titel": "b) Musterskizze",
+       "text": "1. $t_0$: zwei Waagerechte mit Sprung bei $x=0$.\n2. Punkt bei 65 °C setzen. Durch ihn laufen **alle** Kurven ab $t>0$.\n3. $t_1$: kurze Ausläufer nach beiden Seiten. $t_2$: gleiche Form, aber tiefer in die Körper hinein und an der Kontaktstelle flacher.\n\n![Musterskizze Kontakttemperatur](img/evt-21-15.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein (4 P)",
+       "text": "- $t_0$ mit Sprung (1 P)\n- gemeinsamer Punkt 65 °C für $t_1$ und $t_2$ (1 P)\n- Knick bei $x=0$, Körper 2 steiler (1 P)\n- $t_2$ reicht tiefer als $t_1$, weit weg noch 80 °C und 20 °C (1 P)"
+      },
+      {
+       "titel": "c) Steigungen",
+       "text": "Gleicher Strom auf beiden Seiten: $\\lambda_1\\vartheta_1' = \\lambda_2\\vartheta_2'$. Mit $\\lambda_1 = 4\\lambda_2$ ist die Steigung in Körper 2 **viermal** so groß. Das passt zum Bild: rechts fallen 45 K ab, links nur 15 K."
+      },
+      {
+       "titel": "d) Warum konstant?",
+       "text": "Beide Ströme werden mit der Zeit kleiner, aber mit demselben Gesetz $1/\\sqrt t$. Ihr Verhältnis bleibt gleich, also auch $\\vartheta_K$. Das gilt, solange beide Körper als halbunendlich gelten.\n\nAlltag: Metall fühlt sich kälter an als Holz gleicher Temperatur, weil sein $b$ viel größer ist und die Kontakttemperatur fast bei der Metalltemperatur liegt."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Einfacher Mittelwert 50 °C. Der stimmt nur bei gleichem $b$.\n- Mit $\\lambda$ statt mit $b$ gewichtet."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Nur AB und RB aufschreiben, vier Fälle",
+     "aufgabe": "Schreib für jeden Fall die Anfangsbedingung und beide Randbedingungen auf und nenne die Art. Lege die Koordinate selbst fest. (8 P, je Fall 2 P)\n\n**A** Ein Stahlblech (Dicke $\\delta$, 20 °C) kommt in einen Ofen. Von oben strömt heißes Gas ($\\vartheta_G$, $\\alpha$), unten liegt es auf idealer Isolierung.\n\n**B** Eine gefrorene Erbse (Kugel, Radius $R$, $\\vartheta_0$) fällt in kochendes Wasser mit $\\vartheta_W$. Der Übergang ist unendlich gut.\n\n**C** Ein sehr dicker Betonboden ($\\vartheta_0$) wird an der Oberfläche mit konstantem Strom $\\dot q_S$ bestrahlt, sonst keine Verluste.\n\n**D** Eine Gelplatte (Dicke $2R$, anfangs ohne A) hängt in einer gerührten Lösung mit $c_{A\\infty}$ und endlichem $\\beta$. An der Oberfläche kein Sprung.",
+     "ergebnis": "A: 2. Art (adiabat) + 3. Art. B: Symmetrie + 1. Art. C: 2. Art + unendlich weit weg $\\vartheta_0$. D: Symmetrie + 3. Art.",
+     "loesung": [
+      {
+       "titel": "Vorgehen",
+       "text": "Drei Fragen je Rand:\n\n1. Ist der **Wert** bekannt? → 1. Art.\n2. Ist der **Strom** bekannt (auch null)? → 2. Art.\n3. Ist nur das **Fluid** bekannt? → 3. Art.\n\nFür das Vorzeichen: $n$ zeigt aus dem Körper heraus, dann gilt immer\n\n$$-\\lambda\\frac{\\partial\\vartheta}{\\partial n} = \\alpha(\\vartheta_{Rand}-\\vartheta_\\infty)$$\n\n![Äußere Normale links und rechts](img/evt-53-normale.svg)"
+      },
+      {
+       "titel": "A Stahlblech",
+       "text": "$x$ von unten ($0$) nach oben ($\\delta$).\n\n- AB: $\\vartheta(x,0) = 20\\,°\\mathrm{C}$\n- unten adiabat (2. Art, null): $$\\frac{\\partial\\vartheta}{\\partial x}\\Big|_{0} = 0$$\n- oben 3. Art: $$-\\lambda\\frac{\\partial\\vartheta}{\\partial x}\\Big|_{\\delta} = \\alpha\\big(\\vartheta(\\delta,t)-\\vartheta_G\\big)$$"
+      },
+      {
+       "titel": "B Erbse",
+       "text": "$r$ von der Mitte nach außen.\n\n- AB: $\\vartheta(r,0) = \\vartheta_0$\n- Mitte, Symmetrie: $$\\frac{\\partial\\vartheta}{\\partial r}\\Big|_{0} = 0$$\n- außen $\\alpha\\to\\infty$, also 1. Art: $\\vartheta(R,t) = \\vartheta_W$"
+      },
+      {
+       "titel": "C Betonboden",
+       "text": "$x$ von der Oberfläche nach unten.\n\n- AB: $\\vartheta(x,0) = \\vartheta_0$\n- Oberfläche, Strom bekannt, 2. Art: $$-\\lambda\\frac{\\partial\\vartheta}{\\partial x}\\Big|_{0} = \\dot q_S$$\n- „sehr dick“ heißt halbunendlich: $\\vartheta(x\\to\\infty,\\,t) = \\vartheta_0$ (1. Art im Unendlichen)"
+      },
+      {
+       "titel": "D Gelplatte",
+       "text": "$x$ von der Mitte nach außen, $0 \\le x \\le R$.\n\n- AB: $c_A(x,0) = 0$\n- Mitte, Symmetrie: $$\\frac{\\partial c_A}{\\partial x}\\Big|_{0} = 0$$\n- Oberfläche 3. Art: $$-D\\frac{\\partial c_A}{\\partial x}\\Big|_{R} = \\beta\\big(c_A(R,t)-c_{A\\infty}\\big)$$"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Anfangsbedingung vergessen. Sie gibt fast immer einen eigenen Punkt.\n- Nur „3. Art“ geschrieben, ohne Gleichung.\n- Bei der Kugel in der Mitte einen Wert statt der Steigung null angegeben."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Kein stationärer Zustand",
+     "aufgabe": "Eine Platte (Dicke $L = 5$ cm, $\\lambda = 0{,}5\\ \\mathrm{W/(mK)}$, $\\varrho c = 2\\cdot 10^6\\ \\mathrm{J/(m^3K)}$) ist rechts ideal isoliert. Ab $t=0$ heizt links eine Folie mit konstant $\\dot q_0 = 1000\\ \\mathrm{W/m^2}$, alles geht in die Platte. Anfangs überall $\\vartheta_0$.\n\na) Randbedingungen mit Art. (2 P)\n\nb) Gibt es einen stationären Zustand? Begründe mit einer Bilanz. (1 P)\n\nc) Zeichne $t_0$, $t_1$ (Rückseite merkt noch nichts) und zwei spätere Zeiten $t_2$, $t_3$ mit $t_3 = 2t_2$. (4 P)\n\nd) Wie schnell steigt die mittlere Temperatur (K/min)? Wie groß ist später der Unterschied zwischen Vorder- und Rückseite? (3 P)\n\n\n![Leeres Diagramm: Heizfolie links, isoliert rechts](img/evt-21-17-leer.svg)",
+     "ergebnis": "a) beide 2. Art, rechts mit null. b) Nein, es geht nur Wärme hinein. c) Links parallele Tangenten, rechts waagerecht; spät verschiebt sich dieselbe Kurve nur noch nach oben. d) $0{,}6$ K/min, $50$ K.",
+     "loesung": [
+      {
+       "titel": "a) Randbedingungen",
+       "text": "Links Strom vorgegeben (2. Art), rechts Strom null (2. Art, adiabat):\n\n$$-\\lambda\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{0} = \\dot q_0 \\qquad \\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{L} = 0$$"
+      },
+      {
+       "titel": "b) Stationär?",
+       "text": "Energiebilanz der ganzen Platte je m²: hinein $\\dot q_0$, heraus nichts, keine Senke.\n\n$$\\varrho c L\\,\\frac{\\mathrm d\\bar\\vartheta}{\\mathrm dt} = \\dot q_0 \\neq 0$$\n\nDie Platte wird immer wärmer. Es gibt **keinen** stationären Zustand."
+      },
+      {
+       "titel": "c) Musterskizze",
+       "text": "- Links hat jede Kurve die Steigung $-\\dot q_0/\\lambda$, also parallele Tangenten.\n- Rechts kommt jede Kurve waagerecht an.\n- Spät erwärmt sich jede Stelle gleich schnell. Dann behält das Profil seine Form (eine Parabel) und rückt nur noch nach oben.\n\n![Musterskizze, Profil verschiebt sich nach oben](img/evt-21-17.svg)"
+      },
+      {
+       "titel": "c) Muss erkennbar sein (4 P)",
+       "text": "- $t_0$ waagerecht (1 P)\n- links gleiche Steigung bei allen Kurven (1 P)\n- rechts waagerecht, $t_1$ dort noch $\\vartheta_0$ (1 P)\n- $t_2$ und $t_3$ gleiche Form, nach oben verschoben (1 P)"
+      },
+      {
+       "titel": "d) Geschwindigkeit",
+       "text": "$$\\frac{\\mathrm d\\bar\\vartheta}{\\mathrm dt} = \\frac{\\dot q_0}{\\varrho c L} = \\frac{1000}{2\\cdot 10^6\\cdot 0{,}05} = 0{,}01\\ \\frac{\\mathrm K}{\\mathrm s}$$\n\nDas sind 0,6 K je Minute."
+      },
+      {
+       "titel": "d) Unterschied vorne/hinten",
+       "text": "Spät steigt jede Stelle gleich schnell, also ist $\\partial^2\\vartheta/\\partial x^2$ überall gleich groß. Die Steigung wächst dann gleichmäßig von $-\\dot q_0/\\lambda$ (links) auf 0 (rechts), im Mittel ist sie halb so groß wie am linken Rand:\n\n$$\\begin{aligned}\\Delta\\vartheta &= \\frac{1}{2}\\cdot\\frac{\\dot q_0}{\\lambda}\\cdot L \\\\ &= \\frac12\\cdot\\frac{1000}{0{,}5}\\cdot 0{,}05 = 50\\ \\mathrm K \\end{aligned}$$"
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Verknüpft sind Randbedingung 2. Art, integrale Bilanz und Krümmung. Typischer Fehler: aus Gewohnheit ein Endprofil einzeichnen. Frag immer zuerst: Kann die Wärme irgendwo wieder heraus?"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Kugel in r, RB 3. Art",
+     "aufgabe": "Eine Kartoffel (Kugel, Radius $R$, überall $\\vartheta_0$) kommt in siedendes Wasser ($\\vartheta_\\infty$, endliches $\\alpha$). Keine Quellen, konstante Stoffwerte.\n\na) Schreib die Wärmeleitungsgleichung in Kugelkoordinaten auf. (1 P)\n\nb) Gib Anfangs- und Randbedingungen mit Art an. (3 P)\n\nc) Zeichne $\\vartheta(r)$ in der Kugel für $t_0$, $t_1$ (früh), $t_2$ (später), $t\\to\\infty$. Markiere den Hilfspunkt für die Randtangenten. (4 P)\n\nd) Welche Stelle ist zuletzt gar? (1 P)\n\n\n![Leeres Diagramm: Kugel und Wasser](img/evt-21-18-leer.svg)",
+     "ergebnis": "a) $\\partial\\vartheta/\\partial t = a\\,(\\partial^2\\vartheta/\\partial r^2 + \\tfrac{2}{r}\\,\\partial\\vartheta/\\partial r)$. b) $\\vartheta(r,0)=\\vartheta_0$; Mitte Nullgradient; außen 3. Art. c) Mitte waagerecht, Tangenten durch $\\vartheta_\\infty$ im Abstand $\\lambda/\\alpha$ hinter $R$. d) die Mitte.",
+     "loesung": [
+      {
+       "titel": "a) Gleichung",
+       "text": "$$\\frac{\\partial\\vartheta}{\\partial t} = a\\left(\\frac{\\partial^2\\vartheta}{\\partial r^2} + \\frac{2}{r}\\,\\frac{\\partial\\vartheta}{\\partial r}\\right)$$\n\nMerke den Faktor vor $1/r$: Platte 0, Zylinder 1, Kugel 2. Er kommt daher, dass die Durchtrittsfläche mit $r^0$, $r^1$ oder $r^2$ wächst."
+      },
+      {
+       "titel": "b) Bedingungen",
+       "text": "- AB: $\\vartheta(r,0) = \\vartheta_0$\n- Mitte (Symmetrie): $$\\frac{\\partial\\vartheta}{\\partial r}\\Big|_{r=0} = 0$$\n- Rand, **3. Art**. Die äußere Normale zeigt in $+r$:\n\n$$-\\lambda\\,\\frac{\\partial\\vartheta}{\\partial r}\\bigg|_{R} = \\alpha\\big(\\vartheta(R,t) - \\vartheta_\\infty\\big)$$"
+      },
+      {
+       "titel": "c) Musterskizze",
+       "text": "Der Hilfspunkt liegt auf der Höhe $\\vartheta_\\infty$ im Abstand $\\lambda/\\alpha$ **hinter** der Oberfläche. Alle Randtangenten zielen dorthin. Der Randwert springt nicht sofort auf $\\vartheta_\\infty$, er klettert.\n\n![Musterskizze Kugel](img/evt-21-18.svg)"
+      },
+      {
+       "titel": "c) Muss erkennbar sein (4 P)",
+       "text": "- $t_0$ waagerecht auf $\\vartheta_0$, $t\\to\\infty$ waagerecht auf $\\vartheta_\\infty$ (1 P)\n- Nullgradient in der Mitte (1 P)\n- $t_1$: Mitte noch $\\vartheta_0$, Rand schon wärmer, aber unter $\\vartheta_\\infty$ (1 P)\n- Randtangenten durch denselben Punkt, $t_2$ flacher als $t_1$ (1 P)"
+      },
+      {
+       "titel": "d) Zuletzt gar",
+       "text": "Die Mitte, dort kommt die Wärme zuletzt an. Für „gar“ prüfst du den Kern, für „verbrannt“ die Oberfläche."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Endzustand mit ln- oder $1/r$-Kurve gezeichnet. Die gehören zu Hohlzylinder und Hohlkugel mit zwei **verschiedenen** Temperaturen. Hier ist am Ende alles gleich warm.\n- In der Mitte ein Knick."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ET22",
+   "titel": "Momentaufnahme und Verfahren",
+   "gruppe": "Teil 1: Vertiefung",
+   "info": "SoSe 2025: 2 P · früher bis 6 P",
+   "rezept": "EZ42",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Standard: eine Krümmung, keine Quelle",
+     "aufgabe": "Das Bild zeigt die Temperatur in einer homogenen ebenen Platte zu einem bestimmten Zeitpunkt. Es gibt keine Wärmequellen oder -senken, die Stoffwerte sind konstant. (2 P)\n\n\n![Durchhängendes Temperaturprofil](img/evt-22-01-leer.svg)\n\n\nWas passiert im Inneren der Platte gerade? Begründe auf dem Papier.",
+     "auswahl": [
+      "Die Platte erwärmt sich.",
+      "Die Platte kühlt sich ab.",
+      "Die Temperatur ändert sich nicht mit der Zeit."
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Die Platte erwärmt sich: Das Profil hängt durch, die zweite Ableitung ist positiv.",
+     "loesung": [
+      {
+       "titel": "Ansatz: Krümmung = zeitliche Änderung",
+       "text": "Ohne Quelle gilt die Wärmeleitungsgleichung in ihrer einfachsten Form:\n\n$$\\frac{\\partial\\vartheta}{\\partial t} = a\\,\\frac{\\partial^2\\vartheta}{\\partial x^2}$$\n\n$a$ ist immer positiv. Das Vorzeichen der Krümmung entscheidet also allein."
+      },
+      {
+       "titel": "Krümmung ablesen",
+       "text": "Die Kurve fällt, aber sie wird nach rechts **flacher**. Die Steigung geht von stark negativ zu fast null, sie nimmt also zu. Damit ist $\\partial^2\\vartheta/\\partial x^2 > 0$ und die Temperatur **steigt**.\n\nEselsbrücke: Hängt die Kurve durch wie eine Wäscheleine, wird sie nach oben gezogen. Wölbt sie sich nach oben, sinkt sie ab. Ziel ist in beiden Fällen die Gerade.\n\n![Profil etwas später und stationär](img/evt-22-01.svg)"
+      },
+      {
+       "titel": "Dasselbe mit Strömen",
+       "text": "Links ist das Profil steil: Dort fließt viel Wärme hinein. Rechts ist es flach: Dort fließt wenig heraus. Die Differenz bleibt in der Platte und wärmt sie auf."
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "1 P für das Kreuz, 1 P für die Begründung mit der Gleichung oder mit den Strömen. Falle: Das Profil **fällt**, das heißt aber nicht, dass die Platte abkühlt. Steigung gibt die Richtung des Stroms an, Krümmung die zeitliche Änderung."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wendepunkt: zwei Bereiche",
+     "aufgabe": "Momentaufnahme in einer ebenen, homogenen Platte ohne Quellen. An der Stelle $x_W$ hat das Profil einen Wendepunkt.\n\n\n![Profil mit Wendepunkt](img/evt-22-02-leer.svg)\n\n\na) Wo kühlt die Platte gerade ab, wo wird sie wärmer, und was gilt bei $x_W$? Begründe mit einer Gleichung. (3 P)\n\nb) An beiden Rändern läuft das Profil waagerecht ein. Was sagt das über die Ränder? (1 P)\n\nc) Wie sieht das Profil am Ende aus? (1 P)",
+     "ergebnis": "a) Links von $x_W$ (nach oben gewölbt) kühlt sie ab, rechts (durchhängend) wird sie wärmer, bei $x_W$ momentan keine Änderung. b) Beide Ränder sind adiabat. c) Waagerecht auf der mittleren Temperatur.",
+     "loesung": [
+      {
+       "titel": "a) Krümmung abschnittsweise lesen",
+       "text": "$$\\frac{\\partial\\vartheta}{\\partial t} = a\\,\\frac{\\partial^2\\vartheta}{\\partial x^2}$$\n\n- Links von $x_W$: nach oben gewölbt, die Kurve wird immer steiler. $\\partial^2\\vartheta/\\partial x^2 < 0$, also sinkt $\\vartheta$.\n- Rechts von $x_W$: durchhängend, die Kurve wird flacher. $\\partial^2\\vartheta/\\partial x^2 > 0$, also steigt $\\vartheta$.\n- Bei $x_W$: Krümmung null, dort ändert sich $\\vartheta$ in diesem Moment nicht. Durch die Stelle fließt aber trotzdem Wärme, sogar am meisten, weil das Profil dort am steilsten ist."
+      },
+      {
+       "titel": "b) Ränder",
+       "text": "Waagerechte Tangente heißt $\\partial\\vartheta/\\partial x = 0$ und damit nach Fourier kein Wärmestrom. Beide Seiten sind isoliert."
+      },
+      {
+       "titel": "c) Endzustand",
+       "text": "Es kommt nichts herein und nichts heraus. Die Wärme verteilt sich nur um, bis alles gleich warm ist: waagerecht auf der mittleren Temperatur vom Anfang. Die warme Schicht links ist schmaler als die kalte rechts, deshalb liegt der Mittelwert unter der Mitte zwischen beiden.\n\n![Profil später und Ausgleich](img/evt-22-02.svg)"
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "Je 1 P für links, rechts und die Gleichung. Falle: pauschal „kühlt ab“ schreiben. Wenn sich die Krümmung ändert, musst du getrennt antworten."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Drei Bilder zuordnen",
+     "aufgabe": "In einer ebenen Wand ohne Quellen wurden drei Profile aufgenommen.\n\n\n![Drei Profile A, B, C](img/evt-22-03.svg)\n\n\nWelche Aussagen stimmen? (3 P)",
+     "auswahl": [
+      "In B fließt keine Wärme.",
+      "A kühlt ab.",
+      "In C fließt die Wärme nach links.",
+      "B ist stationär.",
+      "C erwärmt sich."
+     ],
+     "richtig": [
+      1,
+      3,
+      4
+     ],
+     "ergebnis": "A kühlt ab, B ist stationär, C erwärmt sich.",
+     "loesung": [
+      {
+       "titel": "Regel",
+       "text": "$$\\frac{\\partial\\vartheta}{\\partial t} = a\\,\\frac{\\partial^2\\vartheta}{\\partial x^2}$$\n\n| Form | Krümmung | Temperatur |\n|---|---|---|\n| nach oben gewölbt (A) | negativ | sinkt |\n| gerade (B) | null | bleibt |\n| durchhängend (C) | positiv | steigt |"
+      },
+      {
+       "titel": "A genauer",
+       "text": "Links fast waagerecht: Dort fließt kaum Wärme hinein. Rechts steil: Dort fließt viel heraus. Die Wand verliert Wärme und kühlt ab."
+      },
+      {
+       "titel": "B genauer",
+       "text": "Überall gleiche Steigung, also überall gleicher Strom. Was links hineingeht, geht rechts heraus. **Stationär heißt nicht „kein Strom“**, sondern „der Inhalt ändert sich nicht“."
+      },
+      {
+       "titel": "Warum die anderen Aussagen falsch sind",
+       "text": "„In B fließt keine Wärme“ stimmt nur bei einer waagerechten Linie. Und in allen drei Bildern fließt die Wärme von links nach rechts, weil $\\vartheta$ nach rechts fällt: Richtung kommt aus der Steigung, nicht aus der Krümmung."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mit Quelle: Krümmung gegen Quelle",
+     "aufgabe": "Eine 4 cm dicke Platte wird elektrisch gleichmäßig beheizt: $\\dot w = 1\\cdot 10^5\\ \\mathrm{W/m^3}$. Stoffwerte: $\\lambda = 2\\ \\mathrm{W/(mK)}$, $\\varrho c = 2\\cdot 10^6\\ \\mathrm{J/(m^3K)}$. Zum betrachteten Zeitpunkt ist das Profil eine Parabel mit 60 °C in der Mitte und 52 °C an beiden Oberflächen.\n\n\n![Parabelprofil in der beheizten Platte](img/evt-22-04.svg)\n\n\na) Schreib die Wärmeleitungsgleichung mit Quelle auf. (1 P)\n\nb) Erwärmt sich die Platte, kühlt sie ab oder ist sie stationär? Rechne ohne Taschenrechner. (3 P)\n\nc) Wie groß wäre der Unterschied zwischen Mitte und Oberfläche im stationären Zustand? (2 P)",
+     "ergebnis": "b) Sie erwärmt sich mit $0{,}01$ K/s $= 0{,}6$ K/min. c) $10$ K.",
+     "loesung": [
+      {
+       "titel": "a) Gleichung",
+       "text": "$$\\varrho c\\,\\frac{\\partial\\vartheta}{\\partial t} = \\lambda\\,\\frac{\\partial^2\\vartheta}{\\partial x^2} + \\dot w$$\n\nIn Worten: Speichern = was die Leitung netto heranträgt + was die Quelle liefert."
+      },
+      {
+       "titel": "b) Krümmung der Parabel",
+       "text": "Mit $x$ ab der Mitte lautet das Profil $\\vartheta = 60 - B x^2$. Bei $x = 0{,}02$ m sind es 8 K weniger:\n\n$$B = \\frac{8}{0{,}02^2} = \\frac{8}{4\\cdot 10^{-4}} = 2\\cdot 10^4\\ \\frac{\\mathrm K}{\\mathrm{m^2}}$$\n\nZweimal ableiten:\n\n$$\\frac{\\partial^2\\vartheta}{\\partial x^2} = -2B = -4\\cdot 10^4\\ \\frac{\\mathrm K}{\\mathrm{m^2}}$$"
+      },
+      {
+       "titel": "b) Einsetzen",
+       "text": "$$\\begin{aligned}\\lambda\\,\\frac{\\partial^2\\vartheta}{\\partial x^2} &= 2\\cdot(-4\\cdot 10^4) = -0{,}8\\cdot 10^5\\ \\frac{\\mathrm W}{\\mathrm{m^3}} \\\\ \\dot w &= +1{,}0\\cdot 10^5\\ \\frac{\\mathrm W}{\\mathrm{m^3}} \\end{aligned}$$\n\nDie Leitung trägt weniger weg, als die Quelle liefert. Es bleiben $+0{,}2\\cdot 10^5\\ \\mathrm{W/m^3}$:\n\n$$\\frac{\\partial\\vartheta}{\\partial t} = \\frac{0{,}2\\cdot 10^5}{2\\cdot 10^6} = 0{,}01\\ \\frac{\\mathrm K}{\\mathrm s}$$\n\nDie Platte **erwärmt** sich, obwohl das Profil nach oben gewölbt ist."
+      },
+      {
+       "titel": "c) Stationär",
+       "text": "Dann muss die Leitung die ganze Quelle wegtragen: $2\\lambda B = \\dot w$.\n\n$$\\Delta\\vartheta = B R^2 = \\frac{\\dot w R^2}{2\\lambda} = \\frac{10^5\\cdot 4\\cdot 10^{-4}}{2\\cdot 2} = 10\\ \\mathrm K$$\n\nPasst: Jetzt sind es erst 8 K, das Profil muss noch etwas bauchiger werden."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Der Satz „gewölbt heißt abkühlen“ gilt **nur ohne Quelle**. Mit Quelle vergleichst du $\\lambda\\,\\vartheta''$ mit $\\dot w$. Typische Fehler: 4 cm statt 2 cm für den halben Weg eingesetzt; cm nicht in m umgerechnet."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Profilschar: sechs Aussagen",
+     "aufgabe": "Eine ebene Wand der Dicke $L$ hat anfangs überall die Konzentration $c_0$. Ab $t = 0$ wird eine Oberfläche auf $c_S$ gehalten, die andere grenzt an eine dichte Schicht. Gezeigt sind die Profile für $t_0 = 0 < t_1 < \\dots < t_5$.\n\n\n![Profilschar t0 bis t5](img/evt-22-05.svg)\n\n\nGleichung (1), $\\xi$ mit dem Abstand von der rechten Oberfläche:\n\n$$\\frac{c_A - c_0}{c_S - c_0} = \\mathrm{erfc}\\left(\\frac{L-x}{2\\sqrt{D t}}\\right)$$\n\nWelche Aussagen sind richtig? (6 P)",
+     "auswahl": [
+      "Bei $x = L$ liegt eine Randbedingung 1. Art vor.",
+      "Bei $t_1$ und $t_2$ kann die Wand als halbunendlich gelten.",
+      "Das Profil bei $t_4$ lässt sich mit Gleichung (1) berechnen.",
+      "Gleichung (1) folgt aus dem Separationsansatz.",
+      "Bei $x = 0$ ist die Konzentration fest vorgegeben.",
+      "Solange (1) gilt, braucht die doppelte Eindringtiefe die vierfache Zeit."
+     ],
+     "richtig": [
+      0,
+      1,
+      5
+     ],
+     "ergebnis": "Richtig: 1. Art rechts; halbunendlich bei $t_1$ und $t_2$; doppelte Eindringtiefe braucht vierfache Zeit. Die anderen drei sind falsch.",
+     "loesung": [
+      {
+       "titel": "1. Art bei x = L: richtig",
+       "text": "Alle Kurven ab $t>0$ enden rechts im **gleichen Punkt** $c_S$. Ein fester Wert ist die 1. Art."
+      },
+      {
+       "titel": "Halbunendlich bei t₁ und t₂: richtig",
+       "text": "„Halbunendlich“ heißt: Die Störung hat die andere Seite noch nicht erreicht. Bei $t_1$ und $t_2$ liegt die Kurve links noch auf $c_0$."
+      },
+      {
+       "titel": "Gleichung (1) für t₄: falsch",
+       "text": "Bei $t_4$ liegt die Konzentration auch links weit über $c_0$. Die Wand ist nicht mehr halbunendlich. Gleichung (1) ist die **Kurzzeitlösung** und weiß nichts von der dichten Seite. Für $t_4$ brauchst du die Reihenlösung oder ihr erstes Glied."
+      },
+      {
+       "titel": "Separationsansatz: falsch",
+       "text": "Die Fehlerfunktion kommt aus der Lösung für den **halbunendlichen** Körper (Substitution mit $x/\\sqrt t$ oder Laplace-Transformation). Der Separationsansatz liefert dagegen die unendliche Reihe für Platte, Zylinder und Kugel."
+      },
+      {
+       "titel": "Bei x = 0 ein fester Wert: falsch",
+       "text": "Links wandert der Wert mit der Zeit nach oben. Fest ist dort die **Steigung**: waagerecht, also kein Strom (2. Art mit null)."
+      },
+      {
+       "titel": "Vierfache Zeit: richtig",
+       "text": "Gleicher Konzentrationswert heißt gleiches $\\xi = (L-x)/(2\\sqrt{Dt})$. Verdoppelst du den Abstand, muss $\\sqrt t$ doppelt so groß sein, also $t$ viermal so groß."
+      },
+      {
+       "titel": "Punkte",
+       "text": "Je Aussage 1 P. Bei solchen Tabellen zuerst die Ränder ansehen: fester Wert, feste Steigung oder waagerecht?"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Verfahren den Zeiten zuordnen",
+     "aufgabe": "Eine Platte ($2R$) kühlt beidseitig mit einer Randbedingung 3. Art ab. Zu den Zeiten gehören $t^+ = a\\,t/R^2 = 0{,}03$ ($t_1$), $0{,}13$ ($t_2$), $0{,}45$ ($t_3$); $t_4 \\to \\infty$.\n\n\n![Vier Profile einer abkühlenden Platte](img/evt-22-06.svg)\n\n\na) Welches Lösungsverfahren nimmst du für $t_1$, welches für $t_3$? Begründe am Bild. (4 P)\n\nb) Was ist bei $t_2$ anders? (1 P)\n\nc) Du sollst **eine** Formel angeben, die für alle Zeiten gilt. Wie heißt das Verfahren? (1 P)",
+     "ergebnis": "a) $t_1$: Kurzzeitlösung (halbunendlich, Fehlerfunktion); $t_3$: Langzeitlösung (erstes Reihenglied, $t^+>0{,}2$). b) Keine der beiden ist genau, man braucht mehrere Reihenglieder. c) Separationsansatz (Reihenlösung).",
+     "loesung": [
+      {
+       "titel": "a) Zeit t₁",
+       "text": "In der Mitte ist die Temperatur noch genau $\\vartheta_0$. Jede Seite kann so tun, als wäre der Körper unendlich dick. Das ist die **Kurzzeitlösung**, hier für RB 3. Art."
+      },
+      {
+       "titel": "a) Zeit t₃",
+       "text": "Das Profil ist überall gekrümmt, die Mitte deutlich abgekühlt, $t^+ = 0{,}45 > 0{,}2$. Von der Reihe bleibt nur das erste Glied übrig, weil die höheren Glieder viel schneller abklingen. Das ist die **Langzeitlösung**:\n\n$$\\vartheta^+ = C_1\\,\\cos(\\mu_1 r^+)\\,e^{-\\mu_1^2 t^+}$$"
+      },
+      {
+       "titel": "b) Zeit t₂ dazwischen",
+       "text": "Die Mitte hat sich schon geändert, also ist die Platte nicht mehr halbunendlich. Aber $t^+ = 0{,}13$ liegt unter 0,2, ein Reihenglied reicht noch nicht. Hier brauchst du mehrere Glieder. In der Rechenklausur sind die Zahlen so gewählt, dass einer der beiden einfachen Fälle passt."
+      },
+      {
+       "titel": "c) Für alle Zeiten",
+       "text": "Der **Separationsansatz** (Produkt aus einer Orts- und einer Zeitfunktion) liefert die ganze unendliche Reihe. „Langzeitlösung“ ist hier falsch, denn das ist nur das erste Glied."
+      },
+      {
+       "titel": "Merktabelle",
+       "text": "| Bild | Verfahren |\n|---|---|\n| Mitte oder Rückseite noch $\\vartheta_0$ | Kurzzeit, erfc |\n| alles gekrümmt, $t^+ > 0{,}2$ | Langzeit, 1 Glied |\n| alle Zeiten verlangt | Separation, Reihe |\n| waagerecht, Bi < 0,1 | Energiebilanz, e-Funktion |"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Rückwärts: vom Bild zur Randbedingung",
+     "aufgabe": "Vier Platten werden erwärmt. Der linke Rand ist bei jeder Platte anders. Gezeigt sind je drei Zeiten (unten früh, oben spät).\n\n\n![Vier Profilscharen A bis D](img/evt-22-07.svg)\n\n\nOrdne jedem Bild die Randbedingung links zu und nenne das Erkennungsmerkmal: 1. Art, 2. Art mit konstantem Strom, 3. Art, adiabat. (4 P)",
+     "ergebnis": "A: 2. Art (parallele Randtangenten). B: 1. Art (fester Randwert). C: adiabat (waagerecht). D: 3. Art (Tangenten durch einen Punkt).",
+     "loesung": [
+      {
+       "titel": "B: fester Wert",
+       "text": "Alle drei Kurven starten links im selben Punkt. Der Wert ist vorgegeben: **1. Art**."
+      },
+      {
+       "titel": "C: waagerecht",
+       "text": "Alle Kurven kommen links waagerecht an, $\\partial\\vartheta/\\partial x = 0$. Dort fließt nichts: **adiabat** (2. Art mit Strom null). Erwärmt wird hier von rechts."
+      },
+      {
+       "titel": "A und D unterscheiden",
+       "text": "In beiden Bildern steigt der Randwert mit der Zeit. Schau auf die **Steigung** am Rand:\n\n- A: alle drei Randtangenten sind parallel. Der Strom ist konstant: **2. Art**.\n- D: Die Randtangente wird mit der Zeit flacher. Verlängerst du alle drei nach links, treffen sie sich in einem Punkt ($\\vartheta_\\infty$ im Abstand $\\lambda/\\alpha$): **3. Art**.\n\nDer Grund bei D: Je wärmer der Rand, desto kleiner die Differenz zum Fluid, desto kleiner der Strom.\n\n![Die vier Randbedingungen mit Hilfslinien](img/evt-53-arten.svg)"
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "Je Bild 1 P, halbe Punkte ohne Merkmal. Falle: A und D nur nach dem Randwert beurteilen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zylinder: Gerade ist nicht stationär",
+     "aufgabe": "In der Wand eines dicken Rohres (Innenradius $r_1$, Außenradius $r_2$, keine Quellen) ist das Temperaturprofil in diesem Moment eine fallende **Gerade**.\n\n\n![Gerades Profil in einer Rohrwand](img/evt-22-08-leer.svg)\n\n\na) Ist der Zustand stationär, erwärmt sich die Wand oder kühlt sie ab? Begründe mit der Wärmeleitungsgleichung im Zylinder. (3 P)\n\nb) Zeichne das stationäre Profil für dieselben Wandtemperaturen ein. (2 P)\n\nc) Wann wäre die Gerade auch im Rohr eine gute Näherung für den stationären Zustand? (1 P)",
+     "ergebnis": "a) Sie kühlt ab, denn der Term $\\frac{1}{r}\\frac{\\partial\\vartheta}{\\partial r}$ ist negativ. b) ln-Profil, unter der Geraden, innen steiler. c) Wenn die Wand dünn ist: $r_2 - r_1 \\ll r_1$.",
+     "loesung": [
+      {
+       "titel": "a) Gleichung mit Geometrie-Term",
+       "text": "$$\\frac{\\partial\\vartheta}{\\partial t} = a\\left(\\frac{\\partial^2\\vartheta}{\\partial r^2} + \\frac{1}{r}\\,\\frac{\\partial\\vartheta}{\\partial r}\\right)$$\n\nGerade heißt $\\partial^2\\vartheta/\\partial r^2 = 0$. Fallend heißt $\\partial\\vartheta/\\partial r < 0$. Es bleibt\n\n$$\\frac{\\partial\\vartheta}{\\partial t} = \\frac{a}{r}\\,\\frac{\\partial\\vartheta}{\\partial r} < 0$$\n\nDie Wand **kühlt ab**, innen schneller als außen (wegen $1/r$)."
+      },
+      {
+       "titel": "a) Dasselbe anschaulich",
+       "text": "Bei gleicher Steigung ist die Stromdichte $\\dot q$ überall gleich. Die Fläche $2\\pi r L$ ist außen aber größer. Es fließt außen mehr Wärme heraus als innen hinein. Also sinkt der Inhalt."
+      },
+      {
+       "titel": "b) Stationäres Profil",
+       "text": "Stationär muss $\\dot Q = -\\lambda\\,2\\pi r L\\,\\mathrm d\\vartheta/\\mathrm dr$ überall gleich sein. Wo $r$ klein ist, muss die Steigung groß sein: innen steil, außen flach. Das ist das ln-Profil:\n\n$$\\vartheta = \\vartheta_1 + (\\vartheta_2-\\vartheta_1)\\,\\frac{\\ln(r/r_1)}{\\ln(r_2/r_1)}$$\n\n![Gerade und stationäres ln-Profil](img/evt-22-08.svg)\n\nEs liegt unter der Geraden. Das passt zu a): Die Wand muss noch abkühlen."
+      },
+      {
+       "titel": "c) Dünne Wand",
+       "text": "Ist die Wand viel dünner als der Radius, ändert sich $r$ kaum. Dann ist der Term $\\frac1r\\frac{\\partial\\vartheta}{\\partial r}$ unwichtig und die ebene Wand eine gute Näherung."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "„Gerade, also stationär“ gilt nur in der **ebenen** Wand. Vor der Antwort immer die Geometrie ansehen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Nicht konstanter Anfang, Ausgleich",
+     "aufgabe": "In einer Platte der Dicke $L$ floss lange Zeit ein konstanter Wärmestrom, deshalb ist das Anfangsprofil eine Gerade von 80 °C auf 20 °C. Bei $t=0$ werden beide Seiten plötzlich perfekt isoliert.\n\n\n![Gerades Anfangsprofil, beide Seiten isoliert](img/evt-22-09-leer.svg)\n\n\na) Gib Anfangs- und Randbedingungen an. (3 P)\n\nb) Welche Temperatur herrscht für $t\\to\\infty$? (1 P)\n\nc) Zeichne $t_1$ (früh), $t_2$ und $t\\to\\infty$. (3 P)\n\nd) An welcher Stelle ändert sich die Temperatur nie? Begründe. (1 P)",
+     "ergebnis": "b) überall $50\\,°\\mathrm{C}$. c) An beiden Rändern sofort waagerechte Tangenten, links sinkt, rechts steigt die Temperatur. d) In der Mitte, $x = L/2$.",
+     "loesung": [
+      {
+       "titel": "a) Bedingungen",
+       "text": "Die Anfangsbedingung ist hier **keine Konstante**, sondern das alte stationäre Profil:\n\n$$\\vartheta(x,0) = 80\\,°\\mathrm C - 60\\,\\mathrm K\\cdot\\frac{x}{L}$$\n\nBeide Ränder adiabat (2. Art mit null):\n\n$$\\frac{\\partial\\vartheta}{\\partial x}\\bigg|_{0} = 0 \\qquad \\frac{\\partial\\vartheta}{\\partial x}\\bigg|_{L} = 0$$"
+      },
+      {
+       "titel": "b) Endtemperatur",
+       "text": "Nach dem Isolieren geht keine Wärme mehr verloren. Der Energieinhalt bleibt, es gleicht sich nur aus. Also stellt sich der Mittelwert ein:\n\n$$\\bar\\vartheta = \\frac{80+20}{2} = 50\\,°\\mathrm C$$"
+      },
+      {
+       "titel": "c) Musterskizze",
+       "text": "- Die Ränder müssen sofort **waagerecht** werden. Die Gerade knickt also zuerst an beiden Enden ab.\n- In der Mitte fließt zunächst weiter Wärme wie vorher, dort bleibt das Stück noch gerade.\n- Links wölbt sich die Kurve nach oben und sinkt, rechts hängt sie durch und steigt.\n\n![Musterskizze Ausgleich](img/evt-22-09.svg)"
+      },
+      {
+       "titel": "c) Muss erkennbar sein (3 P)",
+       "text": "- $t_1$, $t_2$: beide Ränder waagerecht (1 P)\n- links unter, rechts über dem Anfangsprofil, $t_2$ flacher als $t_1$ (1 P)\n- $t\\to\\infty$ waagerecht bei 50 °C (1 P)"
+      },
+      {
+       "titel": "d) Feste Stelle",
+       "text": "In der Mitte. Was links abgebaut wird, kommt rechts genauso dazu (das Problem ist punktsymmetrisch zur Mitte). Dort ist die Krümmung immer null und die Temperatur bleibt 50 °C."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Randwerte 80 °C und 20 °C festgehalten. Nach dem Isolieren sind sie frei.\n- Das Profil nur „flacher gedreht“: eine Gerade hat an den Rändern eine Steigung, also einen Strom."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Gültigkeit: bis wann halbunendlich?",
+     "aufgabe": "Eine 3,6 cm dicke Tonplatte ($a = 0{,}5\\cdot 10^{-6}\\ \\mathrm{m^2/s}$, überall $\\vartheta_0$) wird plötzlich von **beiden** Seiten auf $\\vartheta_S$ gehalten. Gegeben ist $\\mathrm{erfc}(1{,}8) \\approx 0{,}01$. Kein Taschenrechner.\n\na) An welcher Stelle prüfst du, ob die Kurzzeitlösung noch gilt, und warum? (1 P)\n\nb) Bis zu welcher Zeit ist die Änderung dort höchstens 1 %? (3 P)\n\nc) Dieselbe Platte wird nur von links erwärmt, rechts isoliert. Wie lange gilt die Kurzzeitlösung jetzt? (1 P)\n\nd) Ein anderes Material hat das doppelte $a$. Was passiert mit der Zeit aus b)? (1 P)",
+     "ergebnis": "a) in der Mitte ($x = 1{,}8$ cm). b) $t = 50$ s. c) $200$ s. d) Sie halbiert sich.",
+     "loesung": [
+      {
+       "titel": "a) Prüfstelle",
+       "text": "Die Kurzzeitlösung nimmt an, dass hinter der betrachteten Seite endlos Material kommt. Bei Erwärmung von beiden Seiten treffen sich die Fronten in der **Mitte**. Solange dort noch $\\vartheta_0$ herrscht, stört keine Seite die andere."
+      },
+      {
+       "titel": "b) Bedingung",
+       "text": "Die Lösung für feste Oberflächentemperatur ist\n\n$$\\frac{\\vartheta-\\vartheta_0}{\\vartheta_S-\\vartheta_0} = \\mathrm{erfc}\\,\\xi, \\qquad \\xi = \\frac{x}{2\\sqrt{a t}}$$\n\nHöchstens 1 % Änderung heißt $\\mathrm{erfc}\\,\\xi \\le 0{,}01$, also $\\xi \\ge 1{,}8$."
+      },
+      {
+       "titel": "b) Rechnen ohne Taschenrechner",
+       "text": "Mit $x = 18$ mm und $a = 0{,}5\\ \\mathrm{mm^2/s}$:\n\n$$2\\sqrt{a t} = \\frac{18}{1{,}8}\\,\\mathrm{mm} = 10\\ \\mathrm{mm}$$\n\n$$\\sqrt{a t} = 5\\ \\mathrm{mm} \\;\\Rightarrow\\; a t = 25\\ \\mathrm{mm^2}$$\n\n$$t = \\frac{25}{0{,}5}\\,\\mathrm s = 50\\ \\mathrm s$$"
+      },
+      {
+       "titel": "c) Einseitig",
+       "text": "Jetzt prüfst du an der isolierten **Rückseite**. Der Weg ist 3,6 cm, also doppelt so lang. Die Zeit wächst mit dem Quadrat: $4\\cdot 50 = 200$ s."
+      },
+      {
+       "titel": "d) Doppeltes a",
+       "text": "In $\\xi$ steht nur das Produkt $a\\,t$. Doppeltes $a$ heißt halbe Zeit, also 25 s."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "„Halbunendlich“ ist eine Frage der **Zeit**, nicht der Größe. Typische Fehler: an der Oberfläche geprüft; volle Dicke statt halber Dicke bei beidseitiger Erwärmung; Faktor 2 statt 4 in c)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ET23",
+   "titel": "Rippen: Profile und Wirkung",
+   "gruppe": "Teil 1: Vertiefung",
+   "info": "7 von 10 Klausuren · Ø 6 P",
+   "rezept": "EZ43",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Standard: zwei Übergangskoeffizienten",
+     "aufgabe": "Auf dem Kühlkörper einer LED sitzen runde Stabrippen (Fußtemperatur $\\vartheta_0$, Umgebung $\\vartheta_U < \\vartheta_0$). Die Temperatur ist über den Querschnitt konstant, die Stirnfläche gibt keine Wärme ab.\n\na) Zeichne das Temperaturprofil entlang der Rippe für zwei Wärmeübergangskoeffizienten $\\alpha_1 < \\alpha_2$. (2 P)\n\nb) Wie ändert sich der Rippenwirkungsgrad beim Wechsel von $\\alpha_1$ auf $\\alpha_2$? Begründe. (2 P)\n\nc) $\\alpha$ wird verdoppelt. Steigt der abgegebene Wärmestrom auf das Doppelte, auf mehr oder auf weniger? Begründe. (2 P)\n\n\n![Rippe und leeres Diagramm](img/evt-23-01-leer.svg)",
+     "ergebnis": "a) Beide starten bei $\\vartheta_0$ und enden waagerecht über $\\vartheta_U$, $\\alpha_2$ liegt tiefer. b) $\\eta_R$ sinkt. c) Weniger als doppelt.",
+     "loesung": [
+      {
+       "titel": "a) Musterskizze",
+       "text": "Wärme kommt vom Fuß und geht unterwegs über den Mantel verloren. Nach hinten fließt immer weniger Wärme, also wird die Kurve immer flacher. An der Spitze ist der Strom null, deshalb endet sie **waagerecht**.\n\nBei großem $\\alpha$ geht mehr Wärme schon vorn verloren. Die Kurve fällt steiler und liegt überall tiefer.\n\n![Musterskizze zwei Rippenprofile](img/evt-23-01.svg)"
+      },
+      {
+       "titel": "a) Muss erkennbar sein (2 P)",
+       "text": "- beide starten bei $\\vartheta_0$, werden flacher, enden waagerecht und bleiben über $\\vartheta_U$ (1 P)\n- Kurve für $\\alpha_2$ liegt überall unter der für $\\alpha_1$ (1 P)"
+      },
+      {
+       "titel": "b) Wirkungsgrad",
+       "text": "Der Rippenwirkungsgrad vergleicht mit einer idealen Rippe, die überall Fußtemperatur hat:\n\n$$\\eta_R = \\frac{\\dot Q_R}{\\dot Q_{max}} = \\frac{\\bar\\vartheta_R-\\vartheta_U}{\\vartheta_0-\\vartheta_U} = \\frac{\\tanh(mL)}{mL}$$\n\n$\\alpha$ größer → Rippe kühlt stärker aus → mittlere Temperatur $\\bar\\vartheta_R$ sinkt → $\\eta_R$ **sinkt**. Mit der Formel: $mL \\propto \\sqrt\\alpha$ wird größer, und $\\tanh(mL)/(mL)$ fällt mit $mL$."
+      },
+      {
+       "titel": "c) Wärmestrom",
+       "text": "$$\\dot Q_R = \\eta_R\\,\\alpha\\,A_M\\,(\\vartheta_0-\\vartheta_U)$$\n\n$\\alpha$ verdoppelt sich, aber $\\eta_R$ sinkt. Das Produkt steigt also, aber auf **weniger als das Doppelte**. Genauer: Bei kurzer Rippe fast ×2, bei sehr langer nur ×1,4 (denn dort ist $\\dot Q_R \\propto \\sqrt\\alpha$)."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- „Schlechterer Wirkungsgrad, also weniger Wärme“. Falsch, $\\dot Q_R$ steigt trotzdem.\n- Kurve endet auf $\\vartheta_U$. Das tut sie nur bei unendlich langer Rippe.\n- Kurve endet mit Steigung: Dann würde an der Stirn Wärme austreten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Werkstoffe, Fußgradient",
+     "aufgabe": "Zwei gleich große Stabrippen sitzen auf derselben heißen Wand im selben Luftstrom. Eine ist aus Kupfer, eine aus Edelstahl.\n\na) Zeichne beide Temperaturprofile in ein Diagramm. (2 P)\n\nb) Bei welcher Rippe ist die Steigung am Fuß größer, und welche gibt mehr Wärme ab? Erkläre, warum das kein Widerspruch ist. (3 P)\n\nc) Welche Rippe hat den höheren Wirkungsgrad? (1 P)\n\n\n![Rippe und leeres Diagramm](img/evt-23-02-leer.svg)",
+     "ergebnis": "a) Kupfer flach und hoch, Edelstahl fällt stark ab. b) Edelstahl hat die steilere Kurve, Kupfer gibt trotzdem mehr Wärme ab, weil $\\lambda$ viel größer ist. c) Kupfer.",
+     "loesung": [
+      {
+       "titel": "a) Musterskizze",
+       "text": "$$mL = \\sqrt{\\frac{\\alpha U}{\\lambda A_q}}\\;L = \\sqrt{\\frac{4\\alpha}{\\lambda d}}\\;L$$\n\nKupfer ($\\lambda \\approx 400$) hat ein kleines $mL$, Edelstahl ($\\lambda \\approx 15\\ \\mathrm{W/(mK)}$) ein großes. Großes $mL$ heißt: starker Temperaturabfall.\n\n![Musterskizze Kupfer und Edelstahl](img/evt-23-02.svg)"
+      },
+      {
+       "titel": "a) Muss erkennbar sein (2 P)",
+       "text": "- gleicher Start $\\vartheta_0$, beide enden waagerecht (1 P)\n- Kupfer überall höher (1 P)"
+      },
+      {
+       "titel": "b) Steigung und Strom",
+       "text": "Alles, was die Rippe abgibt, muss durch den Fuß:\n\n$$\\dot Q_R = -\\lambda A_q\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dx}\\bigg|_{0}$$\n\nEdelstahl hat die größere Steigung, aber ein etwa 25-mal kleineres $\\lambda$. Entscheidend ist das Produkt."
+      },
+      {
+       "titel": "b) Welche gibt mehr ab?",
+       "text": "Am sichersten über den Mantel:\n\n$$\\dot Q_R = \\alpha A_M\\,(\\bar\\vartheta_R - \\vartheta_U)$$\n\n$\\alpha$ und $A_M$ sind gleich. Kupfer hat die höhere mittlere Temperatur, also gibt **Kupfer** mehr ab. Steile Kurve heißt hier schlechte Leitung, nicht viel Wärme."
+      },
+      {
+       "titel": "c) Wirkungsgrad",
+       "text": "Kupfer: $\\bar\\vartheta_R$ liegt näher an $\\vartheta_0$, also ist $\\eta_R$ näher an 1."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Aus der steileren Kurve auf mehr Wärme geschlossen. Das gilt nur bei gleichem $\\lambda$ und $A_q$.\n- Kupfer als waagerechte Linie gezeichnet. Ein kleiner Abfall muss sichtbar sein, sonst käme keine Wärme in die Rippe."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Länge verdoppelt",
+     "aufgabe": "Eine Stabrippe der Länge $L$ wird durch eine doppelt so lange ersetzt. Werkstoff, Durchmesser, $\\alpha$, $\\vartheta_0$ und $\\vartheta_U$ bleiben gleich, die Stirnfläche ist vernachlässigbar.\n\na) Zeichne beide Profile in dasselbe Diagramm. (3 P)\n\nb) Verdoppelt sich der Wärmestrom? Begründe. (2 P)\n\nc) Was passiert mit $\\eta_R$ und mit der Temperatur der Rippenspitze? (1 P)\n\n\n![Kurze und lange Rippe, leeres Diagramm](img/evt-23-03-leer.svg)",
+     "ergebnis": "a) Jede Kurve endet an ihrem eigenen Ende waagerecht, die lange liegt auch im vorderen Teil etwas tiefer. b) Nein, er wächst auf weniger als das Doppelte. c) Beides sinkt.",
+     "loesung": [
+      {
+       "titel": "a) Musterskizze",
+       "text": "Die kurze Rippe endet bei $L$ waagerecht, die lange erst bei $2L$. Im Bereich $0$ bis $L$ liegt die lange Rippe **tiefer**: Bei ihr muss an der Stelle $L$ noch Wärme für die hintere Hälfte durch, dort ist also noch eine Steigung da.\n\n![Musterskizze kurze und lange Rippe](img/evt-23-03.svg)"
+      },
+      {
+       "titel": "a) Muss erkennbar sein (3 P)",
+       "text": "- kurze Rippe endet bei $L$ waagerecht (1 P)\n- lange Rippe endet bei $2L$ waagerecht, über $\\vartheta_U$ (1 P)\n- lange Rippe liegt auch vorn tiefer und startet am Fuß etwas steiler (1 P)"
+      },
+      {
+       "titel": "b) Wärmestrom",
+       "text": "$$\\dot Q_R = \\alpha A_M(\\bar\\vartheta_R - \\vartheta_U)$$\n\nDie Mantelfläche verdoppelt sich. Das neue Stück ist aber kälter, $\\bar\\vartheta_R$ sinkt. Also **weniger als doppelt**.\n\nIn Zahlen mit $\\dot Q_R \\propto \\tanh(mL)$: von $mL=1$ auf 2 nur ×1,27, von 2 auf 4 nur noch ×1,04."
+      },
+      {
+       "titel": "c) Wirkungsgrad und Spitze",
+       "text": "$mL$ verdoppelt sich, also sinkt $\\eta_R = \\tanh(mL)/(mL)$. Die Spitze ist weiter vom Fuß entfernt und kälter, $\\theta_L/\\theta_0 = 1/\\cosh(mL)$ sinkt."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Die lange Kurve einfach an die kurze angehängt. Dann hätte sie bei $L$ ein waagerechtes Stück, und es käme keine Wärme in die zweite Hälfte.\n- „Doppelte Fläche, doppelter Strom“ vergisst den sinkenden Wirkungsgrad."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Durchmesser verdoppelt: Faktor eingrenzen",
+     "aufgabe": "Bei einer runden Stabrippe wird der Durchmesser verdoppelt ($d \\to 2d$). $L$, $\\lambda$, $\\alpha$, $\\vartheta_0$, $\\vartheta_U$ bleiben gleich.\n\na) Verdoppelt sich der Wärmestrom, steigt er stärker oder schwächer? Begründe in Worten mit Mantel- und Querschnittsfläche. (2 P)\n\nb) Wie ändern sich $mL$, $\\eta_R$ und die Spitzentemperatur? (2 P)\n\nc) Zwischen welchen Grenzen liegt der Faktor, um den $\\dot Q_R$ wächst? Benutze $\\dot Q_R = \\sqrt{\\alpha U\\lambda A_q}\\,(\\vartheta_0-\\vartheta_U)\\tanh(mL)$ und die Grenzfälle kurze und sehr lange Rippe. (3 P)",
+     "ergebnis": "a) Mehr als doppelt. b) $mL$ sinkt um den Faktor $\\sqrt 2$, $\\eta_R$ und Spitzentemperatur steigen. c) Zwischen 2 (kurz) und $2\\sqrt2 \\approx 2{,}83$ (lang).",
+     "loesung": [
+      {
+       "titel": "a) In Worten",
+       "text": "- Mantelfläche $\\pi d L$: verdoppelt sich. Das allein gäbe Faktor 2.\n- Querschnitt $\\pi d^2/4$: vervierfacht sich. Die Wärme kommt leichter nach hinten, die Rippe bleibt wärmer, $\\eta_R$ steigt.\n\nBeides zusammen: $\\dot Q_R = \\eta_R\\,\\alpha A_M (\\vartheta_0-\\vartheta_U)$ wächst auf **mehr als das Doppelte**."
+      },
+      {
+       "titel": "b) Kenngrößen",
+       "text": "$$mL = \\sqrt{\\frac{\\alpha U}{\\lambda A_q}}\\;L = \\sqrt{\\frac{4\\alpha}{\\lambda d}}\\;L$$\n\nDoppeltes $d$ teilt $mL$ durch $\\sqrt2$. Kleineres $mL$ bedeutet flacheres Profil: $\\eta_R$ steigt, die Spitze ist wärmer.\n\n![Profile für d und 2d](img/evt-23-04.svg)"
+      },
+      {
+       "titel": "c) Vorfaktor",
+       "text": "Mit $U = \\pi d$ und $A_q = \\pi d^2/4$ ist $U A_q \\propto d^3$. Der Vorfaktor wächst also mit\n\n$$\\sqrt{2^3} = 2\\sqrt2 \\approx 2{,}83$$"
+      },
+      {
+       "titel": "c) Grenzfälle",
+       "text": "- **Sehr lange Rippe:** $\\tanh(mL) \\approx 1$ vorher und nachher. Faktor $2\\sqrt2 = 2{,}83$.\n- **Sehr kurze Rippe:** $\\tanh(mL) \\approx mL$, und $mL$ fällt um $\\sqrt2$. Faktor $2\\sqrt2/\\sqrt2 = 2$.\n\nDazwischen liegt jede echte Rippe, zum Beispiel bei $mL=1$: ×2,26, bei $mL=2$: ×2,61.\n\nPlausibel: Die sehr kurze Rippe ist überall gleich warm, da zählt nur die Fläche. Bei der langen begrenzt die Leitung, und die profitiert vom Querschnitt."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Faktor 4 wegen $d^2$. Abgegeben wird über den Mantel, nicht über den Querschnitt.\n- Nur die Fläche genannt. Für beide Punkte gehört der Wirkungsgrad dazu."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Wirkungstabelle mit Pfeilen",
+     "aufgabe": "Eine Kühlrippe ($\\vartheta_0 > \\vartheta_U$, beide fest) wird verändert, immer nur **eine** Größe, der Rest bleibt gleich. Trage Pfeile ein: steigt, sinkt. (8 P)\n\n| Änderung | $mL$ | $\\bar\\vartheta_R$ | $\\eta_R$ | $\\dot Q_R$ |\n|---|---|---|---|---|\n| $\\alpha$ größer | | | | |\n| $\\lambda$ größer | | | | |\n| $L$ größer | | | | |\n| $d$ größer | | | | |",
+     "ergebnis": "$\\alpha$: ↑ ↓ ↓ ↑ · $\\lambda$: ↓ ↑ ↑ ↑ · $L$: ↑ ↓ ↓ ↑ · $d$: ↓ ↑ ↑ ↑. Der Wärmestrom steigt in **allen** vier Fällen.",
+     "loesung": [
+      {
+       "titel": "Schritt 1: mL",
+       "text": "$$mL = \\sqrt{\\frac{\\alpha U}{\\lambda A_q}}\\;L = \\sqrt{\\frac{4\\alpha}{\\lambda d}}\\;L$$\n\n$\\alpha$ und $L$ stehen oben: $mL$ steigt. $\\lambda$ und $d$ stehen unten: $mL$ sinkt."
+      },
+      {
+       "titel": "Schritt 2: Temperatur und Wirkungsgrad",
+       "text": "Großes $mL$ heißt: Die Rippe verliert ihre Wärme, bevor sie hinten ankommt. Also sinken $\\bar\\vartheta_R$ und $\\eta_R$ gemeinsam. Beide laufen immer **entgegen** $mL$."
+      },
+      {
+       "titel": "Schritt 3: Wärmestrom",
+       "text": "$$\\dot Q_R = \\eta_R\\,\\alpha\\,A_M\\,(\\vartheta_0-\\vartheta_U)$$\n\n| Änderung | $mL$ | $\\bar\\vartheta_R$ | $\\eta_R$ | $\\dot Q_R$ |\n|---|---|---|---|---|\n| $\\alpha$ ↑ | ↑ | ↓ | ↓ | ↑ |\n| $\\lambda$ ↑ | ↓ | ↑ | ↑ | ↑ |\n| $L$ ↑ | ↑ | ↓ | ↓ | ↑ |\n| $d$ ↑ | ↓ | ↑ | ↑ | ↑ |\n\nBei $\\alpha$ und $L$ sinkt zwar $\\eta_R$, aber $\\alpha$ bzw. $A_M$ wächst stärker."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "$\\eta_R$ sagt, wie gut die vorhandene Fläche genutzt wird, nicht wie viel Wärme fließt. Eine Verdoppelung bringt:\n\n| ×2 | Faktor für $\\dot Q_R$ |\n|---|---|\n| $\\alpha$ | 1,4 bis 2 |\n| $\\lambda$ | 1 bis 1,4 |\n| $L$ | 1 bis 2 |\n| $d$ | 2 bis 2,8 |"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "Bei der **beheizten** Rippe (Gas heißer als der Fuß) dreht sich $\\bar\\vartheta_R$ um: Großes $mL$ heißt dann heißere Rippe. $\\eta_R$ verhält sich aber genauso wie hier."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Maßnahmen für mehr Wärmestrom",
+     "aufgabe": "Das Gehäuse eines Stromrichters trägt runde Stahlstifte als Rippen. Es soll mehr Wärme abgeführt werden. Anzahl der Rippen, Lüfter (also $\\alpha$), $\\vartheta_0$ und $\\vartheta_U$ lassen sich **nicht** ändern.\n\nNenne zwei verschiedene Maßnahmen an der Rippe. Gib zu jeder an, wie sich der Rippenwirkungsgrad ändert, und begründe. (6 P)",
+     "ergebnis": "Zum Beispiel: länger ($\\eta_R$ sinkt), dicker ($\\eta_R$ steigt), Werkstoff mit größerem $\\lambda$ ($\\eta_R$ steigt). Zwei davon reichen.",
+     "loesung": [
+      {
+       "titel": "Was bleibt übrig?",
+       "text": "$$\\dot Q_R = \\eta_R\\,\\alpha\\,A_M\\,(\\vartheta_0-\\vartheta_U)$$\n\n$\\alpha$ und die Temperaturen sind fest. Du kannst also nur $A_M = \\pi d L$ vergrößern oder $\\eta_R$ verbessern. Das geht über $L$, $d$ und $\\lambda$."
+      },
+      {
+       "titel": "Maßnahme 1: Werkstoff mit größerem λ",
+       "text": "Zum Beispiel Aluminium (etwa 240) oder Kupfer (etwa 400) statt Stahl (etwa 50 W/(mK)).\n\n$mL \\propto 1/\\sqrt\\lambda$ sinkt, die Rippe bleibt bis zur Spitze warm, $\\bar\\vartheta_R$ steigt. **$\\eta_R$ steigt**, die Fläche bleibt gleich, also steigt $\\dot Q_R$."
+      },
+      {
+       "titel": "Maßnahme 2: Rippe verlängern",
+       "text": "$A_M$ wächst mit $L$. Die Spitze wird kälter, $mL \\propto L$ steigt, **$\\eta_R$ sinkt**. Die Fläche wächst aber stärker, als $\\eta_R$ fällt: $\\eta_R A_M \\propto \\tanh(mL)$ nimmt immer noch zu. Ab etwa $mL = 3$ bringt es nichts mehr."
+      },
+      {
+       "titel": "Alternative: Durchmesser vergrößern",
+       "text": "$A_M \\propto d$ wächst und $mL \\propto 1/\\sqrt d$ sinkt. **$\\eta_R$ steigt**, $\\dot Q_R$ wächst sogar stärker als proportional."
+      },
+      {
+       "titel": "Punkte",
+       "text": "- je Maßnahme 1 P\n- je richtiger Einfluss auf $\\eta_R$ 1 P\n- je Begründung über $mL$ oder $\\bar\\vartheta_R$ 1 P"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- „Mehr Rippen“ oder „stärkerer Lüfter“ genannt, obwohl beides ausgeschlossen ist.\n- Maßnahme richtig, aber nur „Fläche größer“ als Grund. Der Wirkungsgrad ist ausdrücklich gefragt.\n- Oberfläche aufrauen zählt als Änderung von $\\alpha$ und ist hier nicht erlaubt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Rippe wird beheizt (Turbinenschaufel)",
+     "aufgabe": "Eine Turbinenschaufel (Länge $L$) wird von heißem Gas $\\vartheta_G$ umströmt ($\\alpha$) und nur am Fuß auf $\\vartheta_0 < \\vartheta_G$ gekühlt. Sie verhält sich wie eine Rippe mit adiabater Spitze.\n\na) Zeichne $\\vartheta(x)$ vom Fuß bis zur Spitze für $\\alpha$ und für $4\\alpha$. (3 P)\n\nb) Wo ist die Schaufel am heißesten, und wird diese Stelle bei $4\\alpha$ heißer oder kühler? (1 P)\n\nc) Die Spitze ist zu heiß. Hilft ein Werkstoff mit größerem $\\lambda$? Was passiert dabei mit dem Wärmestrom in den Fuß und mit $\\eta_R$? (3 P)\n\n\n![Schaufel und leeres Diagramm](img/evt-23-07-leer.svg)",
+     "ergebnis": "a) Kurven steigen vom Fuß zur Spitze, enden waagerecht unter $\\vartheta_G$; $4\\alpha$ liegt höher. b) An der Spitze, sie wird heißer. c) Ja: Spitze kühler, Wärmestrom größer, $\\eta_R$ größer.",
+     "loesung": [
+      {
+       "titel": "a) Musterskizze",
+       "text": "Es ist dieselbe Gleichung wie bei der Kühlrippe, nur ist $\\vartheta - \\vartheta_G$ jetzt negativ:\n\n$$\\frac{\\vartheta(x)-\\vartheta_G}{\\vartheta_0-\\vartheta_G} = \\frac{\\cosh[mL(1-x/L)]}{\\cosh(mL)}$$\n\nDas Bild ist einfach nach oben geklappt: Start bei $\\vartheta_0$, Anstieg, immer flacher, Ende waagerecht. Mit $4\\alpha$ verdoppelt sich $mL$, die Kurve nähert sich dem Gas stärker an.\n\n![Musterskizze beheizte Rippe](img/evt-23-07.svg)"
+      },
+      {
+       "titel": "a) Muss erkennbar sein (3 P)",
+       "text": "- Start bei $\\vartheta_0$, Verlauf ansteigend und nach oben gewölbt (1 P)\n- waagerechtes Ende unterhalb von $\\vartheta_G$ (1 P)\n- $4\\alpha$ liegt überall höher (1 P)"
+      },
+      {
+       "titel": "b) Heißeste Stelle",
+       "text": "Die Spitze, sie ist am weitesten von der Kühlung entfernt. Bei $4\\alpha$ kommt mehr Wärme herein, sie wird **heißer**."
+      },
+      {
+       "titel": "c) Größeres λ",
+       "text": "$mL \\propto 1/\\sqrt\\lambda$ sinkt, die Kurve wird flacher und bleibt näher an $\\vartheta_0$. Die Spitze ist **kühler**.\n\nDer Wärmestrom steigt: $|\\dot Q_R| = \\alpha A_M(\\vartheta_G - \\bar\\vartheta_R)$, und $\\bar\\vartheta_R$ ist jetzt niedriger. Der Fuß muss also mehr Wärme abführen.\n\n$\\eta_R = \\tanh(mL)/(mL)$ steigt, weil $mL$ sinkt."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Bei der Kühlrippe bedeutet „großes $\\lambda$“ eine wärmere Rippe, bei der beheizten eine kühlere. In beiden Fällen gilt: Die Rippe rückt näher an die **Fußtemperatur**. Typischer Fehler: „mehr $\\lambda$, also weniger Wärme in die Schaufel“. Es ist umgekehrt, nur die Spitze profitiert."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Auf welche Seite gehören die Rippen?",
+     "aufgabe": "Durch ein dünnwandiges Metallrohr fließt heißes Wasser ($\\alpha_W = 2000$), außen strömt Luft ($\\alpha_L = 20$, beides in $\\mathrm{W/(m^2K)}$). Der Wandwiderstand ist vernachlässigbar, Innen- und Außenfläche sind praktisch gleich. Man kann die Fläche auf **einer** Seite durch Rippen verzehnfachen, $\\eta_R = 0{,}9$ für die gesamte berippte Fläche.\n\na) Auf welche Seite gehören die Rippen? Begründe mit den Widerständen. (2 P)\n\nb) Schätze $k$ (bezogen auf die glatte Fläche) ohne Rippen, mit Rippen auf der Luftseite und mit Rippen auf der Wasserseite. (3 P)\n\nc) Kann $k$ jemals größer als 2000 W/(m²K) werden, wenn man nur die Luftseite verbessert? (1 P)",
+     "ergebnis": "a) Auf die Luftseite, dort liegt 99 % des Widerstands. b) ohne: 19,8; Luftseite: etwa 165; Wasserseite: etwa 20 W/(m²K). c) Nein.",
+     "loesung": [
+      {
+       "titel": "a) Widerstände vergleichen",
+       "text": "Je m² glatte Fläche:\n\n$$\\frac{1}{\\alpha_W} = 0{,}0005 \\qquad \\frac{1}{\\alpha_L} = 0{,}05\\ \\ \\frac{\\mathrm{m^2K}}{\\mathrm W}$$\n\nDer Luftwiderstand ist hundertmal so groß. Er bestimmt den Wärmestrom, also müssen die Rippen **auf die Luftseite**."
+      },
+      {
+       "titel": "b) Ohne Rippen",
+       "text": "$$k = \\frac{1}{0{,}0005 + 0{,}05} = \\frac{1}{0{,}0505} \\approx 19{,}8\\ \\frac{\\mathrm W}{\\mathrm{m^2K}}$$\n\n$k$ ist immer kleiner als das kleinste $\\alpha$."
+      },
+      {
+       "titel": "b) Rippen auf der Luftseite",
+       "text": "Wirksam ist $\\eta_R$ mal Flächenfaktor: $0{,}9\\cdot 10 = 9$.\n\n$$k = \\frac{1}{0{,}0005 + 0{,}05/9} = \\frac{1}{0{,}00606} \\approx 165$$\n\nRund achtmal so viel."
+      },
+      {
+       "titel": "b) Rippen auf der Wasserseite",
+       "text": "$$k = \\frac{1}{0{,}0005/9 + 0{,}05} \\approx 20{,}0$$\n\nPraktisch kein Gewinn. Der große Widerstand ist noch da."
+      },
+      {
+       "titel": "c) Obergrenze",
+       "text": "Nein. Selbst wenn der Luftwiderstand null wäre, bliebe $1/\\alpha_W$ übrig, also höchstens $k = 2000$. Wenn die Luftseite gut genug ist, wird irgendwann die Wasserseite zum Engpass."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Rippen dorthin gesetzt, wo $\\alpha$ schon groß ist („da geht viel Wärme durch“).\n- Wirkungsgrad vergessen: Die zehnfache Fläche zählt nur neunfach."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Tauchhülse: Messfehler als Rippe",
+     "aufgabe": "In einer Rohrleitung steckt eine dünnwandige Edelstahlhülse (Länge $L$), an deren Spitze ein Fühler sitzt. Das Gas hat $\\vartheta_F = 80\\,°\\mathrm C$, die Rohrwand $\\vartheta_0 = 50\\,°\\mathrm C$.\n\n\n![Tauchhülse im Rohr](img/evt-23-09-leer.svg)\n\n\n| $mL$ | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| $1/\\cosh(mL)$ | 0,65 | 0,27 | 0,10 | 0,037 |\n\na) Zeigt der Fühler zu viel oder zu wenig an? Skizziere $\\vartheta(x)$ in der Hülse. (3 P)\n\nb) Wie groß ist der Fehler bei $mL = 2$? (2 P)\n\nc) Um welchen Faktor muss die Hülse länger werden, damit der Fehler höchstens etwa 1 K beträgt? (1 P)\n\nd) Nenne zwei weitere Maßnahmen und begründe mit $mL$. Wäre Kupfer besser? (3 P)",
+     "ergebnis": "a) Zu wenig, weil die Hülse Wärme zur kälteren Wand ableitet. b) 8 K, Anzeige 72 °C. c) Doppelt so lang ($mL = 4$, Fehler 1,1 K). d) Dünnere Wand, kleineres $\\lambda$, höhere Gasgeschwindigkeit, Wand dämmen; Kupfer wäre schlechter.",
+     "loesung": [
+      {
+       "titel": "a) Hülse = beheizte Rippe",
+       "text": "Die Hülse nimmt Wärme aus dem Gas auf und leitet sie zur kalten Wand. Sie ist eine Rippe mit Fuß an der Rohrwand. Die Spitze erreicht $\\vartheta_F$ nie ganz, der Fühler zeigt **zu wenig**.\n\n![Temperaturprofil in der Hülse](img/evt-23-09.svg)"
+      },
+      {
+       "titel": "a) Muss erkennbar sein (3 P)",
+       "text": "- Start bei der Wandtemperatur $\\vartheta_0$ (1 P)\n- Anstieg, wird flacher, Ende waagerecht (1 P)\n- Spitze bleibt unter $\\vartheta_F$, Abstand als Fehler markiert (1 P)"
+      },
+      {
+       "titel": "b) Fehler",
+       "text": "An der Spitze ($x=L$) gilt\n\n$$\\frac{\\vartheta_L - \\vartheta_F}{\\vartheta_0 - \\vartheta_F} = \\frac{1}{\\cosh(mL)}$$\n\n$$\\vartheta_F - \\vartheta_L = (80-50)\\cdot 0{,}27 \\approx 8\\ \\mathrm K$$\n\nDer Fühler zeigt etwa 72 °C."
+      },
+      {
+       "titel": "c) Nötige Länge",
+       "text": "Höchstens 1 K von 30 K heißt $1/\\cosh(mL) \\approx 0{,}033$. In der Tabelle passt $mL = 4$ mit 0,037, der Fehler ist dann $30\\cdot 0{,}037 \\approx 1{,}1$ K. $m$ bleibt gleich, also muss $L$ **doppelt** so groß werden."
+      },
+      {
+       "titel": "d) Weitere Maßnahmen",
+       "text": "Ziel: $mL$ groß, die Hülse soll **schlecht** leiten und viel Kontakt zum Gas haben. Für ein dünnes Rohr mit Wanddicke $\\delta$ ist $U/A_q = 1/\\delta$, also\n\n$$m = \\sqrt{\\frac{\\alpha}{\\lambda\\,\\delta}}$$\n\n- Wand dünner ($\\delta$ kleiner)\n- Werkstoff mit kleinerem $\\lambda$\n- größeres $\\alpha$ (Hülse in die schnelle Strömung)\n- Rohrwand außen dämmen: dann steigt $\\vartheta_0$, die treibende Differenz sinkt\n\n**Kupfer** macht es schlechter: $\\lambda$ etwa 25-mal so groß, $m$ etwa fünfmal kleiner, die Spitze läge nahe der Wandtemperatur."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Bei der Kühlrippe willst du kleines $mL$, bei der Messhülse großes. Die Formel ist dieselbe, das Ziel umgekehrt. Typischer Fehler: gute Leitung mit guter Messung verwechselt."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Analogie: Rippe und Reaktion",
+     "aufgabe": "Die stationäre Rippe und die Diffusion mit Reaktion 1. Ordnung führen auf dieselbe Differentialgleichung. Ergänze die rechte Spalte. (6 P)\n\n| Rippe | Schicht mit Reaktion |\n|---|---|\n| $\\vartheta - \\vartheta_U$ | ? |\n| Leitung $\\lambda$ | ? |\n| Wärmeabgabe am Mantel | ? |\n| $m=\\sqrt{\\alpha U/(\\lambda A_q)}$ | ? |\n| $mL$ | ? |\n| $\\eta_R$ | ? |",
+     "ergebnis": "$c_A$ · $D$ · Verbrauch $k_1c_A$ im Volumen · $m=\\sqrt{k_1/D}$ · $\\mathrm{Ha}$ · Nutzungsgrad $\\eta_T$",
+     "loesung": [
+      {
+       "titel": "Die beiden Gleichungen nebeneinander",
+       "text": "$$\\frac{\\mathrm d^2(\\vartheta-\\vartheta_U)}{\\mathrm dx^2} = \\frac{\\alpha U}{\\lambda A_q}\\,(\\vartheta-\\vartheta_U)$$\n\n$$\\frac{\\mathrm d^2 c_A}{\\mathrm dx^2} = \\frac{k_1}{D}\\,c_A$$\n\nBeide haben die Form $y'' = m^2 y$. Deshalb sind auch alle Lösungen gleich gebaut."
+      },
+      {
+       "titel": "Tabelle",
+       "text": "| Rippe | Reaktion |\n|---|---|\n| $\\vartheta-\\vartheta_U$ | $c_A$ |\n| $\\lambda$ | $D$ |\n| Abgabe am Mantel | Verbrauch $k_1c_A$ |\n| $\\sqrt{\\alpha U/(\\lambda A_q)}$ | $\\sqrt{k_1/D}$ |\n| $mL$ | $\\mathrm{Ha} = \\sqrt{k_1/D}\\,\\delta$ |\n| $\\eta_R = \\frac{\\tanh mL}{mL}$ | $\\eta_T = \\frac{\\tanh \\mathrm{Ha}}{\\mathrm{Ha}}$ |\n| Spitze adiabat | dichter Boden |"
+      },
+      {
+       "titel": "Warum passt das?",
+       "text": "In beiden Fällen wandert etwas in eine Richtung hinein und geht **unterwegs** verloren: Wärme seitlich an die Luft, Stoff durch die Reaktion. Je größer der Verlust gegenüber dem Transport, desto früher ist nichts mehr da."
+      },
+      {
+       "titel": "Der Unterschied",
+       "text": "Bei der Rippe geht der Verlust über die **Mantelfläche** ($U\\,\\mathrm dx$), bei der Reaktion findet er im **Volumen** statt ($A_q\\,\\mathrm dx$). Deshalb steht bei der Rippe $U/A_q$ in der Formel und bei der Reaktion nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Ganze berippte Fläche mit Zahlen",
+     "aufgabe": "Eine Wand mit $A_0 = 0{,}1\\ \\mathrm{m^2}$ trägt $N=200$ Stiftrippen. Jede Rippe bedeckt am Fuß $A_{0R} = 1\\ \\mathrm{cm^2}$ und hat die Mantelfläche $A_R = 40\\ \\mathrm{cm^2}$. Es gilt $\\alpha = 50\\ \\mathrm{W/(m^2K)}$, $\\vartheta_0-\\vartheta_U = 60\\ \\mathrm K$, $\\eta_R = 0{,}8$.\n\na) Stelle die Gleichung für den gesamten Wärmestrom auf und erkläre jeden Term. (2 P)\n\nb) Berechne ihn ohne Taschenrechner und vergleiche mit der glatten Wand. (3 P)\n\nc) Jemand rechnet mit $\\alpha (A_0 + N A_R)(\\vartheta_0-\\vartheta_U)$. Welche zwei Fehler steckt darin, und in welche Richtung liegt das Ergebnis falsch? (2 P)",
+     "ergebnis": "b) $2160$ W gegen $300$ W, also 7,2-mal so viel. c) Fußflächen nicht abgezogen und $\\eta_R$ vergessen: Ergebnis zu groß (2700 W).",
+     "loesung": [
+      {
+       "titel": "a) Zwei Anteile",
+       "text": "Wärme geht von der freien Wand **und** von den Rippen weg:\n\n$$\\begin{aligned}\\dot Q = \\alpha\\,\\big[&(A_0 - N A_{0R}) \\\\ &+ N\\,\\eta_R\\,A_R\\big]\\,(\\vartheta_0-\\vartheta_U)\\end{aligned}$$\n\n- $A_0 - N A_{0R}$: Wandfläche, die nicht von Rippenfüßen bedeckt ist. Sie hat überall $\\vartheta_0$, also kein Wirkungsgrad.\n- $N\\eta_R A_R$: Rippenfläche. $\\eta_R$ berücksichtigt, dass die Rippen im Mittel kälter sind als $\\vartheta_0$."
+      },
+      {
+       "titel": "b) Einsetzen",
+       "text": "In m²: $A_{0R} = 10^{-4}$, $A_R = 40\\cdot10^{-4}$.\n\n$$A_0 - N A_{0R} = 0{,}1 - 200\\cdot 10^{-4} = 0{,}08\\ \\mathrm{m^2}$$\n\n$$N\\eta_R A_R = 200\\cdot 0{,}8\\cdot 0{,}004 = 0{,}64\\ \\mathrm{m^2}$$\n\n$$\\dot Q = 50\\cdot(0{,}08+0{,}64)\\cdot 60 = 2160\\ \\mathrm W$$"
+      },
+      {
+       "titel": "b) Vergleich",
+       "text": "Glatte Wand: $50\\cdot 0{,}1\\cdot 60 = 300$ W. Die Rippen bringen den Faktor $2160/300 = 7{,}2$.\n\nPlausibel: Die Fläche wächst auf $0{,}88\\ \\mathrm{m^2}$, also ×8,8. Wegen $\\eta_R < 1$ wird es etwas weniger."
+      },
+      {
+       "titel": "c) Die zwei Fehler",
+       "text": "1. Die von Rippenfüßen bedeckte Fläche gibt keine Wärme an die Luft ab und muss abgezogen werden.\n2. Die Rippen haben nicht überall $\\vartheta_0$, es fehlt $\\eta_R$.\n\nBeides macht das Ergebnis zu groß: $50\\cdot(0{,}1+0{,}8)\\cdot 60 = 2700$ W."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "cm² falsch umgerechnet: $1\\ \\mathrm{cm^2} = 10^{-4}\\ \\mathrm{m^2}$, nicht $10^{-2}$."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Falsche Profile erkennen",
+     "aufgabe": "Vier Studierende haben das Temperaturprofil einer Kühlrippe mit adiabater Spitze gezeichnet.\n\n\n![Vier Rippenprofile A bis D](img/evt-23-12.svg)\n\n\nWelches Profil ist richtig? Nenne bei den anderen den Fehler. (4 P)",
+     "auswahl": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "B ist richtig. A: Steigung an der Spitze. C: falsche Krümmung, kein Strom am Fuß. D: unter der Umgebungstemperatur.",
+     "loesung": [
+      {
+       "titel": "Checkliste für jedes Rippenprofil",
+       "text": "- startet bei $\\vartheta_0$\n- am Fuß am steilsten, wird nach hinten flacher (hängt durch)\n- endet an der adiabaten Spitze **waagerecht**\n- bleibt immer zwischen $\\vartheta_0$ und $\\vartheta_U$"
+      },
+      {
+       "titel": "A",
+       "text": "Die Kurve kommt bei $L$ noch mit Steigung an. Dann würde an der Stirnfläche Wärme austreten. Die Stirn ist aber adiabat."
+      },
+      {
+       "titel": "B",
+       "text": "Alle vier Punkte erfüllt. **Richtig.**"
+      },
+      {
+       "titel": "C",
+       "text": "Am Fuß waagerecht heißt: Es kommt keine Wärme in die Rippe. Und zur Spitze hin wird die Kurve steiler statt flacher. Auch die Krümmung ist falsch: Aus $\\vartheta'' = m^2(\\vartheta-\\vartheta_U)$ folgt $\\vartheta''>0$, die Kurve muss durchhängen."
+      },
+      {
+       "titel": "D",
+       "text": "Die Spitze liegt unter $\\vartheta_U$. Kälter als die Umgebung kann die Rippe nicht werden, denn dort würde sie ja wieder Wärme aufnehmen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Sehr lange Rippe: lohnt mehr Länge?",
+     "aufgabe": "Eine Stabrippe kann mit $mL = 1$, $mL = 3$ oder $mL = 6$ gebaut werden, nur die Länge ändert sich. Es gilt $\\dot Q_R = \\dot Q_\\infty\\tanh(mL)$ mit $\\dot Q_\\infty = \\sqrt{\\alpha U\\lambda A_q}\\,(\\vartheta_0-\\vartheta_U)$.\n\n| $mL$ | 1 | 3 | 6 |\n|---|---|---|---|\n| $\\tanh(mL)$ | 0,76 | 0,995 | 1,000 |\n\na) Skizziere alle drei Profile in ein Diagramm mit der Achse $x$ (gleiches $m$). (3 P)\n\nb) Wie viel Prozent des größtmöglichen Wärmestroms schafft jede Rippe? Wie viel Wärme gibt sie je Materialmenge ab, verglichen mit $mL=1$? (2 P)\n\nc) Der Platz reicht für die Gesamtlänge $6/m$. Was ist besser: eine Rippe mit $mL=6$ oder sechs Rippen mit $mL=1$? (2 P)\n\nd) Was müsste man an einer Rippe mit $mL = 6$ ändern, wenn sie mehr Wärme abgeben soll? (1 P)",
+     "ergebnis": "b) 76 %, 99,5 %, 100 %; je Material 1 : 0,44 : 0,22. c) Sechs kurze: 4,6-mal so viel Wärme. d) Nicht die Länge, sondern $\\lambda$, $d$ oder $\\alpha$.",
+     "loesung": [
+      {
+       "titel": "a) Musterskizze",
+       "text": "![Profile für mL 1, 3 und 6](img/evt-23-13.svg)\n\n\nJede Kurve endet an ihrem eigenen Ende waagerecht. Bei $mL=3$ ist die Spitze schon fast auf $\\vartheta_U$, bei $mL=6$ ist die hintere Hälfte nutzlos: Sie hat Umgebungstemperatur und gibt nichts ab."
+      },
+      {
+       "titel": "a) Muss erkennbar sein (3 P)",
+       "text": "- gemeinsamer Start, drei verschiedene Endpunkte (1 P)\n- waagerechte Enden (1 P)\n- $mL=6$ liegt ab etwa $3/m$ auf $\\vartheta_U$ (1 P)"
+      },
+      {
+       "titel": "b) Prozent und Material",
+       "text": "Aus der Tabelle: 76 %, 99,5 %, 100 %.\n\nDie Materialmenge wächst mit $L$, also mit $mL$. Wärme je Material $\\propto \\tanh(mL)/(mL)$, das ist genau $\\eta_R$: 0,76 / 0,33 / 0,17. Bezogen auf die erste: 1 : 0,44 : 0,22."
+      },
+      {
+       "titel": "c) Viele kurze",
+       "text": "Sechs kurze: $6\\cdot 0{,}76 = 4{,}57\\,\\dot Q_\\infty$. Eine lange: $1{,}0\\,\\dot Q_\\infty$. Bei gleichem Material sind die kurzen rund **4,6-mal** so gut, solange auf der Wand Platz ist und sie sich gegenseitig die Luft nicht wegnehmen."
+      },
+      {
+       "titel": "d) Was hilft noch?",
+       "text": "Bei langer Rippe ist $\\dot Q_R = \\sqrt{\\alpha U \\lambda A_q}\\,(\\vartheta_0-\\vartheta_U)$. $L$ kommt nicht mehr vor. Es helfen nur größeres $\\lambda$, $\\alpha$ oder $d$."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "Ab $mL \\approx 3$ wirkt eine Rippe unendlich lang. Dieselbe Regel gilt bei der Reaktion in einer Schicht: Ab $\\mathrm{Ha} \\approx 3$ ist die hintere Schicht nutzlos."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Stab zwischen zwei heißen Wänden",
+     "aufgabe": "Ein runder Metallstab der Länge $2L$ verbindet zwei Wände, die beide $\\vartheta_0$ haben. Rundherum strömt Luft mit $\\vartheta_U < \\vartheta_0$ ($\\alpha$ konstant). Stationär.\n\na) Zeichne $\\vartheta(x)$ zwischen den Wänden. (2 P)\n\nb) Warum kannst du die fertigen Rippenformeln benutzen, obwohl es keine Spitze gibt? Welche Länge setzt du ein? (2 P)\n\nc) Gib die Temperatur in der Mitte und den gesamten Wärmestrom an die Luft an. (2 P)\n\nd) Jemand sägt den Stab in der Mitte durch, die Schnittflächen sind vernachlässigbar klein. Was ändert sich? (1 P)\n\n\n![Stab zwischen zwei Wänden, leeres Diagramm](img/evt-23-14-leer.svg)",
+     "ergebnis": "a) Durchhängende, symmetrische Kurve mit waagerechter Tangente in der Mitte. b) Symmetrie: in der Mitte fließt nichts, also zwei Rippen der Länge $L$. c) $\\vartheta_M = \\vartheta_U + (\\vartheta_0-\\vartheta_U)/\\cosh(mL)$, $\\dot Q = 2\\sqrt{\\alpha U\\lambda A_q}\\,(\\vartheta_0-\\vartheta_U)\\tanh(mL)$. d) Nichts.",
+     "loesung": [
+      {
+       "titel": "a) Musterskizze",
+       "text": "Beide Enden liegen fest auf $\\vartheta_0$. Von beiden Seiten fließt Wärme hinein und geht über den Mantel verloren. Am kältesten ist es in der Mitte.\n\n![Musterskizze mit Nullgradient in der Mitte](img/evt-23-14.svg)"
+      },
+      {
+       "titel": "a) Muss erkennbar sein (2 P)",
+       "text": "- beide Enden auf $\\vartheta_0$, symmetrisch, über $\\vartheta_U$ (1 P)\n- durchhängend mit waagerechter Tangente in der Mitte, kein Knick (1 P)"
+      },
+      {
+       "titel": "b) Symmetrie ersetzt die Spitze",
+       "text": "Wände und Luft sind links und rechts gleich. Deshalb fließt durch die Mitte keine Wärme:\n\n$$\\frac{\\mathrm d\\vartheta}{\\mathrm dx}\\bigg|_{x=L} = 0$$\n\nDas ist **dieselbe** Randbedingung wie an einer adiabaten Rippenspitze. Jede Hälfte ist eine normale Rippe der Länge $L$ (halbe Stablänge)."
+      },
+      {
+       "titel": "c) Mitte und Wärmestrom",
+       "text": "Die Mitte ist die „Spitze“ jeder Hälfte:\n\n$$\\frac{\\vartheta_M - \\vartheta_U}{\\vartheta_0-\\vartheta_U} = \\frac{1}{\\cosh(mL)}$$\n\nZwei Hälften, also zweimal der Rippenstrom:\n\n$$\\dot Q = 2\\sqrt{\\alpha U\\lambda A_q}\\,(\\vartheta_0-\\vartheta_U)\\tanh(mL)$$"
+      },
+      {
+       "titel": "d) Durchsägen",
+       "text": "Nichts. Durch die Mitte floss vorher schon keine Wärme, und die neuen Stirnflächen sollen vernachlässigbar sein. Es sind danach einfach zwei freie Rippen."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Verknüpft sind Rippe und Symmetriebedingung aus den instationären Aufgaben. Typische Fehler: $2L$ in die Formel eingesetzt; gerade Linie auf $\\vartheta_0$ gezeichnet, weil beide Wände gleich warm sind. Ohne Wärmeabgabe an die Luft wäre das richtig, hier nicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ET24",
+   "titel": "Rippen: mL und Wärmestrom",
+   "gruppe": "Teil 1: Vertiefung",
+   "info": "5 von 10 Klausuren · 5–9 P",
+   "rezept": "EZ44",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Standard: α steigt, Wirkungsgrad bleibt",
+     "aufgabe": "Runde Stabrippen (Durchmesser $d$, Länge $L$, Wärmeleitfähigkeit $\\lambda$) bekommen einen Lüfter. Dadurch steigt $\\alpha$ auf das **Neunfache**. $\\vartheta_0$ und $\\vartheta_U$ bleiben gleich.\n\na) Der Rippenwirkungsgrad soll so groß bleiben wie vorher. Was kannst du an der Rippe ändern? Gib zwei Möglichkeiten mit Zahlen an und begründe mit einer Formel. (3 P)\n\nb) Wie ändert sich dabei der Wärmestrom je Rippe, wenn du nur die Länge anpasst? (2 P)",
+     "ergebnis": "a) $L$ auf ein Drittel, oder $\\lambda$ mal 9, oder $d$ mal 9. b) $\\dot Q_R$ wird dreimal so groß.",
+     "loesung": [
+      {
+       "titel": "a) Wovon hängt η ab?",
+       "text": "$$\\eta_R = \\frac{\\tanh(mL)}{mL}$$\n\nDer Wirkungsgrad hängt **nur** von $mL$ ab. Bleibt $mL$ gleich, bleibt $\\eta_R$ gleich. Für die runde Rippe ist $U/A_q = \\pi d/(\\pi d^2/4) = 4/d$:\n\n$$mL = \\sqrt{\\frac{4\\alpha}{\\lambda d}}\\;L$$"
+      },
+      {
+       "titel": "a) mL konstant halten",
+       "text": "$\\alpha \\to 9\\alpha$ macht die Wurzel dreimal so groß. Das musst du ausgleichen:\n\n- $L \\to L/3$ (steht **vor** der Wurzel, also Faktor 3), oder\n- $\\lambda \\to 9\\lambda$ (steht unter der Wurzel, also Faktor 9), oder\n- $d \\to 9d$.\n\nKontrolle für $L/3$: $\\sqrt{9}\\cdot\\frac13 = 1$. Passt."
+      },
+      {
+       "titel": "b) Wärmestrom mit L/3",
+       "text": "$$\\dot Q_R = \\eta_R\\,\\alpha\\,(\\pi d L)\\,(\\vartheta_0-\\vartheta_U)$$\n\n$\\eta_R$ gleich, $\\alpha$ mal 9, Fläche mal $\\frac13$. Zusammen Faktor $9\\cdot\\frac13 = 3$.\n\nDie Rippe ist dreimal kürzer und gibt trotzdem dreimal so viel Wärme ab."
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "- Formel für $mL$ oder $\\eta_R$: 1 P, je richtige Änderung: 1 P\n- Falle: $L/9$ statt $L/3$. $L$ steht nicht unter der Wurzel."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Werkstoffwechsel nach unten",
+     "aufgabe": "Aus Kostengründen wird das Aluminium einer stabförmigen Rippe durch einen Stahl ersetzt, dessen Wärmeleitfähigkeit nur **ein Viertel** beträgt. $\\alpha$, $\\vartheta_0$, $\\vartheta_U$ bleiben gleich.\n\na) Wie und warum ändert sich der Rippenwirkungsgrad, wenn sonst nichts geändert wird? (2 P)\n\nb) Wie kann man über die Geometrie den alten Wirkungsgrad zurückholen? Zwei Möglichkeiten mit Formel. (3 P)\n\nc) Was bedeuten die beiden Möglichkeiten für den Wärmestrom je Rippe? (2 P)",
+     "ergebnis": "a) Er sinkt, $mL$ verdoppelt sich. b) $L/2$ oder $4d$. c) Mit $L/2$ nur die Hälfte, mit $4d$ das Vierfache.",
+     "loesung": [
+      {
+       "titel": "a) Einfluss von λ",
+       "text": "$$mL = \\sqrt{\\frac{4\\alpha}{\\lambda d}}\\;L$$\n\n$\\lambda/4$ unter dem Bruch heißt: $mL$ wird $\\sqrt4 = 2$-mal so groß. Die Wärme kommt schlechter nach hinten, $\\bar\\vartheta_R$ sinkt, also **sinkt** $\\eta_R$."
+      },
+      {
+       "titel": "b) Ausgleichen",
+       "text": "$mL$ muss wieder halbiert werden:\n\n- $L \\to L/2$, oder\n- $d \\to 4d$, denn dann ist $\\lambda d$ wieder wie vorher.\n\nFür den dritten Punkt gehört die Formel dazu: $\\eta_R = \\tanh(mL)/(mL)$ bleibt gleich, wenn $\\frac{4\\alpha}{\\lambda d}L^2$ gleich bleibt."
+      },
+      {
+       "titel": "c) Wärmestrom",
+       "text": "$$\\dot Q_R = \\eta_R\\,\\alpha\\,(\\pi d L)\\,(\\vartheta_0-\\vartheta_U)$$\n\n- $L/2$: halbe Mantelfläche, gleiches $\\eta_R$, also **halber** Wärmestrom.\n- $4d$: vierfache Mantelfläche, also **vierfacher** Wärmestrom, aber auch das 16-fache Volumen an Material.\n\nGleicher Wirkungsgrad heißt eben nicht gleicher Wärmestrom."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- $d$ halbiert statt vervierfacht. Dünnere Rippen leiten noch schlechter.\n- $L \\to L/4$: Faktor verwechselt, $L$ geht linear ein."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Doppelter Strom, Falle L und d",
+     "aufgabe": "Eine berippte Fläche mit runden Stabrippen soll **doppelt** so viel Wärme abgeben. Der Rippenwirkungsgrad soll dabei genau gleich bleiben. $\\alpha$, $\\vartheta_0$, $\\vartheta_U$ sind fest, die Fläche zwischen den Rippen wird nicht betrachtet.\n\na) Nenne die einfachste Maßnahme. (1 P)\n\nb) Die Anzahl der Rippen darf nicht geändert werden. Finde zwei Kombinationen aus $L$, $d$, $\\lambda$ und begründe mit Formeln. (4 P)\n\nc) Jemand schlägt vor: $L$ verdoppeln und $d$ vervierfachen. Bleibt $\\eta_R$ gleich? Um welchen Faktor wächst der Wärmestrom wirklich? (2 P)",
+     "ergebnis": "a) Doppelt so viele Rippen. b) $2L$ mit $4\\lambda$, oder $2d$ mit $\\lambda/2$. c) $\\eta_R$ bleibt gleich, aber $\\dot Q$ wird **achtmal** so groß.",
+     "loesung": [
+      {
+       "titel": "Zwei Bedingungen gleichzeitig",
+       "text": "1. $\\eta_R$ gleich ⇔ $mL$ gleich ⇔ $\\frac{L^2}{\\lambda d}$ gleich (bei festem $\\alpha$).\n2. Bei gleichem $\\eta_R$ gilt $\\dot Q_R \\propto$ Mantelfläche $\\propto d\\cdot L$. Für den doppelten Strom muss $d\\cdot L$ **doppelt** so groß sein."
+      },
+      {
+       "titel": "a) Einfach",
+       "text": "Doppelte Anzahl $N$. Jede Rippe arbeitet wie vorher, also ändert sich $\\eta_R$ nicht."
+      },
+      {
+       "titel": "b) Erste Kombination",
+       "text": "$L \\to 2L$: Fläche verdoppelt, Bedingung 2 erfüllt. $L^2$ ist jetzt viermal so groß, also muss $\\lambda d$ viermal so groß werden. $d$ darf nicht, sonst ändert sich die Fläche. Also $\\lambda \\to 4\\lambda$."
+      },
+      {
+       "titel": "b) Zweite Kombination",
+       "text": "$d \\to 2d$: Fläche verdoppelt. $L$ bleibt, also muss $\\lambda d$ gleich bleiben. Das geht nur mit $\\lambda \\to \\lambda/2$.\n\nÜberraschend, aber richtig: Dickere Rippen aus schlechterem Material haben denselben Wirkungsgrad."
+      },
+      {
+       "titel": "c) Der Vorschlag",
+       "text": "$\\frac{(2L)^2}{\\lambda\\cdot 4d} = \\frac{L^2}{\\lambda d}$: $\\eta_R$ bleibt gleich. Aber die Fläche wächst auf $4d\\cdot 2L = 8\\,dL$.\n\n$$\\dot Q_R \\to 8\\,\\dot Q_R$$\n\nDer Vorschlag erfüllt Bedingung 1, nicht Bedingung 2. Genau dieser Fehler steht auch in einer Musterlösung aus einem früheren Semester. Prüf deshalb immer **beide** Bedingungen."
+      },
+      {
+       "titel": "Punkte",
+       "text": "- je Kombination 1 P, je Begründung mit Formel 1 P\n- Vorgehen hinschreiben: erst Fläche, dann $mL$ reparieren"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Halb so lang, halber Wärmestrom",
+     "aufgabe": "Aus Platzgründen sollen stabförmige Rippen nur noch **halb so lang** sein. $N$, $\\alpha$, $\\vartheta_0$, $\\vartheta_U$ bleiben gleich, die Stirnfläche ist vernachlässigbar.\n\na) Nur die Länge wird halbiert. Sinkt der Wärmestrom genau auf die Hälfte, weniger oder stärker? Begründe. (2 P)\n\nb) Was muss zusätzlich geändert werden, damit der Wärmestrom **genau** halbiert wird? Der Durchmesser bleibt. (3 P)\n\nc) Wie ändert sich bei b) die Temperatur der Rippenspitze? (1 P)",
+     "ergebnis": "a) Er sinkt um weniger als die Hälfte. b) $\\lambda \\to \\lambda/4$. c) Gar nicht.",
+     "loesung": [
+      {
+       "titel": "a) Nur kürzer",
+       "text": "$$\\dot Q_R = \\eta_R\\,\\alpha\\,(\\pi d L)\\,(\\vartheta_0-\\vartheta_U)$$\n\nDie Fläche halbiert sich. Gleichzeitig halbiert sich $mL$, die Rippe ist im Mittel wärmer und $\\eta_R$ **steigt**. Es bleibt also mehr als die Hälfte übrig.\n\nBeispiel: von $mL=2$ auf $mL=1$ bleiben $\\tanh 1/\\tanh 2 = 0{,}79$, also 79 %."
+      },
+      {
+       "titel": "b) Genau die Hälfte",
+       "text": "Die Fläche ist schon halb. Dann muss $\\eta_R$ **gleich** bleiben, also $mL$ gleich:\n\n$$mL = \\sqrt{\\frac{4\\alpha}{\\lambda d}}\\;L$$\n\n$L$ ist halbiert, also muss die Wurzel doppelt so groß werden, der Inhalt viermal so groß. $\\alpha$ und $d$ sind fest, es bleibt $\\lambda \\to \\lambda/4$.\n\nKontrolle: $\\sqrt 4\\cdot\\frac12 = 1$. Passt."
+      },
+      {
+       "titel": "c) Spitze",
+       "text": "$$\\frac{\\vartheta_L-\\vartheta_U}{\\vartheta_0-\\vartheta_U} = \\frac{1}{\\cosh(mL)}$$\n\nAuch die Spitzentemperatur hängt nur von $mL$ ab. $mL$ ist gleich, also bleibt sie gleich. Das Profil wird nur auf die halbe Länge zusammengeschoben."
+      },
+      {
+       "titel": "Merke",
+       "text": "Alles, was du als Verhältnis schreiben kannst ($\\eta_R$, Spitzentemperatur, Form des Profils), hängt nur von $mL$ ab. „Gleicher Wirkungsgrad“ und „gleiche Kopftemperatur“ sind deshalb **dieselbe** Forderung."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- In b) $\\lambda$ vergrößert, weil „besser leiten“ gut klingt. Hier soll der Strom ja sinken.\n- In a) „genau die Hälfte“, weil nur an die Fläche gedacht wird."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wärmestrom ist vorgeschrieben",
+     "aufgabe": "Ein Leistungstransistor gibt genau 20 W ab. Diese Wärme muss vollständig über **eine** Aluminiumrippe an die Luft, egal wie die Rippe aussieht. Geh bei jeder Teilaufgabe vom Ausgangszustand aus, $\\vartheta_U$ bleibt gleich.\n\na) Die Rippe wird verlängert. Wie ändern sich $\\bar\\vartheta_R$ und $\\eta_R$? (3 P)\n\nb) Kupfer statt Aluminium: Wie ändert sich die mittlere Rippentemperatur? (2 P)\n\nc) Der Übergangskoeffizient $\\alpha$ wird größer. Wie ändern sich der Temperaturgradient am Fuß und $\\bar\\vartheta_R$? (4 P)",
+     "ergebnis": "a) beide sinken. b) gar nicht. c) Gradient gleich, $\\bar\\vartheta_R$ sinkt.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders?",
+       "text": "Normalerweise ist $\\vartheta_0$ fest und $\\dot Q_R$ stellt sich ein. Hier ist $\\dot Q_R$ **fest** und die Temperaturen stellen sich ein. Zwei Gleichungen reichen:\n\n$$\\text{(1)}\\quad \\dot Q_R = \\alpha A_M\\,(\\bar\\vartheta_R-\\vartheta_U)$$\n\n$$\\text{(2)}\\quad \\dot Q_R = -\\lambda A_q\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dx}\\bigg|_{0}$$"
+      },
+      {
+       "titel": "a) Rippe länger",
+       "text": "Aus (1): $\\dot Q_R$ und $\\alpha$ fest, $A_M$ größer, also muss $\\bar\\vartheta_R - \\vartheta_U$ kleiner werden. $\\bar\\vartheta_R$ **sinkt**.\n\n$\\eta_R = \\tanh(mL)/(mL)$: $mL$ wächst mit $L$, $\\eta_R$ **sinkt**. Auch bei festem Wärmestrom hängt $\\eta_R$ nur von $mL$ ab."
+      },
+      {
+       "titel": "b) Kupfer",
+       "text": "In (1) kommt $\\lambda$ nicht vor. $\\dot Q_R$, $\\alpha$, $A_M$ sind gleich, also bleibt $\\bar\\vartheta_R$ **gleich**.\n\nWas sich ändert: Die Rippe ist gleichmäßiger warm, der Fuß kühler, die Spitze wärmer. Für den Transistor ist genau der kühlere Fuß der Gewinn."
+      },
+      {
+       "titel": "c) Besserer Übergang",
+       "text": "Aus (2): $\\dot Q_R$, $\\lambda$, $A_q$ fest, also bleibt der **Gradient am Fuß gleich**.\n\nAus (1): $\\alpha$ größer, $A_M$ gleich, also wird $\\bar\\vartheta_R - \\vartheta_U$ kleiner. $\\bar\\vartheta_R$ **sinkt**."
+      },
+      {
+       "titel": "Überblick",
+       "text": "| Änderung | $\\bar\\vartheta_R$ | Fußgradient | $\\eta_R$ |\n|---|---|---|---|\n| $L$ ↑ | ↓ | gleich | ↓ |\n| $\\lambda$ ↑ | gleich | ↓ | ↑ |\n| $\\alpha$ ↑ | ↓ | gleich | ↓ |"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "Die Tabelle für festes $\\vartheta_0$ auswendig hingeschrieben. Erst lesen: **Was ist konstant?** Dann erst antworten."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Gleicher Strom: zwei Profile zeichnen",
+     "aufgabe": "Eine Rippe gibt einen fest vorgeschriebenen Wärmestrom ab. Das gezeichnete Profil gehört zum Werkstoff mit $\\lambda$, dort ist $mL = 2$. Die mittlere Übertemperatur beträgt $\\bar\\vartheta_R - \\vartheta_U = 40$ K. Jetzt wird ein Werkstoff mit $4\\lambda$ eingesetzt, sonst bleibt alles gleich.\n\n\n![Profil der ersten Rippe mit mittlerer Temperatur](img/evt-24-06-leer.svg)\n\n\n| $mL$ | 1 | 2 |\n|---|---|---|\n| $\\tanh(mL)$ | 0,76 | 0,96 |\n| $\\cosh(mL)$ | 1,54 | 3,76 |\n\na) Welche Größen bleiben gleich, welche ändern sich? Denk an $\\bar\\vartheta_R$, Fußgradient, $mL$. (3 P)\n\nb) Berechne die Übertemperatur am Fuß und an der Spitze für beide Werkstoffe. (3 P)\n\nc) Zeichne das neue Profil ein. (2 P)",
+     "ergebnis": "a) $\\bar\\vartheta_R$ gleich; Fußgradient auf ein Viertel; $mL$ von 2 auf 1. b) vorher 83 K und 22 K, nachher 53 K und 34 K. c) Flachere Kurve, schneidet die alte in der Nähe der mittleren Temperatur.",
+     "loesung": [
+      {
+       "titel": "a) Was bleibt, was ändert sich?",
+       "text": "- $\\dot Q_R = \\alpha A_M(\\bar\\vartheta_R-\\vartheta_U)$ enthält kein $\\lambda$: $\\bar\\vartheta_R$ **bleibt**.\n- $\\dot Q_R = -\\lambda A_q\\,\\vartheta'(0)$: $\\lambda$ vierfach, also Gradient am Fuß **ein Viertel**.\n- $mL \\propto 1/\\sqrt\\lambda$: von 2 auf **1**."
+      },
+      {
+       "titel": "b) Fußtemperatur",
+       "text": "Der Wirkungsgrad verknüpft Mittelwert und Fuß:\n\n$$\\vartheta_0-\\vartheta_U = \\frac{\\bar\\vartheta_R-\\vartheta_U}{\\eta_R}, \\quad \\eta_R = \\frac{\\tanh(mL)}{mL}$$\n\n- vorher: $\\eta_R = 0{,}96/2 = 0{,}48$, Fuß $40/0{,}48 \\approx 83$ K\n- nachher: $\\eta_R = 0{,}76/1 = 0{,}76$, Fuß $40/0{,}76 \\approx 53$ K"
+      },
+      {
+       "titel": "b) Spitze",
+       "text": "$$\\vartheta_L-\\vartheta_U = \\frac{\\vartheta_0-\\vartheta_U}{\\cosh(mL)}$$\n\n- vorher: $83/3{,}76 \\approx 22$ K\n- nachher: $53/1{,}54 \\approx 34$ K"
+      },
+      {
+       "titel": "c) Musterskizze",
+       "text": "![Beide Profile mit gleicher mittlerer Temperatur](img/evt-24-06.svg)\n\n\nMuss erkennbar sein: Das neue Profil startet tiefer und viel flacher, endet höher und waagerecht, beide Kurven **schneiden sich** (1 P Lage, 1 P Form). Sie müssen sich schneiden, weil beide denselben Mittelwert haben."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Bei festem $\\vartheta_0$ hätten beide Kurven denselben Startpunkt, und das bessere Material läge überall höher. Hier ist stattdessen der Mittelwert fest. Das ist der häufigste Fehler bei dieser Aufgabe."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: mL aus der Spitzentemperatur",
+     "aufgabe": "An einer runden Stabrippe misst man am Fuß 120 °C und an der Spitze 47 °C, die Luft hat 20 °C. Die Spitze ist adiabat.\n\n| $mL$ | 0,5 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| $1/\\cosh(mL)$ | 0,89 | 0,65 | 0,27 | 0,10 |\n| $\\tanh(mL)$ | 0,46 | 0,76 | 0,96 | 0,995 |\n\na) Bestimme $mL$ und den Rippenwirkungsgrad. (3 P)\n\nb) Die Spitze soll bei gleicher Fußtemperatur 85 °C haben. Wie muss man $\\lambda$ ändern? (2 P)\n\nc) Alternativ soll nur die Länge geändert werden. Auf welchen Bruchteil, und was passiert in b) und c) jeweils mit dem Wärmestrom? (3 P)",
+     "ergebnis": "a) $mL = 2$, $\\eta_R = 0{,}48$. b) $\\lambda$ vervierfachen. c) $L$ halbieren; Wärmestrom in b) ×1,58, in c) ×0,79.",
+     "loesung": [
+      {
+       "titel": "a) Spitzentemperatur auswerten",
+       "text": "$$\\frac{\\vartheta_L-\\vartheta_U}{\\vartheta_0-\\vartheta_U} = \\frac{47-20}{120-20} = 0{,}27 = \\frac{1}{\\cosh(mL)}$$\n\nIn der Tabelle gehört dazu $mL = 2$. Damit\n\n$$\\eta_R = \\frac{\\tanh 2}{2} = \\frac{0{,}96}{2} = 0{,}48$$"
+      },
+      {
+       "titel": "b) Neues mL",
+       "text": "Gewünscht: $(85-20)/100 = 0{,}65$, also $mL = 1$. $mL$ muss halbiert werden.\n\n$$mL = \\sqrt{\\frac{4\\alpha}{\\lambda d}}\\;L$$\n\n$\\lambda$ steht unter der Wurzel, also $\\lambda \\to 4\\lambda$."
+      },
+      {
+       "titel": "c) Länge statt Werkstoff",
+       "text": "$mL = 1$ bekommst du auch mit $L \\to L/2$.\n\nWärmestrom: $\\dot Q_R \\propto \\eta_R\\cdot L$ ($\\alpha$, $d$, Temperaturen fest).\n\n- b) $\\eta_R$ von 0,48 auf 0,76, Fläche gleich: Faktor $0{,}76/0{,}48 \\approx 1{,}58$\n- c) zusätzlich halbe Fläche: Faktor $0{,}79$\n\nGleiche Spitzentemperatur, gleicher Wirkungsgrad, aber halb so viel Wärme."
+      },
+      {
+       "titel": "Plausibilität",
+       "text": "b) kostet besseres Material und bringt mehr Wärme. c) spart Material und bringt weniger. Beides passt zur Wirkungstabelle: $\\lambda$ ↑ und $L$ ↓ senken beide $mL$, aber nur $L$ ändert die Fläche."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- 47/120 gerechnet. Es zählen Übertemperaturen, immer erst $\\vartheta_U$ abziehen.\n- $\\tanh(mL)$ als Wirkungsgrad genommen und das Teilen durch $mL$ vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Blech statt Rundstab: andere mL-Formel",
+     "aufgabe": "Die allgemeine Formel lautet $m = \\sqrt{\\alpha U/(\\lambda A_q)}$ mit Umfang $U$ und Querschnitt $A_q$.\n\na) Leite daraus $m$ für einen Rundstab (Durchmesser $d$) und für eine dünne Blechrippe (Dicke $\\delta$, Breite $b \\gg \\delta$) her. (3 P)\n\nb) Wie dick muss das Blech sein, damit es bei gleichem $\\lambda$, $\\alpha$ und $L$ denselben Wirkungsgrad hat wie der Rundstab? (1 P)\n\nc) Berechne $mL$ für den Rundstab ohne Taschenrechner: $\\alpha = 50\\ \\mathrm{W/(m^2K)}$, $\\lambda = 200\\ \\mathrm{W/(mK)}$, $d = 2{,}5$ mm, $L = 5$ cm. Ist das eine gute Auslegung? (2 P)",
+     "ergebnis": "a) rund $m=\\sqrt{4\\alpha/(\\lambda d)}$, Blech $m=\\sqrt{2\\alpha/(\\lambda\\delta)}$. b) $\\delta = d/2$. c) $mL = 1$, $\\eta_R \\approx 0{,}76$, ja.",
+     "loesung": [
+      {
+       "titel": "a) Rundstab",
+       "text": "$$\\frac{U}{A_q} = \\frac{\\pi d}{\\pi d^2/4} = \\frac{4}{d} \\;\\Rightarrow\\; m = \\sqrt{\\frac{4\\alpha}{\\lambda d}}$$"
+      },
+      {
+       "titel": "a) Blech",
+       "text": "Umfang: zwei breite Seiten und zwei schmale Kanten, $U = 2b + 2\\delta \\approx 2b$. Querschnitt $A_q = b\\,\\delta$.\n\n$$\\frac{U}{A_q} \\approx \\frac{2b}{b\\,\\delta} = \\frac{2}{\\delta} \\;\\Rightarrow\\; m = \\sqrt{\\frac{2\\alpha}{\\lambda\\delta}}$$\n\nDie Breite fällt heraus: Ein doppelt so breites Blech hat doppelte Fläche und doppelten Querschnitt."
+      },
+      {
+       "titel": "b) Gleiches mL",
+       "text": "$$\\frac{4}{d} = \\frac{2}{\\delta} \\;\\Rightarrow\\; \\delta = \\frac d2$$\n\nDas Blech darf halb so dick sein wie der Stab."
+      },
+      {
+       "titel": "c) Zahlen",
+       "text": "$$m = \\sqrt{\\frac{4\\cdot 50}{200\\cdot 0{,}0025}} = \\sqrt{\\frac{200}{0{,}5}}$$\n\n$$m = \\sqrt{400} = 20\\ \\frac1{\\mathrm m}$$\n\n$$mL = 20\\cdot 0{,}05 = 1$$\n\n$\\eta_R = \\tanh(1)/1 \\approx 0{,}76$. Das ist vernünftig: Die Rippe wird gut genutzt. Weit unter 1 wäre sie unnötig kurz, ab 3 hinten nutzlos."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- $2\\delta$ und $2/\\delta$ verwechselt oder die zweite Blechseite vergessen ($U = b$).\n- mm nicht in m umgerechnet: Dann kommt $m$ um $\\sqrt{1000}$ falsch heraus.\n- Runde Formel für ein Blech benutzt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ET25",
+   "titel": "Differentielle Bilanz kurz",
+   "gruppe": "Teil 1: Vertiefung",
+   "info": "3 von 10 Klausuren · 7–9 P",
+   "rezept": "EZ45",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Standard: Rohr mit Wandverlust",
+     "aufgabe": "Heißes Öl ($\\dot M$, $c_p$, Eintritt $\\vartheta_E$) fließt durch ein nicht gedämmtes Rohr mit Durchmesser $D$. Es gibt Wärme an die Umgebung $\\vartheta_U$ ab, der Koeffizient $\\alpha$ fasst den ganzen Übergang zusammen. Stationär, über den Querschnitt gleiche Temperatur, Wärmeleitung in Strömungsrichtung vernachlässigbar. Gesucht ist $\\vartheta(x)$.\n\n\n![Durchströmtes Rohr](img/evt-25-01-leer.svg)\n\n\na) Skizziere ein geeignetes differentielles Element mit allen Strömen. (3 P)\n\nb) Stelle die Energiebilanz auf und leite die Differentialgleichung her. (5 P)\n\nc) Welche Bedingung brauchst du noch, und welche Form hat die Lösung? (1 P)",
+     "ergebnis": "b) $\\dot M c_p\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dx} = -\\alpha\\pi D\\,(\\vartheta-\\vartheta_U)$. c) $\\vartheta(0)=\\vartheta_E$, e-Funktion gegen $\\vartheta_U$.",
+     "loesung": [
+      {
+       "titel": "a) Element",
+       "text": "Gesucht ist ein Verlauf entlang $x$, also eine dünne Scheibe von $x$ bis $x+\\mathrm dx$:\n\n![Element mit Enthalpieströmen und Wandwärmestrom](img/evt-25-01.svg)\n\nMuss erkennbar sein: $\\dot H(x)$ hinein (1 P), $\\dot H(x+\\mathrm dx)$ heraus (1 P), $\\mathrm d\\dot Q$ über den Mantel heraus (1 P)."
+      },
+      {
+       "titel": "b) Bilanz",
+       "text": "Speicher = hinein − heraus. Stationär ist der Speicher null:\n\n$$0 = \\dot H(x) - \\dot H(x+\\mathrm dx) - \\mathrm d\\dot Q$$"
+      },
+      {
+       "titel": "b) Taylor",
+       "text": "$$\\dot H(x+\\mathrm dx) = \\dot H(x) + \\frac{\\mathrm d\\dot H}{\\mathrm dx}\\,\\mathrm dx$$\n\nEinsetzen, $\\dot H(x)$ hebt sich weg:\n\n$$0 = -\\frac{\\mathrm d\\dot H}{\\mathrm dx}\\,\\mathrm dx - \\mathrm d\\dot Q$$"
+      },
+      {
+       "titel": "b) Ströme einsetzen",
+       "text": "- Enthalpiestrom: $\\dot H = \\dot M c_p\\,\\vartheta$\n- Mantelfläche der Scheibe: $\\mathrm dA_M = \\pi D\\,\\mathrm dx$, also\n\n$$\\mathrm d\\dot Q = \\alpha\\,\\pi D\\,\\mathrm dx\\,(\\vartheta-\\vartheta_U)$$\n\n$\\mathrm dx$ kürzt sich:\n\n$$\\dot M c_p\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dx} = -\\alpha\\,\\pi D\\,(\\vartheta-\\vartheta_U)$$\n\nProbe: Das Öl ist wärmer als die Umgebung, rechts steht etwas Negatives, $\\vartheta$ fällt. Einheit links: $\\frac{\\mathrm{kg}}{\\mathrm s}\\cdot\\frac{\\mathrm J}{\\mathrm{kgK}}\\cdot\\frac{\\mathrm K}{\\mathrm m} = \\frac{\\mathrm W}{\\mathrm m}$, rechts ebenso."
+      },
+      {
+       "titel": "c) Lösung",
+       "text": "Erste Ordnung in $x$, also **eine** Bedingung: $\\vartheta(0) = \\vartheta_E$. Trennung der Variablen gibt\n\n$$\\vartheta = \\vartheta_U + (\\vartheta_E-\\vartheta_U)\\,e^{-\\frac{\\alpha\\pi D}{\\dot M c_p}x}$$"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- $\\mathrm dx$ bei der Mantelfläche vergessen.\n- Querschnitt $\\pi D^2/4$ statt Mantel $\\pi D\\,\\mathrm dx$ für den Verlust.\n- Wärmeleitung $-\\lambda A\\,\\mathrm d\\vartheta/\\mathrm dx$ statt Enthalpiestrom. Das strömende Öl transportiert die Wärme, Leitung ist laut Text vernachlässigbar."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Kugelschale, instationär",
+     "aufgabe": "Eine heiße Glaskugel kühlt in Luft ab. Keine Quellen, $\\lambda$, $\\varrho$, $c$ konstant, alles hängt nur von $r$ und $t$ ab.\n\na) Skizziere einen Bilanzraum für das Temperaturprofil in der Kugel, mit Strömen und Koordinate. (2 P)\n\nb) Stelle die Bilanz auf. (2 P)\n\nc) Vereinfache, bis eine Differentialgleichung für $\\vartheta(r,t)$ ohne einzelne differentielle Größen dasteht. (5 P)",
+     "ergebnis": "c) $\\frac{\\partial\\vartheta}{\\partial t} = a\\left(\\frac{\\partial^2\\vartheta}{\\partial r^2} + \\frac{2}{r}\\frac{\\partial\\vartheta}{\\partial r}\\right)$ mit $a = \\lambda/(\\varrho c)$.",
+     "loesung": [
+      {
+       "titel": "a) Bilanzraum",
+       "text": "Eine dünne Kugelschale zwischen $r$ und $r+\\mathrm dr$:\n\n![Kugelschale mit Strömen](img/evt-25-02.svg)\n\nSchale mit $r$ und $\\mathrm dr$: 1 P, beide Wärmeströme: 1 P."
+      },
+      {
+       "titel": "b) Bilanz",
+       "text": "Instationär, keine Quelle:\n\n$$\\frac{\\partial U}{\\partial t} = \\dot Q(r) - \\dot Q(r+\\mathrm dr)$$"
+      },
+      {
+       "titel": "c) Speicherterm",
+       "text": "Volumen der Schale: $\\mathrm dV = 4\\pi r^2\\,\\mathrm dr$.\n\n$$\\frac{\\partial U}{\\partial t} = \\varrho c\\,4\\pi r^2\\,\\mathrm dr\\,\\frac{\\partial\\vartheta}{\\partial t}$$"
+      },
+      {
+       "titel": "c) Ströme",
+       "text": "Taylor: $\\dot Q(r+\\mathrm dr) = \\dot Q(r) + \\frac{\\partial\\dot Q}{\\partial r}\\mathrm dr$. Es bleibt $-\\frac{\\partial\\dot Q}{\\partial r}\\mathrm dr$. Mit Fourier und der Kugelfläche $4\\pi r^2$:\n\n$$\\dot Q(r) = -\\lambda\\,4\\pi r^2\\,\\frac{\\partial\\vartheta}{\\partial r}$$\n\nAchtung: $r^2$ hängt von $r$ ab und muss **in** der Ableitung bleiben."
+      },
+      {
+       "titel": "c) Zusammensetzen",
+       "text": "$$\\varrho c\\,4\\pi r^2\\,\\frac{\\partial\\vartheta}{\\partial t} = \\lambda\\,4\\pi\\,\\frac{\\partial}{\\partial r}\\left(r^2\\frac{\\partial\\vartheta}{\\partial r}\\right)$$\n\nProduktregel:\n\n$$\\frac{\\partial}{\\partial r}\\left(r^2\\frac{\\partial\\vartheta}{\\partial r}\\right) = r^2\\frac{\\partial^2\\vartheta}{\\partial r^2} + 2r\\,\\frac{\\partial\\vartheta}{\\partial r}$$\n\nDurch $r^2$ und $\\varrho c$ teilen:\n\n$$\\frac{\\partial\\vartheta}{\\partial t} = \\frac{\\lambda}{\\varrho c}\\left(\\frac{\\partial^2\\vartheta}{\\partial r^2} + \\frac 2r\\,\\frac{\\partial\\vartheta}{\\partial r}\\right)$$"
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "- Taylor 1 P, Fourier 1 P, Flächen und Volumen 1 P, Produktregel 1 P, Ergebnis 1 P\n- Falle: $A$ als konstant vor die Ableitung gezogen. Dann fehlt der Term $\\frac2r\\frac{\\partial\\vartheta}{\\partial r}$, und es kommt die Gleichung für die Platte heraus.\n- Beim Zylinder genauso, dort steht $2\\pi r L$ und am Ende $\\frac1r$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Rückwärts: von der Gleichung zum Bild",
+     "aufgabe": "Aus einer differentiellen Bilanz haben sich ergeben:\n\n$$0 = \\dot Q(r) - \\dot Q(r+\\mathrm dr) + \\dot w\\,\\mathrm dV \\quad (1)$$\n\n$$0 = \\frac{\\mathrm d^2\\vartheta}{\\mathrm dr^2} + \\frac 1r\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dr} + \\frac{\\dot w}{\\lambda} \\quad (2)$$\n\na) Zeichne den Bilanzraum mit Koordinate und allen Strömen. (3 P)\n\nb) Welche Aussagen gehen eindeutig aus den Gleichungen hervor? (5 P)",
+     "auswahl": [
+      "In axialer Richtung tritt Wärmeleitung auf.",
+      "Es handelt sich um einen Zylinder.",
+      "In radialer Richtung tritt Konvektion auf.",
+      "Es gibt eine Wärmequelle im Volumen.",
+      "Der Vorgang ist stationär."
+     ],
+     "richtig": [
+      1,
+      3,
+      4
+     ],
+     "ergebnis": "a) Zylinderring der Dicke $\\mathrm dr$ mit Quelle. b) Richtig: Zylinder, stationär, Quelle im Volumen.",
+     "loesung": [
+      {
+       "titel": "Geometrie erkennen",
+       "text": "Der Faktor vor $\\frac1r\\frac{\\mathrm d\\vartheta}{\\mathrm dr}$ verrät die Form: 0 = Platte, **1 = Zylinder**, 2 = Kugel."
+      },
+      {
+       "titel": "a) Bilanzraum",
+       "text": "![Zylinderring mit Quelle](img/evt-25-03.svg)\n\n\nRing zwischen $r$ und $r+\\mathrm dr$ (1 P), $\\dot Q(r)$ hinein und $\\dot Q(r+\\mathrm dr)$ heraus in $+r$-Richtung (1 P), Quelle $\\dot w\\,\\mathrm dV$ im Ring (1 P). Typisches Beispiel: ein Draht, durch den Strom fließt."
+      },
+      {
+       "titel": "b) Richtig",
+       "text": "- **Zylinder**: Faktor 1 vor $\\frac1r$.\n- **Stationär**: Links steht null, es gibt keinen Speicherterm.\n- **Quelle im Volumen**: $\\dot w\\,\\mathrm dV$ steht in der Bilanz."
+      },
+      {
+       "titel": "b) Falsch",
+       "text": "- **Axiale Wärmeleitung**: Dafür bräuchte es einen Term mit $\\mathrm d^2\\vartheta/\\mathrm dz^2$.\n- **Konvektion in $r$**: Dann stünde ein Enthalpiestrom $\\dot H$ oder ein Term mit einer Geschwindigkeit da. $\\dot Q$ mit zweiter Ableitung ist Leitung."
+      },
+      {
+       "titel": "Vorgehen für solche Aufgaben",
+       "text": "Gleichung Term für Term lesen: Zeitableitung? erste und zweite Ortsableitung? $\\frac1r$ oder $\\frac2r$? Quelle? Geschwindigkeit? Was nicht dasteht, kommt auch nicht vor."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Rohr mit Quelle und Verlust, Endtemperatur",
+     "aufgabe": "In einem Strömungsrohr ($D = 4$ cm) läuft eine Reaktion, die im ganzen Fluid gleichmäßig $\\dot w = 2\\cdot 10^4\\ \\mathrm{W/m^3}$ freisetzt. Über die Wand geht Wärme an die Umgebung ($\\vartheta_U = 20\\,°\\mathrm C$, $\\alpha = 20\\ \\mathrm{W/(m^2K)}$). Stationär, axiale Wärmeleitung vernachlässigbar, Eintritt $\\vartheta_E$.\n\na) Skizziere das Element und stelle die Differentialgleichung für $\\vartheta(x)$ auf. (5 P)\n\nb) Welche Temperatur stellt sich nach sehr langer Strecke ein? Rechne ohne Taschenrechner. (2 P)\n\nc) Beschreibe den Verlauf für $\\vartheta_E = 20\\,°\\mathrm C$ und für $\\vartheta_E = 50\\,°\\mathrm C$. (2 P)",
+     "ergebnis": "a) $\\dot M c_p\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dx} = -\\alpha\\pi D(\\vartheta-\\vartheta_U) + \\dot w\\,\\frac{\\pi D^2}{4}$. b) $30\\,°\\mathrm C$. c) Beide nähern sich exponentiell 30 °C, einmal von unten, einmal von oben.",
+     "loesung": [
+      {
+       "titel": "a) Element",
+       "text": "![Rohrelement mit Quelle und Verlust](img/evt-25-04.svg)\n\n\nVier Beiträge: $\\dot H(x)$, $\\dot H(x+\\mathrm dx)$, $\\mathrm d\\dot Q$ über die Wand, Quelle $\\dot w\\,\\mathrm dV$ im Volumen."
+      },
+      {
+       "titel": "a) Bilanz und DGL",
+       "text": "$$0 = \\dot H(x) - \\dot H(x+\\mathrm dx) - \\mathrm d\\dot Q + \\dot w\\,\\mathrm dV$$\n\nMit $\\mathrm dA_M = \\pi D\\,\\mathrm dx$ und $\\mathrm dV = \\frac{\\pi D^2}{4}\\,\\mathrm dx$, nach Taylor und Kürzen von $\\mathrm dx$:\n\n$$\\begin{aligned}\\dot M c_p\\frac{\\mathrm d\\vartheta}{\\mathrm dx} = &-\\alpha\\pi D(\\vartheta-\\vartheta_U) \\\\ &+ \\dot w\\,\\frac{\\pi D^2}{4}\\end{aligned}$$\n\nDer Verlust hängt an der **Mantelfläche**, die Quelle am **Volumen**."
+      },
+      {
+       "titel": "b) Weit hinten",
+       "text": "Dort ändert sich nichts mehr, $\\mathrm d\\vartheta/\\mathrm dx = 0$. Die Quelle deckt genau den Verlust:\n\n$$\\alpha\\pi D(\\vartheta^*-\\vartheta_U) = \\dot w\\,\\frac{\\pi D^2}{4}$$\n\n$$\\begin{aligned}\\vartheta^* - \\vartheta_U &= \\frac{\\dot w D}{4\\alpha} \\\\ &= \\frac{2\\cdot 10^4\\cdot 0{,}04}{4\\cdot 20} = \\frac{800}{80} = 10\\ \\mathrm K\\end{aligned}$$\n\nAlso $\\vartheta^* = 30\\,°\\mathrm C$."
+      },
+      {
+       "titel": "c) Verläufe",
+       "text": "Die Gleichung lässt sich mit $\\vartheta^*$ schreiben:\n\n$$\\dot M c_p\\frac{\\mathrm d\\vartheta}{\\mathrm dx} = -\\alpha\\pi D(\\vartheta-\\vartheta^*)$$\n\nDas ist die normale e-Funktion, nur mit $\\vartheta^*$ statt $\\vartheta_U$ als Ziel.\n\n- $\\vartheta_E = 20\\,°\\mathrm C$: steigt an, am Anfang am steilsten, flacht ab gegen 30 °C.\n- $\\vartheta_E = 50\\,°\\mathrm C$: fällt ab gegen 30 °C, ebenfalls am Anfang am steilsten."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Derselbe Trick wie beim Kaffee mit Heizplatte oder beim Regentank mit Sonne: Ein konstanter Zusatzterm ändert nur den **Endwert**, nicht die Form. Typischer Fehler: Quelle mit Mantelfläche oder Verlust mit Querschnitt multipliziert."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Gleichungen den Geschichten zuordnen",
+     "aufgabe": "Ordne jeder Gleichung die passende Situation zu und nenne das entscheidende Merkmal. (5 P)\n\n$$(1)\\quad \\frac{\\partial\\vartheta}{\\partial t} = a\\left(\\frac{\\partial^2\\vartheta}{\\partial r^2}+\\frac2r\\frac{\\partial\\vartheta}{\\partial r}\\right)$$\n\n$$(2)\\quad \\frac{\\mathrm d\\vartheta}{\\mathrm dx} = -K(\\vartheta-\\vartheta_U)$$\n\n$$(3)\\quad \\frac{\\mathrm d^2 c_A}{\\mathrm dx^2} = m^2 c_A$$\n\n$$(4)\\quad 0=\\frac{\\mathrm d^2\\vartheta}{\\mathrm dr^2}+\\frac1r\\frac{\\mathrm d\\vartheta}{\\mathrm dr}+\\frac{\\dot w}{\\lambda}$$\n\n$$(5)\\quad \\frac{\\partial c_A}{\\partial t} = D\\,\\frac{\\partial^2 c_A}{\\partial x^2}$$\n\n**A** Stromdurchflossener Draht im Dauerbetrieb\n**B** Gelplatte nimmt Farbstoff auf\n**C** Heißes Wasser fließt durch ein ungedämmtes Rohr\n**D** Kartoffel im kochenden Wasser\n**E** Sauerstoff wandert in einen Biofilm und wird dort verbraucht",
+     "ergebnis": "1–D, 2–C, 3–E, 4–A, 5–B",
+     "loesung": [
+      {
+       "titel": "Merkmale lesen",
+       "text": "| Merkmal | bedeutet |\n|---|---|\n| $\\partial/\\partial t$ | instationär |\n| $\\frac2r$ | Kugel |\n| $\\frac1r$ | Zylinder |\n| nur 1. Ableitung in $x$ | Strömung trägt, keine Leitung |\n| Term mit $\\dot w$ | Quelle |\n| $y'' = m^2y$ | Verlust unterwegs |"
+      },
+      {
+       "titel": "Zuordnung",
+       "text": "- **1–D**: Zeitableitung und $\\frac2r$, also Kugel, die sich erwärmt.\n- **2–C**: erste Ableitung nach $x$, Verlust proportional zu $\\vartheta-\\vartheta_U$: durchströmtes Rohr.\n- **3–E**: zweite Ableitung gleich $m^2c_A$: Diffusion gegen Verbrauch, $m^2 = k_1/D$.\n- **4–A**: stationär, $\\frac1r$, Quelle: Draht mit Strom.\n- **5–B**: Zeitableitung, eben, keine Quelle: Platte nimmt auf."
+      },
+      {
+       "titel": "Warum 2. und 1. Ableitung?",
+       "text": "Leitung und Diffusion sind proportional zur Steigung. In der Bilanz wird dieser Strom noch einmal abgeleitet, daher die **zweite** Ableitung. Ein Enthalpiestrom $\\dot M c_p\\vartheta$ enthält $\\vartheta$ direkt, deshalb bleibt nach der Bilanz nur die **erste** Ableitung."
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "Nur auf $x$ oder $r$ geschaut und die Zeitableitung übersehen. Und: Gleichung 3 sieht aus wie die Rippengleichung. Das ist kein Zufall, es ist dieselbe Mathematik. Hier steht aber $c_A$, also geht es um Stoff."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Welche Lösungsform bei welchem Term?",
+     "aufgabe": "Für ein durchströmtes Rohr gilt stationär ($\\dot q$: abgegebene Wärmestromdichte an der Wand)\n\n$$\\dot M c_p\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dx} = -\\dot q\\,\\pi D + \\dot w\\,\\frac{\\pi D^2}{4}$$\n\nGib für jeden Fall das Lösungsverfahren und die Form von $\\vartheta(x)$ an. (8 P)\n\na) $\\dot q$ und $\\dot w$ konstant\n\nb) $\\dot q = \\alpha(\\vartheta-\\vartheta_U)$, $\\dot w = 0$\n\nc) $\\dot q = \\alpha(\\vartheta-\\vartheta_U)$, $\\dot w$ konstant\n\nd) $\\dot q = 0$ (isoliert), $\\dot w = \\dot w(x)$ als Funktion von $x$ gegeben",
+     "ergebnis": "a) direkt integrieren, Gerade. b) Trennung der Variablen, e-Funktion gegen $\\vartheta_U$. c) Substitution (oder partikulärer Ansatz), e-Funktion gegen $\\vartheta_U + \\dot wD/(4\\alpha)$. d) direkt integrieren, Form je nach $\\dot w(x)$.",
+     "loesung": [
+      {
+       "titel": "Entscheidungsfrage",
+       "text": "Steht rechts nur $x$ oder Konstanten? → **direkt integrieren**.\n\nSteht rechts die gesuchte Größe $\\vartheta$? → **Differentialgleichung lösen** (Trennung, Substitution).\n\nFür jeden Fall: 1 P Verfahren, 1 P Form."
+      },
+      {
+       "titel": "a) Alles konstant",
+       "text": "Die rechte Seite ist eine Zahl $B$. $\\mathrm d\\vartheta/\\mathrm dx = B/(\\dot M c_p)$, also\n\n$$\\vartheta = \\vartheta_E + \\frac{B}{\\dot M c_p}\\,x$$\n\nEine **Gerade**. Sie steigt, wenn die Quelle überwiegt, sonst fällt sie."
+      },
+      {
+       "titel": "b) Verlust hängt von ϑ ab",
+       "text": "Homogen und separierbar:\n\n$$\\frac{\\mathrm d\\vartheta}{\\vartheta-\\vartheta_U} = -\\frac{\\alpha\\pi D}{\\dot M c_p}\\,\\mathrm dx$$\n\nIntegrieren gibt ln, danach die **e-Funktion** von $\\vartheta_E$ gegen $\\vartheta_U$."
+      },
+      {
+       "titel": "c) Verlust und konstante Quelle",
+       "text": "Linear und inhomogen. Am schnellsten mit neuer Bezugstemperatur:\n\n$$\\vartheta^* = \\vartheta_U + \\frac{\\dot w D}{4\\alpha}, \\qquad \\theta = \\vartheta-\\vartheta^*$$\n\nDann ist die Gleichung wieder homogen wie in b). Ergebnis: **e-Funktion gegen** $\\vartheta^*$. Gleichwertig: homogene Lösung plus partikuläre Lösung $\\vartheta_p = \\vartheta^*$."
+      },
+      {
+       "titel": "d) Quelle hängt vom Ort ab",
+       "text": "$\\vartheta$ kommt rechts nicht vor, nur $x$. Also einfach aufintegrieren:\n\n$$\\vartheta = \\vartheta_E + \\frac{\\pi D^2}{4\\dot M c_p}\\int_0^x \\dot w(x')\\,\\mathrm dx'$$\n\nZum Beispiel ergibt eine linear wachsende Quelle eine Parabel."
+      },
+      {
+       "titel": "Und wenn die Quelle von ϑ abhängt?",
+       "text": "Ist $\\dot w$ linear in $\\vartheta$, geht es wie in c). Bei einer echten Reaktionsgeschwindigkeit (Temperatur im Exponenten) gibt es keine einfache Formel mehr, dann rechnet man numerisch. In der Klausur reicht es, das Verfahren zu nennen und zu begründen."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Welche Terme fallen weg?",
+     "aufgabe": "Für ein Element der Länge $\\mathrm dx$ lautet die vollständige Energiebilanz:\n\n\n![Element mit allen möglichen Strömen](img/evt-25-07.svg)\n\n\n$$\\begin{aligned}\\frac{\\partial U}{\\partial t} = \\;&\\dot H(x) - \\dot H(x+\\mathrm dx) \\\\ &+ \\dot Q(x) - \\dot Q(x+\\mathrm dx) \\\\ &- \\mathrm d\\dot Q_{seit} + \\dot w\\,\\mathrm dV\\end{aligned}$$\n\nSchreib auf, was in jedem Fall übrig bleibt, und begründe jede Streichung. (6 P)\n\n**A** Stationäre Kühlrippe aus Metall\n\n**B** Ruhender Stab, Mantel isoliert, ein Ende wird plötzlich heiß\n\n**C** Schnell strömendes Öl mit Reaktionswärme in einem perfekt isolierten Rohr, stationär",
+     "ergebnis": "A: $0 = \\dot Q(x)-\\dot Q(x+\\mathrm dx)-\\mathrm d\\dot Q_{seit}$. B: $\\partial U/\\partial t = \\dot Q(x)-\\dot Q(x+\\mathrm dx)$. C: $0 = \\dot H(x)-\\dot H(x+\\mathrm dx)+\\dot w\\,\\mathrm dV$.",
+     "loesung": [
+      {
+       "titel": "Fünf Fragen an jede Aufgabe",
+       "text": "1. Ändert sich etwas mit der Zeit? Nein → $\\partial U/\\partial t = 0$.\n2. Strömt etwas? Nein → kein $\\dot H$.\n3. Ist Leitung in $x$ wichtig? Bei schneller Strömung → kein $\\dot Q(x)$.\n4. Ist der Mantel isoliert? Ja → kein $\\mathrm d\\dot Q_{seit}$.\n5. Entsteht Wärme? Nein → kein $\\dot w$."
+      },
+      {
+       "titel": "A Kühlrippe",
+       "text": "Stationär (1), festes Metall (2), keine Quelle (5). Leitung längs und Abgabe am Mantel bleiben:\n\n$$0 = \\dot Q(x) - \\dot Q(x+\\mathrm dx) - \\mathrm d\\dot Q_{seit}$$\n\nDaraus wird $\\vartheta'' = m^2(\\vartheta-\\vartheta_U)$."
+      },
+      {
+       "titel": "B Stab",
+       "text": "Instationär, es bleibt der Speicher. Nichts strömt, Mantel isoliert, keine Quelle:\n\n$$\\frac{\\partial U}{\\partial t} = \\dot Q(x) - \\dot Q(x+\\mathrm dx)$$\n\nDaraus wird $\\partial\\vartheta/\\partial t = a\\,\\partial^2\\vartheta/\\partial x^2$."
+      },
+      {
+       "titel": "C Öl mit Reaktion",
+       "text": "Stationär, Mantel isoliert, Leitung gegen die schnelle Strömung vernachlässigbar:\n\n$$0 = \\dot H(x) - \\dot H(x+\\mathrm dx) + \\dot w\\,\\mathrm dV$$\n\nDaraus wird $\\dot M c_p\\,\\mathrm d\\vartheta/\\mathrm dx = \\dot w A_q$, bei konstantem $\\dot w$ eine Gerade."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- „Stationär“ als „keine Ströme“ gelesen. Gestrichen wird nur der Speicherterm.\n- Terme ohne Begründung weggelassen. Ein Wort je Streichung reicht und gibt Punkte."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Fehler in einer Herleitung finden",
+     "aufgabe": "Ein dünner, poröser Stab (Durchmesser $d$) ist mit Duftöl getränkt. Im Stab diffundiert A nach oben ($D$), am Mantel geht A an die Luft über ($\\beta$, $c_{A\\infty}=0$, kein Konzentrationssprung). Stationär, $c_A(z)$.\n\nEine Studentin schreibt:\n\n$$(1)\\;\\; 0 = \\dot N_A(z) - \\dot N_A(z+\\mathrm dz) - \\mathrm d\\dot N_A$$\n\n$$(2)\\;\\; \\dot N_A(z+\\mathrm dz) = \\dot N_A(z) + \\frac{\\mathrm d\\dot N_A}{\\mathrm dz}$$\n\n$$(3)\\;\\; \\dot N_A(z) = -D\\,\\frac{\\pi d^2}{4}\\,\\frac{\\mathrm dc_A}{\\mathrm dz}$$\n\n$$(4)\\;\\; \\mathrm d\\dot N_A = \\beta\\,\\pi d\\,c_A$$\n\n$$(5)\\;\\; \\frac{\\mathrm d^2c_A}{\\mathrm dz^2} = -\\frac{4\\beta}{D d}\\,c_A$$\n\na) Finde die drei fehlerhaften Zeilen und verbessere sie. (3 P)\n\nb) Skizziere das Element mit allen Strömen. (2 P)\n\nc) Woran hättest du am Ergebnis (5) gemerkt, dass etwas nicht stimmt? (1 P)",
+     "ergebnis": "a) (2): $\\mathrm dz$ fehlt; (4): $\\mathrm dz$ fehlt; (5): Vorzeichen. Richtig: $c_A'' = +\\frac{4\\beta}{Dd}\\,c_A$. c) Mit Minus käme eine Schwingung mit negativen Konzentrationen heraus.",
+     "loesung": [
+      {
+       "titel": "a) Zeile 2",
+       "text": "Taylor braucht die Schrittweite:\n\n$$\\dot N_A(z+\\mathrm dz) = \\dot N_A(z) + \\frac{\\mathrm d\\dot N_A}{\\mathrm dz}\\,\\mathrm dz$$\n\nAuch die Einheiten verraten es: $\\mathrm d\\dot N_A/\\mathrm dz$ allein hat mol/(s m), die anderen Terme mol/s."
+      },
+      {
+       "titel": "a) Zeile 4",
+       "text": "Die Seitenfläche des Elements ist $\\pi d\\,\\mathrm dz$, nicht $\\pi d$:\n\n$$\\mathrm d\\dot N_A = \\beta\\,\\pi d\\,\\mathrm dz\\,c_A$$"
+      },
+      {
+       "titel": "a) Zeile 5",
+       "text": "(3) ableiten: $\\frac{\\mathrm d\\dot N_A}{\\mathrm dz} = -D\\,\\frac{\\pi d^2}{4}\\,c_A''$. In die Bilanz:\n\n$$0 = +D\\,\\frac{\\pi d^2}{4}\\,c_A''\\,\\mathrm dz - \\beta\\,\\pi d\\,c_A\\,\\mathrm dz$$\n\n$$\\frac{\\mathrm d^2c_A}{\\mathrm dz^2} = +\\frac{4\\beta}{D d}\\,c_A$$\n\nZwei Minuszeichen (eins aus der Bilanz, eins aus dem Fickschen Gesetz) ergeben Plus."
+      },
+      {
+       "titel": "b) Element",
+       "text": "![Stabelement mit Stoffströmen](img/evt-25-08.svg)\n\nBeide axialen Ströme 1 P, seitlicher Strom am Mantel 1 P."
+      },
+      {
+       "titel": "c) Plausibilität",
+       "text": "$c'' = -m^2c$ hat Sinus und Kosinus als Lösung. Die Konzentration würde auf und ab schwingen und negativ werden. $c'' = +m^2c$ liefert $e^{-mz}$ und $\\cosh$: A wird nach oben hin immer weniger. Das passt zu einem Stab, der unterwegs A verliert.\n\nMerke: **Verlust unterwegs → Plus vor $m^2$**, Kurve hängt durch."
+      },
+      {
+       "titel": "Übertragen",
+       "text": "Mit $D\\to\\lambda$, $\\beta\\to\\alpha$, $c_A \\to \\vartheta-\\vartheta_U$ steht hier die Rippengleichung. In der echten Klausur gab es genau diesen Aufgabentyp mit „Differentialgleichung herleiten, nicht lösen“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ET26",
+   "titel": "Reaktion und Hatta-Zahl",
+   "gruppe": "Teil 1: Vertiefung",
+   "info": "WiSe 19/20: 3 P · Tutorium 12",
+   "rezept": "EZ46",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Standard: Ha = 0, 2 und unendlich",
+     "aufgabe": "In einem flachen Becken (Höhe $\\delta$, Boden dicht) löst sich Gas A von oben. An der Oberfläche herrscht $c_{sat}$. In der ruhenden Flüssigkeit diffundiert A nach unten und wird dabei in einer Reaktion 1. Ordnung verbraucht. Stationär.\n\na) Zeichne $c_A(y)$ für $\\mathrm{Ha}=0$, $\\mathrm{Ha}=2$ und $\\mathrm{Ha}\\to\\infty$. (3 P)\n\nb) Welche Randbedingungen gelten oben und unten? (2 P)\n\n\n![Drei leere Diagramme, y nach oben](img/evt-26-01-leer.svg)\n\n\nHinweis: $1/\\cosh 2 \\approx 0{,}27$.",
+     "ergebnis": "a) Ha = 0: überall $c_{sat}$; Ha = 2: oben $c_{sat}$, am Boden 27 %, dort senkrechte Tangente; Ha → ∞: überall 0, nur an der Oberfläche $c_{sat}$. b) oben 1. Art, unten $\\mathrm dc_A/\\mathrm dy=0$.",
+     "loesung": [
+      {
+       "titel": "Was bedeutet Ha?",
+       "text": "$$\\mathrm{Ha} = \\sqrt{\\frac{k_1}{D}}\\;\\delta$$\n\nHa vergleicht Verbrauch mit Nachschub durch Diffusion. Klein: Reaktion ist langsam, A kommt überall hin. Groß: A ist verbraucht, bevor es tief eindringt."
+      },
+      {
+       "titel": "a) Die Achsen beachten",
+       "text": "$y$ zeigt nach **oben**, $c_A$ nach rechts. „Waagerechte Tangente“ über $y$ wird hier zu einer **senkrechten** Linie am Boden: $c_A$ ändert sich dort nicht mit $y$."
+      },
+      {
+       "titel": "a) Musterskizze",
+       "text": "![Profile für Ha 0, 2, unendlich](img/evt-26-01.svg)\n\n- $\\mathrm{Ha}=0$: keine Reaktion, stationär überall $c_{sat}$, senkrechte Linie (1 P)\n- $\\mathrm{Ha}=2$: gekrümmt, oben $c_{sat}$, am Boden senkrechte Tangente bei etwa $0{,}27\\,c_{sat}$ (1 P)\n- $\\mathrm{Ha}\\to\\infty$: $c_A=0$ im ganzen Becken, $c_{sat}$ nur direkt an der Oberfläche (1 P)"
+      },
+      {
+       "titel": "b) Randbedingungen",
+       "text": "Oben fester Wert (Sättigung), 1. Art: $c_A(\\delta) = c_{sat}$.\n\nUnten dicht, kein Strom: $\\frac{\\mathrm dc_A}{\\mathrm dy}\\Big|_{0} = 0$."
+      },
+      {
+       "titel": "Formel dahinter",
+       "text": "$$\\frac{c_A}{c_{sat}} = \\frac{\\cosh(\\mathrm{Ha}\\,y/\\delta)}{\\cosh(\\mathrm{Ha})}$$\n\nDieselbe Kurve wie bei der Rippe, nur dass hier die Oberfläche der „Fuß“ ist und der Boden die „Spitze“."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- $\\mathrm{Ha}=2$ als Gerade. Wegen des Verbrauchs muss sie gekrümmt sein.\n- $\\mathrm{Ha}=0$ als Gerade von $c_{sat}$ auf 0. Ohne Verbrauch und mit dichtem Boden füllt sich alles auf $c_{sat}$."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Ha ausrechnen und deuten",
+     "aufgabe": "In einem Biofilm ($\\delta = 0{,}5$ mm, $D = 1\\cdot10^{-9}\\ \\mathrm{m^2/s}$, $k_1 = 4\\cdot10^{-3}\\ \\mathrm{1/s}$) wird ein Schadstoff abgebaut. An der Oberfläche $y=0$ herrscht $c_0$, bei $y=\\delta$ liegt eine dichte Wand.\n\n\n![Drei Konzentrationsprofile A, B, C](img/evt-26-02.svg)\n\n\na) Berechne die Hatta-Zahl ohne Taschenrechner. (2 P)\n\nb) Welche der drei Kurven passt dazu? (1 P)\n\nc) Was bremst den Abbau bei Kurve A, was bei Kurve C? (2 P)",
+     "ergebnis": "a) $\\mathrm{Ha}=1$. b) Kurve B ($1/\\cosh 1 = 0{,}65$ an der Wand). c) A: die Reaktion, C: die Diffusion.",
+     "loesung": [
+      {
+       "titel": "a) Hatta-Zahl",
+       "text": "$$\\frac{k_1}{D} = \\frac{4\\cdot10^{-3}}{10^{-9}} = 4\\cdot10^{6}\\ \\frac{1}{\\mathrm{m^2}}$$\n\n$$\\sqrt{4\\cdot 10^6} = 2000\\ \\frac1{\\mathrm m}$$\n\n$$\\mathrm{Ha} = 2000\\cdot 0{,}5\\cdot10^{-3} = 1$$\n\nHa hat keine Einheit, das ist die Probe."
+      },
+      {
+       "titel": "b) Kurve zuordnen",
+       "text": "An der dichten Wand gilt $c_A/c_0 = 1/\\cosh(\\mathrm{Ha})$. Für Ha = 1 sind das 65 %. Das ist Kurve **B**. A bleibt über 90 % (Ha = 0,4), C fällt fast auf null (Ha = 5)."
+      },
+      {
+       "titel": "c) Was bremst?",
+       "text": "- **A**: Überall ist reichlich Stoff da. Mehr Abbau gibt es nur mit schnellerer **Reaktion** (oder mehr Film).\n- **C**: Hinten kommt nichts mehr an. Es bremst die **Diffusion**, der hintere Teil des Films ist arbeitslos.\n\nFaustregel: Ha < 0,3 Reaktion bremst, Ha > 2 bis 3 Diffusion bremst, dazwischen beides."
+      },
+      {
+       "titel": "Nutzungsgrad",
+       "text": "Wie gut der Film genutzt wird, sagt $\\eta_T = \\tanh(\\mathrm{Ha})/\\mathrm{Ha}$. Hier $\\tanh(1)/1 \\approx 0{,}76$: Der Film baut 76 % von dem ab, was er mit $c_0$ überall schaffen würde. Das ist genau der Rippenwirkungsgrad mit anderem Namen."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- mm nicht in m umgerechnet.\n- Wurzel vergessen: $k_1\\delta^2/D$ ist $\\mathrm{Ha}^2$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Sehr tiefes Sediment, Eindringtiefe",
+     "aufgabe": "Sauerstoff dringt durch Diffusion in einen tiefen Seegrund ein und wird dort in einer Reaktion 1. Ordnung verbraucht. $D_{eff} = 1\\cdot10^{-9}\\ \\mathrm{m^2/s}$, $k_1 = 2{,}5\\cdot10^{-4}\\ \\mathrm{1/s}$, an der Oberfläche $c_0 = 0{,}2\\ \\mathrm{mol/m^3}$. Stationär.\n\na) Gib die beiden Randbedingungen an und die Lösung von $c_A'' = m^2c_A$. (3 P)\n\nb) Berechne die Tiefen, in denen noch 37 % und noch 5 % übrig sind. (2 P)\n\nc) Zeichne $c_A(x)$ für $c_0$ und für halb so viel Sauerstoff im Wasser. (2 P)\n\nd) Was ändert sich bei halbem $c_0$ an der Eindringtiefe, was am Sauerstoffstrom in den Boden? (2 P)\n\n\n![Leeres Diagramm: Sediment](img/evt-26-03-leer.svg)\n\n\nHinweis: $e^{-1}\\approx 0{,}37$, $e^{-3}\\approx 0{,}05$.",
+     "ergebnis": "a) $c_A = c_0\\,e^{-mx}$ mit $m=\\sqrt{k_1/D}$. b) 2 mm und 6 mm. d) Tiefe gleich, Strom halb so groß (von $1\\cdot10^{-7}$ auf $0{,}5\\cdot10^{-7}\\ \\mathrm{mol/(m^2s)}$).",
+     "loesung": [
+      {
+       "titel": "a) Randbedingungen",
+       "text": "Oben: $c_A(0) = c_0$ (1. Art).\n\nUnten: „sehr tief“ heißt, weit unten kommt nichts mehr an: $c_A(x\\to\\infty) = 0$."
+      },
+      {
+       "titel": "a) Lösung",
+       "text": "$$c_A = C_1 e^{mx} + C_2 e^{-mx}$$\n\n$e^{mx}$ würde unendlich groß, also $C_1 = 0$. Aus $c_A(0)=c_0$ folgt $C_2 = c_0$:\n\n$$c_A(x) = c_0\\,e^{-mx}$$"
+      },
+      {
+       "titel": "b) Eindringtiefe",
+       "text": "$$m = \\sqrt{\\frac{2{,}5\\cdot10^{-4}}{10^{-9}}} = \\sqrt{2{,}5\\cdot 10^5} = 500\\ \\frac1{\\mathrm m}$$\n\n($2{,}5\\cdot10^5 = 25\\cdot10^4$, Wurzel $5\\cdot10^2$.)\n\n- 37 % bei $x = 1/m = 2$ mm\n- 5 % bei $x = 3/m = 6$ mm"
+      },
+      {
+       "titel": "c) Musterskizze",
+       "text": "![Zwei e-Funktionen mit Eindringtiefe](img/evt-26-03.svg)\n\n\nMuss erkennbar sein: e-Funktion, am Anfang am steilsten, läuft auf null aus (1 P). Die zweite Kurve ist überall genau halb so hoch, gleiche Form (1 P). Die Anfangstangente der ersten Kurve trifft die Achse bei $1/m$."
+      },
+      {
+       "titel": "d) Was ändert sich?",
+       "text": "$m$ enthält nur $k_1$ und $D$, nicht $c_0$. Die **Tiefe bleibt gleich**.\n\nDer Strom an der Oberfläche:\n\n$$\\dot n_0 = -D\\frac{\\mathrm dc_A}{\\mathrm dx}\\bigg|_0 = D\\,m\\,c_0 = c_0\\sqrt{k_1 D}$$\n\n$$\\sqrt{k_1D} = \\sqrt{2{,}5\\cdot10^{-13}} = 5\\cdot10^{-7}\\ \\mathrm{m/s}$$\n\n$$\\dot n_0 = 0{,}2\\cdot 5\\cdot10^{-7} = 1\\cdot10^{-7}\\ \\frac{\\mathrm{mol}}{\\mathrm{m^2 s}}$$\n\nEr ist proportional zu $c_0$, also **halb so groß**."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- „Weniger Sauerstoff dringt weniger tief ein“. Bei 1. Ordnung wird auch entsprechend weniger verbraucht.\n- Eindringtiefe als scharfe Grenze gezeichnet. Die Kurve läuft sanft aus."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Welche Maßnahme bringt mehr Umsatz?",
+     "aufgabe": "Ein Biofilm (eine Seite versorgt, andere Seite dicht) arbeitet bei $\\mathrm{Ha} = 2$. Der umgesetzte Stoffstrom ist\n\n$$\\dot N_A = \\frac{D A}{\\delta}\\,c_0\\;\\mathrm{Ha}\\,\\tanh(\\mathrm{Ha})$$\n\n| Ha | 1 | 2 | 4 |\n|---|---|---|---|\n| $\\tanh(\\mathrm{Ha})$ | 0,76 | 0,96 | 1,00 |\n\nVergleiche drei Maßnahmen, jeweils einzeln: (1) $k_1$ vervierfachen, (2) Filmdicke verdoppeln, (3) $D$ vervierfachen.\n\na) Wie groß ist Ha jeweils danach? (3 P)\n\nb) Um welchen Faktor ändert sich der Umsatz? (3 P)\n\nc) Zeichne die Profile vor und nach Maßnahme (1) und erkläre damit, warum der Umsatz steigt, obwohl weniger Stoff im Film ist. (2 P)",
+     "ergebnis": "a) 4, 4, 1. b) (1) etwa 2,1; (2) etwa 1,04; (3) etwa 1,6. c) Steilere Kurve an der Oberfläche, also mehr Nachschub.",
+     "loesung": [
+      {
+       "titel": "a) Neue Hatta-Zahlen",
+       "text": "$$\\mathrm{Ha} = \\sqrt{\\frac{k_1}{D}}\\;\\delta$$\n\n1. $4k_1$: Faktor $\\sqrt4 = 2$, also Ha = 4.\n2. $2\\delta$: Faktor 2, also Ha = 4.\n3. $4D$: Faktor $1/2$, also Ha = 1."
+      },
+      {
+       "titel": "b) Umsatz vorher",
+       "text": "$\\mathrm{Ha}\\tanh(\\mathrm{Ha}) = 2\\cdot 0{,}96 = 1{,}92$, mit Vorfaktor $D/\\delta$."
+      },
+      {
+       "titel": "b) Faktoren",
+       "text": "1. Vorfaktor gleich: $$\\frac{4\\cdot1{,}00}{1{,}92} \\approx 2{,}1$$\n2. $D/\\delta$ halbiert: $$\\frac{1}{2}\\cdot\\frac{4{,}00}{1{,}92} \\approx 1{,}04$$\n3. $D/\\delta$ vervierfacht: $$4\\cdot\\frac{1\\cdot 0{,}76}{1{,}92} \\approx 1{,}6$$\n\nDickerer Film bringt fast nichts: Die hintere Schicht bekommt kaum Stoff ab."
+      },
+      {
+       "titel": "c) Profile",
+       "text": "![Profile bei Ha 2 und Ha 4 mit Randtangenten](img/evt-26-04.svg)\n\n\nStationär muss alles, was verbraucht wird, durch die Oberfläche nachkommen:\n\n$$\\dot N_A = -D A\\,\\frac{\\mathrm dc_A}{\\mathrm dy}\\bigg|_{0}$$\n\nBei $4k_1$ ist die Kurve tiefer, aber an der Oberfläche **steiler**. Es wandert also mehr Stoff ein."
+      },
+      {
+       "titel": "Grenzfälle zum Merken",
+       "text": "| | Ha klein | Ha groß |\n|---|---|---|\n| $k_1$ ×4 | ×4 | ×2 |\n| $\\delta$ ×2 | ×2 | ×1 |\n| $D$ ×4 | ×1 | ×2 |\n\nBei kleinem Ha zählen Reaktion und Volumen, bei großem Ha gilt $\\dot N_A = A c_0\\sqrt{k_1D}$, und die Dicke ist egal."
+      },
+      {
+       "titel": "Verbindung zur Rippe",
+       "text": "$k_1$ entspricht $\\alpha$, $D$ entspricht $\\lambda$, $\\delta$ entspricht $L$. Die Faktoren sind dieselben wie in der Wirkungstabelle der Rippe. Typischer Fehler: „Ha größer, also schlechter, also weniger Umsatz“. Der Nutzungsgrad sinkt, der Umsatz steigt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mit Stoffübergang vor dem Film",
+     "aufgabe": "Ein Biofilm ($0\\le y\\le\\delta$, bei $y=\\delta$ dichte Wand) baut Stoff A in einer Reaktion 1. Ordnung ab. Vor dem Film strömt Wasser mit $c_{A\\infty}$, der Stoffübergangskoeffizient $\\beta$ ist endlich. Kein Konzentrationssprung. Es ist $\\mathrm{Ha}=2$ und $\\mathrm{Bi}_D = \\beta\\delta/D = 2$. Stationär.\n\na) Schreib beide Randbedingungen des Films mit Art auf. (2 P)\n\nb) Zeichne das Profil in Wasser und Film. (4 P)\n\nc) Wie ändert sich das Bild für $\\beta\\to\\infty$, und welche Art hat die Randbedingung dann? (1 P)\n\nd) Berechne $c_{A,S}/c_{A\\infty}$ an der Oberfläche. Hinweis: $\\dot n_A = \\frac D\\delta\\,c_{A,S}\\,\\mathrm{Ha}\\tanh(\\mathrm{Ha})$, $\\tanh 2\\approx 0{,}96$. (2 P)\n\n\n![Leeres Diagramm: Wasser, Biofilm, Wand](img/evt-26-05-leer.svg)",
+     "ergebnis": "a) $y=0$: 3. Art; $y=\\delta$: $\\mathrm dc_A/\\mathrm dy = 0$. c) Oberflächenwert $c_{A\\infty}$, 1. Art. d) $c_{A,S}/c_{A\\infty}\\approx 0{,}51$.",
+     "loesung": [
+      {
+       "titel": "a) Randbedingungen",
+       "text": "Das Wasser liegt links, $y$ zeigt in den Film hinein. Strom in $+y$-Richtung auf beiden Seiten gleich, **3. Art**:\n\n$$-D\\,\\frac{\\mathrm dc_A}{\\mathrm dy}\\bigg|_0 = \\beta\\,(c_{A\\infty}-c_{A,S})$$\n\nAn der Wand kein Strom (2. Art mit null):\n\n$$\\frac{\\mathrm dc_A}{\\mathrm dy}\\bigg|_\\delta = 0$$"
+      },
+      {
+       "titel": "b) Musterskizze",
+       "text": "![Musterskizze mit Grenzschicht und Film](img/evt-26-05.svg)\n\n- Wasser: waagerecht auf $c_{A\\infty}$, zur Oberfläche hin immer steiler abfallend (1 P)\n- kein Sprung, Oberflächenwert $c_{A,S}$ zwischen 0 und $c_{A\\infty}$ (1 P)\n- Film: fällt weiter, wird flacher, hängt durch (1 P)\n- waagerecht an der dichten Wand (1 P)\n\nWie bei den instationären Aufgaben trifft die verlängerte Tangente des Films die Linie $c_{A\\infty}$ im Abstand $D/\\beta$ vor der Oberfläche."
+      },
+      {
+       "titel": "c) Grenzfall",
+       "text": "Für $\\beta\\to\\infty$ ist der Übergang kein Widerstand mehr. Die Oberfläche hat dann $c_{A\\infty}$ (gestrichelt). Aus der 3. Art wird die **1. Art**."
+      },
+      {
+       "titel": "d) Oberflächenwert",
+       "text": "Was durch die Grenzschicht kommt, wird im Film verbraucht:\n\n$$\\beta(c_{A\\infty}-c_{A,S}) = \\frac D\\delta\\,c_{A,S}\\,\\mathrm{Ha}\\tanh(\\mathrm{Ha})$$\n\nDurch $D/\\delta$ teilen, $\\beta\\delta/D = \\mathrm{Bi}_D$:\n\n$$\\begin{aligned}\\frac{c_{A,S}}{c_{A\\infty}} &= \\frac{\\mathrm{Bi}_D}{\\mathrm{Bi}_D + \\mathrm{Ha}\\tanh\\mathrm{Ha}} \\\\ &= \\frac{2}{2+2\\cdot0{,}96} \\approx 0{,}51\\end{aligned}$$\n\nRund die Hälfte des Konzentrationsunterschieds geht schon in der Grenzschicht verloren."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Verknüpft sind Stoffübergang, Randbedingung 3. Art und Diffusion mit Reaktion. Es sind zwei Widerstände in Reihe: Grenzschicht und Film. Typischer Fehler: an der Oberfläche einfach $c_{A\\infty}$ gesetzt, obwohl $\\beta$ endlich ist."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Beidseitig versorgt: halbe Dicke",
+     "aufgabe": "Eine Schicht mit Reaktion 1. Ordnung hat die Dicke $\\delta$. In Anordnung A sitzt sie auf einer dichten Platte und wird nur von links mit $c_0$ versorgt, dabei ist $\\mathrm{Ha}=2$. In Anordnung B hängt dieselbe Schicht frei und wird von **beiden** Seiten mit $c_0$ versorgt.\n\na) Zeichne beide stationären Profile. (3 P)\n\nb) Welche Länge gehört in Anordnung B in die Hatta-Zahl, und wie groß ist sie? (2 P)\n\nc) Um welchen Faktor steigt der Umsatz? Nutze $\\eta_T = \\tanh(\\mathrm{Ha})/\\mathrm{Ha}$, $\\tanh 1 = 0{,}76$, $\\tanh 2 = 0{,}96$. (2 P)\n\n\n![Zwei leere Diagramme](img/evt-26-06-leer.svg)",
+     "ergebnis": "a) A: fällt auf 27 %, rechts waagerecht; B: symmetrisch, Minimum 65 % in der Mitte. b) $\\delta/2$, $\\mathrm{Ha}=1$. c) Faktor $0{,}76/0{,}48\\approx 1{,}6$.",
+     "loesung": [
+      {
+       "titel": "a) Musterskizze",
+       "text": "![Musterskizzen einseitig und beidseitig versorgt](img/evt-26-06.svg)\n\n- A: links $c_0$, rechts waagerecht an der dichten Platte (1 P)\n- B: beide Ränder $c_0$, symmetrisch, waagerecht in der Mitte (1 P)\n- B liegt überall höher als A (1 P)"
+      },
+      {
+       "titel": "b) Symmetrie",
+       "text": "In B trifft sich der Stoff von links und rechts in der Mitte. Dort ist der Strom null, $\\mathrm dc_A/\\mathrm dy = 0$. Das wirkt wie eine dichte Wand bei $\\delta/2$. Jede Hälfte ist eine einseitig versorgte Schicht der **halben** Dicke:\n\n$$\\mathrm{Ha}_B = \\sqrt{\\frac{k_1}{D}}\\cdot\\frac\\delta2 = \\frac{2}{2} = 1$$\n\nIn der Mitte bleiben $1/\\cosh 1 = 65\\,\\%$, in A waren es an der Platte $1/\\cosh 2 = 27\\,\\%$."
+      },
+      {
+       "titel": "c) Umsatz",
+       "text": "Beide Schichten haben dasselbe Volumen. Der Umsatz ist $\\eta_T$ mal dem, was bei $c_0$ überall möglich wäre. Es zählt also nur das Verhältnis der Nutzungsgrade:\n\n$$\\eta_A = \\frac{0{,}96}{2} = 0{,}48 \\qquad \\eta_B = \\frac{0{,}76}{1} = 0{,}76$$\n\n$$\\frac{0{,}76}{0{,}48} \\approx 1{,}6$$"
+      },
+      {
+       "titel": "Wo du das noch brauchst",
+       "text": "Dieselbe Überlegung steckt in „Platte beidseitig gekühlt = halbe Dicke“ und „Stab zwischen zwei Wänden = zwei halbe Rippen“. Immer wenn beide Seiten gleich sind, zählt der Weg bis zur Mitte."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Für B die volle Dicke eingesetzt.\n- Umsatz verdoppelt, weil die Oberfläche doppelt so groß ist. Das wäre nur bei sehr großem Ha richtig."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

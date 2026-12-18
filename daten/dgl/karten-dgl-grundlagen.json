@@ -1,0 +1,413 @@
+{
+ "art": "karten",
+ "id": "dgl-grundlagen",
+ "name": "Grundlagen",
+ "reihenfolge": 1,
+ "standard": true,
+ "karten": [
+  {
+   "id": "DG01",
+   "gruppe": "Grundbegriffe",
+   "frage": "Du siehst eine DGL zum ersten Mal. Welche vier Eigenschaften liest du sofort ab?",
+   "antwort": "1. **Ordnung:** die höchste Ableitung, die vorkommt. $x''+3x'=t$ hat Ordnung 2.\n2. **Gewöhnlich oder partiell:** Hängt die gesuchte Funktion von einer Variablen ab, $x(t)$, oder von mehreren, $u(x,t)$?\n3. **Linear oder nichtlinear:** Linear heißt: $x, x', x''$ stehen nur in erster Potenz da, nicht miteinander multipliziert und nicht in $\\sin$, $e$ oder Wurzel.\n4. **Homogen oder inhomogen** (nur bei linearen): Alles mit $x$ nach links. Bleibt rechts $0$, ist sie homogen. Bleibt ein $b(t)$ übrig, ist sie inhomogen.\n\n**Wozu?** Daran hängt der ganze Lösungsweg. Linear mit konstanten Koeffizienten: Nullstellen oder Eigenwerte. Nichtlinear 1. Ordnung: Trennung. Nichtlineares System: Gleichgewichtspunkte.",
+   "fehler": [
+    "Homogen mit „rechte Seite null“ verwechseln, bevor sortiert ist: $x'=3x$ ist homogen, obwohl rechts etwas steht."
+   ],
+   "nachfragen": [
+    {
+     "f": "Welche Ordnung hat $(x')^3+x=0$?",
+     "a": "Ordnung 1. Die dritte **Potenz** ist keine dritte Ableitung. Die DGL ist aber nichtlinear."
+    }
+   ],
+   "info": "Grundlage für jede Aufgabe"
+  },
+  {
+   "id": "DG02",
+   "gruppe": "Grundbegriffe",
+   "frage": "Linear oder nichtlinear?\n\n$$\\begin{aligned}&\\text{a)}\\;\\;t^2x''+tx'+(t^2-4)x=0\\\\&\\text{b)}\\;\\;x'=x^2\\\\&\\text{c)}\\;\\;x'=e^t x+\\sin t\\\\&\\text{d)}\\;\\;x''+\\sin x=0\\\\&\\text{e)}\\;\\;x\\,x'=t\\end{aligned}$$",
+   "antwort": "- **a) linear.** Die Koeffizienten dürfen beliebig von $t$ abhängen.\n- **b) nichtlinear**, wegen $x^2$.\n- **c) linear.** $e^t$ und $\\sin t$ sind nur Funktionen von $t$.\n- **d) nichtlinear.** Hier steckt das gesuchte $x$ im Sinus (Pendel).\n- **e) nichtlinear.** Produkt aus $x$ und $x'$.\n\n**Faustregel:** Decke alles ab, was nur aus $t$ besteht. Übrig bleiben darf nur eine Summe aus $x$, $x'$, $x''$, jeweils hoch 1.",
+   "fehler": [
+    "a) wegen $t^2$ für nichtlinear halten. Genau so eine Aussage war in der Klausur WS14/15 anzukreuzen."
+   ],
+   "info": "Klausur WS14/15 (wahr/falsch)"
+  },
+  {
+   "id": "DG03",
+   "gruppe": "Grundbegriffe",
+   "frage": "Wann heißt eine DGL oder ein System **autonom**? Und was hast du davon?",
+   "antwort": "**Autonom:** Die Variable $t$ kommt auf der rechten Seite nicht ausdrücklich vor: $\\vec x\\,'=\\vec F(\\vec x)$.\n\n- $x'=x(1-x)$: autonom\n- $x''=3x'-x$: autonom\n- $x'=-x+t$: nicht autonom, da steht ein $t$\n\n**Was bringt das?** Die Regel ändert sich nicht mit der Zeit. Deshalb\n\n- darfst du eine Lösung zeitlich verschieben: Mit $x(t)$ ist auch $x(t-5)$ eine Lösung.\n- gibt es Phasenporträts: An jedem Ort zeigt der Pfeil immer in dieselbe Richtung.\n- gibt es Gleichgewichtspunkte als Nullstellen von $\\vec F$.",
+   "fehler": [
+    "$x''=3x'-x+t$ „autonom“ nennen, weil fast überall nur $x$ steht. Ein einziges $t$ genügt, und sie ist nicht autonom."
+   ],
+   "info": "Klausur SS18 (wahr/falsch)"
+  },
+  {
+   "id": "DG04",
+   "gruppe": "Grundbegriffe",
+   "frage": "Was besagt das Superpositionsprinzip, und für welche DGL gilt es?",
+   "antwort": "Es gilt **nur für lineare homogene** DGL und Systeme:\n\nSind $x_1$ und $x_2$ Lösungen, dann ist auch $c_1x_1+c_2x_2$ eine Lösung, für beliebige Zahlen $c_1,c_2$.\n\n**Warum nicht inhomogen?** Setz die Summe in $x'+x=b$ ein:\n\n$$(x_1+x_2)'+(x_1+x_2)=b+b=2b$$\n\nDie Summe löst die DGL mit **doppelter** rechter Seite, nicht die ursprüngliche.\n\n**Für die PDE später:** Auch dort darfst du die Produktlösungen nur addieren, weil die Gleichung linear und homogen ist.",
+   "pflicht": [
+    "linear **und** homogen"
+   ],
+   "fehler": [
+    "Zwei Lösungen einer inhomogenen DGL addieren und behaupten, die Summe sei wieder eine Lösung."
+   ],
+   "info": "Klausur WS15/16, zweimal (wahr/falsch)"
+  },
+  {
+   "id": "DG05",
+   "gruppe": "Grundbegriffe",
+   "frage": "$x_1$ und $x_2$ lösen beide dieselbe **inhomogene** lineare DGL $x'=a(t)x+b(t)$.\n\nWelche DGL lösen $x_1-x_2$, $x_1+x_2$ und $3x_1$?",
+   "antwort": "| Funktion | löst |\n|---|---|\n| $x_1-x_2$ | $x'=a(t)x$ (homogen) |\n| $x_1+x_2$ | $x'=a(t)x+2b(t)$ |\n| $3x_1$ | $x'=a(t)x+3b(t)$ |\n\n**Rechnung zur ersten Zeile:**\n\n$$\\begin{aligned}(x_1-x_2)'&=a x_1+b-(a x_2+b)\\\\&=a(x_1-x_2)\\end{aligned}$$\n\nDie Störung hebt sich weg. **Folge:** Kennst du zwei Lösungen der inhomogenen DGL, bekommst du eine homogene geschenkt. Bei Ordnung 1 hast du damit sofort alles: $x=x_1+C(x_1-x_2)$.",
+   "fehler": [
+    "$3x_1$ für eine Lösung derselben DGL halten. Verdreifachen verdreifacht auch $b$."
+   ],
+   "info": "Klausur SS15 und SS16"
+  },
+  {
+   "id": "DG06",
+   "gruppe": "Grundbegriffe",
+   "frage": "Wie ist die allgemeine Lösung einer linearen inhomogenen DGL aufgebaut?",
+   "antwort": "$$x=x_h+x_p$$\n\n- $x_h$: **alle** Lösungen der homogenen DGL, mit $n$ freien Konstanten (Ordnung $n$ oder $n$ Gleichungen).\n- $x_p$: **eine einzige** Lösung der inhomogenen DGL, ohne Konstante davor.\n\n**Beispiel:** $x'+2x=6$\n\n$$x=\\underbrace{Ce^{-2t}}_{x_h}+\\underbrace{3}_{x_p}$$\n\n**Im Zwischentest** sind die Bausteine oft gegeben: Fundamentalsystem $\\vec x_1,\\vec x_2$ und $\\vec x_p$. Dann nur hinschreiben:\n\n$$\\vec x=c_1\\vec x_1+c_2\\vec x_2+\\vec x_p$$",
+   "pflicht": [
+    "$x_p$ ohne Konstante"
+   ],
+   "fehler": [
+    "Auch vor $x_p$ eine Konstante schreiben.",
+    "Anfangswerte in $x_h$ einsetzen statt in die ganze Summe $x_h+x_p$."
+   ],
+   "info": "Test: Frage 9 · jede Klausur"
+  },
+  {
+   "id": "DG07",
+   "gruppe": "Grundbegriffe",
+   "frage": "Was ist der Unterschied zwischen allgemeiner Lösung, Anfangswertproblem und Probe?",
+   "antwort": "- **Lösung:** eine Funktion, die eingesetzt die DGL erfüllt. Keine Zahl.\n- **Allgemeine Lösung:** die ganze Familie, mit freien Konstanten. $x'=2x$: $x=Ce^{2t}$.\n- **Anfangswertproblem (AWP):** DGL plus Startwert. Er legt die Konstanten fest. $x(0)=5$: $x=5e^{2t}$.\n- **Probe:** Lösung ableiten, in die DGL einsetzen, Startwert einsetzen. Dafür musst du den Lösungsweg nicht kennen.\n\n**Probe im Kopf:** Löst $x=t^3$ die DGL $x'=\\frac{3x}{t}$?\n\nLinks $3t^2$, rechts $\\frac{3t^3}{t}=3t^2$. Ja.\n\nDie Probe dauert oft nur 30 Sekunden und findet fast jeden Rechenfehler. Im Zwischentest kannst du damit auch Antworten zum Ankreuzen testen, statt selbst zu lösen.",
+   "fehler": [
+    "Nur die DGL prüfen und den Startwert vergessen."
+   ],
+   "info": "spart Punkte in jeder Aufgabe"
+  },
+  {
+   "id": "DG08",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Wann ist eine DGL **separabel**? Welche davon sind es?\n\n$$\\begin{aligned}&\\text{a)}\\;x'=tx+t&&\\text{b)}\\;x'=t+x\\\\&\\text{c)}\\;x'=e^{t-x}&&\\text{d)}\\;x'=\\sin(tx)\\end{aligned}$$",
+   "antwort": "**Separabel** heißt: Die rechte Seite ist ein **Produkt** aus „nur $t$“ und „nur $x$“.\n\n$$x'=f(t)\\cdot g(x)$$\n\n- **a) ja**, nach Ausklammern: $t\\,(x+1)$\n- **b) nein**, eine Summe lässt sich nicht zerlegen. Sie ist aber linear.\n- **c) ja:** $e^{t-x}=e^t\\cdot e^{-x}$\n- **d) nein**, $t$ und $x$ stecken gemeinsam im Sinus.\n\n**Vor dem Trennen immer:** ausklammern, e-Funktion zerlegen. Danach $g(x)=0$ prüfen (konstante Lösungen).",
+   "fehler": [
+    "$x'=t+x$ trennen wollen: $\\frac{dx}{x}=t\\,dt$ ist falsch, weil $x$ nur einen der Summanden betrifft."
+   ],
+   "info": "Test: Frage 2 · Klausur 8 von 13"
+  },
+  {
+   "id": "DG09",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Wie findest du alle **konstanten Lösungen** von $x'=f(t)\\,g(x)$? Und warum musst du sie **vor** dem Trennen suchen?",
+   "antwort": "**Finden:** Nullstellen von $g$. Ist $g(x_0)=0$, dann ist $x(t)=x_0$ eine Lösung: links ist die Ableitung einer Konstanten null, rechts steht $f(t)\\cdot0$.\n\n**Warum vorher?** Beim Trennen teilst du durch $g(x)$. Für $g(x)=0$ ist das verboten, genau diese Lösungen fallen also heraus.\n\n**Beispiel:** $x'=2t\\,(x^2-9)$. Konstante Lösungen: $x=3$ und $x=-3$.\n\n**Wichtig beim AWP:** Liegt der Startwert auf einer konstanten Lösung, bist du sofort fertig. $x(0)=3$ ergibt $x(t)=3$. Gar nicht erst trennen.",
+   "fehler": [
+    "Die konstanten Lösungen nicht nennen. In der allgemeinen Lösung fehlt dann etwas.",
+    "Nullstellen von $f(t)$ suchen. Die zählen nicht, weil $t$ weiterläuft."
+   ],
+   "info": "Test: Frage 3 · Klausur SS16"
+  },
+  {
+   "id": "DG10",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Beim Trennen kommt $\\ln|x|=t^2+c$ heraus, also $x=\\tilde C\\,e^{t^2}$.\n\nAus welcher Menge stammt $\\tilde C$?",
+   "antwort": "Das hängt davon ab, wie weit du schon umgeformt hast:\n\n| Schritt | Menge für $\\tilde C$ |\n|---|---|\n| $\\lvert x\\rvert=e^c e^{t^2}$ | $]0,\\infty[$ |\n| $x=\\pm e^c e^{t^2}$ | $\\mathbb R\\setminus\\{0\\}$ |\n| dazu konstante Lösung $x=0$ | $\\mathbb R$ |\n\n$e^c$ ist immer positiv. Erst das $\\pm$ beim Auflösen des Betrags bringt negative Werte. Die $0$ kommt nur dazu, weil $x=0$ als konstante Lösung extra gefunden wurde.\n\n**Probetest:** Dort war $\\ln(2+y^2)$ ohne Betrag auszurechnen. Der Ausdruck ist ohnehin positiv, es gibt kein $\\pm$, also $\\tilde C=e^c\\in\\,]0,\\infty[$.",
+   "fehler": [
+    "Reflexartig $\\mathbb R$ ankreuzen. Erst schauen: Stand ein Betrag da?"
+   ],
+   "info": "Test: Frage 2b"
+  },
+  {
+   "id": "DG11",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Was beschreibt die logistische DGL $x'=x(a-bx)$, und was weißt du, ohne zu rechnen?",
+   "antwort": "**Wachstum mit Grenze:** Am Anfang fast exponentiell, dann bremst der Term $-bx^2$.\n\n- **Konstante Lösungen:** $x=0$ und $x=\\frac ab$\n- **Grenzwert:** Für jeden Start $x(0)>0$ läuft $x$ gegen $\\frac ab$.\n- **Schnellstes Wachstum** bei der Hälfte, $x=\\frac{a}{2b}$ (Scheitel der Parabel $x(a-bx)$).\n- Start über $\\frac ab$: Die Lösung fällt auf $\\frac ab$.\n\n![Lösungskurven der logistischen DGL mit a = 3 und b = 1](img/dk-logistik.svg)\n\n**Bild:** $x'=x(3-x)$, also Grenzwert $3$, steilste Stelle bei $1{,}5$. Mit $x(0)=1$: $x=\\dfrac{3}{1+2e^{-3t}}$.",
+   "fehler": [
+    "Als zweite konstante Lösung $\\frac ba$ angeben. Aus $a-bx=0$ folgt $\\frac ab$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie löst man sie?",
+     "a": "Trennen und Partialbruchzerlegung: $\\frac{1}{x(3-x)}=\\frac13\\left(\\frac1x+\\frac1{3-x}\\right)$."
+    }
+   ],
+   "info": "Test: Frage 3 · Vorlesung 2"
+  },
+  {
+   "id": "DG12",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Was zeigt ein Richtungsfeld, und wie liest du daraus eine Lösung ab?",
+   "antwort": "An jedem Punkt $(t,x)$ steht ein kleiner Strich mit der Steigung $G(t,x)$. Das ist genau die Aussage der DGL $x'=G(t,x)$: „Wer hier durchläuft, hat diese Steigung.“\n\n**Lösung ablesen:** Beim Startpunkt beginnen und den Strichen folgen.\n\n![Richtungsfeld von x' = t − x mit drei Lösungskurven](img/dk-richtungsfeld.svg)\n\n**Im Bild:** $x'=t-x$. Auf der Geraden $x=t$ ist die Steigung null, dort liegen alle waagerechten Striche. Alle Lösungen nähern sich der Geraden $x=t-1$, das ist die partikuläre Lösung.\n\n**Feld einer DGL zuordnen:** Frag, wo die Striche waagerecht sind ($G=0$). Hängt $G$ nur von $x$ ab, sehen alle Spalten gleich aus. Hängt $G$ nur von $t$ ab, sehen alle Zeilen gleich aus.",
+   "info": "Vorlesung 3"
+  },
+  {
+   "id": "DG13",
+   "gruppe": "Existenz und Eindeutigkeit",
+   "frage": "Formuliere den Existenz- und Eindeutigkeitssatz. Wie schreibst du die Begründung in der Klausur auf?",
+   "antwort": "**Satz:** AWP $x'=G(t,x)$, $x(t_0)=x_0$. Ist $G$ auf einer offenen Menge $U$ **stetig differenzierbar** und liegt $(t_0,x_0)$ in $U$, dann gibt es **genau eine** maximal fortgesetzte Lösung.\n\n(Es genügt sogar: $G$ stetig und nach $x$ stetig differenzierbar.)\n\n**So hinschreiben**, Beispiel $x'=\\frac{1+x^2}{2\\sqrt t}$, $x(1)=0$:\n\n1. $G(t,x)=\\dfrac{1+x^2}{2\\sqrt t}$\n2. $\\dfrac{\\partial G}{\\partial t}=-\\dfrac{1+x^2}{4t^{3/2}}$ und $\\dfrac{\\partial G}{\\partial x}=\\dfrac{x}{\\sqrt t}$\n3. Beide sind stetig auf $U=\\{(t,x):t>0\\}$.\n4. $(1,0)\\in U$.\n5. „Nach dem Existenz- und Eindeutigkeitssatz hat das AWP genau eine Lösung.“",
+   "pflicht": [
+    "$G$ hinschreiben",
+    "stetig differenzierbar auf $U$",
+    "Startpunkt liegt in $U$"
+   ],
+   "fehler": [
+    "Nur „nach dem Satz eindeutig“ schreiben, ohne $G$, Ableitungen und $U$."
+   ],
+   "info": "Klausur: 8 von 13 · 4–5 P"
+  },
+  {
+   "id": "DG14",
+   "gruppe": "Existenz und Eindeutigkeit",
+   "frage": "$x'=3x^{2/3}$, $x(0)=0$. Was sagt der Existenz- und Eindeutigkeitssatz dazu? Und was ist wirklich los?",
+   "antwort": "**Der Satz sagt nichts.** $G=3x^{2/3}$ hat die Ableitung $\\frac{\\partial G}{\\partial x}=2x^{-1/3}$. Bei $x=0$ existiert sie nicht, die Voraussetzung ist verletzt.\n\n**Richtig ankreuzen:** „Der Satz garantiert hier keine Eindeutigkeit.“ Nicht: „Es gibt mehrere Lösungen, weil der Satz verletzt ist.“\n\n**Tatsächlich** gibt es hier unendlich viele Lösungen: $x=0$, $x=t^3$, und alle, die eine Weile auf $0$ bleiben und dann bei $c$ abheben, $x=(t-c)^3$.\n\n![Drei verschiedene Lösungen mit demselben Startwert](img/dk-mehrdeutig.svg)\n\nDas findest du nur, indem du zwei Lösungen **angibst**. Aus dem Satz folgt es nicht.\n\n**Anderer Startwert:** Bei $x(0)=8$ ist $G$ in der Nähe glatt, dort ist die Lösung (zunächst) eindeutig.",
+   "fehler": [
+    "„Voraussetzung verletzt, also mehrdeutig“. Der Satz gibt eine Garantie. Fehlt die Garantie, ist alles offen."
+   ],
+   "info": "Test: Frage 5"
+  },
+  {
+   "id": "DG15",
+   "gruppe": "Existenz und Eindeutigkeit",
+   "frage": "$x'''=G(t,x,x',x'')$ mit glattem $G$. Wie viele Lösungen gibt es jeweils?\n\na) $x(0)=1$\n\nb) $x(0)=1,\\;x'(0)=2,\\;x''(0)=0$\n\nc) wie b), dazu $x'''(0)=7$",
+   "antwort": "**Regel:** Eine DGL $n$-ter Ordnung braucht genau $n$ Anfangswerte in **einem** Punkt: $x(t_0),x'(t_0),\\dots,x^{(n-1)}(t_0)$.\n\n- **a) unendlich viele.** Zwei Werte fehlen, $x'(0)$ und $x''(0)$ kannst du frei wählen.\n- **b) genau eine.** Drei Werte für Ordnung 3.\n- **c) meist keine.** $x'''(0)$ ist durch die DGL schon festgelegt. Nur wenn $G(0,1,2,0)=7$ ist, passt es.\n\n**Trick der neuen Klausuren:** Bedingungen wie $(x(1))^2=4$ übersetzen: $x(1)=2$ oder $x(1)=-2$. Das sind zwei AWPs mit je einer Lösung, also **genau zwei** Lösungen.",
+   "fehler": [
+    "„Anfangswert gegeben, also eindeutig“, ohne die Ordnung zu zählen."
+   ],
+   "info": "Klausur SS18 und 2022"
+  },
+  {
+   "id": "DG16",
+   "gruppe": "Existenz und Eindeutigkeit",
+   "frage": "Auf welchem Intervall existiert die Lösung einer **linearen** DGL $x'=a(t)x+b(t)$ garantiert?",
+   "antwort": "Auf dem **ganzen** Intervall $I$, auf dem $a(t)$ und $b(t)$ stetig sind. $I$ muss $t_0$ enthalten. Die Lösung ist dort eindeutig, sie kann vorher nicht explodieren.\n\n**Vorher normieren:** durch den Faktor vor der höchsten Ableitung teilen.\n\n**Beispiel:** $(t-2)\\,x'+x=\\ln t$, $x(1)=3$\n\n$$x'=-\\frac{1}{t-2}\\,x+\\frac{\\ln t}{t-2}$$\n\nProblemstellen: $t=2$ (Nenner) und $t\\le0$ (Logarithmus). Übrig bleiben $]0,2[$ und $]2,\\infty[$. Wegen $t_0=1$ gilt $I=\\,]0,2[$.\n\nDas liest du ab, **ohne zu lösen**. Dasselbe gilt für lineare DGL $n$-ter Ordnung und für Systeme $\\vec x\\,'=A(t)\\vec x+\\vec b(t)$.",
+   "fehler": [
+    "Das Intervall ablesen, bevor normiert ist. Dann übersiehst du die Nullstelle des Faktors.",
+    "Beide Teilintervalle angeben. Es zählt nur das mit $t_0$."
+   ],
+   "info": "Klausur SS15 · Test möglich"
+  },
+  {
+   "id": "DG17",
+   "gruppe": "Existenz und Eindeutigkeit",
+   "frage": "Du hast die Lösung eines nichtlinearen AWPs. Wie bestimmst du das maximale Existenzintervall?",
+   "antwort": "Du suchst das **größte zusammenhängende** Intervall, das $t_0$ enthält und in dem alles erlaubt ist:\n\n- Nenner $\\neq0$\n- unter der Wurzel $>0$ (bei $0$ ist oft die Ableitung nicht definiert)\n- Argument von $\\ln$ $>0$\n- $\\tan$: zwischen zwei Polen bleiben\n- auch die **DGL selbst** muss definiert sein (z. B. $x\\neq0$ bei $x'=-\\frac tx$)\n\n**Beispiel:** $x'=x^2$, $x(0)=1$ hat die Lösung $x=\\frac{1}{1-t}$.\n\n![Lösung 1/(1−t) mit Pol bei t = 1](img/dk-intervall.svg)\n\nPol bei $t=1$, Start bei $t_0=0$, also $]-\\infty,1[$. Der rechte Ast löst zwar die DGL, gehört aber nicht zu diesem Startwert.",
+   "fehler": [
+    "„$\\mathbb R\\setminus\\{1\\}$“ angeben. Das ist kein Intervall, die Lösung kann nicht über den Pol springen."
+   ],
+   "info": "Klausur: 4 von 13 · Test möglich"
+  },
+  {
+   "id": "DG18",
+   "gruppe": "Existenz und Eindeutigkeit",
+   "frage": "Können sich zwei Lösungskurven derselben DGL schneiden? Was folgt daraus für konstante Lösungen?",
+   "antwort": "**Nein**, solange der Existenz- und Eindeutigkeitssatz gilt. Im Schnittpunkt hätten beide denselben Startwert. Dann müssten sie überall gleich sein.\n\n**Folge: Konstante Lösungen sind Wände.** Wer dazwischen startet, bleibt dazwischen.\n\n**Beispiel:** $x'=x^2-4$, $x(0)=0$. Konstante Lösungen $x=2$ und $x=-2$. Also gilt für alle $t$:\n\n$$-2<x(t)<2$$\n\nDort ist $x^2-4<0$, die Lösung fällt also streng. Sie bleibt beschränkt und existiert deshalb für alle $t$. Alles ohne Rechnung.\n\n**In der Klausur** heißt das „Begründen Sie, dass die Lösung monoton fallend ist“.",
+   "fehler": [
+    "Das Argument benutzen, wo $G$ nicht glatt ist. Bei $x'=3x^{2/3}$ berühren sich Kurven bei $x=0$."
+   ],
+   "info": "Klausur WS17/18 (Monotonie) · 2022"
+  },
+  {
+   "id": "DG19",
+   "gruppe": "Lineare Systeme",
+   "frage": "Wie machst du aus $x'''+2x''-5x'+3x=\\cos t$ ein System 1. Ordnung?",
+   "antwort": "**Neue Namen** für alles unterhalb der höchsten Ableitung: $y_1=x$, $y_2=x'$, $y_3=x''$.\n\n$$\\begin{aligned}y_1'&=y_2\\\\y_2'&=y_3\\\\y_3'&=-3y_1+5y_2-2y_3+\\cos t\\end{aligned}$$\n\n$$\\vec y\\,'=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\-3&5&-2\\end{pmatrix}\\vec y+\\begin{pmatrix}0\\\\0\\\\\\cos t\\end{pmatrix}$$\n\n**Merke:** Einsen über der Diagonalen. Letzte Zeile: Koeffizienten mit **umgedrehtem Vorzeichen**, beginnend bei $x$. Die Störung steht nur unten.\n\n**Umgekehrt nützlich:** Kennst du die skalare Lösung $x$, hast du sofort die Lösung des Systems: $(x,\\,x',\\,x'')$. Das wurde 2022 gefragt.",
+   "fehler": [
+    "Reihenfolge der letzten Zeile verdrehen: zuerst der Koeffizient von $x$, dann von $x'$, dann von $x''$.",
+    "Faktor vor $x'''$ vergessen: erst durch ihn teilen.",
+    "Anfangswerte nicht mit umschreiben: $\\vec y(0)=(x(0),x'(0),x''(0))$."
+   ],
+   "info": "Test: Frage 6 · Klausur SS15, 2022"
+  },
+  {
+   "id": "DG20",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was ist ein **Fundamentalsystem**? Wie weist du nach, dass zwei Funktionen eines bilden?",
+   "antwort": "**Definition:** $n$ **linear unabhängige Lösungen** einer linearen homogenen DGL $n$-ter Ordnung (oder eines Systems mit $n$ Gleichungen). Andere Namen: Lösungsbasis, Basislösungen.\n\nDamit kennst du alles: $x_h=c_1x_1+\\dots+c_nx_n$.\n\n**Nachweis in zwei Schritten:**\n\n1. **Einsetzen:** Jede Funktion einzeln in die DGL. Es müssen wirklich Lösungen sein.\n2. **Wronski-Determinante** an einer Stelle ausrechnen. Ungleich null heißt unabhängig.\n\nUnd die Anzahl muss stimmen: 2. Ordnung braucht genau zwei.\n\n**Beispiel:** $t$ und $t^2$ zu $x''-\\frac2t x'+\\frac2{t^2}x=0$ auf $t>0$. Einsetzen klappt bei beiden, und $\\det\\begin{pmatrix}t&t^2\\\\1&2t\\end{pmatrix}=t^2\\neq0$.",
+   "pflicht": [
+    "sind Lösungen (eingesetzt)",
+    "linear unabhängig (Wronski)",
+    "richtige Anzahl"
+   ],
+   "fehler": [
+    "Nur die Determinante ausrechnen und das Einsetzen vergessen. Das kostet etwa die Hälfte der Punkte."
+   ],
+   "info": "Klausur: 5 von 13"
+  },
+  {
+   "id": "DG21",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was steht in der Wronski-Matrix, und warum reicht es, die Determinante an **einer** Stelle zu prüfen?",
+   "antwort": "**Wronski-Matrix** $W(t)$ (auch Fundamentalmatrix): Die Lösungen stehen nebeneinander als **Spalten**.\n\n- System: Spalten sind die Vektoren $\\vec x_1,\\vec x_2$.\n- Skalare DGL: oben die Funktionen, darunter ihre Ableitungen.\n\n**Satz:** Für Lösungen einer linearen homogenen DGL ist $\\det W(t)$ entweder **überall** null oder **nirgends** null. Darum reicht eine bequeme Stelle, meist $t=0$.\n\n**Beispiel:** $x_1=e^{-t}$, $x_2=e^{4t}$ bei $t=0$:\n\n$$\\det\\begin{pmatrix}1&1\\\\-1&4\\end{pmatrix}=4+1=5\\neq0$$\n\nAlso unabhängig, und zwar für alle $t$.",
+   "fehler": [
+    "Den Satz auf beliebige Funktionen anwenden. $t$ und $t^2$ haben bei $t=0$ die Determinante $0$ und sind trotzdem unabhängig. Sie lösen eben keine gemeinsame DGL, die auch bei $t=0$ normiert werden kann."
+   ],
+   "info": "Test: Frage 7 · Klausur"
+  },
+  {
+   "id": "DG22",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was ist der Unterschied zwischen algebraischer und geometrischer Vielfachheit? Was entscheidet er?",
+   "antwort": "- **Algebraische Vielfachheit** $m_a(\\lambda)$: Wie oft ist $\\lambda$ Nullstelle des charakteristischen Polynoms?\n- **Geometrische Vielfachheit** $m_g(\\lambda)$: Wie viele unabhängige Eigenvektoren gibt es zu $\\lambda$?\n\nImmer gilt $1\\le m_g\\le m_a$.\n\n| Fall | Folge |\n|---|---|\n| $m_g=m_a$ | genug Eigenvektoren, kein $t$ |\n| $m_g<m_a$ | Hauptvektor nötig, Faktor $t$ |\n\n**Schnelltest bei $2\\times2$:** Doppelter Eigenwert und $A$ ist **nicht** $\\lambda I$? Dann gibt es nur einen Eigenvektor, und du brauchst einen Hauptvektor.\n\nAuch die **Stabilität** hängt daran, wenn der Realteil null ist.",
+   "fehler": [
+    "„Doppelter Eigenwert, also Hauptvektor“. Erst die Eigenvektoren zählen."
+   ],
+   "info": "Klausur: Hauptvektor in 9 von 13"
+  },
+  {
+   "id": "DG23",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was ist ein **Hauptvektor**, wann brauchst du ihn, und wie sieht die Lösung damit aus?",
+   "antwort": "**Wann:** Es gibt weniger Eigenvektoren als die Vielfachheit von $\\lambda$ verlangt ($m_g<m_a$).\n\n**Was:** Ein Vektor $\\vec h$, der von $A-\\lambda I$ auf den Eigenvektor $\\vec v$ geschickt wird:\n\n$$(A-\\lambda I)\\,\\vec h=\\vec v$$\n\n**Lösungen dazu:**\n\n$$e^{\\lambda t}\\vec v\\quad\\text{und}\\quad e^{\\lambda t}(\\vec h+t\\,\\vec v)$$\n\n**Beispiel:** $A=\\begin{pmatrix}2&1\\\\-1&4\\end{pmatrix}$, $\\lambda=3$ doppelt, $\\vec v=(1,1)$.\n\n$$\\begin{pmatrix}-1&1\\\\-1&1\\end{pmatrix}\\vec h=\\begin{pmatrix}1\\\\1\\end{pmatrix}\\;\\Rightarrow\\;\\vec h=\\begin{pmatrix}0\\\\1\\end{pmatrix}$$\n\n$\\vec h$ ist **nicht eindeutig**: $\\vec h+c\\,\\vec v$ geht auch. Darum gibt der Zwischentest die Form vor, etwa $(1,w)$.",
+   "fehler": [
+    "$\\vec h$ und $\\vec v$ vertauschen. Das $t$ steht am **Eigenvektor**.",
+    "$(A-\\lambda I)\\vec h=\\vec 0$ lösen. Das liefert nur wieder den Eigenvektor."
+   ],
+   "info": "Test: Frage 10 · Klausur 9 von 13"
+  },
+  {
+   "id": "DG24",
+   "gruppe": "Lineare Systeme",
+   "frage": "$A=\\begin{pmatrix}3&0&0\\\\0&3&0\\\\-2&1&2\\end{pmatrix}$ hat den Eigenwert $3$ doppelt. Brauchst du einen Hauptvektor?",
+   "antwort": "**Nein.** Erst zählen, wie viele Eigenvektoren es gibt:\n\n$$A-3I=\\begin{pmatrix}0&0&0\\\\0&0&0\\\\-2&1&-1\\end{pmatrix}$$\n\nNur **eine** echte Gleichung für drei Unbekannte: $-2v_1+v_2-v_3=0$. Also zwei freie Richtungen, zum Beispiel $(1,2,0)$ und $(-1,0,2)$.\n\nZwei Eigenvektoren bei doppeltem Eigenwert: $m_g=m_a=2$. Die Lösung hat **kein** $t$:\n\n$$c_1e^{3t}\\begin{pmatrix}1\\\\2\\\\0\\end{pmatrix}+c_2e^{3t}\\begin{pmatrix}-1\\\\0\\\\2\\end{pmatrix}+c_3e^{2t}\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}$$\n\n**Regel:** Zahl der Eigenvektoren = Zahl der Spalten minus Rang von $A-\\lambda I$. Hier $3-1=2$.",
+   "fehler": [
+    "Automatisch $e^{3t}(\\vec h+t\\vec v)$ hinschreiben. Die Gleichung für $\\vec h$ hat hier gar keine Lösung."
+   ],
+   "info": "Falle aus Tutorium 4"
+  },
+  {
+   "id": "DG25",
+   "gruppe": "Lineare Systeme",
+   "frage": "$\\vec x\\,'=A\\vec x+\\vec b$ mit **konstantem** $\\vec b$. Wie bekommst du ohne viel Rechnung eine partikuläre Lösung?",
+   "antwort": "**Konstante Lösung versuchen:** $\\vec x_p$ konstant heißt $\\vec x_p'=\\vec0$. Also\n\n$$\\vec 0=A\\vec x_p+\\vec b\\quad\\Longleftrightarrow\\quad A\\,\\vec x_p=-\\vec b$$\n\nDas ist ein normales lineares Gleichungssystem. Es ist eindeutig lösbar, wenn $\\det A\\neq0$.\n\n**Beispiel:** $A=\\begin{pmatrix}2&0\\\\0&-3\\end{pmatrix}$, $\\vec b=\\begin{pmatrix}4\\\\6\\end{pmatrix}$\n\n$$2p_1=-4,\\;\\;-3p_2=-6\\;\\Rightarrow\\;\\vec x_p=\\begin{pmatrix}-2\\\\2\\end{pmatrix}$$\n\n**Deutung:** $\\vec x_p$ ist der **Gleichgewichtspunkt** des Systems. Ob er stabil ist, sagen allein die Eigenwerte von $A$.\n\n**Skalar genauso:** $x''+3x'+2x=8$ hat $x_p=4$.",
+   "fehler": [
+    "Das Minus vergessen und $A\\vec x_p=\\vec b$ lösen."
+   ],
+   "info": "Test: Frage 11 · Klausur SS16"
+  },
+  {
+   "id": "DG26",
+   "gruppe": "Lineare Systeme",
+   "frage": "Wann darfst du $\\vec x\\,'=A\\vec x$ mit Eigenwerten lösen, und was machst du sonst?",
+   "antwort": "**Nur wenn $A$ konstant ist.** Steht irgendwo in der Matrix ein $t$, ist $e^{\\lambda t}\\vec v$ keine Lösung, auch wenn du formal „Eigenwerte“ $\\lambda(t)$ ausrechnen kannst.\n\n**Was dann in der Klausur kommt** (WS14/15, SS15): Die Lösungen sind **gegeben**. Du sollst\n\n1. beide einsetzen und prüfen: $\\vec x_1'=A(t)\\vec x_1$\n2. $\\det W(t_0)\\neq0$ zeigen\n3. allgemeine Lösung hinschreiben: $c_1\\vec x_1+c_2\\vec x_2$\n4. Konstanten aus dem Anfangswert bestimmen (oft bei $t_0=1$, nicht $0$)\n\nDasselbe gilt skalar: Das charakteristische Polynom gibt es nur bei konstanten Koeffizienten.",
+   "fehler": [
+    "Eigenwerte einer $t$-abhängigen Matrix berechnen. Die ganze Rechnung ist dann wertlos."
+   ],
+   "info": "Klausur: 2 eigene Aufgaben"
+  },
+  {
+   "id": "DG27",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Was ist ein **Gleichgewichtspunkt**, und wie findest du alle?",
+   "antwort": "Ein Punkt $\\vec x_0$ mit $\\vec F(\\vec x_0)=\\vec 0$. Wer dort startet, bleibt dort: $\\vec x(t)=\\vec x_0$ ist eine **konstante Lösung**.\n\n**Finden:** Alle Gleichungen **gleichzeitig** null setzen.\n\n**Beispiel:**\n\n$$\\begin{aligned}x'&=x\\,(3-x-y)\\\\y'&=y\\,(x-1)\\end{aligned}$$\n\nNimm die einfachere Gleichung und unterscheide Fälle. Aus $y(x-1)=0$:\n\n- **Fall $y=0$:** oben $x(3-x)=0$, also $(0,0)$ und $(3,0)$\n- **Fall $x=1$:** oben $1\\cdot(2-y)=0$, also $(1,2)$\n\nDrei Gleichgewichtspunkte. Faktoren wie $e^{y}$ oder $y^2+1$ sind nie null und fallen weg.",
+   "fehler": [
+    "Nullstellen der beiden Gleichungen frei kombinieren. Jeder Kandidat muss **beide** Gleichungen erfüllen.",
+    "Durch $x$ teilen und so den Fall $x=0$ verlieren."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und wenn $\\sin y=0$ dasteht?",
+     "a": "Dann gibt es **unendlich viele** Punkte: $y=k\\pi$ mit $k\\in\\mathbb Z$. Die Stabilität hängt an $\\cos(k\\pi)=(-1)^k$, also gerade und ungerade $k$ getrennt behandeln. So war es 2022."
+    }
+   ],
+   "info": "Test: Frage 14 · jede Klausur"
+  },
+  {
+   "id": "DG28",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Was bedeuten attraktiv, stabil, asymptotisch stabil und instabil?",
+   "antwort": "Es geht um Lösungen, die **nahe** am Gleichgewichtspunkt starten.\n\n- **Stabil:** Sie bleiben für immer in der Nähe.\n- **Attraktiv:** Sie laufen für $t\\to\\infty$ in den Punkt hinein.\n- **Asymptotisch stabil:** beides, stabil **und** attraktiv.\n- **Instabil:** nicht stabil. Schon eine einzige Lösung, die wegläuft, genügt.\n\n![Drei Beispiele: stabil, asymptotisch stabil, instabil](img/dk-stabil.svg)\n\n**Beispiele:** Schwingung ohne Reibung: stabil, aber nicht attraktiv. Mit Reibung: asymptotisch stabil. Pendel, das auf dem Kopf steht: instabil.",
+   "fehler": [
+    "„Stabil“ schreiben, wenn „asymptotisch stabil“ gemeint ist. Das Zentrum ist nur stabil."
+   ],
+   "info": "Vorlesung 8 · Test möglich"
+  },
+  {
+   "id": "DG29",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Stabilität von $\\vec 0$ bei $\\vec x\\,'=A\\vec x$ ($A$ konstant): Wie lautet der Satz, **mit** Grenzfall?",
+   "antwort": "Entscheidend ist der **größte Realteil** der Eigenwerte:\n\n| größter Realteil | Ergebnis |\n|---|---|\n| negativ | asymptotisch stabil |\n| positiv | instabil |\n| null | Vielfachheit prüfen |\n\n**Grenzfall null:** Schau dir alle Eigenwerte mit Realteil $0$ an.\n\n- überall $m_g=m_a$ (genug Eigenvektoren): **stabil**, aber nicht asymptotisch\n- einmal $m_g<m_a$ (Hauptvektor nötig): **instabil**, weil $t\\cdot\\vec v$ wächst\n\n**Vorsicht beim Abschreiben:** In der Kurzfassung auf den Folien zu Vorlesung 8 ist der Grenzfall verdreht. Richtig ist: Gleichheit heißt stabil.",
+   "fehler": [
+    "Bei Realteil $0$ sofort „instabil“ oder sofort „stabil“ schreiben, ohne Vielfachheiten."
+   ],
+   "nachfragen": [
+    {
+     "f": "Einfacher Eigenwert $0$, der andere $-2$. Stabil?",
+     "a": "Ja, stabil, nicht asymptotisch. Einfacher Eigenwert heißt automatisch $m_g=m_a=1$."
+    }
+   ],
+   "info": "Klausur: 4× als lineare Aufgabe"
+  },
+  {
+   "id": "DG30",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Wie untersuchst du einen Gleichgewichtspunkt eines **nichtlinearen** Systems? Wann schweigt der Satz?",
+   "antwort": "1. Jacobi-Matrix $F'(x,y)$ ausrechnen.\n2. Gleichgewichtspunkt einsetzen. Es entsteht eine Zahlenmatrix.\n3. Eigenwerte bestimmen und Realteile ansehen:\n\n| Realteile | Ergebnis |\n|---|---|\n| alle $<0$ | asymptotisch stabil |\n| mindestens einer $>0$ | instabil |\n| sonst (größter $=0$) | **keine Aussage** |\n\n**Unterschied zum linearen Fall:** Bei Realteil $0$ gibt es hier **keine** Regel mit Vielfachheiten. Die weggelassenen kleinen Terme entscheiden dann, und die kennt die Jacobi-Matrix nicht.\n\nSo kommt der Satz in der Klausur auch vor: „Der Satz macht keine Aussage“ war zweimal die richtige Antwort.",
+   "pflicht": [
+    "„nach dem Stabilitätssatz (Linearisierung)“ nennen"
+   ],
+   "fehler": [
+    "Bei Eigenwerten $\\pm i$ „stabil“ schreiben. Das gilt nur für lineare Systeme."
+   ],
+   "info": "Klausur: 13 von 13 · 9–10 P"
+  },
+  {
+   "id": "DG31",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Welches Phasenporträt gehört zu welchen Eigenwerten?",
+   "antwort": "![Sechs Phasenporträts mit Namen und Eigenwerten](img/dk-portraits.svg)\n\n- **Knoten:** reell, gleiches Vorzeichen\n- **Sattel:** reell, verschiedene Vorzeichen. Immer instabil.\n- **Strudel:** komplex $\\alpha\\pm i\\beta$ mit $\\alpha\\neq0$\n- **Zentrum:** rein imaginär, geschlossene Bahnen\n- **Knoten mit einem Eigenvektor:** doppelt, $m_g=1$\n- **Sternknoten:** nur bei $A=\\lambda I$, alle Bahnen gerade\n\n**Pfeilrichtung:** Realteil negativ: nach innen. Positiv: nach außen.\n\n**Gerade Bahnen** gibt es nur auf den Richtungen der (reellen) Eigenvektoren. Damit schließt du beim Ankreuzen schnell falsche Bilder aus.",
+   "fehler": [
+    "Knoten und Strudel nur an „läuft hinein“ erkennen. Der Unterschied ist: Wird gedreht?"
+   ],
+   "info": "Klausur: 5 von 13 · Vorlesung 8"
+  },
+  {
+   "id": "DG32",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Skalare DGL $x'=g(x)$: Wie siehst du ohne Lösen, welche Gleichgewichte stabil sind?",
+   "antwort": "**Regel:** Ist $g(x_0)=0$, dann gilt\n\n- $g'(x_0)<0$: asymptotisch stabil\n- $g'(x_0)>0$: instabil\n- $g'(x_0)=0$: so nicht entscheidbar, Vorzeichen von $g$ ansehen\n\n**Anschaulich:** $g>0$ heißt $x$ steigt, $g<0$ heißt $x$ fällt. Fällt $g$ durch die Nullstelle, schiebt dich die DGL von beiden Seiten zurück.\n\n**Beispiel:** $x'=x(3-x)=3x-x^2$, $g'=3-2x$\n\n- $x=0$: $g'(0)=3>0$, instabil\n- $x=3$: $g'(3)=-3<0$, asymptotisch stabil\n\nDas passt zur Logistik: Alles läuft auf $3$ zu.",
+   "info": "Vorlesung 2 und 8"
+  },
+  {
+   "id": "DG33",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Was ist eine **Erhaltungsgröße**, und wie prüfst du sie in zwei Zeilen?",
+   "antwort": "Eine Funktion $E(x,y)$, die sich **entlang jeder Lösung nicht ändert**. Für $x'=f$, $y'=g$ heißt das mit der Kettenregel:\n\n$$\\frac{dE}{dt}=E_x\\cdot f+E_y\\cdot g=0$$\n\n**Beispiel:** $x'=4y^3$, $y'=-2x$ und $E=x^2+y^4$:\n\n$$2x\\cdot4y^3+4y^3\\cdot(-2x)=0\\;\\checkmark$$\n\n**Umgekehrt** (Probetest 14b): Zu gegebenem $E$ passt immer\n\n$$x'=E_y,\\qquad y'=-E_x$$\n\noder ein Vielfaches davon.\n\n**Nutzen:** Die Bahnen sind Höhenlinien von $E$. Du siehst das Phasenbild, ohne $x(t)$ zu kennen.",
+   "fehler": [
+    "Glauben, $E$ sei überall gleich. Jede Bahn hat ihren eigenen Wert, nur **entlang** der Bahn bleibt er."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie findet man $E$ selbst, z. B. zu $x'=4y^3$, $y'=-2x$?",
+     "a": "Summenansatz $E=X(x)+Y(y)$: $X'(x)\\,4y^3-Y'(y)\\,2x=0$, also $\\frac{X'}{2x}=\\frac{Y'}{4y^3}=\\lambda$. Links nur $x$, rechts nur $y$, beides konstant. Mit $\\lambda=1$: $X=x^2$, $Y=y^4$."
+    }
+   ],
+   "info": "Test: Frage 14b · Klausur SS14"
+  },
+  {
+   "id": "DG34",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Räuber-Beute-Modell (Lotka-Volterra):\n\n$$\\begin{aligned}x'&=ax-bxy\\\\y'&=cxy-dy\\end{aligned}$$\n\nWas musst du darüber wissen?",
+   "antwort": "$x$ Beute, $y$ Räuber, alle Zahlen positiv.\n\n- **Gleichgewichte:** $(0,0)$ ist ein Sattel. Der interessante Punkt ist $\\left(\\frac dc,\\frac ab\\right)$.\n- **Dort** hat die Jacobi-Matrix die Eigenwerte $\\pm i\\sqrt{ad}$. Der Satz schweigt.\n- **Erhaltungsgröße** hilft weiter: $E=d\\ln x+a\\ln y-cx-by$. Die Bahnen sind geschlossen.\n\n![Geschlossene Bahnen im Räuber-Beute-Modell](img/dk-lotka.svg)\n\n- **Zeitliche Mittelwerte** sind genau $\\frac dc$ und $\\frac ab$.\n- **Gift gegen beide** (Rate $\\varepsilon$): neue Mittel $\\frac{d+\\varepsilon}{c}$ und $\\frac{a-\\varepsilon}{b}$. Also **mehr** Beute und weniger Räuber.\n\n**Merke überkreuz:** Das Gleichgewicht der Beute steht in der Räubergleichung.",
+   "fehler": [
+    "Gleichgewicht als $\\left(\\frac ab,\\frac dc\\right)$ angeben. Setz zur Kontrolle ein."
+   ],
+   "info": "Vorlesung 7 und 8 · Test möglich"
+  },
+  {
+   "id": "DG35",
+   "gruppe": "Laplace",
+   "frage": "Wann hat eine Funktion eine Laplace-Transformierte? Was heißt „von exponentieller Ordnung“?",
+   "antwort": "$$\\mathcal{L}[f](s)=\\int_0^\\infty f(t)\\,e^{-st}\\,dt$$\n\nDas Integral muss endlich sein. Dafür reicht: $f$ ist stückweise stetig und wächst **höchstens wie eine e-Funktion**:\n\n$$|f(t)|\\le C\\,e^{\\gamma t}\\quad\\text{für alle }t\\ge0$$\n\nDann existiert $F(s)$ für $\\mathrm{Re}\\,s>\\gamma$.\n\n- **ja:** Polynome, $\\sin$, $\\cos$, $e^{at}$ und Produkte davon\n- **nein:** $e^{t^2}$. Es wächst schneller als jedes $e^{st}$.\n\n**Beispiel:** $\\mathcal{L}[e^{3t}]=\\frac1{s-3}$ gilt nur für $\\mathrm{Re}\\,s>3$.\n\n**Plausibilitätstest:** $F(s)\\to0$ für $s\\to\\infty$. Ein Ergebnis wie $\\frac{s}{s+1}$ gehört deshalb zu keiner gewöhnlichen Funktion.",
+   "info": "Vorlesung 9 · Test möglich"
+  },
+  {
+   "id": "DG36",
+   "gruppe": "Laplace",
+   "frage": "Was sagt der **Eindeutigkeitssatz** der Laplace-Transformation, und wofür brauchst du ihn?",
+   "antwort": "Haben zwei Funktionen dieselbe Transformierte, $\\mathcal{L}[f]=\\mathcal{L}[g]$, dann sind sie **gleich**, an allen Stellen, an denen beide stetig sind. (Älterer Name: Satz von Lerch.)\n\n**Wofür?** Er erlaubt das Zurückgehen. Du findest $X(s)$, erkennst darin eine bekannte Transformierte und schließt: Also ist $x(t)$ genau diese Funktion.\n\n**Begründungssatz für die Klausur:** „Nach dem Eindeutigkeitssatz folgt aus $X(s)=\\frac{2}{s+3}$, dass $x(t)=2e^{-3t}$.“\n\n**Warum „an Stetigkeitsstellen“?** Das Integral merkt nichts davon, wenn du $f$ an einem einzelnen Punkt änderst. Bei $u_\\tau(t)$ ist es deshalb egal, welchen Wert die Funktion genau bei $t=\\tau$ hat.",
+   "info": "Klausur SS14 (verlangt) · Vorlesung 10"
+  }
+ ]
+}

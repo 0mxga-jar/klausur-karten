@@ -1,0 +1,369 @@
+{
+ "art": "karten",
+ "id": "eis-vertiefung-karten",
+ "name": "Vertiefung",
+ "reihenfolge": 4,
+ "standard": true,
+ "karten": [
+  {
+   "id": "EK201",
+   "gruppe": "Randbedingungen",
+   "frage": "Was sind Randbedingungen 1., 2. und 3. Art? Formel und Kennzeichen im Bild.",
+   "antwort": "![Profile bei Randbedingung erster, zweiter und dritter Art](img/ek-rb-arten.svg)\n\n\n**1. Art: Wert am Rand vorgegeben.** $\\vartheta(0,t)=\\vartheta_S$. Beispiel: Oberfläche im kochenden Wasser.\n\n**2. Art: Strom am Rand vorgegeben.**\n\n$$-\\lambda\\,\\frac{\\partial\\vartheta}{\\partial x}\\Big|_0=\\dot q_0$$\n\nBeispiel: Heizfolie, Sonneneinstrahlung. Sonderfall $\\dot q_0=0$: adiabat.\n\n**3. Art: Übergang an ein Fluid.** Randwert **und** Strom stellen sich selbst ein:\n\n$$-\\lambda\\,\\frac{\\partial\\vartheta}{\\partial x}\\Big|_0=\\alpha\\,\\big(\\vartheta_\\infty-\\vartheta(0,t)\\big)$$\n\nDie Formel gilt für einen Rand **links** am Körper.",
+   "pflicht": [
+    "Formel zu jeder Art",
+    "Art benennen"
+   ],
+   "fehler": [
+    "Bei der 3. Art $\\vartheta(0)$ schon auf $\\vartheta_\\infty$ setzen."
+   ],
+   "info": "fast immer 2–3 P"
+  },
+  {
+   "id": "EK202",
+   "gruppe": "Randbedingungen",
+   "frage": "Welches Vorzeichen hat die Randbedingung 3. Art links und rechts am Körper? Wie prüfst du es?",
+   "antwort": "**Regel mit der äußeren Normalen $n$ (zeigt aus dem Körper heraus):**\n\n$$-\\lambda\\,\\frac{\\partial\\vartheta}{\\partial n}=\\alpha\\,(\\vartheta_R-\\vartheta_\\infty)$$\n\n- **Rechter Rand** ($n=+x$): $-\\lambda\\dfrac{\\partial\\vartheta}{\\partial x}=\\alpha(\\vartheta_R-\\vartheta_\\infty)$\n- **Linker Rand** ($n=-x$): $-\\lambda\\dfrac{\\partial\\vartheta}{\\partial x}=\\alpha(\\vartheta_\\infty-\\vartheta_R)$\n\n**Probe im Kopf:** Körper wärmer als die Umgebung, Rand links. Die Temperatur steigt ins Innere, also $\\partial\\vartheta/\\partial x>0$, linke Seite negativ. Rechts muss dann auch etwas Negatives stehen: $\\vartheta_\\infty-\\vartheta_R<0$. Passt.\n\n**Für Stoff** genauso mit $D_{AB}$, β, $c_A$.",
+   "pflicht": [
+    "Antriebsdifferenz passt zur Richtung"
+   ],
+   "fehler": [
+    "Auch die Musterlösung SoSe 25 hat hier links das falsche Vorzeichen. Die Probe dauert zehn Sekunden."
+   ],
+   "info": "SoSe 25 · Teil von 3 P"
+  },
+  {
+   "id": "EK203",
+   "gruppe": "Randbedingungen",
+   "frage": "Wie viele Anfangs- und Randbedingungen brauchst du zu einer DGL?",
+   "antwort": "**Je Ableitungsordnung eine Bedingung.**\n\n- Zeitableitung 1. Ordnung → **1 Anfangsbedingung**\n- Ortsableitung 2. Ordnung → **2 Randbedingungen**\n\n| Gleichung | AB | RB |\n|---|---|---|\n| $\\dfrac{\\partial\\vartheta}{\\partial t}=a\\dfrac{\\partial^2\\vartheta}{\\partial x^2}$ | 1 | 2 |\n| Rippe $\\theta''=m^2\\theta$ | 0 | 2 |\n| Rohr $\\vartheta'\\sim(\\vartheta-\\vartheta_U)$ | 0 | 1 |\n| Abkühlung $\\dot\\vartheta\\sim(\\vartheta-\\vartheta_U)$ | 1 | 0 |\n\n**Anschaulich:** Jede Integration bringt eine Konstante. Die muss irgendeine Angabe festlegen.\n\nDie Anfangsbedingung gilt für **alle** $x$ bei $t=0$, die Randbedingung für **alle** $t>0$ an einem Ort.",
+   "pflicht": [
+    "1 AB, 2 RB bei der Wärmeleitungsgleichung"
+   ],
+   "info": "in jeder instationären Aufgabe"
+  },
+  {
+   "id": "EK204",
+   "gruppe": "Randbedingungen",
+   "frage": "Wann darfst du „Gradient gleich null“ hinschreiben?",
+   "antwort": "$$\\frac{\\partial\\vartheta}{\\partial x}\\Big|_{\\text{Stelle}}=0$$\n\n**In drei Fällen:**\n\n1. **Symmetrieebene:** Geometrie **und** Randbedingungen müssen auf beiden Seiten gleich sein. Dann will die Wärme weder nach links noch nach rechts.\n2. **Isolierter (adiabater) Rand:** Nichts geht hindurch.\n3. **Undurchlässiger Rand** beim Stofftransport.\n\n**Folge:** Eine beidseitig gekühlte Platte der Dicke $2R$ verhält sich genau wie eine einseitig gekühlte der Dicke $R$ mit isolierter Rückseite. Deshalb steckt man beide in dieselbe Formel.\n\n**Kein Nullgradient** bei: einseitiger Diffusion, Platte mit verschiedenen Temperaturen links und rechts.",
+   "pflicht": [
+    "Symmetrie braucht gleiche Bedingungen beidseitig",
+    "adiabat bzw. dicht"
+   ],
+   "fehler": [
+    "Symmetrie behaupten, wenn links Wasser und rechts Luft ist."
+   ],
+   "info": "2× als eigene Frage"
+  },
+  {
+   "id": "EK205",
+   "gruppe": "Randbedingungen",
+   "frage": "Zwei feste Körper liegen aneinander, links kommt ein fester Wärmestrom hinein. Bedingungen und Bild?",
+   "antwort": "![Zwei Körper mit Wärmestrom links und Fluid rechts](img/ek-zwei-koerper.svg)\n\n\n**An der Kontaktstelle zwei Bedingungen:**\n\n$$\\vartheta_1=\\vartheta_2\\qquad\\lambda_1\\frac{\\partial\\vartheta_1}{\\partial x}=\\lambda_2\\frac{\\partial\\vartheta_2}{\\partial x}$$\n\nKein Sprung, aber ein Knick. Steiler dort, wo λ kleiner ist.\n\nIm Kurs heißt die Gleichheit der Ströme „Randbedingung **3. Art**“. Viele Bücher sagen dazu 4. Art. In der Klausur die Kursbezeichnung nehmen.\n\n**Links:** 2. Art, alle Kurven haben dieselbe Randsteigung.\n**Rechts:** 3. Art an das Fluid.\n**Ende:** zwei Geraden mit Knick, dann Grenzschicht.",
+   "pflicht": [
+    "gleiche Temperatur und gleiche Stromdichte",
+    "parallele Tangenten links"
+   ],
+   "info": "SoSe 19 · 9 P"
+  },
+  {
+   "id": "EK206",
+   "gruppe": "Randbedingungen",
+   "frage": "Eine Oberfläche wird bestrahlt und gibt gleichzeitig Wärme an Luft ab. Wie lautet die Randbedingung?",
+   "antwort": "**Bilanz um die Oberfläche** (sie hat keine Masse, also keinen Speicher): Was ankommt, geht in die Wand oder in die Luft.\n\n$$\\dot q_{\\text{Str}}=\\dot q_{\\text{Wand}}+\\alpha\\,(\\vartheta_W-\\vartheta_U)$$\n\nWand liegt links, Oberfläche bei $x=\\delta$:\n\n$$+\\lambda\\,\\frac{\\partial\\vartheta}{\\partial x}\\Big|_\\delta=\\dot q_{\\text{Str}}-\\alpha(\\vartheta(\\delta)-\\vartheta_U)$$\n\nDas Plus, weil die Wärme entgegen der $x$-Richtung in die Wand fließt.\n\n**Mit der Zeit:** Am Anfang ist $\\vartheta_W=\\vartheta_U$, alles geht in die Wand. Später wird der Luftanteil größer. Ist die Rückseite isoliert, ist am Ende $\\vartheta_W=\\vartheta_U+\\dot q_{\\text{Str}}/\\alpha$ und die Wand überall gleich warm.",
+   "pflicht": [
+    "Bilanz um die Oberfläche",
+    "Endtemperatur"
+   ],
+   "info": "2× in Teil 1"
+  },
+  {
+   "id": "EK207",
+   "gruppe": "Randbedingungen",
+   "frage": "Ein fester Körper gibt Stoff an ein Fluid ab oder nimmt ihn auf. Wie sieht der Phasensprung im zeitlichen Verlauf aus?",
+   "antwort": "![Aufnahme eines Stoffs durch einen Körper mit Phasensprung](img/ek-phasensprung.svg)\n\n\n- **Sprung an der Oberfläche zu jeder Zeit.** Das Verhältnis Körperrand zu Fluidrand bleibt konstant (Gleichgewicht, wie Henry).\n- **Ende:** im Körper waagerecht $c_{\\text{sat}}$, im Fluid waagerecht $c_\\infty$. Die beiden Werte sind **verschieden**.\n- Mitte des Körpers: waagerechte Tangente.\n\n**Bi grafisch:** Die verlängerte Körpertangente trifft nicht $c_\\infty$, sondern $c_{\\text{sat}}$, denn der Antrieb muss in „Körper-Konzentration“ gemessen werden.\n\n**Alltag:** Holz nimmt aus feuchter Luft Wasser auf. Es enthält am Ende viel mehr Wasser je m³ als die Luft.",
+   "pflicht": [
+    "Sprung bleibt am Ende",
+    "Endwert $c_{\\text{sat}}$ im Körper"
+   ],
+   "fehler": [
+    "Beide Seiten am Ende auf $c_\\infty$ zeichnen."
+   ],
+   "info": "WiSe 19/20 · 8 P"
+  },
+  {
+   "id": "EK208",
+   "gruppe": "Randbedingungen",
+   "frage": "Wie begründest du die Randbedingung $c(0)=c_{\\text{sat}}$ und das Vernachlässigen einer Stirnfläche?",
+   "antwort": "**Randwert:** „An der Phasengrenze herrscht thermodynamisches Gleichgewicht. Der Stoff ist dort gesättigt, deshalb $c(0)=c_{\\text{sat}}$.“\n\nDas gilt zum Beispiel am Fuß eines Stabs, der in Flüssigkeit steht, an einer Wasseroberfläche oder auf nassem Feststoff.\n\n**Stirnfläche:** Vergleiche die Flächen. Runder Stab mit $d$ und $L$:\n\n$$\\frac{A_{\\text{Stirn}}}{A_{\\text{Mantel}}}=\\frac{\\pi d^2/4}{\\pi dL}=\\frac d{4L}$$\n\nBei $d$ = 4 mm, $L$ = 20 cm: 0,5 %. Also vernachlässigbar, an der Spitze gilt $\\dfrac{dc}{dx}=0$.\n\nBeide Sätze geben je einen Punkt. Immer **Zahl und Schluss** hinschreiben.",
+   "pflicht": [
+    "Gleichgewicht, Sättigung",
+    "Flächenverhältnis ≪ 1"
+   ],
+   "info": "SoSe 25 Teil 2 · 2 P"
+  },
+  {
+   "id": "EK209",
+   "gruppe": "Kurzzeit (halbunendlich)",
+   "frage": "Momentaufnahme eines Temperaturprofils ohne Quelle. Woran siehst du, ob es dort wärmer oder kälter wird?",
+   "antwort": "![Krümmung nach oben kühlt ab, durchhängend wird wärmer](img/ek-momentaufnahme.svg)\n\n\n**An der Krümmung:**\n\n$$\\frac{\\partial\\vartheta}{\\partial t}=a\\,\\frac{\\partial^2\\vartheta}{\\partial x^2}$$\n\n- Bauch nach oben (∩), zweite Ableitung negativ: **kühlt ab**\n- hängt durch (∪), zweite Ableitung positiv: **wird wärmer**\n- Gerade: bleibt\n\n**Merksatz: Die Kurve will gerade werden.** Jeder Punkt bewegt sich zur Verbindungslinie seiner Nachbarn.\n\nBei einem Wendepunkt wird es auf einer Seite wärmer und auf der anderen kälter.\n\nMit Quelle stimmt das nicht mehr: Dann kann ein ∩-Profil stationär sein.",
+   "pflicht": [
+    "Gleichung genannt",
+    "Vorzeichen der Krümmung → Zeitverlauf"
+   ],
+   "fehler": [
+    "Mit der **Steigung** statt der Krümmung begründen."
+   ],
+   "info": "SoSe 25 · 2 P"
+  },
+  {
+   "id": "EK210",
+   "gruppe": "Kurzzeit (halbunendlich)",
+   "frage": "Was heißt „halbunendlicher Körper“? Wie prüfst du, ob die Kurzzeitlösung noch gilt?",
+   "antwort": "**Es ist eine Frage der Zeit, nicht der Größe.** Solange die Störung das andere Ende noch nicht erreicht hat, merkt der Körper nicht, dass er endlich ist.\n\n**Prüfen:** ξ an der Stelle ausrechnen, die zuletzt etwas merkt:\n\n$$\\xi=\\frac{x}{2\\sqrt{at}}$$\n\n- beidseitig erwärmt: $x$ bis zur **Mitte**\n- eine Seite isoliert: $x$ bis zur **Rückseite**\n\n**Gültig, wenn $\\xi>1{,}8$:** Dort ist erfc = 0,011, also erst 1 % angekommen.\n\n**Als Faustzahl für die Zeit:** $t<\\dfrac{x^2}{13\\,a}$.\n\n**Kommentar für die Klausur:** „In der Mitte hat sich die Temperatur praktisch noch nicht geändert, die Annahme halbunendlich ist zulässig.“",
+   "pflicht": [
+    "Stelle benennen",
+    "Zahlenwert und Schluss"
+   ],
+   "info": "4× in Teil 2 · 1–2 P"
+  },
+  {
+   "id": "EK211",
+   "gruppe": "Kurzzeit (halbunendlich)",
+   "frage": "Wie lange dauert es, bis dieselbe Temperatur doppelt so tief angekommen ist?",
+   "antwort": "**Viermal so lange.** Gleiche Temperatur heißt gleiches $\\xi=\\dfrac{x}{2\\sqrt{at}}$. Verdoppelst du $x$, muss $\\sqrt t$ doppelt so groß werden, also $t$ viermal.\n\n$$x\\sim\\sqrt{t}\\qquad t\\sim x^2$$\n\n**Beispiele**\n\n- 1 cm in 5 min → 3 cm in 45 min\n- halbe Dicke → ein Viertel der Zeit (Essen klein schneiden)\n\n**Auch bei der Langzeitlösung** steht $t\\sim R^2/a$. Dort gilt ×4 aber nur, wenn Bi gleich bleibt. Bei doppelter Dicke steigt auch Bi.",
+   "pflicht": [
+    "$x\\sim\\sqrt t$, Faktor 4"
+   ],
+   "fehler": [
+    "„Doppelt so tief, doppelt so lang.“"
+   ],
+   "info": "klassische Zusatzfrage"
+  },
+  {
+   "id": "EK212",
+   "gruppe": "Kurzzeit (halbunendlich)",
+   "frage": "Konstanter Wärmestrom auf eine Oberfläche (2. Art): Wie heiß wird sie?",
+   "antwort": "Aus dem Anhang:\n\n$$\\vartheta(x,t)=\\vartheta_0+\\frac{2\\dot q_0}{b}\\sqrt t\\;\\mathrm{ierfc}\\,\\xi$$\n\n**An der Oberfläche** ist ξ = 0 und ierfc(0) = 0,5642 $=1/\\sqrt\\pi$:\n\n$$\\vartheta_S(t)=\\vartheta_0+\\frac{2\\dot q_0}{b}\\sqrt{\\frac t\\pi}$$\n\nWärmeeindringkoeffizient: $b=\\sqrt{\\lambda\\varrho c}=\\lambda/\\sqrt a$.\n\n**Beispiel:** Sonne 500 W/m² auf Beton ($b$ = 1643 in SI), 1 h: Oberfläche wird um 20,6 K wärmer.\n\n**Anders als bei der 1. Art** steigt die Oberfläche immer weiter, aber mit $\\sqrt t$ immer langsamer.",
+   "pflicht": [
+    "ierfc(0) = 0,5642"
+   ],
+   "fehler": [
+    "In Tabelle 1 die Spalte erfc statt ierfc lesen."
+   ],
+   "info": "Anhang · bisher nur Tutorium"
+  },
+  {
+   "id": "EK213",
+   "gruppe": "Kurzzeit (halbunendlich)",
+   "frage": "Zwei Körper mit verschiedener Temperatur werden zusammengedrückt. Welche Temperatur stellt sich an der Kontaktstelle ein?",
+   "antwort": "$$\\vartheta_K=\\frac{b_1\\vartheta_{0,1}+b_2\\vartheta_{0,2}}{b_1+b_2}\\qquad b=\\sqrt{\\lambda\\varrho c}$$\n\n**Ein gewichteter Mittelwert mit $b$ als Gewicht.** Er stellt sich sofort ein und bleibt **konstant**, solange beide Körper halbunendlich wirken.\n\n**Beispiel:** Haut 34 °C ($b$ = 1400), Gegenstand 5 °C:\n\n- Metall ($b$ = 24 000): 7 °C, fühlt sich eiskalt an\n- Holz ($b$ = 400): 28 °C, fühlt sich nur kühl an\n\n**Danach** rechnest du in jedem Körper mit der Kurzzeitlösung 1. Art weiter, mit $\\vartheta_S=\\vartheta_K$.",
+   "pflicht": [
+    "$b$ als Gewicht",
+    "konstant in der Zeit"
+   ],
+   "fehler": [
+    "Den einfachen Mittelwert nehmen."
+   ],
+   "info": "Tutorium 14 · aufs A4-Blatt"
+  },
+  {
+   "id": "EK214",
+   "gruppe": "Kurzzeit (halbunendlich)",
+   "frage": "Bei der Kurzzeitlösung läuft $\\vartheta^+$ von 0 nach 1, bei der Langzeitlösung von 1 nach 0. Warum, und was folgt daraus?",
+   "antwort": "Es sind **zwei verschiedene Definitionen**:\n\n**Kurzzeit:** Anteil des Weges, der **geschafft** ist\n\n$$\\vartheta^+=\\frac{\\vartheta-\\vartheta_0}{\\vartheta_S-\\vartheta_0}$$\n\n**Langzeit:** Anteil, der noch **fehlt**\n\n$$\\vartheta^+=\\frac{\\vartheta-\\vartheta_U}{\\vartheta_0-\\vartheta_U}$$\n\n**Beispiel:** Start 5 °C, Umgebung 95 °C, Ziel 65 °C. Kurzzeit: 60/90 = 0,67. Langzeit: 30/90 = 0,33. Zusammen immer 1.\n\n**Auch $t^+$ ist verschieden:** Kurzzeit 3. Art mit $(\\lambda/\\alpha)^2$, Langzeit mit $R^2$ im Nenner.\n\n**Probe:** Liegt dein $\\vartheta^+$ nicht zwischen 0 und 1, hast du falsch herum eingesetzt.",
+   "pflicht": [
+    "beide Definitionen"
+   ],
+   "info": "häufige Fehlerquelle"
+  },
+  {
+   "id": "EK215",
+   "gruppe": "Kurzzeit (halbunendlich)",
+   "frage": "Wie liest du in der erfc-Tabelle rückwärts? Was machst du bei Werten über 1 oder unter 0?",
+   "antwort": "1. Linke Seite ausrechnen, zum Beispiel erfc ξ = 0,53.\n2. In der Spalte **erfc** den nächsten Wert suchen: 0,52452.\n3. Dazu ξ ablesen: **0,45**.\n4. Nicht interpolieren, nächster Wert reicht. Das wird so gewertet.\n\n**Zum Einschätzen:** erfc(0) = 1, erfc(0,5) ≈ 0,48, erfc(1) ≈ 0,16, erfc(2) ≈ 0,005.\n\n**Wert über 1 oder negativ:** Zähler oder Nenner vertauscht, oder $\\vartheta_0$ und $\\vartheta_S$ verwechselt. Der Wert muss zwischen 0 und 1 liegen.\n\n**Abkühlen** geht mit derselben Formel. Zähler und Nenner sind dann beide negativ, der Bruch bleibt positiv.",
+   "pflicht": [
+    "nächster Tabellenwert"
+   ],
+   "info": "steht im Klausuranhang"
+  },
+  {
+   "id": "EK216",
+   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "frage": "Was ist $R$ in der Langzeitlösung: halbe oder ganze Dicke?",
+   "antwort": "**$R$ ist der Weg von der Fläche mit Gradient null bis zur Oberfläche.**\n\n- Platte, **beidseitig** gekühlt oder erwärmt: **halbe** Dicke\n- Platte, **einseitig**, Rückseite isoliert oder dicht: **ganze** Dicke\n- Zylinder, Kugel: Radius\n\n**Dasselbe $R$ überall:** in $Bi=\\alpha R/\\lambda$, in $t^+=at/R^2$ und in $r^+=r/R$.\n\n**Beispiel:** Fladen 2 cm dick. In heißem Öl schwimmend: $R$ = 1 cm. Auf der isolierten Unterlage, nur von oben: $R$ = 2 cm, also **viermal** so lange (bei großem Bi).\n\n$r^+=0$ ist immer die Mitte bzw. die isolierte Seite, $r^+=1$ die Oberfläche.",
+   "pflicht": [
+    "halbe Dicke nur bei Symmetrie"
+   ],
+   "fehler": [
+    "Bi mit der einen und $t^+$ mit der anderen Länge rechnen."
+   ],
+   "info": "entscheidet über Faktor 4"
+  },
+  {
+   "id": "EK217",
+   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "frage": "Ab wann reicht das erste Glied der Reihe? Woran merkst du, dass es nicht reicht?",
+   "antwort": "**Ab $t^+=\\dfrac{at}{R^2}>0{,}2$.** Dann ist der Fehler in der Mitte unter 2 %.\n\nDarunter wird er schnell groß. In der Mitte einer Kugel bei $t^+=0{,}05$ bis zu 30 %.\n\n**Warnzeichen:** Das erste Glied liefert $\\vartheta^+>1$ oder eine **negative** Zeit. Dann ist die Mitte noch fast unverändert und du brauchst die Kurzzeitlösung.\n\n**In der Klausur:**\n\n1. Zeit ausrechnen.\n2. $t^+$ dazu ausrechnen.\n3. Einen Satz: „$t^+=0{,}4>0{,}2$, das Abbrechen nach dem ersten Glied ist zulässig.“\n\nDie höheren Glieder verschwinden so schnell, weil $\\mu_2^2$ viel größer ist als $\\mu_1^2$.",
+   "pflicht": [
+    "Kriterium 0,2",
+    "Kommentar mit Zahl"
+   ],
+   "info": "Kriterium fehlt im Anhang"
+  },
+  {
+   "id": "EK218",
+   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "frage": "Was passiert mit der Langzeitlösung bei sehr großem und bei sehr kleinem Bi?",
+   "antwort": "**Bi → ∞** (Oberfläche sofort auf $\\vartheta_U$): letzte Tabellenzeile.\n\n| | $\\mu_1$ | $C_1$ |\n|---|---|---|\n| Platte | 1,571 = π/2 | 1,273 |\n| Zylinder | 2,405 | 1,602 |\n| Kugel | 3,142 = π | 2,000 |\n\nDie Zeit hängt dann nicht mehr von α ab. Stärker pusten bringt nichts.\n\n**Bi → 0** (innen überall gleich warm): $C_1\\to1$ und alles wird zur einfachen Abkühlung\n\n$$\\vartheta^+=e^{-t/\\tau}\\qquad\\tau=\\frac{\\varrho c}{\\alpha}\\cdot\\frac VA$$\n\nUnter $Bi\\approx0{,}1$ darfst du gleich ideal durchmischt rechnen. Das ist einfacher und kaum ungenau.",
+   "pflicht": [
+    "Bi → ∞: RB 1. Art",
+    "Bi → 0: durchmischt"
+   ],
+   "info": "Tutorium 15 · letzte Zeile"
+  },
+  {
+   "id": "EK219",
+   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "frage": "Kugelmitte: Warum ist $\\dfrac{\\sin(\\mu_1r^+)}{\\mu_1r^+}=1$? Und was setzt du an der Oberfläche ein?",
+   "antwort": "**Mitte ($r^+=0$):** Der Bruch sieht nach 0/0 aus. Für kleine Winkel ist $\\sin z\\approx z$, also\n\n$$\\frac{\\sin z}{z}\\to1$$\n\nEinfach: In der Mitte steht bei **allen** drei Geometrien der Faktor 1.\n\n**Oberfläche ($r^+=1$):**\n\n- Platte $\\cos\\mu_1$\n- Zylinder $J_0(\\mu_1)$ aus Tabelle 3\n- Kugel $\\dfrac{\\sin\\mu_1}{\\mu_1}$\n\nRechner auf **Bogenmaß**. Beispiel $\\mu_1=1{,}5$: sin 1,5 = 0,997. Im Gradmaß käme 0,026 heraus, dann stimmt nichts mehr.\n\n**Probe:** Die Oberfläche ist immer näher an $\\vartheta_U$ als die Mitte.",
+   "pflicht": [
+    "Grenzwert 1",
+    "Bogenmaß"
+   ],
+   "fehler": [
+    "Faktor 0 einsetzen, weil sin 0 = 0."
+   ],
+   "info": "3× in Teil 2"
+  },
+  {
+   "id": "EK220",
+   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "frage": "„Wann ist es durch?“ und „Wann verbrennt es?“: An welcher Stelle rechnest du jeweils?",
+   "antwort": "- **Durch, gar, überall trocken:** die Stelle, die **zuletzt** dran ist. Das ist die **Mitte** oder die isolierte Rückseite ($r^+=0$).\n- **Verbrannt, zu heiß, Material schon beschädigt:** die Stelle, die **zuerst** dran ist. Das ist die **Oberfläche** ($r^+=1$).\n\n**Typische Aufgabe:** Blech einseitig beheizt. Gefragt: Wann hat **alles** mindestens 60 °C? → Rückseite. Wann erreicht **irgendeine Stelle** 80 °C? → beheizte Oberfläche.\n\n**Strom am Rand:** Wenn du die Randtemperatur hast, ist $\\dot q=\\alpha(\\vartheta_R-\\vartheta_U)$ viel schneller als die Ableitung der Reihe. Für Stoff $\\dot m=\\beta(\\varrho_R-\\varrho_\\infty)$.",
+   "pflicht": [
+    "kälteste Stelle: Mitte/Rückseite",
+    "heißeste Stelle: Oberfläche"
+   ],
+   "info": "SoSe 19 · Teilfragen"
+  },
+  {
+   "id": "EK221",
+   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "frage": "Wie nennst du das passende Lösungsverfahren: Kurzzeitlösung, Langzeitlösung, Separationsansatz?",
+   "antwort": "- **Frühe Zeiten**, Störung noch am Rand: **Kurzzeitlösung** (halbunendlicher Körper, Fehlerfunktion, hergeleitet mit Laplace)\n- **Späte Zeiten** in Platte, Zylinder, Kugel: **Langzeitlösung** = erstes Glied der Reihe\n- **Alle Zeiten** in einem endlichen Körper: **Separationsansatz** = vollständige Reihe\n\n**Begründung, die zählt:** „Die Wand ist endlich und es sind Profile für alle Zeiten gesucht, deshalb Separationsansatz.“ Oder: „Bis $t$ hat die Störung die Mitte nicht erreicht, deshalb halbunendlich.“\n\n**DGLs nur nach der Zeit oder nur nach dem Ort** (Kaffee, Rohr): Trennung der Variablen. Rippe, Biofilm: Ansatz $e^{\\lambda x}$, charakteristisches Polynom.",
+   "pflicht": [
+    "Verfahren + Begründung"
+   ],
+   "fehler": [
+    "„Langzeitlösung“ schreiben, wenn **alle** Zeiten gefragt sind."
+   ],
+   "info": "3× gefragt · 1–2 P"
+  },
+  {
+   "id": "EK222",
+   "gruppe": "Rippen",
+   "frage": "Wozu baut man Rippen ein, und auf welche Seite gehören sie?",
+   "antwort": "**Sie vergrößern die Fläche dort, wo der Wärmeübergang schlecht ist.** Also auf die Seite mit dem **größten Widerstand** $1/(\\alpha A)$, meistens die Luftseite.\n\n**Beispiel Heizkörper:** Wasser innen α ≈ 2000, Luft außen α ≈ 10. Rippen innen wären sinnlos: Der innere Widerstand ist 200-mal kleiner als der äußere.\n\n**Was die Rippe leisten muss:** Wärme in ihrem Inneren nach außen **leiten** und unterwegs an die Luft **abgeben**. Beides vergleicht\n\n$$mL=\\sqrt{\\frac{4\\alpha}{\\lambda d}}\\,L$$\n\nKlein heißt: Leiten klappt gut, die ganze Rippe ist fast so heiß wie der Fuß.\n\n**Faustregel:** Rippen aus gut leitendem Material, dünn, kurz, dafür viele.",
+   "pflicht": [
+    "größter Widerstand",
+    "Fläche vergrößern"
+   ],
+   "info": "Tutorium 13"
+  },
+  {
+   "id": "EK223",
+   "gruppe": "Rippen",
+   "frage": "Rippe: Wie wirken α, λ, L und d auf mittlere Temperatur, Wärmestrom und Wirkungsgrad?",
+   "antwort": "Kühlrippe, jeweils Wert **erhöht**:\n\n| erhöht | $mL$ | $\\bar\\vartheta_R$ | $\\dot Q_R$ | $\\eta_R$ |\n|---|---|---|---|---|\n| α | ↑ | ↓ | ↑ | ↓ |\n| λ | ↓ | ↑ | ↑ | ↑ |\n| L | ↑ | ↓ | ↑ | ↓ |\n| d | ↓ | ↑ | ↑ | ↑ |\n\n**Zwei Sätze reichen zum Merken:**\n\n1. $\\dot Q_R$ steigt bei **allen vier**.\n2. $\\eta_R$ geht immer andersherum wie $mL$.\n\n**Doppelter Durchmesser** bringt **mehr** als doppelten Wärmestrom: Die Fläche verdoppelt sich **und** der Wirkungsgrad steigt.\n**Doppelte Länge** bringt **weniger** als das Doppelte: Das neue Stück ist kälter.",
+   "pflicht": [
+    "$\\eta_R$ über $mL$ begründet",
+    "Durchmesser mehr als doppelt, Länge weniger"
+   ],
+   "fehler": [
+    "Schlechterer Wirkungsgrad heißt **nicht** weniger Wärme."
+   ],
+   "info": "7× in Teil 1 · 5–9 P"
+  },
+  {
+   "id": "EK224",
+   "gruppe": "Rippen",
+   "frage": "α wird vervierfacht. Was kannst du an der Rippe ändern, damit $\\eta_R$ gleich bleibt?",
+   "antwort": "$\\eta_R=\\tanh(mL)/(mL)$ hängt **nur** von $mL$ ab. Also $mL$ konstant halten:\n\n$$mL=\\sqrt{\\frac{4\\,\\alpha}{\\lambda\\,d}}\\;L$$\n\nα × 4 macht die Wurzel doppelt so groß. Ausgleich mit **einer** dieser Änderungen:\n\n- λ × 4\n- d × 4\n- L halbieren\n\n**Anderes Beispiel:** λ × 4 (besseres Material). $mL$ halbiert sich, $\\eta_R$ steigt. Damit er gleich bleibt: L × 2 oder d auf ein Viertel.\n\n**Trick:** Unter der Wurzel Faktor 4, außerhalb (L) Faktor 2.\n\n**Gleiche Spitzentemperatur** bedeutet auch gleiches $mL$, denn $\\theta_L/\\theta_0=1/\\cosh(mL)$.",
+   "pflicht": [
+    "$mL$ konstant",
+    "α/(λd) unter der Wurzel, L davor"
+   ],
+   "info": "3× in Teil 1 · 3–6 P"
+  },
+  {
+   "id": "EK225",
+   "gruppe": "Rippen",
+   "frage": "Wie verdoppelst du den Wärmestrom einer Rippe, ohne $\\eta_R$ zu ändern?",
+   "antwort": "$$\\dot Q_R=\\eta_R\\,\\alpha\\,A_R\\,\\theta_0$$\n\nBei gleichem $\\eta_R$ und α muss sich die **Fläche verdoppeln** und $mL$ gleich bleiben:\n\n- **doppelte Anzahl** Rippen (immer richtig, am einfachsten)\n- **L × 2 und λ × 4:** Fläche × 2, $mL$ gleich\n- **d × 2 und λ / 2:** Fläche × 2, $mL$ gleich\n\n**Falsch:** L × 2 mit d × 4. $mL$ bleibt zwar gleich, aber die Fläche $\\pi dL$ wird **achtmal** so groß. Der Wärmestrom dann auch. Dieser Fehler steht in einer Musterlösung.\n\n**Halber Wärmestrom bei halber Länge** und gleicher Spitzentemperatur: λ auf ein Viertel.\n\n**Immer beides prüfen:** $mL$ **und** $A_R=\\pi dL$.",
+   "pflicht": [
+    "Fläche und $mL$ geprüft"
+   ],
+   "info": "2× in Teil 1 · 4–6 P"
+  },
+  {
+   "id": "EK226",
+   "gruppe": "Rippen",
+   "frage": "Eine Rippe muss einen **festen** Wärmestrom abführen. Was passiert bei längerer Rippe, größerem α oder Kupfer statt Alu?",
+   "antwort": "**Jetzt ist $\\dot Q$ vorgegeben und die Temperaturen stellen sich ein.** Zwei Gleichungen reichen:\n\n$$\\dot Q=\\alpha A_R(\\bar\\vartheta_R-\\vartheta_U)\\qquad\\dot Q=-\\lambda A_q\\,\\vartheta'(0)$$\n\n| Änderung | $\\bar\\vartheta_R$ | Steigung am Fuß |\n|---|---|---|\n| länger | sinkt | gleich |\n| α größer | sinkt | gleich |\n| Kupfer (λ größer) | **gleich** | flacher |\n\n- Kupfer ändert an der **mittleren** Temperatur nichts, denn λ kommt in der ersten Gleichung nicht vor. Das Profil wird nur gleichmäßiger, der Fuß kälter.\n- $\\eta_R$ sinkt bei längerer Rippe und bei größerem α, mit Kupfer steigt er.",
+   "pflicht": [
+    "beide Gleichungen",
+    "Kupfer: mittlere Temperatur gleich"
+   ],
+   "fehler": [
+    "Wie bei fester Fußtemperatur argumentieren. Hier ist der Strom fest."
+   ],
+   "info": "2× in Teil 1 · 6–9 P"
+  },
+  {
+   "id": "EK227",
+   "gruppe": "Reaktion und Element",
+   "frage": "Was sagt die Hatta-Zahl? Zeichne die Konzentrationsprofile für Ha = 0, 2 und sehr groß.",
+   "antwort": "![Konzentrationsprofile in einer reagierenden Schicht](img/ek-hatta.svg)\n\n\n$$Ha=L\\sqrt{\\frac{k_1}{D}}$$\n\n**Reaktion gegen Diffusion:** Wie schnell wird verbraucht, verglichen damit, wie schnell nachgeliefert wird?\n\n- **Ha = 0:** keine Reaktion, überall $c_S$.\n- **Ha = 2:** am Boden nur noch $1/\\cosh2=0{,}27$ von $c_S$, dort waagerechte Tangente (dicht).\n- **Ha sehr groß:** Alles wird gleich an der Oberfläche verbraucht, innen null.\n\n**Wer bremst?**\n\n- Ha < 0,3: die **Reaktion** (Stoff ist überall genug da)\n- Ha > 2: die **Diffusion** (Stoff kommt nicht hinterher)",
+   "pflicht": [
+    "Nullgradient am dichten Boden",
+    "Ha = 0 konstant, Ha → ∞ null"
+   ],
+   "info": "WiSe 19/20 · 3 P"
+  },
+  {
+   "id": "EK228",
+   "gruppe": "Reaktion und Element",
+   "frage": "Stelle Rippe und reagierende Schicht gegenüber. Was entspricht sich?",
+   "antwort": "| Rippe | Schicht mit Reaktion |\n|---|---|\n| $\\theta''=m^2\\theta$ | $c''=\\dfrac{k_1}Dc$ |\n| $\\theta_0$ am Fuß | $c_0$ an der Oberfläche |\n| leiten: $\\lambda$ | diffundieren: $D$ |\n| seitlich abgeben: $\\alpha U/A_q$ | verbrauchen: $k_1$ |\n| $mL$ | $Ha$ |\n| Spitze: $\\theta'=0$ | Boden: $c'=0$ |\n| $\\eta_R=\\dfrac{\\tanh mL}{mL}$ | $\\eta_T=\\dfrac{\\tanh Ha}{Ha}$ |\n| $\\dot Q_R$ am Fuß | $\\dot n_A$ an der Oberfläche |\n\n**Nur der Verlust ist anders:** Die Rippe verliert über den **Mantel**, die Schicht verbraucht im **Volumen**.\n\nWenn du eine der beiden kannst, kannst du beide.",
+   "pflicht": [
+    "DGL, Randbedingungen, Kennzahl, Nutzungsgrad"
+   ],
+   "info": "Übung 7, Tutorium 12"
+  },
+  {
+   "id": "EK229",
+   "gruppe": "Reaktion und Element",
+   "frage": "Leite die DGL für einen Stab mit seitlicher Abgabe her. Welche Schritte bringen Punkte?",
+   "antwort": "![Bilanzelement eines Stabs mit allen Strömen](img/ek-element.svg)\n\n\n1. **Skizze** mit Element $dx$, beide axialen Ströme und der seitliche.\n2. **Bilanz** (stationär, keine Quelle): $0=\\dot Q(x)-\\dot Q(x+dx)-d\\dot Q_M$\n3. **Taylor:** $\\dot Q(x+dx)=\\dot Q(x)+\\dfrac{d\\dot Q}{dx}dx$\n4. **Gesetze einsetzen:** $\\dot Q=-\\lambda A_q\\dfrac{d\\vartheta}{dx}$ und $d\\dot Q_M=\\alpha\\,U\\,dx\\,(\\vartheta-\\vartheta_U)$\n5. **Aufräumen:**\n\n$$\\frac{d^2\\vartheta}{dx^2}=\\frac{\\alpha U}{\\lambda A_q}\\,(\\vartheta-\\vartheta_U)$$\n\n6. **Randbedingungen** dazu.\n\nSkizze 3 P, Herleitung 5 P: Das bekommst du auch, ohne die DGL zu lösen.",
+   "pflicht": [
+    "Element mit allen Strömen",
+    "Taylor",
+    "Gesetze eingesetzt",
+    "DGL"
+   ],
+   "info": "SoSe 25 Teil 2 · 8 von 10 P"
+  },
+  {
+   "id": "EK230",
+   "gruppe": "Reaktion und Element",
+   "frage": "Aus der DGL $0=\\frac{\\lambda}{r}\\frac{d}{dr}\\left(r\\frac{d\\vartheta}{dr}\\right)-\\dot w_S$: Was für ein Körper und welcher Vorgang ist das?",
+   "antwort": "**Term für Term lesen:**\n\n- $\\dfrac1r\\dfrac d{dr}\\left(r\\dots\\right)$: **Zylinder**, Wärme fließt radial. (Bei der Kugel stünde $\\dfrac1{r^2}\\dfrac{d}{dr}(r^2\\dots)$, bei der Platte kein $r$.)\n- keine Zeitableitung: **stationär**\n- $-\\dot w_S$ ohne Ableitung: **Senke** im Volumen, zum Beispiel endotherme Reaktion\n- λ steht vor der Ableitung: konstante Stoffwerte\n\n**Bilanzelement:** Ring der Dicke $dr$, Fläche $2\\pi rL$, Wärme innen hinein, außen heraus, Senke im Volumen.\n\n**Weitere Erkennungszeichen:**\n\n- $\\dfrac{\\partial}{\\partial t}$ → instationär\n- $\\dot Mc_p\\dfrac{d\\vartheta}{dx}$ → Strömung nimmt Wärme mit\n- $(\\vartheta-\\vartheta_U)$ → Abgabe über den Mantel",
+   "pflicht": [
+    "Geometrie, stationär/instationär, Quelle oder Senke"
+   ],
+   "info": "WiSe 15/16 · 7 P"
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "art": "karten",
+ "id": "eis-formeln",
+ "name": "Formeln",
+ "reihenfolge": 6,
+ "standard": true,
+ "karten": [
+  {
+   "id": "EK101",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Formel: Wärmedurchgangskoeffizient $k$ einer ebenen Wand mit mehreren Schichten",
+   "antwort": "$$k=\\left(\\frac1{\\alpha_i}+\\sum_j\\frac{\\delta_j}{\\lambda_j}+\\frac1{\\alpha_a}\\right)^{-1}$$\n\n$$\\dot Q=kA\\,\\Delta\\vartheta$$\n\n$k$ in W/(m² K). Gilt stationär, ohne Quellen, für eine ebene Wand.\n\n**Beispiel:** α innen 8, außen 25 W/(m² K); 17,5 cm Ziegel (λ 0,5), 14 cm Dämmung (λ 0,035):\n\n$$k=\\frac1{0{,}125+0{,}35+4{,}0+0{,}04}=0{,}22\\ \\mathrm{\\frac W{m^2K}}$$\n\nBei 30 K Unterschied: $\\dot q=6{,}6\\ \\mathrm{W/m^2}$.",
+   "fehler": [
+    "δ in cm oder mm einsetzen.",
+    "$k$ ist kleiner als jeder einzelne Beitrag (α oder λ/δ). Wenn nicht: Kehrwert vergessen."
+   ],
+   "info": "auswendig und aufs A4-Blatt"
+  },
+  {
+   "id": "EK102",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Formel: $kA$ für ein Rohr mit Wärmeübergang innen und außen",
+   "antwort": "$$\\frac1{kA}=\\frac1{\\alpha_i\\pi D_iL}+\\frac{\\ln(D_a/D_i)}{2\\pi\\lambda L}+\\frac1{\\alpha_a\\pi D_aL}$$\n\n- Jedes α bekommt **seine** Fläche: α innen mit $D_i$, α außen mit dem äußersten Durchmesser.\n- Jede weitere Schicht (Dämmung) ein weiterer ln-Term.\n- Im ln ist es egal, ob Radius oder Durchmesser.\n\n**Beispiel** je Meter: Stahlrohr 50/60 mm, Dämmung bis 140 mm (λ 0,04), α innen 2000, außen 10. Widerstände in K m/W:\n\n- innen 0,0032, Stahl 0,0006\n- Dämmung **3,37**, außen 0,23\n\n$kA/L=0{,}278\\ \\mathrm{W/(m\\,K)}$. Fast alles macht die Dämmung.",
+   "fehler": [
+    "Die Durchmesser bei den beiden α vertauschen. Sogar in einer Musterlösung passiert."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK103",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Formel: mittlere Fläche $A_m$ für Rohrwand und Hohlkugel",
+   "antwort": "$$R_\\lambda=\\frac{\\delta}{\\lambda A_m}\\quad\\text{mit}$$\n\n**Zylinder** (logarithmisches Mittel):\n\n$$A_m=\\frac{2\\pi L\\,(r_2-r_1)}{\\ln(r_2/r_1)}$$\n\n**Kugel** (geometrisches Mittel):\n\n$$A_m=4\\pi r_1r_2=\\sqrt{A_1A_2}$$\n\n**Platte:** $A_m=A$.\n\n**Praktisch:** So rechnest du jede Geometrie mit der einen Formel $\\delta/(\\lambda A_m)$. Gilt genauso für Diffusion: $R=\\delta/(D\\,A_m)$.",
+   "fehler": [
+    "Bei der Kugel den arithmetischen Mittelwert nehmen. Bei dicker Wand ist das falsch."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK104",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Wie berechnest du eine Zwischentemperatur (Wandoberfläche, Schichtgrenze)?",
+   "antwort": "**Vom bekannten Ende aus mit dem Wärmestrom und dem Teilwiderstand:**\n\n$$\\vartheta_{zw}=\\vartheta_i-\\dot Q\\sum R_{\\text{bis dorthin}}$$\n\noder von außen: $\\vartheta_{zw}=\\vartheta_a+\\dot Q\\sum R_{\\text{ab dort}}$\n\n**Beispiel:** Rohr innen 80 °C, Luft 10 °C, $kA/L$ = 0,278 W/(m K), also $\\dot Q/L=19{,}4$ W/m. Außenwiderstand 0,227 K m/W:\n\n$$\\vartheta_{\\text{außen}}=10+19{,}4\\cdot0{,}227=14{,}4\\ {}^\\circ\\mathrm C$$\n\n**Probe:** Der Wert liegt zwischen den Grenzen, und der größte Widerstand hat den größten Abfall.\n\nOhne $\\dot Q$ geht es auch: $\\Delta\\vartheta_i=\\Delta\\vartheta_{\\text{ges}}\\,R_i/R_{\\text{ges}}$.",
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK105",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Formel: kritischer Radius einer Rohrdämmung",
+   "antwort": "$$r_{\\text{krit}}=\\frac{\\lambda_{\\text{Iso}}}{\\alpha_a}$$\n\nBei diesem **Außenradius** der Dämmung ist der Wärmeverlust am **größten**.\n\n- $r_{\\text{Rohr}}<r_{\\text{krit}}$: Eine dünne Dämmung **erhöht** den Verlust zuerst.\n- $r_{\\text{Rohr}}\\ge r_{\\text{krit}}$: Jede Dämmung hilft.\n\n**Beispiel:** λ = 0,12, α = 10: $r_{\\text{krit}}=12$ mm. Ein Röhrchen mit 5 mm Radius verliert ungedämmt 18,8 W/m, mit 7 mm Dämmung 24,1 W/m (bei 60 K).\n\n**Warum:** Mehr Dämmung vergrößert den Leitwiderstand, aber auch die Oberfläche nach außen. Bei dünnen Rohren gewinnt zuerst die Fläche.",
+   "fehler": [
+    "$r_{\\text{krit}}$ für die Dicke halten. Es ist der Radius bis zur Außenseite."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK106",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Wie rechnest du mit einer dünnen Heizfolie (Flächenquelle) zwischen zwei Schichten?",
+   "antwort": "**Bilanz um die Folie:** Alles, was sie erzeugt, geht nach links oder rechts.\n\n$$\\begin{aligned}\\dot w_F&=\\dot q_{\\text{li}}+\\dot q_{\\text{re}}\\\\&=k_{\\text{li}}(\\vartheta_F-\\vartheta_{\\text{li}})+k_{\\text{re}}(\\vartheta_F-\\vartheta_{\\text{re}})\\end{aligned}$$\n\n$\\dot w_F$ in W/m². $k_{\\text{li}}$ und $k_{\\text{re}}$ gelten jeweils **von der Folie bis zur Luft**.\n\n**So gehst du vor**\n\n1. Vorgabe suchen, zum Beispiel „0 °C an der Eisgrenze“. Damit einen der beiden Ströme ausrechnen.\n2. Von dort auf $\\vartheta_F$ zurückrechnen.\n3. Mit $\\vartheta_F$ den anderen Strom.\n4. Beide addieren.\n\n**Beispiel:** Folie 25 °C. Links −5 °C mit $1/k$ = 0,055: 545 W/m². Rechts 15 °C mit $1/k$ = 0,105: 95 W/m². Summe 641 W/m².",
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK107",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Ein Gerät erzeugt innen Wärme und ist stationär warm. Wie warm wird es?",
+   "antwort": "Innen überall gleiche Temperatur $\\vartheta_B$, Quelle $\\dot w V=P$:\n\n$$0=-kA(\\vartheta_B-\\vartheta_U)+P$$\n\n$$\\vartheta_B=\\vartheta_U+\\frac{P}{kA}$$\n\n**Beispiel:** Netzteil 12 W Verlust, $kA$ = 0,3 W/K, Raum 25 °C: $\\vartheta_B=25+40=65$ °C.\n\n**Oberfläche außen:** Durch das Gehäuse fließt derselbe Strom $P$, also $\\vartheta_{Ob}=\\vartheta_U+P/(\\alpha A)$.\n\n**Nach dem Ausschalten:** $P=0$, dann kühlt es mit $e^{-t/\\tau}$ ab, $\\tau=Mc/(kA)$.",
+   "fehler": [
+    "Einheit: $kA$ hat W/K, nicht W/(m² K)."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK108",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Wie lange dauert es, eine Eisschicht zu schmelzen oder Wasser zu verdampfen?",
+   "antwort": "Beim Phasenwechsel bleibt ϑ konstant. Die ganze Wärme geht in die Umwandlung:\n\n$$t=\\frac{M\\,\\Delta h}{\\dot Q}=\\frac{\\varrho\\,\\delta\\,\\Delta h}{\\dot q}$$\n\n- Schmelzen Eis: $\\Delta h\\approx334$ kJ/kg\n- Verdampfen Wasser: $\\Delta h_{lv}\\approx2400$ kJ/kg (bei 40 °C)\n\n**Beispiel:** 3 mm Eis (917 kg/m³), 250 W/m²: $t=3675$ s, also rund eine Stunde.\n\n**Als Dauerstrom:** Verdunstet Wasser, kostet das $\\dot H_{\\text{Dampf}}=\\dot M\\,\\Delta h_{lv}$. Schon 20 mg/s sind 48 W.",
+   "fehler": [
+    "kJ und J mischen."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK109",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Wie kommst du von Nu auf α und von Sh auf β?",
+   "antwort": "$$\\alpha=\\frac{Nu\\,\\lambda_{\\text{Fluid}}}{L_0}\\qquad\\beta=\\frac{Sh\\,D_{\\text{Fluid}}}{L_0}$$\n\n$L_0$ ist die **charakteristische Länge aus der Aufgabe**: beim Rohr meist ein Durchmesser, bei der Platte die Länge. Immer nachlesen, welcher Durchmesser gemeint ist.\n\n**Beispiel:** Nu = 40, Luft (0,026), $D_a$ = 3 cm: $\\alpha=34{,}7\\ \\mathrm{W/(m^2K)}$.\n\nSh = 20, $D=2{,}5\\cdot10^{-5}$ m²/s, $L_0$ = 5 cm: $\\beta=0{,}01$ m/s.\n\n**Größenordnungen für α:** ruhende Luft 5 bis 10, Wind 20 bis 100, strömendes Wasser einige 1000, Kondensation und Sieden noch mehr.",
+   "fehler": [
+    "λ oder $D$ des Festkörpers einsetzen. Das wäre Biot."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK110",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Formel: Austauschgrad $\\varepsilon_{12}$ für drei Fälle",
+   "antwort": "$$\\dot Q_{12}=5{,}67\\,\\varepsilon_{12}A_1\\left[\\left(\\tfrac{T_1}{100}\\right)^4-\\left(\\tfrac{T_2}{100}\\right)^4\\right]$$\n\n**Parallele große Platten:**\n\n$$\\varepsilon_{12}=\\frac1{\\frac1{\\varepsilon_1}+\\frac1{\\varepsilon_2}-1}$$\n\n**Körper 1 steckt in Körper 2** (Kugeln, Rohre):\n\n$$\\varepsilon_{12}=\\frac1{\\frac1{\\varepsilon_1}+\\frac{A_1}{A_2}\\left(\\frac1{\\varepsilon_2}-1\\right)}$$\n\n**Kleiner Körper in großem Raum:** $\\varepsilon_{12}=\\varepsilon_1$ (das ist der zweite Fall mit $A_1/A_2\\to0$).\n\n**Beispiel:** Platten mit 0,8 und 0,6: $\\varepsilon_{12}=0{,}52$. Zwischen 80 und 20 °C: 242 W/m².",
+   "fehler": [
+    "$A_1$ ist immer die **innere** Fläche."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK111",
+   "gruppe": "Wärmedurchgang und Strahlung",
+   "frage": "Formel: $\\alpha_{\\text{Str}}$. Wozu braucht man ihn?",
+   "antwort": "**Damit Strahlung wie ein Wärmeübergang gerechnet werden kann:** $\\dot q=\\alpha_{\\text{Str}}(\\vartheta_1-\\vartheta_2)$.\n\n$$\\alpha_{\\text{Str}}=\\frac{C_{12}}{100}\\left(\\tfrac{T_1}{100}+\\tfrac{T_2}{100}\\right)\\left[\\left(\\tfrac{T_1}{100}\\right)^2+\\left(\\tfrac{T_2}{100}\\right)^2\\right]$$\n\nmit $C_{12}=5{,}67\\,\\varepsilon_{12}$.\n\n**Beispiel:** Heizkörper 40 °C, Raum 20 °C, ε = 0,9: $\\alpha_{\\text{Str}}=5{,}7\\ \\mathrm{W/(m^2K)}$. Das ist so viel wie ruhende Luft.\n\n**Parallel zur Konvektion:** $\\alpha_{\\text{ges}}=\\alpha_{\\text{Konv}}+\\alpha_{\\text{Str}}$. Genauso im Luftspalt: Strahlung liegt parallel zur Leitung, zwei Wandübergänge dagegen in Reihe.\n\n$\\alpha_{\\text{Str}}$ ist **keine Stoffgröße**: Er hängt von beiden Temperaturen ab.",
+   "info": "A4-Blatt · nur Tutorium"
+  },
+  {
+   "id": "EK112",
+   "gruppe": "Diffusion und Stoffübergang",
+   "frage": "Formel: Stoffstromdichte bei einseitiger Diffusion über eine Schicht Δy",
+   "antwort": "$$\\dot n_A=\\frac{c\\,D_{AB}}{\\Delta y}\\,\\ln\\frac{1-\\tilde x_{A,2}}{1-\\tilde x_{A,1}}$$\n\n1: an der Oberfläche, 2: oben. Trockene Luft oben: $\\tilde x_{A,2}=0$, der Zähler wird 1.\n\n**Herleitung in drei Schritten (gibt eigene Punkte):**\n\n1. $\\dot n_A=-\\dfrac{cD_{AB}}{1-\\tilde x_A}\\,\\dfrac{d\\tilde x_A}{dy}$\n2. Variablen trennen: $\\dot n_A\\,dy=-cD_{AB}\\,\\dfrac{d\\tilde x_A}{1-\\tilde x_A}$\n3. Integrieren mit $\\int\\frac{d\\tilde x}{1-\\tilde x}=-\\ln(1-\\tilde x)$\n\n**Beispiel:** Wasser 25 °C ($p_{\\text{sat}}$ = 3169 Pa), 1 bar, $D=2{,}5\\cdot10^{-5}$ m²/s, 2 cm Luft: $\\dot n_A=1{,}62\\cdot10^{-3}\\ \\mathrm{mol/(m^2s)}$.",
+   "fehler": [
+    "Zähler und Nenner vertauschen. Probe: $\\dot n_A$ muss positiv sein, wenn unten mehr Dampf ist."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK113",
+   "gruppe": "Diffusion und Stoffübergang",
+   "frage": "Welche Nebengleichungen brauchst du bei jeder Verdunstungsaufgabe?",
+   "antwort": "1. Gesamtkonzentration des Gases:\n\n$$c=\\frac{p}{\\tilde R\\,T}\\qquad \\tilde R=8{,}314\\ \\mathrm{J/(mol\\,K)}$$\n\n2. Molanteil direkt über dem Wasser: $\\tilde x_{A,1}=\\dfrac{p_{\\text{sat}}(T)}{p}$\n3. Trockene Luft: $\\tilde x_{A,2}=0$; feuchte Luft: $\\varphi\\,p_{\\text{sat}}/p$\n4. Massenstrom: $\\dot M_A=\\dot n_A\\,\\tilde M_A\\,A$ mit $\\tilde M$ in **kg/mol** (Wasser 0,018)\n\n**Beispiel:** 1 bar, 25 °C: $c=10^5/(8{,}314\\cdot298{,}15)=40{,}3\\ \\mathrm{mol/m^3}$, $\\tilde x_{A,1}=0{,}0317$. Über 2 cm Luft verdunsten 2,5 kg je m² und Tag.",
+   "fehler": [
+    "p in bar, T in °C.",
+    "18 statt 0,018 kg/mol: Faktor 1000."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK114",
+   "gruppe": "Diffusion und Stoffübergang",
+   "frage": "Formel: äquimolare Diffusion und Diffusion durch eine feste Wand",
+   "antwort": "**Äquimolar** ($u=0$, Gerade):\n\n$$\\dot n_A=\\frac{c\\,D_{AB}}{\\Delta y}\\,(\\tilde x_{A,1}-\\tilde x_{A,2})$$\n\n**Durch eine Wand oder Folie** (A nur sehr verdünnt, $\\tilde x_A\\ll1$):\n\n$$\\dot n_A=\\frac{D}{\\delta}\\,(c_{A,1}-c_{A,2})$$\n\n$$\\dot m_A=\\frac D\\delta\\,(\\varrho_{A,1}-\\varrho_{A,2})$$\n\n**Begründung, die du hinschreiben solltest:** „Der Anteil von A ist sehr klein, deshalb ist der Konvektionsanteil vernachlässigbar.“\n\n**Vergleich:** Bei 3,2 % Dampf gibt die äquimolare Formel $1{,}60\\cdot10^{-3}$, die einseitige $1{,}62\\cdot10^{-3}$ mol/(m² s). Nur 1,6 % Unterschied.",
+   "info": "auswendig und aufs A4-Blatt"
+  },
+  {
+   "id": "EK115",
+   "gruppe": "Diffusion und Stoffübergang",
+   "frage": "A ist gesperrt, B wandert. Wie groß sind $\\dot n_A$, ${}^{u}j_A$ und $\\dot n_B$?",
+   "antwort": "**A steht, diffundiert aber trotzdem:**\n\n$$\\dot n_A=0\\quad\\Rightarrow\\quad{}^{u}j_A=-c_A\\,u\\ne0$$\n\n**B wandert.** Die ln-Formel nimmt die **gesperrte** Komponente direkt:\n\n$$\\dot n_B=\\frac{c\\,D}{\\delta}\\,\\ln\\frac{\\tilde x_{A}(\\delta)}{\\tilde x_{A}(0)}$$\n\n(positiv in $y$-Richtung; es ist dieselbe Formel, denn $1-\\tilde x_B=\\tilde x_A$)\n\n**Trick für den diffusiven Anteil von A:** An einer Stelle mit $\\tilde x_B=0$ gibt es keine Strömungsmitnahme von B. Dort ist $\\dot n_B={}^{u}j_B=-{}^{u}j_A$.",
+   "fehler": [
+    "Aus $\\dot n_A=0$ schließen, A habe keinen Gradienten. Sein Profil fällt sehr wohl ab."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK116",
+   "gruppe": "Diffusion und Stoffübergang",
+   "frage": "Formel: Diffusion durch eine Hohlkugel. Und wenn die Wand Poren hat?",
+   "antwort": "**Hohlkugel** (Tank, Ballon):\n\n$$\\dot N_A=D\\,\\frac{4\\pi r_1r_2}{r_2-r_1}\\,(c_i-c_a)$$\n\nWiderstand: $R=\\dfrac{r_2-r_1}{D\\,4\\pi r_1r_2}$. Mehrere Schichten: Widerstände addieren, genau wie bei Wärme.\n\nStoffübergang außen: $R=\\dfrac1{\\beta\\,A_a}$.\n\n**Poröse Wand** (Eierschale, Papier):\n\n- Diffusion läuft nur durch die **Porenfläche**: $A_{\\text{Poren}}$ einsetzen.\n- Der Übergang an die Luft läuft über die **ganze** Oberfläche.\n\n**Beispiel:** $r_1$ = 20 cm, 2 mm Wand, $D=10^{-11}$ m²/s, innen 400 mol/m³, außen 0: $\\dot N=1{,}0\\cdot10^{-6}$ mol/s.",
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK117",
+   "gruppe": "Diffusion und Stoffübergang",
+   "frage": "Formel: Verdunstung im Rohr mit sinkendem Spiegel",
+   "antwort": "Sinkt der Spiegel, wird der Diffusionsweg $L$ länger und es verdunstet immer langsamer.\n\n**Bilanz am Spiegel:**\n\n$$c_{\\text{fl}}\\,\\frac{dL}{dt}=\\dot n_A=\\frac KL$$\n\n$$K=c\\,D_{AB}\\,\\ln\\frac{1-\\tilde x_{A,2}}{1-\\tilde x_{A,1}}$$\n\nTrennen und integrieren:\n\n$$\\boxed{L^2-L_0^2=\\frac{2K}{c_{\\text{fl}}}\\;t}$$\n\n$c_{\\text{fl}}=\\varrho/\\tilde M$ ist die Konzentration der **Flüssigkeit** (Wasser 55 600 mol/m³).\n\n**Beispiel:** Wasser 25 °C, Weg wächst von 2 auf 4 cm: 11,9 Tage. Mit konstantem Anfangsstrom kämen falsche 7,9 Tage heraus.\n\n**Umgekehrt** misst man so $D_{AB}$: $L^2$ gegen $t$ auftragen, Steigung ablesen.",
+   "info": "A4-Blatt · noch nie gefragt"
+  },
+  {
+   "id": "EK118",
+   "gruppe": "Diffusion und Stoffübergang",
+   "frage": "Formel: Stoffdurchgang durch die Phasengrenze mit $k_G$ und $k_F$",
+   "antwort": "Positiv von flüssig nach Gas:\n\n$$\\dot n_A=k_G\\left(\\tilde x_{A,\\infty}\\frac{k_H}{p}-\\tilde y_{A,\\infty}\\right)$$\n\n$$\\frac1{k_G}=\\frac1{\\beta_Fc_F}\\cdot\\frac{k_H}p+\\frac1{\\beta_Gc_G}$$\n\nOder auf die Flüssigkeit bezogen:\n\n$$\\frac1{k_F}=\\frac1{\\beta_Fc_F}+\\frac1{\\beta_Gc_G}\\cdot\\frac p{k_H}$$\n\n**Idee:** Man darf $\\tilde x$ und $\\tilde y$ nicht direkt vergleichen. Erst mit $k_H/p$ in dieselbe „Währung“ umrechnen.\n\n**Beispiel:** $\\beta_Fc_F$ = 2, $\\beta_Gc_G$ = 1,5 mol/(m² s), $k_H/p$ = 3: $k_G=0{,}46$. Die Flüssigseite macht 69 % des Widerstands.\n\nGroßes $k_H$ (schlecht löslich) → Flüssigseite bremst. Kleines $k_H$ (gut löslich) → Gasseite bremst.",
+   "info": "gehört aufs A4-Blatt · Tutorium 6"
+  },
+  {
+   "id": "EK119",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Wie sind $P$, $R$ und $NTU$ definiert? Wie rechnest du von Strom 1 auf Strom 2 um?",
+   "antwort": "$$P_1=\\frac{\\vartheta_1'-\\vartheta_1''}{\\vartheta_1'-\\vartheta_2'}\\qquad P_2=\\frac{\\vartheta_2''-\\vartheta_2'}{\\vartheta_1'-\\vartheta_2'}$$\n\n$$R_1=\\frac{\\dot C_1}{\\dot C_2}=\\frac1{R_2}\\qquad NTU_i=\\frac{kA}{\\dot C_i}$$\n\n- $P$: eigene Temperaturänderung geteilt durch die größtmögliche Differenz (0 bis 1)\n- $NTU$: wie groß der Apparat für diesen Strom ist\n- $R$: Verhältnis der Ströme\n\n**Umrechnen:**\n\n$$P_2=P_1R_1\\qquad NTU_2=NTU_1\\,R_1$$\n\n**Beispiel:** $\\dot C_1$ = 800, $\\dot C_2$ = 2000, $kA$ = 1600 W/K: $NTU_1=2$, $R_1=0{,}4$, $NTU_2=0{,}8$.",
+   "fehler": [
+    "Im Nenner steht bei beiden $P$ dasselbe: heiß ein minus kalt ein."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK120",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Wie legst du einen Wärmeübertrager aus, wenn es kein reiner Gegenstrom ist?",
+   "antwort": "$$\\dot Q=kA\\,F\\,\\Delta\\bar\\vartheta_{\\text{log}}\\quad\\Rightarrow\\quad A=\\frac{\\dot Q}{k\\,F\\,\\Delta\\bar\\vartheta_{\\text{log}}}$$\n\n- $\\Delta\\bar\\vartheta_{\\text{log}}$ immer mit den **Gegenstrom**-Differenzen\n- $F$ aus dem Kennfeld (Parameter $P$ und $R$), zwischen 0 und 1\n- Bedeutung: $F=NTU_{\\text{Gegenstrom}}/NTU_{\\text{tatsächlich}}$\n\n**Gut:** F über 0,9. **Schlecht:** F unter 0,7, dann anderen Apparat wählen.\n\n**Platten zählen:** $n=A/A_{\\text{Platte}}$, Plattenfläche einseitig, immer **aufrunden**. Beispiel: 5,9 m² bei 0,18 m² je Platte gibt 32,8, also 33 Platten.\n\n**Wann F egal ist:** Bei Kondensation oder Verdampfung ist immer $F=1$.",
+   "info": "SoSe 25 · A4-Blatt"
+  },
+  {
+   "id": "EK121",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Formel: $P_1(NTU_1,R_1)$ im Gegenstrom",
+   "antwort": "$$P_1=\\frac{1-e^{-NTU_1(1-R_1)}}{1-R_1\\,e^{-NTU_1(1-R_1)}}$$\n\n**Sonderfall $R=1$** (Formel gibt 0/0):\n\n$$P=\\frac{NTU}{1+NTU}$$\n\n**Umgestellt nach der Größe:**\n\n$$NTU_1=\\frac1{1-R_1}\\,\\ln\\frac{1-R_1P_1}{1-P_1}$$\n\n**Beispiel:** $NTU_1=2$, $R_1=0{,}4$: $P_1=0{,}795$. Mit 90 und 15 °C am Eintritt: $\\vartheta_1''=90-0{,}795\\cdot75=30{,}4$ °C, $\\vartheta_2''=15+0{,}4\\cdot0{,}795\\cdot75=38{,}8$ °C.\n\n**Wozu:** Nachrechnen, wenn beide Austrittstemperaturen unbekannt sind. Ersetzt das Kennfeld.",
+   "fehler": [
+    "Den Faktor $(1-R)$ im Exponenten vergessen."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK122",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Formel: $P_1$ im Gleichstrom und wenn eine Seite konstante Temperatur hat",
+   "antwort": "**Gleichstrom:**\n\n$$P_1=\\frac{1-e^{-NTU_1(1+R_1)}}{1+R_1}$$\n\n**Eine Seite konstant** (Kondensation, Verdampfung, Erdreich), $R_1=0$:\n\n$$P_1=1-e^{-NTU_1}$$\n\n**Beispiel** $NTU_1=2$:\n\n| Fall | $P_1$ |\n|---|---|\n| Gleichstrom, $R_1=0{,}4$ | 0,67 |\n| Gegenstrom, $R_1=0{,}4$ | 0,79 |\n| andere Seite konstant | 0,86 |\n\n**Grenze im Gleichstrom:** Auch mit unendlicher Fläche nur $P_1=1/(1+R_1)$. Bei $R=1$ also höchstens 50 %.\n\nBei konstanter Temperatur auf einer Seite ist die Stromführung egal.",
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK123",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Formel: Austrittstemperatur eines Rohrs in einer Umgebung mit konstanter Temperatur",
+   "antwort": "$$\\vartheta''=\\vartheta_U+(\\vartheta'-\\vartheta_U)\\,e^{-kA/\\dot C}$$\n\n$\\dot C=\\dot M c_p$ des Fluids im Rohr, $kA$ für die ganze Länge.\n\n**Entlang des Rohrs:** statt $A$ die Fläche bis $x$, also $e^{-(kA/L)\\,x/\\dot C}$.\n\n**Beispiel:** Wasser mit 70 °C, $\\dot C$ = 2100 W/K, $kA$ = 400 W/K, Boden 8 °C: $\\vartheta''=8+62\\,e^{-0{,}190}=59{,}2$ °C.\n\n**Umgestellt** (Dämmung gesucht): $kA=\\dot C\\,\\ln\\dfrac{\\vartheta'-\\vartheta_U}{\\vartheta''-\\vartheta_U}$\n\n**Probe:** Wärmeverlust $\\dot Q=\\dot C(\\vartheta'-\\vartheta'')$ muss gleich $kA\\,\\Delta\\bar\\vartheta_{\\text{log}}$ sein.",
+   "fehler": [
+    "Mit $kA(\\vartheta'-\\vartheta_U)$ rechnen. Das überschätzt den Verlust, weil das Wasser unterwegs abkühlt. Nur bei sehr kleinem $kA/\\dot C$ ok."
+   ],
+   "info": "gehört aufs A4-Blatt · SoSe 18"
+  },
+  {
+   "id": "EK124",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Formel: Kreuzstrom mit einer Rohrreihe",
+   "antwort": "Strom 2 im Rohr, Strom 1 quer darüber:\n\n$$P_2=1-\\exp\\left[-\\frac{1-e^{-R_2\\,NTU_2}}{R_2}\\right]$$\n\nmit $R_2=\\dot C_2/\\dot C_1$, $NTU_2=kA/\\dot C_2$.\n\n**Einordnung:** Kreuzstrom liegt zwischen Gleich- und Gegenstrom. Bei $NTU=1$, $R=1$:\n\n- Gleichstrom 0,43\n- Kreuzstrom 0,47\n- Gegenstrom 0,50\n\nIn der Klausur bekommst du für Kreuzstrom normalerweise das **Kennfeld** gedruckt. Die Formel ist nur Reserve.",
+   "info": "A4-Blatt, wenn Platz ist · UE 5"
+  },
+  {
+   "id": "EK125",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Formel: Lösung der Abkühlgleichung. Wie kommst du auf die Zeit?",
+   "antwort": "$$\\frac{d\\theta}{dt}=-\\frac{\\theta}{\\tau}\\qquad\\theta=\\vartheta-\\vartheta_U\\qquad\\tau=\\frac{Mc}{kA}$$\n\n$$\\boxed{\\vartheta(t)=\\vartheta_U+(\\vartheta_0-\\vartheta_U)\\,e^{-t/\\tau}}$$\n\n$$t=\\tau\\,\\ln\\frac{\\vartheta_0-\\vartheta_U}{\\vartheta-\\vartheta_U}$$\n\n**Beispiel:** 0,3 kg Tee (4200 J/(kg K)), $kA$ = 0,5 W/K: $\\tau=2520$ s. Von 85 auf 55 °C bei 20 °C Raum:\n\n$$t=2520\\cdot\\ln\\frac{65}{35}=1560\\ \\mathrm s\\approx26\\ \\mathrm{min}$$\n\n**Nach 1τ** sind 63 % des Weges geschafft, nach 3τ 95 %.",
+   "fehler": [
+    "Im ln mit Temperaturen statt mit **Differenzen zu $\\vartheta_U$** rechnen."
+   ],
+   "info": "auswendig und aufs A4-Blatt"
+  },
+  {
+   "id": "EK126",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Was ändert ein konstanter Zusatzterm (Sonne, Heizung, Verdunstung) an der Abkühlgleichung?",
+   "antwort": "$$Mc\\,\\frac{d\\vartheta}{dt}=-kA(\\vartheta-\\vartheta_U)\\pm\\dot Q_{\\text{zus}}$$\n\n**Nur der Endwert verschiebt sich:**\n\n$$\\vartheta^*=\\vartheta_U\\pm\\frac{\\dot Q_{\\text{zus}}}{kA}$$\n\n$$\\vartheta(t)=\\vartheta^*+(\\vartheta_0-\\vartheta^*)\\,e^{-t/\\tau}$$\n\nτ bleibt gleich. Überall, wo $\\vartheta_U$ stand, steht jetzt $\\vartheta^*$, auch im ln.\n\n- Heizung, Sonne: $+$, Endwert höher\n- Verdunstungskühlung: $-$, Endwert tiefer, **auch unter** $\\vartheta_U$\n\n**Beispiel:** $kA$ = 0,5 W/K, Raum 22 °C, Verdunstung kostet 8 W: $\\vartheta^*=22-16=6$ °C.\n\n**Rezept:** Rechte Seite null setzen, nach ϑ auflösen, fertig ist der Endwert.",
+   "info": "gehört aufs A4-Blatt · 3× gefragt"
+  },
+  {
+   "id": "EK127",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Welche Zeitkonstante τ gehört zu welchem System?",
+   "antwort": "| System | τ |\n|---|---|\n| Körper kühlt ab | $\\dfrac{Mc}{kA}$ |\n| Behälter auswaschen | $\\dfrac V{\\dot V}$ |\n| Zulauf + Reaktion | $\\dfrac1{\\dot V/V+k_1}$ |\n| nur Reaktion 1. Ordnung | $\\dfrac1{k_1}$ |\n| Stoffübergang an Luft | $\\dfrac{V}{\\beta A}$ |\n| Tank verliert Gas | $\\dfrac{V\\delta}{D A_m}$ |\n\nFür $Mc/(kA)$ brauchst du oft **A/V**:\n\n- langer Zylinder (Mantel): $\\dfrac4d$\n- Kugel: $\\dfrac3r=\\dfrac6d$\n- Platte, eine Seite: $\\dfrac1\\delta$\n\nKugel, überall gleich warm: $\\tau=\\dfrac{\\varrho c\\,r}{3\\alpha}$.\n\n**Einheit prüfen:** τ muss in Sekunden herauskommen.",
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK128",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Formel: $c(t)$ im durchflossenen Rührkessel mit Reaktion 1. Ordnung",
+   "antwort": "Bilanz ($V$ konstant, $\\dot V_{\\text{zu}}=\\dot V_{\\text{ab}}$):\n\n$$V\\frac{dc}{dt}=\\dot V c_{\\text{zu}}-\\dot V c-k_1cV$$\n\n**Endwert** (Ableitung null):\n\n$$c_{\\text{stat}}=\\frac{c_{\\text{zu}}}{1+k_1V/\\dot V}$$\n\n**Verlauf** bei Start mit $c=0$:\n\n$$c(t)=c_{\\text{stat}}\\left[1-e^{-(\\dot V/V+k_1)\\,t}\\right]$$\n\n**Start mit $c_0$:** $c=c_{\\text{stat}}+(c_0-c_{\\text{stat}})\\,e^{-(\\dots)t}$\n\n**Beispiel:** $\\dot V$ = 0,02 m³/s, $V$ = 10 m³, $k_1$ = 0,004 1/s, $c_{\\text{zu}}$ = 60 mol/m³: $c_{\\text{stat}}=20$ mol/m³, nach 5 min schon 16,7.",
+   "fehler": [
+    "Für den Ablauf $c_{\\text{zu}}$ einsetzen. Aus dem Kessel kommt $c(t)$."
+   ],
+   "info": "gehört aufs A4-Blatt · SoSe 25"
+  },
+  {
+   "id": "EK129",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Formel: Reaktorvolumen für eine gewünschte Ablaufkonzentration",
+   "antwort": "Stationärer Rührkessel, 1. Ordnung:\n\n$$V=\\frac{\\dot V}{k_1}\\left(\\frac{c_{\\text{zu}}}{c_{\\text{soll}}}-1\\right)$$\n\n**Beispiel:** $\\dot V$ = 0,02 m³/s, $k_1$ = 0,004 1/s, von 60 auf 10 mol/m³: $V=5\\cdot(6-1)=25$ m³.\n\n**Herleitung in einer Zeile:** $0=\\dot V(c_{\\text{zu}}-c)-k_1cV$, nach $V$ auflösen.\n\n**Was du ablesen kannst:** Für 90 % Abbau ($c_{\\text{zu}}/c=10$) brauchst du das 9-fache von $\\dot V/k_1$, für 99 % das 99-fache. Das Letzte ist teuer, weil bei kleiner Konzentration kaum noch Reaktion läuft.",
+   "info": "gehört aufs A4-Blatt · WiSe 15/16"
+  },
+  {
+   "id": "EK130",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Wie schrumpft eine Kugel oder ein Tropfen bei konstanter Stromdichte $\\dot m$?",
+   "antwort": "**Massenbilanz:**\n\n$$\\frac{dM}{dt}=-\\dot m\\,A\\qquad M=\\varrho V,\\quad dV=A\\,dr$$\n\nDie Fläche kürzt sich:\n\n$$\\varrho\\,\\frac{dr}{dt}=-\\dot m\\quad\\Rightarrow\\quad r(t)=r_0-\\frac{\\dot m}{\\varrho}\\,t$$\n\n**Der Radius nimmt linear ab.** Zeit bis zum Verschwinden: $t=\\varrho r_0/\\dot m$.\n\n**Warum $dV=A\\,dr$?** Eine dünne Schale hat das Volumen Oberfläche mal Dicke. Bei der Kugel: $\\frac{d}{dr}\\frac43\\pi r^3=4\\pi r^2$.\n\n**Anders**, wenn $\\dot m$ selbst vom Radius abhängt: Dann erst $\\dot m(r)$ einsetzen und trennen.",
+   "fehler": [
+    "Mit dem Anfangsvolumen und der Anfangsfläche linear in **M** rechnen. Die Fläche schrumpft mit."
+   ],
+   "info": "gehört aufs A4-Blatt · SoSe 19"
+  },
+  {
+   "id": "EK131",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Ein Ballon soll gerade schweben. Welche Bilanz brauchst du?",
+   "antwort": "**Auftrieb = Gewicht.** Die verdrängte Luft wiegt so viel wie Hülle und Gas zusammen:\n\n$$M_{\\text{Luft,verdr.}}=M_{\\text{Hülle}}+M_{\\text{Gas}}$$\n\n$$\\varrho_L\\tfrac43\\pi r^3=M_H+\\varrho_G\\tfrac43\\pi r^3$$\n\n$$r=\\left[\\frac{3M_H}{4\\pi(\\varrho_L-\\varrho_G)}\\right]^{1/3}$$\n\nDichten aus dem idealen Gasgesetz: $\\varrho=\\dfrac{p\\,\\tilde M}{\\tilde R T}$.\n\n**Beispiel:** Hülle 4 g, Luft 1,2 kg/m³, Helium 0,166 kg/m³: $r=9{,}7$ cm.\n\nKam als Einstieg in eine Permeationsaufgabe. Danach ging es mit $\\dot m=D\\varrho_A/\\delta$ durch die Hülle weiter.",
+   "info": "SoSe 19 · Teilaufgabe"
+  },
+  {
+   "id": "EK132",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Welche Umrechnungen musst du im Schlaf können?",
+   "antwort": "| Gegeben | umgerechnet |\n|---|---|\n| 1 bar | $10^5$ Pa |\n| 1 l | $10^{-3}$ m³ |\n| 1 l/min | $1{,}667\\cdot10^{-5}$ m³/s |\n| 1 l/h | $2{,}78\\cdot10^{-7}$ m³/s |\n| 1 cm² | $10^{-4}$ m² |\n| 18 g/mol | 0,018 kg/mol |\n| 20 °C | 293,15 K |\n| 1 W | 1 J/s |\n| 1 h / 1 d | 3600 s / 86 400 s |\n\n**Temperaturdifferenzen** sind in K und °C gleich. **Absolut** Kelvin brauchst du nur bei $p/(\\tilde RT)$ und $T^4$.\n\n**Nebenrechnungen:** Füllzeit $t=V/\\dot V$; nachdosieren $M=\\tilde M\\,V\\,(c_{\\text{soll}}-c)$; Strom aus Geschwindigkeit $\\dot V=w\\,A_q$.",
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK133",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Ein feuchter Körper trocknet. $c$ im Körper und $c$ in der Luft darüber sind verschieden. Wie löst du das?",
+   "antwort": "**Gegeben ist ein Umrechnungsfaktor:** $c_K=F\\cdot c_O$ (K: im Körper, O: in der Luft direkt an der Oberfläche).\n\n**Bilanz um den Körper:**\n\n$$V\\frac{dc_K}{dt}=-\\beta A\\,(c_O-c_\\infty)$$\n\nLinks steht $c_K$, rechts $c_O$. Mit dem Faktor auf **eine** Größe bringen:\n\n$$F\\,V\\,\\frac{dc_O}{dt}=-\\beta A\\,(c_O-c_\\infty)$$\n\nJetzt ist es die bekannte e-Funktion mit $\\tau=\\dfrac{F\\,V}{\\beta A}$ (langer Zylinder: $\\dfrac{F\\,r}{2\\beta}$).\n\n**Zusammenhang:** Der Faktor ist dasselbe wie Henry. Er sagt, wie viel mehr im Körper steckt als im Gas daneben. Großes $F$ heißt langes Trocknen.",
+   "fehler": [
+    "$c_K$ direkt in die Antriebsdifferenz setzen."
+   ],
+   "info": "gehört aufs A4-Blatt · WiSe 16/17"
+  },
+  {
+   "id": "EK134",
+   "gruppe": "Bilanzen, e-Funktion",
+   "frage": "Reaktion 0., 1. und 2. Ordnung im geschlossenen Behälter: Wie sieht $c(t)$ aus?",
+   "antwort": "**0. Ordnung:** $\\dfrac{dc}{dt}=-k_0$, also $c=c_0-k_0t$. Gerade, nach $c_0/k_0$ ist alles weg.\n\n**1. Ordnung:** $\\dfrac{dc}{dt}=-k_1c$, also $c=c_0e^{-k_1t}$. Nie ganz null.\n\n**2. Ordnung:** $\\dfrac{dc}{dt}=-k_2c^2$, also $\\dfrac1c=\\dfrac1{c_0}+k_2t$. Wird immer zäher.\n\n**An der Einheit erkennst du die Ordnung:**\n\n- $k_0$ in mol/(m³ s)\n- $k_1$ in 1/s\n- $k_2$ in m³/(mol s)\n\nBei 0. Ordnung aufpassen: Die Formel gilt nur bis $c=0$, danach passiert nichts mehr.",
+   "info": "1. Ordnung ist der Normalfall"
+  },
+  {
+   "id": "EK135",
+   "gruppe": "Differentielle Bilanz, Quellen",
+   "frage": "Welche Flächen und Volumen gehören zum Bilanzelement bei Stab, Zylinderring und Kugelschale?",
+   "antwort": "| Element | Durchtritt | Volumen |\n|---|---|---|\n| Stab, Rohr | $A_q$ | $A_q\\,dx$ |\n| Zylinderring | $2\\pi rL$ | $2\\pi rL\\,dr$ |\n| Kugelschale | $4\\pi r^2$ | $4\\pi r^2\\,dr$ |\n\n**Seitenfläche** beim Stab: $dA_M=U\\,dx$, rund $\\pi d\\,dx$.\n\n**Taylor** bringt die zweite Seite auf die erste:\n\n$$\\dot Q(x+dx)=\\dot Q(x)+\\frac{d\\dot Q}{dx}\\,dx$$\n\nIn der Bilanz hebt sich $\\dot Q(x)$ weg, übrig bleibt $-\\dfrac{d\\dot Q}{dx}dx$.\n\n**Merke:** Beim Ring und bei der Kugel gehört $A(r)$ **mit unter die Ableitung**: $\\dfrac{d}{dr}\\big(r\\,\\vartheta'\\big)$. Genau daher kommt der Zusatzterm $\\frac1r\\vartheta'$.",
+   "fehler": [
+    "Beim Querschnitt ein $dx$ schreiben oder beim Mantel eins vergessen."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK136",
+   "gruppe": "Differentielle Bilanz, Quellen",
+   "frage": "Formel: instationäre Wärmeleitungsgleichung für Platte, Zylinder und Kugel",
+   "antwort": "$$\\frac{\\partial\\vartheta}{\\partial t}=a\\left(\\frac{\\partial^2\\vartheta}{\\partial r^2}+\\frac nr\\,\\frac{\\partial\\vartheta}{\\partial r}\\right)+\\frac{\\dot w}{\\varrho c}$$\n\n- Platte: $n=0$\n- Zylinder: $n=1$\n- Kugel: $n=2$\n\n$a=\\lambda/(\\varrho c)$ in m²/s. Für Diffusion: $\\vartheta\\to c_A$, $a\\to D_{AB}$, letzter Term $\\dot\\gamma_A$.\n\n**Rückwärts lesen:** $\\frac1r$ heißt Zylinder, $\\frac2r$ heißt Kugel. Ableitung nach $t$ heißt instationär. Ein Term ohne Ableitung ist Quelle, Senke oder seitlicher Verlust.\n\n**Stationär ohne Quelle:** linke Seite und $\\dot w$ null. Lösungen: Gerade, $\\ln r$, $1/r$.",
+   "fehler": [
+    "$n$ für „Anzahl der Dimensionen“ halten. Beim Zylinder ist es 1."
+   ],
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK137",
+   "gruppe": "Differentielle Bilanz, Quellen",
+   "frage": "DGL: Fluid strömt durch ein Rohr und verliert Wärme über die Wand",
+   "antwort": "**Element $dx$, stationär:** Enthalpie rein, Enthalpie raus, Wärme seitlich weg.\n\n$$0=-\\dot M c_p\\,\\frac{d\\vartheta}{dx}-\\alpha\\,\\pi D\\,(\\vartheta-\\vartheta_U)$$\n\nMit Quelle (Reaktion, Heizdraht) zusätzlich $+\\dot w\\,\\dfrac{\\pi D^2}4$.\n\n**Lösung ohne Quelle:**\n\n$$\\vartheta(x)=\\vartheta_U+(\\vartheta_0-\\vartheta_U)\\,e^{-\\frac{\\alpha\\pi D}{\\dot Mc_p}x}$$\n\n**Mit Wandschichten:** α durch $k$ ersetzen, bezogen auf denselben Durchmesser.\n\n**Für Stoff** (Reaktion im Rohr, Geschwindigkeit $w$): $w\\,\\dfrac{dc}{dx}=-k_1c$, also $c=c_0e^{-k_1x/w}$. Das ist die Reaktion über die Zeit, nur mit $t=x/w$.\n\nLeitung in Strömungsrichtung lässt man weg, weil die Strömung viel mehr mitnimmt.",
+   "info": "gehört aufs A4-Blatt · SoSe 16"
+  },
+  {
+   "id": "EK138",
+   "gruppe": "Rippe und Reaktion",
+   "frage": "DGL der Rippe. Wie lauten $m$ und $mL$?",
+   "antwort": "$$\\frac{d^2\\theta}{dx^2}=m^2\\,\\theta\\qquad m=\\sqrt{\\frac{\\alpha\\,U}{\\lambda\\,A_q}}$$\n\n$\\theta=\\vartheta-\\vartheta_U$, $U$: Umfang, $A_q$: Querschnitt.\n\n- **runder Stab:** $\\dfrac U{A_q}=\\dfrac4d$, also $mL=\\sqrt{\\dfrac{4\\alpha}{\\lambda d}}\\,L$\n- **dünne Platte** (Dicke δ, beide Seiten): $mL=\\sqrt{\\dfrac{2\\alpha}{\\lambda\\delta}}\\,L$\n\n**Für Stoff** (Stab gibt seitlich ab): $c''=\\dfrac{4\\beta}{d\\,D}\\,c$.\n\n**Beispiel:** Alustab λ = 200, d = 8 mm, α = 40, L = 6 cm: $m=10\\ \\mathrm{1/m}$, $mL=0{,}6$.\n\n$mL$ vergleicht: Abgabe an die Luft gegen Leitung im Metall. Klein ist gut.",
+   "fehler": [
+    "Bei der dünnen Platte 4 statt 2 einsetzen.",
+    "Durchmesser mit Radius verwechseln."
+   ],
+   "info": "auswendig und aufs A4-Blatt"
+  },
+  {
+   "id": "EK139",
+   "gruppe": "Rippe und Reaktion",
+   "frage": "Formel: Temperaturprofil der Rippe und Temperatur an der Spitze",
+   "antwort": "Spitze adiabat (Standardannahme):\n\n$$\\frac{\\theta(x)}{\\theta_0}=\\frac{\\cosh\\left[mL\\left(1-\\frac xL\\right)\\right]}{\\cosh(mL)}$$\n\n**Spitze** ($x=L$, oben steht cosh 0 = 1):\n\n$$\\vartheta_L=\\vartheta_U+\\frac{\\vartheta_0-\\vartheta_U}{\\cosh(mL)}$$\n\n**Beispiel:** $mL=0{,}6$, Fuß 90 °C, Luft 20 °C: $\\vartheta_L=20+70\\cdot0{,}844=79$ °C.\n\n**Umgekehrt** (Länge für eine Spitzentemperatur, Fehler einer Tauchhülse): $mL=\\mathrm{arcosh}\\dfrac{\\theta_0}{\\theta_L}$.\n\n**Randbedingungen dazu:** $\\vartheta(0)=\\vartheta_0$ (1. Art) und $\\dfrac{d\\vartheta}{dx}\\Big|_L=0$ (2. Art).",
+   "info": "gehört aufs A4-Blatt"
+  },
+  {
+   "id": "EK140",
+   "gruppe": "Rippe und Reaktion",
+   "frage": "Formel: Wärmestrom einer Rippe. Warum muss sie aufs Blatt?",
+   "antwort": "$$\\begin{aligned}\\dot Q_R&=\\lambda A_q\\,m\\,\\theta_0\\,\\tanh(mL)\\\\&=\\sqrt{\\alpha U\\lambda A_q}\\;\\theta_0\\,\\tanh(mL)\\end{aligned}$$\n\n**Sie fehlt im Klausuranhang.** Auch im Beispiel-Spicker auf ISIS steht sie nicht. Unbedingt selbst aufschreiben.\n\n**Herkunft:** Alles, was die Rippe abgibt, muss am Fuß hineinfließen: $\\dot Q_R=-\\lambda A_q\\,\\vartheta'(0)$. Profil ableiten, $x=0$ einsetzen, fertig.\n\n**Beispiel:** λ = 200, d = 8 mm, $m$ = 10 1/m, $mL$ = 0,6, $\\theta_0$ = 70 K: $\\dot Q_R=3{,}78$ W.\n\n**Sehr lang** ($mL>3$): $\\tanh\\to1$, die Länge fällt aus der Formel heraus.",
+   "info": "A4-Blatt, fehlt im Anhang"
+  },
+  {
+   "id": "EK141",
+   "gruppe": "Rippe und Reaktion",
+   "frage": "Formel: Rippenwirkungsgrad. Was bedeutet er?",
+   "antwort": "$$\\eta_R=\\frac{\\dot Q_R}{\\dot Q_{\\text{max}}}=\\frac{\\bar\\vartheta_R-\\vartheta_U}{\\vartheta_0-\\vartheta_U}=\\frac{\\tanh(mL)}{mL}$$\n\n$\\dot Q_{\\text{max}}=\\alpha A_R\\,\\theta_0$: So viel gäbe die Rippe ab, wenn sie überall so heiß wäre wie am Fuß.\n\n| $mL$ | $\\eta_R$ |\n|---|---|\n| 0,5 | 0,92 |\n| 1 | 0,76 |\n| 2 | 0,48 |\n| 3 | 0,33 |\n| 5 | 0,20 |\n\n**Beispiel:** $mL=0{,}6$: $\\eta_R=0{,}895$, $\\dot Q_{\\text{max}}=4{,}22$ W, also $\\dot Q_R=3{,}78$ W.\n\nFür große $mL$ ist $\\eta_R\\approx1/(mL)$.",
+   "fehler": [
+    "tanh im Taschenrechner über die Taste hyp, nicht tan."
+   ],
+   "info": "auswendig und aufs A4-Blatt"
+  },
+  {
+   "id": "EK142",
+   "gruppe": "Rippe und Reaktion",
+   "frage": "Formel: Wärmestrom einer Fläche mit N Rippen",
+   "antwort": "$$\\dot Q=\\alpha\\Big[\\underbrace{A_0-N A_{0R}}_{\\text{freie Fläche}}+\\underbrace{N\\,\\eta_R\\,A_R}_{\\text{Rippen}}\\Big](\\vartheta_0-\\vartheta_U)$$\n\n- $A_0$: Grundfläche ohne Rippen\n- $A_{0R}$: Fußfläche einer Rippe (geht verloren), rund $\\pi d^2/4$\n- $A_R$: Oberfläche einer Rippe, rund $\\pi dL$\n\n**Beispiel:** 1 m² mit 500 Stäben (d = 8 mm, L = 6 cm, $\\eta_R$ = 0,895), α = 40, 70 K:\n\n- ohne Rippen: 2800 W\n- mit Rippen: 4619 W, also Faktor 1,65\n\n**Anzahl gesucht:** nach $N$ auflösen und aufrunden.",
+   "fehler": [
+    "$\\eta_R$ auch auf die freie Fläche anwenden. Dort ist er 1."
+   ],
+   "info": "gehört aufs A4-Blatt · Tutorium 13"
+  },
+  {
+   "id": "EK143",
+   "gruppe": "Rippe und Reaktion",
+   "frage": "Formeln: Schicht mit Reaktion 1. Ordnung (Biofilm, Schlamm): Ha, Profil, umgesetzte Menge",
+   "antwort": "Oberfläche bei $y=0$ mit $c_0$, dichter Boden bei $y=L$:\n\n$$Ha=L\\sqrt{\\frac{k_1}D}\\qquad\\frac{c}{c_0}=\\frac{\\cosh\\left[Ha\\left(1-\\frac yL\\right)\\right]}{\\cosh(Ha)}$$\n\n$$\\dot n_A(0)=\\frac{D\\,Ha}{L}\\,c_0\\,\\tanh(Ha)$$\n\nNutzungsgrad: $\\eta_T=\\dfrac{\\tanh(Ha)}{Ha}$, also $\\dot N=\\eta_T\\,k_1c_0\\,V$.\n\n**Es sind die Rippenformeln** mit $Ha$ statt $mL$.\n\n**Beispiel:** $k_1$ = 0,01 1/s, $D=10^{-9}$ m²/s, $L$ = 0,3 mm, $c_0$ = 4 mol/m³: $Ha=0{,}95$, $\\eta_T=0{,}78$, $\\dot n=9{,}4\\cdot10^{-6}$ mol/(m² s).",
+   "fehler": [
+    "Die Formelsammlung schreibt einen Vorfaktor $D/L^2$. Der passt nur zur Ableitung nach $y/L$. Mit $dc/dy$ ist es $D/L$."
+   ],
+   "info": "gehört aufs A4-Blatt · Tutorium 12"
+  },
+  {
+   "id": "EK144",
+   "gruppe": "Rippe und Reaktion",
+   "frage": "Formel: sehr dicke Schicht mit Reaktion. Wie tief kommt der Stoff?",
+   "antwort": "$$c=c_0\\,e^{-y\\sqrt{k_1/D}}\\qquad\\dot n_0=c_0\\sqrt{k_1D}$$\n\n**Eindringtiefe:**\n\n- $\\sqrt{D/k_1}$: noch 37 % da\n- $3\\sqrt{D/k_1}$: noch 5 % da\n\n**Beispiel:** $k_1$ = 0,01 1/s, $D=10^{-9}$ m²/s: 37 % nach 0,32 mm, 5 % nach rund 0,9 mm.\n\n**Was passiert bei halber Randkonzentration?** Gleiche Tiefe, halber Strom. Die Tiefe hängt nur von $D$ und $k_1$ ab.\n\n**Wann gilt das?** Ab $Ha>3$. Dann merkt der Stoff den Boden nicht mehr. Dickere Schicht bringt nichts.",
+   "info": "gehört aufs A4-Blatt · Tutorium 12"
+  },
+  {
+   "id": "EK145",
+   "gruppe": "Differentielle Bilanz, Quellen",
+   "frage": "Formel: Temperaturprofil in einem Körper mit gleichmäßiger Quelle $\\dot w$",
+   "antwort": "**Platte, Zylinder, Kugel, symmetrisch gekühlt** ($n$ = 0, 1, 2; $R$: halbe Dicke bzw. Radius):\n\n$$\\vartheta(r)=\\vartheta_U+\\frac{\\dot wR}{(1+n)\\alpha}+\\frac{\\dot w\\,(R^2-r^2)}{2(1+n)\\lambda}$$\n\nMitte am heißesten, Parabel. Der erste Zusatz ist der Sprung in der Grenzschicht, der zweite die Leitung im Körper.\n\n**Rohrwand, innen $\\vartheta_1$ bei $r_1$, außen isoliert bei $r_2$:**\n\n$$\\vartheta=\\vartheta_1+\\frac{\\dot w}{2\\lambda}\\left[r_2^2\\ln\\frac r{r_1}+\\frac{r_1^2-r^2}2\\right]$$\n\n**Weg dorthin:** $\\dfrac{d}{dr}(r\\vartheta')=-\\dfrac{\\dot w r}\\lambda$, zweimal integrieren, Konstanten aus $\\vartheta'(r_2)=0$ und $\\vartheta(r_1)=\\vartheta_1$.\n\n**Probe:** Außen muss der erzeugte Strom ankommen, $\\dot w V=\\dot qA$.",
+   "info": "gehört aufs A4-Blatt · WiSe 18/19"
+  },
+  {
+   "id": "EK146",
+   "gruppe": "Instationär",
+   "frage": "Formel: Kurzzeitlösung bei plötzlich fester Randtemperatur (1. Art), nach $t$ umgestellt",
+   "antwort": "$$\\frac{\\vartheta(x,t)-\\vartheta_0}{\\vartheta_S-\\vartheta_0}=\\mathrm{erfc}\\,\\xi\\qquad\\xi=\\frac{x}{2\\sqrt{a\\,t}}$$\n\n**Nach der Zeit umgestellt (steht nicht im Anhang):**\n\n$$t=\\frac{(x/\\xi)^2}{4\\,a}$$\n\n**So gehst du vor:** linke Seite ausrechnen → in Tabelle 1 das passende ξ suchen (nächster Wert, nicht interpolieren) → $t$.\n\n**Beispiel:** Gemüse, $a=1{,}4\\cdot10^{-7}$ m²/s, 4 °C, Oberfläche plötzlich 100 °C. Wann sind es 54,4 °C in 4 mm Tiefe? Links 0,525, also ξ = 0,45:\n\n$$t=\\frac{(0{,}004/0{,}45)^2}{4\\cdot1{,}4\\cdot10^{-7}}=141\\ \\mathrm s$$\n\nFür Stoff: $c_A$ statt ϑ, $D_{AB}$ statt $a$.",
+   "fehler": [
+    "ξ für die Temperatur nehmen. Erst rückwärts in der Tabelle suchen.",
+    "Den Faktor 2 im Nenner vergessen."
+   ],
+   "info": "Anhang · Umstellung aufs Blatt"
+  },
+  {
+   "id": "EK147",
+   "gruppe": "Instationär",
+   "frage": "Formel: Kurzzeitlösung mit Wärmeübergang (3. Art), Temperatur an der Oberfläche",
+   "antwort": "Im Anhang steht die volle Formel. **Am Rand ($x=0$) bleibt übrig:**\n\n$$\\vartheta^+=1-e^{t^+}\\,\\mathrm{erfc}\\sqrt{t^+}\\qquad t^+=\\frac{a\\,t}{(\\lambda/\\alpha)^2}$$\n\n$\\vartheta^+=\\dfrac{\\vartheta-\\vartheta_0}{\\vartheta_U-\\vartheta_0}$ (läuft von 0 nach 1).\n\n**Beispiel:** $a=4\\cdot10^{-7}$, λ = 0,8, α = 20, 10 min: $t^+=0{,}15$, $\\vartheta^+=0{,}32$. Die Oberfläche hat erst ein Drittel des Weges geschafft.\n\n**Mit Zusatzschicht** (Becherwand, Schnee, Folie): α durch\n\n$$k=\\left(\\frac1\\alpha+\\frac\\delta\\lambda\\right)^{-1}$$\n\nersetzen, überall, auch in Bi.",
+   "fehler": [
+    "$t^+$ hier mit $\\lambda/\\alpha$ als Länge, bei der Langzeitlösung mit $R$. Nicht mischen."
+   ],
+   "info": "Anhang · Rand aufs Blatt"
+  },
+  {
+   "id": "EK148",
+   "gruppe": "Instationär",
+   "frage": "Formel: eingedrungene Menge und Randstrom bei fester Randtemperatur oder -konzentration",
+   "antwort": "**Menge je Fläche bis zur Zeit $t$:**\n\n$$n_A=2(c_S-c_0)\\sqrt{\\frac{D\\,t}\\pi}$$\n\n$$q=2(\\vartheta_S-\\vartheta_0)\\,b\\sqrt{\\frac t\\pi}$$\n\n**Strom am Rand zur Zeit $t$:**\n\n$$\\dot q=\\frac{b\\,(\\vartheta_S-\\vartheta_0)}{\\sqrt{\\pi t}}\\qquad b=\\sqrt{\\lambda\\varrho c}$$\n\n**Beispiel:** $c_S-c_0$ = 50 mol/m³, $D=10^{-9}$ m²/s, 1 h: $n_A=0{,}107$ mol/m².\n\n**Was sie sagen:** Die Menge wächst nur mit $\\sqrt t$, weil der Strom mit $1/\\sqrt t$ nachlässt. Vierfache Zeit bringt doppelt so viel.\n\n**Achtung:** $n_A$ und $q$ sind Mengen (mol/m², J/m²), ohne Punkt.",
+   "info": "gehört aufs A4-Blatt · 2× gefragt"
+  },
+  {
+   "id": "EK149",
+   "gruppe": "Instationär",
+   "frage": "Formel: Langzeitlösung für die Zeit, mit $f$ für Platte, Zylinder, Kugel",
+   "antwort": "$$\\vartheta^+=C_1\\,f(\\mu_1r^+)\\,e^{-\\mu_1^2t^+}\\qquad\\vartheta^+=\\frac{\\vartheta-\\vartheta_U}{\\vartheta_0-\\vartheta_U}$$\n\n$$\\boxed{t=-\\frac{R^2}{a\\,\\mu_1^2}\\;\\ln\\frac{\\vartheta^+}{C_1\\,f}}$$\n\n| Geometrie | $f$ | Mitte |\n|---|---|---|\n| Platte | $\\cos(\\mu_1r^+)$ | 1 |\n| Zylinder | $J_0(\\mu_1r^+)$ | 1 |\n| Kugel | $\\dfrac{\\sin(\\mu_1r^+)}{\\mu_1r^+}$ | **1** |\n\n$\\mu_1$, $C_1$ aus Tabelle 2 mit $Bi=\\alpha R/\\lambda$. Taschenrechner auf **Bogenmaß**.\n\n**Beispiel:** Kugel $R$ = 2 cm, Bi = 2 ($\\mu_1$ = 2,029, $C_1$ = 1,479), Mitte auf $\\vartheta^+=0{,}4$, $a=1{,}4\\cdot10^{-7}$: $t=908$ s. $t^+=0{,}32>0{,}2$, also gültig.",
+   "fehler": [
+    "Bei der Kugelmitte 0 oder $\\mu_1$ für $f$ einsetzen. Es ist der Grenzwert 1.",
+    "Das Quadrat bei $\\mu_1$ vergessen."
+   ],
+   "info": "Reihe im Anhang, Umstellung nicht"
+  },
+  {
+   "id": "EK150",
+   "gruppe": "Instationär",
+   "frage": "Formel: mittlere Temperatur und übertragene Wärme bei der Langzeitlösung. Wozu ist $D_1$?",
+   "antwort": "Im Anhang steht die Spalte $D_1$ **ohne Erklärung**. Sie gehört zur mittleren Temperatur:\n\n$$\\bar\\vartheta^+=D_1\\,e^{-\\mu_1^2t^+}$$\n\n**Aufgenommene oder abgegebene Wärme:**\n\n$$Q=Mc\\,(\\vartheta_U-\\vartheta_0)\\,(1-\\bar\\vartheta^+)$$\n\n**Beispiel:** Kugel $R$ = 2 cm, Bi = 2, $t^+$ = 0,32, $D_1$ = 0,953: $\\bar\\vartheta^+=0{,}258$. Der Körper hat 74 % der maximal möglichen Wärme aufgenommen. In der Mitte sind es erst 60 % des Temperaturwegs.\n\n**Stoff genauso:** $\\bar c^+=D_1e^{-\\mu_1^2t^+}$.",
+   "fehler": [
+    "Die Wärme aus der Steigung am Rand über die Zeit integrieren. Das erste Reihenglied ist bei kleinen Zeiten falsch, das Ergebnis wird viel zu klein."
+   ],
+   "info": "D₁-Formel aufs A4-Blatt"
+  }
+ ]
+}

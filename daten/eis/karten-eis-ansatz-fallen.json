@@ -1,0 +1,267 @@
+{
+ "art": "karten",
+ "id": "eis-ansatz-fallen",
+ "name": "Welcher Ansatz? Fallen",
+ "reihenfolge": 5,
+ "standard": true,
+ "karten": [
+  {
+   "id": "EK301",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Ein Körper wird plötzlich in ein anderes Fluid gelegt. Nach welchem Schema entscheidest du: durchmischt, Kurzzeit oder Langzeit?",
+   "antwort": "**Drei Fragen in dieser Reihenfolge:**\n\n1. **Ist $Bi=\\alpha R/\\lambda<0{,}1$?** (oder steht „Temperatur im Körper überall gleich“ da)\n → **durchmischt**, $\\vartheta^+=e^{-t/\\tau}$\n\n2. **Merkt die Mitte (oder die Rückseite) noch nichts?** $\\xi=x/(2\\sqrt{at})>1{,}8$\n → **Kurzzeit**, erfc\n\n3. **Ist $t^+=at/R^2>0{,}2$?**\n → **Langzeit**, $\\mu_1$ und $C_1$ aus Tabelle 2\n\n**Ist $t$ selbst gesucht,** rechne mit der Formel, die zur Frage passt, und prüfe hinterher: Frage nach einer dünnen Schicht am Rand → Kurzzeit. Frage nach der Mitte → Langzeit.\n\nDazwischen (etwa $t^+$ von 0,08 bis 0,2) ist keine ganz genau. In der Klausur liegt man fast nie dort.",
+   "pflicht": [
+    "Bi prüfen",
+    "Gültigkeit hinterher prüfen"
+   ],
+   "info": "Kernentscheidung in Teil 2"
+  },
+  {
+   "id": "EK302",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "„Wann hat die Mitte des Knödels 75 °C erreicht?“ Welcher Ansatz, welche Schritte?",
+   "antwort": "**Langzeitlösung für die Kugel, $r^+=0$.** Die Frage nach der Mitte heißt: Die Wärme ist schon durch den ganzen Körper gelaufen.\n\n1. $Bi=\\alpha R/\\lambda$ → $\\mu_1$, $C_1$ (nächster Tabellenwert)\n2. $\\vartheta^+=\\dfrac{75-\\vartheta_U}{\\vartheta_0-\\vartheta_U}$\n3. Mitte: Faktor $\\sin z/z=1$\n4. $t=-\\dfrac{R^2}{a\\mu_1^2}\\ln\\dfrac{\\vartheta^+}{C_1}$\n5. Prüfen: $t^+>0{,}2$\n\n**Stünde da „gleich warm im ganzen Knödel“ oder Bi < 0,1,** wäre es eine einfache Energiebilanz.",
+   "pflicht": [
+    "Geometrie und Stelle",
+    "Prüfung von $t^+$"
+   ],
+   "info": "6 von 10 Klausuren"
+  },
+  {
+   "id": "EK303",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "„Wie dick ist die Schicht, die nach 20 s über 60 °C warm ist?“ Welcher Ansatz?",
+   "antwort": "**Kurzzeitlösung.** Wörter wie „dünne Randschicht“, „nach wenigen Sekunden“, „wie tief“, „Haut, Schale, Kruste“ sagen: Die Störung ist noch am Rand.\n\n1. Randbedingung bestimmen: Oberfläche sofort auf Badtemperatur → 1. Art; Wärmeübergang gegeben → 3. Art; Strom gegeben → 2. Art.\n2. Linke Seite $\\dfrac{\\vartheta-\\vartheta_0}{\\vartheta_S-\\vartheta_0}$ ausrechnen.\n3. ξ aus der Tabelle.\n4. $x=2\\xi\\sqrt{at}$ oder $t=\\dfrac{(x/\\xi)^2}{4a}$.\n5. **Mitte prüfen:** erfc dort ≈ 0?\n\n**Auch bei Kugeln erlaubt**, solange die Schicht dünn gegen den Radius ist. Diesen Satz hinschreiben, er gibt den Begründungspunkt.",
+   "pflicht": [
+    "Verfahren begründet",
+    "Mitte geprüft und kommentiert"
+   ],
+   "info": "SoSe 25 · 12 P"
+  },
+  {
+   "id": "EK304",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "„Wann ist der Tee auf 50 °C abgekühlt?“ Welcher Ansatz?",
+   "antwort": "**Integrale Energiebilanz**, denn eine gerührte oder durchmischte Flüssigkeit hat überall dieselbe Temperatur.\n\n1. Grenze um den Tee, alle Verluste als Pfeile.\n2. $Mc\\dfrac{d\\vartheta}{dt}=-kA(\\vartheta-\\vartheta_U)$ (dazu Dampf, Sonne, Heizung)\n3. Trennung der Variablen oder $\\theta=\\vartheta-\\vartheta_U$ einsetzen.\n4. $t=\\tau\\ln\\dfrac{\\vartheta_0-\\vartheta_U}{\\vartheta-\\vartheta_U}$\n\n**Signalwörter:** „ideal durchmischt“, „örtlich konstant“, „gut gerührt“, „dünnwandig und gut leitend“.\n\n**Dieselben Schritte** lösen: Salz auswaschen, Reaktor anfahren, Akku kühlen, Holz trocknen, Tank leeren.",
+   "pflicht": [
+    "Bilanz mit Skizze",
+    "Verfahren genannt"
+   ],
+   "info": "in jeder Klausur in einer Form"
+  },
+  {
+   "id": "EK305",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "„Mit welcher Temperatur kommt das Wasser am Ende der Leitung an?“ Zwei mögliche Wege?",
+   "antwort": "**Weg 1: Formel für konstante Umgebung**\n\n$$\\vartheta''=\\vartheta_U+(\\vartheta'-\\vartheta_U)\\,e^{-kA/\\dot C}$$\n\nSchnell. $kA$ vorher aus den Widerständen.\n\n**Weg 2: Differentielle Bilanz** am Rohrstück $dx$, dann Trennung der Variablen. Führt auf dieselbe Formel. Nötig, wenn „Leiten Sie her“ dasteht oder ein zusätzlicher Term dabei ist (Quelle, Strahlung).\n\n**Was nicht geht:** Integrale Bilanz mit einer einzigen Temperatur für das ganze Rohr. Die Temperatur ändert sich ja unterwegs.\n\n**Wärmeübertrager-Sicht:** Das Erdreich ist ein Strom mit $\\dot C=\\infty$. Also $P_1=1-e^{-NTU_1}$.",
+   "info": "SoSe 18 · 10 P"
+  },
+  {
+   "id": "EK306",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Woran erkennst du, ob eine integrale oder eine differentielle Bilanz verlangt ist?",
+   "antwort": "**Will ich eine Zahl oder einen Verlauf?**\n\n**Integral** (ganzer Behälter): gesucht ist ein Wert für das ganze System.\n\n- „durchmischt“, „im Behälter“, Füllstand, Austritt eines Rührkessels\n- Ergebnis: DGL in der **Zeit** oder nur eine Gleichung\n\n**Differentiell** (dünne Scheibe, Ring, Schale): die Größe ändert sich **im Ort**.\n\n- „Verlauf“, „Profil“, „entlang des Rohrs“, „an der Spitze“\n- Ergebnis: DGL im **Ort**\n\n**Welche Scheibe?** Immer senkrecht zu der Richtung schneiden, in der sich etwas ändert:\n\n- Stab, Rohrströmung: Scheibe $dx$\n- Rohrwand radial: Ring $dr$\n- Kugel: Schale $dr$",
+   "pflicht": [
+    "Element passt zur Geometrie"
+   ],
+   "info": "SoSe 25 · 10 P"
+  },
+  {
+   "id": "EK307",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "„Feuchter Stoff steht in trockener Luft.“ Welche Bausteine brauchst du der Reihe nach?",
+   "antwort": "1. **Vorgang nennen:** einseitige Diffusion, Luft wird nicht transportiert.\n2. $c=\\dfrac{p}{\\tilde RT}$, $\\tilde x_1=\\dfrac{p_{\\text{sat}}}p$, $\\tilde x_2$ der Umgebung\n3. $\\dot n_A=\\dfrac{cD}{\\Delta y}\\ln\\dfrac{1-\\tilde x_2}{1-\\tilde x_1}$\n\n**Steht β statt einer Schichtdicke da:** $\\dot n_A=\\beta(c_1-c_2)$.\n\n4. $\\dot M=\\dot n_A\\tilde M A$\n5. **Was ist dann gefragt?**\n - Zeit bis trocken, Strom konstant: $t=M/\\dot M$\n - Strom hängt vom Rest ab: Bilanz → e-Funktion\n - Kühlung: $\\dot H=\\dot M\\,\\Delta h_{lv}$, weiter in die Energiebilanz\n\nDanach wechselt die Aufgabe oft komplett das Thema. Nicht irritieren lassen, der erste Teil liefert nur **eine** Zahl.",
+   "info": "4 von 10 Klausuren in Teil 2"
+  },
+  {
+   "id": "EK308",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Wärmeübertrager: Wann rechnest du mit $\\Delta\\bar\\vartheta_{\\text{log}}$, wann mit $P$ und $NTU$?",
+   "antwort": "**Zähle die bekannten Temperaturen.**\n\n**Alle vier bekannt** (oder über die Bilanz sofort ausrechenbar) → $\\Delta\\bar\\vartheta_{\\text{log}}$. Gesucht ist die Fläche, $kA$ oder die Länge. Das heißt **Auslegung**.\n\n**Nur die Eintrittstemperaturen bekannt**, $kA$ gegeben → $P$-$NTU$-Formel oder Kennfeld. Das heißt **Nachrechnung**.\n\n**Kein reiner Gegenstrom** (Kreuzstrom, Platten, Rohrbündel) → zusätzlich $F$ aus dem Kennfeld.\n\n**Erster Schritt ist immer gleich:** $\\dot C_1$ und $\\dot C_2$ ausrechnen und vergleichen. Danach fehlende Temperatur aus $\\dot Q=\\dot C_1\\Delta\\vartheta_1=\\dot C_2\\Delta\\vartheta_2$.",
+   "info": "4 von 10 Klausuren, SoSe 25"
+  },
+  {
+   "id": "EK309",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Wie liest du ein Wärmeübertrager-Kennfeld ab?",
+   "antwort": "1. $\\dot C_1$, $\\dot C_2$ ausrechnen. **Index wählen:** der Strom mit dem **kleineren** $\\dot C$, dann ist $R_i\\le1$.\n2. $P_i=\\Delta\\vartheta_i/(\\vartheta_1'-\\vartheta_2')$ und $R_i$ ausrechnen.\n3. Im Kennfeld: auf der $P_i$-Achse starten, bis zur Linie von $R_i$ (Strahl durch den Ursprung).\n4. Am Schnittpunkt **zwei** Dinge ablesen: $NTU_i$-Kurve und $F$-Kurve.\n5. $kA=NTU_i\\cdot\\dot C_i$, derselbe Index!\n\n**Nachsehen:** Welcher Strom heißt im Diagramm 1? Oft ist es der im Rohr, nicht der heiße.\n\n**Bei $R=1$:** Winkelhalbierende.\n\n**Gegenprobe:** $A=\\dot Q/(kF\\Delta\\bar\\vartheta_{\\text{log}})$ muss ungefähr dieselbe Fläche geben.",
+   "pflicht": [
+    "kleineres $\\dot C$ als Index",
+    "NTU und F am selben Punkt"
+   ],
+   "fehler": [
+    "NTU des einen mit $\\dot C$ des anderen malnehmen."
+   ],
+   "info": "3× in Teil 2 · zuletzt SoSe 25"
+  },
+  {
+   "id": "EK310",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "„Stellen Sie die DGL auf und nennen Sie ein Lösungsverfahren.“ Welches Verfahren gehört wohin?",
+   "antwort": "| DGL | Verfahren |\n|---|---|\n| $\\theta'=-\\theta/\\tau$ | Trennung der Variablen |\n| $c'=-kc+b$ ($b$ konstant) | Trennung oder Substitution $c-c_{\\text{stat}}$ |\n| $c'+a\\,c=g(t)$ | homogen + partikulär, Variation der Konstanten |\n| $\\theta''=m^2\\theta$ | Ansatz $e^{\\lambda x}$, charakteristisches Polynom |\n| $(r\\vartheta')'=-\\dot wr/\\lambda$ | zweimal direkt integrieren |\n| $\\vartheta_t=a\\,\\vartheta_{xx}$, endlich | Separationsansatz |\n| $\\vartheta_t=a\\,\\vartheta_{xx}$, halbunendlich | Laplace, erfc |\n\n**In der Klausur** reicht oft genau dieser Name plus ein Halbsatz: „linear, 1. Ordnung, inhomogen, konstante Koeffizienten, lösbar durch Variation der Konstanten.“\n\nLösen musst du nur, wenn es dasteht.",
+   "pflicht": [
+    "Ordnung, linear, homogen oder nicht",
+    "Verfahren"
+   ],
+   "info": "SoSe 25 · 1–2 P"
+  },
+  {
+   "id": "EK311",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Ein Reaktor hat einen Rücklauf vom Ablauf zum Zulauf. Was ändert der Rücklauf an der Ablaufkonzentration?",
+   "antwort": "**Bei idealer Durchmischung nichts.**\n\nLege die Bilanzgrenze um die **ganze** Anlage. Dann schneidet sie den Rücklauf gar nicht:\n\n$$0=\\dot V(c_{\\text{zu}}-c_{\\text{ab}})-k_1c_{\\text{ab}}V$$\n\n$$c_{\\text{ab}}=\\frac{c_{\\text{zu}}}{1+k_1V/\\dot V}$$\n\n**Was sich ändert:** Die Konzentration **am Eintritt** in den Kessel sinkt (verdünnt durch den Rücklauf), dafür strömt mehr hindurch. Beides hebt sich auf.\n\n**Rücklaufstrom berechnen** (wenn die Eintrittskonzentration vorgegeben ist): kleine Grenze um den **Mischpunkt**:\n\n$$\\dot Vc_{\\text{zu}}+\\dot V_Rc_{\\text{ab}}=(\\dot V+\\dot V_R)\\,c_{\\text{ein}}$$\n\n**Merke:** Innere Ströme verschwinden durch geschickte Wahl der Grenze.",
+   "pflicht": [
+    "Gesamtbilanz ohne Rücklauf"
+   ],
+   "info": "WiSe 15/16 · 17 P"
+  },
+  {
+   "id": "EK312",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Die Konzentration im Ablauf ist zu hoch. An welchen Größen kannst du drehen? Begründe.",
+   "antwort": "$$c_{\\text{stat}}=\\frac{c_{\\text{zu}}}{1+k_1V/\\dot V}$$\n\n**Kleiner wird $c$ durch:**\n\n- **größeres Volumen $V$:** längere Verweilzeit\n- **kleineren Durchsatz $\\dot V$:** längere Verweilzeit\n- kleineres $c_{\\text{zu}}$ (verdünnen, vorreinigen)\n- größeres $k_1$ (wärmer, Katalysator), falls das erlaubt ist\n\n**Entscheidend ist $V/\\dot V$**, die mittlere Aufenthaltszeit, verglichen mit $1/k_1$.\n\n**Was nichts bringt:** schneller rühren (schon ideal durchmischt), Rücklauf.\n\n**So schreibst du es:** „Durch kleineren Volumenstrom steigt die Verweilzeit, es reagiert mehr A, die Konzentration sinkt.“ Größe + Richtung + Grund.",
+   "pflicht": [
+    "Größe, Richtung, Begründung über die Verweilzeit"
+   ],
+   "info": "SoSe 25 · 2 P"
+  },
+  {
+   "id": "EK313",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Ein Rohr wird gedämmt. Wann musst du prüfen, ob die Dämmung den Verlust sogar erhöht?",
+   "antwort": "**Bei dünnen Rohren und Kabeln mit schlechtem Wärmeübergang außen.** Vergleiche:\n\n$$r_{\\text{krit}}=\\frac{\\lambda_{\\text{Iso}}}{\\alpha_a}$$\n\n- λ = 0,04 und α = 10: $r_{\\text{krit}}$ = 4 mm. Fast jedes Rohr ist dicker, Dämmen hilft.\n- λ = 0,2 (Kunststoff, Gummi) und α = 8: $r_{\\text{krit}}$ = 25 mm. Ein dünnes Kabel wird durch die Hülle **besser** gekühlt.\n\n**Entscheidung:** $r_{\\text{Rohr}}$ größer als $r_{\\text{krit}}$ → jede Schicht spart. Kleiner → erst schlechter, ab einer größeren Dicke wieder besser.\n\n**Ebene Wand:** Dieses Problem gibt es nicht, weil die Fläche nicht mitwächst.",
+   "pflicht": [
+    "Vergleich $r_{\\text{Rohr}}$ mit $r_{\\text{krit}}$"
+   ],
+   "info": "Tutorium 5"
+  },
+  {
+   "id": "EK314",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Ein Becher mit dicker Wand steht im kalten Bad, innen gefriert etwas. Was machst du mit der Becherwand in einer instationären Rechnung?",
+   "antwort": "**Wand und äußerer Übergang zu einem $k$ zusammenfassen** und überall α dadurch ersetzen:\n\n$$k=\\left(\\frac1\\alpha+\\frac{\\delta_W}{\\lambda_W}\\right)^{-1}$$\n\nDann ist es wieder eine normale Randbedingung 3. Art:\n\n$$Bi=\\frac{k\\,R}{\\lambda}\\qquad t^+=\\frac{at}{(\\lambda/k)^2}\\ \\text{(Kurzzeit)}$$\n\n**Erlaubt**, wenn die Wand selbst kaum Wärme speichert (dünn, stationäres Profil in der Wand).\n\n**Gleiches Muster:** Schnee auf dem Boden, Folie um Lebensmittel, Deckschicht, Verpackung.\n\nDie Temperatur, die du damit am Rand ausrechnest, ist die des **Körpers** an der Wandinnenseite, nicht die Außentemperatur.",
+   "pflicht": [
+    "$k$ statt α in Bi und $t^+$"
+   ],
+   "fehler": [
+    "$k$ in Bi, aber α in $t^+$ benutzen."
+   ],
+   "info": "WiSe 16/17 · 20 P"
+  },
+  {
+   "id": "EK315",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Ein Gerät wird eingeschaltet, erreicht eine Endtemperatur und wird wieder ausgeschaltet. Wie teilst du die Aufgabe auf?",
+   "antwort": "**In drei Abschnitte, jeder mit derselben Bilanz:**\n\n1. **Aufheizen:** Endwert $\\vartheta^*=\\vartheta_U+P/(kA)$, Verlauf $\\vartheta=\\vartheta^*+(\\vartheta_0-\\vartheta^*)e^{-t/\\tau}$\n2. **Stationär:** Ableitung null, $P=kA(\\vartheta^*-\\vartheta_U)$\n3. **Abkühlen:** $P=0$, Start bei $\\vartheta^*$, Endwert $\\vartheta_U$, **gleiches τ**\n\n**Oberflächentemperatur** zu jeder Zeit über den Teilwiderstand:\n\n$$\\vartheta_{Ob}=\\vartheta_U+\\frac{kA(\\vartheta-\\vartheta_U)}{\\alpha A}$$\n\n**Zeitplan:** Stationäre Werte zuerst rechnen. Sie brauchst du als Anfangs- oder Endwert.",
+   "pflicht": [
+    "drei Phasen, gleiche Zeitkonstante"
+   ],
+   "info": "WiSe 19/20 · 18 P"
+  },
+  {
+   "id": "EK316",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "In einer Schicht wird ein Stoff verbraucht. Wann rechnest du mit cosh, wann mit $e^{-mx}$, wann ganz ohne Profil?",
+   "antwort": "$Ha=L\\sqrt{k_1/D}$ entscheidet:\n\n| Ha | Was gilt | Rechnen mit |\n|---|---|---|\n| < 0,3 | überall fast $c_0$ | $\\dot N=k_1c_0V$ |\n| 0,3 bis 3 | Profil bis zum Boden | cosh, tanh |\n| > 3 | Boden merkt nichts | $c_0e^{-mx}$, $\\dot n=c_0\\sqrt{k_1D}$ |\n\n**Rippe genauso** mit $mL$: klein → überall Fußtemperatur, groß → unendlich lang.\n\n**Wenn die Schicht in einem Behälter sitzt** (Biofilm im Reaktor): Erst $\\dot n_A$ der Schicht ausrechnen, dann als Abstrom $\\dot n_A\\,A$ in die integrale Bilanz des Behälters.",
+   "info": "Tutorium 12"
+  },
+  {
+   "id": "EK317",
+   "gruppe": "Welcher Ansatz?",
+   "frage": "Heizkörper, Hauswand, Solarkollektor: Wann musst du Strahlung mitrechnen und wie?",
+   "antwort": "**Wenn der konvektive Übergang klein ist** (ruhende Luft, α um 5) oder die Temperaturen hoch sind. $\\alpha_{\\text{Str}}$ liegt bei Raumtemperatur um 5 W/(m² K), also genauso groß wie ruhende Luft.\n\n**Drei Fälle**\n\n1. Strahlung an die Umgebung, gleiche Temperatur wie Luft: $\\alpha_{\\text{ges}}=\\alpha+\\alpha_{\\text{Str}}$\n2. Strahlung an etwas **Kälteres** (Nachthimmel): zwei getrennte Terme in der Bilanz. Die Fläche kann unter Lufttemperatur fallen (Reif bei +3 °C).\n3. Sonne: konstanter Zustrom $\\dot q_S\\,a$, wie eine Heizung.\n\n**Im Vakuum oder Luftspalt:** Strahlung **parallel** zur Leitung.\n\nMetallisch blanke Flächen (ε klein) strahlen kaum.",
+   "info": "nur Basis, selten in Teil 2"
+  },
+  {
+   "id": "EK318",
+   "gruppe": "Punkte verschenkt",
+   "frage": "Welche Skizzenfehler kosten am häufigsten Punkte?",
+   "antwort": "Skizzen werden **kriterienweise** bewertet, je Merkmal 1 Punkt. Diese fehlen oft:\n\n- **Beschriftung:** $\\vartheta_1'$, $\\vartheta_U$, $c_\\infty$, $x=0$, $L$\n- **Waagerecht** an Symmetrieebene, isolierter oder dichter Wand, Rippenspitze\n- **Auslaufen** der Grenzschicht: an der Wand steil, außen waagerecht\n- **Vergleich** aus dem Text: „soll zeigen, dass $\\alpha_i>\\alpha_a$“ heißt sichtbar verschiedene Abfälle\n- **Krümmung** im Rohr: innen steiler\n- **Knick** an der Schichtgrenze, bei Konzentrationen der **Sprung**\n- **Strömungspfeile** beim Wärmeübertrager\n\n**Vorgehen:** Feste Werte setzen → waagerechte Stücke → Kurven → Steigungen vergleichen → beschriften. Nur Kugelschreiber, kein Bleistift, kein Rot.",
+   "info": "gilt für rund 30 von 45 P"
+  },
+  {
+   "id": "EK319",
+   "gruppe": "Punkte verschenkt",
+   "frage": "Wofür gibt es in Teil 2 Punkte nur für Worte?",
+   "antwort": "In SoSe 25 waren es rund 16 von 52 Punkten für Sätze und Skizzen:\n\n- Vorgang benennen und begründen („einseitige Diffusion, weil …“)\n- Systemgrenze und Ströme einzeichnen\n- Lösungsverfahren nennen\n- Ansatz begründen („halbunendlich, weil die Mitte …“)\n- Ergebnis kommentieren („Kern bleibt roh, weil …“)\n- Vernachlässigung begründen (Flächenverhältnis)\n- Ersatzschaltbild zeichnen\n- „Was können Sie ändern?“ mit Grund\n\n**Regel:** Auch wenn die Rechnung nicht klappt, schreib diese Sätze hin. Sie sind unabhängig von der Zahl.\n\n**Satzbau, der zählt:** Aussage + weil + physikalischer Grund.",
+   "info": "SoSe 25 · rund 16 P"
+  },
+  {
+   "id": "EK320",
+   "gruppe": "Punkte verschenkt",
+   "frage": "Welche Einheitenfehler passieren am häufigsten?",
+   "antwort": "1. **Druck in bar** in $c=p/(\\tilde RT)$. Muss Pa sein.\n2. **Temperatur in °C** in $c=p/(\\tilde RT)$ oder in $T^4$. Muss K sein.\n3. **Molmasse in g/mol.** Ergebnis in g statt kg.\n4. **Achse in cm** beim Ablesen von Tangenten. α kommt um Faktor 100 falsch heraus.\n5. **l/min** nicht in m³/s umgerechnet.\n6. **kJ statt J** bei $c_p$ (4,2 kJ/(kg K) = 4200 J/(kg K)).\n7. **Durchmesser statt Radius.**\n\n**Schutz:** Bei jeder Formel einmal die Einheiten mitschreiben. $\\dot n$ muss mol/(m² s) ergeben, τ Sekunden, $kA$ W/K.\n\n**Gefühl:** Verdunstung liegt um $10^{-3}$ mol/(m² s), $c$ von Luft um 40 mol/m³.",
+   "info": "mehrere P je Klausur"
+  },
+  {
+   "id": "EK321",
+   "gruppe": "Punkte verschenkt",
+   "frage": "$k$, $kA$, $\\alpha$, $Nu$: Woran erkennst du an der Einheit, was du hast?",
+   "antwort": "| Größe | Einheit |\n|---|---|\n| α, β | W/(m² K), m/s |\n| $k$ | W/(m² K) |\n| $kA$ | **W/K** |\n| $kA/L$ | W/(m K) |\n| $R=1/(kA)$ | K/W |\n| $\\dot C$ | W/K |\n| $NTU$, Bi, Nu, F, η | keine |\n| $b$ | W√s/(m² K) |\n\n**$NTU=kA/\\dot C$** ist dimensionslos, weil beide W/K haben.\n\n**Vorsicht:** In einigen Musterlösungen ist $kA$ mit W/(m² K) beschriftet. Das ist ein Schreibfehler. Wenn ein „$kA$“ von 40 W/(m² K) angegeben ist, prüfe, ob wirklich $k$ oder $kA$ gemeint ist: Passt die Fläche noch dazu?",
+   "info": "Fehler auch in Musterlösungen"
+  },
+  {
+   "id": "EK322",
+   "gruppe": "Punkte verschenkt",
+   "frage": "Rohr: Welche Größen sind entlang des Radius konstant, welche nicht?",
+   "antwort": "**Konstant** (stationär, keine Quelle): $\\dot Q$ und $\\dot N$, also der **ganze Strom**.\n\n**Nicht konstant:** $\\dot q=\\dot Q/A$ und $\\dot n$. Sie nehmen nach außen ab, weil die Fläche wächst.\n\n$$\\dot q_i\\,r_i=\\dot q_a\\,r_a$$\n\n**Wo das schiefgeht**\n\n- $k$-Werte ohne Bezugsfläche angeben: $k_i\\ne k_a$, aber $k_iA_i=k_aA_a=kA$. Deshalb immer mit $kA$ rechnen.\n- α innen mit der Außenfläche multiplizieren oder umgekehrt.\n- $\\dot q$ an der Innenwand für die Außentemperatur benutzen.\n\n**Beispiel:** Dämmung von $r$ = 3 auf 9 cm. Außen ist $\\dot q$ nur noch ein Drittel so groß.",
+   "info": "kostet Folgefehler"
+  },
+  {
+   "id": "EK323",
+   "gruppe": "Punkte verschenkt",
+   "frage": "Was ist am Beispiel-Spicker von ISIS falsch, und was fehlt dort?",
+   "antwort": "**Falsch:** Die Biot-Zahl für Diffusion steht dort mit α. Richtig:\n\n$$Bi_D=\\frac{\\beta\\,L}{D_{AB}}$$\n\n**Es fehlen und müssen auf dein Blatt:**\n\n- ln-Formel der einseitigen Diffusion\n- Wärmestrom der Rippe $\\dot Q_R=\\lambda A_qm\\theta_0\\tanh(mL)$\n- mittlere Temperatur $\\bar\\vartheta^+=D_1e^{-\\mu_1^2t^+}$\n- nach $t$ umgestellte Formeln (Kurz- und Langzeit)\n- Gültigkeit: ξ > 1,8 und $t^+$ > 0,2\n- eingedrungene Menge $2\\Delta c\\sqrt{Dt/\\pi}$\n- Kontakttemperatur\n- $P$-$NTU$-Formeln\n- $\\frac nr$-Term für Zylinder und Kugel\n\nAlso: nicht abschreiben, sondern als Gerüst benutzen.",
+   "info": "betrifft dein A4-Blatt"
+  },
+  {
+   "id": "EK324",
+   "gruppe": "Punkte verschenkt",
+   "frage": "Jemand rechnet die Wärme einer Kartoffel aus der Randsteigung der Langzeitlösung von $t=0$ an. Warum ist das falsch?",
+   "antwort": "**Weil das erste Reihenglied am Anfang nicht stimmt.** Bei kleinen Zeiten ist der echte Wärmestrom am Rand viel größer, als das erste Glied sagt. Wer ab $t=0$ integriert, lässt genau den stärksten Teil weg.\n\nEine Musterlösung macht diesen Fehler und liegt rund 30 % zu tief.\n\n**Richtig** über die mittlere Temperatur zum **Endzeitpunkt** (dort gilt $t^+>0{,}2$):\n\n$$Q=Mc(\\vartheta_U-\\vartheta_0)\\left(1-D_1e^{-\\mu_1^2t^+}\\right)$$\n\nDas ist eine reine Bilanz: Was der Körper jetzt enthält, muss hineingeflossen sein. Wie schnell es unterwegs ging, ist egal.\n\n**Allgemein:** Mengen lieber aus Anfang und Ende bilanzieren als Ströme über die Zeit integrieren.",
+   "info": "WiSe 19/20 · Fehler in der Lösung"
+  },
+  {
+   "id": "EK325",
+   "gruppe": "Punkte verschenkt",
+   "frage": "Wie prüfst du ein Ergebnis in 20 Sekunden auf Plausibilität?",
+   "antwort": "- **Temperatur** liegt zwischen den Randwerten (Ausnahme: Quelle, Verdunstung).\n- **$\\vartheta^+$, $P$, $\\eta$, $F$** liegen zwischen 0 und 1.\n- **$k$** ist kleiner als jedes einzelne α und jedes λ/δ.\n- **$\\Delta\\bar\\vartheta_{\\text{log}}$** liegt zwischen den beiden Enddifferenzen und etwas unter ihrem Mittelwert.\n- **Zeit** mit $R^2/a$ vergleichen: Bei großem Bi kommt für die Mitte etwa das 0,2- bis 1-fache heraus.\n- **Kurve** $\\vartheta(t)$: nach τ sind 63 % geschafft.\n- **Bilanz** schließt: $\\dot Q_1=\\dot Q_2$.\n- **Kleiner Widerstand**, kleiner Temperaturabfall.\n\nPasst etwas nicht und die Zeit ist knapp: **hinschreiben**, dass das Ergebnis unplausibel ist und welcher Wert zu erwarten wäre. Das rettet manchmal einen Punkt.",
+   "info": "vor jedem Unterstreichen"
+  },
+  {
+   "id": "EK326",
+   "gruppe": "Klausurtaktik",
+   "frage": "Wie teilst du dir die Zeit in Teil 1 und Teil 2 ein?",
+   "antwort": "**Teil 1:** 60 min, 45 P → **1,3 min je Punkt.**\n\n- Eine 6-Punkte-Skizze: 8 min, danach weiter.\n- Zuerst die Standardskizzen (Wärmedurchgang, Wärmeübertrager, Verdunstungspfeile), dann die instationären Profile.\n\n**Teil 2:** 90 min, 52 P → **1,7 min je Punkt.**\n\n- 14 P: 24 min, 16 P: 28 min, 12 P: 21 min, 10 P: 17 min\n- je Aufgabe 2 bis 3 min fürs Lesen und Datenblatt einrechnen\n\n**Reihenfolge Teil 2:** mit der Aufgabe beginnen, die du kannst. Meist Wärmeübertrager oder die Bilanz mit e-Funktion.\n\n**Stopp-Regel:** Nach der geplanten Zeit zur nächsten Aufgabe. Die ersten Punkte einer neuen Aufgabe sind billiger als die letzten der alten.",
+   "info": "SoSe 25 als Maßstab"
+  },
+  {
+   "id": "EK327",
+   "gruppe": "Klausurtaktik",
+   "frage": "Du kommst bei einer Teilaufgabe nicht auf die Zahl. Was machst du?",
+   "antwort": "**Zwischeneinstieg benutzen.** Vor fast jedem zweiten Block steht: „Falls Sie … nicht berechnet haben, verwenden Sie …“\n\n1. Hinschreiben: „weiter mit Zwischeneinstieg $k$ = …“\n2. Alle folgenden Teile normal rechnen. Volle Punkte möglich.\n\n**Gibt es keinen:** Einen vernünftigen Wert annehmen und deutlich sagen: „Annahme: …“. Der Rechenweg zählt weiter.\n\n**Außerdem holen, was ohne Zahl geht:**\n\n- Skizze\n- Bilanz aufstellen\n- Formel allgemein umstellen\n- Begründungen\n\n**Nicht mischen:** Entweder mit deinem Wert weiter oder mit dem Einstieg, nicht beides in derselben Kette.",
+   "info": "steht vor jedem 2. Block"
+  },
+  {
+   "id": "EK328",
+   "gruppe": "Klausurtaktik",
+   "frage": "Was liegt der Klausur bei, was muss aufs A4-Blatt, was musst du auswendig können?",
+   "antwort": "**Klausuranhang (4 Seiten), nur instationär:** Kurzzeitlösungen 1. bis 3. Art, Reihen für Platte, Zylinder, Kugel, Tabellen erfc, ierfc, $\\mu_1$, $C_1$, $D_1$, $J_0$.\n\n**Dein A4-Blatt (beidseitig):** alles andere für Teil 2. Widerstände mit $A_m$, ln-Formel der Diffusion, Henry, Wärmeübertrager, e-Funktion mit Zusatzterm, Reaktor, Bilanzelemente, $\\frac nr$-Term, Rippe, Ha, Umstellungen nach $t$.\n\n**Auswendig (Teil 1 ganz ohne Hilfsmittel):** Fourier, Fick, α- und β-Ansatz, $R$ in Reihe und parallel, fünf Bedingungen für lineares Profil, $\\dot n_A={}^uj_A/(1-\\tilde x_A)$, Henry, $\\Delta\\bar\\vartheta_{\\text{log}}$, Bilanzschema, $mL$ und $\\eta_R$, Randbedingungen, Krümmungsregel, Analogie, $T^4$.\n\nDie frühere 22-seitige Formelsammlung ist **nicht** mehr erlaubt.",
+   "info": "Stand WiSe 26/27"
+  },
+  {
+   "id": "EK329",
+   "gruppe": "Klausurtaktik",
+   "frage": "Mit welchen Aufgaben kommst du am sichersten über die Bestehensgrenze?",
+   "antwort": "Die Grenze lag für Modul D bei rund 35 bis 38 % der Punkte. Das wären von 97 etwa 34 bis 37. Der neue Schlüssel ist unbekannt, deshalb 50 bis 55 anpeilen.\n\n**Teil 1, fast alles Zeichnen nach festen Regeln:** Wärmeübertrager, Wärmedurchgang, instationäre Profile, Rippe, Verdunstungspfeile, Henry, kurze Bilanz. In SoSe 25 waren das **alle 45** Punkte.\n\n**Teil 2, die vier besten Geschäfte:**\n\n1. Wärmeübertrager ($\\dot Q$, $k$, $\\Delta\\bar\\vartheta_{\\text{log}}$): 10 P\n2. Bilanz mit e-Funktion: 9 P\n3. Kurzzeitlösung: 8 P\n4. Differentielle Bilanz **nur aufstellen**: 8 P\n\nLangzeitlösung und Diffusion mit Zahlen kommen danach.",
+   "info": "Bestehen: rund 35–38 %"
+  },
+  {
+   "id": "EK330",
+   "gruppe": "Klausurtaktik",
+   "frage": "Auf welche Signalwörter in der Aufgabe musst du achten?",
+   "antwort": "| Im Text steht | Es bedeutet |\n|---|---|\n| „ideal durchmischt“ | ein Wert, kein Profil |\n| „stationär“ | Speicher = 0 |\n| „sehr dünn, gut leitend“ | Wandwiderstand weglassen |\n| „Oberfläche nimmt sofort … an“ | RB 1. Art |\n| „konstante Heizleistung“ | RB 2. Art |\n| „isoliert, dicht“ | Gradient 0 |\n| „mit Luft gesättigt“ | einseitige Diffusion |\n| „kondensiert bei …“ | ϑ konstant, F = 1 |\n| „sehr lang“ | Stirnflächen weglassen |\n| „Vorgang begründen“ | ein Satz mit „weil“ |\n\n**Annahmenliste abhaken:** Jede Annahme streicht einen Term oder legt eine Formel fest. Steht eine da, die du nicht benutzt hast, fehlt dir etwas.",
+   "info": "Annahmen sind Hinweise"
+  }
+ ]
+}

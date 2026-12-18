@@ -1,0 +1,219 @@
+{
+ "art": "karten",
+ "id": "dgl-fallen",
+ "name": "Typische Fallen",
+ "reihenfolge": 11,
+ "standard": true,
+ "karten": [
+  {
+   "id": "DX01",
+   "gruppe": "e-Funktion und Logarithmus",
+   "frage": "Was ist hier falsch?\n\n$$\\ln|x|=t^2+c\\;\\Rightarrow\\;x=e^{t^2}+e^{c}$$",
+   "antwort": "**Falsch:** $e^{a+b}$ ist ein **Produkt**, keine Summe.\n\n**Richtig:**\n\n$$|x|=e^{t^2+c}=e^{c}\\cdot e^{t^2}\\;\\Rightarrow\\;x=\\tilde C\\,e^{t^2}$$\n\n**Schnelltest:** $x'=2tx$ war die DGL. Setz $e^{t^2}+5$ ein: links $2t\\,e^{t^2}$, rechts $2t\\,e^{t^2}+10t$. Passt nicht.\n\n**Merke:** Bei e-Lösungen steht die Konstante **davor**, nie dahinter. Eine Konstante dahinter kommt nur von einer Störung.",
+   "info": "passiert ständig, auch in Teilrechnungen"
+  },
+  {
+   "id": "DX02",
+   "gruppe": "e-Funktion und Logarithmus",
+   "frage": "Was ist hier falsch?\n\n$$e^{x}\\,dx=2t\\,dt\\;\\Rightarrow\\;e^{x}=t^2\\;\\Rightarrow\\;x=\\ln(t^2)+C$$",
+   "antwort": "**Falsch:** Die Konstante kommt zu spät. Sie gehört **direkt nach dem Integrieren** hin.\n\n**Richtig:**\n\n$$e^x=t^2+C\\;\\Rightarrow\\;x=\\ln(t^2+C)$$\n\nMit $x(0)=0$: $1=0+C$, also $x=\\ln(t^2+1)$.\n\nMit der falschen Form gäbe es bei $t=0$ sogar $\\ln0$, also gar keine Lösung zum Anfangswert.\n\n**Merke:** Integrieren, sofort $+C$, **dann** auflösen. Am besten setzt du auch den Anfangswert schon **vor** dem Auflösen ein.",
+   "info": "Klausur: 8 von 13 mit diesem Typ"
+  },
+  {
+   "id": "DX03",
+   "gruppe": "e-Funktion und Logarithmus",
+   "frage": "Was ist hier falsch?\n\n$$x=\\ln(t^2+e)=\\ln(t^2)+\\ln e=2\\ln t+1$$",
+   "antwort": "**Falsch:** $\\ln(a+b)$ lässt sich **nicht** zerlegen. Nur Produkte: $\\ln(a\\cdot b)=\\ln a+\\ln b$.\n\n**Richtig:** $x=\\ln(t^2+e)$ ist die fertige Antwort. Stehen lassen.\n\n**Schnelltest** bei $t=0$: richtig $\\ln e=1$. Falsch: $\\ln0+1=-\\infty$.\n\n**Genauso verboten:** $\\sqrt{a+b}=\\sqrt a+\\sqrt b$ und $\\frac1{a+b}=\\frac1a+\\frac1b$.\n\n**Erlaubt:** $\\ln(e\\,t^2)=1+2\\ln t$ für $t>0$. Hier steht ein Produkt.",
+   "info": "Klausur 2022: Lösung hat genau diese Form"
+  },
+  {
+   "id": "DX04",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Was ist hier falsch?\n\n$x'=2t\\,x^2$. Trennen ergibt $x=-\\dfrac1{t^2+C}$.\n\n„Das sind alle Lösungen.“",
+   "antwort": "**Es fehlt eine:** $x(t)=0$.\n\nBeim Trennen wurde durch $x^2$ geteilt. Für $x=0$ ist das verboten, also fällt genau diese Lösung heraus. Auch mit keinem $C$ bekommst du sie zurück.\n\n**Richtig aufschreiben:**\n\n1. $g(x)=x^2=0$ liefert die konstante Lösung $x=0$.\n2. Für $x\\neq0$ trennen: $x=-\\frac1{t^2+C}$.\n\n**Im AWP** $x(0)=0$ wäre $x=0$ sogar die gesuchte Antwort, und wer trennt, findet scheinbar nichts.",
+   "info": "Test: Frage 3"
+  },
+  {
+   "id": "DX05",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Was ist hier falsch?\n\n$$x'=t+x\\;\\Rightarrow\\;\\frac{dx}{x}=t\\,dt\\;\\Rightarrow\\;x=Ce^{t^2/2}$$",
+   "antwort": "**Falsch:** $t+x$ ist eine **Summe**. Teilst du durch $x$, steht rechts $\\frac tx+1$, nicht $t$.\n\n**Richtig:** Das ist eine **lineare** DGL, $a=1$, $b=t$.\n\n$$x_h=Ce^t,\\quad C'=t\\,e^{-t},\\quad x=Ce^t-t-1$$\n\n**Schneller** für $x_p$: Gerade $At+B$ einsetzen, $A=At+B+t$, also $A=-1$, $B=-1$.\n\n**Regel vor dem Trennen:** Steht da wirklich ein **Produkt** $f(t)\\cdot g(x)$?",
+   "info": "häufigster Fehlgriff beim Typ"
+  },
+  {
+   "id": "DX06",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Was ist hier falsch?\n\n$$\\begin{aligned}x'&=\\cos t\\;e^{-2x}\\\\e^{2x}dx&=\\cos t\\,dt\\\\e^{2x}&=\\sin t+C\\\\x&=\\tfrac12\\ln(\\sin t+C)\\end{aligned}$$",
+   "antwort": "**Falsch:** Beim Integrieren von $e^{2x}$ fehlt der Faktor $\\frac12$.\n\n**Richtig:**\n\n$$\\tfrac12e^{2x}=\\sin t+C\\;\\Rightarrow\\;e^{2x}=2\\sin t+K$$\n\n$$x=\\tfrac12\\ln(2\\sin t+K)$$\n\nMit $x(0)=0$ ist $K=1$.\n\n**Gemein:** Am Ergebnis sieht man den Fehler kaum, weil das $\\frac12$ vor dem $\\ln$ ja dasteht. Das kommt aber vom **Auflösen** nach $x$, nicht vom Integrieren. Beide Faktoren sind nötig.\n\n**Probe** bei $t=0$, $x=0$: $x'=1$. Richtig: $\\frac12\\cdot\\frac{2\\cos0}{1}=1$. Falsch: $\\frac12$.",
+   "info": "Klausur: 5 von 13"
+  },
+  {
+   "id": "DX07",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Was ist hier falsch?\n\n$x'=-\\dfrac tx$, $\\;x(0)=-2$\n\n$$x^2=4-t^2\\;\\Rightarrow\\;x=\\sqrt{4-t^2}$$",
+   "antwort": "**Falsch:** Der Startwert ist negativ, die Wurzel liefert aber $+2$.\n\n**Richtig:** Aus $x^2=4-t^2$ folgt $x=\\pm\\sqrt{4-t^2}$. Der **Anfangswert** wählt das Vorzeichen:\n\n$$x=-\\sqrt{4-t^2}$$\n\n**Intervall:** $]-2,2[$. Die Randpunkte gehören nicht dazu, dort ist $x=0$ und die DGL nicht definiert.\n\n**Regel:** Nach jedem Wurzelziehen den Startwert in das Ergebnis einsetzen. Das dauert fünf Sekunden.",
+   "info": "Klausur WS13/14 · 6 P"
+  },
+  {
+   "id": "DX08",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Was ist hier falsch?\n\n$x'=x^2$, $x(0)=1$ hat die Lösung $x=\\dfrac1{1-t}$.\n\n„Definitionsbereich: $\\mathbb R\\setminus\\{1\\}$.“",
+   "antwort": "**Falsch:** Gesucht ist das maximale **Intervall**, das $t_0=0$ enthält. Eine Lösung kann nicht über einen Pol springen.\n\n**Richtig:** $]-\\infty,1[$.\n\n![Nur der linke Ast gehört zum Startwert](img/dk-intervall.svg)\n\nFür $t>1$ ist $\\frac1{1-t}$ zwar auch eine Lösung der DGL, aber eine **andere**, mit anderem Startwert.\n\n**Merke:** Immer fragen: Wo liegt $t_0$? Von dort nach links und rechts gehen, bis etwas kaputtgeht.",
+   "info": "Klausur: 4 von 13"
+  },
+  {
+   "id": "DX09",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Was ist hier falsch?\n\n$$t\\,x'+x=t^2\\;\\Rightarrow\\;x_h=Ce^{-t},\\;\\;C'=t^2e^{t}$$",
+   "antwort": "**Falsch:** Die DGL ist nicht **normiert**. Vor $x'$ muss eine $1$ stehen, bevor du $a$ und $b$ abliest.\n\n**Richtig**, durch $t$ teilen ($t>0$):\n\n$$x'=-\\frac1t\\,x+t$$\n\n$$x_h=\\frac Ct,\\quad C'=t\\cdot t=t^2,\\quad x=\\frac{t^2}3+\\frac Ct$$\n\n**Dieselbe Falle** bei Variation der Konstanten 2. Ordnung: Die Störung $b(t)$ ist die rechte Seite **nach** dem Teilen.\n\n**Und beim Intervall:** Erst nach dem Teilen siehst du, dass $t=0$ eine Problemstelle ist.",
+   "info": "Vorlesung 6 · Tutorium 4"
+  },
+  {
+   "id": "DX10",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Was ist hier falsch?\n\n$x'+x=2$, $\\;x(0)=3$\n\n$x_h=Ce^{-t}$, $\\;x(0)=3\\Rightarrow C=3$\n\n$$x=3e^{-t}+2$$",
+   "antwort": "**Falsch:** Der Anfangswert wurde in $x_h$ eingesetzt. Probe: $x(0)=3+2=5$, nicht $3$.\n\n**Richtig:** Erst $x_p$ bestimmen, dann in die **ganze** Lösung einsetzen:\n\n$$x=Ce^{-t}+2,\\quad3=C+2\\;\\Rightarrow\\;C=1$$\n\n$$x=e^{-t}+2$$\n\n**Anschaulich:** $C$ ist der **Abstand** zwischen Startwert und Dauerzustand, $3-2=1$.\n\n**Gilt überall:** Systeme, 2. Ordnung, Variation der Konstanten. Konstanten immer zuletzt.",
+   "info": "Test: Frage 9 · jede Klausur"
+  },
+  {
+   "id": "DX11",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was ist hier falsch?\n\n$\\vec x\\,'=A\\vec x+\\vec b$ mit $A=\\begin{pmatrix}2&0\\\\0&4\\end{pmatrix}$, $\\vec b=\\begin{pmatrix}2\\\\8\\end{pmatrix}$\n\n„Konstante Lösung: $A\\vec x_p=\\vec b$, also $\\vec x_p=(1,2)$.“",
+   "antwort": "**Falsch:** Das Vorzeichen. Konstant heißt $\\vec x_p'=\\vec0$, also\n\n$$\\vec0=A\\vec x_p+\\vec b\\;\\Rightarrow\\;A\\vec x_p=-\\vec b$$\n\n**Richtig:** $\\vec x_p=(-1,-2)$.\n\n**Probe:** $\\begin{pmatrix}2&0\\\\0&4\\end{pmatrix}\\begin{pmatrix}-1\\\\-2\\end{pmatrix}+\\begin{pmatrix}2\\\\8\\end{pmatrix}=\\begin{pmatrix}0\\\\0\\end{pmatrix}$ ✓\n\nIm Zwischentest ist oft eine Komponente angegeben, zum Beispiel $\\vec x_p=(-1,p_2)$. Nutze sie als **Kontrolle** für das Vorzeichen.",
+   "info": "Test: Frage 11"
+  },
+  {
+   "id": "DX12",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was ist hier falsch?\n\n$A$ hat den doppelten Eigenwert $2$ mit nur einem Eigenvektor $\\vec v$.\n\n$$\\vec x=c_1e^{2t}\\vec v+c_2e^{2t}\\vec v$$",
+   "antwort": "**Falsch:** Zweimal dieselbe Funktion. Das ist nur $(c_1+c_2)e^{2t}\\vec v$, also **eine** Konstante. Für ein $2\\times2$-System brauchst du zwei unabhängige Lösungen.\n\n**Richtig:** Hauptvektor $\\vec h$ aus $(A-2I)\\vec h=\\vec v$, dann\n\n$$\\vec x=c_1e^{2t}\\vec v+c_2e^{2t}(\\vec h+t\\,\\vec v)$$\n\n**Woran merkst du es?** Beim Anfangswert: Mit der falschen Form kannst du nur Startwerte auf der Geraden durch $\\vec v$ treffen.\n\n**Skalar genauso:** $(c_1+c_2t)\\,e^{2t}$.",
+   "info": "Klausur: Hauptvektor in 9 von 13"
+  },
+  {
+   "id": "DX13",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was ist hier falsch?\n\n$A=\\begin{pmatrix}5&0\\\\0&5\\end{pmatrix}$: Eigenwert $5$ ist doppelt, also\n\n$$\\vec x=c_1e^{5t}\\vec v+c_2e^{5t}(\\vec h+t\\,\\vec v)$$",
+   "antwort": "**Falsch:** Es gibt **zwei** unabhängige Eigenvektoren, $(1,0)$ und $(0,1)$. Kein Hauptvektor, kein $t$.\n\n**Richtig:**\n\n$$\\vec x=c_1e^{5t}\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2e^{5t}\\begin{pmatrix}0\\\\1\\end{pmatrix}$$\n\n**Probe:** Die beiden Gleichungen $x'=5x$ und $y'=5y$ sind gar nicht gekoppelt. Woher sollte ein $t$ kommen?\n\n**Regel:** Erst die Eigenvektoren zählen. Ein Faktor $t$ nur, wenn **zu wenige** da sind. Bei $3\\times3$ ist das nicht so offensichtlich, dort Rang von $A-\\lambda I$ bestimmen.",
+   "info": "Falle aus Tutorium 4"
+  },
+  {
+   "id": "DX14",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was ist hier falsch?\n\nDoppelter Eigenwert $-1$, Eigenvektor $\\vec v$, Hauptvektor $\\vec h$ mit $(A+I)\\vec h=\\vec v$.\n\n$$\\vec x_2=e^{-t}(\\vec v+t\\,\\vec h)$$",
+   "antwort": "**Falsch:** $t$ steht am falschen Vektor.\n\n**Richtig:** $\\vec x_2=e^{-t}(\\vec h+t\\,\\vec v)$.\n\n**Probe zum Merken:** Setz ein. Links:\n\n$$\\vec x_2'=e^{-t}(-\\vec h-t\\vec v+\\vec v)$$\n\nRechts, mit $A\\vec h=-\\vec h+\\vec v$ und $A\\vec v=-\\vec v$:\n\n$$A\\vec x_2=e^{-t}(-\\vec h+\\vec v-t\\vec v)\\;\\checkmark$$\n\nDas einzelne $\\vec v$ links kommt vom Ableiten des $t$. Es muss genau das $\\vec v$ aus $A\\vec h$ treffen.\n\n**Bei $t=0$** startet diese Lösung in $\\vec h$.",
+   "info": "Test: Frage 10 · Klausur 9 von 13"
+  },
+  {
+   "id": "DX15",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was ist hier falsch?\n\n$\\lambda=-1+2i$, $\\;\\vec v=\\begin{pmatrix}1\\\\i\\end{pmatrix}$\n\n„Reelle Lösung: $\\;\\cos2t\\begin{pmatrix}1\\\\0\\end{pmatrix}+\\sin2t\\begin{pmatrix}0\\\\1\\end{pmatrix}$“",
+   "antwort": "**Zwei Fehler:**\n\n1. $e^{-t}$ fehlt. Der Realteil $-1$ muss als Faktor mit.\n2. Vorzeichen: Beim Realteil steht ein **Minus**, weil $i\\cdot i=-1$.\n\n**Richtig**, mit $\\vec u=(1,0)$, $\\vec w=(0,1)$:\n\n$$\\begin{aligned}\\vec x_1&=e^{-t}(\\cos2t\\,\\vec u-\\sin2t\\,\\vec w)\\\\&=e^{-t}(\\cos2t,\\;-\\sin2t)\\\\\\vec x_2&=e^{-t}(\\sin2t\\,\\vec u+\\cos2t\\,\\vec w)\\\\&=e^{-t}(\\sin2t,\\;\\cos2t)\\end{aligned}$$\n\n**Beim Ankreuzen:** Zuerst auf $e^{\\alpha t}$ achten, das schließt meist schon zwei Antworten aus. Dann das Vorzeichen prüfen, indem du bei $t=0$ die Ableitung mit $A\\vec x$ vergleichst.",
+   "info": "Test: Frage 12"
+  },
+  {
+   "id": "DX16",
+   "gruppe": "Lineare Systeme",
+   "frage": "Was ist hier falsch?\n\n$$\\vec x\\,'=\\begin{pmatrix}0&1\\\\0&\\frac1t\\end{pmatrix}\\vec x$$\n\n„Dreiecksmatrix, Eigenwerte $0$ und $\\frac1t$, also $\\vec x=c_1\\vec v_1+c_2\\,e^{\\frac1t\\cdot t}\\,\\vec v_2$.“",
+   "antwort": "**Falsch:** Die Matrix hängt von $t$ ab. Die Eigenwertmethode gilt **nur** für konstante Matrizen.\n\n**Richtig** hier von unten nach oben lösen, weil es eine Dreiecksform ist:\n\n- $x_2'=\\frac1tx_2$ gibt $x_2=c_2\\,t$\n- $x_1'=x_2=c_2t$ gibt $x_1=c_1+c_2\\frac{t^2}2$\n\n$$\\vec x=c_1\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2\\begin{pmatrix}\\frac{t^2}2\\\\t\\end{pmatrix}$$\n\n**In der Klausur** sind bei solchen Systemen die Lösungen angegeben. Du setzt sie ein und prüfst die Wronski-Determinante.",
+   "info": "Klausur WS14/15, SS15"
+  },
+  {
+   "id": "DX17",
+   "gruppe": "Ansatz und Resonanz",
+   "frage": "Was ist hier falsch?\n\n$x''-x=2e^{t}$. Ansatz $x_p=A\\,e^{t}$:\n\n$$A e^t-A e^t=2e^t\\;\\Rightarrow\\;0=2e^t$$\n\n„Es gibt keine partikuläre Lösung.“",
+   "antwort": "**Falsch ist der Schluss.** Eine Lösung gibt es immer, nur der **Ansatz** passt nicht. $e^t$ löst schon die homogene DGL: **Resonanz.**\n\n**Richtig:** mit $t$ malnehmen.\n\n$$x_p=A\\,t\\,e^t:\\quad A(2+t)e^t-At\\,e^t=2A\\,e^t$$\n\n$A=1$, also $x_p=t\\,e^t$.\n\n**Merke:** $0=\\text{etwas}$ beim Einsetzen ist das Warnsignal für Resonanz. Besser vorher prüfen: Ist der Exponent der Störung eine Nullstelle?",
+   "info": "Klausur: Resonanz in 7 von 8"
+  },
+  {
+   "id": "DX18",
+   "gruppe": "Ansatz und Resonanz",
+   "frage": "Was ist hier falsch?\n\n$x''-2x'+x=2e^{t}$. Nullstelle $1$, also Resonanz, Ansatz\n\n$$x_p=A\\,t\\,e^{t}$$",
+   "antwort": "**Falsch:** Die $1$ ist **doppelte** Nullstelle, $(\\lambda-1)^2$. Auch $t\\,e^t$ löst noch die homogene DGL. Einsetzen gibt wieder $0=2e^t$.\n\n**Richtig:** mal $t^2$.\n\n$$x_p=A\\,t^2e^t,\\quad A=1$$\n\n**Regel:** Faktor $t^k$ mit $k$ = Vielfachheit der Nullstelle.\n\n**Trick zum Rechnen:** $x=u\\,e^t$ einsetzen. Übrig bleibt $u''=2$, also $u=t^2$.",
+   "info": "Klausur SS14, WS17/18"
+  },
+  {
+   "id": "DX19",
+   "gruppe": "Ansatz und Resonanz",
+   "frage": "Was ist hier falsch?\n\n$x''+x'+x=\\sin t$. „Rechts steht nur Sinus, also Ansatz $x_p=A\\sin t$.“",
+   "antwort": "**Falsch:** Beim Ableiten entsteht $\\cos t$, und das gleicht niemand aus.\n\n$$-A\\sin t+A\\cos t+A\\sin t=A\\cos t\\neq\\sin t$$\n\n**Richtig:** immer beide.\n\n$$x_p=A\\cos t+B\\sin t$$\n\nEinsetzen: $-A\\sin t+B\\cos t=\\sin t$, also $A=-1$, $B=0$:\n\n$$x_p=-\\cos t$$\n\nHier besteht die Lösung sogar **nur** aus dem Teil, den der falsche Ansatz weggelassen hat.",
+   "info": "Klausur: 8 von 8 mit Ansatz"
+  },
+  {
+   "id": "DX20",
+   "gruppe": "Ansatz und Resonanz",
+   "frage": "Was ist hier falsch?\n\n$x''+2x'+5x=e^{-t}$, Nullstellen $-1\\pm2i$.\n\n„Die $-1$ kommt vor, also Resonanz: $x_p=A\\,t\\,e^{-t}$.“",
+   "antwort": "**Falsch:** Der Exponent der Störung ist $-1$, die Nullstellen sind $-1+2i$ und $-1-2i$. Das sind **andere Zahlen**. Nur der Realteil stimmt überein, das reicht nicht.\n\n**Richtig:** keine Resonanz.\n\n$$x_p=A\\,e^{-t},\\quad(1-2+5)A=1,\\quad A=\\tfrac14$$\n\n**Resonanz** gäbe es bei $e^{-t}\\cos2t$ oder $e^{-t}\\sin2t$.\n\n**Test:** Löst $e^{-t}$ die homogene DGL? $(1-2+5)e^{-t}=4e^{-t}\\neq0$. Nein, also keine Resonanz.",
+   "info": "Niveau der Klausur 2022"
+  },
+  {
+   "id": "DX21",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Was ist hier falsch?\n\n$$\\begin{aligned}x'&=(x-1)(y-2)\\\\y'&=(x-3)(y-1)\\end{aligned}$$\n\n„Nullstellen $x=1,3$ und $y=2,1$, also vier Gleichgewichtspunkte.“",
+   "antwort": "**Falsch:** Es müssen **beide Gleichungen gleichzeitig** null sein. Freies Kombinieren ist nicht erlaubt.\n\n**Richtig**, mit Fallunterscheidung an der ersten Gleichung:\n\n- **Fall $x=1$:** zweite Gleichung $-2(y-1)=0$, also $y=1$. Punkt $(1,1)$.\n- **Fall $y=2$:** zweite Gleichung $(x-3)\\cdot1=0$, also $x=3$. Punkt $(3,2)$.\n\nNur **zwei** Punkte.\n\n**Probe** für den falschen Kandidaten $(1,2)$: $y'=(1-3)(2-1)=-2\\neq0$.",
+   "info": "Klausur WS13/14, WS15/16 · 10 P"
+  },
+  {
+   "id": "DX22",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Was ist hier falsch?\n\n$x'=y\\,e^x$, $\\;y'=-x-y^3$. Im Punkt $(0,0)$ hat die Jacobi-Matrix die Eigenwerte $\\pm i$.\n\n„Realteil null, einfach, also stabil.“",
+   "antwort": "**Falsch:** Die Regel mit den Vielfachheiten gilt **nur für lineare** Systeme. Dieses hier ist nichtlinear.\n\n**Richtig:** „Der Stabilitätssatz macht keine Aussage.“ Das ist die vollständige Antwort.\n\n**Warum?** Bei Realteil $0$ entscheiden die weggelassenen Terme. Hier bremst $-y^3$ ein bisschen. Davon weiß die Jacobi-Matrix nichts.\n\n| | linear | nichtlinear |\n|---|---|---|\n| größter Realteil $0$ | Vielfachheit prüfen | keine Aussage |",
+   "info": "Klausur WS14/15, WS15/16"
+  },
+  {
+   "id": "DX23",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Was ist hier falsch?\n\nEigenwerte $-5,\\;-3,\\;0{,}1$.\n\n„Überwiegend negativ, und $0{,}1$ ist fast null, also stabil.“",
+   "antwort": "**Falsch:** Ein **einziger** positiver Realteil genügt für **instabil**.\n\n$e^{0{,}1t}$ wächst langsam, aber unaufhaltsam: nach $t=50$ schon auf das $150$-Fache. $e^{-5t}$ ist da längst verschwunden.\n\n**Regel:** Nur der **größte** Realteil zählt. Weder die Mehrheit noch der Betrag.\n\n**Anschaulich:** Ein Boot mit einem kleinen Leck sinkt, egal wie dicht der Rest ist.\n\n**Attraktiv für einzelne Starts?** Ja: Wer genau ohne Anteil in der instabilen Richtung startet, läuft trotzdem gegen $0$. An „instabil“ ändert das nichts.",
+   "info": "Klausur: 13 von 13"
+  },
+  {
+   "id": "DX24",
+   "gruppe": "Gleichgewicht und Stabilität",
+   "frage": "Was ist hier falsch?\n\nLineares System, Eigenwert $0$ doppelt.\n\n„Algebraische gleich geometrische Vielfachheit, also instabil.“",
+   "antwort": "**Genau verdreht.** Richtig ist:\n\n- $m_g=m_a$ (genug Eigenvektoren): **stabil**. Lösungen $c_1\\vec v_1+c_2\\vec v_2$, alles bleibt stehen.\n- $m_g<m_a$ (Hauptvektor nötig): **instabil**. Lösung $\\vec h+t\\,\\vec v$ wandert davon.\n\n**Beispiele:**\n\n- $A=\\begin{pmatrix}0&0\\\\0&0\\end{pmatrix}$: nichts bewegt sich, stabil.\n- $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$: $x_2$ konstant, $x_1=c_1+c_2t$ wächst, instabil.\n\n**Achtung beim Abschreiben:** In der Kurzfassung auf den Folien zu Vorlesung 8 steht es falsch herum. Mit den zwei Beispielen kannst du es dir jederzeit selbst herleiten.",
+   "info": "Klausur SS15, WS17/18"
+  },
+  {
+   "id": "DX25",
+   "gruppe": "Laplace",
+   "frage": "Was ist hier falsch?\n\n$x''+x=0$, $\\;x(0)=2$, $\\;x'(0)=3$\n\n$$s^2X-2s+3+X=0$$",
+   "antwort": "**Falsch:** Das Vorzeichen bei $x'(0)$. **Beide** Anfangswerte kommen mit Minus:\n\n$$\\mathcal{L}[x'']=s^2X-s\\,x(0)-x'(0)$$\n\n**Richtig:**\n\n$$s^2X-2s-3+X=0\\;\\Rightarrow\\;X=\\frac{2s+3}{s^2+1}$$\n\n$$x=2\\cos t+3\\sin t$$\n\n**Probe:** $x(0)=2$ ✓, $x'(0)=3$ ✓. Mit dem falschen Vorzeichen käme $x'(0)=-3$ heraus.\n\n**Merke:** Auf der rechten Seite nach dem Umstellen sind alle Anfangswerte **positiv**.",
+   "info": "Klausur: 12 von 13"
+  },
+  {
+   "id": "DX26",
+   "gruppe": "Laplace",
+   "frage": "Was ist hier falsch?\n\n$$\\mathcal{L}\\big[u_1(t)\\,t\\big]=e^{-s}\\cdot\\frac1{s^2}$$",
+   "antwort": "**Falsch:** Der Verschiebungssatz braucht $u_1(t)\\,g(t-1)$. Hier steht aber $t$, nicht $t-1$.\n\n**Richtig:** erst umschreiben, $t=(t-1)+1$.\n\n$$\\mathcal{L}\\big[u_1(t)\\,\\big((t-1)+1\\big)\\big]=e^{-s}\\Big(\\frac1{s^2}+\\frac1s\\Big)$$\n\nDas falsche Ergebnis $\\frac{e^{-s}}{s^2}$ gehört zu $u_1(t)\\,(t-1)$: Diese Gerade beginnt bei $0$ und nicht bei $1$.\n\n**Bei e-Funktionen** wird ein Faktor daraus:\n\n$$u_1(t)\\,e^{-t}=u_1(t)\\,e^{-1}e^{-(t-1)}\\;\\to\\;\\frac{e^{-1}e^{-s}}{s+1}$$",
+   "info": "schwerste Stelle bei Sprungfunktionen"
+  },
+  {
+   "id": "DX27",
+   "gruppe": "Laplace",
+   "frage": "Was ist hier falsch?\n\n$$\\mathcal{L}^{-1}\\Big[\\frac{2e^{-4s}}{s+3}\\Big]=2u_4(t)\\,e^{-3t}$$",
+   "antwort": "**Falsch:** $u_4(t)$ allein schneidet nur ab. Die Funktion muss auch **verschoben** werden: überall $t\\to t-4$.\n\n**Richtig:**\n\n$$2u_4(t)\\,e^{-3(t-4)}$$\n\n**Kontrolle:** Direkt nach dem Einschalten, bei $t=4$, muss der Wert $2$ sein. Richtig: $2e^0=2$. Falsch: $2e^{-12}\\approx0$.\n\n**Bei mehreren Termen** jeden einzelnen verschieben. Aus $3-3e^{-2t}$ wird $u_4(t)\\,(3-3e^{-2(t-4)})$.",
+   "info": "Klausur: 12 von 13"
+  },
+  {
+   "id": "DX28",
+   "gruppe": "Laplace",
+   "frage": "Was ist hier falsch?\n\n$$\\mathcal{L}^{-1}\\Big[\\frac s{s^2+2s+5}\\Big]=e^{-t}\\cos2t$$",
+   "antwort": "**Falsch:** Der Nenner ist $(s+1)^2+4$. Für den Cosinus müsste im Zähler $s+1$ stehen, nicht $s$.\n\n**Richtig:** $s=(s+1)-1$, und die $-1$ als Vielfaches von $\\omega=2$ schreiben.\n\n$$\\frac{s+1}{(s+1)^2+4}-\\frac12\\cdot\\frac2{(s+1)^2+4}$$\n\n$$e^{-t}\\big(\\cos2t-\\tfrac12\\sin2t\\big)$$\n\n**Ähnliche Falle:** $\\frac1{s^2+2s+5}$ ist $\\frac12e^{-t}\\sin2t$, nicht $e^{-t}\\sin2t$. Im Zähler muss das $\\omega$ stehen.",
+   "info": "Vorlesung 10 · Test möglich"
+  },
+  {
+   "id": "DX29",
+   "gruppe": "Laplace",
+   "frage": "Was ist hier falsch?\n\n$$\\frac1{s\\,(s+1)^2}=\\frac As+\\frac B{(s+1)^2}$$",
+   "antwort": "**Falsch:** Beim doppelten Pol fehlt die erste Potenz. Mit nur zwei Termen ist die Gleichung nicht erfüllbar.\n\n**Richtig:**\n\n$$\\frac As+\\frac B{s+1}+\\frac C{(s+1)^2}$$\n\n- Zuhalten bei $s=0$: $A=1$\n- Zuhalten bei $s=-1$: $C=-1$\n- $B$ durch Einsetzen von $s=1$: $\\frac14=1+\\frac B2-\\frac14$, also $B=-1$\n\n$$\\to\\;1-e^{-t}-t\\,e^{-t}$$\n\n**Kontrolle für $B$:** Für $s\\to\\infty$ mal $s$: $A+B=0$. Das gilt immer, wenn der Nenner mindestens zwei Grade größer ist als der Zähler.",
+   "info": "Klausur · Test möglich"
+  },
+  {
+   "id": "DX30",
+   "gruppe": "Partielle DGL",
+   "frage": "Was ist hier falsch?\n\n$u_t=u_{xx}$ mit $u(0,t)=u(2\\pi,t)=0$.\n\n„Ränder null, also $X=\\sin nx$ und $T=e^{-n^2t}$.“",
+   "antwort": "**Unvollständig:** Das gilt für die Länge $\\pi$. Bei Länge $2\\pi$ passen mehr Wellen hinein, auch halbe.\n\n**Richtig:** Aus $X(L)=0$ folgt $\\sqrt{-\\lambda}=\\frac{n\\pi}L$. Mit $L=2\\pi$:\n\n$$X=\\sin\\frac{nx}2,\\qquad T=e^{-n^2t/4}$$\n\n**Beispiel:** Steht $\\sin\\frac x2$ in der Anfangsbedingung, klingt es mit $e^{-t/4}$ ab. Mit der falschen Formel findest du dafür gar kein $n$.\n\n**Danach die Anfangsbedingung:** $\\sin2x$ ist hier $n=4$, also $e^{-4t}$.\n\n**Immer zuerst** die Länge des Intervalls lesen.",
+   "info": "Klausur WS15/16 · kommt noch"
+  }
+ ]
+}

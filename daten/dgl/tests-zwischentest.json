@@ -1,0 +1,599 @@
+{
+ "art": "tests",
+ "id": "dgl-tests-zt",
+ "name": "Zwischentest-Simulation",
+ "reihenfolge": 1,
+ "tests": [
+  {
+   "id": "DT1",
+   "titel": "Wie der Probetest",
+   "minuten": 30,
+   "hinweis": "14 Fragen, 20 Punkte, gleicher Aufbau wie die Probe. 1 Blatt A4, beidseitig handschriftlich. Es zählt nur das Endergebnis.",
+   "slots": [
+    {
+     "typen": [
+      "DZ01"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ02"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ05"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ06"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ07"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ08"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ09"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ10"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ11"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ12"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ13"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ14"
+     ],
+     "punkte": 3,
+     "stufe": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DT2",
+   "titel": "Mit Laplace und Stabilität",
+   "minuten": 30,
+   "hinweis": "14 Fragen, 20 Punkte. So könnte der echte Test aussehen, wenn VL 8 bis 10 drankommen. 1 Blatt A4.",
+   "slots": [
+    {
+     "typen": [
+      "DZ01"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ02"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ04"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ05"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ06"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ08"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ10"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ12"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ14"
+     ],
+     "punkte": 3,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ21"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ22"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ16"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ18"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DT3",
+   "titel": "Schwerer als der echte Test",
+   "minuten": 30,
+   "hinweis": "14 Fragen, 20 Punkte, alles Stufe 3. Schaffst du hier in 30 Minuten die Hälfte, bist du gut vorbereitet. 1 Blatt A4.",
+   "slots": [
+    {
+     "typen": [
+      "DZ01",
+      "DZ15"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ02",
+      "DZ26"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ03",
+      "DZ25"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ04",
+      "DZ24"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ05",
+      "DZ26"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ06",
+      "DZ13"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ07",
+      "DZ09"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ08",
+      "DZ10"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ09",
+      "DZ11"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ12",
+      "DZ22"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ14",
+      "DZ23"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ16",
+      "DZ17"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ18",
+      "DZ19"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ20",
+      "DZ21"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DT4",
+   "titel": "Zufallsmix Stufe 3",
+   "minuten": 30,
+   "hinweis": "14 zufällige Fragen aus allen 26 Typen, 20 Punkte. Jeder Durchlauf ist anders. Gut, um das Einordnen zu üben.",
+   "slots": [
+    {
+     "typen": [
+      "DZ01",
+      "DZ02",
+      "DZ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ04",
+      "DZ05",
+      "DZ24"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ02",
+      "DZ15",
+      "DZ26"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ06",
+      "DZ07",
+      "DZ13"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ08",
+      "DZ09",
+      "DZ10"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ10",
+      "DZ11",
+      "DZ12"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ03",
+      "DZ14",
+      "DZ25"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ14",
+      "DZ23"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ21",
+      "DZ22"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ16",
+      "DZ17"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ17",
+      "DZ18"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ19",
+      "DZ20"
+     ],
+     "punkte": 2,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ05",
+      "DZ26",
+      "DZ24"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ01",
+      "DZ04",
+      "DZ07",
+      "DZ09",
+      "DZ11",
+      "DZ12",
+      "DZ13"
+     ],
+     "punkte": 1,
+     "stufe": [
+      3
+     ]
+    }
+   ]
+  }
+ ]
+}

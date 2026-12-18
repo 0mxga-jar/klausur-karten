@@ -44,10 +44,12 @@
   }
 
   function zeile(s, formeln, o) {
+    var codes = []; // Code zuerst herausnehmen, damit Sternchen darin (2*3*t) kein Kursiv auslösen
     var h = esc(s)
-      .replace(/`([^`\n]+)`/g, "<code>$1</code>")
-      .replace(/\*\*(?=\S)([\s\S]+?)\*\*/g, "<strong>$1</strong>")
-      .replace(/(^|[^*\w])\*(?![\s*])([^*\n]+?)\*(?![\w*])/g, "$1<em>$2</em>");
+      .replace(/`([^`\n]+)`/g, function (m, c) { codes.push(c); return "\uE003" + (codes.length - 1) + "\uE004"; })
+      .replace(/\*\*(?=\S)([\s\S]+?)\*\*(?!\*)/g, "<strong>$1</strong>")
+      .replace(/(^|[^*\wπσ])\*(?![\s*])([^*\n]+?)\*(?![\w*])/g, "$1<em>$2</em>") // π*, σ* sind Orbitale, kein Kursiv
+      .replace(/\uE003(\d+)\uE004/g, function (m, i) { return "<code>" + codes[+i] + "</code>"; });
     h = h.replace(/\n/g, "<br>");
     h = h.replace(new RegExp("([(„]*)" + A + "(\\d+)" + Z + "([.,;:!?)“%]*)", "g"), function (m, vor, i, nach) {
       return formeln[+i].block ? vor + formelHtml(formeln[+i], o) + nach : formelHtml(formeln[+i], o, vor, nach);

@@ -1,0 +1,63 @@
+{
+ "art": "weglassen",
+ "id": "eis-weglassen",
+ "name": "Kannst du weglassen",
+ "punkte": [
+  {
+   "was": "Bezugssysteme (Teilchen- und Massenschwerpunkt, Umrechnung von u in w)",
+   "warum": "Seit 2025 nicht mehr Teil der Klausur, steht so auf ISIS. In den Altklausuren überspringen. Behalten musst du nur $\\dot n_A={}^uj_A+c_A\\,u$."
+  },
+  {
+   "was": "Aufgaben mit Kennzeichnung nur (B,C): der DGL-Block (Klassifikation, Bernoulli, Riccati, exakte DGL, Laplace)",
+   "warum": "Gehört nicht zu Modul D. Trennung der Variablen, $y'=-ky+b$ und $y''=m^2y$ brauchst du trotzdem innerhalb der Aufgaben."
+  },
+  {
+   "was": "Aufgaben nur für (A): Strahlungsvertiefung (Planck, Lambert, Polardiagramme, Sichtfaktoren, Strahlungsschild, Glühlampe, Kollektorbeschichtung)",
+   "warum": "Nicht Modul D. Es bleibt die Basis: $T^4$-Gesetz, Austauschgrad, Kirchhoff."
+  },
+  {
+   "was": "Rechnen mit dem Wienschen Verschiebungsgesetz",
+   "warum": "Nur Modul A. Für D reicht: heißer heißt kürzere Wellenlänge."
+  },
+  {
+   "was": "Stefan-Korrektur des Stoffübergangskoeffizienten (β•)",
+   "warum": "Kam in keiner Klausur vor. Bei kleinen Molanteilen ist der Unterschied winzig."
+  },
+  {
+   "was": "Nußelt-Korrelationen und Grashof-Zahl auswendig",
+   "warum": "Nu oder Sh war immer als Zahl gegeben. Du musst nur α oder β daraus ausrechnen."
+  },
+  {
+   "was": "Regeneratoren und Mischwärmeübertrager",
+   "warum": "Nur im Skript, nie gefragt. Alle Aufgaben handeln von Rekuperatoren."
+  },
+  {
+   "was": "Herleitung der Reihenlösung und der Fehlerfunktion (Separation, Laplace)",
+   "warum": "Die fertigen Formeln stehen im Klausuranhang. Verlangt war nur, das Verfahren zu **nennen** und zu begründen."
+  },
+  {
+   "was": "Knudsen-Diffusion, Porosität, Tortuosität",
+   "warum": "Nur im Skript. In der Übung mit Poren reicht die Porenfläche."
+  },
+  {
+   "was": "Rippenvergrößerungsfaktor und Rippe mit Wärmeübergang an der Spitze",
+   "warum": "Nie gefragt. Überall gilt die adiabate Spitze."
+  },
+  {
+   "was": "Rippenwirkungsgrad-Diagramme für Ring- und Dreiecksrippen",
+   "warum": "Nie gefragt. Gerechnet wird mit $\\tanh(mL)/(mL)$."
+  },
+  {
+   "was": "Kennfeldformeln für Kreuzstrom auswendig",
+   "warum": "Bei den Kennfeldaufgaben (SoSe 17, SoSe 19, SoSe 25) war das Diagramm abgedruckt."
+  },
+  {
+   "was": "Mehr als ein Glied der Fourier-Reihe",
+   "warum": "Die Tabelle im Anhang enthält nur $\\mu_1$, $C_1$, $D_1$. Ab $t^+>0{,}2$ genügt das."
+  },
+  {
+   "was": "Interpolieren in den Tabellen",
+   "warum": "Der nächste Tabellenwert wird akzeptiert."
+  }
+ ]
+}

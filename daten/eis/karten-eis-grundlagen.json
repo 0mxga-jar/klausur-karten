@@ -1,0 +1,597 @@
+{
+ "art": "karten",
+ "id": "eis-grundlagen",
+ "name": "Grundlagen (Teil 1)",
+ "reihenfolge": 1,
+ "standard": true,
+ "karten": [
+  {
+   "id": "EK001",
+   "gruppe": "Gesetze und Mechanismen",
+   "frage": "Wie lautet das Fouriersche Gesetz? Benenne jeden Term und erkläre das Minuszeichen.",
+   "antwort": "$$\\dot q=-\\lambda\\,\\frac{d\\vartheta}{dx}\\qquad \\dot Q=\\dot q\\,A$$\n\n- $\\dot q$: Wärmestromdichte in W/m²\n- $\\lambda$: Wärmeleitfähigkeit des Stoffs in W/(m K)\n- $d\\vartheta/dx$: Temperaturgradient, also die Steigung im ϑ-x-Bild, in K/m\n- $A$: Fläche senkrecht zum Wärmestrom\n\n**Minus:** Wärme fließt bergab. Fällt ϑ in x-Richtung, ist der Gradient negativ und $\\dot q$ wird durch das Minus positiv, zeigt also in x-Richtung.\n\n**Beispiel:** Fensterglas 4 mm, λ = 0,8 W/(m K), innen 5 K wärmer als außen: $\\dot q=0{,}8\\cdot5/0{,}004=1000\\ \\mathrm{W/m^2}$.",
+   "pflicht": [
+    "Formel mit Minuszeichen",
+    "alle Größen benannt",
+    "Wärme fließt in Richtung fallender Temperatur"
+   ],
+   "fehler": [
+    "Große Leitfähigkeit heißt **nicht** steiler Verlauf. Bei gleichem $\\dot q$ ist das Profil im guten Leiter flach."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und in einer ebenen Wand der Dicke δ?",
+     "a": "$\\dot Q=\\frac{\\lambda A}{\\delta}(\\vartheta_1-\\vartheta_2)$, also Widerstand $R_\\lambda=\\delta/(\\lambda A)$."
+    }
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK002",
+   "gruppe": "Gesetze und Mechanismen",
+   "frage": "Wie lautet das Ficksche Gesetz? Benenne die Terme. Wann darfst du es mit $c_A$ schreiben?",
+   "antwort": "$${}^{u}j_A=-D_{AB}\\;c\\;\\frac{d\\tilde x_A}{dy}$$\n\n- ${}^{u}j_A$: molare Diffusionsstromdichte von A in mol/(m² s)\n- $D_{AB}$: Diffusionskoeffizient von A in B in **m²/s**\n- $c$: gesamte Stoffmengenkonzentration in mol/m³\n- $\\tilde x_A$: Molanteil von A\n\nIst $c$ überall gleich (Gas bei konstantem $p$ und $T$, verdünnte Lösung), gilt einfacher:\n\n$${}^{u}j_A=-D_{AB}\\,\\frac{dc_A}{dy}$$\n\nDas Gesetz beschreibt nur die **Diffusion**. Strömt das Gemisch zusätzlich, kommt der Anteil $c_A\\,u$ dazu.",
+   "pflicht": [
+    "Minuszeichen, $D_{AB}$, Gradient",
+    "Einheit von $D_{AB}$: m²/s"
+   ],
+   "nachfragen": [
+    {
+     "f": "Was entspricht sich bei Fourier und Fick?",
+     "a": "$\\dot q\\leftrightarrow{}^{u}j_A$, $\\lambda\\leftrightarrow D_{AB}$, $\\vartheta\\leftrightarrow c_A$."
+    }
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK003",
+   "gruppe": "Gesetze und Mechanismen",
+   "frage": "Wann ist ein Temperatur- oder Konzentrationsprofil linear? Nenne alle fünf Bedingungen.",
+   "antwort": "1. **stationär** (nichts ändert sich mit der Zeit)\n2. **eindimensional** (Strom nur in eine Richtung)\n3. **keine Quellen und Senken** (keine Heizung, keine Reaktion)\n4. **konstante Stoffwerte** (λ bzw. $D$ hängt nicht von ϑ oder $x$ ab)\n5. **konstante Fläche** entlang des Weges (ebene Wand)\n\n**Warum?** Aus 1 bis 3 folgt: Der Strom ist an jeder Stelle gleich. Mit 5 ist auch die Stromdichte gleich, mit 4 dann auch die Steigung. Gleiche Steigung überall heißt Gerade.\n\nBei Diffusion kommt dazu: äquimolar oder sehr verdünnt, sonst biegt die Strömung das Profil.",
+   "pflicht": [
+    "stationär",
+    "eindimensional",
+    "keine Quellen/Senken",
+    "konstante Stoffwerte",
+    "ebene Geometrie"
+   ],
+   "fehler": [
+    "Steht eine Bedingung schon in der Aufgabe (zum Beispiel „eindimensional“), schreib „schon gegeben“ dazu. Kommentarlos wiederholen hat einmal Punkte gekostet."
+   ],
+   "info": "3× in Teil 1 · bis 2 P"
+  },
+  {
+   "id": "EK004",
+   "gruppe": "Gesetze und Mechanismen",
+   "frage": "Kann das Profil in einem Zylinder auch linear sein?",
+   "antwort": "**Ja, in zwei Fällen.**\n\n1. **In Achsenrichtung**, wenn der Mantel isoliert oder dicht ist. Dann ist die Fläche ($\\pi r^2$) entlang des Weges konstant, wie in einer Platte. Beispiel: Metallstab, an den Enden warm und kalt, außen gedämmt.\n2. **In radialer Richtung näherungsweise**, wenn die Wand dünn ist: $\\delta\\ll r$. Die Fläche wächst dann von innen nach außen kaum.\n\nRadial durch eine **dicke** Wand ist es nie linear, sondern logarithmisch.\n\n**Merke:** Nicht die Form des Körpers zählt, sondern ob die Fläche auf dem Weg gleich bleibt.",
+   "pflicht": [
+    "Fläche entlang des Weges konstant",
+    "δ ≪ r als Näherung"
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK005",
+   "gruppe": "Gesetze und Mechanismen",
+   "frage": "Wodurch wird Wärme übertragen: in einer Wand, in strömendem Wasser, im Vakuum, in einer Luftschicht?",
+   "antwort": "- **Feste Wand:** Wärmeleitung\n- **Strömendes Fluid an einer Wand:** konvektiver Wärmeübergang (Strömung nimmt Wärme mit). Direkt an der Wand steht das Fluid, dort nur Leitung.\n- **Vakuum:** nur Wärmestrahlung\n- **Luftschicht:** Leitung, dazu Konvektion (wenn die Luft strömen kann) und Strahlung zwischen den Oberflächen\n\n**Der Satz „Im Vakuum gibt es keinen Energietransport“ ist falsch.** Strahlung braucht keinen Stoff. Deshalb wärmt die Sonne die Erde.",
+   "pflicht": [
+    "Festkörper: Leitung",
+    "Fluid: konvektiv",
+    "Vakuum: nur Strahlung"
+   ],
+   "info": "zuletzt SoSe 25 · 1 P"
+  },
+  {
+   "id": "EK006",
+   "gruppe": "Gesetze und Mechanismen",
+   "frage": "Ordne nach der Wärmeleitfähigkeit: Luft, Beton, Kupfer, Wasser, Edelstahl, Styropor, Holz, Aluminium. Warum leiten Metalle so gut?",
+   "antwort": "| Stoff | λ in W/(m K) |\n|---|---|\n| Kupfer | rund 390 |\n| Aluminium | rund 240 |\n| Stahl / Edelstahl | 50 / 15 |\n| Beton | rund 1,3 |\n| Wasser | 0,6 |\n| Holz | 0,1 bis 0,3 |\n| Styropor | 0,03 bis 0,04 |\n| Luft (ruhend) | 0,026 |\n\n**Metalle** haben frei bewegliche Elektronen. Sie tragen neben dem elektrischen Strom auch Wärme.\n\n**Gase** leiten schlecht, weil je Volumen nur wenige Teilchen da sind, die Energie weitergeben können.\n\nZum Merken reicht: Metall ≫ Beton > Wasser > Holz > Styropor ≳ ruhende Luft.",
+   "pflicht": [
+    "Reihenfolge richtig",
+    "freie Elektronen"
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum schützt ein Luftspalt trotzdem schlecht?",
+     "a": "Weil die Luft darin strömt (Konvektion) und die Wände sich anstrahlen. Nur **eingesperrte** Luft dämmt gut."
+    }
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK007",
+   "gruppe": "Gesetze und Mechanismen",
+   "frage": "Stelle die Analogie zwischen Wärme- und Stofftransport als Tabelle auf.",
+   "antwort": "| Wärme | Stoff |\n|---|---|\n| Temperatur ϑ | Konzentration $c_A$ |\n| $\\dot q=-\\lambda\\,\\vartheta'$ | ${}^{u}j_A=-D_{AB}\\,c_A'$ |\n| Leitfähigkeit λ | Diffusionskoeffizient $D_{AB}$ |\n| $\\dot q=\\alpha\\,\\Delta\\vartheta$ | $\\dot n_A=\\beta\\,\\Delta c_A$ |\n| $Nu=\\alpha L_0/\\lambda_F$ | $Sh=\\beta L_0/D_F$ |\n| $Bi=\\alpha L_0/\\lambda_K$ | $Bi_D=\\beta L_0/D_K$ |\n| Quelle $\\dot w$ in W/m³ | Quelle $\\dot\\gamma_A$ in mol/(m³ s) |\n| $a=\\lambda/(\\varrho c)$ | $D_{AB}$ |\n\nIndex F: Fluid, K: Körper.\n\n**Zwei Unterschiede:** Beim Stoff gibt es an der Phasengrenze einen **Sprung** (Henry) und bei einseitiger Diffusion eine **zusätzliche Strömung**. Beides kennt die Wärme nicht.",
+   "pflicht": [
+    "Gesetz, Übergang, Kennzahlen, Quelle gegenübergestellt"
+   ],
+   "fehler": [
+    "λ entspricht in Fourier dem $D_{AB}$. In der instationären DGL entspricht $D_{AB}$ aber der Temperaturleitfähigkeit $a$."
+   ],
+   "info": "WiSe 19/20 · 6 P"
+  },
+  {
+   "id": "EK008",
+   "gruppe": "Gesetze und Mechanismen",
+   "frage": "Wie groß ist der Wärmestrom durch Strahlung zwischen zwei Körpern? Was bedeutet $\\varepsilon_{12}$?",
+   "antwort": "$$\\dot Q_{12}=C_S\\,\\varepsilon_{12}\\,A_1\\left[\\left(\\frac{T_1}{100}\\right)^4-\\left(\\frac{T_2}{100}\\right)^4\\right]$$\n\n- $C_S=5{,}67\\ \\mathrm{W/(m^2K^4)}$: Strahlungskonstante des schwarzen Körpers\n- $T$ immer in **Kelvin**\n- $\\varepsilon_{12}$: Strahlungsaustauschgrad. Er fasst Oberflächen **und** Geometrie zusammen, Wert zwischen 0 und 1.\n\n**Zwei schwarze, parallele, sehr große Platten:** $\\varepsilon_{12}=1$. Alles, was eine Platte aussendet, kommt bei der anderen an und wird ganz geschluckt.\n\n**Beispiel:** schwarze Platten mit 100 °C und 20 °C: $\\dot q=681\\ \\mathrm{W/m^2}$.",
+   "pflicht": [
+    "vierte Potenz, Differenz der $T^4$",
+    "Kelvin",
+    "schwarz und parallel: ε₁₂ = 1"
+   ],
+   "fehler": [
+    "Mit °C rechnen oder $(T_1-T_2)^4$ schreiben."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ändert sich noch, wenn ein Körper heißer wird?",
+     "a": "Er strahlt nicht nur mehr, sondern auch bei **kürzeren** Wellenlängen (Wien). Deshalb glüht heißes Eisen erst rot, dann weiß. Rechnen musst du das in Modul D nicht."
+    }
+   ],
+   "info": "2× in Teil 1 · bis 5 P"
+  },
+  {
+   "id": "EK009",
+   "gruppe": "Gesetze und Mechanismen",
+   "frage": "Warum kommt zwischen zwei realen Wänden weniger Strahlungswärme an als maximal möglich?",
+   "antwort": "**Drei mögliche Gründe:**\n\n1. **Die Flächen sind nicht schwarz** ($\\varepsilon<1$). Sie senden weniger aus und spiegeln einen Teil zurück.\n2. **Geometrie:** Nicht alles, was Fläche 1 abstrahlt, trifft Fläche 2.\n3. **Gas dazwischen** kann einen Teil absorbieren (zum Beispiel Wasserdampf, CO₂).\n\n**Dazu gehören die beiden Sätze von Kirchhoff:**\n\n- Auftreffende Strahlung teilt sich auf: $a+r+\\tau=1$ (absorbiert, reflektiert, durchgelassen).\n- Wer gut schluckt, strahlt auch gut: $\\varepsilon=a$. Schwarzer Körper: $\\varepsilon=a=1$.",
+   "pflicht": [
+    "ε < 1 (nicht schwarz)",
+    "nicht alle Strahlung trifft"
+   ],
+   "info": "WiSe 17/18 · Teilfrage"
+  },
+  {
+   "id": "EK010",
+   "gruppe": "Bilanzen",
+   "frage": "Wie stellst du eine Bilanz auf? Nenne das Schema und wende es auf Energie und auf einen Stoff A an.",
+   "antwort": "**Speicher = Zustrom − Abstrom + Wandlung**\n\n$$\\dot S=\\dot Z-\\dot A+\\dot W$$\n\n**Energie** im Behälter:\n\n$$\\frac{dU}{dt}=\\dot H_{\\text{zu}}-\\dot H_{\\text{ab}}-\\dot Q_{\\text{ab}}+\\dot w V$$\n\n**Stoff A** im Behälter:\n\n$$\\frac{dN_A}{dt}=\\dot N_{\\text{A,zu}}-\\dot N_{\\text{A,ab}}+\\dot\\gamma_A V$$\n\n**So gehst du vor:** Grenze gestrichelt zeichnen, jeden Strom als Pfeil durch die Grenze, dann Term für Term hinschreiben. Danach streichen, was null ist, und sagen warum.",
+   "pflicht": [
+    "Skizze mit Grenze und allen Strömen",
+    "Speicherterm links",
+    "Vorzeichen: rein plus, raus minus"
+   ],
+   "fehler": [
+    "Sofort nach einer passenden Formel suchen. Dann fehlen Dampf, Deckel oder Reaktion."
+   ],
+   "info": "in fast jeder Klausur"
+  },
+  {
+   "id": "EK011",
+   "gruppe": "Bilanzen",
+   "frage": "Was bedeutet „stationär“ in einer Bilanz und was bedeutet es **nicht**?",
+   "antwort": "**Stationär: Der Inhalt ändert sich nicht.** Der Speicherterm ist null:\n\n$$\\frac{dX}{dt}=0\\ \\Rightarrow\\ 0=\\dot Z-\\dot A+\\dot W$$\n\n**Es heißt nicht, dass nichts fließt.** In einer Hauswand im Winter fließt ständig Wärme. Trotzdem bleibt die Temperatur an jeder Stelle gleich, weil genauso viel rausgeht wie reinkommt.\n\n**Bild:** Badewanne mit offenem Abfluss und laufendem Hahn. Der Wasserstand steht, das Wasser strömt.\n\n**Andere Terme, die wegfallen können:**\n\n- geschlossen: kein Zu- und Abstrom von Stoff\n- adiabat: kein Wärmestrom über die Grenze\n- Wandlung null: keine Reaktion, keine Heizung; die Gesamtmasse kennt nie eine Wandlung",
+   "pflicht": [
+    "Speicherterm null",
+    "Ströme laufen weiter"
+   ],
+   "fehler": [
+    "„Stationär“ mit „keine Ströme“ verwechseln."
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK012",
+   "gruppe": "Bilanzen",
+   "frage": "Wie sehen Quell- und Senkenterme in Energie- und Stoffbilanz aus? Welches Vorzeichen hat ein Verbrauch?",
+   "antwort": "- Energie: $\\dot w\\,V$ mit $\\dot w$ in W/m³ (elektrische Heizung, Reaktionswärme)\n- Stoffmenge: $\\dot\\gamma_A\\,V$ mit $\\dot\\gamma_A$ in mol/(m³ s)\n- Masse: $\\dot\\Gamma_A\\,V$ mit $\\dot\\Gamma_A=\\tilde M_A\\,\\dot\\gamma_A$ in kg/(m³ s)\n\n**Reaktion 1. Ordnung, A wird verbraucht:**\n\n$$\\dot\\gamma_A=-k_1\\,c_A$$\n\nDas Minus steckt in $\\dot\\gamma_A$. In der Bilanz steht immer $+\\dot\\gamma_A V$.\n\n**Reaktionswärme:** Läuft eine Reaktion ab, erscheint sie in der Energiebilanz als $\\dot w V$, positiv bei exotherm.\n\n**Rückwärts:** Ist die Konzentration am Austritt höher als am Eintritt (stationär), wird A erzeugt: $\\dot\\gamma_A=\\dot V(c_{\\text{aus}}-c_{\\text{ein}})/V>0$.",
+   "pflicht": [
+    "Verbrauch negativ",
+    "Einheit je m³"
+   ],
+   "fehler": [
+    "Minus doppelt setzen: einmal in $\\dot\\gamma_A$ und noch einmal in der Bilanz."
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK013",
+   "gruppe": "Bilanzen",
+   "frage": "Ein offener Behälter hat Zulauf und Ablauf. Stelle die DGL für den Füllstand $h(t)$ auf und löse sie für konstante Ströme.",
+   "antwort": "**Massenbilanz**, keine Wandlung:\n\n$$\\frac{dM}{dt}=\\dot M_{\\text{zu}}-\\dot M_{\\text{ab}}$$\n\nMit $M=\\varrho A h$ ($\\varrho$, $A$ konstant):\n\n$$\\frac{dh}{dt}=\\frac{\\dot M_{\\text{zu}}-\\dot M_{\\text{ab}}}{\\varrho A}$$\n\n**Konstante Ströme:** Der Füllstand ändert sich linear.\n\n$$h(t)=h_0+\\frac{\\dot M_{\\text{zu}}-\\dot M_{\\text{ab}}}{\\varrho A}\\,t$$\n\n**Beispiel:** $A$ = 2 m², zu 5 kg/s, ab 3 kg/s, Wasser: $dh/dt=2/(1000\\cdot2)=1\\ \\mathrm{mm/s}$. Für 60 cm mehr brauchst du 600 s, also 10 min.\n\n**Anders**, wenn der Ablauf mit der Höhe wächst ($\\dot M_{\\text{ab}}\\sim h$): Dann kommt eine e-Funktion heraus und der Stand läuft auf einen Endwert zu.",
+   "pflicht": [
+    "Bilanz",
+    "M = ρAh eingesetzt",
+    "DGL und lineare Lösung"
+   ],
+   "info": "2× in Teil 1 · 4–5 P"
+  },
+  {
+   "id": "EK014",
+   "gruppe": "Bilanzen",
+   "frage": "Ein offener Kaffeebecher dampft. Welche Terme gehören in die Energiebilanz des Kaffees?",
+   "antwort": "**Grenze um den Kaffee.** Es kommt nichts herein, es gibt keine Quelle:\n\n$$\\frac{dU}{dt}=-\\dot Q_{\\text{Wand}}-\\dot Q_{\\text{Oberfl.}}-\\dot H_{\\text{Dampf}}$$\n\n- $\\dot Q_{\\text{Wand}}=kA\\,(\\vartheta-\\vartheta_U)$ durch die Becherwand\n- $\\dot Q_{\\text{Oberfl.}}=\\alpha A_O(\\vartheta-\\vartheta_U)$ an der freien Oberfläche\n- $\\dot H_{\\text{Dampf}}=\\dot M_D\\,h_D$: Der Dampf nimmt seine Enthalpie mit, vor allem die Verdampfungsenthalpie\n- Speicher: $\\frac{dU}{dt}=M c\\,\\frac{d\\vartheta}{dt}$\n\n**Mit Deckel** fällt der Dampfstrom weg, dafür kommt der Deckel als weitere Wandfläche dazu.",
+   "pflicht": [
+    "Dampfstrom als eigener Term",
+    "Wärmestrom durch Wand und Oberfläche",
+    "Speicherterm, keine Quelle"
+   ],
+   "fehler": [
+    "Den Dampfstrom vergessen. Er ist bei heißem Kaffee oft der größte Verlust."
+   ],
+   "info": "WiSe 19/20 · Teil von 13 P"
+  },
+  {
+   "id": "EK015",
+   "gruppe": "Bilanzen",
+   "frage": "200 g Kaffee (80 °C) und 50 g Milch (5 °C), gleiches $c$: Welche Mischtemperatur? Milch sofort oder später, wenn er schnell kalt werden soll?",
+   "antwort": "**Mischung** (Energieerhaltung, kein Verlust):\n\n$$\\vartheta_M=\\frac{M_1c_1\\vartheta_1+M_2c_2\\vartheta_2}{M_1c_1+M_2c_2}$$\n\n$$\\vartheta_M=\\frac{200\\cdot80+50\\cdot5}{250}=65\\ {}^\\circ\\mathrm C$$\n\n**Später.** Der Wärmestrom an die Umgebung ist $\\dot Q=kA(\\vartheta-\\vartheta_U)$. Je heißer der Kaffee bleibt, desto mehr Wärme verliert er. Milch sofort senkt die Temperatur und damit den Verlust.\n\n**Annahme dabei:** Die Milch bleibt kalt und die Wärmeübertragungsfläche ändert sich kaum.",
+   "pflicht": [
+    "Mischungsformel",
+    "Begründung über $\\vartheta-\\vartheta_U$"
+   ],
+   "info": "SoSe 18 · 4 P"
+  },
+  {
+   "id": "EK016",
+   "gruppe": "Wärmedurchgang",
+   "frage": "Was ist ein Wärmewiderstand? Gib $R$ für Wand und Übergang an und sage, wie man Widerstände zusammenfasst.",
+   "antwort": "$$\\dot Q=\\frac{\\Delta\\vartheta}{R_{\\text{ges}}}=kA\\,\\Delta\\vartheta\\qquad R_{\\text{ges}}=\\frac1{kA}$$\n\n- Wärmeübergang: $R_\\alpha=\\frac1{\\alpha A}$\n- ebene Wand: $R_\\lambda=\\frac{\\delta}{\\lambda A}$\n- Rohr: mit der mittleren Fläche, $R_\\lambda=\\frac{\\delta}{\\lambda A_m}$\n\n**Reihe** (Wärme muss nacheinander durch): addieren.\n\n$$\\frac1{kA}=\\frac1{\\alpha_iA_i}+\\frac{\\delta}{\\lambda A_m}+\\frac1{\\alpha_aA_a}$$\n\n**Parallel** (Wärme hat mehrere Wege, zum Beispiel Wand und Fenster): Kehrwerte addieren.\n\n$$\\frac1{R_{\\text{ges}}}=\\frac1{R_1}+\\frac1{R_2}$$\n\nDas ist wie beim elektrischen Strom: ϑ ist die Spannung, $\\dot Q$ der Strom.",
+   "pflicht": [
+    "$R_\\alpha$, $R_\\lambda$",
+    "Reihe addieren, parallel Kehrwerte",
+    "$R_{\\text{ges}}=1/(kA)$"
+   ],
+   "fehler": [
+    "$k$ und $kA$ verwechseln. $k$ hat W/(m² K), $kA$ hat W/K."
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK017",
+   "gruppe": "Wärmedurchgang",
+   "frage": "Welcher Teilwiderstand bestimmt den Wärmestrom? Was folgt daraus für Maßnahmen?",
+   "antwort": "**Der größte.** In einer Reihe ist der Gesamtwiderstand immer größer als der größte Einzelwiderstand. Für die ebene Wand:\n\n$$k<\\alpha_i,\\quad k<\\alpha_a,\\quad k<\\lambda/\\delta$$\n\n**Beispiel:** gedämmte Wand, $1/\\alpha_i$ = 0,125, $\\delta/\\lambda$ = 2,5, $1/\\alpha_a$ = 0,05 (alles in m² K/W). Summe 2,675, also $k=0{,}37\\ \\mathrm{W/(m^2K)}$.\n\nVerdoppelst du $\\alpha_a$ (Sturm), wird $k=0{,}377$ statt 0,374. Fast nichts passiert. Halbierst du die Dämmung, verdoppelt sich $k$ fast.\n\n**Folge:** Immer am größten Widerstand ansetzen. Rippen und Gebläse gehören auf die Luftseite, nicht auf die Wasserseite.",
+   "pflicht": [
+    "größter Widerstand limitiert",
+    "Maßnahme dort ansetzen"
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK018",
+   "gruppe": "Wärmedurchgang",
+   "frage": "Wie verteilt sich die gesamte Temperaturdifferenz auf die einzelnen Schichten?",
+   "antwort": "**Genau im Verhältnis der Widerstände.** Durch alle Schichten fließt derselbe Wärmestrom, also:\n\n$$\\frac{\\Delta\\vartheta_i}{\\Delta\\vartheta_{\\text{ges}}}=\\frac{R_i}{R_{\\text{ges}}}$$\n\n**Beispiel:** Wand mit $1/\\alpha_i$ = 0,125, $\\delta/\\lambda$ = 2,5, $1/\\alpha_a$ = 0,05 m² K/W, innen 20 °C, außen −10 °C:\n\n- innen im Übergang: 1,4 K\n- in der Dämmung: 28,0 K\n- außen im Übergang: 0,6 K\n\n**Für die Skizze heißt das:**\n\n- kleines α → großer Abfall in der Grenzschicht\n- kleines λ oder dicke Schicht → großer Abfall in der Wand\n- Metallwand → fast kein Abfall",
+   "pflicht": [
+    "Abfall proportional zum Widerstand"
+   ],
+   "fehler": [
+    "Der „guten“ Schicht den großen Abfall geben. Gute Leiter haben **kleine** Abfälle."
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK019",
+   "gruppe": "Wärmedurchgang",
+   "frage": "Zwei Schichten liegen aneinander. Was gilt an der Grenze für Temperatur und Steigung?",
+   "antwort": "**Temperatur:** kein Sprung. Beide Seiten haben an der Kontaktstelle denselben Wert.\n\n**Steigung:** Knick. Der Wärmestrom geht ungestört hinüber:\n\n$$\\lambda_1\\,\\frac{d\\vartheta}{dx}\\Big|_1=\\lambda_2\\,\\frac{d\\vartheta}{dx}\\Big|_2$$\n\nDaraus folgt: **Kleines λ, steiler Verlauf.**\n\n**Beispiel:** Kupfer (390) auf Dämmung (0,04): In der Dämmung ist die Steigung fast 10 000-mal so groß. In der Skizze zeichnest du Kupfer fast waagerecht und die Dämmung steil.\n\n**Bei Konzentrationen** ist die Grenze zwischen zwei Phasen anders: Dort darf das Profil springen.",
+   "pflicht": [
+    "kein Temperatursprung",
+    "Knick, steiler bei kleinem λ"
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK020",
+   "gruppe": "Wärmedurchgang",
+   "frage": "Welche Form hat das stationäre Temperaturprofil in Platte, Rohrwand und Hohlkugel? Warum?",
+   "antwort": "- **Platte:** Gerade\n- **Rohrwand:** Logarithmus, $\\vartheta=\\vartheta_1+(\\vartheta_2-\\vartheta_1)\\frac{\\ln(r/r_1)}{\\ln(r_2/r_1)}$\n- **Hohlkugel:** $\\vartheta=C_1+C_2/r$, noch stärker gekrümmt\n\n**In Rohr und Kugel ist der Verlauf innen am steilsten.**\n\nGrund: Der Wärmestrom $\\dot Q$ ist durch jede Zylinderfläche gleich. Die Fläche $A=2\\pi rL$ ist innen aber kleiner. Also ist $\\dot q=\\dot Q/A$ innen größer und damit auch die Steigung.\n\nIst die Wand dünn gegen den Radius, sieht man davon nichts: fast eine Gerade.",
+   "pflicht": [
+    "innen steiler",
+    "$\\dot Q$ konstant, Fläche wächst mit $r$"
+   ],
+   "fehler": [
+    "$\\dot q$ im Rohr für konstant halten. Konstant ist nur $\\dot Q$."
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK021",
+   "gruppe": "Wärmedurchgang",
+   "frage": "Die Rohrwand wird aus schlechter leitendem Material gemacht, alles andere bleibt. Innen heiß, außen kalt. Was ändert sich?",
+   "antwort": "| Größe | Änderung |\n|---|---|\n| Gesamtwiderstand | größer |\n| Wärmestrom $\\dot Q$ | kleiner |\n| Abfall in den Grenzschichten | kleiner |\n| innere Wandtemperatur | **steigt** |\n| äußere Wandtemperatur | **sinkt** |\n| Abfall in der Wand | größer, Verlauf steiler |\n\n**Kette:** λ ↓ → $R_\\lambda$ ↑ → $\\dot Q$ ↓ → über die Übergänge ($\\Delta\\vartheta=\\dot Q/(\\alpha A)$) fällt weniger ab → innen bleibt die Wand näher am heißen Fluid, außen näher an der kalten Luft.\n\nIm Bild **kreuzen** sich die Kurven beider Materialien genau einmal in der Wand.",
+   "pflicht": [
+    "$\\dot Q$ sinkt",
+    "innen wärmer, außen kälter",
+    "Wandprofil steiler"
+   ],
+   "fehler": [
+    "Behaupten, $\\dot Q$ bleibe gleich. Das ginge nur, wenn man α oder die Temperaturen mit ändert."
+   ],
+   "info": "3× in Teil 1 · 4–6 P"
+  },
+  {
+   "id": "EK022",
+   "gruppe": "Wärmedurchgang",
+   "frage": "Außenwand mit Fenster: Zeichne das Ersatzschaltbild. Welche zwei Varianten sind richtig?",
+   "antwort": "![Zwei Ersatzschaltbilder für Wand mit Fenster](img/ek-fenster.svg)\n\n**Variante 1:** Jeder Weg hat seine eigenen Übergangswiderstände. Dann stehen dort $R_\\alpha=1/(\\alpha A_{\\text{Wand}})$ und $1/(\\alpha A_{\\text{Fenster}})$.\n\n$$\\frac1{R_{\\text{ges}}}=\\frac1{R_{\\text{Pfad,W}}}+\\frac1{R_{\\text{Pfad,F}}}$$\n\n**Variante 2:** Die Übergänge sind gemeinsam und werden mit der ganzen Fläche gerechnet. Nur die Leitwiderstände liegen parallel.\n\nBeide zählen voll. Variante 1 rechnet sich leichter, weil du einfach zwei $kA$-Werte addierst.",
+   "pflicht": [
+    "zwei parallele Pfade",
+    "Reihe innerhalb eines Pfads",
+    "Temperaturen an den Knoten"
+   ],
+   "info": "2× in Teil 1 · 5–7 P"
+  },
+  {
+   "id": "EK023",
+   "gruppe": "Wärmedurchgang",
+   "frage": "Ein stationäres Profil in einer ebenen Wand ist gekrümmt. Was sagt dir das?",
+   "antwort": "![Profile mit Quelle, ohne und mit Senke](img/ek-kruemmung.svg)\n\n**In der Wand entsteht oder verschwindet etwas.**\n\n- **Bauch nach oben (∩):** Quelle, zum Beispiel elektrische Heizung. Die Wärme muss raus, deshalb wird der Verlauf zum Rand hin steiler.\n- **Gerade:** weder noch.\n- **Hängt durch (∪):** Senke, zum Beispiel endotherme Reaktion.\n\n$$\\lambda\\,\\frac{d^2\\vartheta}{dx^2}=-\\dot w$$\n\n**Im Rohr** ist schon das quellfreie Profil gekrümmt. Vergleiche dann mit der ln-Kurve: darüber Quelle, darunter Senke.\n\nWaagerecht an einer Seite heißt: dort ist die Wand **adiabat**.",
+   "pflicht": [
+    "∩ Quelle, ∪ Senke",
+    "Nullgradient = adiabat"
+   ],
+   "fehler": [
+    "Im Rohr jede Krümmung als Quelle deuten."
+   ],
+   "info": "WiSe 18/19 · 4 P"
+  },
+  {
+   "id": "EK024",
+   "gruppe": "Übergang und Kennzahlen",
+   "frage": "Was beschreibt der Wärmeübergangskoeffizient α? Was passiert direkt an der Wand?",
+   "antwort": "$$\\dot q=\\alpha\\,(\\vartheta_W-\\vartheta_\\infty)\\qquad \\dot n_A=\\beta\\,(c_{A,W}-c_{A,\\infty})$$\n\nα in W/(m² K) sagt, wie viel Wärme je m² und je Kelvin Abstand von der Wand ins Fluid geht. Er ist **keine Stoffgröße**: Er hängt von Strömung, Geometrie und Fluid ab.\n\n**Direkt an der Wand steht das Fluid** (Wandhaftbedingung, $w=0$). Dort gibt es nur Leitung im Fluid:\n\n$$\\alpha\\,(\\vartheta_W-\\vartheta_\\infty)=-\\lambda_{\\text{Fluid}}\\,\\frac{d\\vartheta}{dy}\\Big|_{\\text{Wand}}$$\n\nDie Geschwindigkeit ist 0 an der Wand, steigt steil an und erreicht außen $w_\\infty$. Schnellere Strömung macht diese Schicht dünner und α größer.",
+   "pflicht": [
+    "$w=0$ an der Wand",
+    "Gradient im **Fluid** mit $\\lambda_{\\text{Fluid}}$"
+   ],
+   "fehler": [
+    "Das λ der Wand in den Fluidgradienten einsetzen."
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK025",
+   "gruppe": "Übergang und Kennzahlen",
+   "frage": "Wie liest du α aus einem Temperaturprofil im Fluid ab (Tangentenregel)?",
+   "antwort": "![Tangente an die Grenzschicht trifft die Umgebungstemperatur](img/ek-tangente.svg)\n\n1. Tangente an die Kurve legen, **genau an der Wand, auf der Fluidseite**.\n2. Ablesen, nach welcher Strecke $s$ sie $\\vartheta_\\infty$ trifft.\n3. Dann gilt:\n\n$$s=\\frac{\\lambda_{\\text{Fluid}}}{\\alpha}\\quad\\Rightarrow\\quad\\alpha=\\frac{\\lambda_{\\text{Fluid}}}{s}$$\n\n**Beispiel:** Luft (λ = 0,026), Tangente trifft nach 5 mm: $\\alpha=0{,}026/0{,}005=5{,}2\\ \\mathrm{W/(m^2K)}$.\n\n**Im Körper** gilt dasselbe mit $\\lambda_{\\text{Körper}}$: Die verlängerte Tangente trifft $\\vartheta_\\infty$ im Abstand $\\lambda_{\\text{Körper}}/\\alpha$ außerhalb.",
+   "pflicht": [
+    "Tangente an der Wand",
+    "α = λ_Fluid / Strecke"
+   ],
+   "fehler": [
+    "Achse in cm oder mm: vor dem Rechnen in Meter umwandeln."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie bei Stoffübergang?",
+     "a": "Genauso: $\\beta=D/s$ mit $D$ im Fluid."
+    }
+   ],
+   "info": "3× in Teil 1 · bis 8 P"
+  },
+  {
+   "id": "EK026",
+   "gruppe": "Übergang und Kennzahlen",
+   "frage": "Nußelt- und Biot-Zahl sehen gleich aus. Was ist der Unterschied? Was heißt Bi klein oder groß?",
+   "antwort": "$$Nu=\\frac{\\alpha L_0}{\\lambda_{\\text{Fluid}}}\\qquad Bi=\\frac{\\alpha L_0}{\\lambda_{\\text{Körper}}}$$\n\n**Der Unterschied ist nur, welches λ im Nenner steht.**\n\n- **Nu**: Wie viel besser ist der Übergang als reine Leitung durchs ruhende Fluid?\n- **Bi**: Leitwiderstand **im Körper** geteilt durch Übergangswiderstand **außen**.\n\nFür Stoff: $Sh=\\beta L_0/D_{\\text{Fluid}}$ und $Bi_D=\\beta L_0/D_{\\text{Körper}}$.\n\n**Bi klein (< 0,1):** Innen geht es leicht, außen schwer. Der Körper ist überall gleich warm (ideal durchmischt rechnen).\n\n**Bi groß:** Außen geht es leicht. Die Oberfläche nimmt sofort $\\vartheta_\\infty$ an, aus RB 3. Art wird RB 1. Art.",
+   "pflicht": [
+    "λ des Fluids bzw. des Körpers",
+    "Bi klein: gleichmäßig warm; Bi groß: Rand auf $\\vartheta_\\infty$"
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK027",
+   "gruppe": "Diffusion",
+   "frage": "Aus welchen zwei Anteilen besteht $\\dot n_A$? Was ist der Unterschied zwischen äquimolarer und einseitiger Diffusion?",
+   "antwort": "$$\\dot n_A={}^{u}j_A+c_A\\,u$$\n\nDiffusion **plus** Mitgerissenwerden von der Strömung $u$ des Gemisches.\n\n**Äquimolar:** A und B wandern gleich stark gegeneinander.\n\n- $\\dot n_A=-\\dot n_B$, also $u=0$\n- $\\dot n_A={}^{u}j_A$, lineares Profil\n\n**Einseitig:** Nur A wandert, B kann nicht (Beispiel: Wasser verdunstet, Luft ist im Wasser schon gesättigt).\n\n- $\\dot n_B=0$, also ${}^{u}j_B=-c_B\\,u$\n- $u\\ne0$: Es entsteht eine Strömung in Richtung von A\n\n**Immer gilt:** ${}^{u}j_A=-{}^{u}j_B$. Die Diffusionsströme sind gleich groß und entgegengesetzt, auch bei einseitiger Diffusion.",
+   "pflicht": [
+    "Formel mit zwei Anteilen",
+    "äquimolar $u=0$, einseitig $\\dot n_B=0$",
+    "${}^{u}j_A=-{}^{u}j_B$"
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK028",
+   "gruppe": "Diffusion",
+   "frage": "Leite $\\dot n_A$ für einseitige Diffusion her (ohne Hilfsmittel, in drei Zeilen).",
+   "antwort": "1. Ansatz: $\\dot n_A={}^{u}j_A+c_A\\,u$\n2. B steht: $\\dot n_B=0$. Damit ist der Gesamtstrom $\\dot n_A+\\dot n_B=c\\,u=\\dot n_A$, also $u=\\dot n_A/c$.\n3. Einsetzen mit $\\tilde x_A=c_A/c$:\n\n$$\\dot n_A={}^{u}j_A+\\tilde x_A\\,\\dot n_A$$\n\n$$\\boxed{\\dot n_A=\\frac{{}^{u}j_A}{1-\\tilde x_A}}$$\n\n**Was sie sagt:** Der Faktor $1/(1-\\tilde x_A)$ ist die Verstärkung durch die Strömung. Bei kleinem Molanteil ist er fast 1, bei $\\tilde x_A=0{,}7$ schon 3,3.",
+   "pflicht": [
+    "$\\dot n_B=0$",
+    "Endformel"
+   ],
+   "info": "WiSe 19/20 · 2 P"
+  },
+  {
+   "id": "EK029",
+   "gruppe": "Diffusion",
+   "frage": "Woran erkennst du im Aufgabentext, dass einseitige Diffusion vorliegt?",
+   "antwort": "**An Sätzen, die sagen: Der zweite Stoff kann nicht wandern.**\n\n- „Die Flüssigkeit ist mit Luft gesättigt.“\n- „Luft kann nicht in das Wasser (die Wand) eindringen.“\n- „Die Schicht lässt nur A durch“, „selektive Membran“\n- Verdunstung, Trocknung, Sublimation in ruhende Luft\n\n**Dann hinschreiben:** „Es liegt einseitige Diffusion vor, weil Stoff B nicht transportiert wird ($\\dot n_B=0$).“ Das gibt oft einen eigenen Punkt.\n\n**Gegenbeispiele:**\n\n- Rohr zwischen zwei Gasbehältern bei gleichem $p$ und $T$: äquimolar\n- Diffusion durch eine feste Wand mit sehr kleinem Molanteil: Strömungsanteil vernachlässigen",
+   "pflicht": [
+    "Vorgang benennen",
+    "Begründung $\\dot n_B=0$"
+   ],
+   "info": "Teil 1: 4× · Teil 2: 4×"
+  },
+  {
+   "id": "EK030",
+   "gruppe": "Phasengrenze",
+   "frage": "Wie lautet das Henry-Gesetz an der Phasengrenze? Wie groß ist der Sprung? Was ändert der Druck?",
+   "antwort": "$$\\tilde x_{A,I}\\;k_H=\\tilde y_{A,I}\\;p\\quad\\Rightarrow\\quad\\frac{\\tilde y_{A,I}}{\\tilde x_{A,I}}=\\frac{k_H}{p}$$\n\n$\\tilde x$: Molanteil in der Flüssigkeit, $\\tilde y$: im Gas, Index I: direkt an der Grenzfläche, $k_H$: Henry-Koeffizient in bar.\n\n**Der Sprung hängt nur vom Verhältnis $k_H/p$ ab:**\n\n- $k_H>p$: Gasseite liegt höher\n- $k_H=p$: kein Sprung\n- $k_H<p$: Flüssigseite liegt höher\n\n**Beispiel:** $k_H$ = 6 bar, $p$ = 2 bar, $\\tilde x_I=0{,}1$: $\\tilde y_I=0{,}3$.\n\n**Druck verdoppelt:** Das Verhältnis halbiert sich. Mehr Gas löst sich (Sprudelflasche).",
+   "pflicht": [
+    "Formel",
+    "Schwelle ist $k_H=p$"
+   ],
+   "fehler": [
+    "Die Schwelle immer bei 1 bar sehen. Bei 2 bar Druck liegt sie bei 2 bar."
+   ],
+   "info": "4× in Teil 1 · 1–3 P"
+  },
+  {
+   "id": "EK031",
+   "gruppe": "Phasengrenze",
+   "frage": "In welche Richtung wandert Stoff A durch eine Phasengrenze? Was bedeutet ein waagerechtes Profil?",
+   "antwort": "**Die Richtung steht nur in den Steigungen.** A läuft in jeder Phase bergab. Beide Phasen müssen in dieselbe Richtung zeigen, sonst ist das Bild (ohne Reaktion) unmöglich.\n\n**Nie** $\\tilde x$ mit $\\tilde y$ vergleichen. A kann vom kleineren Molanteil in der Flüssigkeit zum größeren im Gas wandern.\n\n**Waagerecht heißt eines von zwei Dingen:**\n\n1. **Beide** Phasen waagerecht: kein Transport, Gleichgewicht. Die Molanteile dürfen trotzdem verschieden sein.\n2. **Nur eine** Phase waagerecht: dort ist $\\beta\\to\\infty$ (perfekt durchmischt). Der Stoffstrom läuft trotzdem.\n\nEs heißt nie $\\beta=0$. Das wäre eine undurchlässige Schicht.",
+   "pflicht": [
+    "Richtung aus dem Gradienten",
+    "waagerecht in einer Phase: β → ∞"
+   ],
+   "info": "6× in Teil 1 · 4–9 P"
+  },
+  {
+   "id": "EK032",
+   "gruppe": "Phasengrenze",
+   "frage": "Die Konzentrationsprofile zeigen an der Phasengrenze in verschiedene Richtungen. Wann ist das möglich?",
+   "antwort": "**Nur wenn A an der Grenzfläche reagiert.**\n\n- **Maximum an der Grenze:** A läuft nach beiden Seiten weg. A **entsteht** dort.\n- **Minimum an der Grenze:** A kommt von beiden Seiten an. A wird dort **verbraucht**.\n\n**Bilanz um die Grenzfläche** (sie hat kein Volumen, also keinen Speicher):\n\n$$\\text{Zustrom}+\\text{Erzeugung}=\\text{Abstrom}$$\n\nOhne Reaktion muss alles, was links ankommt, rechts weitergehen. Dann haben beide Steigungen dasselbe Vorzeichen.\n\n**Alltag:** Rost an einer Metalloberfläche verbraucht Sauerstoff.",
+   "pflicht": [
+    "Reaktion an der Grenzfläche",
+    "Maximum erzeugt, Minimum verbraucht"
+   ],
+   "info": "SoSe 17 · Ankreuzen"
+  },
+  {
+   "id": "EK033",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Welche drei Gleichungen für $\\dot Q$ brauchst du bei jedem Wärmeübertrager?",
+   "antwort": "Strom 1 heiß, Strom 2 kalt, ′ Eintritt, ″ Austritt, $\\dot C=\\dot M c_p$ (Wärmekapazitätsstrom in W/K):\n\n$$\\dot Q=\\dot C_1(\\vartheta_1'-\\vartheta_1'')$$\n\n$$\\dot Q=\\dot C_2(\\vartheta_2''-\\vartheta_2')$$\n\n$$\\dot Q=kA\\,F\\,\\Delta\\bar\\vartheta_{\\text{log}}$$\n\nDie ersten beiden sind **Bilanzen**: Was Strom 1 abgibt, nimmt Strom 2 auf. Die dritte sagt, ob die **Fläche** dafür reicht.\n\nDaraus folgt sofort: Der Strom mit dem **kleineren** $\\dot C$ ändert seine Temperatur stärker.\n\n$$\\frac{\\Delta\\vartheta_1}{\\Delta\\vartheta_2}=\\frac{\\dot C_2}{\\dot C_1}$$",
+   "pflicht": [
+    "beide Bilanzen",
+    "$kA\\,\\Delta\\bar\\vartheta_{\\text{log}}$"
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK034",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Wie findest du im ϑ-x-Diagramm die Krümmung der beiden Kurven?",
+   "antwort": "**Regel: Wo der Abstand der Kurven groß ist, sind beide steil. Wo er klein ist, sind beide flach.**\n\nDenn auf jedem Stück Fläche gilt $d\\dot Q=k\\,dA\\,(\\vartheta_1-\\vartheta_2)$. Viel Abstand, viel Wärme, schnelle Temperaturänderung.\n\n**Gegenstrom: Wo ist die enge Seite?** Dort, wo der Strom mit dem **kleineren** $\\dot C$ austritt. Er ändert sich am meisten und läuft deshalb nah an den anderen heran.\n\n- $\\dot C_1<\\dot C_2$: enge Seite beim Austritt von Strom 1, Kurven werden dorthin flacher\n- $\\dot C_1>\\dot C_2$: enge Seite beim Austritt von Strom 2\n- $\\dot C_1=\\dot C_2$: Abstand überall gleich, zwei parallele Geraden\n\n**Gleichstrom:** Abstand am Eintritt am größten, beide laufen aufeinander zu.",
+   "pflicht": [
+    "steil bei großer Grädigkeit",
+    "enge Seite beim Austritt des kleineren $\\dot C$"
+   ],
+   "fehler": [
+    "Immer dieselbe Krümmung zeichnen, egal welches $\\dot C$ kleiner ist."
+   ],
+   "info": "9 von 10 Klausuren"
+  },
+  {
+   "id": "EK035",
+   "gruppe": "Wärmeübertrager",
+   "frage": "Welche Temperaturdifferenzen gehören in $\\Delta\\bar\\vartheta_{\\text{log}}$ bei Gleich- und Gegenstrom? Was ist der Sonderfall?",
+   "antwort": "**Immer die Abstände an den beiden Enden des Apparats:**\n\n$$\\Delta\\bar\\vartheta_{\\text{log}}=\\frac{\\Delta\\vartheta_a-\\Delta\\vartheta_b}{\\ln(\\Delta\\vartheta_a/\\Delta\\vartheta_b)}$$\n\n| Ende | Gegenstrom | Gleichstrom |\n|---|---|---|\n| a | $\\vartheta_1'-\\vartheta_2''$ | $\\vartheta_1'-\\vartheta_2'$ |\n| b | $\\vartheta_1''-\\vartheta_2'$ | $\\vartheta_1''-\\vartheta_2''$ |\n\n**Beispiel** Gegenstrom, 90 → 50 °C gegen 20 → 60 °C: beide Abstände 30 K. Die Formel gibt 0/0.\n\n**Sonderfall $\\dot C_1=\\dot C_2$ im Gegenstrom:** Der Abstand ist überall gleich, also $\\Delta\\bar\\vartheta_{\\text{log}}=\\Delta\\vartheta_a=30$ K. Einfach hinschreiben.",
+   "pflicht": [
+    "richtige Paare je Ende",
+    "0/0: Abstand ist konstant"
+   ],
+   "fehler": [
+    "Spreizungen ($\\vartheta_1'-\\vartheta_1''$) einsetzen. Es geht um den Abstand **zwischen** den Strömen."
+   ],
+   "info": "3× in Teil 1 · 2–3 P"
+  },
+  {
+   "id": "EK036",
+   "gruppe": "Kurzfragen",
+   "frage": "Welche Einheit haben $D_{AB}$ und $a=\\lambda/(\\varrho c)$?",
+   "antwort": "Beide **m²/s**. Deshalb sehen die Gleichungen für Wärmeleitung und Diffusion gleich aus.",
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK037",
+   "gruppe": "Kurzfragen",
+   "frage": "Warum ist Styropor ein guter Dämmstoff?",
+   "antwort": "Es besteht fast nur aus **Luft** (λ klein), die in winzigen Poren **eingesperrt** ist und deshalb nicht strömen kann.",
+   "info": "SoSe 25 · 1 P"
+  },
+  {
+   "id": "EK038",
+   "gruppe": "Kurzfragen",
+   "frage": "Was springt an einer Grenze zwischen zwei Phasen: Temperatur oder Konzentration?",
+   "antwort": "Nur die **Konzentration** (Henry, Sättigung). Die Temperatur hat höchstens einen Knick.",
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK039",
+   "gruppe": "Kurzfragen",
+   "frage": "Gibt es im Vakuum Energietransport?",
+   "antwort": "**Ja, durch Strahlung.** Leitung und Konvektion brauchen einen Stoff, Strahlung nicht.",
+   "info": "SoSe 18 · mit Begründung"
+  },
+  {
+   "id": "EK040",
+   "gruppe": "Kurzfragen",
+   "frage": "Ein Körper absorbiert 80 % der auftreffenden Strahlung. Wie groß ist sein Emissionsgrad?",
+   "antwort": "$\\varepsilon=a=0{,}8$ (Kirchhoff). Ein guter Absorber ist auch ein guter Strahler.",
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK041",
+   "gruppe": "Kurzfragen",
+   "frage": "Welche Temperatur setzt du in das $T^4$-Gesetz ein, und was passiert beim Verdoppeln von $T$?",
+   "antwort": "**Kelvin.** Doppelte absolute Temperatur gibt die $2^4=16$-fache Strahlung.",
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK042",
+   "gruppe": "Kurzfragen",
+   "frage": "Wie sieht ein Gegenstrom-Profil bei $\\dot C_1=\\dot C_2$ aus?",
+   "antwort": "Zwei **parallele Geraden**. Geraden im ϑ-x-Bild gibt es (ohne Phasenwechsel) nur in diesem Fall.",
+   "info": "2× in Teil 1"
+  },
+  {
+   "id": "EK043",
+   "gruppe": "Kurzfragen",
+   "frage": "Wie groß ist $\\dot C$ eines Stroms, der gerade kondensiert oder verdampft?",
+   "antwort": "**Unendlich.** Er nimmt Wärme auf oder gibt sie ab, ohne seine Temperatur zu ändern. Im Bild: waagerecht.",
+   "info": "mehrmals in Teil 1"
+  },
+  {
+   "id": "EK044",
+   "gruppe": "Kurzfragen",
+   "frage": "Welche Konzentration hat der Ablauf eines ideal durchmischten Behälters?",
+   "antwort": "Dieselbe wie der Inhalt: $c_{\\text{aus}}=c(t)$. Im Behälter gibt es keine Profile.",
+   "fehler": [
+    "Die Zulaufkonzentration oder einen Mittelwert einsetzen."
+   ],
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK045",
+   "gruppe": "Kurzfragen",
+   "frage": "Ein Fluid ist ideal durchmischt. Wie zeichnest du es im Temperaturprofil und im Ersatzschaltbild?",
+   "antwort": "Profil **waagerecht bis an die Wand**, im Schaltbild **kein** Übergangswiderstand ($\\alpha\\to\\infty$, $R_\\alpha=0$).",
+   "info": "WiSe 19/20 · Teilfrage"
+  },
+  {
+   "id": "EK046",
+   "gruppe": "Kurzfragen",
+   "frage": "Wann darfst du einseitige Diffusion wie äquimolare rechnen?",
+   "antwort": "Wenn der Molanteil klein ist: $\\tilde x_A\\ll1$. Bei 5 % Dampf ist der Fehler etwa 3 %, bei 70 % liegt man um den Faktor 1,7 daneben.",
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK047",
+   "gruppe": "Kurzfragen",
+   "frage": "Welcher der beiden Ströme ändert im Wärmeübertrager seine Temperatur stärker?",
+   "antwort": "Der mit dem **kleineren** $\\dot C=\\dot M c_p$.",
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK048",
+   "gruppe": "Kurzfragen",
+   "frage": "Wie wirken sich doppelter Druck und doppeltes $k_H$ auf den Sprung an der Phasengrenze aus?",
+   "antwort": "$\\tilde y_I/\\tilde x_I=k_H/p$: doppelter Druck **halbiert** das Verhältnis, doppeltes $k_H$ **verdoppelt** es.",
+   "info": "ohne Hilfsmittel (Teil 1)"
+  },
+  {
+   "id": "EK049",
+   "gruppe": "Kurzfragen",
+   "frage": "Ist einseitige Diffusion „immer besser“ als äquimolare?",
+   "antwort": "Für die **wandernde** Komponente ja, um den Faktor $1/(1-\\tilde x_A)$ an jeder Stelle. Die gesperrte Komponente wird dafür gar nicht transportiert.",
+   "info": "SoSe 18 · mit Begründung"
+  },
+  {
+   "id": "EK050",
+   "gruppe": "Kurzfragen",
+   "frage": "Warum heißt es $\\frac{dN_A}{dt}$ im Behälter, aber $\\dot N_A$ am Rohr?",
+   "antwort": "$\\frac{dN_A}{dt}$ ist die **Änderung des Inhalts** (Speicher). $\\dot N_A$ ist ein **Strom** durch die Grenze. Beide haben mol/s, sind aber verschiedene Dinge.",
+   "info": "ohne Hilfsmittel (Teil 1)"
+  }
+ ]
+}

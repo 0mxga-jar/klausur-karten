@@ -1,0 +1,317 @@
+{
+ "art": "karten",
+ "id": "dgl-wahrfalsch",
+ "name": "Wahr oder falsch?",
+ "reihenfolge": 20,
+ "standard": true,
+ "karten": [
+  {
+   "id": "DW01",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\nEine lineare homogene DGL mit konstanten reellen Koeffizienten hat die Lösung $t\\,e^{t}\\cos t$. Dann hat sie mindestens die Ordnung $4$.",
+   "antwort": "**Wahr.** $e^t\\cos t$ gehört zur Nullstelle $1+i$. Der Faktor $t$ verlangt, dass sie **doppelt** ist. Reelle Koeffizienten: Die konjugierte $1-i$ ist dann auch doppelt.\n\nZusammen $2\\cdot2=4$ Nullstellen, also Ordnung mindestens $4$.\n\n**Kleinste DGL:** $(\\lambda^2-2\\lambda+2)^2=0$.",
+   "info": "Klausur WS13/14"
+  },
+  {
+   "id": "DW02",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\n$\\cos2t$ und $\\sin^2t-\\cos^2t$ bilden ein Fundamentalsystem von $x''+4x=0$.",
+   "antwort": "**Falsch.** Additionstheorem: $\\cos2t=\\cos^2t-\\sin^2t$. Die zweite Funktion ist also $-\\cos2t$, nur ein **Vielfaches** der ersten.\n\nBeide sind Lösungen, aber linear abhängig. Die Wronski-Determinante ist überall $0$.\n\n**Richtig wäre:** $\\cos2t$ und $\\sin2t$.",
+   "info": "Klausur WS13/14"
+  },
+  {
+   "id": "DW03",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\nEs gibt eine lineare homogene DGL **2. Ordnung** mit konstanten reellen Koeffizienten, die $t\\cos t$ als Lösung hat.",
+   "antwort": "**Falsch.** $\\cos t$ gehört zu $\\pm i$. Der Faktor $t$ verlangt beide Nullstellen **doppelt**: Das sind vier Nullstellen, also mindestens Ordnung $4$.\n\nKleinste DGL: $(\\lambda^2+1)^2=0$, also $x''''+2x''+x=0$.\n\n**Nicht verwechseln:** $x''+x=-2\\sin t$ hat $t\\cos t$ als Lösung. Aber das ist keine homogene DGL, das $t$ kommt dort von der Resonanz.",
+   "info": "Klausur WS13/14"
+  },
+  {
+   "id": "DW04",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\nDie Funktionen $2\\cos2t$ und $1-2\\sin^2t$ sind linear unabhängig.",
+   "antwort": "**Falsch.** $1-2\\sin^2t=\\cos2t$. Die erste Funktion ist das Doppelte der zweiten, also sind sie abhängig.\n\n**Prüfen ohne Additionstheorem:** Wronski-Determinante ausrechnen. Sie ist $0$.\n\n**Die drei Formen von $\\cos2t$:**\n\n$$\\cos^2t-\\sin^2t=1-2\\sin^2t=2\\cos^2t-1$$",
+   "info": "ähnlich Klausur WS15/16"
+  },
+  {
+   "id": "DW05",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\nSind $\\vec x_1$ und $\\vec x_2$ Lösungen von $\\vec x\\,'=A\\vec x$, dann ist auch $\\vec x_1+\\vec x_2$ eine Lösung.",
+   "antwort": "**Wahr.** Das System ist linear und **homogen**, es gilt das Superpositionsprinzip:\n\n$$(\\vec x_1+\\vec x_2)'=A\\vec x_1+A\\vec x_2=A(\\vec x_1+\\vec x_2)$$\n\nAuch $A=A(t)$ dürfte von $t$ abhängen. Nur ein $+\\vec b$ würde alles kaputt machen.",
+   "info": "Klausur WS15/16"
+  },
+  {
+   "id": "DW06",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\n$x_1$ und $x_2$ sind Lösungen von $x'-2x=6$. Dann ist auch $x_1+x_2$ eine Lösung.",
+   "antwort": "**Falsch.** Einsetzen: $(x_1+x_2)'-2(x_1+x_2)=6+6=12\\neq6$.\n\nDie DGL ist **inhomogen**, Superposition gilt nicht.\n\n**Konkretes Gegenbeispiel:** $x_1=x_2=-3$ ist Lösung. Die Summe $-6$ ergibt $0+12=12$.\n\nEin Gegenbeispiel mit Zahlen ist die sicherste Begründung.",
+   "info": "Klausur WS15/16"
+  },
+  {
+   "id": "DW07",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\nDie DGL $t^2x''+t\\,x'+(t^2-4)\\,x=0$ ist nichtlinear.",
+   "antwort": "**Falsch.** $x$, $x'$ und $x''$ kommen nur in **erster Potenz** vor und werden nicht miteinander multipliziert. Also ist sie linear.\n\nDass die Koeffizienten $t^2$ enthalten, spielt keine Rolle. Linear bezieht sich immer auf die **gesuchte Funktion**.\n\n(Sie ist linear, homogen, 2. Ordnung, mit veränderlichen Koeffizienten.)",
+   "info": "Klausur WS14/15"
+  },
+  {
+   "id": "DW08",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\nDie DGL $x''=2x'-5x+t$ ist autonom.",
+   "antwort": "**Falsch.** Autonom hieße: $t$ kommt auf der rechten Seite nicht ausdrücklich vor. Hier steht aber ein $+t$.\n\n**Autonom wäre** $x''=2x'-5x$ oder $x''=2x'-5x+7$.\n\nDass $x$ selbst von $t$ abhängt, zählt nicht. Das tut es ja immer.",
+   "info": "Klausur SS18"
+  },
+  {
+   "id": "DW09",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\n$e^{3it^2}=\\cos(t^2)+3i\\sin(t^2)$",
+   "antwort": "**Falsch.** Euler-Formel: $e^{i\\varphi}=\\cos\\varphi+i\\sin\\varphi$. Der **ganze** Ausdruck neben $i$ ist der Winkel, hier $\\varphi=3t^2$:\n\n$$e^{3it^2}=\\cos(3t^2)+i\\sin(3t^2)$$\n\nDie $3$ gehört in beide Klammern, nicht als Faktor vor den Sinus.\n\n**Schnelltest:** Der Betrag von $e^{i\\varphi}$ ist immer $1$. Bei der falschen Formel wäre er bis zu $3$.",
+   "info": "Klausur SS18"
+  },
+  {
+   "id": "DW10",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\nAddiert man zu einer Lösung von $x'=a(t)x+b(t)$ eine Lösung der zugehörigen homogenen DGL, erhält man wieder eine Lösung der inhomogenen DGL.",
+   "antwort": "**Wahr.** $$\\begin{aligned}(x_p+x_h)'&=(a x_p+b)+a x_h\\\\&=a(x_p+x_h)+b\\end{aligned}$$\n\nGenau deshalb lautet die allgemeine Lösung $x_h+x_p$.\n\n**Vergleiche:** inhomogen + homogen = inhomogen. inhomogen − inhomogen = homogen. inhomogen + inhomogen = **keine** Lösung mehr.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW11",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\n$x(t)=0$ ist eine Lösung **jeder** linearen homogenen DGL.",
+   "antwort": "**Wahr.** Alle Terme enthalten $x$ oder eine Ableitung davon. Für $x=0$ sind alle null, die Gleichung $0=0$ stimmt.\n\n**Folgerung:** Hat eine homogene DGL den Anfangswert $x(0)=0$, $x'(0)=0$, …, dann ist $x=0$ die einzige Lösung. Dafür musst du nichts rechnen.\n\nBei einer **inhomogenen** linearen DGL mit $b\\neq0$ ist $x=0$ dagegen nie eine Lösung.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW12",
+   "gruppe": "Lösungsraum und Ordnung",
+   "frage": "Wahr oder falsch?\n\nFür zwei Funktionen ist die Wronski-Determinante bei $t=0$ gleich null. Dann sind die Funktionen linear abhängig.",
+   "antwort": "**Falsch.** **Gegenbeispiel:** $t$ und $t^2$.\n\n$$\\det\\begin{pmatrix}t&t^2\\\\1&2t\\end{pmatrix}=2t^2-t^2=t^2$$\n\nBei $t=0$ ist das $0$, trotzdem ist $t^2$ kein Vielfaches von $t$.\n\nDer Satz „einmal null, immer null“ gilt nur für **Lösungen derselben** linearen homogenen DGL auf einem Intervall, auf dem die normierte DGL stetige Koeffizienten hat.\n\n**Andersherum stimmt es immer:** Determinante irgendwo $\\neq0$ heißt unabhängig.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW13",
+   "gruppe": "Resonanz",
+   "frage": "Wahr oder falsch?\n\n$x''-x'=t\\,e^{t}$ besitzt eine Lösung der Form $(At+B)\\,e^{t}$.",
+   "antwort": "**Falsch.** Nullstellen: $\\lambda^2-\\lambda=0$, also $0$ und $1$. Der Exponent $1$ der Störung ist **Nullstelle**, es liegt Resonanz vor. Nötig ist ein zusätzlicher Faktor $t$:\n\n$$x_p=(At^2+Bt)\\,e^t$$\n\n**Nachweis:** $(At+B)e^t$ eingesetzt ergibt $A\\,e^t$, niemals $t\\,e^t$.\n\nMit dem richtigen Ansatz: $A=\\frac12$, $B=-1$.",
+   "info": "Klausur WS13/14"
+  },
+  {
+   "id": "DW14",
+   "gruppe": "Resonanz",
+   "frage": "Wahr oder falsch?\n\n$x''-x=t\\,e^{-t}$ besitzt eine Lösung der Form $(At^2+Bt)\\,e^{-t}$.",
+   "antwort": "**Wahr.** Nullstellen $1$ und $-1$. Der Exponent $-1$ ist einfache Nullstelle: **Resonanz**, also Polynomansatz $(At+B)$ mal $t$.\n\nEinsetzen: $A=-\\frac14$, $B=-\\frac14$.\n\nFür die Begründung reicht der Hinweis auf die Resonanz. Ausrechnen ist die sichere Probe.",
+   "info": "Klausur WS14/15"
+  },
+  {
+   "id": "DW15",
+   "gruppe": "Resonanz",
+   "frage": "Wahr oder falsch?\n\nBei Resonanz ist die partikuläre Lösung für $t\\to\\infty$ immer unbeschränkt.",
+   "antwort": "**Falsch.** Resonanz bedeutet nur: Faktor $t$. Ob es wächst, entscheidet der **Realteil**.\n\n**Gegenbeispiel:** $x''+2x'+x=2e^{-t}$ hat doppelte Resonanz und $x_p=t^2e^{-t}\\to0$.\n\n**Unbeschränkt** wird es bei Realteil $0$, zum Beispiel $x''+x=2\\cos t$ mit $x_p=t\\sin t$, und natürlich bei positivem Realteil.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW16",
+   "gruppe": "Eindeutigkeit und Verhalten",
+   "frage": "Wahr oder falsch?\n\nDas AWP $x'=\\cos t\\cdot\\ln x$, $x(0)=1$ hat genau eine Lösung.",
+   "antwort": "**Wahr.** $G(t,x)=\\cos t\\cdot\\ln x$ ist auf $U=\\{x>0\\}$ stetig differenzierbar ($G_t=-\\sin t\\cdot\\ln x$, $G_x=\\frac{\\cos t}x$), und $(0,1)\\in U$. Nach dem Existenz- und Eindeutigkeitssatz gibt es genau eine Lösung.\n\n**Man sieht sie sogar:** $\\ln1=0$, also ist $x(t)=1$ konstant eine Lösung. Und damit die einzige.",
+   "info": "Klausur WS13/14"
+  },
+  {
+   "id": "DW17",
+   "gruppe": "Eindeutigkeit und Verhalten",
+   "frage": "Wahr oder falsch?\n\nDas Problem $x'''+2x''-x'+3x=0$, $x(0)=1$ ist eindeutig lösbar.",
+   "antwort": "**Falsch.** Ordnung $3$ braucht **drei** Anfangswerte. Hier fehlen $x'(0)$ und $x''(0)$. Sie sind frei wählbar, also gibt es **unendlich viele** Lösungen.\n\n**Eindeutig** wäre es mit $x(0)=1$, $x'(0)=a$, $x''(0)=b$: lineare DGL mit konstanten Koeffizienten, genau eine Lösung auf $\\mathbb R$.",
+   "info": "Klausur SS18"
+  },
+  {
+   "id": "DW18",
+   "gruppe": "Eindeutigkeit und Verhalten",
+   "frage": "Wahr oder falsch?\n\nIst die Voraussetzung des Existenz- und Eindeutigkeitssatzes verletzt, dann hat das AWP mehrere Lösungen.",
+   "antwort": "**Falsch.** Der Satz gibt eine **Garantie**. Fehlt die Voraussetzung, sagt er gar nichts.\n\n**Gegenbeispiel:** $x'=1+x^{2/3}$, $x(0)=0$. Die rechte Seite ist bei $x=0$ nicht nach $x$ differenzierbar. Trotzdem gibt es nur eine Lösung: Wegen $x'\\ge1$ läuft jede Lösung sofort durch die kritische Stelle hindurch und kann dort nicht verweilen.\n\n**Logik:** „Wenn es regnet, ist die Straße nass“ sagt nichts darüber, was ohne Regen ist.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW19",
+   "gruppe": "Eindeutigkeit und Verhalten",
+   "frage": "Wahr oder falsch?\n\n$a(t)$ und $b(t)$ sind auf ganz $\\mathbb R$ stetig. Dann kann eine Lösung von $x'=a(t)x+b(t)$ trotzdem in endlicher Zeit gegen unendlich gehen.",
+   "antwort": "**Falsch.** **Lineare** DGL mit stetigen Koeffizienten haben Lösungen auf dem **ganzen** Intervall, hier also auf $\\mathbb R$.\n\nDas siehst du an der Formel: $x=\\big(C+\\int b\\,e^{-A}\\big)e^{A}$. Alles darin ist für jedes $t$ endlich.\n\n**Explodieren** können nur nichtlineare DGL wie $x'=x^2$, oder lineare an einer Stelle, an der ein Koeffizient selbst einen Pol hat.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW20",
+   "gruppe": "Eindeutigkeit und Verhalten",
+   "frage": "Wahr oder falsch?\n\n$G$ ist stetig differenzierbar. Dann können sich zwei Lösungen von $x'=G(t,x)$ mit $x_1(0)=1$ und $x_2(0)=2$ später schneiden.",
+   "antwort": "**Falsch.** Im Schnittpunkt $(t_1,x_1)$ hätten beide denselben Anfangswert. Der Existenz- und Eindeutigkeitssatz erlaubt dort nur **eine** Lösung. Also müssten beide überall gleich sein, auch bei $t=0$. Widerspruch.\n\n**Folge:** $x_1(t)<x_2(t)$ für alle $t$, für die beide existieren.\n\n(Bei DGL **2. Ordnung** dürfen sich die Kurven $x(t)$ schneiden, denn dort gehört auch $x'$ zum Zustand.)",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW21",
+   "gruppe": "Eindeutigkeit und Verhalten",
+   "frage": "Wahr oder falsch?\n\n$x'=f(t)\\,g(x)$ mit glatten $f,g$. Es gilt $g(x_0)=0$ und $x(t_0)=x_0$. Dann ist die Lösung konstant.",
+   "antwort": "**Wahr.** $x(t)=x_0$ löst die DGL: links $0$, rechts $f(t)\\cdot g(x_0)=0$. Auch der Anfangswert stimmt.\n\nNach dem Existenz- und Eindeutigkeitssatz ist es die **einzige** Lösung.\n\n**In der Klausur:** erst prüfen, ob der Anfangswert auf einer konstanten Lösung liegt. Dann bist du nach zwei Zeilen fertig.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW22",
+   "gruppe": "Eindeutigkeit und Verhalten",
+   "frage": "Wahr oder falsch?\n\n$G$ ist glatt. Macht man im Euler-Verfahren die Schrittweite $h$ immer kleiner, nähern sich die Werte auf einem festen Zeitintervall der exakten Lösung.",
+   "antwort": "**Wahr.** Das Verfahren **konvergiert**. Der Fehler ist ungefähr proportional zu $h$: halbe Schrittweite, etwa halber Fehler, aber doppelt so viele Schritte.\n\n**Beispiel** $x'=x$, $x(0)=1$ bis $t=1$, exakt $e\\approx2{,}718$:\n\n| $h$ | Euler |\n|---|---|\n| 1 | 2 |\n| 0,5 | 2,25 |\n| 0,1 | 2,594 |\n\nFür ein festes $h>0$ bleibt aber immer ein Fehler. Exakt ist es nur im Grenzwert.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW23",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nAlle Bahnen von $\\vec x\\,'=\\begin{pmatrix}-6&4\\\\-2&0\\end{pmatrix}\\vec x$ laufen vom Ursprung weg.",
+   "antwort": "**Falsch.** Spur $-6$, Determinante $0+8=8$:\n\n$$\\lambda^2+6\\lambda+8=0\\;\\Rightarrow\\;\\lambda=-2,\\;-4$$\n\nBeide negativ: Der Ursprung ist **asymptotisch stabil** (Knoten), alle Bahnen laufen **hinein**.\n\n**In der Klausur** war ein Bild mit Pfeilen nach außen gegeben. Ein Blick auf Spur $<0$ und Determinante $>0$ genügt, um es auszuschließen.",
+   "info": "Klausur WS13/14"
+  },
+  {
+   "id": "DW24",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nJedes lineare System $\\vec x\\,'=A\\vec x$ hat mindestens einen Gleichgewichtspunkt.",
+   "antwort": "**Wahr.** $A\\vec0=\\vec0$, also ist $\\vec0$ immer ein Gleichgewichtspunkt.\n\n- $\\det A\\neq0$: $\\vec0$ ist der **einzige**.\n- $\\det A=0$: Der ganze Kern von $A$ besteht aus Gleichgewichtspunkten, also unendlich viele, zum Beispiel eine Gerade.\n\n**Mit Störung** $\\vec x\\,'=A\\vec x+\\vec b$ stimmt die Aussage nicht mehr immer: Bei $\\det A=0$ kann $A\\vec x=-\\vec b$ unlösbar sein.",
+   "info": "Klausur WS14/15"
+  },
+  {
+   "id": "DW25",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nDas System $\\vec x\\,'=\\begin{pmatrix}0&0\\\\0&0\\end{pmatrix}\\vec x$ hat zwei linear unabhängige Lösungen.",
+   "antwort": "**Wahr.** $x_1'=0$ und $x_2'=0$: Alle Lösungen sind konstant. Unabhängig sind zum Beispiel $\\begin{pmatrix}1\\\\0\\end{pmatrix}$ und $\\begin{pmatrix}0\\\\1\\end{pmatrix}$.\n\n**Allgemein** hat jedes lineare homogene System mit $2$ Gleichungen genau $2$ unabhängige Lösungen, egal wie $A$ aussieht.\n\nEigenwert $0$ ist hier doppelt mit **zwei** Eigenvektoren. Kein Hauptvektor, kein $t$, stabil.",
+   "info": "Klausur WS15/16"
+  },
+  {
+   "id": "DW26",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nDer Gleichgewichtspunkt $(0,0)$ von $x'=y$, $y'=-x$ ist stabil.",
+   "antwort": "**Wahr.** Matrix $\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix}$, Eigenwerte $\\pm i$. Realteil $0$, beide **einfach**, also $m_g=m_a$. Das System ist **linear**, deshalb gilt der Satz mit den Vielfachheiten: stabil.\n\nEs ist aber **nicht asymptotisch** stabil. Die Bahnen sind Kreise, sie kommen nicht näher.\n\n**Zweite Begründung:** $E=x^2+y^2$ ist Erhaltungsgröße. Der Abstand zum Ursprung bleibt also für immer gleich.",
+   "info": "Klausur WS15/16"
+  },
+  {
+   "id": "DW27",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nIst $\\vec x_0$ ein Gleichgewichtspunkt von $\\vec x\\,'=\\vec F(\\vec x)$, dann ist $\\vec x(t)=\\vec x_0$ eine Lösung.",
+   "antwort": "**Wahr.** Links: Ableitung einer Konstanten, $\\vec0$. Rechts: $\\vec F(\\vec x_0)=\\vec0$ nach Definition. Stimmt überein.\n\nDas gilt auch bei **instabilen** Gleichgewichtspunkten. Wer exakt dort startet, bleibt dort.\n\n**Umgekehrt** ist jede konstante Lösung ein Gleichgewichtspunkt. Beide Begriffe meinen dasselbe.",
+   "info": "Klausur SS18"
+  },
+  {
+   "id": "DW28",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nHat eine Matrix einen doppelten Eigenwert, braucht man immer einen Hauptvektor.",
+   "antwort": "**Falsch.** Nur wenn es **zu wenige Eigenvektoren** gibt ($m_g<m_a$).\n\n**Gegenbeispiel:** $A=\\begin{pmatrix}3&0\\\\0&3\\end{pmatrix}$ hat die zwei Eigenvektoren $(1,0)$ und $(0,1)$. Kein Hauptvektor.\n\n**Wann immer kein Hauptvektor nötig ist:** bei symmetrischen Matrizen. Die haben stets genug Eigenvektoren.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW29",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nHat $A$ den Eigenwert $0$, dann ist $\\vec x\\,'=A\\vec x$ instabil.",
+   "antwort": "**Falsch.** **Gegenbeispiel:** $A=\\begin{pmatrix}0&0\\\\0&-1\\end{pmatrix}$. $x_1$ bleibt konstant, $x_2$ klingt ab. Alles bleibt in der Nähe: stabil (nicht asymptotisch).\n\n**Instabil** wird es durch Eigenwert $0$ nur, wenn ein Hauptvektor nötig ist. Beispiel $\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$: $x_1=c_1+c_2t$ wächst.\n\n**Sicher ist:** Mit Eigenwert $0$ ist das System nie **asymptotisch** stabil.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW30",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nDie Jacobi-Matrix im Gleichgewichtspunkt eines nichtlinearen Systems hat die Eigenwerte $\\pm i$. Dann ist er ein Zentrum mit geschlossenen Bahnen.",
+   "antwort": "**Falsch.** Der Satz macht bei Realteil $0$ **keine Aussage**.\n\n**Gegenbeispiel:** $x'=y-x^3$, $y'=-x-y^3$. Eigenwerte in $(0,0)$: $\\pm i$. Aber für $E=x^2+y^2$ gilt\n\n$$\\frac{dE}{dt}=-2x^4-2y^4<0$$\n\n(außer im Ursprung selbst). Der Abstand schrumpft, die Bahnen laufen langsam hinein, also asymptotisch stabil.\n\nEin Zentrum **kann** es sein, zum Beispiel bei Lotka-Volterra. Das folgt dann aus der Erhaltungsgröße.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW31",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nJeder stabile Gleichgewichtspunkt ist auch asymptotisch stabil.",
+   "antwort": "**Falsch.** Stabil heißt „bleibt in der Nähe“. Asymptotisch stabil heißt zusätzlich „läuft hinein“.\n\n**Gegenbeispiel:** $x'=y$, $y'=-x$. Kreise um den Ursprung: stabil, aber nicht attraktiv.\n\n**Umgekehrt** stimmt es: asymptotisch stabil enthält stabil.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW32",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\n$E(x,y)=x^2-y^2$ ist eine Erhaltungsgröße von $x'=y$, $y'=x$.",
+   "antwort": "**Wahr.** $$E_x\\,x'+E_y\\,y'=2x\\cdot y-2y\\cdot x=0$$\n\n$E$ bleibt also entlang jeder Lösung konstant.\n\n**Bild dazu:** Die Bahnen sind Hyperbeln $x^2-y^2=\\text{konst}$. Das passt zu den Eigenwerten $\\pm1$, einem Sattel.",
+   "info": "Klausur WS15/16"
+  },
+  {
+   "id": "DW33",
+   "gruppe": "Systeme und Stabilität",
+   "frage": "Wahr oder falsch?\n\nHat ein System eine Erhaltungsgröße $E$, dann sind alle Lösungen periodisch.",
+   "antwort": "**Falsch.** Die Bahnen sind Höhenlinien von $E$. Die müssen nicht geschlossen sein.\n\n**Gegenbeispiel:** $x'=y$, $y'=x$ mit $E=x^2-y^2$. Höhenlinien sind Hyperbeln, die Lösungen laufen ins Unendliche.\n\n**Periodisch** wird es, wenn die Höhenlinien **geschlossen** sind und kein Gleichgewichtspunkt darauf liegt, wie bei $x^2+y^2$ oder bei Lotka-Volterra.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW34",
+   "gruppe": "Laplace und Faltung",
+   "frage": "Wahr oder falsch?\n\nEs gibt eine stetige Funktion $f\\neq0$ mit $f*1=f$.",
+   "antwort": "**Falsch.** Laplace: $F(s)\\cdot\\frac1s=F(s)$, also\n\n$$F(s)\\Big(1-\\frac1s\\Big)=0\\;\\Rightarrow\\;F=0\\;\\Rightarrow\\;f=0$$\n\n**Ohne Laplace:** $f*1=\\int_0^tf(\\tau)d\\tau=f(t)$. Ableiten gibt $f=f'$, also $f=Ce^t$. Bei $t=0$ ist das Integral null, also $C=0$.\n\nDas neutrale Element der Faltung ist nicht $1$, sondern der Stoß $\\delta_0$.",
+   "info": "Klausur WS13/14"
+  },
+  {
+   "id": "DW35",
+   "gruppe": "Laplace und Faltung",
+   "frage": "Wahr oder falsch?\n\nEs gibt eine Funktion $f$ mit $f(t)>0$ und $f*f=t$.",
+   "antwort": "**Wahr.** Laplace: $F^2=\\frac1{s^2}$, also $F=\\pm\\frac1s$. Mit Plus: $f(t)=1$.\n\n**Probe:** $1*1=\\int_0^t1\\cdot1\\,d\\tau=t$ ✓\n\nBei „Es gibt …“ reicht **ein** Beispiel als Begründung.",
+   "info": "Klausur WS13/14"
+  },
+  {
+   "id": "DW36",
+   "gruppe": "Laplace und Faltung",
+   "frage": "Wahr oder falsch?\n\nFür alle stetigen und beschränkten $f,g$ gilt $\\mathcal{L}[f\\cdot g]=\\mathcal{L}[f]\\cdot\\mathcal{L}[g]$.",
+   "antwort": "**Falsch.** **Gegenbeispiel** $f=g=1$:\n\n$$\\mathcal{L}[1\\cdot1]=\\frac1s,\\qquad\\mathcal{L}[1]\\cdot\\mathcal{L}[1]=\\frac1{s^2}$$\n\nDas Produkt der Transformierten gehört zur **Faltung**: $\\mathcal{L}[f*g]=F\\cdot G$.\n\nBei „Für alle …“ genügt **ein** Gegenbeispiel zum Widerlegen.",
+   "info": "Klausur WS14/15"
+  },
+  {
+   "id": "DW37",
+   "gruppe": "Laplace und Faltung",
+   "frage": "Wahr oder falsch?\n\nEs gibt stetige Funktionen $f,g$ mit $\\mathcal{L}[f\\cdot g]\\neq\\mathcal{L}[f]\\cdot\\mathcal{L}[g]$.",
+   "antwort": "**Wahr.** $f=g=1$: links $\\frac1s$, rechts $\\frac1{s^2}$.\n\n**Achte auf das erste Wort:** „Es gibt“ verlangt ein Beispiel. „Für alle“ verlangt einen Beweis, oder zum Widerlegen ein Gegenbeispiel. Hier hilft dasselbe Beispiel, eine „Für alle“-Aussage zu widerlegen und eine „Es gibt“-Aussage zu beweisen.",
+   "info": "Klausur SS18"
+  },
+  {
+   "id": "DW38",
+   "gruppe": "Laplace und Faltung",
+   "frage": "Wahr oder falsch?\n\n$e^{t}*e^{-t}=1$",
+   "antwort": "**Falsch.** $*$ ist die **Faltung**, nicht das Produkt. (Das Produkt $e^t\\cdot e^{-t}$ wäre $1$.)\n\n$$\\frac1{s-1}\\cdot\\frac1{s+1}=\\frac1{s^2-1}\\;\\Rightarrow\\;\\sinh t=\\frac{e^t-e^{-t}}2$$\n\n**Schnelltest:** Jede Faltung stetiger Funktionen ist bei $t=0$ gleich $0$, weil von $0$ bis $0$ integriert wird. $1$ kann es also nicht sein.",
+   "info": "Klausur WS15/16"
+  },
+  {
+   "id": "DW39",
+   "gruppe": "Laplace und Faltung",
+   "frage": "Wahr oder falsch?\n\n$t*t=t^2$",
+   "antwort": "**Falsch.** $$\\frac1{s^2}\\cdot\\frac1{s^2}=\\frac1{s^4}\\;\\Rightarrow\\;\\frac{t^3}{3!}=\\frac{t^3}6$$\n\n**Direkt:** $\\int_0^t\\tau(t-\\tau)d\\tau=\\frac{t^3}2-\\frac{t^3}3=\\frac{t^3}6$.\n\n**Merke:** Beim Falten kommt immer eine Potenz **dazu**, weil noch integriert wird.",
+   "info": "Klausur WS15/16"
+  },
+  {
+   "id": "DW40",
+   "gruppe": "Laplace und Faltung",
+   "frage": "Wahr oder falsch?\n\n$\\mathcal{L}\\big[u_1(t)\\,e^{-t}\\big]=\\dfrac{e^{-s}}{s+1}$",
+   "antwort": "**Falsch.** Erst alles in $(t-1)$ schreiben: $e^{-t}=e^{-1}\\cdot e^{-(t-1)}$.\n\n$$\\mathcal{L}\\big[u_1(t)\\,e^{-t}\\big]=\\frac{e^{-1}\\,e^{-s}}{s+1}=\\frac{e^{-(s+1)}}{s+1}$$\n\n**Die behauptete Transformierte** gehört zu $u_1(t)\\,e^{-(t-1)}$. Diese Kurve beginnt bei $t=1$ mit dem Wert $1$ statt mit $e^{-1}$.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW41",
+   "gruppe": "Laplace und Faltung",
+   "frage": "Wahr oder falsch?\n\n$f(t)=e^{t^2}$ besitzt keine Laplace-Transformierte.",
+   "antwort": "**Wahr.** $\\int_0^\\infty e^{t^2}e^{-st}dt$ divergiert für **jedes** $s$: Der Exponent $t^2-st=t(t-s)$ wird für $t>s$ positiv und wächst immer weiter.\n\n$e^{t^2}$ ist nicht von exponentieller Ordnung, keine Schranke $Ce^{\\gamma t}$ reicht.\n\n**Anders** $e^{-t^2}$: Das ist beschränkt und hat eine Transformierte.",
+   "info": "neue Aussage, Stil der Klausur"
+  },
+  {
+   "id": "DW42",
+   "gruppe": "Partielle DGL",
+   "frage": "Wahr oder falsch?\n\n$u(x,t)=e^{x+t}$ ist eine Lösung von $u_{xx}-u_{tt}=0$.",
+   "antwort": "**Wahr.** Beide zweiten Ableitungen sind wieder $e^{x+t}$. Die Differenz ist $0$.\n\n**Merke:** Eine Lösung prüfst du immer durch Einsetzen. Du musst die PDE dafür nicht lösen können.\n\nBei $u=e^{2x+t}$ wäre es falsch: $4u-u=3u\\neq0$.",
+   "info": "Klausur WS14/15"
+  },
+  {
+   "id": "DW43",
+   "gruppe": "Partielle DGL",
+   "frage": "Wahr oder falsch?\n\nDie PDE $(u_x)^2+(u_y)^2=0$ hat nur konstante reelle Lösungen.",
+   "antwort": "**Wahr.** Eine Summe von Quadraten reeller Zahlen ist nur null, wenn **beide** null sind. Also $u_x=0$ und $u_y=0$ überall.\n\n$u$ hängt dann weder von $x$ noch von $y$ ab, ist also konstant.\n\n(Die PDE ist übrigens nichtlinear, wegen der Quadrate.)",
+   "info": "Klausur WS15/16"
+  },
+  {
+   "id": "DW44",
+   "gruppe": "Partielle DGL",
+   "frage": "Wahr oder falsch?\n\n$u(x,y)=x^2-y^2$ löst $u_{xx}+u_{yy}=0$.",
+   "antwort": "**Wahr.** $u_{xx}=2$ und $u_{yy}=-2$. Summe $0$.\n\nFunktionen mit dieser Eigenschaft heißen **harmonisch**. Sie beschreiben zum Beispiel eine stationäre Temperaturverteilung ohne Quellen.\n\n**Gegenprobe:** $x^2+y^2$ ergibt $4$, ist also keine Lösung.",
+   "info": "Klausur WS15/16"
+  }
+ ]
+}

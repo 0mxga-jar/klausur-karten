@@ -1,0 +1,1616 @@
+{
+ "art": "aufgaben",
+ "id": "dgl-klausur-1b",
+ "name": "Klausur: Lösen II",
+ "reihenfolge": 11,
+ "typen": [
+  {
+   "id": "DK05",
+   "titel": "Eindeutigkeit, Anzahl, Verhalten",
+   "gruppe": "Verständnis und 1. Ordnung",
+   "info": "8 von 13 Klausuren · 2–6 P",
+   "rezept": "DR26",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Standard",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'=\\frac{1+x^2}{t},\\qquad x(1)=0.$$\n\na) Zeige, dass $x(t)=\\tan(\\ln t)$ eine Lösung ist. (2 P)\n\nb) Begründe, dass es keine andere Lösung gibt. (3 P)",
+     "ergebnis": "a) Einsetzen stimmt, $\\tan(\\ln 1)=0$.\n\nb) $G(t,x)=\\frac{1+x^2}{t}$ ist auf $U=\\{t>0\\}$ stetig differenzierbar und $(1,0)\\in U$. Also gibt es genau eine Lösung.",
+     "loesung": [
+      {
+       "titel": "a) Ableiten und einsetzen",
+       "text": "Eine Lösung prüfst du immer gleich: linke Seite ausrechnen, rechte Seite ausrechnen, vergleichen.\n\n**Linke Seite.** Die Ableitung von $\\tan$ ist $1+\\tan^2$. Innen steht $\\ln t$ mit der Ableitung $\\frac1t$. Kettenregel:\n\n$$x'(t)=\\left(1+\\tan^2(\\ln t)\\right)\\cdot\\frac1t$$\n\n**Rechte Seite.** $x=\\tan(\\ln t)$ einsetzen:\n\n$$\\frac{1+x(t)^2}{t}=\\frac{1+\\tan^2(\\ln t)}{t}$$\n\nBeide Seiten sind gleich, die DGL ist erfüllt."
+      },
+      {
+       "titel": "a) Anfangswert prüfen",
+       "text": "$x(1)=\\tan(\\ln 1)=\\tan(0)=0$. Passt.\n\nVergiss diesen Schritt nicht: Zu einem Anfangswertproblem gehören immer zwei Dinge, die DGL **und** der Anfangswert."
+      },
+      {
+       "titel": "b) Die rechte Seite als Funktion von zwei Variablen",
+       "text": "Der Existenz- und Eindeutigkeitssatz (EES) redet nicht über $x(t)$, sondern über die rechte Seite. Dort sind $t$ und $x$ zwei unabhängige Zahlen:\n\n$$G(t,x)=\\frac{1+x^2}{t}$$\n\nDer Satz braucht, dass $G$ **stetig differenzierbar** ist. Das heißt: Beide partiellen Ableitungen existieren und sind stetig.\n\n$$G_t=-\\frac{1+x^2}{t^2},\\qquad G_x=\\frac{2x}{t}$$\n\nDas einzige Problem ist $t=0$ im Nenner. Deshalb nimmst du die rechte Halbebene:\n\n$$U=\\{(t,x)\\in\\mathbb{R}^2 : t>0\\}$$\n\n$U$ ist offen, und der Startpunkt $(t_0,x_0)=(1,0)$ liegt darin."
+      },
+      {
+       "titel": "b) So schreibst du es hin",
+       "text": "**Musterformulierung für volle Punkte:**\n\nSetze $G(t,x)=\\frac{1+x^2}{t}$ auf der offenen Menge $U=\\{(t,x): t>0\\}$. Die partiellen Ableitungen $G_t=-\\frac{1+x^2}{t^2}$ und $G_x=\\frac{2x}{t}$ existieren auf $U$ und sind dort stetig, also ist $G$ auf $U$ stetig differenzierbar. Der Punkt $(1,0)$ liegt in $U$. Nach dem Existenz- und Eindeutigkeitssatz hat das Anfangswertproblem genau eine maximal fortgesetzte Lösung. Da $\\tan(\\ln t)$ eine Lösung ist, gibt es keine andere."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Bei b) gibt es Punkte für vier Dinge: $G$ und seine Ableitungen, die offene Menge $U$, den Startpunkt in $U$ und den Namen des Satzes mit Schlussfolgerung.\n\n- Nur „nach dem EES eindeutig“ ist keine Begründung. Gefragt ist die Prüfung der Voraussetzung.\n- Nicht $x'(t)$ auf Differenzierbarkeit untersuchen. Es geht um $G$ als Funktion von $t$ **und** $x$.\n- Zusatzwissen: Die Lösung lebt nur, solange $\\ln t$ zwischen $-\\frac{\\pi}{2}$ und $\\frac{\\pi}{2}$ liegt, also auf $]e^{-\\pi/2},\\,e^{\\pi/2}[$. „Eindeutig“ heißt nicht „für alle $t$ vorhanden“."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Gebiet U angeben, drei Startpunkte",
+     "aufgabe": "Betrachte die Differentialgleichung\n\n$$x'=\\frac{\\sqrt{x}}{t-2}.$$\n\na) Gib eine möglichst große offene Menge $U$ an, auf der die rechte Seite stetig differenzierbar ist. (2 P)\n\nb) Für welche dieser Anfangswerte garantiert der Existenz- und Eindeutigkeitssatz genau eine Lösung? Begründe jeden Fall. (3 P)\n\ni) $x(0)=1$\n\nii) $x(0)=0$\n\niii) $x(2)=1$",
+     "ergebnis": "a) $U=\\{(t,x): t\\neq 2,\\ x>0\\}$\n\nb) i) ja. ii) nein, der Satz macht keine Aussage (es gibt hier sogar mehrere Lösungen). iii) nein, die DGL ist bei $t=2$ gar nicht definiert.",
+     "loesung": [
+      {
+       "titel": "a) Ableitungen bilden und Verbote sammeln",
+       "text": "Rechte Seite als Funktion von zwei Variablen:\n\n$$G(t,x)=\\frac{\\sqrt{x}}{t-2}$$\n\nPartielle Ableitungen:\n\n$$G_t=-\\frac{\\sqrt x}{(t-2)^2},\\qquad G_x=\\frac{1}{2\\sqrt x\\,(t-2)}$$\n\nJetzt gehst du alle Stellen durch, an denen etwas schiefgeht:\n\n- $\\sqrt x$ verlangt $x\\ge 0$.\n- $G_x$ hat $\\sqrt x$ im **Nenner**, also muss sogar $x>0$ sein.\n- Der Nenner $t-2$ verlangt $t\\neq 2$.\n\nDamit: $U=\\{(t,x): t\\neq 2,\\ x>0\\}$. Diese Menge ist offen (alle Bedingungen sind mit $>$ oder $\\neq$ geschrieben). Auf ihr sind beide Ableitungen stetig."
+      },
+      {
+       "titel": "b) Die drei Startpunkte einzeichnen",
+       "text": "Der Satz gilt nur, wenn der Startpunkt $(t_0,x_0)$ **in** $U$ liegt.\n\n![Gebiet U mit drei Startpunkten](img/k1b-startpunkte.svg)\n\nGrau ist $U$. Punkt i) liegt darin, Punkt ii) auf dem Rand, Punkt iii) auf der verbotenen Geraden $t=2$."
+      },
+      {
+       "titel": "b) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\ni) $(0,1)\\in U$, denn $0\\neq 2$ und $1>0$. $G$ ist auf der offenen Menge $U$ stetig differenzierbar. Nach dem EES gibt es genau eine maximal fortgesetzte Lösung.\n\nii) $(0,0)$ hat $x_0=0$. Dort existiert $G_x$ nicht, und jede Umgebung des Punktes enthält Stellen mit $x<0$, an denen $G$ nicht einmal definiert ist. Die Voraussetzung des Satzes ist verletzt, er macht **keine Aussage**.\n\niii) Für $t=2$ ist die rechte Seite nicht definiert. Eine Lösung müsste bei $t=2$ die DGL erfüllen, das ist unmöglich. Der Satz ist nicht anwendbar, und es gibt keine Lösung."
+      },
+      {
+       "titel": "Zusatz zu ii): Es gibt wirklich mehrere Lösungen",
+       "text": "Das war nicht gefragt, zeigt aber, warum der Satz hier schweigen muss. Eine Lösung ist $x\\equiv 0$. Eine zweite bekommst du mit Trennung:\n\n$$x(t)=\\begin{cases}\\frac14\\left(\\ln\\frac{2-t}{2}\\right)^2 & t<0\\\\ 0 & 0\\le t<2\\end{cases}$$\n\nProbe für $t<0$: Dort ist $\\ln\\frac{2-t}{2}>0$, also $\\sqrt{x}=\\frac12\\ln\\frac{2-t}{2}$. Ableiten liefert\n\n$$x'=\\frac12\\ln\\frac{2-t}{2}\\cdot\\frac{1}{t-2}$$\n\nund das ist genau $\\frac{\\sqrt x}{t-2}$. Achtung: „Keine Aussage“ heißt trotzdem nicht automatisch „mehrere Lösungen“. Dafür musst du, wie hier, zwei Lösungen angeben."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Je Fall gibt es einen Punkt, aber nur mit Begründung.\n\n- Häufiger Fehler: $U$ mit $x\\ge 0$ angeben. Dann ist $U$ nicht offen, und am Rand existiert $G_x$ nicht.\n- Häufiger Fehler bei ii): „Der Satz ist verletzt, also gibt es keine Lösung.“ Falsch, $x\\equiv0$ ist ja eine."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Anfangswert selbst wählen, x'(0) gegeben",
+     "aufgabe": "Betrachte die Differentialgleichung\n\n$$x'=e^{-tx}+x^2-t.$$\n\nEntscheide jeweils mit Begründung:\n\na) Gibt es eine Lösung mit $x(0)<0$? (2 P)\n\nb) Wie viele Lösungen erfüllen $x'(0)=5$? (2 P)\n\nc) Gibt es eine Lösung mit $x'(0)=0$? (1 P)",
+     "ergebnis": "a) Ja, zum Beispiel die Lösung mit $x(0)=-1$.\n\nb) Genau zwei, nämlich die mit $x(0)=2$ und $x(0)=-2$.\n\nc) Nein, denn $x'(0)=1+x(0)^2\\ge 1$.",
+     "loesung": [
+      {
+       "titel": "a) Was der Satz braucht und was hier fehlt",
+       "text": "Auflösen kannst du diese DGL nicht, und das sollst du auch nicht. Gefragt ist nur, **ob** es eine Lösung gibt. Dafür ist der Existenz- und Eindeutigkeitssatz da.\n\nDer Satz gilt aber nur für Anfangswertprobleme. Hier steht kein fester Anfangswert, sondern nur die Bedingung $x(0)<0$. Also **wählst du selbst einen passenden**: $x(0)=-1$.\n\nDann prüfst du die Voraussetzung:\n\n$$\\begin{aligned}G(t,x)&=e^{-tx}+x^2-t\\\\ G_t&=-x\\,e^{-tx}-1\\\\ G_x&=-t\\,e^{-tx}+2x\\end{aligned}$$\n\nAlles besteht aus e-Funktion und Polynomen, ist also auf ganz $\\mathbb{R}^2$ stetig."
+      },
+      {
+       "titel": "a) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\nJa. Betrachte das Anfangswertproblem mit $x(0)=-1$. Die Funktion $G(t,x)=e^{-tx}+x^2-t$ ist auf der offenen Menge $\\mathbb{R}^2$ stetig differenzierbar, und $(0,-1)\\in\\mathbb{R}^2$. Nach dem EES hat dieses Anfangswertproblem genau eine Lösung. Sie löst die DGL und erfüllt $x(0)=-1<0$.\n\n(Es gibt sogar unendlich viele: Jeder negative Startwert liefert eine eigene.)"
+      },
+      {
+       "titel": "b) Aus x'(0) den Startwert machen",
+       "text": "Die Bedingung steht diesmal an der **Ableitung**. Der Trick: Die DGL sagt, was $x'(0)$ ist. Setze $t=0$ ein:\n\n$$x'(0)=e^{0}+x(0)^2-0=1+x(0)^2$$\n\nAus $x'(0)=5$ folgt $x(0)^2=4$, also $x(0)=2$ oder $x(0)=-2$.\n\n**Musterformulierung:** Die Bedingung $x'(0)=5$ ist gleichwertig zu $x(0)=2$ oder $x(0)=-2$. $G$ ist auf $\\mathbb{R}^2$ stetig differenzierbar, also gibt es nach dem EES zu jedem der beiden Anfangswerte genau eine Lösung. Die beiden Lösungen sind verschieden, weil sie bei $t=0$ verschiedene Werte haben. Insgesamt sind es genau zwei."
+      },
+      {
+       "titel": "c) Unmögliche Bedingung",
+       "text": "Nein. Für jede Lösung, die bei $t=0$ definiert ist, gilt $x'(0)=1+x(0)^2\\ge 1$. Der Wert $0$ kommt nie vor.\n\nHier hilft der EES nicht. Dass es **keine** Lösung gibt, zeigst du immer mit einem Widerspruch."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Je Teil: ein Punkt für die richtige Antwort **mit** Idee, der Rest für die saubere Begründung.\n\n- Ohne gewählten Anfangswert ist der EES nicht anwendbar. Das ist der Hauptfehler bei a).\n- Bei b) fehlt oft der Satz, dass die zwei Lösungen verschieden sind.\n- Nicht versuchen, die DGL zu lösen. Es geht nicht, und es kostet nur Zeit."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Bedingung in Anfangswerte übersetzen",
+     "aufgabe": "Wie viele Lösungen der Differentialgleichung\n\n$$x'=\\ln(1+t^2+x^2)$$\n\nerfüllen die angegebene Bedingung? Begründe deine Antworten.\n\na) $(x(1))^2=x(1)+6$ (3 P)\n\nb) $(x(1))^2+1=0$ (1 P)\n\nc) $(x(1))^2>0$ (1 P)",
+     "ergebnis": "a) Genau zwei, nämlich die mit $x(1)=3$ und $x(1)=-2$.\n\nb) Keine.\n\nc) Unendlich viele.",
+     "loesung": [
+      {
+       "titel": "a) Bedingung in Anfangswerte übersetzen",
+       "text": "Die Bedingung ist eine Gleichung für die **Zahl** $x(1)$. Nenne sie kurz $z$:\n\n$$z^2=z+6\\quad\\Leftrightarrow\\quad z^2-z-6=0$$\n\nNullstellen: $z=\\frac12\\pm\\sqrt{\\frac14+6}=\\frac12\\pm\\frac52$, also $z=3$ oder $z=-2$.\n\nProbe: $9=3+6$ und $4=-2+6$. Beides stimmt.\n\nAus einer Bedingung sind so zwei gewöhnliche Anfangswertprobleme geworden: $x(1)=3$ und $x(1)=-2$."
+      },
+      {
+       "titel": "a) Voraussetzung des Satzes prüfen",
+       "text": "$$G(t,x)=\\ln(1+t^2+x^2)$$\n\nDas Argument des Logarithmus ist immer mindestens $1$, also positiv. Deshalb ist $G$ auf ganz $\\mathbb{R}^2$ definiert, mit\n\n$$G_t=\\frac{2t}{1+t^2+x^2},\\qquad G_x=\\frac{2x}{1+t^2+x^2}$$\n\nDie Nenner werden nie null, beide Ableitungen sind stetig. Du darfst $U=\\mathbb{R}^2$ nehmen. Jeder Startpunkt liegt darin."
+      },
+      {
+       "titel": "a) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\n$(x(1))^2=x(1)+6$ gilt genau dann, wenn $x(1)=3$ oder $x(1)=-2$. Die Funktion $G(t,x)=\\ln(1+t^2+x^2)$ ist auf $\\mathbb{R}^2$ stetig differenzierbar, weil $1+t^2+x^2\\ge 1>0$. Nach dem EES gibt es zu $x(1)=3$ genau eine Lösung und zu $x(1)=-2$ genau eine Lösung. Beide sind verschieden, da sie in $t=1$ verschiedene Werte haben. Also erfüllen **genau zwei** Lösungen die Bedingung."
+      },
+      {
+       "titel": "b) Unmögliche Bedingung",
+       "text": "Für eine reelle Zahl $z$ ist $z^2+1\\ge 1$. Die Gleichung $z^2+1=0$ hat keine reelle Lösung, also gibt es keinen passenden Anfangswert und **keine** Lösung."
+      },
+      {
+       "titel": "c) Ganz viele Anfangswerte erlaubt",
+       "text": "$(x(1))^2>0$ heißt nur $x(1)\\neq 0$. Jeder Wert $x(1)=c$ mit $c\\neq0$ ist erlaubt, und zu jedem gibt es nach dem EES genau eine Lösung. Das sind **unendlich viele**."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Merksatz:** Anzahl der Lösungen = Anzahl der erlaubten Anfangswerte, wenn der EES überall gilt.\n\n- „Genau eine, wegen des Satzes“ ist der häufigste Fehler bei a). Der Satz zählt je Anfangswert, nicht je Bedingung.\n- Ohne den Hinweis $1+t^2+x^2>0$ fehlt die Begründung, dass der Logarithmus überall glatt ist."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Monoton fallend durch Abschätzen",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'=\\cos(t\\,x^2)-2e^{t^2},\\qquad x(0)=3.$$\n\na) Begründe, dass es genau eine (maximal fortgesetzte) Lösung gibt. (2 P)\n\nb) Zeige, dass diese Lösung streng monoton fällt. (2 P)\n\nc) Zeige: $x(t)\\le 3-t$ für alle $t\\ge 0$, für die die Lösung definiert ist. (1 P)",
+     "ergebnis": "a) $G$ ist auf $\\mathbb{R}^2$ stetig differenzierbar, EES mit $(0,3)$.\n\nb) $x'(t)\\le 1-2=-1<0$ für alle $t$.\n\nc) Aus $x'\\le -1$ folgt $x(t)\\le 3-t$.",
+     "loesung": [
+      {
+       "titel": "a) Satz anwenden",
+       "text": "Rechte Seite und partielle Ableitungen:\n\n$$\\begin{aligned}G(t,x)&=\\cos(t\\,x^2)-2e^{t^2}\\\\ G_t&=-x^2\\sin(t\\,x^2)-4t\\,e^{t^2}\\\\ G_x&=-2tx\\,\\sin(t\\,x^2)\\end{aligned}$$\n\nKettenregel, jeweils mit der inneren Ableitung: $t\\,x^2$ nach $t$ gibt $x^2$, nach $x$ gibt $2tx$.\n\n**Musterformulierung:** $G$ ist als Verkettung von Polynomen, Kosinus und e-Funktion auf der offenen Menge $\\mathbb{R}^2$ stetig differenzierbar, und $(0,3)\\in\\mathbb{R}^2$. Nach dem EES besitzt das Anfangswertproblem genau eine maximal fortgesetzte Lösung."
+      },
+      {
+       "titel": "b) Abschätzen statt lösen",
+       "text": "Die Lösung kennst du nicht, aber ihre **Ableitung** steht in der DGL. Monoton fallend heißt $x'(t)<0$. Du musst also nur zeigen, dass die rechte Seite immer negativ ist, egal welchen Wert $x(t)$ gerade hat.\n\nZwei Bausteine:\n\n- $\\cos(\\ldots)\\le 1$, was auch immer in der Klammer steht.\n- $t^2\\ge 0$, also $e^{t^2}\\ge e^0=1$ und damit $-2e^{t^2}\\le -2$.\n\nZusammen:\n\n$$x'(t)=\\cos(t\\,x(t)^2)-2e^{t^2}\\le 1-2=-1<0$$"
+      },
+      {
+       "titel": "b) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\nSei $x:I\\to\\mathbb{R}$ die Lösung. Da $x$ die DGL erfüllt, gilt für alle $t\\in I$\n\n$$x'(t)=\\cos\\left(t\\,x(t)^2\\right)-2e^{t^2}.$$\n\nWegen $\\cos(\\ldots)\\le 1$ und $e^{t^2}\\ge 1$ folgt $x'(t)\\le 1-2=-1<0$ für alle $t\\in I$. Also ist $x$ auf ganz $I$ streng monoton fallend."
+      },
+      {
+       "titel": "c) Aus der Schranke für x' eine Schranke für x machen",
+       "text": "Integriere $x'(\\tau)\\le -1$ von $0$ bis $t$ (für $t\\ge0$ bleibt das Ungleichheitszeichen):\n\n$$\\begin{aligned}x(t)&=x(0)+\\int_0^t x'(\\tau)\\,d\\tau\\\\&\\le 3+\\int_0^t(-1)\\,d\\tau=3-t\\end{aligned}$$\n\n![Lösung unter der Geraden 3−t](img/k1b-monoton.svg)\n\nFolge: Spätestens bei $t=3$ ist die Lösung nicht mehr positiv, falls sie dort noch existiert. Das weißt du, ohne sie je ausgerechnet zu haben."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Monotonie gehört zu $x(t)$, nicht zu $G$. $G$ hängt von zwei Variablen ab, „$G$ ist monoton“ ist sinnlos.\n- $x'(0)<0$ allein reicht nicht. Die Ungleichung muss für **alle** $t$ im Intervall gelten.\n- Beide Abschätzungen einzeln hinschreiben. Sie **sind** die Begründung."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Linear mit unbekannter stetiger Funktion",
+     "aufgabe": "Gegeben ist\n\n$$(t+1)\\,x''+f(t)\\,x'+e^t x=\\ln(4-t)$$\n\nmit $x(0)=1$ und $x'(0)=a$. Dabei ist $a\\in\\mathbb{R}$ und $f:\\ ]{-}5,5[\\ \\to\\mathbb{R}$ irgendeine stetige Funktion.\n\na) Zeige, dass das Problem für jedes $a$ genau eine Lösung hat. Gib das größte Intervall an, auf dem du sie garantieren kannst. (4 P)\n\nb) $x_1$ ist die Lösung zu $a=1$, $x_2$ die zu $a=3$. Welches Anfangswertproblem löst $y=x_2-x_1$? (2 P)",
+     "ergebnis": "a) Genau eine Lösung auf $I=\\ ]{-}1,4[$.\n\nb) $(t+1)y''+f(t)\\,y'+e^t y=0$ mit $y(0)=0$, $y'(0)=2$.",
+     "loesung": [
+      {
+       "titel": "a) Welcher Satz passt?",
+       "text": "Du kennst $f$ nicht, ausrechnen geht also nicht. Aber die DGL ist **linear**: $x$, $x'$, $x''$ kommen nur in erster Potenz vor, davor stehen Funktionen von $t$.\n\nFür lineare DGL gibt es einen stärkeren Satz: Sind alle Koeffizienten und die rechte Seite auf einem offenen Intervall $I$ **stetig**, dann gibt es zu jedem Satz von Anfangswerten in $t_0\\in I$ genau eine Lösung, und sie existiert auf **ganz** $I$.\n\nMehr als Stetigkeit brauchst du nicht. Genau das ist über $f$ bekannt."
+      },
+      {
+       "titel": "a) Erst auf Normalform bringen",
+       "text": "Der Satz gilt für die Form mit $1\\cdot x''$. Also durch $(t+1)$ teilen:\n\n$$x''+\\frac{f(t)}{t+1}\\,x'+\\frac{e^t}{t+1}\\,x=\\frac{\\ln(4-t)}{t+1}$$\n\nJetzt sammelst du, wo alles stetig ist:\n\n- $f$ ist nur auf $]{-}5,5[$ definiert.\n- Nenner: $t\\neq-1$.\n- Logarithmus: $4-t>0$, also $t<4$.\n\nÜbrig bleiben zwei Stücke: $]{-}5,-1[$ und $]{-}1,4[$. Der Startpunkt $t_0=0$ liegt im zweiten. Also $I=\\ ]{-}1,4[$."
+      },
+      {
+       "titel": "a) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\nDivision durch $t+1$ bringt die DGL auf Normalform. Sie ist linear. Die Koeffizienten $\\frac{f(t)}{t+1}$ und $\\frac{e^t}{t+1}$ sowie die rechte Seite $\\frac{\\ln(4-t)}{t+1}$ sind auf $I=\\ ]{-}1,4[$ stetig, denn dort ist $f$ stetig, $t\\neq -1$ und $4-t>0$. Außerdem gilt $t_0=0\\in I$. Nach dem Existenz- und Eindeutigkeitssatz für lineare DGL gibt es für jedes $a\\in\\mathbb{R}$ genau eine Lösung, und sie ist auf ganz $]{-}1,4[$ definiert."
+      },
+      {
+       "titel": "b) Differenz zweier Lösungen",
+       "text": "Beide Funktionen erfüllen dieselbe inhomogene DGL. Zieh die Gleichungen voneinander ab. Weil links alles linear ist, darfst du zusammenfassen:\n\n$$\\begin{aligned}&(t+1)(x_2-x_1)''+f(t)(x_2-x_1)'\\\\&\\quad+e^t(x_2-x_1)\\\\&=\\ln(4-t)-\\ln(4-t)=0\\end{aligned}$$\n\nDie Störfunktion hebt sich weg, $y$ löst die **homogene** DGL. Anfangswerte genauso abziehen:\n\n$$y(0)=1-1=0,\\qquad y'(0)=3-1=2$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Ohne Normalform übersiehst du die Stelle $t=-1$. Dort verschwindet der führende Koeffizient.\n- „$]{-}5,4[$ ohne $-1$“ ist kein Intervall. Du brauchst das zusammenhängende Stück, in dem $t_0$ liegt.\n- Verwandte Frage aus einer Klausur: Löst $3x_1$ die DGL? Nein. Einsetzen ergibt rechts $3\\ln(4-t)$ statt $\\ln(4-t)$.\n- Der allgemeine EES (stetig differenzierbar) wäre hier der falsche Satz, denn $f$ ist nur stetig."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zu wenige und zu viele Anfangswerte",
+     "aufgabe": "Wie viele Lösungen hat die Differentialgleichung\n\n$$x''=t\\,x'+x^3$$\n\nunter den folgenden Bedingungen? Begründe kurz. (5 P)\n\ni) $x(0)=1,\\ x'(0)=2$\n\nii) $x(0)=1$\n\niii) $x(0)=1,\\ x'(0)=2,\\ x''(0)=3$\n\niv) $x(0)=1,\\ x'(0)=2,\\ x''(0)=1$\n\nv) $(x(0))^2=1,\\ x'(0)=0$",
+     "ergebnis": "i) genau eine · ii) unendlich viele · iii) keine · iv) genau eine · v) genau zwei",
+     "loesung": [
+      {
+       "titel": "Wie viele Zahlen legen eine Lösung fest?",
+       "text": "Die DGL ist von **2. Ordnung**. Sie braucht zwei Anfangswerte an derselben Stelle: $x(t_0)$ und $x'(t_0)$. Warum? Schreib sie als System 1. Ordnung mit $y_1=x$ und $y_2=x'$:\n\n$$\\begin{aligned}y_1'&=y_2\\\\ y_2'&=t\\,y_2+y_1^3\\end{aligned}$$\n\nDer Startvektor $(y_1(0),y_2(0))$ hat zwei Einträge. Die rechte Seite besteht aus Polynomen in $t$, $y_1$, $y_2$ und ist auf ganz $\\mathbb{R}^3$ stetig differenzierbar. Der EES gilt also für **jeden** Startvektor."
+      },
+      {
+       "titel": "i) und ii) Passende und zu kleine Zahl",
+       "text": "i) Beide Anfangswerte stehen fest. Nach dem EES gibt es **genau eine** Lösung.\n\nii) $x'(0)$ ist frei. Für jede Zahl $c$ liefert $x(0)=1$, $x'(0)=c$ eine eigene Lösung, und verschiedene $c$ geben verschiedene Lösungen. Also **unendlich viele**."
+      },
+      {
+       "titel": "iii) und iv) Eine Angabe zu viel",
+       "text": "Aus $x(0)$ und $x'(0)$ ist $x''(0)$ schon festgelegt, denn die DGL gilt auch bei $t=0$:\n\n$$x''(0)=0\\cdot x'(0)+x(0)^3=0\\cdot 2+1=1$$\n\niii) Verlangt ist $x''(0)=3$. Das widerspricht der DGL, also gibt es **keine** Lösung.\n\niv) Verlangt ist $x''(0)=1$. Das ist sowieso erfüllt, die Bedingung bringt nichts Neues. Wie bei i) **genau eine** Lösung.\n\nÜberzählige Bedingungen musst du also immer nachrechnen. „Zu viele Angaben, also keine Lösung“ ist zu schnell."
+      },
+      {
+       "titel": "v) Bedingung mit Quadrat",
+       "text": "$(x(0))^2=1$ heißt $x(0)=1$ oder $x(0)=-1$. Zusammen mit $x'(0)=0$ sind das zwei Startvektoren, $(1,0)$ und $(-1,0)$. Zu jedem gibt es genau eine Lösung, also **genau zwei**.\n\nZusatz: Ist $x$ die eine Lösung, dann ist $-x$ die andere, denn $(-x)^3=-x^3$."
+      },
+      {
+       "titel": "So schreibst du es hin",
+       "text": "**Musterformulierung für i) und v):**\n\nMit $y_1=x$, $y_2=x'$ ist die DGL gleichwertig zu $\\vec y\\,'=G(t,\\vec y)$ mit\n\n$$G(t,y_1,y_2)=\\begin{pmatrix}y_2\\\\ t\\,y_2+y_1^3\\end{pmatrix}.$$\n\n$G$ ist auf $\\mathbb{R}^3$ stetig differenzierbar (Polynome). Nach dem EES gibt es zu jedem Vorgabepaar $(x(0),x'(0))$ genau eine Lösung. Bei i) ist das Paar $(1,2)$, also eine Lösung. Bei v) sind es die Paare $(1,0)$ und $(-1,0)$, also zwei Lösungen."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Je Teil ein Punkt, aber ohne Begründung zählt die Zahl nicht.\n\n- „Eindeutig, weil $x(0)$ gegeben ist“ ist bei Ordnung 2 falsch. Zähle immer: Ordnung $n$ braucht $n$ Zahlen.\n- $x(0)=1$ und $x(1)=2$ wären **keine** Anfangswerte, sondern Randwerte. Darüber sagt der EES nichts."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Satz verletzt, trotzdem eindeutig",
+     "aufgabe": "Betrachte die Differentialgleichung $x'=2\\,|x|$.\n\na) Was sagt der Existenz- und Eindeutigkeitssatz zum Anfangswert $x(0)=0$? (2 P)\n\nb) Jemand behauptet: „Also hat dieses Anfangswertproblem mehrere Lösungen.“ Zeige, dass $x\\equiv 0$ die einzige Lösung ist. (3 P)\n\nc) Löse das Anfangswertproblem mit $x(0)=-3$ und begründe die Eindeutigkeit. (2 P)",
+     "ergebnis": "a) Nichts. $|x|$ ist bei $x=0$ nicht differenzierbar.\n\nb) Jede Lösung, die irgendwo nicht null ist, wird nie null. Also bleibt nur $x\\equiv0$.\n\nc) $x(t)=-3e^{-2t}$ auf $\\mathbb{R}$, eindeutig nach dem EES auf $\\{x<0\\}$.",
+     "loesung": [
+      {
+       "titel": "a) Voraussetzung prüfen",
+       "text": "$G(t,x)=2|x|$ hat bei $x=0$ einen Knick. Von rechts ist die Steigung $2$, von links $-2$. Also existiert $G_x$ in $(0,0)$ nicht, und es gibt keine offene Menge $U$ um $(0,0)$, auf der $G$ stetig differenzierbar ist.\n\n**Musterformulierung:** Die partielle Ableitung von $G(t,x)=2|x|$ nach $x$ existiert an der Stelle $x=0$ nicht. Die Voraussetzung des EES ist für den Startpunkt $(0,0)$ verletzt. Der Satz macht **keine Aussage**, weder für noch gegen Eindeutigkeit."
+      },
+      {
+       "titel": "b) Die DGL ohne Betrag",
+       "text": "Der Satz ist eine Garantie, kein Verbot. Du musst also selbst nachsehen. Ohne Betrag sind es zwei einfache lineare DGL:\n\n- Solange $x>0$: $x'=2x$, Lösung $x=Ce^{2t}$ mit $C>0$.\n- Solange $x<0$: $x'=-2x$, Lösung $x=Ce^{-2t}$ mit $C<0$.\n\nEntscheidend ist: Eine e-Funktion wird **nie null**. Wer einmal positiv ist, war schon immer positiv. Wer einmal negativ ist, bleibt immer negativ.\n\n![Lösungen oberhalb und unterhalb der t-Achse](img/k1b-betrag.svg)"
+      },
+      {
+       "titel": "b) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\n$x\\equiv 0$ ist eine Lösung, denn $0=2\\cdot|0|$. Angenommen, es gäbe eine weitere Lösung. Dann gibt es eine Stelle $t_1$ mit $x(t_1)=d\\neq 0$.\n\nFall $d>0$: Auf $\\{x>0\\}$ lautet die DGL $x'=2x$, also $x(t)=d\\,e^{2(t-t_1)}$. Dieser Ausdruck ist für alle $t$ positiv. Damit ist $x(0)=d\\,e^{-2t_1}>0$. Das widerspricht $x(0)=0$.\n\nFall $d<0$: Dort gilt $x'=-2x$, also $x(t)=d\\,e^{-2(t-t_1)}<0$ für alle $t$, und $x(0)<0$. Wieder ein Widerspruch.\n\nAlso ist $x\\equiv0$ die einzige Lösung."
+      },
+      {
+       "titel": "c) Startwert im glatten Bereich",
+       "text": "$x(0)=-3$ liegt auf der Seite $x<0$. Dort ist $|x|=-x$, die DGL lautet $x'=-2x$. Lösung mit dem Anfangswert:\n\n$$x(t)=-3e^{-2t}$$\n\nProbe: $x'(t)=6e^{-2t}$ und $2|x(t)|=2\\cdot 3e^{-2t}=6e^{-2t}$. Stimmt, und $x(0)=-3$.\n\n**Musterformulierung zur Eindeutigkeit:** Auf der offenen Menge $U=\\{(t,x): x<0\\}$ ist $G(t,x)=-2x$ stetig differenzierbar, und $(0,-3)\\in U$. Nach dem EES ist die Lösung eindeutig. Sie bleibt für alle $t$ negativ, verlässt $U$ also nie und gilt auf ganz $\\mathbb{R}$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: EES, lineare DGL mit e-Funktion, Widerspruchsbeweis.\n\n- Der Hauptfehler ist der Satz aus b). „Voraussetzung verletzt“ heißt nie „mehrere Lösungen“. Mehrdeutig ist es erst, wenn du zwei Lösungen **angeben** kannst, zum Beispiel bei $x'=3x^{2/3}$, $x(0)=0$ mit $0$ und $t^3$.\n- Bei c) nicht $-3e^{2t}$ schreiben. Für negative $x$ dreht der Betrag das Vorzeichen um."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Lösung raten, der Satz macht sie einzig",
+     "aufgabe": "Finde jeweils eine Lösung des Anfangswertproblems und zeige, dass es keine weitere gibt.\n\na) $x'=t^2(x^2-9)\\,e^{x}+\\cos(t)\\ln(x-2)$ mit $x(0)=3$ (3 P)\n\nb) $x'=1+(x-t)\\,e^{tx}$ mit $x(0)=0$ (2 P)",
+     "ergebnis": "a) $x(t)=3$ (konstant), eindeutig nach EES auf $U=\\{x>2\\}$\n\nb) $x(t)=t$, eindeutig nach EES auf $\\mathbb{R}^2$",
+     "loesung": [
+      {
+       "titel": "a) Wie man hier rät",
+       "text": "Diese DGL kann niemand mit einer Formel lösen. Wenn so etwas in der Klausur steht, ist die Lösung ganz einfach. Erster Versuch ist immer die **konstante** Funktion mit dem Anfangswert: $x(t)=3$.\n\nLinke Seite: $x'=0$. Rechte Seite mit $x=3$:\n\n$$t^2(9-9)\\,e^{3}+\\cos(t)\\ln(1)=0+0=0$$\n\nBeide Summanden verschwinden, weil $x^2-9=0$ und $\\ln 1=0$. Der Anfangswert $x(0)=3$ passt auch."
+      },
+      {
+       "titel": "a) Eindeutigkeit",
+       "text": "$$G(t,x)=t^2(x^2-9)e^x+\\cos(t)\\ln(x-2)$$\n\nDer Logarithmus verlangt $x>2$. Also $U=\\{(t,x): x>2\\}$. Ableitungen:\n\n$$\\begin{aligned}G_t&=2t(x^2-9)e^x-\\sin(t)\\ln(x-2)\\\\ G_x&=t^2(x^2+2x-9)e^x+\\frac{\\cos t}{x-2}\\end{aligned}$$\n\n(Bei $G_x$ Produktregel: $2x\\,e^x+(x^2-9)e^x=(x^2+2x-9)e^x$.)\n\n**Musterformulierung:** Die konstante Funktion $x(t)=3$ löst das Anfangswertproblem, wie Einsetzen zeigt. $G$ ist auf der offenen Menge $U=\\{(t,x):x>2\\}$ stetig differenzierbar, und $(0,3)\\in U$. Nach dem EES gibt es genau eine maximal fortgesetzte Lösung. Also ist $x(t)=3$ die einzige."
+      },
+      {
+       "titel": "b) Wenn die Konstante nicht passt",
+       "text": "Versuch $x\\equiv 0$: links $0$, rechts $1+(0-t)\\cdot e^0=1-t$. Das ist nicht null, also keine Lösung.\n\nSchau, welcher Term stört: die Klammer $(x-t)$. Sie verschwindet für $x(t)=t$. Dann bleibt rechts $1$, und links ist $x'=1$. Passt. Anfangswert: $x(0)=0$. Passt auch."
+      },
+      {
+       "titel": "b) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\n$x(t)=t$ ist eine Lösung: $x'(t)=1$ und $1+(t-t)e^{t^2}=1$, außerdem $x(0)=0$. Die Funktion $G(t,x)=1+(x-t)e^{tx}$ ist auf $\\mathbb{R}^2$ stetig differenzierbar mit\n\n$$\\begin{aligned}G_t&=-e^{tx}+(x-t)\\,x\\,e^{tx}\\\\ G_x&=e^{tx}+(x-t)\\,t\\,e^{tx}\\end{aligned}$$\n\nNach dem EES ist die Lösung des Anfangswertproblems eindeutig. Also gibt es keine weitere."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Reihenfolge der Versuche: erst $x\\equiv x_0$, dann die Nullstelle einer auffälligen Klammer, dann $\\pm t$, $t^2$, $e^t$.\n\n- Lösung nur hinschreiben, ohne einzusetzen. Dann fehlt der Nachweis, dass sie überhaupt eine ist.\n- Bei a) das Gebiet $x>2$ vergessen: $G$ ist dann nicht überall definiert, die Begründung hat ein Loch."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Mehrere Lösungen angeben, zusammensetzen",
+     "aufgabe": "Gegeben ist das Anfangswertproblem $x'=4t\\sqrt{x}$, $x(0)=0$ (mit $x\\ge0$).\n\na) Warum garantiert der Existenz- und Eindeutigkeitssatz hier nichts? (1 P)\n\nb) Gib zwei verschiedene Lösungen an. (2 P)\n\nc) Zeige, dass es sogar unendlich viele gibt. (2 P)\n\nd) Wie viele Lösungen gibt es zum Anfangswert $x(0)=1$? Gib sie an. (2 P)",
+     "ergebnis": "a) $G_x=\\frac{2t}{\\sqrt x}$ ist bei $x=0$ nicht definiert.\n\nb) $x\\equiv0$ und $x(t)=t^4$\n\nc) Für jedes $c\\ge0$: $x=0$ bis $t=c$, danach $x=(t^2-c^2)^2$.\n\nd) Genau eine: $x(t)=(t^2+1)^2$ auf $\\mathbb{R}$.",
+     "loesung": [
+      {
+       "titel": "a) Voraussetzung",
+       "text": "$G(t,x)=4t\\sqrt{x}$ hat die Ableitung\n\n$$G_x=\\frac{4t}{2\\sqrt x}=\\frac{2t}{\\sqrt x}$$\n\nFür $x=0$ steht null im Nenner, und für $x<0$ ist nicht einmal $G$ definiert. Um $(0,0)$ gibt es also keine offene Menge, auf der $G$ stetig differenzierbar ist. Der EES ist nicht anwendbar."
+      },
+      {
+       "titel": "b) Zwei Lösungen finden",
+       "text": "**Erste:** konstante Lösung $x\\equiv0$ (Nullstelle von $\\sqrt x$). Einsetzen: $0=4t\\cdot 0$.\n\n**Zweite:** für $x>0$ trennen.\n\n$$\\int\\frac{dx}{2\\sqrt x}=\\int 2t\\,dt\\quad\\Rightarrow\\quad \\sqrt x=t^2+C$$\n\nMit $x(0)=0$ ist $C=0$, also $x=t^4$. Probe: $x'=4t^3$ und $4t\\sqrt{t^4}=4t\\cdot t^2=4t^3$. Stimmt.\n\nZwei verschiedene Lösungen zum gleichen Anfangswert: Das Problem ist **nicht** eindeutig lösbar."
+      },
+      {
+       "titel": "c) Lösungen zusammenkleben",
+       "text": "Idee: Man darf beliebig lange auf der Null-Lösung bleiben und erst bei $t=c$ „abheben“. Für $c\\ge 0$ setze\n\n$$x_c(t)=\\begin{cases}0 & t\\le c\\\\ (t^2-c^2)^2 & t>c\\end{cases}$$\n\n![Null-Lösung und abhebende Lösungen](img/k1b-geklebt.svg)\n\nFür $t>c\\ge0$ ist $t^2-c^2>0$, also $\\sqrt{x_c}=t^2-c^2$. Ableiten mit Kettenregel:\n\n$$\\begin{aligned}x_c'&=2(t^2-c^2)\\cdot 2t\\\\&=4t(t^2-c^2)=4t\\sqrt{x_c}\\end{aligned}$$\n\nAuch die Klebestelle muss passen: Bei $t=c$ ist der Wert von beiden Seiten $0$ und die Ableitung von beiden Seiten $0$. Die Funktion ist dort also differenzierbar und erfüllt die DGL."
+      },
+      {
+       "titel": "c) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\nFür jedes $c\\ge0$ ist $x_c$ differenzierbar (an der Stelle $t=c$ stimmen Funktionswert und Ableitung von links und rechts überein, beide sind $0$). $x_c$ erfüllt $x'=4t\\sqrt x$ und $x_c(0)=0$. Verschiedene $c$ ergeben verschiedene Funktionen. Also hat das Anfangswertproblem unendlich viele Lösungen."
+      },
+      {
+       "titel": "d) Startwert im glatten Bereich",
+       "text": "Aus $\\sqrt{x}=t^2+C$ und $x(0)=1$ folgt $C=1$, also $x(t)=(t^2+1)^2$.\n\nProbe: $x'=2(t^2+1)\\cdot2t=4t(t^2+1)=4t\\sqrt{x}$ und $x(0)=1$.\n\n**Musterformulierung:** Auf der offenen Menge $U=\\{(t,x):x>0\\}$ ist $G$ stetig differenzierbar, und $(0,1)\\in U$. Nach dem EES gibt es in $U$ genau eine maximal fortgesetzte Lösung. Sie lautet $(t^2+1)^2$ und ist für alle $t$ mindestens $1$. Sie kommt dem Rand $x=0$ nie nahe, also bleibt es auf ganz $\\mathbb{R}$ bei dieser einen Lösung."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: EES, Trennung der Veränderlichen, stückweise Funktionen.\n\n- „Der Satz gilt nicht, also mehrdeutig“ reicht bei b) nicht. Du musst die zwei Lösungen hinschreiben.\n- $(t^2-c^2)^2$ ohne den Null-Teil ist **keine** Lösung auf ganz $\\mathbb{R}$: Für $|t|<c$ ist $\\sqrt{x}=c^2-t^2$, dann stimmt das Vorzeichen nicht.\n- Die Klebestelle nicht vergessen. Ohne sie ist nicht gezeigt, dass $x_c$ dort differenzierbar ist."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Garantiertes Intervall bei Polstellen",
+     "aufgabe": "Betrachte die lineare Differentialgleichung\n\n$$(t^2-2t-3)\\,x''+x'+\\ln(t+2)\\,x=\\frac{1}{t-6}.$$\n\nGib jeweils das größte Intervall an, auf dem der Satz für lineare DGL genau eine Lösung garantiert, oder begründe, warum er nichts garantiert. (5 P)\n\ni) $x(0)=1,\\ x'(0)=0$\n\nii) $x(4)=0,\\ x'(4)=2$\n\niii) $x(3)=1,\\ x'(3)=0$",
+     "ergebnis": "i) $]{-}1,3[$\n\nii) $]3,6[$\n\niii) Der Satz garantiert nichts: Bei $t=3$ verschwindet der Koeffizient vor $x''$.",
+     "loesung": [
+      {
+       "titel": "Normalform herstellen",
+       "text": "Der Satz gilt für lineare DGL der Form $x''+a_1(t)x'+a_2(t)x=b(t)$ mit **stetigen** $a_1,a_2,b$. Also durch den Faktor vor $x''$ teilen. Nullstellen des Faktors suchen:\n\n$$t^2-2t-3=(t-3)(t+1)$$\n\n$$\\begin{aligned}a_1&=\\frac{1}{(t-3)(t+1)}\\\\ a_2&=\\frac{\\ln(t+2)}{(t-3)(t+1)}\\\\ b&=\\frac{1}{(t-6)(t-3)(t+1)}\\end{aligned}$$"
+      },
+      {
+       "titel": "Alle verbotenen Stellen sammeln",
+       "text": "- $t=3$ und $t=-1$ (Nenner nach dem Teilen)\n- $t=6$ (Nenner der rechten Seite)\n- $t\\le -2$ (Logarithmus nicht definiert)\n\n![Zahlenstrahl mit Polstellen und Startpunkten](img/k1b-intervalle.svg)\n\nEs bleiben vier offene Intervalle, auf denen alles stetig ist: $]{-}2,-1[$, $]{-}1,3[$, $]3,6[$ und $]6,\\infty[$."
+      },
+      {
+       "titel": "Das Stück mit dem Startpunkt nehmen",
+       "text": "i) $t_0=0$ liegt in $]{-}1,3[$.\n\nii) $t_0=4$ liegt in $]3,6[$.\n\niii) $t_0=3$ ist eine der verbotenen Stellen. Dort lautet die DGL nur noch $x'+\\ln(5)\\,x=-\\frac13$, das $x''$ fehlt. Die Werte $x(3)$ und $x'(3)$ sind dann gar nicht mehr frei wählbar. Mit $x(3)=1$ und $x'(3)=0$ müsste $\\ln 5=-\\frac13$ gelten, das ist falsch. Es gibt hier also sogar **keine** Lösung."
+      },
+      {
+       "titel": "So schreibst du es hin",
+       "text": "**Musterformulierung für i):**\n\nNach Division durch $(t-3)(t+1)$ ist die DGL linear in Normalform. Ihre Koeffizienten und die rechte Seite sind auf $I=\\ ]{-}1,3[$ stetig, und $t_0=0\\in I$. Nach dem Existenz- und Eindeutigkeitssatz für lineare DGL gibt es genau eine Lösung, und sie ist auf ganz $I$ definiert. Größer kann das Intervall nicht werden, weil die Koeffizienten bei $t=-1$ und $t=3$ nicht stetig sind.\n\n**Für iii):** In $t_0=3$ ist der Koeffizient von $x''$ null. Die Normalform existiert dort nicht, der Satz ist nicht anwendbar."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Bei linearen DGL liest du das Intervall direkt an den **Koeffizienten** ab, ohne zu lösen. Bei nichtlinearen geht das nicht, dort kann die Lösung früher explodieren.\n- Ohne Faktorisieren übersiehst du $t=-1$.\n- Das Intervall ist immer **ein** zusammenhängendes Stück. „$\\mathbb{R}\\setminus\\{-1,3,6\\}$“ ist falsch."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Konstante Lösungen als Schranken",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'=(x-1)(4-x)\\,e^{-x},\\qquad x(0)=2.$$\n\na) Bestimme alle konstanten Lösungen der DGL. (1 P)\n\nb) Zeige, dass die Lösung immer zwischen 1 und 4 bleibt. (2 P)\n\nc) Zeige, dass sie streng monoton wächst. (1 P)\n\nd) Begründe, dass sie für alle $t\\ge0$ existiert, und bestimme $\\lim_{t\\to\\infty}x(t)$. (2 P)",
+     "ergebnis": "a) $x\\equiv1$ und $x\\equiv4$\n\nb) Lösungen können sich nicht treffen, also $1<x(t)<4$.\n\nc) Für $1<x<4$ ist $x'>0$.\n\nd) Beschränkt, also für alle $t\\ge0$ vorhanden. Grenzwert $4$.",
+     "loesung": [
+      {
+       "titel": "a) Konstante Lösungen",
+       "text": "Konstante Lösung heißt $x'=0$ für alle $t$. Also muss die rechte Seite null sein:\n\n$$(x-1)(4-x)\\,e^{-x}=0$$\n\n$e^{-x}$ ist **nie** null. Es bleiben $x=1$ und $x=4$."
+      },
+      {
+       "titel": "b) Warum niemand die Schranken überquert",
+       "text": "$G(x)=(x-1)(4-x)e^{-x}$ ist überall stetig differenzierbar. Deshalb geht durch jeden Punkt der $(t,x)$-Ebene **genau eine** Lösung. Zwei verschiedene Lösungskurven können sich also nirgends berühren oder kreuzen.\n\nDie Geraden $x=1$ und $x=4$ sind selbst Lösungskurven. Sie wirken wie Wände. Unsere Lösung startet bei $2$, also zwischen den Wänden.\n\n![Lösung zwischen den Schranken 1 und 4](img/k1b-schranken.svg)"
+      },
+      {
+       "titel": "b) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\n$G(t,x)=(x-1)(4-x)e^{-x}$ ist auf $\\mathbb{R}^2$ stetig differenzierbar, der EES gilt also für jeden Anfangswert. Angenommen, es gäbe ein $t_1$ mit $x(t_1)=4$. Dann lösten $x$ und die konstante Funktion $4$ dasselbe Anfangswertproblem mit dem Wert $4$ in $t_1$. Wegen der Eindeutigkeit wäre $x\\equiv4$, im Widerspruch zu $x(0)=2$. Genauso wird der Wert $1$ nie angenommen. Da $x$ stetig ist und $1<x(0)<4$ gilt, folgt $1<x(t)<4$ für alle $t$ (Zwischenwertsatz)."
+      },
+      {
+       "titel": "c) Vorzeichen der Ableitung",
+       "text": "Nach b) ist $1<x(t)<4$. Dann sind alle drei Faktoren positiv:\n\n$$\\underbrace{(x-1)}_{>0}\\,\\underbrace{(4-x)}_{>0}\\,\\underbrace{e^{-x}}_{>0}>0$$\n\nAlso $x'(t)>0$ für alle $t$, die Lösung wächst streng monoton. Ohne b) wäre dieser Schritt nicht erlaubt: Für $x>4$ wäre $x'$ negativ."
+      },
+      {
+       "titel": "d) Existenz und Grenzwert",
+       "text": "**Existenz:** Eine Lösung kann nur dann in endlicher Zeit enden, wenn sie gegen unendlich geht oder das Gebiet verlässt, in dem $G$ glatt ist. Beides ist unmöglich, denn sie bleibt zwischen 1 und 4, und $G$ ist überall glatt. Also existiert sie für alle $t\\ge0$.\n\n**Grenzwert:** $x$ ist monoton wachsend und nach oben durch 4 beschränkt, hat also einen Grenzwert $g$ mit $2<g\\le4$. Für große $t$ geht $x'(t)$ gegen $G(g)$. Wäre $G(g)>0$, dann würde $x$ immer weiter mit fester Steigung wachsen und jede Schranke sprengen. Also $G(g)=0$, und im Bereich $2<g\\le4$ bleibt nur $g=4$.\n\n$$\\lim_{t\\to\\infty}x(t)=4$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: konstante Lösungen, Eindeutigkeit, Monotonie, Grenzwert.\n\n- „$x$ bleibt unter 4, weil $x'$ dort null ist“ reicht nicht. Das Argument ist die **Eindeutigkeit**.\n- Den Grenzwert immer unter den konstanten Lösungen suchen. Das funktioniert, wenn rechts kein $t$ vorkommt.\n- Bei der Reihenfolge bleiben: erst Schranken, dann Monotonie, dann Grenzwert."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Randwerte statt Anfangswerte",
+     "aufgabe": "Betrachte $X''+4X=0$.\n\na) Wie viele Lösungen erfüllen die Bedingungen? Gib sie an. (4 P)\n\ni) $X(0)=0,\\ X(\\frac{\\pi}{2})=0$\n\nii) $X(0)=0,\\ X(\\frac{\\pi}{2})=3$\n\niii) $X(0)=0,\\ X(\\frac{\\pi}{4})=3$\n\nb) Warum widerspricht Fall i) nicht dem Existenz- und Eindeutigkeitssatz? (1 P)\n\nc) Für welche $L>0$ hat das Problem $X(0)=0$, $X(L)=0$ nicht nur die Null-Lösung? (2 P)",
+     "ergebnis": "a) i) unendlich viele: $X=c\\sin 2x$ mit $c\\in\\mathbb{R}$. ii) keine. iii) genau eine: $X=3\\sin 2x$.\n\nb) Der Satz gilt für Anfangswerte $X(x_0),X'(x_0)$ an **einer** Stelle, nicht für Randwerte.\n\nc) $L=\\frac{n\\pi}{2}$ mit $n=1,2,3,\\ldots$",
+     "loesung": [
+      {
+       "titel": "a) Allgemeine Lösung",
+       "text": "Charakteristisches Polynom: $\\lambda^2+4=0$, also $\\lambda=\\pm2i$. Damit\n\n$$X(x)=c_1\\cos 2x+c_2\\sin 2x.$$\n\nDie erste Bedingung ist in allen drei Fällen gleich: $X(0)=c_1\\cdot1+c_2\\cdot0=c_1$. Aus $X(0)=0$ folgt $c_1=0$. Es bleibt\n\n$$X(x)=c_2\\sin 2x.$$"
+      },
+      {
+       "titel": "a) Zweite Bedingung einsetzen",
+       "text": "i) $X(\\frac{\\pi}{2})=c_2\\sin\\pi=0$. Das gilt für **jedes** $c_2$. Also unendlich viele Lösungen $X=c\\sin2x$.\n\nii) $X(\\frac{\\pi}{2})=c_2\\sin\\pi=0$, verlangt ist aber $3$. Widerspruch, **keine** Lösung.\n\niii) $X(\\frac{\\pi}{4})=c_2\\sin\\frac{\\pi}{2}=c_2$. Aus $c_2=3$ folgt genau **eine** Lösung $X=3\\sin 2x$.\n\n![Sinuskurven mit gemeinsamen Nullstellen](img/k1b-randwert.svg)\n\nIm Bild siehst du, warum: Alle Kurven $c\\sin 2x$ laufen bei $x=\\frac{\\pi}{2}$ durch null. Dort kann man nichts auswählen. Bei $x=\\frac{\\pi}{4}$ liegen sie auseinander."
+      },
+      {
+       "titel": "b) Warum das kein Widerspruch ist",
+       "text": "**Musterformulierung:** Der EES macht eine Aussage über Anfangswertprobleme, bei denen $X$ und $X'$ an **derselben** Stelle vorgegeben sind. Hier sind Werte an zwei **verschiedenen** Stellen gegeben. Das ist ein Randwertproblem, dafür garantiert der Satz nichts. Es kann keine, eine oder unendlich viele Lösungen geben."
+      },
+      {
+       "titel": "c) Passende Längen finden",
+       "text": "$X(0)=0$ ergibt wieder $X=c_2\\sin 2x$. Die zweite Bedingung:\n\n$$X(L)=c_2\\sin(2L)=0$$\n\nFür die Null-Lösung wäre $c_2=0$. Damit $c_2\\neq0$ erlaubt ist, muss $\\sin(2L)=0$ sein:\n\n$$2L=n\\pi\\quad\\Rightarrow\\quad L=\\frac{n\\pi}{2},\\qquad n=1,2,3,\\ldots$$\n\nProbe mit a) i): $L=\\frac{\\pi}{2}$ ist der Fall $n=1$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: lineare DGL 2. Ordnung, Eindeutigkeit, Nullstellen des Sinus. Genau diese Rechnung kommt später bei partiellen DGL wieder, wenn $X(0)=X(\\pi)=0$ die erlaubten $\\lambda$ auswählt (in VL 1–10 noch nicht dran).\n\n- „2. Ordnung und zwei Bedingungen, also eindeutig“ ist falsch, sobald die Bedingungen an zwei Stellen stehen.\n- Bei ii) nicht $c_2=\\frac{3}{0}$ weiterrechnen. Null im Nenner heißt: keine Lösung."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Erst zählen, dann trennen: zwei Intervalle",
+     "aufgabe": "Betrachte die Differentialgleichung $x'=2t\\,e^{x}$.\n\na) Wie viele Lösungen erfüllen die Bedingung\n\n$$e^{2x(0)}-5e^{x(0)}+4=0\\,?$$\n\nBegründe. (3 P)\n\nb) Bestimme diese Lösungen und jeweils ihr maximales Existenzintervall. (4 P)",
+     "ergebnis": "a) Genau zwei, mit $x(0)=0$ und $x(0)=\\ln4$.\n\nb) $x(t)=-\\ln(1-t^2)$ auf $]{-}1,1[$ und $x(t)=-\\ln\\left(\\frac14-t^2\\right)$ auf $]{-}\\frac12,\\frac12[$.",
+     "loesung": [
+      {
+       "titel": "a) Quadratische Gleichung erkennen",
+       "text": "$e^{2x(0)}$ ist $\\left(e^{x(0)}\\right)^2$. Setze $z=e^{x(0)}$:\n\n$$z^2-5z+4=0\\quad\\Leftrightarrow\\quad(z-1)(z-4)=0$$\n\nAlso $e^{x(0)}=1$ oder $e^{x(0)}=4$. Logarithmieren: $x(0)=\\ln1=0$ oder $x(0)=\\ln4$.\n\nBeide Werte für $z$ sind positiv, deshalb zählen beide. Ein negatives $z$ wäre weggefallen, denn $e^{\\ldots}>0$."
+      },
+      {
+       "titel": "a) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\nDie Bedingung ist gleichwertig zu $x(0)=0$ oder $x(0)=\\ln 4$. Die Funktion $G(t,x)=2t\\,e^x$ ist auf $\\mathbb{R}^2$ stetig differenzierbar ($G_t=2e^x$, $G_x=2t\\,e^x$). Nach dem EES gibt es zu jedem der beiden Anfangswerte genau eine maximal fortgesetzte Lösung. Sie sind verschieden, weil ihre Werte bei $t=0$ verschieden sind. Also erfüllen genau zwei Lösungen die Bedingung."
+      },
+      {
+       "titel": "b) Trennen und integrieren",
+       "text": "Die DGL hat die Form $f(t)\\cdot g(x)$ mit $g(x)=e^x$. Konstante Lösungen gibt es nicht, weil $e^x$ nie null ist. Durch $e^x$ teilen:\n\n$$\\int e^{-x}\\,dx=\\int 2t\\,dt\\quad\\Rightarrow\\quad -e^{-x}=t^2+C$$\n\nNach $x$ auflösen: $e^{-x}=-t^2-C$, dann $x=-\\ln(-t^2-C)$.\n\n**Startwert $0$:** $-e^{0}=0+C$, also $C=-1$ und $x=-\\ln(1-t^2)$.\n\n**Startwert $\\ln4$:** $-e^{-\\ln4}=-\\frac14=C$ und $x=-\\ln\\left(\\frac14-t^2\\right)$."
+      },
+      {
+       "titel": "b) Existenzintervalle",
+       "text": "Das Argument des Logarithmus muss positiv sein, und $t_0=0$ muss im Intervall liegen.\n\n- $1-t^2>0$ heißt $-1<t<1$.\n- $\\frac14-t^2>0$ heißt $-\\frac12<t<\\frac12$.\n\nAn den Rändern geht das Argument gegen $0$, also $x\\to+\\infty$. Die Lösung explodiert, weiter geht es nicht.\n\n![Zwei Lösungen mit senkrechten Asymptoten](img/k1b-blowup.svg)\n\nPlausibel: Wer höher startet, wächst schneller ($e^x$ ist größer) und explodiert früher."
+      },
+      {
+       "titel": "b) Probe",
+       "text": "Für $x=-\\ln(1-t^2)$ ist\n\n$$\\begin{aligned}x'(t)&=-\\frac{-2t}{1-t^2}=\\frac{2t}{1-t^2}\\\\ 2t\\,e^{x(t)}&=2t\\cdot\\frac{1}{1-t^2}\\end{aligned}$$\n\nBeides gleich. Für den zweiten Startwert genauso mit $\\frac14$ statt $1$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: quadratische Gleichung in $e^x$, EES, Trennung der Veränderlichen, Logarithmus.\n\n- $G$ ist überall glatt, trotzdem leben die Lösungen nur auf einem endlichen Intervall. Der EES verspricht Eindeutigkeit, aber keine Lösung für alle $t$.\n- $\\ln(1-t^2)$ nicht in $\\ln 1-\\ln t^2$ zerlegen.\n- Die Konstante **vor** dem Logarithmieren bestimmen, das ist viel kürzer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK06",
+   "titel": "Linear 1. Ordnung, Substitution",
+   "gruppe": "Verständnis und 1. Ordnung",
+   "info": "4 von 13 Klausuren · 3–10 P",
+   "rezept": "DR27",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Homogen: x ausklammern",
+     "aufgabe": "Gegeben ist $x'+2x=x\\cos t$.\n\na) Bestimme die allgemeine Lösung. (3 P)\n\nb) Löse das Anfangswertproblem mit $x(0)=3$. (1 P)\n\nc) Was passiert mit der Lösung aus b) für $t\\to\\infty$? (1 P)",
+     "ergebnis": "a) $x(t)=C\\,e^{\\sin t-2t}$, $C\\in\\mathbb{R}$\n\nb) $x(t)=3e^{\\sin t-2t}$\n\nc) $x(t)\\to 0$",
+     "loesung": [
+      {
+       "titel": "a) Erst sortieren",
+       "text": "In dieser Form sieht die DGL nach Störfunktion aus, ist es aber nicht: Rechts steht auch ein $x$. Alles mit $x$ auf eine Seite, dann **ausklammern**:\n\n$$x'=x\\cos t-2x=(\\cos t-2)\\,x$$\n\nDas ist die Form $x'=a(t)\\,x$ mit $a(t)=\\cos t-2$, eine **homogene** lineare DGL 1. Ordnung."
+      },
+      {
+       "titel": "a) Lösungsformel anwenden",
+       "text": "Für $x'=a(t)x$ gilt $x(t)=C\\,e^{A(t)}$ mit einer Stammfunktion $A$ von $a$:\n\n$$A(t)=\\int(\\cos t-2)\\,dt=\\sin t-2t$$\n\n$$x(t)=C\\,e^{\\sin t-2t},\\qquad C\\in\\mathbb{R}$$\n\nWer die Formel nicht auf dem Blatt hat, trennt: $\\int\\frac{dx}{x}=\\int(\\cos t-2)\\,dt$ ergibt $\\ln|x|=\\sin t-2t+c$, also $x=\\pm e^{c}\\,e^{\\sin t-2t}$. Mit der konstanten Lösung $x\\equiv0$ zusammen ist $C$ jede reelle Zahl."
+      },
+      {
+       "titel": "a) Probe",
+       "text": "Kettenregel: $x'(t)=C(\\cos t-2)\\,e^{\\sin t-2t}=(\\cos t-2)\\,x(t)$. Stimmt."
+      },
+      {
+       "titel": "b) Konstante bestimmen",
+       "text": "$x(0)=C\\,e^{\\sin 0-0}=C\\cdot 1=C$. Aus $x(0)=3$ folgt $C=3$:\n\n$$x(t)=3\\,e^{\\sin t-2t}$$"
+      },
+      {
+       "titel": "c) Grenzwert",
+       "text": "$\\sin t$ bleibt zwischen $-1$ und $1$, aber $-2t$ geht gegen $-\\infty$. Deshalb geht der ganze Exponent gegen $-\\infty$:\n\n$$0<x(t)\\le 3\\,e^{1-2t}\\to 0$$\n\nDie Lösung klingt ab und wackelt dabei leicht."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Punkte: Ausklammern, Stammfunktion, allgemeine Lösung mit $C$, Anfangswert, Grenzwert mit Begründung.\n\n- Variation der Konstanten ist hier unnötig. Es gibt keine Störfunktion.\n- $e^{\\sin t-2t}$ ist $e^{\\sin t}\\cdot e^{-2t}$, **nicht** $e^{\\sin t}-e^{2t}$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Koeffizient k/t: e^(k ln t) vereinfachen",
+     "aufgabe": "Betrachte für $t>0$ die DGL\n\n$$x'=-\\frac{2}{t}\\,x+3e^{t^3}.$$\n\na) Löse die zugehörige homogene DGL durch Trennung der Veränderlichen. (3 P)\n\nb) Bestimme die allgemeine Lösung der inhomogenen DGL mit Variation der Konstanten. (4 P)\n\nc) Löse das Anfangswertproblem mit $x(1)=0$. (1 P)",
+     "ergebnis": "a) $x_h=\\frac{C}{t^2}$\n\nb) $x(t)=\\frac{e^{t^3}+C}{t^2}$\n\nc) $x(t)=\\frac{e^{t^3}-e}{t^2}$",
+     "loesung": [
+      {
+       "titel": "a) Homogene DGL trennen",
+       "text": "Störfunktion weglassen: $x'=-\\frac2t\\,x$. Eine konstante Lösung ist $x\\equiv0$. Für $x\\neq0$ trennen:\n\n$$\\int\\frac{dx}{x}=-\\int\\frac{2}{t}\\,dt\\;\\Rightarrow\\; \\ln|x|=-2\\ln t+c$$\n\n($\\ln t$ ohne Betrag, weil $t>0$.) Jetzt die e-Funktion anwenden. Der Faktor $-2$ wandert als Exponent in den Logarithmus:\n\n$$e^{-2\\ln t}=\\left(e^{\\ln t}\\right)^{-2}=t^{-2}=\\frac1{t^2}$$\n\nDamit $|x|=e^{c}\\cdot\\frac{1}{t^2}$, und mit Vorzeichen und Null-Lösung zusammen\n\n$$x_h(t)=\\frac{C}{t^2},\\qquad C\\in\\mathbb{R}.$$"
+      },
+      {
+       "titel": "b) Ansatz",
+       "text": "Die Konstante wird zur Funktion: $x(t)=\\frac{C(t)}{t^2}$. Ableiten mit Produktregel:\n\n$$x'=\\frac{C'(t)}{t^2}-\\frac{2\\,C(t)}{t^3}$$\n\nIn die DGL einsetzen:\n\n$$\\frac{C'(t)}{t^2}-\\frac{2C(t)}{t^3}=-\\frac2t\\cdot\\frac{C(t)}{t^2}+3e^{t^3}$$\n\nDie Terme mit $C(t)$ heben sich weg. Das **muss** immer passieren, denn $\\frac1{t^2}$ löst die homogene DGL. Bleibt ein $C(t)$ stehen, ist ein Rechenfehler drin."
+      },
+      {
+       "titel": "b) C(t) ausrechnen",
+       "text": "$$C'(t)=3t^2\\,e^{t^3}$$\n\nJetzt genau hinsehen: $3t^2$ ist die Ableitung von $t^3$, also der inneren Funktion im Exponenten. Das ist rückwärts gelesene Kettenregel:\n\n$$C(t)=\\int 3t^2\\,e^{t^3}\\,dt=e^{t^3}+C$$\n\nEinsetzen:\n\n$$x(t)=\\frac{e^{t^3}+C}{t^2},\\qquad C\\in\\mathbb{R}$$"
+      },
+      {
+       "titel": "c) Anfangswert",
+       "text": "$x(1)=\\frac{e^{1}+C}{1}=e+C=0$, also $C=-e$:\n\n$$x(t)=\\frac{e^{t^3}-e}{t^2}$$\n\nDefiniert auf $]0,\\infty[$, weil die DGL bei $t=0$ einen Pol hat."
+      },
+      {
+       "titel": "Probe",
+       "text": "Schneller Weg: $t^2x=e^{t^3}-e$ ableiten. Links Produktregel, rechts Kettenregel:\n\n$$2t\\,x+t^2x'=3t^2e^{t^3}$$\n\nDurch $t^2$ teilen: $x'+\\frac2t x=3e^{t^3}$. Das ist die DGL."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- $e^{-2\\ln t}=-2t$ ist der klassische Fehler. Richtig ist $t^{-2}$.\n- $\\int 3e^{t^3}\\,dt$ ohne den Faktor $t^2$ wäre nicht lösbar. Wenn so etwas übrig bleibt, hast du vergessen, mit $t^2=e^{-A(t)}$ malzunehmen.\n- Die Konstante steht **im** Zähler: $\\frac{e^{t^3}+C}{t^2}$, nicht $\\frac{e^{t^3}}{t^2}+C$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "e-Funktion kürzt sich im Integral",
+     "aufgabe": "Gegeben ist\n\n$$x'=x\\cos t+2t\\,e^{\\sin t}.$$\n\na) Bestimme die allgemeine Lösung. (6 P)\n\nb) Löse das Anfangswertproblem mit $x(\\pi)=0$. (2 P)\n\nc) Für welche $t$ ist die Lösung aus b) negativ? (1 P)",
+     "ergebnis": "a) $x(t)=(t^2+C)\\,e^{\\sin t}$\n\nb) $x(t)=(t^2-\\pi^2)\\,e^{\\sin t}$ auf $\\mathbb{R}$\n\nc) für $-\\pi<t<\\pi$",
+     "loesung": [
+      {
+       "titel": "a) Typ erkennen und homogen lösen",
+       "text": "$x$ kommt nur in erster Potenz vor: lineare DGL 1. Ordnung, $a(t)=\\cos t$, Störfunktion $b(t)=2t\\,e^{\\sin t}$. Trennen geht nicht, weil rechts eine Summe steht.\n\nHomogen: $x'=x\\cos t$. Stammfunktion $A(t)=\\sin t$, also\n\n$$x_h(t)=C\\,e^{\\sin t}.$$"
+      },
+      {
+       "titel": "a) Variation der Konstanten",
+       "text": "Ansatz $x(t)=C(t)\\,e^{\\sin t}$. Es bleibt immer\n\n$$C'(t)=b(t)\\cdot e^{-A(t)}$$\n\nübrig. Einsetzen:\n\n$$C'(t)=2t\\,e^{\\sin t}\\cdot e^{-\\sin t}=2t\\,e^{0}=2t$$\n\nDie e-Funktionen heben sich weg. In Klausuren ist $b(t)$ fast immer so gebaut, dass dieses Integral harmlos wird.\n\n$$C(t)=\\int 2t\\,dt=t^2+C$$"
+      },
+      {
+       "titel": "a) Allgemeine Lösung und Probe",
+       "text": "$$x(t)=(t^2+C)\\,e^{\\sin t},\\qquad C\\in\\mathbb{R}$$\n\nProbe mit Produktregel:\n\n$$x'=2t\\,e^{\\sin t}+(t^2+C)\\cos t\\;e^{\\sin t}$$\n\nDer zweite Summand ist $x\\cos t$. Passt."
+      },
+      {
+       "titel": "b) Anfangswert bei π",
+       "text": "$x(\\pi)=(\\pi^2+C)\\,e^{\\sin\\pi}=(\\pi^2+C)\\cdot e^0=\\pi^2+C$. Das soll null sein, also $C=-\\pi^2$:\n\n$$x(t)=(t^2-\\pi^2)\\,e^{\\sin t}$$\n\nDie Koeffizienten sind auf ganz $\\mathbb{R}$ stetig und die DGL ist linear, also gilt die Lösung auf ganz $\\mathbb{R}$."
+      },
+      {
+       "titel": "c) Vorzeichen",
+       "text": "$e^{\\sin t}$ ist immer positiv. Das Vorzeichen kommt nur von $t^2-\\pi^2$. Negativ ist das für $t^2<\\pi^2$, also für $-\\pi<t<\\pi$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: lineare DGL, Kettenregel, $e^{a}\\cdot e^{-a}=1$.\n\n- Wer $e^{\\sin t}\\cdot e^{-\\sin t}$ stehen lässt, landet bei einem unlösbaren Integral. Erst vereinfachen, dann integrieren.\n- Anfangswerte sind nicht immer bei $t=0$. Hier $t=\\pi$ einsetzen, mit $\\sin\\pi=0$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Partielle Integration im C(t)-Integral",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'+\\frac{x}{t+2}=e^{-t},\\qquad x(0)=1.$$\n\na) Auf welchem Intervall gibt es genau eine Lösung? Begründe ohne Rechnung. (2 P)\n\nb) Bestimme die Lösung. (7 P)",
+     "ergebnis": "a) $]{-}2,\\infty[$\n\nb) $x(t)=\\dfrac{5-(t+3)\\,e^{-t}}{t+2}$",
+     "loesung": [
+      {
+       "titel": "a) Intervall aus den Koeffizienten",
+       "text": "Umgestellt: $x'=-\\frac{1}{t+2}\\,x+e^{-t}$. Das ist linear mit $a(t)=-\\frac1{t+2}$ und $b(t)=e^{-t}$.\n\n**Musterformulierung:** Die DGL ist linear. $a$ und $b$ sind auf $]{-}2,\\infty[$ stetig, und $t_0=0$ liegt in diesem Intervall. Nach dem Existenz- und Eindeutigkeitssatz für lineare DGL gibt es genau eine Lösung, definiert auf ganz $]{-}2,\\infty[$."
+      },
+      {
+       "titel": "b) Homogene Lösung",
+       "text": "$$A(t)=-\\int\\frac{1}{t+2}\\,dt=-\\ln(t+2)$$\n\nKein Betrag nötig, weil $t+2>0$. Dann\n\n$$x_h=C\\,e^{-\\ln(t+2)}=\\frac{C}{t+2}$$\n\nwegen $e^{-\\ln z}=\\frac1z$."
+      },
+      {
+       "titel": "b) Variation der Konstanten",
+       "text": "$x=\\frac{C(t)}{t+2}$ führt auf\n\n$$C'(t)=b(t)\\,e^{-A(t)}=e^{-t}\\,(t+2)$$\n\nPolynom mal e-Funktion: **partielle Integration**. Das Polynom wird abgeleitet, die e-Funktion integriert.\n\n$$\\begin{aligned}\\int(t+2)e^{-t}\\,dt&=-(t+2)e^{-t}+\\int e^{-t}\\,dt\\\\&=-(t+2)e^{-t}-e^{-t}+C\\\\&=-(t+3)e^{-t}+C\\end{aligned}$$\n\nKurze Probe durch Ableiten: $-e^{-t}+(t+3)e^{-t}=(t+2)e^{-t}$. Stimmt."
+      },
+      {
+       "titel": "b) Zusammensetzen und Anfangswert",
+       "text": "$$x(t)=\\frac{C-(t+3)e^{-t}}{t+2}$$\n\n$x(0)=\\frac{C-3}{2}=1$, also $C=5$:\n\n$$x(t)=\\frac{5-(t+3)e^{-t}}{t+2}$$\n\nPlausibel: Für $t\\to\\infty$ geht der Zähler gegen $5$ und der Nenner gegen $\\infty$, die Lösung klingt ab."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Minuszeichen: Die Stammfunktion von $e^{-t}$ ist $-e^{-t}$. Hier passiert der häufigste Fehler.\n- Vor dem Ablesen von $a(t)$ umstellen. Aus $x'+\\frac{x}{t+2}$ wird $a(t)=-\\frac1{t+2}$, nicht $+$.\n- Eine Minute für die Ableitungsprobe des Integrals lohnt sich immer."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Resonanz schon in 1. Ordnung",
+     "aufgabe": "Gegeben ist\n\n$$x'=2x+4e^{2t}-8t.$$\n\na) Bestimme die allgemeine Lösung. (6 P)\n\nb) Löse das Anfangswertproblem mit $x(0)=1$. (1 P)\n\nc) Jemand setzt für den Term $4e^{2t}$ die partikuläre Lösung $x_p=A\\,e^{2t}$ an. Warum kann das nicht klappen? (2 P)",
+     "ergebnis": "a) $x(t)=(4t+C)\\,e^{2t}+4t+2$\n\nb) $x(t)=(4t-1)\\,e^{2t}+4t+2$\n\nc) $e^{2t}$ löst schon die homogene DGL. Der Ansatz liefert $0=4e^{2t}$. Nötig ist $A\\,t\\,e^{2t}$.",
+     "loesung": [
+      {
+       "titel": "a) Homogen",
+       "text": "$x'=2x$ hat die Lösung $x_h=C\\,e^{2t}$."
+      },
+      {
+       "titel": "a) Variation der Konstanten",
+       "text": "$$\\begin{aligned}C'(t)&=\\left(4e^{2t}-8t\\right)e^{-2t}\\\\&=4-8t\\,e^{-2t}\\end{aligned}$$\n\nDer erste Term wird zur **Konstanten** $4$. Beim Integrieren entsteht daraus $4t$, und genau dieses $t$ ist die Resonanz."
+      },
+      {
+       "titel": "a) Integrieren",
+       "text": "Zweiter Teil mit partieller Integration ($8t$ ableiten, $e^{-2t}$ integrieren):\n\n$$\\begin{aligned}\\int 8t\\,e^{-2t}\\,dt&=-4t\\,e^{-2t}+\\int4e^{-2t}\\,dt\\\\&=-4t\\,e^{-2t}-2e^{-2t}+C\\end{aligned}$$\n\nAlso\n\n$$C(t)=4t+4t\\,e^{-2t}+2e^{-2t}+C.$$\n\nMit $e^{2t}$ malnehmen. In den hinteren Termen wird $e^{-2t}\\cdot e^{2t}=1$:\n\n$$x(t)=(4t+C)\\,e^{2t}+4t+2$$"
+      },
+      {
+       "titel": "a) Probe",
+       "text": "Einzeln nachrechnen geht schneller:\n\n- $x=4t\\,e^{2t}$: $x'=4e^{2t}+8t\\,e^{2t}=2x+4e^{2t}$. Passt zum Term $4e^{2t}$.\n- $x=4t+2$: $x'=4$ und $2x-8t=8t+4-8t=4$. Passt zum Term $-8t$."
+      },
+      {
+       "titel": "b) Anfangswert",
+       "text": "$x(0)=(0+C)\\cdot1+0+2=C+2=1$, also $C=-1$.\n\n$$x(t)=(4t-1)\\,e^{2t}+4t+2$$"
+      },
+      {
+       "titel": "c) Warum der einfache Ansatz scheitert",
+       "text": "Setze $x_p=A\\,e^{2t}$ in $x'=2x+4e^{2t}$ ein:\n\n$$2A\\,e^{2t}=2A\\,e^{2t}+4e^{2t}\\quad\\Rightarrow\\quad 0=4e^{2t}$$\n\nDas ist für kein $A$ erfüllt. Grund: $e^{2t}$ ist schon Lösung der **homogenen** DGL und kann deshalb rechts nur $0$ erzeugen. Man nennt das Resonanz. Abhilfe ist ein Faktor $t$: $x_p=A\\,t\\,e^{2t}$. Die Variation der Konstanten findet das $t$ von allein."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: lineare DGL, partielle Integration, Resonanz (wie beim Hauptvektor und bei der doppelten Nullstelle).\n\n- $\\int 4\\,dt$ vergessen, weil „da ja nichts mehr steht“. Dann fehlt der wichtigste Term.\n- $-\\int 8t\\,e^{-2t}\\,dt$: Das Minus vor dem Integral dreht **beide** Vorzeichen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Startpunkt t₀ < 0: Betrag im Logarithmus",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$t\\,x'=3t^2-x,\\qquad x(-1)=0.$$\n\na) Bringe die DGL auf die Form $x'=a(t)x+b(t)$ und gib das größte Intervall an, auf dem genau eine Lösung garantiert ist. (2 P)\n\nb) Bestimme die Lösung. (6 P)\n\nc) Gibt es eine Lösung der DGL, die auf ganz $\\mathbb{R}$ definiert ist? (1 P)",
+     "ergebnis": "a) $x'=-\\frac1t x+3t$, Intervall $]{-}\\infty,0[$\n\nb) $x(t)=t^2+\\frac1t$\n\nc) Ja, $x(t)=t^2$.",
+     "loesung": [
+      {
+       "titel": "a) Normalform und Intervall",
+       "text": "Durch $t$ teilen (erlaubt für $t\\neq0$):\n\n$$x'=-\\frac1t\\,x+3t$$\n\n$a(t)=-\\frac1t$ ist bei $t=0$ nicht definiert. Es gibt also zwei Stücke, $]{-}\\infty,0[$ und $]0,\\infty[$. Der Startpunkt ist $t_0=-1$, deshalb gilt das **linke** Intervall $I=\\ ]{-}\\infty,0[$. Dort sind $a$ und $b(t)=3t$ stetig, die DGL ist linear, also gibt es genau eine Lösung auf ganz $I$."
+      },
+      {
+       "titel": "b) Homogene Lösung mit Betrag",
+       "text": "$$A(t)=-\\int\\frac1t\\,dt=-\\ln|t|$$\n\nAuf $I$ ist $t$ negativ. $\\ln t$ gibt es dort nicht, der Betrag ist Pflicht:\n\n$$e^{-\\ln|t|}=\\frac{1}{|t|}=-\\frac1t\\qquad(t<0)$$\n\nDas Minuszeichen kannst du in die Konstante stecken. Deshalb darfst du trotzdem einfach schreiben:\n\n$$x_h(t)=\\frac{C}{t},\\qquad C\\in\\mathbb{R}$$"
+      },
+      {
+       "titel": "b) Variation der Konstanten",
+       "text": "$x=\\frac{C(t)}{t}$ in die DGL einsetzen. Die Terme mit $C(t)$ heben sich weg, übrig bleibt\n\n$$\\frac{C'(t)}{t}=3t\\quad\\Rightarrow\\quad C'(t)=3t^2$$\n\n$$C(t)=\\int3t^2\\,dt=t^3+C$$\n\n$$x(t)=\\frac{t^3+C}{t}=t^2+\\frac Ct$$\n\nAnfangswert: $x(-1)=1-C=0$, also $C=1$.\n\n$$x(t)=t^2+\\frac1t\\qquad\\text{auf }]{-}\\infty,0[$$"
+      },
+      {
+       "titel": "b) Probe und Abkürzung",
+       "text": "Einsetzen: $t\\,x'=t\\left(2t-\\frac1{t^2}\\right)=2t^2-\\frac1t$ und $3t^2-x=3t^2-t^2-\\frac1t=2t^2-\\frac1t$. Stimmt.\n\nAbkürzung für Schnelle: $t\\,x'+x$ ist die Produktregel von $(t\\,x)'$. Aus $(t\\,x)'=3t^2$ folgt sofort $t\\,x=t^3+C$."
+      },
+      {
+       "titel": "c) Eine Lösung ohne Pol",
+       "text": "Die allgemeine Lösung ist $t^2+\\frac Ct$. Nur für $C=0$ verschwindet der Pol. Einsetzen von $x=t^2$ in die **ursprüngliche** Form: $t\\cdot2t=2t^2$ und $3t^2-t^2=2t^2$. Das gilt auch bei $t=0$. Also ja, $x(t)=t^2$ löst die DGL auf ganz $\\mathbb{R}$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- $]0,\\infty[$ als Intervall angeben, obwohl $t_0=-1$. Das Intervall muss den Startpunkt enthalten.\n- $\\ln t$ für negative $t$ schreiben. Das ist formal falsch, auch wenn das Ergebnis am Ende stimmt.\n- $\\mathbb{R}\\setminus\\{0\\}$ ist kein Intervall."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Bernoulli: Substitution u = 1/x² gegeben",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'=-t\\,x+t\\,x^3,\\qquad x(0)=\\tfrac12.$$\n\na) Zeige, dass $u(t)=\\frac{1}{x(t)^2}$ ein lineares Anfangswertproblem löst, und gib es an. (3 P)\n\nb) Löse das Problem für $u$. (4 P)\n\nc) Gib die Lösung $x(t)$ mit maximalem Intervall an. (2 P)",
+     "ergebnis": "a) $u'=2t\\,u-2t$, $u(0)=4$\n\nb) $u(t)=1+3e^{t^2}$\n\nc) $x(t)=\\dfrac{1}{\\sqrt{1+3e^{t^2}}}$ auf $\\mathbb{R}$",
+     "loesung": [
+      {
+       "titel": "a) u ableiten",
+       "text": "Die DGL ist wegen $x^3$ **nicht linear**. Die Substitution macht sie linear. Solche DGL $x'=a(t)x+b(t)x^n$ heißen Bernoulli-DGL.\n\n$u=x^{-2}$ mit Kettenregel ableiten, $x$ hängt ja von $t$ ab:\n\n$$u'=-2x^{-3}\\cdot x'$$\n\nJetzt $x'$ aus der DGL einsetzen:\n\n$$\\begin{aligned}u'&=-2x^{-3}\\left(-t\\,x+t\\,x^3\\right)\\\\&=2t\\,x^{-2}-2t\\end{aligned}$$\n\nUnd $x^{-2}$ ist wieder $u$:\n\n$$u'=2t\\,u-2t$$\n\nEs kommt kein $x$ mehr vor, die DGL ist linear. Anfangswert mit umrechnen: $u(0)=\\frac{1}{(1/2)^2}=4$."
+      },
+      {
+       "titel": "b) Lineare DGL lösen",
+       "text": "Homogen: $u'=2t\\,u$ ergibt $u_h=C\\,e^{t^2}$.\n\nVariation der Konstanten:\n\n$$C'(t)=-2t\\,e^{-t^2}\\quad\\Rightarrow\\quad C(t)=e^{-t^2}+C$$\n\n(Die Ableitung von $-t^2$ ist $-2t$, sie steht schon davor.) Also\n\n$$u(t)=\\left(e^{-t^2}+C\\right)e^{t^2}=1+C\\,e^{t^2}$$\n\nAnfangswert: $u(0)=1+C=4$, also $C=3$.\n\n$$u(t)=1+3e^{t^2}$$\n\nSchneller geht es, wenn du die konstante Lösung $u\\equiv1$ siehst: $0=2t\\cdot1-2t$."
+      },
+      {
+       "titel": "c) Zurück zu x",
+       "text": "Aus $u=\\frac1{x^2}$ wird $x^2=\\frac1u$, also $x=\\pm\\frac{1}{\\sqrt u}$. Das Vorzeichen entscheidet der Anfangswert: $x(0)=\\frac12>0$, also Plus.\n\n$$x(t)=\\frac{1}{\\sqrt{1+3e^{t^2}}}$$\n\nProbe: $x(0)=\\frac1{\\sqrt4}=\\frac12$.\n\n**Intervall:** $1+3e^{t^2}\\ge4$ für alle $t$. Der Radikand ist immer positiv, es gibt keine Nullstelle im Nenner. Also ganz $\\mathbb{R}$."
+      },
+      {
+       "titel": "Was bei der Substitution verloren geht",
+       "text": "$u=\\frac1{x^2}$ ist nur für $x\\neq0$ erlaubt. Die konstante Lösung $x\\equiv0$ findest du so nicht, du müsstest sie extra nennen, wenn nach **allen** Lösungen gefragt ist. Auch $x\\equiv1$ und $x\\equiv-1$ sind konstante Lösungen. Sie gehören zu $u\\equiv1$, also $C=0$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Kettenregel, lineare DGL mit $e^{t^2}$, Wurzel mit Vorzeichen.\n\n- $u'=-2x^{-3}$ ohne den Faktor $x'$: Damit ist Teil a) verloren.\n- Anfangswert von $x$ statt $u$ in b) einsetzen.\n- Auf „Zeige, dass“ gehört die ganze Umformung hin, nicht nur das Ergebnis."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Substitution u = x/t selbst durchführen",
+     "aufgabe": "Für $t>0$ ist gegeben\n\n$$x'=\\frac xt+e^{-x/t},\\qquad x(1)=0.$$\n\na) Leite mit $u=\\frac xt$ eine DGL für $u$ her und zeige, dass sie separabel ist. (4 P)\n\nb) Löse das Anfangswertproblem und gib das maximale Intervall an. (5 P)",
+     "ergebnis": "a) $u'=\\dfrac{e^{-u}}{t}$ mit $u(1)=0$\n\nb) $x(t)=t\\,\\ln(1+\\ln t)$ auf $\\left]\\frac1e,\\infty\\right[$",
+     "loesung": [
+      {
+       "titel": "a) u' ausrechnen",
+       "text": "Die DGL ist weder linear ($x$ steht im Exponenten) noch direkt separabel. $x$ und $t$ kommen aber nur als Quotient $\\frac xt$ vor. Dann hilft $u=\\frac xt$.\n\nAm sichersten: nach $x$ auflösen und Produktregel anwenden.\n\n$$x=t\\,u\\quad\\Rightarrow\\quad x'=u+t\\,u'$$"
+      },
+      {
+       "titel": "a) Einsetzen und vereinfachen",
+       "text": "Linke Seite $u+t\\,u'$, rechte Seite $\\frac xt+e^{-x/t}=u+e^{-u}$:\n\n$$u+t\\,u'=u+e^{-u}$$\n\nDas $u$ fällt auf beiden Seiten weg:\n\n$$u'=\\frac{e^{-u}}{t}=\\frac1t\\cdot e^{-u}$$\n\nDas hat die Form $f(t)\\cdot g(u)$, ist also separabel. Anfangswert: $u(1)=\\frac{x(1)}{1}=0$."
+      },
+      {
+       "titel": "b) Trennen",
+       "text": "Durch $e^{-u}$ teilen heißt mit $e^{u}$ malnehmen. Konstante Lösungen gibt es nicht, weil $e^{-u}$ nie null wird.\n\n$$\\int e^{u}\\,du=\\int\\frac1t\\,dt\\quad\\Rightarrow\\quad e^{u}=\\ln t+C$$\n\nAnfangswert **jetzt** einsetzen: $e^{0}=\\ln1+C$, also $C=1$.\n\n$$e^u=1+\\ln t\\quad\\Rightarrow\\quad u=\\ln(1+\\ln t)$$"
+      },
+      {
+       "titel": "b) Zurück zu x und Intervall",
+       "text": "$$x(t)=t\\,u(t)=t\\,\\ln(1+\\ln t)$$\n\nDas Argument des äußeren Logarithmus muss positiv sein:\n\n$$1+\\ln t>0\\;\\Leftrightarrow\\;\\ln t>-1\\;\\Leftrightarrow\\;t>e^{-1}=\\frac1e$$\n\n$t_0=1$ ist größer als $\\frac1e\\approx0{,}37$, passt. Maximales Intervall $\\left]\\frac1e,\\infty\\right[$. Am linken Rand geht $x$ gegen $-\\infty$."
+      },
+      {
+       "titel": "b) Probe",
+       "text": "$$\\begin{aligned}x'&=\\ln(1+\\ln t)+t\\cdot\\frac{1}{1+\\ln t}\\cdot\\frac1t\\\\&=\\ln(1+\\ln t)+\\frac{1}{1+\\ln t}\\end{aligned}$$\n\nRechte Seite der DGL: $\\frac xt=\\ln(1+\\ln t)$ und $e^{-x/t}=e^{-\\ln(1+\\ln t)}=\\frac1{1+\\ln t}$. Stimmt. $x(1)=\\ln1=0$ auch."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Substitution, Trennung, e-Funktion und verschachtelter Logarithmus.\n\n- Vollständig ist a) erst, wenn weder $x$ noch $x'$ übrig ist. Nur $u$, $u'$ und $t$.\n- $\\ln(1+\\ln t)$ lässt sich nicht weiter zerlegen.\n- Das Rückeinsetzen $x=t\\,u$ vergessen: Dann steht nur $u$ da, gefragt war aber $x$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Koeffizient mit Pol, zwei Startpunkte",
+     "aufgabe": "Gegeben ist die DGL $(t^2-1)\\,x'+2t\\,x=3t^2$.\n\na) Bestimme die allgemeine Lösung für $t\\neq\\pm1$. (5 P)\n\nb) Löse die Anfangswertprobleme $x(0)=2$ und $x(2)=3$. Gib jeweils das Intervall an. (4 P)",
+     "ergebnis": "a) $x(t)=\\dfrac{t^3+C}{t^2-1}$\n\nb) $x(0)=2$: $x=\\dfrac{t^3-2}{t^2-1}$ auf $]{-}1,1[$. $x(2)=3$: $x=\\dfrac{t^3+1}{t^2-1}$ auf $]1,\\infty[$.",
+     "loesung": [
+      {
+       "titel": "a) Normalform und homogene Lösung",
+       "text": "$$x'=-\\frac{2t}{t^2-1}\\,x+\\frac{3t^2}{t^2-1}$$\n\nFür die Stammfunktion hilft: Im Zähler steht die Ableitung des Nenners. Dann ist das Integral der Logarithmus des Nenners.\n\n$$A(t)=-\\int\\frac{2t}{t^2-1}\\,dt=-\\ln|t^2-1|$$\n\n$$x_h=C\\,e^{-\\ln|t^2-1|}=\\frac{C}{t^2-1}$$\n\n(Das Vorzeichen des Betrags steckt wieder in $C$.)"
+      },
+      {
+       "titel": "a) Variation der Konstanten",
+       "text": "$x=\\frac{C(t)}{t^2-1}$ einsetzen. Es bleibt\n\n$$\\frac{C'(t)}{t^2-1}=\\frac{3t^2}{t^2-1}\\quad\\Rightarrow\\quad C'(t)=3t^2$$\n\n$$C(t)=t^3+C,\\qquad x(t)=\\frac{t^3+C}{t^2-1}$$\n\nAbkürzung: Links steht genau die Produktregel, $\\left((t^2-1)x\\right)'=(t^2-1)x'+2t\\,x$. Wer das sieht, integriert sofort beide Seiten."
+      },
+      {
+       "titel": "b) Startwert bei 0",
+       "text": "$x(0)=\\frac{0+C}{-1}=-C=2$, also $C=-2$:\n\n$$x(t)=\\frac{t^3-2}{t^2-1}$$\n\nDie Koeffizienten haben Pole bei $t=-1$ und $t=1$. $t_0=0$ liegt dazwischen: $I=\\ ]{-}1,1[$."
+      },
+      {
+       "titel": "b) Startwert bei 2",
+       "text": "$x(2)=\\frac{8+C}{3}=3$, also $C=1$:\n\n$$x(t)=\\frac{t^3+1}{t^2-1}$$\n\n$t_0=2$ liegt rechts von beiden Polen: $I=\\ ]1,\\infty[$.\n\nHier lässt sich sogar kürzen, $t^3+1=(t+1)(t^2-t+1)$:\n\n$$x(t)=\\frac{t^2-t+1}{t-1}$$\n\nFür $t>1$ ist das dieselbe Funktion. Der Pol bei $t=1$ bleibt, das Intervall ändert sich nicht."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Gleiche DGL, zwei Startpunkte, zwei **verschiedene** Intervalle. Das Intervall gehört zum Anfangswertproblem, nicht zur DGL.\n- Bei linearen DGL kannst du das Intervall schon vor dem Rechnen an den Koeffizienten ablesen.\n- $C$ für jeden Startwert neu bestimmen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Lösungen gegeben, DGL gesucht",
+     "aufgabe": "Von einer linearen DGL $x'=a(t)\\,x+b(t)$ kennt man zwei Lösungen:\n\n$$x_1(t)=t,\\qquad x_2(t)=t+e^{t^2}$$\n\na) Bestimme $a(t)$ und $b(t)$. (4 P)\n\nb) Gib die allgemeine Lösung an, ohne noch einmal zu integrieren. Begründe. (2 P)\n\nc) Löse das Anfangswertproblem mit $x(0)=3$. (1 P)\n\nd) Löst $x_1+x_2$ die DGL? (2 P)",
+     "ergebnis": "a) $a(t)=2t$, $b(t)=1-2t^2$\n\nb) $x(t)=t+C\\,e^{t^2}$\n\nc) $x(t)=t+3e^{t^2}$\n\nd) Nein. Die Summe löst $x'=2t\\,x+2\\,(1-2t^2)$.",
+     "loesung": [
+      {
+       "titel": "a) Differenz bilden",
+       "text": "Sonst bekommst du die DGL und suchst Lösungen, hier ist es umgekehrt. Der Schlüssel: Die **Differenz** zweier Lösungen der inhomogenen DGL löst die homogene DGL, denn $b(t)$ hebt sich weg.\n\n$$h(t)=x_2(t)-x_1(t)=e^{t^2}$$\n\nAlso muss $h'=a(t)\\,h$ gelten. Mit $h'=2t\\,e^{t^2}$:\n\n$$a(t)=\\frac{h'(t)}{h(t)}=\\frac{2t\\,e^{t^2}}{e^{t^2}}=2t$$"
+      },
+      {
+       "titel": "a) b(t) aus einer Lösung ablesen",
+       "text": "Nimm die einfachere Lösung $x_1=t$ und stelle die DGL nach $b$ um:\n\n$$b(t)=x_1'-a(t)\\,x_1=1-2t\\cdot t=1-2t^2$$\n\nDie gesuchte DGL lautet\n\n$$x'=2t\\,x+1-2t^2.$$\n\nProbe mit $x_2$: links $1+2t\\,e^{t^2}$, rechts $2t(t+e^{t^2})+1-2t^2=1+2t\\,e^{t^2}$. Stimmt."
+      },
+      {
+       "titel": "b) Struktur nutzen",
+       "text": "Allgemeine Lösung = allgemeine homogene Lösung + **eine** partikuläre Lösung.\n\n**Musterformulierung:** $h(t)=e^{t^2}$ löst die homogene DGL und ist nicht die Null-Funktion. Der Lösungsraum einer homogenen linearen DGL 1. Ordnung ist eindimensional, also $x_h=C\\,e^{t^2}$. Mit der partikulären Lösung $x_1=t$ folgt\n\n$$x(t)=t+C\\,e^{t^2},\\qquad C\\in\\mathbb{R}.$$"
+      },
+      {
+       "titel": "c) Anfangswert",
+       "text": "$x(0)=0+C\\cdot e^0=C=3$. Also $x(t)=t+3\\,e^{t^2}$."
+      },
+      {
+       "titel": "d) Summe zweier inhomogener Lösungen",
+       "text": "$$\\begin{aligned}(x_1+x_2)'&=x_1'+x_2'\\\\&=a\\,x_1+b+a\\,x_2+b\\\\&=a\\,(x_1+x_2)+2b\\end{aligned}$$\n\nRechts steht $2b$ statt $b$. Das wäre nur gleich, wenn $b\\equiv0$ wäre. Hier ist $b(t)=1-2t^2$, also **nein**. Superposition gilt nur bei homogenen linearen DGL."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Lösungsstruktur $x=x_h+x_p$, Kettenregel bei $e^{t^2}$, Superposition.\n\n- Zwei Gleichungen mit $a$ und $b$ aufstellen und lösen geht auch, dauert aber länger.\n- Merke: Summe $\\to 2b$, Differenz $\\to 0$, $c\\cdot x\\to c\\,b$. Diese Fragen kamen mehrfach als Wahr-falsch-Aussage."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "e in e: Substitution s = e^t im Integral",
+     "aufgabe": "Gegeben ist\n\n$$x'=-e^{t}\\,x+e^{2t}.$$\n\na) Bestimme die allgemeine Lösung. (6 P)\n\nb) Löse das Anfangswertproblem mit $x(0)=1$. (2 P)\n\nc) Zeige: Für $t\\to\\infty$ nähern sich alle Lösungen der Funktion $e^t-1$ an. (1 P)",
+     "ergebnis": "a) $x(t)=e^t-1+C\\,e^{-e^t}$\n\nb) $x(t)=e^t-1+e^{1-e^t}$\n\nc) $C\\,e^{-e^t}\\to0$",
+     "loesung": [
+      {
+       "titel": "a) Homogene Lösung",
+       "text": "Linear mit $a(t)=-e^t$ und $b(t)=e^{2t}$. Die Stammfunktion von $-e^t$ ist $-e^t$ selbst:\n\n$$x_h(t)=C\\,e^{-e^t}$$\n\nIm Exponenten steht wieder eine e-Funktion. Davon nicht verwirren lassen: $e^{-e^t}$ heißt $e^{(-e^t)}$, und man rechnet ganz normal mit der Kettenregel, $\\left(e^{-e^t}\\right)'=-e^t\\cdot e^{-e^t}$."
+      },
+      {
+       "titel": "a) Variation der Konstanten",
+       "text": "$$C'(t)=b(t)\\,e^{-A(t)}=e^{2t}\\,e^{e^t}$$\n\nSubstitution $s=e^t$, dann ist $ds=e^t\\,dt$. Zerlege $e^{2t}=e^t\\cdot e^t$: Ein Faktor wird zu $s$, der andere verschwindet im $ds$.\n\n$$\\int e^{t}\\cdot e^{e^t}\\cdot e^t\\,dt=\\int s\\,e^s\\,ds$$\n\nDas ist eine partielle Integration:\n\n$$\\int s\\,e^s\\,ds=s\\,e^s-\\int e^s\\,ds=(s-1)\\,e^s+C$$\n\nZurück mit $s=e^t$:\n\n$$C(t)=(e^t-1)\\,e^{e^t}+C$$"
+      },
+      {
+       "titel": "a) Zusammensetzen",
+       "text": "$$\\begin{aligned}x(t)&=\\left((e^t-1)\\,e^{e^t}+C\\right)e^{-e^t}\\\\&=e^t-1+C\\,e^{-e^t}\\end{aligned}$$\n\ndenn $e^{e^t}\\cdot e^{-e^t}=e^0=1$.\n\nProbe für $x_p=e^t-1$: links $x_p'=e^t$, rechts $-e^t(e^t-1)+e^{2t}=-e^{2t}+e^t+e^{2t}=e^t$. Stimmt."
+      },
+      {
+       "titel": "b) Anfangswert",
+       "text": "$x(0)=e^0-1+C\\,e^{-e^0}=0+C\\,e^{-1}$. Das soll $1$ sein, also $C=e$.\n\n$$x(t)=e^t-1+e\\cdot e^{-e^t}=e^t-1+e^{1-e^t}$$\n\nVorsicht bei $e^{-e^0}$: Es ist $e^{-1}$, nicht $e^0$."
+      },
+      {
+       "titel": "c) Verhalten",
+       "text": "Der Abstand zu $e^t-1$ ist $C\\,e^{-e^t}$. Für $t\\to\\infty$ geht $e^t\\to\\infty$, also $-e^t\\to-\\infty$ und damit $e^{-e^t}\\to0$, sogar extrem schnell. Das gilt für jedes $C$, also für alle Lösungen."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: lineare DGL, Substitution, partielle Integration, e-Funktion in der e-Funktion.\n\n- $e^{2t}\\cdot e^{e^t}$ ist $e^{2t+e^t}$, nicht $e^{2t\\cdot e^t}$.\n- Nach der Substitution muss jedes $t$ verschwunden sein. Steht noch ein $e^t$ neben $s$, hast du $dt$ nicht ersetzt.\n- Plausibilitätstest: $x_p=e^t-1$ in die DGL einsetzen dauert 20 Sekunden."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Bernoulli mit Wurzel: Lösung hat Grenze",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'=2x+2e^t\\sqrt{x},\\qquad x(0)=4.$$\n\na) Leite für $u(t)=\\sqrt{x(t)}$ ein lineares Anfangswertproblem her. (3 P)\n\nb) Löse es und gib $x(t)$ an. (4 P)\n\nc) Für welche $t$ gilt diese Lösungsformel? Begründe. (2 P)",
+     "ergebnis": "a) $u'=u+e^t$, $u(0)=2$\n\nb) $u(t)=(t+2)\\,e^t$, also $x(t)=(t+2)^2e^{2t}$\n\nc) Nur für $t\\ge-2$, denn $u=\\sqrt x$ darf nicht negativ werden.",
+     "loesung": [
+      {
+       "titel": "a) u ableiten",
+       "text": "Bernoulli-DGL mit $n=\\frac12$. Kettenregel für $u=\\sqrt x=x^{1/2}$:\n\n$$u'=\\frac{1}{2\\sqrt x}\\cdot x'$$\n\n$x'$ einsetzen und den Bruch aufteilen:\n\n$$u'=\\frac{2x+2e^t\\sqrt x}{2\\sqrt x}=\\frac{x}{\\sqrt x}+e^t=\\sqrt x+e^t$$\n\nMit $\\sqrt x=u$ folgt das lineare Problem\n\n$$u'=u+e^t,\\qquad u(0)=\\sqrt4=2.$$"
+      },
+      {
+       "titel": "b) Lineares Problem lösen",
+       "text": "Homogen: $u_h=C\\,e^t$. Variation der Konstanten:\n\n$$C'(t)=e^t\\cdot e^{-t}=1\\quad\\Rightarrow\\quad C(t)=t+C$$\n\n$$u(t)=(t+C)\\,e^t$$\n\nDas ist **Resonanz**: Die Störfunktion $e^t$ ist selbst homogene Lösung, deshalb der Faktor $t$.\n\n$u(0)=C=2$, also $u(t)=(t+2)\\,e^t$. Quadrieren:\n\n$$x(t)=u(t)^2=(t+2)^2\\,e^{2t}$$"
+      },
+      {
+       "titel": "b) Probe",
+       "text": "Für $t>-2$ ist $\\sqrt{x}=(t+2)\\,e^t$. Ableiten:\n\n$$x'=2(t+2)\\,e^{2t}+2(t+2)^2e^{2t}$$\n\nRechte Seite: $2x=2(t+2)^2e^{2t}$ und $2e^t\\sqrt x=2(t+2)\\,e^{2t}$. Zusammen dasselbe. $x(0)=4\\cdot1=4$ passt."
+      },
+      {
+       "titel": "c) Wo die Formel aufhört",
+       "text": "$u=\\sqrt x$ ist nie negativ. $(t+2)\\,e^t$ ist aber für $t<-2$ negativ. Dort ist $\\sqrt{x}=-(t+2)\\,e^t$, und die Probe geht schief:\n\n$$2e^t\\sqrt x=-2(t+2)\\,e^{2t}\\neq 2(t+2)\\,e^{2t}$$\n\n**Musterformulierung:** Die Substitution verlangt $u(t)\\ge0$, also $t\\ge-2$. Auf $]{-}2,\\infty[$ ist $x(t)=(t+2)^2e^{2t}>0$, dort ist die rechte Seite der DGL stetig differenzierbar, und die Lösung ist eindeutig. Für $t<-2$ erfüllt die Formel die DGL nicht.\n\nZusatz: Links von $-2$ kann man mit $x\\equiv0$ weitermachen, denn $x(-2)=0$ und $x'(-2)=0$. Genau an dieser Stelle ist die Wurzel nicht differenzierbar, und der EES gilt nicht mehr."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Substitution, Resonanz, Vorzeichen der Wurzel, Eindeutigkeit.\n\n- $\\frac{2x}{2\\sqrt x}=\\sqrt x$ sauber kürzen, nicht $2\\sqrt x$ oder $x$ schreiben.\n- „Definiert für alle $t$, weil $(t+2)^2e^{2t}$ überall definiert ist“ ist der Fehler in c). Entscheidend ist, ob die Formel die **DGL** erfüllt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Substitution u = 4t + x führt auf tan",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'=(4t+x)^2,\\qquad x(0)=0.$$\n\na) Welche DGL erfüllt $u(t)=4t+x(t)$? (2 P)\n\nb) Löse das Problem für $u$. Hinweis: $\\int\\frac{du}{4+u^2}=\\frac12\\arctan\\frac u2+C$. (4 P)\n\nc) Gib $x(t)$ mit maximalem Intervall an. (3 P)",
+     "ergebnis": "a) $u'=4+u^2$ mit $u(0)=0$\n\nb) $u(t)=2\\tan(2t)$\n\nc) $x(t)=2\\tan(2t)-4t$ auf $\\left]-\\frac\\pi4,\\frac\\pi4\\right[$",
+     "loesung": [
+      {
+       "titel": "a) Substitution ausführen",
+       "text": "Direkt trennen geht nicht, weil $t$ und $x$ als **Summe** vorkommen. Aber sie kommen nur in der Kombination $4t+x$ vor, also $u=4t+x$.\n\n$$u'=4+x'=4+(4t+x)^2=4+u^2$$\n\nDer Summand $4$ kommt vom Ableiten von $4t$. Anfangswert: $u(0)=4\\cdot0+x(0)=0$.\n\nDie neue DGL hat rechts gar kein $t$ mehr, sie ist separabel."
+      },
+      {
+       "titel": "b) Trennen",
+       "text": "$4+u^2$ ist nie null, also gibt es keine konstante Lösung, und Teilen ist erlaubt:\n\n$$\\int\\frac{du}{4+u^2}=\\int dt\\;\\Rightarrow\\;\\frac12\\arctan\\frac u2=t+C$$\n\n$u(0)=0$: $\\frac12\\arctan0=0=C$. Also $C=0$ und\n\n$$\\arctan\\frac u2=2t\\quad\\Rightarrow\\quad u=2\\tan(2t)$$"
+      },
+      {
+       "titel": "c) Zurück und Intervall",
+       "text": "$$x(t)=u(t)-4t=2\\tan(2t)-4t$$\n\n$\\tan(2t)$ hat Pole bei $2t=\\pm\\frac\\pi2$, also bei $t=\\pm\\frac\\pi4$. $t_0=0$ liegt dazwischen. Maximales Intervall: $\\left]-\\frac\\pi4,\\frac\\pi4\\right[$."
+      },
+      {
+       "titel": "c) Probe",
+       "text": "$(\\tan z)'=1+\\tan^2z$, dazu die innere Ableitung $2$:\n\n$$\\begin{aligned}x'&=2\\cdot2\\left(1+\\tan^2(2t)\\right)-4\\\\&=4\\tan^2(2t)\\end{aligned}$$\n\nRechte Seite: $(4t+x)^2=(2\\tan(2t))^2=4\\tan^2(2t)$. Stimmt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Substitution, Trennung, arctan, Pole des Tangens.\n\n- $u'=u^2$ statt $4+u^2$: Die Ableitung von $4t$ wurde vergessen.\n- Beim Auflösen zuerst mit $2$ malnehmen, dann $\\tan$ anwenden. $\\tan\\left(\\frac12\\arctan\\ldots\\right)$ lässt sich nicht vereinfachen.\n- Das $-4t$ am Schluss nicht vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Schwingende Störung, periodische Lösung",
+     "aufgabe": "Gegeben ist $x'=-x+2\\sin t$.\n\na) Bestimme die allgemeine Lösung mit Variation der Konstanten. (6 P)\n\nb) Für welchen Startwert $x(0)$ ist die Lösung periodisch? (2 P)\n\nc) Wie verhalten sich alle anderen Lösungen für $t\\to\\infty$? (1 P)",
+     "ergebnis": "a) $x(t)=\\sin t-\\cos t+C\\,e^{-t}$\n\nb) $x(0)=-1$\n\nc) Sie nähern sich der periodischen Lösung $\\sin t-\\cos t$ an.",
+     "loesung": [
+      {
+       "titel": "a) Homogen und C'(t)",
+       "text": "Homogen: $x'=-x$, also $x_h=C\\,e^{-t}$.\n\n$$C'(t)=2\\sin t\\cdot e^{t}$$"
+      },
+      {
+       "titel": "a) Zweimal partiell integrieren",
+       "text": "Gesucht ist $J=\\int 2e^t\\sin t\\,dt$. Die e-Funktion integrieren, den Sinus ableiten:\n\n$$J=2e^t\\sin t-\\int 2e^t\\cos t\\,dt$$\n\nNoch einmal dasselbe mit dem neuen Integral:\n\n$$\\int2e^t\\cos t\\,dt=2e^t\\cos t+\\int2e^t\\sin t\\,dt$$\n\nRechts taucht wieder $J$ auf. Das ist gewollt. Einsetzen und nach $J$ auflösen:\n\n$$\\begin{aligned}J&=2e^t\\sin t-2e^t\\cos t-J\\\\2J&=2e^t(\\sin t-\\cos t)\\\\J&=e^t(\\sin t-\\cos t)\\end{aligned}$$"
+      },
+      {
+       "titel": "a) Allgemeine Lösung",
+       "text": "$C(t)=e^t(\\sin t-\\cos t)+C$, mal $e^{-t}$:\n\n$$x(t)=\\sin t-\\cos t+C\\,e^{-t}$$\n\nProbe für $x_p=\\sin t-\\cos t$: $x_p'=\\cos t+\\sin t$ und $-x_p+2\\sin t=-\\sin t+\\cos t+2\\sin t=\\cos t+\\sin t$. Stimmt.\n\nObwohl rechts nur ein Sinus steht, braucht die Lösung auch einen Kosinus."
+      },
+      {
+       "titel": "b) Periodische Lösung",
+       "text": "$\\sin t-\\cos t$ ist periodisch mit Periode $2\\pi$. $C\\,e^{-t}$ ist es nicht, außer für $C=0$. Also muss $C=0$ sein.\n\n$$x(0)=\\sin0-\\cos0+C=-1+C$$\n\nMit $C=0$ folgt $x(0)=-1$."
+      },
+      {
+       "titel": "c) Langzeitverhalten",
+       "text": "Für jedes $C$ gilt $C\\,e^{-t}\\to0$. Alle Lösungen laufen also auf dieselbe Schwingung zu, egal wo sie starten.\n\n![Alle Lösungen nähern sich derselben Schwingung](img/k1b-langzeit.svg)\n\nMerke das Bild: Bei stabilen linearen DGL vergisst das System den Startwert. Übrig bleibt die partikuläre Lösung."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Beim zweiten partiellen Integrieren die Rollen **nicht** tauschen. Sonst kommst du bei $0=0$ heraus.\n- Das $-J$ muss auf die linke Seite, dann durch $2$ teilen.\n- Alternative, sobald der Ansatz der rechten Seite dran war: $x_p=A\\cos t+B\\sin t$ einsetzen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK07",
+   "titel": "FS zeigen, Variation der Konst.",
+   "gruppe": "Höhere Ordnung und Systeme",
+   "info": "6 von 13 Klausuren · 2–11 P",
+   "rezept": "DR28",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Einstieg: prüfen, Wronski, Anfangswerte",
+     "aufgabe": "Betrachte für $t>0$\n\n$$x''-\\frac4t\\,x'+\\frac6{t^2}\\,x=0.$$\n\na) Zeige, dass $x_1=t^2$ und $x_2=t^3$ ein Fundamentalsystem bilden. (4 P)\n\nb) Löse das Anfangswertproblem mit $x(1)=1$, $x'(1)=4$. (3 P)",
+     "ergebnis": "a) Beide lösen die DGL, $\\det W(t)=t^4\\neq0$ für $t>0$.\n\nb) $x(t)=2t^3-t^2$",
+     "loesung": [
+      {
+       "titel": "a) Erster Schritt: Sind es Lösungen?",
+       "text": "Die Koeffizienten hängen von $t$ ab. Der Ansatz $e^{\\lambda t}$ ist hier **verboten**. Deshalb sind die Lösungen angegeben, und du musst sie nur prüfen.\n\n$x_1=t^2$: $x_1'=2t$, $x_1''=2$.\n\n$$2-\\frac4t\\cdot2t+\\frac6{t^2}\\cdot t^2=2-8+6=0$$\n\n$x_2=t^3$: $x_2'=3t^2$, $x_2''=6t$.\n\n$$6t-\\frac4t\\cdot3t^2+\\frac6{t^2}\\cdot t^3=6t-12t+6t=0$$"
+      },
+      {
+       "titel": "a) Zweiter Schritt: Sind sie unabhängig?",
+       "text": "Wronski-Matrix: Funktionen in die erste Zeile, Ableitungen darunter.\n\n$$W(t)=\\begin{pmatrix}t^2&t^3\\\\2t&3t^2\\end{pmatrix}$$\n\n$$\\det W(t)=3t^4-2t^4=t^4$$\n\nFür $t>0$ ist das nie null. Es würde auch reichen, eine einzige Stelle einzusetzen, zum Beispiel $\\det W(1)=1\\neq0$."
+      },
+      {
+       "titel": "a) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\nEinsetzen zeigt, dass $x_1$ und $x_2$ die homogene DGL auf $]0,\\infty[$ lösen. Wegen $\\det W(t)=t^4\\neq0$ sind sie linear unabhängig. Die DGL ist linear und von 2. Ordnung, der Lösungsraum hat also die Dimension 2. Zwei linear unabhängige Lösungen bilden damit ein Fundamentalsystem."
+      },
+      {
+       "titel": "b) Anfangswerte",
+       "text": "Allgemeine Lösung $x=C_1t^2+C_2t^3$ mit $x'=2C_1t+3C_2t^2$. Bei $t=1$:\n\n$$\\begin{aligned}C_1+C_2&=1\\\\2C_1+3C_2&=4\\end{aligned}$$\n\nZweite Zeile minus zweimal die erste: $C_2=2$. Dann $C_1=-1$.\n\n$$x(t)=-t^2+2t^3$$\n\nProbe: $x(1)=-1+2=1$ und $x'(1)=-2+6=4$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Punkte: Einsetzen (2), Wronski (1), Schluss mit Dimension (1), Anfangswerte (3).\n\n- Nur die Determinante ausrechnen, ohne einzusetzen: höchstens die Hälfte. Der Wronski-Test gilt nur für **Lösungen**.\n- Umgekehrt: Nur einsetzen reicht auch nicht. Die Unabhängigkeit fehlt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Skalar: Nachweis und Variation komplett",
+     "aufgabe": "Betrachte für $t>0$\n\n$$x''-\\frac3t\\,x'+\\frac3{t^2}\\,x=8t^3.$$\n\na) Zeige, dass $x_1=t$ und $x_2=t^3$ ein Fundamentalsystem der homogenen DGL bilden. (4 P)\n\nb) Bestimme mit Variation der Konstanten eine partikuläre Lösung. (5 P)\n\nc) Gib die allgemeine Lösung an. (1 P)",
+     "ergebnis": "a) Beide lösen die homogene DGL, $\\det W=2t^3\\neq0$.\n\nb) $x_p(t)=t^5$\n\nc) $x(t)=C_1t+C_2t^3+t^5$",
+     "loesung": [
+      {
+       "titel": "a) Einsetzen",
+       "text": "Homogen heißt: rechte Seite null.\n\n$x_1=t$, $x_1'=1$, $x_1''=0$:\n\n$$0-\\frac3t\\cdot1+\\frac3{t^2}\\cdot t=-\\frac3t+\\frac3t=0$$\n\n$x_2=t^3$, $x_2'=3t^2$, $x_2''=6t$:\n\n$$6t-\\frac3t\\cdot3t^2+\\frac3{t^2}\\cdot t^3=6t-9t+3t=0$$"
+      },
+      {
+       "titel": "a) Wronski-Determinante",
+       "text": "$$W(t)=\\begin{pmatrix}t&t^3\\\\1&3t^2\\end{pmatrix}$$\n\n$$\\det W=t\\cdot3t^2-t^3\\cdot1=2t^3$$\n\nFür $t>0$ ungleich null. **Musterformulierung:** $x_1$ und $x_2$ sind zwei linear unabhängige Lösungen einer linearen homogenen DGL 2. Ordnung. Der Lösungsraum ist zweidimensional, also bilden sie ein Fundamentalsystem."
+      },
+      {
+       "titel": "b) Gleichungssystem aufstellen",
+       "text": "Ansatz $x_p=c_1(t)\\,x_1+c_2(t)\\,x_2$. Die Methode führt immer auf\n\n$$W(t)\\begin{pmatrix}c_1'\\\\c_2'\\end{pmatrix}=\\begin{pmatrix}0\\\\b(t)\\end{pmatrix}$$\n\nVor $x''$ steht schon $1$, also ist $b(t)=8t^3$ direkt ablesbar.\n\n$$\\begin{aligned}t\\,c_1'+t^3c_2'&=0\\\\c_1'+3t^2c_2'&=8t^3\\end{aligned}$$"
+      },
+      {
+       "titel": "b) Lösen",
+       "text": "Mit der Inversen einer 2x2-Matrix:\n\n$$\\begin{pmatrix}c_1'\\\\c_2'\\end{pmatrix}=\\frac1{2t^3}\\begin{pmatrix}3t^2&-t^3\\\\-1&t\\end{pmatrix}\\begin{pmatrix}0\\\\8t^3\\end{pmatrix}$$\n\n$$c_1'=\\frac{-t^3\\cdot8t^3}{2t^3}=-4t^3,\\qquad c_2'=\\frac{t\\cdot8t^3}{2t^3}=4t$$\n\nIntegrieren. Integrationskonstanten darfst du weglassen, es reicht **eine** partikuläre Lösung:\n\n$$c_1=-t^4,\\qquad c_2=2t^2$$"
+      },
+      {
+       "titel": "b) Zusammensetzen und Probe",
+       "text": "$$x_p=-t^4\\cdot t+2t^2\\cdot t^3=t^5$$\n\nProbe: $x_p'=5t^4$, $x_p''=20t^3$.\n\n$$\\begin{aligned}&20t^3-\\frac3t\\cdot5t^4+\\frac3{t^2}\\cdot t^5\\\\&=(20-15+3)\\,t^3=8t^3\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Allgemeine Lösung",
+       "text": "$$x(t)=C_1\\,t+C_2\\,t^3+t^5,\\qquad C_1,C_2\\in\\mathbb{R}$$\n\nVor $x_p$ steht **keine** Konstante."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Rechte Seite des Systems ist $(0,\\,b)$, nicht $(b,\\,0)$ und nicht $(b,\\,b)$.\n- Inverse: Hauptdiagonale tauschen, Nebendiagonale Vorzeichen wechseln, durch die Determinante teilen.\n- Die Probe ist kurz und zeigt jeden Vorzeichenfehler. In der Klausur immer machen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "System mit t-abhängiger Matrix",
+     "aufgabe": "Betrachte das System\n\n$$\\vec x\\,'=\\frac1{t^2+1}\\begin{pmatrix}t&1\\\\-1&t\\end{pmatrix}\\vec x+\\begin{pmatrix}-t\\\\2t^2+1\\end{pmatrix}.$$\n\na) Zeige, dass $\\vec x_1=\\begin{pmatrix}t\\\\1\\end{pmatrix}$ und $\\vec x_2=\\begin{pmatrix}-1\\\\t\\end{pmatrix}$ ein Fundamentalsystem des homogenen Systems bilden. (3 P)\n\nb) Bestimme die allgemeine Lösung des inhomogenen Systems. (5 P)\n\nc) Löse das Anfangswertproblem mit $\\vec x(0)=\\begin{pmatrix}3\\\\1\\end{pmatrix}$. (2 P)",
+     "ergebnis": "a) Einsetzen, $\\det W=t^2+1\\neq0$\n\nb) $\\vec x=C_1\\begin{pmatrix}t\\\\1\\end{pmatrix}+C_2\\begin{pmatrix}-1\\\\t\\end{pmatrix}+\\begin{pmatrix}0\\\\t^3+t\\end{pmatrix}$\n\nc) $\\vec x(t)=\\begin{pmatrix}t+3\\\\t^3-2t+1\\end{pmatrix}$",
+     "loesung": [
+      {
+       "titel": "a) Einsetzen",
+       "text": "Linke Seite ist die Ableitung, rechte Seite Matrix mal Vektor.\n\n$$\\vec x_1\\,'=\\begin{pmatrix}1\\\\0\\end{pmatrix}$$\n\n$$\\begin{aligned}\\frac1{t^2+1}\\begin{pmatrix}t&1\\\\-1&t\\end{pmatrix}\\begin{pmatrix}t\\\\1\\end{pmatrix}&=\\frac1{t^2+1}\\begin{pmatrix}t^2+1\\\\0\\end{pmatrix}\\\\&=\\begin{pmatrix}1\\\\0\\end{pmatrix}\\end{aligned}$$\n\n$$\\vec x_2\\,'=\\begin{pmatrix}0\\\\1\\end{pmatrix}$$\n\n$$\\begin{aligned}\\frac1{t^2+1}\\begin{pmatrix}t&1\\\\-1&t\\end{pmatrix}\\begin{pmatrix}-1\\\\t\\end{pmatrix}&=\\frac1{t^2+1}\\begin{pmatrix}0\\\\1+t^2\\end{pmatrix}\\\\&=\\begin{pmatrix}0\\\\1\\end{pmatrix}\\end{aligned}$$\n\nBeides stimmt."
+      },
+      {
+       "titel": "a) Wronski-Matrix beim System",
+       "text": "Beim System stehen die Lösungsvektoren einfach **als Spalten** nebeneinander. Hier wird nichts abgeleitet.\n\n$$W(t)=\\begin{pmatrix}t&-1\\\\1&t\\end{pmatrix},\\qquad\\det W=t^2+1\\ge1$$\n\n**Musterformulierung:** $\\vec x_1$ und $\\vec x_2$ lösen das homogene System. Wegen $\\det W(t)\\neq0$ sind sie linear unabhängig. Der Lösungsraum eines linearen 2x2-Systems ist zweidimensional, also bilden sie ein Fundamentalsystem auf $\\mathbb{R}$."
+      },
+      {
+       "titel": "b) Variation der Konstanten",
+       "text": "$W(t)\\,\\vec c\\,'(t)=\\vec b(t)$ nach $\\vec c\\,'$ auflösen:\n\n$$W^{-1}(t)=\\frac1{t^2+1}\\begin{pmatrix}t&1\\\\-1&t\\end{pmatrix}$$\n\n$$\\begin{aligned}\\vec c\\,'&=\\frac1{t^2+1}\\begin{pmatrix}t&1\\\\-1&t\\end{pmatrix}\\begin{pmatrix}-t\\\\2t^2+1\\end{pmatrix}\\\\&=\\frac1{t^2+1}\\begin{pmatrix}t^2+1\\\\2t^3+2t\\end{pmatrix}=\\begin{pmatrix}1\\\\2t\\end{pmatrix}\\end{aligned}$$\n\nBeim Kürzen hilft $2t^3+2t=2t\\,(t^2+1)$. Integrieren: $c_1=t$, $c_2=t^2$."
+      },
+      {
+       "titel": "b) Partikuläre und allgemeine Lösung",
+       "text": "$$\\begin{aligned}\\vec x_p&=t\\begin{pmatrix}t\\\\1\\end{pmatrix}+t^2\\begin{pmatrix}-1\\\\t\\end{pmatrix}\\\\&=\\begin{pmatrix}t^2-t^2\\\\t+t^3\\end{pmatrix}=\\begin{pmatrix}0\\\\t^3+t\\end{pmatrix}\\end{aligned}$$\n\n$$\\vec x=C_1\\begin{pmatrix}t\\\\1\\end{pmatrix}+C_2\\begin{pmatrix}-1\\\\t\\end{pmatrix}+\\begin{pmatrix}0\\\\t^3+t\\end{pmatrix}$$"
+      },
+      {
+       "titel": "c) Anfangswert in die ganze Lösung einsetzen",
+       "text": "Bei $t=0$ ist $\\vec x_p(0)=\\vec0$. Also\n\n$$C_1\\begin{pmatrix}0\\\\1\\end{pmatrix}+C_2\\begin{pmatrix}-1\\\\0\\end{pmatrix}=\\begin{pmatrix}3\\\\1\\end{pmatrix}$$\n\n$C_2=-3$ und $C_1=1$. Einsetzen:\n\n$$\\vec x(t)=\\begin{pmatrix}t+3\\\\1-3t+t^3+t\\end{pmatrix}=\\begin{pmatrix}t+3\\\\t^3-2t+1\\end{pmatrix}$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- **Keine Eigenwerte** der Matrix bestimmen. Die Eigenwertmethode gilt nur bei konstanten Matrizen.\n- Reihenfolge: erst $\\vec x_p$, dann Anfangswerte. Wer die Konstanten schon aus $\\vec x_h$ bestimmt, liegt meistens falsch.\n- Der Faktor $\\frac1{t^2+1}$ vor der Matrix gehört auch zur zweiten Zeile."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Aus vier Kandidaten die richtigen wählen",
+     "aufgabe": "Betrachte für $t>0$ das System\n\n$$\\vec x\\,'=\\frac1t\\begin{pmatrix}0&1\\\\2&1\\end{pmatrix}\\vec x$$\n\nund die Funktionen\n\n$$\\vec u_1=\\begin{pmatrix}e^{2t}\\\\2e^{2t}\\end{pmatrix},\\qquad\\vec u_2=\\begin{pmatrix}t^2\\\\2t^2\\end{pmatrix},$$\n\n$$\\vec u_3=\\begin{pmatrix}-2t^2\\\\-4t^2\\end{pmatrix},\\qquad\\vec u_4=\\begin{pmatrix}\\frac1t\\\\-\\frac1t\\end{pmatrix}.$$\n\na) Welche der vier Funktionen lösen das System? (4 P)\n\nb) Wähle zwei davon aus, die ein Fundamentalsystem bilden, und begründe. (3 P)\n\nc) Löse das Anfangswertproblem mit $\\vec x(1)=\\begin{pmatrix}2\\\\1\\end{pmatrix}$. (2 P)",
+     "ergebnis": "a) $\\vec u_2$, $\\vec u_3$ und $\\vec u_4$\n\nb) Zum Beispiel $\\vec u_2$ und $\\vec u_4$, $\\det W=-3t\\neq0$. ($\\vec u_2$ und $\\vec u_3$ sind Vielfache, das geht nicht.)\n\nc) $\\vec x(t)=\\begin{pmatrix}t^2+\\frac1t\\\\2t^2-\\frac1t\\end{pmatrix}$",
+     "loesung": [
+      {
+       "titel": "a) Jede Funktion einsetzen",
+       "text": "Rechte Seite für einen Vektor $(p,q)$: $\\frac1t(q,\\;2p+q)$.\n\n$\\vec u_1$: rechts $\\frac1t\\begin{pmatrix}2e^{2t}\\\\4e^{2t}\\end{pmatrix}$, links $\\begin{pmatrix}2e^{2t}\\\\4e^{2t}\\end{pmatrix}$. Das stimmt nur für $t=1$, also **keine** Lösung.\n\n$\\vec u_2$: rechts $\\frac1t\\begin{pmatrix}2t^2\\\\4t^2\\end{pmatrix}=\\begin{pmatrix}2t\\\\4t\\end{pmatrix}$, links dasselbe. **Lösung.**\n\n$\\vec u_3=-2\\,\\vec u_2$: Vielfaches einer Lösung, das System ist linear und homogen. **Lösung.**\n\n$\\vec u_4$: rechts $\\frac1t\\begin{pmatrix}-\\frac1t\\\\\\frac2t-\\frac1t\\end{pmatrix}=\\begin{pmatrix}-\\frac1{t^2}\\\\\\frac1{t^2}\\end{pmatrix}$, links dasselbe. **Lösung.**"
+      },
+      {
+       "titel": "a) Woher die Falle kommt",
+       "text": "$2$ ist Eigenwert der Matrix $\\begin{pmatrix}0&1\\\\2&1\\end{pmatrix}$ mit Eigenvektor $(1,2)$. Wer den Faktor $\\frac1t$ übersieht, hält $\\vec u_1=e^{2t}(1,2)$ für eine Lösung. Die Eigenwertmethode gilt aber nur für **konstante** Matrizen. Hier hängt die Matrix von $t$ ab."
+      },
+      {
+       "titel": "b) Zwei unabhängige auswählen",
+       "text": "$\\vec u_2$ und $\\vec u_3$ sind Vielfache voneinander, ihre Determinante ist null. Es muss also $\\vec u_4$ dabei sein.\n\n$$\\det\\begin{pmatrix}t^2&\\frac1t\\\\2t^2&-\\frac1t\\end{pmatrix}=-t-2t=-3t$$\n\n**Musterformulierung:** $\\vec u_2$ und $\\vec u_4$ lösen das System (siehe a) und sind wegen $\\det W(t)=-3t\\neq0$ für $t>0$ linear unabhängig. Da der Lösungsraum zweidimensional ist, bilden sie ein Fundamentalsystem."
+      },
+      {
+       "titel": "c) Anfangswert bei t = 1",
+       "text": "$$C_1\\begin{pmatrix}1\\\\2\\end{pmatrix}+C_2\\begin{pmatrix}1\\\\-1\\end{pmatrix}=\\begin{pmatrix}2\\\\1\\end{pmatrix}$$\n\nZeilen addieren: $3C_1=3$, also $C_1=1$ und $C_2=1$.\n\n$$\\vec x(t)=\\begin{pmatrix}t^2+\\frac1t\\\\2t^2-\\frac1t\\end{pmatrix}$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- $\\vec u_2,\\vec u_3$ wählen, weil „beide Lösungen sind“. Unabhängigkeit vergessen.\n- Eine einzige Probe bei $t=1$ reicht zum Nachweis einer Lösung **nicht**. $\\vec u_1$ passt dort zufällig.\n- $\\det W=-3t$ ist negativ, das ist egal. Nur null wäre ein Problem."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Anfangswert bei t = 1, beliebige Startwerte",
+     "aufgabe": "Betrachte für $t>0$ das System\n\n$$\\vec x\\,'=\\frac1{2t^2}\\begin{pmatrix}t&t^2\\\\-3&3t\\end{pmatrix}\\vec x.$$\n\na) Zeige, dass $\\vec x_1=\\begin{pmatrix}t\\\\1\\end{pmatrix}$ und $\\vec x_2=\\begin{pmatrix}t^2\\\\3t\\end{pmatrix}$ ein Fundamentalsystem bilden. (4 P)\n\nb) Löse das Anfangswertproblem mit $\\vec x(1)=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$. (2 P)\n\nc) Gib für beliebige $\\alpha,\\beta\\in\\mathbb{R}$ die Lösung mit $\\vec x(1)=\\begin{pmatrix}\\alpha\\\\\\beta\\end{pmatrix}$ an. (3 P)\n\nd) Warum kann man keinen Anfangswert bei $t=0$ vorgeben? (1 P)",
+     "ergebnis": "a) Einsetzen, $\\det W=2t^2\\neq0$\n\nb) $\\vec x(t)=\\begin{pmatrix}2t-t^2\\\\2-3t\\end{pmatrix}$\n\nc) $\\vec x=\\frac{3\\alpha-\\beta}2\\,\\vec x_1+\\frac{\\beta-\\alpha}2\\,\\vec x_2$\n\nd) Die Matrix ist bei $t=0$ nicht definiert.",
+     "loesung": [
+      {
+       "titel": "a) Einsetzen",
+       "text": "$\\vec x_1$: links $\\begin{pmatrix}1\\\\0\\end{pmatrix}$, rechts\n\n$$\\frac1{2t^2}\\begin{pmatrix}t\\cdot t+t^2\\cdot1\\\\-3\\cdot t+3t\\cdot1\\end{pmatrix}=\\frac1{2t^2}\\begin{pmatrix}2t^2\\\\0\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\end{pmatrix}$$\n\n$\\vec x_2$: links $\\begin{pmatrix}2t\\\\3\\end{pmatrix}$, rechts\n\n$$\\frac1{2t^2}\\begin{pmatrix}t\\cdot t^2+t^2\\cdot3t\\\\-3t^2+9t^2\\end{pmatrix}=\\frac1{2t^2}\\begin{pmatrix}4t^3\\\\6t^2\\end{pmatrix}=\\begin{pmatrix}2t\\\\3\\end{pmatrix}$$"
+      },
+      {
+       "titel": "a) Unabhängigkeit",
+       "text": "$$\\det\\begin{pmatrix}t&t^2\\\\1&3t\\end{pmatrix}=3t^2-t^2=2t^2$$\n\n**Musterformulierung:** $\\vec x_1,\\vec x_2$ sind Lösungen des homogenen linearen 2x2-Systems und wegen $\\det W(t)=2t^2\\neq0$ für $t>0$ linear unabhängig. Der Lösungsraum hat Dimension 2, also bilden sie ein Fundamentalsystem."
+      },
+      {
+       "titel": "b) Anfangswert",
+       "text": "Allgemein $\\vec x=C_1\\vec x_1+C_2\\vec x_2$. Bei $t=1$:\n\n$$\\begin{aligned}C_1+C_2&=1\\\\C_1+3C_2&=-1\\end{aligned}$$\n\nSubtrahieren: $2C_2=-2$, also $C_2=-1$ und $C_1=2$.\n\n$$\\vec x(t)=2\\begin{pmatrix}t\\\\1\\end{pmatrix}-\\begin{pmatrix}t^2\\\\3t\\end{pmatrix}=\\begin{pmatrix}2t-t^2\\\\2-3t\\end{pmatrix}$$"
+      },
+      {
+       "titel": "c) Dasselbe mit Buchstaben",
+       "text": "$$\\begin{aligned}C_1+C_2&=\\alpha\\\\C_1+3C_2&=\\beta\\end{aligned}$$\n\nSubtrahieren: $2C_2=\\beta-\\alpha$. Einsetzen: $C_1=\\alpha-\\frac{\\beta-\\alpha}2=\\frac{3\\alpha-\\beta}2$.\n\n$$\\vec x=\\frac{3\\alpha-\\beta}2\\begin{pmatrix}t\\\\1\\end{pmatrix}+\\frac{\\beta-\\alpha}2\\begin{pmatrix}t^2\\\\3t\\end{pmatrix}$$\n\nKontrolle mit b), $\\alpha=1$, $\\beta=-1$: $C_1=\\frac{3+1}2=2$ und $C_2=\\frac{-1-1}2=-1$. Passt.\n\nDass es **immer** eine Lösung gibt, liegt an $\\det W(1)=2\\neq0$."
+      },
+      {
+       "titel": "d) Startpunkt 0",
+       "text": "Vor der Matrix steht $\\frac1{2t^2}$. Bei $t=0$ sind die Koeffizienten nicht definiert, also auch nicht stetig. Der Satz für lineare Systeme gilt nur auf $]0,\\infty[$ oder $]{-}\\infty,0[$, und $t_0$ muss in diesem Intervall liegen.\n\nMan sieht es auch an der Determinante: $\\det W=2t^2$ wird bei $t=0$ null. Dort ließe sich nicht jeder Startwert erreichen."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Beim Einsetzen immer beide Zeilen hinschreiben.\n- $t_0=1$ heißt: $W(1)$ benutzen, nicht $W(0)$.\n- Bei c) keine Angst vor Buchstaben. Gerechnet wird genau wie in b)."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Erst durch t² teilen, dann variieren",
+     "aufgabe": "Betrachte für $t>0$ die DGL $t^2x''-2x=9t^2$.\n\na) Zeige, dass $x_1=\\frac1t$ und $x_2=t^2$ ein Fundamentalsystem der homogenen DGL bilden. (3 P)\n\nb) Bestimme die allgemeine Lösung. (5 P)\n\nc) Löse das Anfangswertproblem mit $x(1)=0$, $x'(1)=0$. (3 P)",
+     "ergebnis": "a) Einsetzen, $\\det W=3$\n\nb) $x(t)=\\frac{C_1}t+C_2t^2+3t^2\\ln t$\n\nc) $x(t)=\\frac1t-t^2+3t^2\\ln t$",
+     "loesung": [
+      {
+       "titel": "a) Nachweis",
+       "text": "$x_1=t^{-1}$, $x_1''=2t^{-3}$: $\\;t^2\\cdot2t^{-3}-2t^{-1}=2t^{-1}-2t^{-1}=0$.\n\n$x_2=t^2$, $x_2''=2$: $\\;t^2\\cdot2-2t^2=0$.\n\n$$\\det W=\\det\\begin{pmatrix}\\frac1t&t^2\\\\-\\frac1{t^2}&2t\\end{pmatrix}=2+1=3\\neq0$$\n\nZwei linear unabhängige Lösungen einer linearen homogenen DGL 2. Ordnung bilden ein Fundamentalsystem."
+      },
+      {
+       "titel": "b) Normalform: der wichtigste Schritt",
+       "text": "Die Variation der Konstanten gilt nur, wenn vor $x''$ eine $1$ steht. Also durch $t^2$ teilen:\n\n$$x''-\\frac2{t^2}\\,x=9$$\n\nDie richtige Störfunktion ist $b(t)=9$, **nicht** $9t^2$. Wer das übersieht, rechnet alles weitere falsch."
+      },
+      {
+       "titel": "b) c₁ und c₂",
+       "text": "$$\\begin{pmatrix}c_1'\\\\c_2'\\end{pmatrix}=\\frac13\\begin{pmatrix}2t&-t^2\\\\\\frac1{t^2}&\\frac1t\\end{pmatrix}\\begin{pmatrix}0\\\\9\\end{pmatrix}=\\begin{pmatrix}-3t^2\\\\\\frac3t\\end{pmatrix}$$\n\nIntegrieren: $c_1=-t^3$ und $c_2=3\\ln t$.\n\n$$\\begin{aligned}x_p&=-t^3\\cdot\\frac1t+3\\ln t\\cdot t^2\\\\&=-t^2+3t^2\\ln t\\end{aligned}$$\n\nDer Anteil $-t^2$ ist ein Vielfaches von $x_2$, also homogene Lösung. Du darfst ihn weglassen und $x_p=3t^2\\ln t$ nehmen."
+      },
+      {
+       "titel": "b) Probe und allgemeine Lösung",
+       "text": "Für $x_p=3t^2\\ln t$:\n\n$$\\begin{aligned}x_p'&=6t\\ln t+3t\\\\x_p''&=6\\ln t+9\\end{aligned}$$\n\n$t^2x_p''-2x_p=6t^2\\ln t+9t^2-6t^2\\ln t=9t^2$. Stimmt.\n\n$$x(t)=\\frac{C_1}t+C_2\\,t^2+3t^2\\ln t$$"
+      },
+      {
+       "titel": "c) Anfangswerte",
+       "text": "$$x'(t)=-\\frac{C_1}{t^2}+2C_2\\,t+6t\\ln t+3t$$\n\nBei $t=1$ ist $\\ln1=0$:\n\n$$\\begin{aligned}x(1)&=C_1+C_2=0\\\\x'(1)&=-C_1+2C_2+3=0\\end{aligned}$$\n\nAus der ersten Zeile $C_2=-C_1$, in die zweite: $-3C_1+3=0$, also $C_1=1$, $C_2=-1$.\n\n$$x(t)=\\frac1t-t^2+3t^2\\ln t$$\n\nObwohl beide Anfangswerte null sind, ist die Lösung nicht null. Die Störfunktion treibt sie an."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Fehler Nummer 1: $b(t)=9t^2$. Erst Normalform, dann ablesen.\n- Aus „$x(1)=0$, $x'(1)=0$“ auf $C_1=C_2=0$ schließen. Das wäre nur bei der homogenen DGL richtig.\n- $\\int\\frac3t\\,dt=3\\ln t$, nicht $-\\frac3{t^2}$ (das wäre die Ableitung)."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Intervall: wo W null wird",
+     "aufgabe": "Betrachte $(t-1)\\,x''-t\\,x'+x=(t-1)^2e^t$.\n\na) Zeige, dass $x_1=t$ und $x_2=e^t$ die homogene DGL lösen, und berechne $\\det W(t)$. Auf welchen Intervallen bilden sie ein Fundamentalsystem? (4 P)\n\nb) Bestimme eine partikuläre Lösung. (4 P)\n\nc) Löse das Anfangswertproblem mit $x(0)=1$, $x'(0)=2$ und gib das garantierte Intervall an. (3 P)",
+     "ergebnis": "a) $\\det W=(t-1)\\,e^t$, also auf $]{-}\\infty,1[$ und auf $]1,\\infty[$\n\nb) $x_p=\\left(\\frac{t^2}2-t\\right)e^t$\n\nc) $x(t)=2t+\\left(\\frac{t^2}2-t+1\\right)e^t$ auf $]{-}\\infty,1[$",
+     "loesung": [
+      {
+       "titel": "a) Einsetzen und Determinante",
+       "text": "$x_1=t$: $x_1'=1$, $x_1''=0$, also $0-t\\cdot1+t=0$.\n\n$x_2=e^t$: alle Ableitungen sind $e^t$, also $(t-1)e^t-t\\,e^t+e^t=0$.\n\n$$\\det W=\\det\\begin{pmatrix}t&e^t\\\\1&e^t\\end{pmatrix}=t\\,e^t-e^t=(t-1)\\,e^t$$\n\n$e^t$ ist nie null, aber $t-1$ ist bei $t=1$ null."
+      },
+      {
+       "titel": "a) Was die Nullstelle bedeutet",
+       "text": "Bei linearen DGL in **Normalform** ist $\\det W$ entweder überall oder nirgends null. Hier ist sie nur an einer Stelle null. Der Grund: Die DGL hat vor $x''$ den Faktor $t-1$. Nach dem Teilen\n\n$$x''-\\frac t{t-1}\\,x'+\\frac1{t-1}\\,x=(t-1)\\,e^t$$\n\nsind die Koeffizienten bei $t=1$ nicht definiert. Die Theorie gilt nur links **oder** rechts davon.\n\n**Musterformulierung:** Auf $]{-}\\infty,1[$ und auf $]1,\\infty[$ sind die Koeffizienten der Normalform stetig und $\\det W(t)\\neq0$. Auf jedem dieser Intervalle bilden $x_1,x_2$ ein Fundamentalsystem."
+      },
+      {
+       "titel": "b) Variation der Konstanten",
+       "text": "Störfunktion aus der Normalform: $b(t)=(t-1)\\,e^t$.\n\n$$\\begin{aligned}\\begin{pmatrix}c_1'\\\\c_2'\\end{pmatrix}&=\\frac1{(t-1)e^t}\\begin{pmatrix}e^t&-e^t\\\\-1&t\\end{pmatrix}\\begin{pmatrix}0\\\\(t-1)e^t\\end{pmatrix}\\\\&=\\begin{pmatrix}-e^t\\\\t\\end{pmatrix}\\end{aligned}$$\n\nIntegrieren: $c_1=-e^t$ und $c_2=\\frac{t^2}2$.\n\n$$x_p=-e^t\\cdot t+\\frac{t^2}2\\cdot e^t=\\left(\\frac{t^2}2-t\\right)e^t$$"
+      },
+      {
+       "titel": "b) Probe",
+       "text": "Ableiten mit Produktregel:\n\n$$\\begin{aligned}x_p'&=\\left(\\frac{t^2}2-1\\right)e^t\\\\x_p''&=\\left(\\frac{t^2}2+t-1\\right)e^t\\end{aligned}$$\n\nIn die linke Seite, $e^t$ ausgeklammert:\n\n$$\\begin{aligned}&(t-1)\\left(\\tfrac{t^2}2+t-1\\right)-t\\left(\\tfrac{t^2}2-1\\right)+\\tfrac{t^2}2-t\\\\&=t^2-2t+1=(t-1)^2\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Anfangswerte",
+       "text": "$$x=C_1t+C_2e^t+\\left(\\frac{t^2}2-t\\right)e^t$$\n\n$x(0)=C_2=1$. Ableitung bei $0$: $x'(0)=C_1+C_2-1=2$, also $C_1=2$.\n\n$$x(t)=2t+\\left(\\frac{t^2}2-t+1\\right)e^t$$\n\n$t_0=0$ liegt links von $1$. Der Satz garantiert die Eindeutigkeit auf $]{-}\\infty,1[$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Wronski-Test, Normalform, Intervall, e-Funktion.\n\n- Die Formel für $x(t)$ sieht auch bei $t=1$ harmlos aus. Garantiert ist die Eindeutigkeit trotzdem nur bis $1$.\n- Bei $x_p'(0)=-1$ passieren Fehler. Nicht nur $x_h'$ einsetzen.\n- $b(t)=(t-1)^2e^t$ ohne Teilen ist wieder der Normalform-Fehler."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Kriterien nennen; Ansatz hilft nicht",
+     "aufgabe": "Betrachte für $t>0$ die DGL\n\n$$x''-2x'+x=\\frac{e^t}t.$$\n\na) Welche Kriterien muss $\\{x_1,x_2\\}$ erfüllen, um ein Fundamentalsystem der homogenen DGL zu sein? Prüfe sie für $x_1=e^t$, $x_2=t\\,e^t$. (4 P)\n\nb) Warum führt hier kein Ansatz vom Typ der rechten Seite zum Ziel? (1 P)\n\nc) Bestimme die allgemeine Lösung. (5 P)",
+     "ergebnis": "a) Beide lösen die homogene DGL, sie sind linear unabhängig ($\\det W=e^{2t}\\neq0$), und ihre Anzahl ist gleich der Ordnung 2.\n\nb) $\\frac1t$ ist kein Polynom, keine e-Funktion und kein Sinus/Kosinus.\n\nc) $x(t)=C_1e^t+C_2t\\,e^t+t\\,e^t\\ln t$",
+     "loesung": [
+      {
+       "titel": "a) Die drei Kriterien",
+       "text": "1. **Lösungen:** Jede Funktion erfüllt die homogene DGL.\n2. **Linear unabhängig:** $\\det W(t_0)\\neq0$ an einer Stelle.\n3. **Anzahl = Ordnung:** Bei Ordnung 2 braucht man genau zwei.\n\nKriterium 3 wird gern vergessen. Es folgt daraus, dass der Lösungsraum die Dimension 2 hat."
+      },
+      {
+       "titel": "a) Prüfen",
+       "text": "**Lösungen.** $x_1=e^t$: $e^t-2e^t+e^t=0$.\n\n$x_2=t\\,e^t$: $x_2'=(1+t)e^t$, $x_2''=(2+t)e^t$.\n\n$$(2+t)e^t-2(1+t)e^t+t\\,e^t=0$$\n\n(Auch am charakteristischen Polynom zu sehen: $\\lambda^2-2\\lambda+1=(\\lambda-1)^2$, doppelte Nullstelle $1$.)\n\n**Unabhängig.**\n\n$$\\det\\begin{pmatrix}e^t&t\\,e^t\\\\e^t&(1+t)e^t\\end{pmatrix}=(1+t)e^{2t}-t\\,e^{2t}=e^{2t}$$\n\nDas ist nie null. **Anzahl:** zwei Funktionen, Ordnung zwei. Also Fundamentalsystem."
+      },
+      {
+       "titel": "b) Wann der Ansatz funktioniert",
+       "text": "Der Ansatz vom Typ der rechten Seite geht nur, wenn $b(t)$ aus Polynomen, $e^{at}$, $\\sin$ und $\\cos$ (und Produkten davon) besteht. Beim Ableiten solcher Funktionen entstehen nur endlich viele verschiedene Terme.\n\nBei $\\frac1t$ kommt mit jeder Ableitung ein neuer Term dazu: $-\\frac1{t^2}$, $\\frac2{t^3}$ und so weiter. Es bleibt nur die **Variation der Konstanten**. Sie geht bei jeder stetigen Störfunktion."
+      },
+      {
+       "titel": "c) Variation der Konstanten",
+       "text": "Vor $x''$ steht $1$, also $b(t)=\\frac{e^t}t$.\n\n$$\\begin{pmatrix}c_1'\\\\c_2'\\end{pmatrix}=\\frac1{e^{2t}}\\begin{pmatrix}(1+t)e^t&-t\\,e^t\\\\-e^t&e^t\\end{pmatrix}\\begin{pmatrix}0\\\\\\frac{e^t}t\\end{pmatrix}$$\n\n$$c_1'=\\frac{-t\\,e^t\\cdot\\frac{e^t}t}{e^{2t}}=-1,\\qquad c_2'=\\frac{e^t\\cdot\\frac{e^t}t}{e^{2t}}=\\frac1t$$\n\nDie e-Funktionen kürzen sich komplett. $c_1=-t$ und $c_2=\\ln t$ (ohne Betrag, weil $t>0$)."
+      },
+      {
+       "titel": "c) Zusammensetzen",
+       "text": "$$x_p=-t\\cdot e^t+\\ln t\\cdot t\\,e^t$$\n\n$-t\\,e^t$ ist homogene Lösung und darf weg. Allgemeine Lösung:\n\n$$x(t)=C_1e^t+C_2\\,t\\,e^t+t\\,e^t\\ln t$$\n\nProbe mit $x=u\\,e^t$: Einsetzen in die linke Seite ergibt $u''e^t$. Für $u=t\\ln t$ ist $u'=\\ln t+1$ und $u''=\\frac1t$. Also $\\frac{e^t}t$, stimmt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: doppelte Nullstelle, Kriterien des Fundamentalsystems, Variation der Konstanten.\n\n- In einer Klausur wurde genau nach den Kriterien gefragt. Alle **drei** hinschreiben.\n- $e^t\\cdot e^t=e^{2t}$, nicht $e^{t^2}$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Inhomogenes Anfangswertproblem mit ln t",
+     "aufgabe": "Betrachte für $t>0$ die DGL $t^2x''-t\\,x'+x=4t^3$.\n\nEine Lösung der homogenen DGL ist $x_1=t$, eine zweite ist $x_2=t\\ln t$.\n\na) Prüfe $x_2$ und zeige, dass $x_1,x_2$ ein Fundamentalsystem bilden. (3 P)\n\nb) Bestimme eine partikuläre Lösung. (5 P)\n\nc) Löse das Anfangswertproblem mit $x(1)=3$, $x'(1)=4$. (3 P)",
+     "ergebnis": "a) $\\det W=t\\neq0$\n\nb) $x_p(t)=t^3$\n\nc) $x(t)=2t-t\\ln t+t^3$",
+     "loesung": [
+      {
+       "titel": "a) Nachweis",
+       "text": "Produktregel: $x_2'=\\ln t+1$, $x_2''=\\frac1t$.\n\n$$t^2\\cdot\\frac1t-t(\\ln t+1)+t\\ln t=t-t=0$$\n\n$$\\begin{aligned}\\det W&=\\det\\begin{pmatrix}t&t\\ln t\\\\1&\\ln t+1\\end{pmatrix}\\\\&=t\\ln t+t-t\\ln t=t\\end{aligned}$$\n\nFür $t>0$ nie null. Zwei unabhängige Lösungen, Ordnung zwei: Fundamentalsystem."
+      },
+      {
+       "titel": "b) Normalform und c'",
+       "text": "Durch $t^2$ teilen: $x''-\\frac1tx'+\\frac1{t^2}x=4t$. Also $b(t)=4t$.\n\n$$\\begin{aligned}\\begin{pmatrix}c_1'\\\\c_2'\\end{pmatrix}&=\\frac1t\\begin{pmatrix}\\ln t+1&-t\\ln t\\\\-1&t\\end{pmatrix}\\begin{pmatrix}0\\\\4t\\end{pmatrix}\\\\&=\\begin{pmatrix}-4t\\ln t\\\\4t\\end{pmatrix}\\end{aligned}$$"
+      },
+      {
+       "titel": "b) Integrieren",
+       "text": "$c_2=2t^2$ ist leicht. Für $c_1$ partiell integrieren, dabei den Logarithmus **ableiten**:\n\n$$\\begin{aligned}\\int4t\\ln t\\,dt&=2t^2\\ln t-\\int2t^2\\cdot\\frac1t\\,dt\\\\&=2t^2\\ln t-t^2\\end{aligned}$$\n\nMit dem Minus davor: $c_1=-2t^2\\ln t+t^2$.\n\n$$\\begin{aligned}x_p&=\\left(-2t^2\\ln t+t^2\\right)t+2t^2\\cdot t\\ln t\\\\&=t^3\\end{aligned}$$\n\nDie Logarithmen heben sich auf. Probe: $t^2\\cdot6t-t\\cdot3t^2+t^3=4t^3$."
+      },
+      {
+       "titel": "c) Anfangswerte",
+       "text": "$$\\begin{aligned}x&=C_1t+C_2\\,t\\ln t+t^3\\\\x'&=C_1+C_2(\\ln t+1)+3t^2\\end{aligned}$$\n\nBei $t=1$ mit $\\ln1=0$:\n\n$$\\begin{aligned}C_1+1&=3\\\\C_1+C_2+3&=4\\end{aligned}$$\n\n$C_1=2$, dann $C_2=-1$.\n\n$$x(t)=2t-t\\ln t+t^3$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Produktregel, Normalform, partielle Integration mit $\\ln t$, Anfangswerte.\n\n- Bei $\\int4t\\ln t\\,dt$ den Logarithmus nicht integrieren wollen. Er wird abgeleitet.\n- Die Anfangswerte in die **vollständige** Lösung mit $t^3$ einsetzen. Sonst bekommst du $C_1=3$, und die Probe geht schief.\n- Wenn $x_p$ am Ende einfach aussieht ($t^3$), ist das ein gutes Zeichen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Unabhängig oder nicht? Störung 1/cos",
+     "aufgabe": "Betrachte die DGL\n\n$$x''+4x=\\frac4{\\cos2t}$$\n\nund die zugehörige homogene DGL $x''+4x=0$.\n\na) Welche der Mengen sind Fundamentalsysteme der homogenen DGL? Begründe. (4 P)\n\ni) $\\{\\cos2t,\\ \\cos^2t-\\sin^2t\\}$\n\nii) $\\{\\cos2t,\\ \\sin t\\cos t\\}$\n\niii) $\\{\\cos2t,\\ \\cos t\\}$\n\nb) Bestimme auf $\\left]-\\frac\\pi4,\\frac\\pi4\\right[$ die allgemeine Lösung der inhomogenen DGL. (6 P)",
+     "ergebnis": "a) Nur ii).\n\nb) $x=C_1\\cos2t+C_2\\sin2t+\\cos2t\\,\\ln(\\cos2t)+2t\\sin2t$",
+     "loesung": [
+      {
+       "titel": "a) Menge i): versteckt gleich",
+       "text": "Additionstheorem: $\\cos2t=\\cos^2t-\\sin^2t$. Beide Funktionen sind **dieselbe**. Sie sind linear abhängig, $\\det W\\equiv0$. Kein Fundamentalsystem."
+      },
+      {
+       "titel": "a) Menge ii): versteckt richtig",
+       "text": "$\\sin2t=2\\sin t\\cos t$, also $\\sin t\\cos t=\\frac12\\sin2t$. Beide Funktionen lösen $x''+4x=0$ (Nullstellen $\\pm2i$). Determinante:\n\n$$\\begin{aligned}&\\det\\begin{pmatrix}\\cos2t&\\frac12\\sin2t\\\\-2\\sin2t&\\cos2t\\end{pmatrix}\\\\&=\\cos^22t+\\sin^22t=1\\end{aligned}$$\n\nZwei unabhängige Lösungen, Ordnung zwei: **Fundamentalsystem**."
+      },
+      {
+       "titel": "a) Menge iii): keine Lösung dabei",
+       "text": "$x=\\cos t$ einsetzen: $-\\cos t+4\\cos t=3\\cos t\\neq0$. $\\cos t$ löst die DGL nicht, also kein Fundamentalsystem.\n\nAchtung: $\\cos2t$ und $\\cos t$ sind durchaus linear unabhängig, und ihre Wronski-Determinante ist nicht überall null. Das hilft aber nichts. Der Wronski-Test sagt nur etwas über Funktionen, die **Lösungen** sind."
+      },
+      {
+       "titel": "b) Variation der Konstanten",
+       "text": "Nimm $x_1=\\cos2t$, $x_2=\\sin2t$. Dann\n\n$$W=\\begin{pmatrix}\\cos2t&\\sin2t\\\\-2\\sin2t&2\\cos2t\\end{pmatrix},\\qquad\\det W=2$$\n\n$$\\begin{pmatrix}c_1'\\\\c_2'\\end{pmatrix}=\\frac12\\begin{pmatrix}2\\cos2t&-\\sin2t\\\\2\\sin2t&\\cos2t\\end{pmatrix}\\begin{pmatrix}0\\\\\\frac4{\\cos2t}\\end{pmatrix}$$\n\n$$c_1'=-\\frac{2\\sin2t}{\\cos2t},\\qquad c_2'=2$$"
+      },
+      {
+       "titel": "b) Integrieren",
+       "text": "Bei $c_1'$ steht im Zähler die Ableitung des Nenners: $(\\cos2t)'=-2\\sin2t$. Also ein Logarithmus:\n\n$$c_1=\\int\\frac{-2\\sin2t}{\\cos2t}\\,dt=\\ln(\\cos2t),\\quad c_2=2t$$\n\nAuf $\\left]-\\frac\\pi4,\\frac\\pi4\\right[$ ist $\\cos2t>0$, deshalb geht es ohne Betrag.\n\n$$x_p=\\cos2t\\,\\ln(\\cos2t)+2t\\sin2t$$\n\nAllgemeine Lösung: $x=C_1\\cos2t+C_2\\sin2t+x_p$."
+      },
+      {
+       "titel": "b) Probe",
+       "text": "Beim Ableiten heben sich zwei Terme weg:\n\n$$x_p'=-2\\sin2t\\,\\ln(\\cos2t)+4t\\cos2t$$\n\n$$x_p''=-4x_p+\\frac{4\\sin^22t}{\\cos2t}+4\\cos2t$$\n\nDie letzten zwei Terme zusammen: $4\\,\\frac{\\sin^22t+\\cos^22t}{\\cos2t}=\\frac4{\\cos2t}$. Stimmt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Additionstheoreme, Wronski-Test, Variation der Konstanten, logarithmisches Integral.\n\n- Bei i) die Funktionen für verschieden halten, weil sie verschieden aussehen.\n- Bei b) einen Ansatz mit $\\frac A{\\cos2t}$ versuchen. Das geht nicht, $\\frac1{\\cos2t}$ ist kein Ansatz-Typ."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "System: überall e-Funktionen",
+     "aufgabe": "Betrachte das System\n\n$$\\vec x\\,'=\\begin{pmatrix}0&1\\\\-2&3\\end{pmatrix}\\vec x+\\begin{pmatrix}0\\\\\\dfrac{e^{2t}}{1+e^t}\\end{pmatrix}.$$\n\na) Prüfe, dass $\\begin{pmatrix}1\\\\1\\end{pmatrix}$ und $\\begin{pmatrix}1\\\\2\\end{pmatrix}$ Eigenvektoren der Matrix sind, und gib ein Fundamentalsystem des homogenen Systems an. (3 P)\n\nb) Bestimme $W(t)^{-1}$. (2 P)\n\nc) Bestimme eine partikuläre Lösung. (5 P)",
+     "ergebnis": "a) $e^t\\begin{pmatrix}1\\\\1\\end{pmatrix}$, $e^{2t}\\begin{pmatrix}1\\\\2\\end{pmatrix}$\n\nb) $W^{-1}=\\begin{pmatrix}2e^{-t}&-e^{-t}\\\\-e^{-2t}&e^{-2t}\\end{pmatrix}$\n\nc) $\\vec x_p=-e^t\\ln(1+e^t)\\begin{pmatrix}1\\\\1\\end{pmatrix}+e^{2t}\\left(t-\\ln(1+e^t)\\right)\\begin{pmatrix}1\\\\2\\end{pmatrix}$",
+     "loesung": [
+      {
+       "titel": "a) Eigenvektoren prüfen",
+       "text": "Nur ausmultiplizieren und vergleichen, kein charakteristisches Polynom nötig:\n\n$$\\begin{pmatrix}0&1\\\\-2&3\\end{pmatrix}\\begin{pmatrix}1\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\1\\end{pmatrix}=1\\cdot\\begin{pmatrix}1\\\\1\\end{pmatrix}$$\n\n$$\\begin{pmatrix}0&1\\\\-2&3\\end{pmatrix}\\begin{pmatrix}1\\\\2\\end{pmatrix}=\\begin{pmatrix}2\\\\4\\end{pmatrix}=2\\cdot\\begin{pmatrix}1\\\\2\\end{pmatrix}$$\n\nEigenwerte $1$ und $2$. Verschiedene Eigenwerte, also automatisch unabhängig. Fundamentalsystem:\n\n$$\\vec x_1=e^t\\begin{pmatrix}1\\\\1\\end{pmatrix},\\qquad\\vec x_2=e^{2t}\\begin{pmatrix}1\\\\2\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) Inverse",
+       "text": "$$W=\\begin{pmatrix}e^t&e^{2t}\\\\e^t&2e^{2t}\\end{pmatrix}$$\n\n$$\\det W=2e^{3t}-e^{3t}=e^{3t}$$\n\nDiagonale tauschen, Nebendiagonale mit Minus, durch die Determinante teilen:\n\n$$\\begin{aligned}W^{-1}&=e^{-3t}\\begin{pmatrix}2e^{2t}&-e^{2t}\\\\-e^t&e^t\\end{pmatrix}\\\\&=\\begin{pmatrix}2e^{-t}&-e^{-t}\\\\-e^{-2t}&e^{-2t}\\end{pmatrix}\\end{aligned}$$"
+      },
+      {
+       "titel": "c) c' ausrechnen",
+       "text": "$\\vec c\\,'=W^{-1}\\vec b$. Nur die zweite Komponente von $\\vec b$ ist nicht null:\n\n$$\\begin{aligned}c_1'&=-e^{-t}\\cdot\\frac{e^{2t}}{1+e^t}=-\\frac{e^t}{1+e^t}\\\\c_2'&=e^{-2t}\\cdot\\frac{e^{2t}}{1+e^t}=\\frac1{1+e^t}\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Zwei Integrale mit Trick",
+       "text": "**Erstes:** Im Zähler steht die Ableitung des Nenners, $(1+e^t)'=e^t$.\n\n$$c_1=-\\int\\frac{e^t}{1+e^t}\\,dt=-\\ln(1+e^t)$$\n\n**Zweites:** Zähler passend erweitern, $1=(1+e^t)-e^t$:\n\n$$c_2=\\int\\left(1-\\frac{e^t}{1+e^t}\\right)dt=t-\\ln(1+e^t)$$"
+      },
+      {
+       "titel": "c) Partikuläre Lösung",
+       "text": "$$\\begin{aligned}\\vec x_p&=c_1\\vec x_1+c_2\\vec x_2\\\\&=-e^t\\ln(1+e^t)\\begin{pmatrix}1\\\\1\\end{pmatrix}\\\\&\\quad+e^{2t}\\left(t-\\ln(1+e^t)\\right)\\begin{pmatrix}1\\\\2\\end{pmatrix}\\end{aligned}$$\n\nSo darf es stehen bleiben. Weiter vereinfachen kostet nur Zeit.\n\nKurze Probe ohne Ableiten des Ergebnisses: Prüfe $W\\vec c\\,'=\\vec b$. Erste Zeile: $e^t c_1'+e^{2t}c_2'=\\frac{-e^{2t}+e^{2t}}{1+e^t}=0$. Zweite Zeile: $\\frac{-e^{2t}+2e^{2t}}{1+e^t}=\\frac{e^{2t}}{1+e^t}$. Stimmt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Eigenwerte, Inverse, Potenzregeln der e-Funktion, logarithmisches Integral.\n\n- $\\ln(1+e^t)$ ist **nicht** $\\ln1+\\ln e^t=t$.\n- $\\frac1{1+e^t}$ ist nicht $1+e^{-t}$.\n- Dieses System gehört zu $x''-3x'+2x=\\frac{e^{2t}}{1+e^t}$. Die Variation der Konstanten für skalare DGL ist genau dieselbe Rechnung."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Rückwärts: DGL aus Fundamentalsystem",
+     "aufgabe": "Für $t>0$ sollen $x_1=t$ und $x_2=\\frac1t$ ein Fundamentalsystem der DGL\n\n$$x''+a(t)\\,x'+b(t)\\,x=0$$\n\nsein.\n\na) Bestimme $a(t)$ und $b(t)$. (4 P)\n\nb) Zeige, dass es wirklich ein Fundamentalsystem ist. (2 P)\n\nc) Bestimme mit Variation der Konstanten eine Lösung von $x''+a(t)x'+b(t)x=3$. (4 P)",
+     "ergebnis": "a) $a(t)=\\frac1t$, $b(t)=-\\frac1{t^2}$\n\nb) $\\det W=-\\frac2t\\neq0$\n\nc) $x_p(t)=t^2$",
+     "loesung": [
+      {
+       "titel": "a) Zwei Bedingungen aufstellen",
+       "text": "Zwei Unbekannte $a$ und $b$, zwei Lösungen: Jede eingesetzte Lösung liefert eine Gleichung.\n\n$x_1=t$ mit $x_1'=1$, $x_1''=0$:\n\n$$a+b\\,t=0$$\n\n$x_2=\\frac1t$ mit $x_2'=-\\frac1{t^2}$, $x_2''=\\frac2{t^3}$:\n\n$$\\frac2{t^3}-\\frac a{t^2}+\\frac bt=0$$"
+      },
+      {
+       "titel": "a) Auflösen",
+       "text": "Aus der ersten Gleichung $a=-b\\,t$. In die zweite:\n\n$$\\frac2{t^3}+\\frac bt+\\frac bt=0\\quad\\Rightarrow\\quad\\frac{2b}t=-\\frac2{t^3}$$\n\nAlso $b=-\\frac1{t^2}$. Dann $a=-b\\,t=\\frac1t$. Die DGL lautet\n\n$$x''+\\frac1t\\,x'-\\frac1{t^2}\\,x=0.$$\n\nKonstante Koeffizienten kommen nicht heraus. Das war zu erwarten: $\\frac1t$ kann nie Lösung einer DGL mit konstanten Koeffizienten sein."
+      },
+      {
+       "titel": "b) Fundamentalsystem",
+       "text": "Lösungen sind beide, so haben wir $a$ und $b$ gewählt.\n\n$$\\det W=\\det\\begin{pmatrix}t&\\frac1t\\\\1&-\\frac1{t^2}\\end{pmatrix}=-\\frac1t-\\frac1t=-\\frac2t$$\n\nFür $t>0$ ungleich null, also unabhängig. Zwei unabhängige Lösungen bei Ordnung 2 bilden ein Fundamentalsystem."
+      },
+      {
+       "titel": "c) Variation der Konstanten",
+       "text": "$\\frac1{\\det W}=-\\frac t2$, Störfunktion $3$:\n\n$$\\begin{pmatrix}c_1'\\\\c_2'\\end{pmatrix}=-\\frac t2\\begin{pmatrix}-\\frac1{t^2}&-\\frac1t\\\\-1&t\\end{pmatrix}\\begin{pmatrix}0\\\\3\\end{pmatrix}=\\begin{pmatrix}\\frac32\\\\-\\frac{3t^2}2\\end{pmatrix}$$\n\nIntegrieren: $c_1=\\frac{3t}2$ und $c_2=-\\frac{t^3}2$.\n\n$$x_p=\\frac{3t}2\\cdot t-\\frac{t^3}2\\cdot\\frac1t=\\frac{3t^2}2-\\frac{t^2}2=t^2$$\n\nProbe: $2+\\frac1t\\cdot2t-\\frac1{t^2}\\cdot t^2=2+2-1=3$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Lösungsbegriff, lineares Gleichungssystem, Wronski, Variation der Konstanten.\n\n- Die Determinante ist negativ. Das Minus beim Kehrwert nicht verlieren.\n- $a$ und $b$ sind hier **Funktionen**. Wer Zahlen sucht, findet keine.\n- Bei Systemen geht es genauso rückwärts: $A(t)=W'(t)\\,W(t)^{-1}$."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK08",
+   "titel": "DGL bauen, als System schreiben",
+   "gruppe": "Höhere Ordnung und Systeme",
+   "info": "5 von 13 Klausuren · 2–10 P",
+   "rezept": "DR29",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Zwei Lösungen gegeben, eine konstant",
+     "aufgabe": "Gesucht ist eine homogene lineare DGL mit konstanten reellen Koeffizienten und möglichst kleiner Ordnung, die sowohl $x_1(t)=5$ als auch $x_2(t)=2t\\,e^{3t}$ als Lösung hat.\n\na) Gib die DGL an. (3 P)\n\nb) Gib ihre allgemeine Lösung an. (1 P)",
+     "ergebnis": "a) $x'''-6x''+9x'=0$\n\nb) $x(t)=C_1+C_2e^{3t}+C_3t\\,e^{3t}$",
+     "loesung": [
+      {
+       "titel": "a) Von der Lösung zur Nullstelle",
+       "text": "Normalerweise gehst du von den Nullstellen des charakteristischen Polynoms zur Lösung. Hier läufst du rückwärts.\n\n- $5=5\\cdot e^{0t}$ gehört zur Nullstelle $\\lambda=0$. Einfach reicht.\n- $2t\\,e^{3t}$ gehört zu $\\lambda=3$. Der Faktor $t$ taucht nur auf, wenn $3$ eine **doppelte** Nullstelle ist.\n\nDie Zahlen $5$ und $2$ sind egal. Es sind nur Werte der freien Konstanten."
+      },
+      {
+       "titel": "a) Polynom aufstellen und ausmultiplizieren",
+       "text": "$$\\begin{aligned}p(\\lambda)&=\\lambda\\,(\\lambda-3)^2\\\\&=\\lambda\\,(\\lambda^2-6\\lambda+9)\\\\&=\\lambda^3-6\\lambda^2+9\\lambda\\end{aligned}$$\n\nJetzt $\\lambda^k$ durch die $k$-te Ableitung ersetzen. Ein freies Glied gibt es nicht, also fehlt $x$ selbst:\n\n$$x'''-6x''+9x'=0$$"
+      },
+      {
+       "titel": "a) Warum es nicht kleiner geht",
+       "text": "Für $t\\,e^{3t}$ braucht man $(\\lambda-3)^2$, für die Konstante zusätzlich $\\lambda$. Zusammen mindestens Grad 3, also Ordnung 3."
+      },
+      {
+       "titel": "b) Allgemeine Lösung",
+       "text": "Zur doppelten Nullstelle $3$ gehört auch $e^{3t}$, obwohl es nicht gegeben war:\n\n$$x(t)=C_1+C_2e^{3t}+C_3t\\,e^{3t}$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Vorzeichen: Nullstelle $3$ gibt den Faktor $(\\lambda-3)$, nicht $(\\lambda+3)$.\n- Am Ende eine **DGL** hinschreiben, nicht nur das Polynom. „$=0$“ gehört dazu."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Polynom mal e-Funktion, dann System",
+     "aufgabe": "a) Ermittle eine homogene lineare DGL dritter Ordnung mit konstanten Koeffizienten, welche\n\n$$x(t)=(6t^2-1)\\,e^{2t}$$\n\nals Lösung besitzt. (3 P)\n\nb) Schreibe die DGL als System 1. Ordnung $\\vec y\\,'=A\\vec y$ und gib den Anfangsvektor $\\vec y(0)$ an, der zu dieser Lösung gehört. (3 P)",
+     "ergebnis": "a) $x'''-6x''+12x'-8x=0$\n\nb) $A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\8&-12&6\\end{pmatrix}$, $\\vec y(0)=\\begin{pmatrix}-1\\\\-2\\\\8\\end{pmatrix}$",
+     "loesung": [
+      {
+       "titel": "a) Vielfachheit aus dem Grad ablesen",
+       "text": "Die Lösung ist Polynom mal $e^{2t}$, also $\\lambda=2$. Der höchste Term ist $t^2e^{2t}$. Er gehört zu einer mindestens **dreifachen** Nullstelle, denn eine $k$-fache Nullstelle liefert $e^{2t},\\,t\\,e^{2t},\\ldots,t^{k-1}e^{2t}$.\n\nDass der Term mit $t\\,e^{2t}$ in der gegebenen Funktion fehlt, spielt keine Rolle. Seine Konstante ist einfach null."
+      },
+      {
+       "titel": "a) Ausmultiplizieren",
+       "text": "$$\\begin{aligned}(\\lambda-2)^3&=\\lambda^3-3\\cdot2\\lambda^2+3\\cdot4\\lambda-8\\\\&=\\lambda^3-6\\lambda^2+12\\lambda-8\\end{aligned}$$\n\nAlso\n\n$$x'''-6x''+12x'-8x=0.$$\n\nDie Zahlen $6$ und $-1$ aus dem Polynom kommen in der DGL nicht vor."
+      },
+      {
+       "titel": "b) Als System schreiben",
+       "text": "$y_1=x$, $y_2=x'$, $y_3=x''$. Die ersten zwei Zeilen sind nur Umbenennungen: $y_1'=y_2$, $y_2'=y_3$. Die letzte kommt aus der DGL, nach $x'''$ aufgelöst:\n\n$$x'''=8x-12x'+6x''$$\n\n$$A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\8&-12&6\\end{pmatrix}$$\n\nIn der letzten Zeile stehen die Koeffizienten mit **umgekehrtem Vorzeichen** und in umgekehrter Reihenfolge."
+      },
+      {
+       "titel": "b) Anfangsvektor",
+       "text": "Gebraucht werden $x(0)$, $x'(0)$, $x''(0)$. Produktregel:\n\n$$\\begin{aligned}x'&=(12t^2+12t-2)\\,e^{2t}\\\\x''&=(24t^2+48t+8)\\,e^{2t}\\end{aligned}$$\n\n$$\\vec y(0)=\\begin{pmatrix}x(0)\\\\x'(0)\\\\x''(0)\\end{pmatrix}=\\begin{pmatrix}-1\\\\-2\\\\8\\end{pmatrix}$$\n\nProbe der DGL bei $t=0$: $x'''(0)=8\\cdot(-1)-12\\cdot(-2)+6\\cdot8=64$. Direkt: $x'''=(48t^2+144t+64)\\,e^{2t}$, bei $0$ also $64$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Grad 2 heißt Vielfachheit 3. Wer $(\\lambda-2)^2$ nimmt, bekommt nur $e^{2t}$ und $t\\,e^{2t}$.\n- Die Funktion dreimal ableiten und Koeffizienten suchen führt auch zum Ziel, kostet aber zehn Minuten.\n- In der Matrix: erst $x$, dann $x'$, dann $x''$. Die Reihenfolge der DGL ist genau andersherum."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "t mal Schwingung: doppeltes komplexes Paar",
+     "aufgabe": "a) Konstruiere eine lineare homogene DGL mit konstanten reellen Koeffizienten und möglichst kleiner Ordnung, welche $x(t)=t\\,e^{-t}\\sin3t$ als Lösung hat. (4 P)\n\nb) Gib ein reelles Fundamentalsystem an. (2 P)\n\nc) Gibt es auch eine DGL 2. Ordnung dieser Art mit dieser Lösung? (1 P)",
+     "ergebnis": "a) $x^{(4)}+4x'''+24x''+40x'+100x=0$\n\nb) $e^{-t}\\cos3t$, $e^{-t}\\sin3t$, $t\\,e^{-t}\\cos3t$, $t\\,e^{-t}\\sin3t$\n\nc) Nein, Ordnung 4 ist die kleinste.",
+     "loesung": [
+      {
+       "titel": "a) Nullstellen ablesen",
+       "text": "Zerlege die Funktion in drei Bausteine:\n\n- $e^{-t}$ gibt den Realteil $-1$.\n- $\\sin3t$ gibt den Imaginärteil $3$. Bei reellen Koeffizienten gehört immer die konjugierte Nullstelle dazu: $\\lambda=-1\\pm3i$.\n- Der Faktor $t$ heißt: **beide** Nullstellen sind doppelt.\n\nAlso vier Nullstellen, mit Vielfachheit gezählt: Ordnung 4."
+      },
+      {
+       "titel": "a) Erst das Paar, dann quadrieren",
+       "text": "Das konjugierte Paar ergibt ein reelles quadratisches Polynom:\n\n$$\\begin{aligned}&(\\lambda+1-3i)(\\lambda+1+3i)\\\\&=(\\lambda+1)^2+9=\\lambda^2+2\\lambda+10\\end{aligned}$$\n\nDoppelt heißt quadrieren:\n\n$$\\begin{aligned}&(\\lambda^2+2\\lambda+10)^2\\\\&=\\lambda^4+4\\lambda^3+(4+20)\\lambda^2+40\\lambda+100\\\\&=\\lambda^4+4\\lambda^3+24\\lambda^2+40\\lambda+100\\end{aligned}$$"
+      },
+      {
+       "titel": "a) DGL hinschreiben",
+       "text": "$$x^{(4)}+4x'''+24x''+40x'+100x=0$$\n\nKontrolle beim Quadrieren: $(a+b+c)^2$ hat drei Quadrate und drei doppelte Produkte. Der Koeffizient von $\\lambda^2$ ist $2^2+2\\cdot10=24$."
+      },
+      {
+       "titel": "b) Fundamentalsystem",
+       "text": "Zu $\\alpha\\pm i\\omega$ mit Vielfachheit 2 gehören vier Funktionen:\n\n$$\\begin{aligned}&e^{-t}\\cos3t,\\quad e^{-t}\\sin3t,\\\\&t\\,e^{-t}\\cos3t,\\quad t\\,e^{-t}\\sin3t\\end{aligned}$$\n\nAnzahl gleich Ordnung, das passt."
+      },
+      {
+       "titel": "c) Kleinere Ordnung?",
+       "text": "**Musterformulierung:** Nein. Hat eine lineare homogene DGL mit konstanten reellen Koeffizienten die Lösung $t\\,e^{-t}\\sin3t$, dann sind $-1+3i$ und $-1-3i$ mindestens doppelte Nullstellen des charakteristischen Polynoms. Dieses hat also mindestens Grad 4."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: komplexe Nullstellen, Vielfachheit, binomische Formel.\n\n- Der Kern war mehrfach eine Wahr-falsch-Aussage, zum Beispiel „Es gibt eine DGL 2. Ordnung mit der Lösung $x=t\\cos t$“. Falsch, aus demselben Grund.\n- $(\\lambda+1)^2-9$ statt $+9$: Das Quadrat von $3i$ ist $-9$, und davor steht ein Minus."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Nur die Mindestordnung angeben",
+     "aufgabe": "Welche Ordnung muss eine homogene lineare DGL mit konstanten reellen Koeffizienten **mindestens** haben, damit die Funktion eine Lösung ist? Gib jeweils auch das charakteristische Polynom in Faktoren an. (5 P)\n\ni) $t^2e^{t}$\n\nii) $t\\sin2t$\n\niii) $e^{-t}+e^{-t}\\cos t$\n\niv) $t+\\cosh t$\n\nv) $\\sin^2t$",
+     "ergebnis": "i) 3: $(\\lambda-1)^3$\n\nii) 4: $(\\lambda^2+4)^2$\n\niii) 3: $(\\lambda+1)(\\lambda^2+2\\lambda+2)$\n\niv) 4: $\\lambda^2(\\lambda-1)(\\lambda+1)$\n\nv) 3: $\\lambda(\\lambda^2+4)$",
+     "loesung": [
+      {
+       "titel": "Das Wörterbuch",
+       "text": "| Baustein in der Lösung | Nullstelle |\n|---|---|\n| Konstante | $0$ einfach |\n| $t^k$ | $0$, $(k+1)$-fach |\n| $t^ke^{at}$ | $a$, $(k+1)$-fach |\n| $e^{at}\\cos bt$ oder $e^{at}\\sin bt$ | $a\\pm ib$ |\n| zusätzlich Faktor $t^k$ | beide $(k+1)$-fach |\n\nRegel: Alle Nullstellen mit Vielfachheit zählen. Kommt dieselbe Nullstelle in zwei Summanden vor, gilt die größere Vielfachheit, nicht die Summe."
+      },
+      {
+       "titel": "i) und ii)",
+       "text": "i) $t^2e^t$: Nullstelle $1$, dreifach. Ordnung **3**.\n\nii) $t\\sin2t$: Nullstellen $\\pm2i$, beide doppelt. $(\\lambda-2i)(\\lambda+2i)=\\lambda^2+4$, quadriert. Ordnung **4**."
+      },
+      {
+       "titel": "iii) Zwei verschiedene Summanden",
+       "text": "$e^{-t}$ gibt $-1$. $e^{-t}\\cos t$ gibt $-1\\pm i$. Das sind drei **verschiedene** Nullstellen, obwohl der Realteil gleich ist.\n\n$$(\\lambda+1)^2+1=\\lambda^2+2\\lambda+2$$\n\nPolynom $(\\lambda+1)(\\lambda^2+2\\lambda+2)$, Ordnung **3**."
+      },
+      {
+       "titel": "iv) cosh versteckt zwei e-Funktionen",
+       "text": "$$\\cosh t=\\frac12e^t+\\frac12e^{-t}$$\n\nDas sind die Nullstellen $1$ und $-1$. Dazu $t$: Nullstelle $0$, doppelt. Zusammen $\\lambda^2(\\lambda-1)(\\lambda+1)$, Ordnung **4**."
+      },
+      {
+       "titel": "v) Erst umformen",
+       "text": "Ein Produkt $\\sin t\\cdot\\sin t$ passt in keine Zeile der Tabelle. Additionstheorem:\n\n$$\\sin^2t=\\frac12-\\frac12\\cos2t$$\n\nKonstante: Nullstelle $0$. $\\cos2t$: Nullstellen $\\pm2i$. Polynom $\\lambda(\\lambda^2+4)$, Ordnung **3**. Also $x'''+4x'=0$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- $\\sin^2t$ mit $\\pm i$ doppelt verwechseln. Die Frequenz verdoppelt sich, das Quadrat macht keine Vielfachheit.\n- Bei ii) „Ordnung 3“: Komplexe Nullstellen treten immer paarweise auf, also ist die Anzahl gerade.\n- Bei iii) $(\\lambda+1)^3$: Gleicher Realteil heißt nicht gleiche Nullstelle."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Koeffizienten a und b passend wählen",
+     "aufgabe": "Bestimme jeweils alle $a,b\\in\\mathbb{R}$, für die die angegebene Funktion die DGL löst. (5 P)\n\na) $x''+ax'+bx=0$ mit $x(t)=e^{-3t}\\sin2t$\n\nb) $x''+ax'+bx=0$ mit $x(t)=t\\,e^{2t}$\n\nc) $x''+ax'+bx=0$ mit $x(t)=e^{t}+e^{-4t}$\n\nd) $x''+ax'+bx=6$ mit $x(t)=2$",
+     "ergebnis": "a) $a=6$, $b=13$\n\nb) $a=-4$, $b=4$\n\nc) $a=3$, $b=-4$\n\nd) $b=3$, $a$ beliebig",
+     "loesung": [
+      {
+       "titel": "a) Komplexes Paar",
+       "text": "$e^{-3t}\\sin2t$ gehört zu $\\lambda=-3\\pm2i$. Das charakteristische Polynom hat Grad 2, also sind das schon alle Nullstellen:\n\n$$(\\lambda+3)^2+4=\\lambda^2+6\\lambda+13$$\n\nKoeffizientenvergleich mit $\\lambda^2+a\\lambda+b$: $a=6$, $b=13$.\n\nSchneller mit Vieta: $a=-(\\lambda_1+\\lambda_2)=6$ und $b=\\lambda_1\\lambda_2=9+4=13$."
+      },
+      {
+       "titel": "b) Doppelte Nullstelle",
+       "text": "$t\\,e^{2t}$ verlangt $2$ als doppelte Nullstelle:\n\n$$(\\lambda-2)^2=\\lambda^2-4\\lambda+4$$\n\n$a=-4$, $b=4$."
+      },
+      {
+       "titel": "c) Zwei reelle Nullstellen",
+       "text": "$e^t$ und $e^{-4t}$ gehören zu verschiedenen Nullstellen. Damit die **Summe** die DGL löst, müssen beide Nullstellen sein:\n\n$$(\\lambda-1)(\\lambda+4)=\\lambda^2+3\\lambda-4$$\n\n$a=3$, $b=-4$."
+      },
+      {
+       "titel": "d) Konstante Lösung einer inhomogenen DGL",
+       "text": "Nicht mit dem Polynom arbeiten, einfach einsetzen. $x=2$ hat $x'=x''=0$:\n\n$$0+a\\cdot0+b\\cdot2=6\\quad\\Rightarrow\\quad b=3$$\n\nÜber $a$ erfährst du nichts, es fällt weg. Also $b=3$ und **jedes** $a\\in\\mathbb{R}$."
+      },
+      {
+       "titel": "Warum d) anders ist",
+       "text": "Bei a) bis c) ist die DGL homogen. Nullstellen und Lösungen hängen direkt zusammen. Bei d) ist die Konstante eine **partikuläre** Lösung. $\\lambda=0$ ist keine Nullstelle, denn $b=3\\neq0$. Wäre $b=0$, könnte eine Konstante rechts nie $6$ ergeben."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Bei d) „$a=0$“ schreiben. Die Frage war nach **allen** $a$ und $b$.\n- Vorzeichen bei Vieta: $a$ ist die **negative** Summe der Nullstellen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Drei Lösungen einer inhomogenen DGL",
+     "aufgabe": "Eine lineare DGL 2. Ordnung mit konstanten Koeffizienten, $x''+a\\,x'+b\\,x=g(t)$, hat die drei Lösungen\n\n$$x_1=t^2,\\quad x_2=t^2+e^t,\\quad x_3=t^2+e^{-2t}.$$\n\na) Bestimme $a$, $b$ und $g(t)$. (4 P)\n\nb) Gib die allgemeine Lösung an. (1 P)\n\nc) Löst $x_2-2x_3$ die zugehörige homogene DGL? Löst $2x_2-x_3$ die inhomogene DGL? (2 P)",
+     "ergebnis": "a) $a=1$, $b=-2$, $g(t)=-2t^2+2t+2$\n\nb) $x(t)=C_1e^t+C_2e^{-2t}+t^2$\n\nc) $x_2-2x_3$: nein. $2x_2-x_3$: ja.",
+     "loesung": [
+      {
+       "titel": "a) Differenzen bilden",
+       "text": "Zieht man zwei Lösungen der inhomogenen DGL voneinander ab, fällt $g(t)$ weg. Die Differenz löst die **homogene** DGL:\n\n$$x_2-x_1=e^t,\\qquad x_3-x_1=e^{-2t}$$\n\nDamit kennst du die Nullstellen: $1$ und $-2$."
+      },
+      {
+       "titel": "a) Homogene DGL",
+       "text": "$$(\\lambda-1)(\\lambda+2)=\\lambda^2+\\lambda-2$$\n\nAlso $a=1$ und $b=-2$."
+      },
+      {
+       "titel": "a) Störfunktion",
+       "text": "$g(t)$ ist das, was beim Einsetzen **irgendeiner** inhomogenen Lösung herauskommt. Nimm die einfachste, $x_1=t^2$ mit $x_1'=2t$, $x_1''=2$:\n\n$$g(t)=2+2t-2t^2$$\n\nDie DGL lautet $x''+x'-2x=-2t^2+2t+2$."
+      },
+      {
+       "titel": "b) Allgemeine Lösung",
+       "text": "$$x(t)=C_1e^t+C_2e^{-2t}+t^2$$\n\nHomogener Teil plus eine partikuläre Lösung."
+      },
+      {
+       "titel": "c) Kombinationen prüfen",
+       "text": "Jede inhomogene Lösung liefert rechts $g$. Eine Kombination $\\alpha x_2+\\beta x_3$ liefert wegen der Linearität $(\\alpha+\\beta)\\,g$.\n\n- $x_2-2x_3$: $1-2=-1$, rechts steht $-g(t)$. Das ist nicht null, also **keine** homogene Lösung.\n- $2x_2-x_3$: $2-1=1$, rechts steht genau $g(t)$. Also **ja**, eine inhomogene Lösung.\n\nKontrolle: $2x_2-x_3=t^2+2e^t-e^{-2t}$. Das hat die Form aus b) mit $C_1=2$, $C_2=-1$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Lösungsstruktur, charakteristisches Polynom, Linearität.\n\n- Merkregel: Summe der Vorfaktoren $0$ gibt eine homogene Lösung, Summe $1$ eine inhomogene.\n- $t^2$ nicht als „Nullstelle $0$ dreifach“ deuten. $t^2$ kommt von der Störfunktion, nicht aus der homogenen DGL."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Dritte Ordnung, Koeffizienten mit t",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$2x'''-e^t\\,x''+4t\\,x=6\\sin t$$\n\nmit $x(0)=1$, $x'(0)=0$, $x''(0)=-2$.\n\na) Schreibe es als System 1. Ordnung $\\vec y\\,'=A(t)\\,\\vec y+\\vec b(t)$ mit Anfangsvektor. (4 P)\n\nb) Auf welchem Intervall gibt es genau eine Lösung? Begründe. (1 P)",
+     "ergebnis": "a) $A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\-2t&0&\\frac12e^t\\end{pmatrix}$, $\\vec b=\\begin{pmatrix}0\\\\0\\\\3\\sin t\\end{pmatrix}$, $\\vec y(0)=\\begin{pmatrix}1\\\\0\\\\-2\\end{pmatrix}$\n\nb) auf ganz $\\mathbb{R}$",
+     "loesung": [
+      {
+       "titel": "a) Nach der höchsten Ableitung auflösen",
+       "text": "Zuerst durch $2$ teilen. Sonst stimmt die letzte Zeile der Matrix nicht.\n\n$$x'''=-2t\\,x+\\frac12e^t\\,x''+3\\sin t$$\n\nDas $x'$ fehlt in der DGL. In der Matrix wird daraus später eine $0$."
+      },
+      {
+       "titel": "a) Neue Variablen",
+       "text": "Ordnung 3, also drei Variablen: $y_1=x$, $y_2=x'$, $y_3=x''$.\n\n$$\\begin{aligned}y_1'&=y_2\\\\y_2'&=y_3\\\\y_3'&=-2t\\,y_1+0\\cdot y_2+\\tfrac12e^t\\,y_3+3\\sin t\\end{aligned}$$\n\nAls Matrix:\n\n$$\\vec y\\,'=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\-2t&0&\\frac12e^t\\end{pmatrix}\\vec y+\\begin{pmatrix}0\\\\0\\\\3\\sin t\\end{pmatrix}$$"
+      },
+      {
+       "titel": "a) Anfangsvektor",
+       "text": "$$\\vec y(0)=\\begin{pmatrix}x(0)\\\\x'(0)\\\\x''(0)\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\\\-2\\end{pmatrix}$$\n\nZum „Anfangswertproblem als System“ gehört dieser Vektor dazu. Ohne ihn ist die Umwandlung unvollständig."
+      },
+      {
+       "titel": "b) Eindeutigkeit",
+       "text": "**Musterformulierung:** Das System ist linear. Alle Einträge von $A(t)$ und $\\vec b(t)$ sind auf $\\mathbb{R}$ stetig, und $t_0=0\\in\\mathbb{R}$. Nach dem Existenz- und Eindeutigkeitssatz für lineare Systeme gibt es genau eine Lösung, definiert auf ganz $\\mathbb{R}$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Vorzeichen: Beim Umstellen wechseln $4t\\,x$ und $-e^tx''$ die Seite, also wechselt das Vorzeichen.\n- Die Störfunktion auch durch $2$ teilen: $3\\sin t$, nicht $6\\sin t$.\n- Keine Eigenwerte ausrechnen. $A$ hängt von $t$ ab."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Nichtlinear: System ohne Matrix",
+     "aufgabe": "Schreibe als System 1. Ordnung:\n\na) $x''+e^{x}x'+\\sin(t\\,x)=0$ (1 P)\n\nb) $x'''=x\\,x''-(x')^2+t$ (2 P)\n\nc) Welche der beiden DGL ist autonom, welche linear? (1 P)\n\nd) Hat die DGL aus a) mit $x(0)=0$, $x'(0)=1$ genau eine Lösung? Begründe. (2 P)",
+     "ergebnis": "a) $y_1'=y_2$, $\\;y_2'=-e^{y_1}y_2-\\sin(t\\,y_1)$\n\nb) $y_1'=y_2$, $\\;y_2'=y_3$, $\\;y_3'=y_1y_3-y_2^2+t$\n\nc) Keine ist autonom, keine ist linear.\n\nd) Ja, nach dem EES.",
+     "loesung": [
+      {
+       "titel": "a) Zwei Variablen",
+       "text": "$y_1=x$, $y_2=x'$. Nach $x''$ auflösen und **überall** $x$ durch $y_1$ und $x'$ durch $y_2$ ersetzen, auch im Exponenten und im Sinus:\n\n$$\\begin{aligned}y_1'&=y_2\\\\y_2'&=-e^{y_1}\\,y_2-\\sin(t\\,y_1)\\end{aligned}$$\n\nEine Matrix gibt es hier nicht. $A\\vec y$ funktioniert nur, wenn die Unbekannten linear vorkommen. Man schreibt einfach $\\vec y\\,'=G(t,\\vec y)$."
+      },
+      {
+       "titel": "b) Drei Variablen",
+       "text": "$y_1=x$, $y_2=x'$, $y_3=x''$:\n\n$$\\begin{aligned}y_1'&=y_2\\\\y_2'&=y_3\\\\y_3'&=y_1y_3-y_2^2+t\\end{aligned}$$\n\n$(x')^2$ ist das Quadrat der ersten Ableitung, also $y_2^2$. Nicht mit $x''$ verwechseln."
+      },
+      {
+       "titel": "c) Autonom und linear",
+       "text": "**Autonom** heißt: $t$ kommt rechts nicht ausdrücklich vor. In a) steht $\\sin(t\\,x)$, in b) steht $+t$. Also sind beide **nicht** autonom.\n\n**Linear** heißt: $x,x',x''$ nur in erster Potenz, keine Produkte, keine Funktionen davon. In a) stören $e^xx'$ und $\\sin(tx)$, in b) stören $x\\,x''$ und $(x')^2$. Also sind beide **nicht** linear."
+      },
+      {
+       "titel": "d) So schreibst du es hin",
+       "text": "**Musterformulierung:**\n\nMit $y_1=x$, $y_2=x'$ ist die DGL gleichwertig zu $\\vec y\\,'=G(t,\\vec y)$ mit\n\n$$G(t,y_1,y_2)=\\begin{pmatrix}y_2\\\\-e^{y_1}y_2-\\sin(t\\,y_1)\\end{pmatrix}.$$\n\n$G$ ist aus Polynomen, e-Funktion und Sinus zusammengesetzt und auf ganz $\\mathbb{R}^3$ stetig differenzierbar. Der Startpunkt $(0,0,1)$ liegt darin. Nach dem EES hat das Anfangswertproblem genau eine maximal fortgesetzte Lösung.\n\nWichtig: Es sind **zwei** Anfangswerte gegeben, passend zur Ordnung 2."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- In der letzten Zeile noch $x$ oder $x'$ stehen lassen. Im System dürfen nur $t$ und $y_1,y_2,\\ldots$ vorkommen.\n- Bei b) nur zwei Gleichungen schreiben. Ordnung 3 braucht drei."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Systemlösung aus der skalaren Lösung",
+     "aufgabe": "Betrachte $x''+6x'+10x=0$.\n\na) Bestimme die allgemeine reelle Lösung. (2 P)\n\nb) Schreibe die DGL als System 1. Ordnung und gib dessen allgemeine reelle Lösung an, **ohne** Eigenvektoren zu berechnen. (4 P)",
+     "ergebnis": "a) $x=e^{-3t}(C_1\\cos t+C_2\\sin t)$\n\nb) $A=\\begin{pmatrix}0&1\\\\-10&-6\\end{pmatrix}$ und\n\n$$\\begin{aligned}\\vec y&=C_1e^{-3t}\\begin{pmatrix}\\cos t\\\\-3\\cos t-\\sin t\\end{pmatrix}\\\\&\\quad+C_2e^{-3t}\\begin{pmatrix}\\sin t\\\\\\cos t-3\\sin t\\end{pmatrix}\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "a) Charakteristisches Polynom",
+       "text": "$$\\lambda^2+6\\lambda+10=0$$\n\n$$\\lambda=-3\\pm\\sqrt{9-10}=-3\\pm i$$\n\nRealteil $-3$ in die e-Funktion, Imaginärteil $1$ in Kosinus und Sinus:\n\n$$x(t)=e^{-3t}(C_1\\cos t+C_2\\sin t)$$"
+      },
+      {
+       "titel": "b) System aufstellen",
+       "text": "$y_1=x$, $y_2=x'$, und $x''=-10x-6x'$:\n\n$$\\vec y\\,'=\\begin{pmatrix}0&1\\\\-10&-6\\end{pmatrix}\\vec y$$"
+      },
+      {
+       "titel": "b) Die Abkürzung",
+       "text": "Der Vektor $\\vec y$ besteht nach Definition aus $x$ und $x'$. Wer $x$ kennt, muss nur **ableiten**. Eigenvektoren sind überflüssig.\n\nProduktregel für beide Grundlösungen:\n\n$$\\begin{aligned}\\left(e^{-3t}\\cos t\\right)'&=e^{-3t}(-3\\cos t-\\sin t)\\\\\\left(e^{-3t}\\sin t\\right)'&=e^{-3t}(-3\\sin t+\\cos t)\\end{aligned}$$\n\nFunktion oben, Ableitung unten:\n\n$$\\begin{aligned}\\vec y&=C_1e^{-3t}\\begin{pmatrix}\\cos t\\\\-3\\cos t-\\sin t\\end{pmatrix}\\\\&\\quad+C_2e^{-3t}\\begin{pmatrix}\\sin t\\\\\\cos t-3\\sin t\\end{pmatrix}\\end{aligned}$$"
+      },
+      {
+       "titel": "b) Probe",
+       "text": "Für $C_1=1$, $C_2=0$ bei $t=0$: $\\vec y(0)=(1,-3)$. Das System sagt\n\n$$\\vec y\\,'(0)=\\begin{pmatrix}0&1\\\\-10&-6\\end{pmatrix}\\begin{pmatrix}1\\\\-3\\end{pmatrix}=\\begin{pmatrix}-3\\\\8\\end{pmatrix}$$\n\nDirekt: $x'(0)=-3$ und $x''(0)=-10\\cdot1-6\\cdot(-3)=8$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Beide Komponenten müssen **dieselben** Konstanten $C_1,C_2$ benutzen. Wer unten neue Konstanten einführt, hat vier statt zwei.\n- Beim Ableiten den Faktor $-3$ aus der e-Funktion nicht vergessen.\n- Der Weg über Eigenvektoren ist auch richtig, dauert aber etwa dreimal so lange."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei gekoppelte DGL: 4x4-System",
+     "aufgabe": "Zwei Massen hängen mit Federn aneinander, die erste wird gebremst. Für die Auslenkungen $x(t)$ und $y(t)$ gilt\n\n$$\\begin{aligned}x''&=-5x+2y-x'\\\\y''&=2x-2y\\end{aligned}$$\n\n![Zwei Massen mit zwei Federn](img/k1b-feder.svg)\n\na) Schreibe das Problem als System 1. Ordnung $\\vec z\\,'=A\\vec z$. (3 P)\n\nb) Wie viele Anfangswerte brauchst du? Gib $\\vec z(0)$ an, wenn die erste Masse bei $x(0)=1$ losgelassen wird und die zweite in der Ruhelage mit $y'(0)=3$ startet. (2 P)",
+     "ergebnis": "a) Mit $\\vec z=(x,x',y,y')$: $A=\\begin{pmatrix}0&1&0&0\\\\-5&-1&2&0\\\\0&0&0&1\\\\2&0&-2&0\\end{pmatrix}$\n\nb) Vier. $\\vec z(0)=\\begin{pmatrix}1\\\\0\\\\0\\\\3\\end{pmatrix}$",
+     "loesung": [
+      {
+       "titel": "a) Zustandsvektor wählen",
+       "text": "Zwei DGL, jede von 2. Ordnung. Für jede brauchst du Ort **und** Geschwindigkeit, also $2+2=4$ Variablen:\n\n$$z_1=x,\\quad z_2=x',\\quad z_3=y,\\quad z_4=y'$$\n\n(Die Buchstaben $z$, weil $y$ hier schon vergeben ist.)"
+      },
+      {
+       "titel": "a) Vier Gleichungen",
+       "text": "Zwei davon sind Umbenennungen, zwei kommen aus den DGL:\n\n$$\\begin{aligned}z_1'&=z_2\\\\z_2'&=-5z_1-z_2+2z_3\\\\z_3'&=z_4\\\\z_4'&=2z_1-2z_3\\end{aligned}$$\n\nSpaltenweise sortieren, fehlende Variablen sind Nullen:\n\n$$A=\\begin{pmatrix}0&1&0&0\\\\-5&-1&2&0\\\\0&0&0&1\\\\2&0&-2&0\\end{pmatrix}$$"
+      },
+      {
+       "titel": "b) Anfangswerte",
+       "text": "Vier Variablen, also vier Anfangswerte. „Losgelassen“ heißt Geschwindigkeit null: $x'(0)=0$. „In der Ruhelage“ heißt $y(0)=0$.\n\n$$\\vec z(0)=\\begin{pmatrix}x(0)\\\\x'(0)\\\\y(0)\\\\y'(0)\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\\\0\\\\3\\end{pmatrix}$$"
+      },
+      {
+       "titel": "Kontrolle",
+       "text": "Setze $\\vec z(0)$ in das System ein: $z_2'(0)=-5\\cdot1-0+2\\cdot0=-5$. Das ist $x''(0)$. Aus der DGL: $x''(0)=-5\\cdot1+2\\cdot0-0=-5$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Andere Reihenfolge, zum Beispiel $(x,y,x',y')$, ist genauso richtig. Dann sieht $A$ anders aus. Schreib deshalb immer dazu, was $z_1$ bis $z_4$ sind.\n- Die Dämpfung $-x'$ gehört in die Spalte von $z_2$, nicht zu $z_1$.\n- Nur zwei Anfangswerte angeben."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Rückwärts: von der Matrix zur DGL",
+     "aufgabe": "Gegeben ist das System\n\n$$\\vec y\\,'=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\0&-4&4\\end{pmatrix}\\vec y+\\begin{pmatrix}0\\\\0\\\\8\\end{pmatrix}.$$\n\na) Welche skalare DGL erfüllt $x=y_1$? (2 P)\n\nb) Bestimme die allgemeine Lösung dieser DGL. (3 P)\n\nc) Gib damit drei linear unabhängige Lösungen des homogenen Systems an. (2 P)",
+     "ergebnis": "a) $x'''-4x''+4x'=8$\n\nb) $x=C_1+C_2e^{2t}+C_3t\\,e^{2t}+2t$\n\nc) $\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix},\\ e^{2t}\\begin{pmatrix}1\\\\2\\\\4\\end{pmatrix},\\ e^{2t}\\begin{pmatrix}t\\\\1+2t\\\\4+4t\\end{pmatrix}$",
+     "loesung": [
+      {
+       "titel": "a) Zeilen lesen",
+       "text": "Die Einsen neben der Diagonale verraten die Begleitmatrix: $y_1'=y_2$ und $y_2'=y_3$. Mit $x=y_1$ ist also $y_2=x'$ und $y_3=x''$.\n\nDritte Zeile: $y_3'=-4y_2+4y_3+8$, das heißt\n\n$$x'''=-4x'+4x''+8.$$\n\nUmgestellt: $x'''-4x''+4x'=8$."
+      },
+      {
+       "titel": "b) Homogene Lösung",
+       "text": "$$\\lambda^3-4\\lambda^2+4\\lambda=\\lambda(\\lambda-2)^2$$\n\nNullstellen: $0$ einfach, $2$ doppelt.\n\n$$x_h=C_1+C_2e^{2t}+C_3t\\,e^{2t}$$"
+      },
+      {
+       "titel": "b) Partikuläre Lösung",
+       "text": "Rechts steht die Konstante $8$. Eine Konstante als Ansatz liefert links $0$, denn $x$ selbst kommt in der DGL nicht vor (Nullstelle $0$, also Resonanz). Nimm $x_p=A\\,t$: $x_p'=A$, höhere Ableitungen null.\n\n$$4A=8\\quad\\Rightarrow\\quad A=2,\\qquad x_p=2t$$\n\n$$x(t)=C_1+C_2e^{2t}+C_3t\\,e^{2t}+2t$$"
+      },
+      {
+       "titel": "c) Vektoren (x, x', x'')",
+       "text": "Jede skalare Lösung wird mit ihren Ableitungen zum Vektor:\n\n- $1$ gibt $(1,0,0)$.\n- $e^{2t}$ gibt $e^{2t}(1,2,4)$.\n- $t\\,e^{2t}$: $x'=(1+2t)e^{2t}$, $x''=(4+4t)e^{2t}$, also $e^{2t}(t,\\,1+2t,\\,4+4t)$.\n\nDer letzte Vektor ist $e^{2t}\\left(\\begin{pmatrix}0\\\\1\\\\4\\end{pmatrix}+t\\begin{pmatrix}1\\\\2\\\\4\\end{pmatrix}\\right)$. Das ist genau die Form mit **Hauptvektor**. Doppelte Nullstelle und Hauptvektor sind dasselbe."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Begleitmatrix, doppelte Nullstelle, Resonanz bei $\\lambda=0$, Hauptvektor.\n\n- Vorzeichen beim Zurückschreiben: Letzte Zeile $(0,-4,4)$ heißt $x'''=0\\cdot x-4x'+4x''$. Die Reihenfolge ist $x,x',x''$.\n- Konstanter Ansatz $x_p=A$ scheitert hier. Genau darauf zielt die Null links unten in der Matrix."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "System ohne Begleitform: Eliminieren",
+     "aufgabe": "Gegeben ist das System\n\n$$\\begin{aligned}x_1'&=x_1+x_2\\\\x_2'&=-4x_1+x_2\\end{aligned}$$\n\na) Leite eine DGL 2. Ordnung her, die nur noch $x_1$ enthält. (3 P)\n\nb) Bestimme damit die allgemeine reelle Lösung des Systems. (3 P)\n\nc) Löse das Anfangswertproblem mit $x_1(0)=1$, $x_2(0)=4$. (1 P)",
+     "ergebnis": "a) $x_1''-2x_1'+5x_1=0$\n\nb) $x_1=e^t(C_1\\cos2t+C_2\\sin2t)$, $x_2=e^t(2C_2\\cos2t-2C_1\\sin2t)$\n\nc) $x_1=e^t(\\cos2t+2\\sin2t)$, $x_2=e^t(4\\cos2t-2\\sin2t)$",
+     "loesung": [
+      {
+       "titel": "a) Idee: eine Unbekannte loswerden",
+       "text": "Aus der ersten Gleichung bekommst du $x_2$:\n\n$$x_2=x_1'-x_1$$\n\nJetzt die erste Gleichung noch einmal ableiten und $x_2'$ aus der zweiten Gleichung einsetzen:\n\n$$\\begin{aligned}x_1''&=x_1'+x_2'\\\\&=x_1'-4x_1+x_2\\end{aligned}$$\n\nUnd $x_2$ wieder ersetzen:\n\n$$x_1''=x_1'-4x_1+x_1'-x_1=2x_1'-5x_1$$\n\nAlso $x_1''-2x_1'+5x_1=0$."
+      },
+      {
+       "titel": "a) Kontrolle mit Spur und Determinante",
+       "text": "Bei jedem 2x2-System mit konstanter Matrix $A$ erfüllt jede Komponente\n\n$$x''-\\mathrm{Spur}(A)\\,x'+\\det(A)\\,x=0.$$\n\nHier ist die Spur $1+1=2$ und die Determinante $1\\cdot1-1\\cdot(-4)=5$. Passt. Das ist nichts anderes als das charakteristische Polynom von $A$."
+      },
+      {
+       "titel": "b) x₁ lösen, x₂ ablesen",
+       "text": "$$\\lambda^2-2\\lambda+5=0$$\n\n$$\\lambda=1\\pm\\sqrt{1-5}=1\\pm2i$$\n\n$$x_1=e^t(C_1\\cos2t+C_2\\sin2t)$$\n\n$x_2$ **nicht** neu mit eigenen Konstanten ansetzen, sondern aus $x_2=x_1'-x_1$ berechnen. Beim Ableiten der e-Funktion entsteht $x_1$ selbst, das fällt weg. Übrig bleibt die Ableitung der Klammer:\n\n$$x_2=e^t(-2C_1\\sin2t+2C_2\\cos2t)$$"
+      },
+      {
+       "titel": "c) Anfangswerte",
+       "text": "$x_1(0)=C_1=1$ und $x_2(0)=2C_2=4$, also $C_2=2$:\n\n$$\\begin{aligned}x_1&=e^t(\\cos2t+2\\sin2t)\\\\x_2&=e^t(4\\cos2t-2\\sin2t)\\end{aligned}$$\n\nProbe bei $t=0$: $x_1'(0)=x_1(0)+x_2(0)=5$. Direkt abgeleitet: $x_1'(0)=1+4=5$. Stimmt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Systeme, skalare DGL 2. Ordnung, komplexe Nullstellen.\n\n- Vier Konstanten statt zwei, weil $x_2$ extra gelöst wurde. Das ist der häufigste Fehler.\n- Der Weg ist eine echte Alternative zu komplexen Eigenvektoren und oft schneller. Wenn die Aufgabe „Bestimme Eigenwerte und Eigenvektoren“ verlangt, musst du aber diesen Weg gehen."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
