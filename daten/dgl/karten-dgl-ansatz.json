@@ -1,8 +1,8 @@
 {
  "art": "karten",
  "id": "dgl-ansatz",
- "name": "Welcher Ansatz passt?",
- "reihenfolge": 10,
+ "name": "Welcher Ansatz?",
+ "reihenfolge": 4,
  "standard": true,
  "karten": [
   {
@@ -141,14 +141,14 @@
   },
   {
    "id": "DA13",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''-3x'+2x=4e^{3t}$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $\\lambda^2-3\\lambda+2=0$, also $1$ und $2$.\n\n**Störung:** $e^{3t}$, Exponent $3$. Ist $3$ eine Nullstelle? Nein. **Keine Resonanz.**\n\n$$x_p=A\\,e^{3t}$$\n\n**Einsetzen:** $(9-9+2)A=4$, also $A=2$.\n\n$$x_p=2e^{3t}$$\n\n**Abkürzung:** $A=\\dfrac4{P(3)}$ mit dem charakteristischen Polynom $P$. Genau deshalb geht es bei Resonanz schief: Dann wäre $P=0$.",
    "info": "Klausur · noch nicht in VL 1–10"
   },
   {
    "id": "DA14",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''+2x'-3x=12e^{t}$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $1$ und $-3$.\n\n**Störung:** Exponent $1$. Das **ist** eine Nullstelle, einfach. **Resonanz.**\n\n$$x_p=A\\,t\\,e^{t}$$\n\n**Einsetzen:** $x_p'=A(1+t)e^t$, $x_p''=A(2+t)e^t$\n\n$$A\\,[(2+t)+2(1+t)-3t]\\,e^t=4A\\,e^t$$\n\nAlle $t$-Terme heben sich weg, das ist die eingebaute Kontrolle. $A=3$, also $x_p=3t\\,e^t$.",
    "fehler": [
@@ -158,7 +158,7 @@
   },
   {
    "id": "DA15",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''-4x'+4x=6e^{2t}$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $(\\lambda-2)^2=0$, also $2$ **doppelt**.\n\n**Störung:** Exponent $2$. Doppelte Nullstelle, also **doppelte Resonanz**: mal $t^2$.\n\n$$x_p=A\\,t^2e^{2t}$$\n\n**Warum reicht $t$ nicht?** $t\\,e^{2t}$ ist selbst noch eine homogene Lösung.\n\n**Schnell rechnen:** $x=u(t)\\,e^{2t}$ einsetzen. Bei doppelter Nullstelle bleibt nur\n\n$$u''=6\\;\\Rightarrow\\;u=3t^2$$\n\n$$x_p=3t^2e^{2t}$$",
    "fehler": [
@@ -168,7 +168,7 @@
   },
   {
    "id": "DA16",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''-4x'+4x=8t$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $2$ doppelt.\n\n**Störung:** Polynom vom Grad $1$. Ein Polynom hat den Exponenten $0$ ($8t=8t\\,e^{0t}$). $0$ ist keine Nullstelle. **Keine Resonanz**, obwohl die $2$ doppelt ist.\n\n$$x_p=At+B$$\n\n**Einsetzen:** $-4A+4(At+B)=8t$\n\n- Terme mit $t$: $4A=8$, $A=2$\n- Zahlen: $-4A+4B=0$, $B=2$\n\n$$x_p=2t+2$$",
    "fehler": [
@@ -178,7 +178,7 @@
   },
   {
    "id": "DA17",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''+x'=2t$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $\\lambda(\\lambda+1)=0$, also $0$ und $-1$.\n\n**Störung:** Polynom, also Exponent $0$. Und $0$ **ist** Nullstelle: **Resonanz.**\n\n$$x_p=t\\,(At+B)=At^2+Bt$$\n\n**Einsetzen:** $2A+2At+B=2t$, also $A=1$, $B=-2$.\n\n$$x_p=t^2-2t$$\n\n**Woran erkennst du es sofort?** In der DGL fehlt das $x$ selbst. Dann ist $0$ immer eine Nullstelle.",
    "fehler": [
@@ -188,14 +188,14 @@
   },
   {
    "id": "DA18",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x'''+2x''=12t$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $\\lambda^2(\\lambda+2)=0$, also $0$ **doppelt** und $-2$.\n\n**Störung:** Polynom Grad $1$, Exponent $0$, doppelte Nullstelle. **Doppelte Resonanz**, mal $t^2$:\n\n$$x_p=t^2(At+B)=At^3+Bt^2$$\n\n**Einsetzen:** $x_p''=6At+2B$, $x_p'''=6A$\n\n$$6A+12At+4B=12t\\;\\Rightarrow\\;A=1,\\;B=-\\tfrac32$$\n\n$$x_p=t^3-\\tfrac32t^2$$\n\n**Fundamentalsystem** dazu: $1,\\;t,\\;e^{-2t}$. Man sieht: $1$ und $t$ sind schon vergeben, deshalb beginnt der Ansatz erst bei $t^2$.",
    "info": "wie Klausur SS16 · noch nicht in VL"
   },
   {
    "id": "DA19",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''+2x'+2x=10\\sin t$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $-1\\pm i$.\n\n**Störung:** $\\sin t$ hat die Exponenten $\\pm i$. Das ist **nicht** $-1\\pm i$. **Keine Resonanz.**\n\n$$x_p=A\\cos t+B\\sin t$$\n\n**Immer beide**, auch wenn rechts nur der Sinus steht. Beim Ableiten entsteht der andere von selbst.\n\n**Einsetzen und sortieren:**\n\n- $\\cos t$: $-A+2B+2A=A+2B=0$\n- $\\sin t$: $-B-2A+2B=B-2A=10$\n\n$$x_p=-4\\cos t+2\\sin t$$",
    "fehler": [
@@ -205,7 +205,7 @@
   },
   {
    "id": "DA20",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''+4x=8\\cos2t$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $\\pm2i$.\n\n**Störung:** $\\cos2t$ hat die Exponenten $\\pm2i$. Treffer, einfach. **Resonanz.**\n\n$$x_p=t\\,(A\\cos2t+B\\sin2t)$$\n\n**Einsetzen:** Die Terme mit $t$ heben sich weg, übrig bleibt\n\n$$-4A\\sin2t+4B\\cos2t=8\\cos2t$$\n\n$A=0$, $B=2$:\n\n$$x_p=2t\\sin2t$$\n\nAus Cosinus wird Sinus, und die Ausschläge wachsen mit $t$.",
    "nachfragen": [
@@ -222,7 +222,7 @@
   },
   {
    "id": "DA21",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''+2x'+5x=4e^{-t}$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $-1\\pm2i$.\n\n**Störung:** Exponent $-1$. Das ist nur der **Realteil** der Nullstellen. Es müsste die ganze Zahl $-1+2i$ sein. **Keine Resonanz.**\n\n$$x_p=A\\,e^{-t}$$\n\n**Einsetzen:** $(1-2+5)A=4$, also $A=1$.\n\n$$x_p=e^{-t}$$\n\n**Diese Verwechslung** ist beliebt: $e^{-t}$ kommt in der homogenen Lösung nur zusammen mit $\\cos2t$ oder $\\sin2t$ vor, nie allein.",
    "fehler": [
@@ -232,14 +232,14 @@
   },
   {
    "id": "DA22",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''+2x'+5x=4e^{-t}\\cos2t$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $-1\\pm2i$.\n\n**Störung:** $e^{-t}\\cos2t$ hat die Exponenten $-1\\pm2i$. Jetzt stimmen Realteil **und** Imaginärteil. **Resonanz.**\n\n$$x_p=t\\,e^{-t}\\,(A\\cos2t+B\\sin2t)$$\n\n**Ergebnis:** $A=0$, $B=1$:\n\n$$x_p=t\\,e^{-t}\\sin2t$$\n\n**Wächst das?** Nein. $e^{-t}$ gewinnt gegen $t$, die Lösung geht gegen $0$. Resonanz heißt nur „Faktor $t$“, nicht „unbeschränkt“.",
    "info": "schwerer als die Klausur"
   },
   {
    "id": "DA23",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''-x=4t\\,e^{t}$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $1$ und $-1$.\n\n**Störung:** Polynom Grad $1$ mal $e^t$. Exponent $1$ ist einfache Nullstelle. **Resonanz:** das **ganze** Polynom mal $t$.\n\n$$x_p=t\\,(At+B)\\,e^t=(At^2+Bt)\\,e^t$$\n\n**Ergebnis:** $A=1$, $B=-1$:\n\n$$x_p=(t^2-t)\\,e^t$$\n\n**Schnell rechnen:** $x=u\\,e^t$ ergibt $u''+2u'=4t$. Mit $u=At^2+Bt$: $2A+4At+2B=4t$.",
    "fehler": [
@@ -249,7 +249,7 @@
   },
   {
    "id": "DA24",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''+2x'+5x=t\\sin t$$\n\n(Nur den Ansatz angeben.)\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $-1\\pm2i$. **Störung:** Polynom Grad $1$ mal Schwingung, Exponenten $\\pm i$. **Keine Resonanz.**\n\n$$x_p=(At+B)\\cos t+(Ct+D)\\sin t$$\n\n**Vier** Konstanten. Cosinus und Sinus bekommen **jeweils ein eigenes** volles Polynom.\n\n**„Nur angeben“ heißt:** Konstanten stehen lassen. Ausrechnen kostet Zeit und bringt keine Punkte. Wohl aber ein Satz, warum keine Resonanz vorliegt.",
    "fehler": [
@@ -259,7 +259,7 @@
   },
   {
    "id": "DA25",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''+4x=8\\sin^2t$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Erst umformen.** $\\sin^2t$ ist kein Grundtyp:\n\n$$8\\sin^2t=4-4\\cos2t$$\n\n**Nullstellen:** $\\pm2i$. Jetzt jeden Term einzeln:\n\n- $4$: Polynom Grad $0$, keine Resonanz: $A$\n- $\\cos2t$: Exponent $\\pm2i$, **Resonanz**: $t\\,(B\\cos2t+C\\sin2t)$\n\n$$x_p=1-t\\sin2t$$\n\n**Andere Umformungen**, die du kennen solltest:\n\n- $\\cosh t=\\frac12(e^t+e^{-t})$: zwei e-Ansätze\n- $e^{t+1}=e\\cdot e^t$: Der Faktor $e$ ist nur eine Zahl\n- $\\sin t\\cos t=\\frac12\\sin2t$",
    "fehler": [
@@ -269,7 +269,7 @@
   },
   {
    "id": "DA26",
-   "gruppe": "Welcher Ansatz, gibt es Resonanz?",
+   "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''+6x'+9x=2e^{-3t}+18t+\\cos t$$\n\n(Nur den Ansatz angeben.)\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
    "antwort": "**Nullstellen:** $(\\lambda+3)^2=0$, also $-3$ doppelt.\n\n**Jeden Term einzeln prüfen:**\n\n| Term | Exponent | Teilansatz |\n|---|---|---|\n| $2e^{-3t}$ | $-3$, doppelt! | $A\\,t^2e^{-3t}$ |\n| $18t$ | $0$, nein | $Bt+C$ |\n| $\\cos t$ | $\\pm i$, nein | $D\\cos t+E\\sin t$ |\n\n$$\\begin{aligned}x_p=\\;&A\\,t^2e^{-3t}+Bt+C\\\\&+D\\cos t+E\\sin t\\end{aligned}$$\n\n**Resonanz betrifft nur den einen Term**, nicht die ganze Summe.",
    "fehler": [
@@ -280,14 +280,14 @@
   },
   {
    "id": "DA27",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$x''+4x'+13x=0$$\n\nWie verhält sich die Lösung? Schreib sie ohne Zwischenrechnung hin.",
    "antwort": "$\\lambda^2+4\\lambda+13=0$. Quadratisch ergänzen: $(\\lambda+2)^2=-9$, also $\\lambda=-2\\pm3i$.\n\n$$x=e^{-2t}\\,(c_1\\cos3t+c_2\\sin3t)$$\n\n**Verhalten:** schwingt mit Periode $\\frac{2\\pi}3$ und klingt mit $e^{-2t}$ ab. Für jeden Startwert $x\\to0$. Als System: Strudel nach innen.\n\n**Trick:** Halbe Mittelzahl mit Minus ist der Realteil ($-2$). Letzte Zahl minus Realteil zum Quadrat ist $\\omega^2$ ($13-4=9$).",
    "info": "Grundmuster, jede Klausur"
   },
   {
    "id": "DA28",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$x''+6x'+9x=0,\\quad x(0)=1,\\;x'(0)=0$$\n\nWie sieht die Lösung aus?",
    "antwort": "$(\\lambda+3)^2=0$, also $-3$ **doppelt**. Darum der Faktor $t$:\n\n$$x=(c_1+c_2t)\\,e^{-3t}$$\n\n**Anfangswerte:** $x(0)=c_1=1$. Für $x'$ die Produktregel: $x'(0)=c_2-3c_1=0$, also $c_2=3$.\n\n$$x=(1+3t)\\,e^{-3t}$$\n\n**Verhalten:** geht gegen $0$, ohne zu schwingen (aperiodischer Grenzfall).\n\n**Als System** gehört dazu eine Matrix mit nur einem Eigenvektor. $c_2\\neq0$ heißt: Der Hauptvektor ist beteiligt.",
    "fehler": [
@@ -297,7 +297,7 @@
   },
   {
    "id": "DA29",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$x'''+4x'=0$$\n\nWie lautet das Fundamentalsystem?",
    "antwort": "$\\lambda^3+4\\lambda=\\lambda\\,(\\lambda^2+4)=0$. Ausklammern statt raten: $\\lambda=0$ und $\\lambda=\\pm2i$.\n\n$$\\{\\,1,\\;\\cos2t,\\;\\sin2t\\,\\}$$\n\n**Nullstelle $0$ gibt die Konstante $1$**, denn $e^{0t}=1$.\n\n**Verhalten:** Schwingt für immer um den Wert $c_1$. Beschränkt, aber kein Grenzwert.\n\n**Tipp:** Fehlt in der DGL das $x$, dann klammere $\\lambda$ aus. Fehlen $x$ und $x'$, klammere $\\lambda^2$ aus, dann kommen $1$ und $t$ ins Fundamentalsystem.",
    "fehler": [
@@ -307,21 +307,21 @@
   },
   {
    "id": "DA30",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$\\vec x\\,'=\\begin{pmatrix}4&0&0\\\\0&1&0\\\\3&0&4\\end{pmatrix}\\vec x$$\n\nWelche Form hat die Lösung? (Ohne die Vektoren auszurechnen.)",
    "antwort": "**Dreiecksmatrix:** Eigenwerte stehen auf der Diagonalen: $4$ (doppelt) und $1$.\n\n**Genug Eigenvektoren zu $4$?** $A-4I$ hat die Zeilen $(0,0,0)$, $(0,-3,0)$, $(3,0,0)$. Rang $2$, also nur **ein** Eigenvektor. Hauptvektor nötig, ein Faktor $t$ kommt vor:\n\n$$\\vec x=c_1e^{4t}\\vec v+c_2e^{4t}(\\vec h+t\\vec v)+c_3e^{t}\\vec w$$\n\n**Noch schneller:** Die zweite Zeile ist entkoppelt, $x_2'=x_2$, also $x_2=c_3e^t$. Und $x_1'=4x_1$ treibt $x_3'=3x_1+4x_3$ im eigenen Takt. Daher das $t$.\n\n**Vektoren, falls gefragt:** $\\vec v=(0,0,1)$, $\\vec h=(\\frac13,0,0)$, $\\vec w=(0,1,0)$.",
    "info": "Klausur 2022 · 6 P"
   },
   {
    "id": "DA31",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$\\vec x\\,'=\\begin{pmatrix}-1&-2\\\\2&-1\\end{pmatrix}\\vec x$$\n\nBeschreibe das Phasenporträt, ohne Eigenvektoren zu berechnen.",
    "antwort": "**Spur** $-2$, **Determinante** $1+4=5$:\n\n$$\\lambda^2+2\\lambda+5=0\\;\\Rightarrow\\;\\lambda=-1\\pm2i$$\n\n- komplex: **Strudel**\n- Realteil $-1$: nach **innen**, asymptotisch stabil\n- Drehsinn: in $(1,0)$ zeigt der Pfeil nach $(-1,2)$, also nach oben: **gegen** den Uhrzeigersinn\n\n**Noch schneller:** Matrizen der Form $\\begin{pmatrix}a&-b\\\\b&a\\end{pmatrix}$ haben immer die Eigenwerte $a\\pm ib$. Sie drehen mit $b$ und strecken mit $a$.\n\n**Lösung zum Start $(1,0)$:** $e^{-t}\\,(\\cos2t,\\;\\sin2t)$",
    "info": "Klausur SS16, SS18"
   },
   {
    "id": "DA32",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$X(s)=\\frac{3s+7}{(s+1)^2\\,(s^2+4)}$$\n\nWelche Funktionen kommen in $x(t)$ vor? (Ohne Partialbruchzerlegung.)",
    "antwort": "**Pole ablesen:**\n\n- $s=-1$ **doppelt**: $e^{-t}$ und $t\\,e^{-t}$\n- $s=\\pm2i$: $\\cos2t$ und $\\sin2t$\n\n$$x=(A+Bt)\\,e^{-t}+C\\cos2t+D\\sin2t$$\n\n**Verhalten:** Der erste Teil stirbt, übrig bleibt eine Dauerschwingung mit $\\cos2t$ und $\\sin2t$.\n\n**Bei Ankreuzfragen** reicht das oft schon: Antworten mit $e^{+t}$, mit $\\cos4t$ oder ohne $t\\,e^{-t}$ scheiden aus.\n\n**$B$ geht schnell:** Zuhalten, $s=-1$ einsetzen: $\\frac{-3+7}{1+4}=\\frac45$.",
    "fehler": [
@@ -331,28 +331,28 @@
   },
   {
    "id": "DA33",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$X(s)=\\frac{6\\,e^{-3s}}{s\\,(s+2)}$$\n\nWas passiert vor $t=3$, was danach, was für $t\\to\\infty$?",
    "antwort": "**Vor $t=3$:** nichts. $e^{-3s}$ heißt „erst bei $t=3$ einschalten“. $x=0$.\n\n**Ohne den Faktor:** Pole $0$ und $-2$, also Konstante und $e^{-2t}$:\n\n$$\\frac6{s(s+2)}=\\frac3s-\\frac3{s+2}\\;\\to\\;3-3e^{-2t}$$\n\n**Danach:** dieselbe Kurve, um $3$ verschoben.\n\n$$x=u_3(t)\\,\\big(3-3e^{-2(t-3)}\\big)$$\n\n**Für $t\\to\\infty$:** gegen $3$.\n\n**Bei $t=3$** ist der Wert $3-3=0$: kein Sprung, nur ein Knick. Das passt zu einem Schalter $u_3$ bei einer DGL 1. Ordnung ($x'+2x=6u_3$).",
    "info": "Klausur-Kontrolle"
   },
   {
    "id": "DA34",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$x'=x\\,(3-x)$$\n\nWohin laufen die Lösungen mit $x(0)=1$ und mit $x(0)=5$? Und mit $x(0)=-1$?",
    "antwort": "**Konstante Lösungen** $0$ und $3$ sind Wände. Dazwischen und daneben zählt nur das Vorzeichen von $x(3-x)$:\n\n| Bereich | Vorzeichen | Lösung |\n|---|---|---|\n| $x>3$ | $-$ | fällt auf $3$ |\n| $0<x<3$ | $+$ | steigt auf $3$ |\n| $x<0$ | $-$ | fällt gegen $-\\infty$ |\n\n![Lösungskurven für verschiedene Startwerte](img/dk-logistik.svg)\n\n- $x(0)=1$: steigt gegen $3$\n- $x(0)=5$: fällt gegen $3$\n- $x(0)=-1$: fällt und explodiert in endlicher Zeit, weil $-x^2$ immer stärker wird\n\n$3$ ist asymptotisch stabil, $0$ instabil.",
    "info": "Vorlesung 2 · Test möglich"
   },
   {
    "id": "DA35",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$x'+2x=6+4\\,\\delta_1(t),\\quad x(0)=0$$\n\nSkizziere den Verlauf, ohne zu rechnen.",
    "antwort": "**Drei Beobachtungen:**\n\n1. **Endwert** ohne Stoß: $x'=0$ gibt $2x=6$, also $3$. Annäherung mit $e^{-2t}$.\n2. **Stoß** bei $t=1$: $x$ springt um genau $4$ nach oben.\n3. **Danach** wieder zurück zum selben Endwert $3$, mit demselben $e^{-2t}$.\n\n![Verlauf mit Sprung bei t = 1](img/dk-stossantwort.svg)\n\n**Formel:**\n\n$$x=3-3e^{-2t}+4u_1(t)\\,e^{-2(t-1)}$$\n\nJede Zeile der Beobachtung findest du als Term wieder. So kontrollierst du in der Klausur ein Laplace-Ergebnis in 20 Sekunden.",
    "info": "wie Klausur 2022 · 8 P"
   },
   {
    "id": "DA36",
-   "gruppe": "Lösung sehen, ohne zu rechnen",
+   "gruppe": "Sehen statt rechnen",
    "frage": "$$u_t=4u_{xx}-u,\\quad u(0,t)=u(\\pi,t)=0$$\n\n$$u(x,0)=3\\sin x-2\\sin3x$$\n\nSchreib die Lösung direkt hin.",
    "antwort": "Jeder Sinus-Term behält seine Form und bekommt nur einen Zeitfaktor.\n\n$\\sin nx$ zweimal abgeleitet gibt $-n^2\\sin nx$. Also\n\n$$T'=(-4n^2-1)\\,T$$\n\n- $n=1$: Exponent $-5$\n- $n=3$: Exponent $-37$\n\n$$u=3e^{-5t}\\sin x-2e^{-37t}\\sin3x$$\n\n**Probe** für $n=1$: links $-5u$, rechts $4\\cdot(-1)u-u=-5u$. Stimmt.\n\n**In der Klausur** musst du trotzdem den Produktansatz hinschreiben, dort liegen die Punkte. Aber so weißt du vorher, was herauskommen muss.",
    "fehler": [

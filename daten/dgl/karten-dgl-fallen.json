@@ -2,7 +2,7 @@
  "art": "karten",
  "id": "dgl-fallen",
  "name": "Typische Fallen",
- "reihenfolge": 11,
+ "reihenfolge": 5,
  "standard": true,
  "karten": [
   {
@@ -147,28 +147,28 @@
   },
   {
    "id": "DX21",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Was ist hier falsch?\n\n$$\\begin{aligned}x'&=(x-1)(y-2)\\\\y'&=(x-3)(y-1)\\end{aligned}$$\n\n„Nullstellen $x=1,3$ und $y=2,1$, also vier Gleichgewichtspunkte.“",
    "antwort": "**Falsch:** Es müssen **beide Gleichungen gleichzeitig** null sein. Freies Kombinieren ist nicht erlaubt.\n\n**Richtig**, mit Fallunterscheidung an der ersten Gleichung:\n\n- **Fall $x=1$:** zweite Gleichung $-2(y-1)=0$, also $y=1$. Punkt $(1,1)$.\n- **Fall $y=2$:** zweite Gleichung $(x-3)\\cdot1=0$, also $x=3$. Punkt $(3,2)$.\n\nNur **zwei** Punkte.\n\n**Probe** für den falschen Kandidaten $(1,2)$: $y'=(1-3)(2-1)=-2\\neq0$.",
    "info": "Klausur WS13/14, WS15/16 · 10 P"
   },
   {
    "id": "DX22",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Was ist hier falsch?\n\n$x'=y\\,e^x$, $\\;y'=-x-y^3$. Im Punkt $(0,0)$ hat die Jacobi-Matrix die Eigenwerte $\\pm i$.\n\n„Realteil null, einfach, also stabil.“",
    "antwort": "**Falsch:** Die Regel mit den Vielfachheiten gilt **nur für lineare** Systeme. Dieses hier ist nichtlinear.\n\n**Richtig:** „Der Stabilitätssatz macht keine Aussage.“ Das ist die vollständige Antwort.\n\n**Warum?** Bei Realteil $0$ entscheiden die weggelassenen Terme. Hier bremst $-y^3$ ein bisschen. Davon weiß die Jacobi-Matrix nichts.\n\n| | linear | nichtlinear |\n|---|---|---|\n| größter Realteil $0$ | Vielfachheit prüfen | keine Aussage |",
    "info": "Klausur WS14/15, WS15/16"
   },
   {
    "id": "DX23",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Was ist hier falsch?\n\nEigenwerte $-5,\\;-3,\\;0{,}1$.\n\n„Überwiegend negativ, und $0{,}1$ ist fast null, also stabil.“",
    "antwort": "**Falsch:** Ein **einziger** positiver Realteil genügt für **instabil**.\n\n$e^{0{,}1t}$ wächst langsam, aber unaufhaltsam: nach $t=50$ schon auf das $150$-Fache. $e^{-5t}$ ist da längst verschwunden.\n\n**Regel:** Nur der **größte** Realteil zählt. Weder die Mehrheit noch der Betrag.\n\n**Anschaulich:** Ein Boot mit einem kleinen Leck sinkt, egal wie dicht der Rest ist.\n\n**Attraktiv für einzelne Starts?** Ja: Wer genau ohne Anteil in der instabilen Richtung startet, läuft trotzdem gegen $0$. An „instabil“ ändert das nichts.",
    "info": "Klausur: 13 von 13"
   },
   {
    "id": "DX24",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Was ist hier falsch?\n\nLineares System, Eigenwert $0$ doppelt.\n\n„Algebraische gleich geometrische Vielfachheit, also instabil.“",
    "antwort": "**Genau verdreht.** Richtig ist:\n\n- $m_g=m_a$ (genug Eigenvektoren): **stabil**. Lösungen $c_1\\vec v_1+c_2\\vec v_2$, alles bleibt stehen.\n- $m_g<m_a$ (Hauptvektor nötig): **instabil**. Lösung $\\vec h+t\\,\\vec v$ wandert davon.\n\n**Beispiele:**\n\n- $A=\\begin{pmatrix}0&0\\\\0&0\\end{pmatrix}$: nichts bewegt sich, stabil.\n- $A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$: $x_2$ konstant, $x_1=c_1+c_2t$ wächst, instabil.\n\n**Achtung beim Abschreiben:** In der Kurzfassung auf den Folien zu Vorlesung 8 steht es falsch herum. Mit den zwei Beispielen kannst du es dir jederzeit selbst herleiten.",
    "info": "Klausur SS15, WS17/18"

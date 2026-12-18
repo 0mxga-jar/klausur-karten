@@ -1,7 +1,7 @@
 {
  "art": "rezepte",
  "id": "mam-gehalt-rezepte",
- "name": "Teil 1: Rezepte",
+ "name": "Teil 1: Gehaltsanalytik",
  "reihenfolge": 1,
  "rezepte": [
   {
@@ -12,95 +12,11 @@
    "text": "**Wonach wird bepunktet?** In den korrigierten Klausuren gab es Punkte für einzelne **Fachbegriffe** und für die **Begründung** dazwischen. Richtige, aber zu kurze Antworten bekamen oft nur die Hälfte.\n\n**So gehst du vor**\n\n1. Punkte zählen: Eine 4-Punkte-Frage braucht etwa vier getrennte Aussagen.\n2. Kette schreiben: **Ursache → Folge → Folge für das Messergebnis.** Beispiel: Temperatur niedrig → nach Boltzmann kaum angeregte Atome → geringe Emission → Intensität reicht nicht.\n3. Vergleiche immer ganz: „schmaler **als die Absorptionslinie des Analyten**“, nicht nur „schmal“.\n4. „Mit Bezug zur Gehaltsanalytik“ heißt: **Nachweisgrenze**, **linearer Bereich**, Empfindlichkeit, Zahl der Elemente, Messzeit, Störungen.\n5. Skizze: beide **Achsen beschriften**, wichtige Punkte (Endpunkte, Minimum, I₀) benennen, Verlauf in Worten begründen.\n6. Rechnung: Rechenweg zeigen, **Einheiten** mitschreiben, Ergebnis **unterstreichen**.\n7. Zahlen und Angaben genau lesen. Alte Aufgaben kommen mit **vertauschten Werten** wieder (Pb²⁺/Ca²⁺, Bi/Cu).\n\n**Typische Fehler**\n\n- nur Stichworte, keine Begründung\n- Fachbegriff fehlt (Boltzmann-Verteilung, Lambert-Beer, Monoschicht, Dissoziationsgrad)\n- Aufgabe leer lassen: Auch eine beschriftete Skizze bringt Punkte"
   },
   {
-   "id": "MGR01",
-   "titel": "Coulometrie: Zeit berechnen",
-   "gruppe": "Elektroanalytik",
-   "info": "in 4 von 6 Klausuren",
-   "text": "**Woran erkennst du es?** Gegeben sind I₀, Fläche A, Volumen V, Diffusionskoeffizient D und Schichtdicke δ. Gefragt ist die Zeit bis 0,1 %.\n\n**Formel (auswendig)**\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n**So gehst du vor**\n\n1. Alles in cm und s umrechnen. δ ist meist in **m** gegeben: mal 100.\n2. $I/I_0 = 0{,}001$ setzen (0,1 %).\n3. Umstellen: $t = -\\ln(0{,}001)\\cdot\\frac{\\delta V}{A D} = 6{,}908\\cdot\\frac{\\delta V}{A D}$\n4. Einsetzen, Einheiten kürzen, Ergebnis unterstreichen.\n\n**Skizze:** Achsen I und t, Start bei I₀, exponentieller Abfall gegen null. Parameter daneben benennen.\n\n**Merkhilfe:** Was die Analyse schneller macht (große Fläche, schnelle Diffusion), steht im Exponenten oben.\n\n**Typische Fehler**\n\n- δ nicht umgerechnet (Faktor 100)\n- 0,1 % als 0,1 statt 0,001\n- I₀ gesucht und vermisst: Es kürzt sich weg"
-  },
-  {
-   "id": "MGR02",
-   "titel": "Coulometrische Titration: Masse",
-   "gruppe": "Elektroanalytik",
-   "info": "SoSe 20 · Übungsblatt",
-   "text": "**Woran erkennst du es?** Konstanter Strom, Zeit bis zum Endpunkt, „elektrolytisch erzeugtes“ Reagenz.\n\n**So gehst du vor**\n\n1. **Vorstufe** finden: Welcher Stoff liefert den Titranten? Fe²⁺ aus Fe³⁺ (Katode), Br₂ aus KBr (Anode), I₂ aus KI (Anode).\n2. **Elektrodenreaktion** aufschreiben (Oxidation = Anode, Reduktion = Katode).\n3. **Sekundärreaktion** Titrant + Analyt ausgleichen.\n4. **Gesamtreaktion** = Summe, die Vorstufe fällt heraus. Daraus **z pro Analytteilchen** ablesen.\n5. $Q = I\\cdot t$ (I in A, t in s)\n6. $m = \\frac{M\\cdot Q}{z\\cdot F}$ mit F = 96 485 C/mol\n7. g in µg umrechnen: mal 10⁶\n\n**Beispiel** 25 mA, 300 s, Cr(VI) → Cr(III), z = 3: Q = 7,5 C, m = 52,00·7,5/(3·96 485) g = 1347 µg\n\n**Typische Fehler**\n\n- z der Vorstufe statt z des Analyten\n- mA nicht in A umgerechnet"
-  },
-  {
-   "id": "MGR03",
-   "titel": "Chromat/Dichromat: K aus E",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "info": "SoSe 20 (6 P) · Übungsblatt",
-   "text": "**Woran erkennst du es?** Zwei absorbierende Stoffe im Gleichgewicht, eine gemessene Extinktion, ein Puffer-pH.\n\n**So gehst du vor**\n\n1. x = [CrO₄²⁻], y = [Cr₂O₇²⁻] festlegen.\n2. **Stoffbilanz:** $x + 2y = 2c_0$ (jedes K₂Cr₂O₇ bringt 2 Cr).\n3. **Lambert-Beer:** $E/d = \\varepsilon_1 x + \\varepsilon_2 y$\n4. Zwei Gleichungen, zwei Unbekannte: x aus der Bilanz einsetzen, y berechnen.\n5. $[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}$\n6. $K = \\frac{y}{x^2[\\mathrm{H_3O^+}]^2}$, Wasser weglassen, Einheit L³/mol³\n\n**Umgekehrt** (K gegeben, E gesucht): y aus dem MWG durch x ausdrücken, in die Bilanz einsetzen, quadratische Gleichung lösen.\n\n**Typische Fehler**\n\n- Faktor 2 in der Bilanz vergessen\n- Schichtdicke d nicht berücksichtigt\n- pH statt [H₃O⁺] eingesetzt"
-  },
-  {
-   "id": "MGR04",
-   "titel": "Lambert-Beer anwenden",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "info": "Grundlage für viele Aufgaben",
-   "text": "**Formeln (auswendig)**\n\n$$E = \\varepsilon\\cdot c\\cdot d = -\\lg T \\qquad T = \\frac{I}{I_0} = 10^{-E}$$\n\n**So gehst du vor**\n\n1. Ist T gegeben? Zuerst in E umrechnen. Nur **E** ist proportional zu c.\n2. Nach der gesuchten Größe umstellen.\n3. Mehrere Stoffe: **Extinktionen addieren**. Für n Stoffe braucht man n Wellenlängen.\n4. Prüfen: c < 10⁻² mol/L?\n\n**Gilt nur, wenn:** monochromatisches Licht, kleine Konzentration, keine Wechselwirkungen, Schwächung nur durch den Analyten.\n\n**Typische Fehler**\n\n- halbe Transmission mit doppelter Extinktion verwechselt (richtig: E + 0,301)\n- große T gehört zu **kleiner** Konzentration"
-  },
-  {
    "id": "MGR05",
    "titel": "Kalibrierung, Standardaddition",
    "gruppe": "Allgemein",
    "info": "Vorlesung und Übungsblatt",
    "text": "**Externe Kalibrierung**\n\n1. Gerade $S = m\\cdot c + b$\n2. $c = (S - b)/m$\n3. Verdünnung zurückrechnen\n\n**Standardaddition** (bei Matrixeffekten)\n\n1. Zugesetzte Konzentration im Kolben: $c_\\mathrm{zu} = c_S V_S/V_K$\n2. Steigung $m$ aus Signal gegen $c_\\mathrm{zu}$\n3. $c_K = S_0/m$ (Schnittpunkt links mit der x-Achse)\n4. Auf die Originalprobe umrechnen: mal $V_K/V_P$\n\n**Interner Standard**\n\n1. $R_f = \\frac{S_\\mathrm{IS}/c_\\mathrm{IS}}{S_A/c_A}$ aus der Kalibrierlösung\n2. Probe: $c_A = R_f\\cdot c_\\mathrm{IS}\\cdot\\frac{S_A}{S_\\mathrm{IS}}$\n\n**Skizze Standardaddition:** Signal gegen zugesetzte Konzentration, Gerade beginnt **nicht** bei null, nach links bis Signal = 0 verlängern."
-  },
-  {
-   "id": "MGR06",
-   "titel": "Leitfähigkeitstitration zeichnen",
-   "gruppe": "Elektroanalytik",
-   "info": "in 5 von 6 Klausuren",
-   "text": "**Woran erkennst du es?** „konduktometrische Endpunktsindikation“, oft mit Λ∞-Werten.\n\n**So gehst du vor**\n\n1. Reaktionsgleichung mit **allen Ionen** aufschreiben, auch den Gegenionen.\n2. Reihenfolge: **stark vor schwach** (NaOH vor NH₃, HCl vor Essigsäure).\n3. Für jeden Bereich: Welches Ion **verschwindet**, welches **kommt dazu**?\n4. Werte vergleichen:\n   - besser leitendes Ion verschwindet → L **sinkt**\n   - schlechter leitendes Ion verschwindet → L **steigt**\n   - aus ungeladenen Molekülen werden Ionen → L **steigt**\n5. Nach dem letzten Äquivalenzpunkt: Überschuss der Maßlösung → L **steigt steil**.\n6. Achsen **L** und **V**, Knicke als Äquivalenzpunkte beschriften, jeden Bereich in einem Satz begründen.\n\n**Werte zum Merken** (S·cm²/mol): H₃O⁺ 350, OH⁻ 197, alle anderen 40–80\n\n**Beispiel Pb²⁺ mit CaCrO₄**\n\n- Λ(Pb) 74 > Λ(Ca) 52: erst leicht **fallend**, dann steil steigend\n- Λ(Pb) 52 < Λ(Ca) 74: erst leicht **steigend**, dann steil steigend, kein Minimum\n\n**Typische Fehler**\n\n- auswendig gelernte V-Kurve gezeichnet, obwohl die Zahlen vertauscht waren (1 von 3 P)\n- Begründung nur mit „Pb²⁺ wird weniger“, ohne das Ersatz-Ion zu nennen\n- Reaktionsgleichung vergessen"
-  },
-  {
-   "id": "MGR07",
-   "titel": "Photometrische Titration zeichnen",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "info": "in 3 von 6 · immer andere Angaben",
-   "text": "**Woran erkennst du es?** Zwei Metalle (oder Säuren), „photometrische Endpunktsindikation“, Angaben wer bei λ absorbiert.\n\n**So gehst du vor**\n\n1. **Wer zuerst?** Metall mit dem **stabileren** Komplex. Bei Säuren die stärkere.\n2. **Startwert:** Absorbieren die **vorliegenden** Komplexe? Ja → Start oben. „Farblose Lösung“ → Start bei 0.\n3. **Bereich 1 und 2:** Produkt minus Edukt anschauen:\n   - absorbierendes Edukt verschwindet → E **fällt** (stark absorbierend = steil)\n   - absorbierendes Produkt entsteht → E **steigt**\n   - weder noch → waagerecht\n4. **Bereich 3:** nach dem 2. Endpunkt **waagerecht**.\n5. Achsen **E (λ)** und **V**, beide Knicke mit dem Metall beschriften, einen Satz pro Bereich.\n\n**Die vier Fälle (Bi zuerst)**\n\n| Was absorbiert? | Verlauf |\n|---|---|\n| vorliegend Cu stark, Bi schwach | leicht fallend, steil fallend, 0 |\n| vorliegend Bi stark, Cu schwach | steil fallend, leicht fallend, 0 |\n| entstehend Bi stark, Cu schwach | steil steigend, leicht steigend, konstant |\n| entstehend nur Cu stark | 0, steil steigend, konstant |\n\n**Typische Fehler**\n\n- „vorliegend“ und „entstehend“ überlesen\n- waagerechter Teil am Ende fehlt\n- keine Begründung"
-  },
-  {
-   "id": "MGR08",
-   "titel": "BET: Oberfläche berechnen",
-   "gruppe": "Chromatographie und Adsorption",
-   "info": "in 3 von 6 Klausuren",
-   "text": "**Woran erkennst du es?** Isotherme V(ads) gegen p/p₀, Frage nach dem Punkt für die Oberfläche.\n\n**So gehst du vor**\n\n1. **Punkt einzeichnen:** Ende des ersten steilen Anstiegs (Punkt B, p/p₀ ≈ 0,1). Dort ist die **Monoschicht** voll.\n2. **BET-Gerade:** $\\frac{p}{V_\\mathrm{ads}(p_0-p)}$ gegen $p/p_0$ im Bereich **0,05 bis 0,35**\n3. $V_m = \\frac{1}{\\text{Steigung} + \\text{Achsenabschnitt}}$\n4. $n_m = \\frac{p V_m}{R T}$ (bei Normvolumen: durch 22 414 cm³/mol teilen)\n5. $A = n_m\\cdot N_A\\cdot\\sigma$, σ(N₂) = 16,4 Å² = 1,64·10⁻¹⁹ m²\n6. durch die Einwaage teilen: m²/g\n\n**Adsorbierte Menge aus der Apparatur**\n\n$$n_\\mathrm{ads} = \\frac{p_1 V_\\mathrm{II}}{R T} - \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T}$$\n\n**Hysterese:** Kapillarkondensation → **Mesoporen (2–50 nm)** → Porengröße, Verteilung, Form\n\n**Typische Fehler**\n\n- Plateau oben statt Punkt B markiert\n- Å² falsch umgerechnet (1 Å² = 10⁻²⁰ m²)\n- bei p₂ nur ein Volumen eingesetzt"
-  },
-  {
-   "id": "MGR09",
-   "titel": "Nachweisgrenze",
-   "gruppe": "Atomspektrometrie",
-   "info": "Definition in 3 von 6 Klausuren",
-   "text": "**Definition:** kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet.\n\n$$I_\\mathrm{NWG} = I_0 + 3\\sigma \\qquad c_\\mathrm{NWG} = \\frac{3\\sigma}{m}$$\n\n**Rechnen**\n\n1. Blindwerte: Mittelwert $I_0$ und Standardabweichung σ (Taste $\\sigma_{n-1}$)\n2. 3σ durch die Steigung m der Kalibriergeraden teilen\n\n**Warum G-AAS besser als ICP-OES?** (Konzentration in der Gasphase gleich)\n\n1. Rauschen: thermische Anregung, Boltzmann, Temperaturschwankungen bei der ICP-OES\n2. Signal: Echelle-Gitter hat wenig Intensität, Echelette-Gitter mehr\n\n**Typische Fehler**\n\n- I₀ beim Umrechnen in c nicht abgezogen\n- „gute Nachweisgrenze“ mit „hoher Nachweisgrenze“ verwechselt"
-  },
-  {
-   "id": "MGR10",
-   "titel": "Van-Deemter-Kurve",
-   "gruppe": "Chromatographie und Adsorption",
-   "info": "in den letzten 2 Klausuren",
-   "text": "**Woran erkennst du es?** „optimale Fließgeschwindigkeit“, „Trennleistung“, Kapillarsäule.\n\n**So gehst du vor**\n\n1. Maß nennen: **theoretische Bodenhöhe H**, klein = gut.\n2. Diagramm: H gegen v. Einzeln einzeichnen: **B/v** (fallend), **C·v** (steigende Gerade), **Summe** mit Minimum.\n3. Erklären: B = Longitudinaldiffusion (Rückdiffusion bei langsamem Gas). C = Massentransfer (zu wenig Wechselwirkung bei schnellem Gas).\n4. **A (Wirbelstromdiffusion) nur bei gepackten Säulen.** Bei der Kapillarsäule A = 0 dazuschreiben.\n5. $v_\\mathrm{opt}$ am **Minimum der Summenkurve** ablesen.\n\n**Rechnen**\n\n$$v_\\mathrm{opt} = \\sqrt{B/C}$$\n\n$$H_\\mathrm{min} = A + 2\\sqrt{B\\,C}$$\n\n$$N = \\frac{L}{H}$$\n\n**Typische Fehler**\n\n- „Massentransfer nimmt mit v ab“ (er nimmt **zu**)\n- nicht gesagt, welche Kurve das Minimum hat"
-  },
-  {
-   "id": "MGR11",
-   "titel": "Boltzmann-Verteilung anwenden",
-   "gruppe": "Atomspektrometrie",
-   "info": "Argument in 4 Klausurfragen",
-   "text": "$$\\frac{N_i}{N_0} = \\frac{p_i}{p_0}\\cdot e^{-\\frac{\\Delta E}{kT}} \\qquad \\Delta E = \\frac{hc}{\\lambda}$$\n\n**Als Begründung brauchst du sie bei**\n\n- Flamme als Strahlungsquelle: T niedrig → kaum angeregte Atome → zu wenig Intensität\n- Emission und Flammeninstabilität: exponentiell von T abhängig\n- Nachweisgrenze ICP-OES: Temperaturschwankung → Rauschen\n- AAS dagegen: fast alle Atome im Grundzustand → stabil\n\n**Rechnen**\n\n1. λ in m, $\\Delta E = hc/\\lambda$ in J\n2. **T in Kelvin**\n3. Exponent ausrechnen, dann mal $p_i/p_0$\n\n**Konstanten:** h = 6,626·10⁻³⁴ J·s, c = 2,998·10⁸ m/s, k = 1,381·10⁻²³ J/K\n\n**Typische Fehler**\n\n- °C statt K\n- Minuszeichen vergessen (Ergebnis muss unter 1 liegen, solange T nicht extrem ist)"
-  },
-  {
-   "id": "MGR12",
-   "titel": "Auflösung von Gittern",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "info": "WiSe 25/26 (8 P)",
-   "text": "**Definition in Worten:** kleinster Wellenlängenunterschied zweier Linien, die man noch getrennt erkennt.\n\n$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N$$\n\n**So gehst du vor**\n\n1. Nötig: $R = \\lambda/\\Delta\\lambda$ aus den beiden Linien\n2. Vorhanden: $N$ = Striche pro mm mal beleuchtete Breite, dann mal Ordnung n\n3. Vergleichen\n\n**Echelle:** Ordnung aus $n\\lambda = 2d\\sin\\alpha$, d = 1/Strichzahl pro mm\n\n| | Echelette | Echelle |\n|---|---|---|\n| Striche | viele | wenige |\n| Blazewinkel | klein | groß |\n| Ordnung | 1 | ca. 75 |\n| Auflösung | kleiner | ca. 10× größer |\n| Intensität | höher | geringer |\n\n**Typische Fehler**\n\n- Auflösung mit Dispersion verwechselt\n- Strichzahlen vertauscht"
-  },
-  {
-   "id": "MGR13",
-   "titel": "Leitfähigkeitskurve in 4 Schritten",
-   "gruppe": "Elektroanalytik",
-   "info": "für alle Abwandlungen",
-   "text": "**Wofür?** Jede konduktometrische Titration, auch eine, die du noch nie gesehen hast. Du brauchst keine auswendig gelernte Kurve.\n\n**Die 4 Schritte**\n\n1. **Was liegt vor, was kommt dazu?** Alle Teilchen hinschreiben, auch Gegenionen. Starke Elektrolyte als Ionen, schwache (NH₃, HAc) und Niederschläge als Ganzes.\n2. **Reihenfolge festlegen.** Stark vor schwach. So viele reagierende Stoffe in der **Probe**, so viele Knicke.\n3. **Bilanz je Bereich:** Welches Ion **verschwindet**, welches **kommt dazu**? Ausrechnen:\n   - Differenz = Λ∞(kommt) − Λ∞(geht)\n   - plus → L **steigt**, minus → L **fällt**, null → **waagerecht**\n   - Betrag groß (H₃O⁺, OH⁻ beteiligt) → steil\n4. **Nach dem letzten Knick:** Was bleibt von der Maßlösung übrig?\n   - starker Elektrolyt → L steigt steil\n   - schwacher Elektrolyt (HAc, NH₃) → L bleibt fast **waagerecht**\n\n**Schnelltabelle für Schritt 3**\n\n| Was passiert? | L |\n|---|---|\n| H₃O⁺ oder OH⁻ wird ersetzt | fällt steil |\n| ein Ion gegen ein ähnliches | fällt oder steigt leicht |\n| Molekül wird zu Ionen | steigt mäßig |\n| Ionen verschwinden ersatzlos | fällt steil, fast auf null |\n| H₃O⁺ oder OH⁻ bleibt übrig | steigt steil |\n\n**Typische Abwandlungen**\n\n- **Λ∞-Werte vertauscht oder gleich:** Immer zuerst die Differenz rechnen. 74 − 52 = +22 heißt steigen.\n- **Probe und Maßlösung vertauscht:** Dann wird oft ein **Anion** ersetzt, nicht das Kation.\n- **Schwache Säure ist ein Ion** (NH₄⁺): In ihrem Bereich entstehen keine neuen Ionen, L steigt nicht.\n- **Schwache Maßlösung:** Der steile Anstieg am Ende fehlt.\n- **Kurve gegeben:** Schritte rückwärts. Für Gehalte zählt beim zweiten Knick nur die **Differenz** der Volumina.\n\n**Beispiel** NaOH und NH₃ mit Essigsäure\n\n- Bereich 1: OH⁻ (197) → Ac⁻ (41): −156, fällt steil\n- Bereich 2: NH₃ → NH₄⁺ + Ac⁻: +115, steigt mäßig\n- Bereich 3: HAc bleibt undissoziiert: 0, waagerecht"
   },
   {
    "id": "MGR14",
@@ -117,6 +33,41 @@
    "text": "**Warum?** Alte Aufgaben kommen wieder, aber verändert. Bei der Pb²⁺-Fällung waren zuletzt die Λ∞-Werte **vertauscht**. Wer die alte Kurve gezeichnet hat, bekam 1 von 3 Punkten.\n\n**20 Sekunden, bevor du schreibst**\n\n1. **Werte:** Welcher ist größer? Gleich? Anders als gelernt? Dann gilt die gelernte Kurve nicht.\n2. **Rollen:** Wer liegt vor, wer ist die Maßlösung? Wer wird verglichen (G-AAS mit **ICP** oder mit **Flammen**-AAS)?\n3. **Kleine Wörter:** vorliegend / entstehend · starke / schwache · farblos · Kapillarsäule / gepackt · potentiostatisch / galvanostatisch · stabiler\n4. **Gefragte Größe:** Zeit, Fläche, Ladung, Gehalt? Läuft die Frage rückwärts?\n5. **Richtung:** Vorteil oder Nachteil? Warum **nicht** oder warum **doch**?\n6. **Einheiten:** m oder cm, mA, kPa oder mbar, °C, mm-Küvette, kJ/mol\n\n**Was du dann tust**\n\n- Im Aufgabentext das Andere **unterstreichen**.\n- Von den **Grundlagen** aus neu herleiten statt abzuschreiben: Ionenbilanz, Lambert-Beer, Boltzmann, Faraday, n·N.\n- Am Ende prüfen: Habe ich das unterstrichene Wort in meiner Antwort benutzt?\n\n**Muster, die oft vorkommen**\n\n| Original | Abwandlung |\n|---|---|\n| zeichnen | Skizze deuten, Fehler finden |\n| Wert gesucht | Wert gegeben, andere Größe gesucht |\n| Nachteil nennen | Vorteil derselben Eigenschaft |\n| ein Gerät | zwei Geräte für eine Anwendung |\n| nur Erklärung | kleine Rechnung dazu |\n\n**Fehler in einer fremden Antwort finden**\n\nSatz für Satz durchgehen. Bei jedem: Behauptung richtig? Begründung richtig? Passt sie zur Frage? Für volle Punkte immer auch die **richtige** Aussage hinschreiben."
   },
   {
+   "id": "MGR17",
+   "titel": "Methode oder Gerät auswählen",
+   "gruppe": "Allgemein",
+   "info": "für Anwendungsfragen",
+   "text": "**Woran erkennst du es?** Eine Probe oder eine Aufgabe ist beschrieben, du sollst ein Gerät, einen Detektor oder eine Einstellung wählen. Oder: „Nennen Sie einen Vor- und Nachteil mit Bezug zur Gehaltsanalytik.“\n\n**So gehst du vor**\n\n1. **Anforderung herauslesen:** Spuren oder viel? Ein Element oder viele? Schnell? Vor Ort? Zerstörungsfrei?\n2. **Eigenschaft nennen**, die dazu passt.\n3. **Begründen**, woher die Eigenschaft kommt.\n4. **Preis nennen:** Was gibt man dafür auf?\n\n**Spickzettel**\n\n| Anforderung | nimm | weil |\n|---|---|---|\n| Spuren, wenige Elemente | Graphitrohr-AAS | wenig Rauschen, lange Verweilzeit |\n| viele Elemente | ICP-OES | alle werden gleichzeitig angeregt |\n| Spuren mit ICP | axial | langer Lichtweg |\n| hohe Gehalte mit ICP | radial | großer linearer Bereich |\n| immer dieselben Linien | Paschen-Runge | hohe Intensität |\n| unbekannte Proben | Echelle mit CCD | ganzes Spektrum |\n| wenige Linien (HKL) | Echelette | mehr Licht |\n| schnelle Reaktion | Diodenarray | alle λ gleichzeitig |\n| schmale Banden | Gittermonochromator | gute Auflösung |\n| Kohlenwasserstoff-Spuren | FID | sehr empfindlich |\n| H₂, N₂, CO₂ | WLD | universell |\n| schwer flüchtig, zersetzlich | HPLC | kein Verdampfen nötig |\n| Kunstwerk | µ-RFA | zerstörungsfrei, kleiner Fleck |\n\n**Antwortmuster** „Ich wähle …, weil die Probe … verlangt. … liefert das, denn … . Nachteil ist …, das stört hier nicht, weil … .“\n\n**Typische Fehler**\n\n- nur die Eigenschaft nennen, nicht den Bezug zur Probe\n- „besser“ ohne Vergleich\n- „hohe Nachweisgrenze“ für gut halten"
+  },
+  {
+   "id": "MGR01",
+   "titel": "Coulometrie: Zeit berechnen",
+   "gruppe": "Elektroanalytik",
+   "info": "in 4 von 6 Klausuren",
+   "text": "**Woran erkennst du es?** Gegeben sind I₀, Fläche A, Volumen V, Diffusionskoeffizient D und Schichtdicke δ. Gefragt ist die Zeit bis 0,1 %.\n\n**Formel (auswendig)**\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n**So gehst du vor**\n\n1. Alles in cm und s umrechnen. δ ist meist in **m** gegeben: mal 100.\n2. $I/I_0 = 0{,}001$ setzen (0,1 %).\n3. Umstellen: $t = -\\ln(0{,}001)\\cdot\\frac{\\delta V}{A D} = 6{,}908\\cdot\\frac{\\delta V}{A D}$\n4. Einsetzen, Einheiten kürzen, Ergebnis unterstreichen.\n\n**Skizze:** Achsen I und t, Start bei I₀, exponentieller Abfall gegen null. Parameter daneben benennen.\n\n**Merkhilfe:** Was die Analyse schneller macht (große Fläche, schnelle Diffusion), steht im Exponenten oben.\n\n**Typische Fehler**\n\n- δ nicht umgerechnet (Faktor 100)\n- 0,1 % als 0,1 statt 0,001\n- I₀ gesucht und vermisst: Es kürzt sich weg"
+  },
+  {
+   "id": "MGR02",
+   "titel": "Coulometrische Titration: Masse",
+   "gruppe": "Elektroanalytik",
+   "info": "SoSe 20 · Übungsblatt",
+   "text": "**Woran erkennst du es?** Konstanter Strom, Zeit bis zum Endpunkt, „elektrolytisch erzeugtes“ Reagenz.\n\n**So gehst du vor**\n\n1. **Vorstufe** finden: Welcher Stoff liefert den Titranten? Fe²⁺ aus Fe³⁺ (Katode), Br₂ aus KBr (Anode), I₂ aus KI (Anode).\n2. **Elektrodenreaktion** aufschreiben (Oxidation = Anode, Reduktion = Katode).\n3. **Sekundärreaktion** Titrant + Analyt ausgleichen.\n4. **Gesamtreaktion** = Summe, die Vorstufe fällt heraus. Daraus **z pro Analytteilchen** ablesen.\n5. $Q = I\\cdot t$ (I in A, t in s)\n6. $m = \\frac{M\\cdot Q}{z\\cdot F}$ mit F = 96 485 C/mol\n7. g in µg umrechnen: mal 10⁶\n\n**Beispiel** 25 mA, 300 s, Cr(VI) → Cr(III), z = 3: Q = 7,5 C, m = 52,00·7,5/(3·96 485) g = 1347 µg\n\n**Typische Fehler**\n\n- z der Vorstufe statt z des Analyten\n- mA nicht in A umgerechnet"
+  },
+  {
+   "id": "MGR06",
+   "titel": "Leitfähigkeitstitration zeichnen",
+   "gruppe": "Elektroanalytik",
+   "info": "in 5 von 6 Klausuren",
+   "text": "**Woran erkennst du es?** „konduktometrische Endpunktsindikation“, oft mit Λ∞-Werten.\n\n**So gehst du vor**\n\n1. Reaktionsgleichung mit **allen Ionen** aufschreiben, auch den Gegenionen.\n2. Reihenfolge: **stark vor schwach** (NaOH vor NH₃, HCl vor Essigsäure).\n3. Für jeden Bereich: Welches Ion **verschwindet**, welches **kommt dazu**?\n4. Werte vergleichen:\n   - besser leitendes Ion verschwindet → L **sinkt**\n   - schlechter leitendes Ion verschwindet → L **steigt**\n   - aus ungeladenen Molekülen werden Ionen → L **steigt**\n5. Nach dem letzten Äquivalenzpunkt: Überschuss der Maßlösung → L **steigt steil**.\n6. Achsen **L** und **V**, Knicke als Äquivalenzpunkte beschriften, jeden Bereich in einem Satz begründen.\n\n**Werte zum Merken** (S·cm²/mol): H₃O⁺ 350, OH⁻ 197, alle anderen 40–80\n\n**Beispiel Pb²⁺ mit CaCrO₄**\n\n- Λ(Pb) 74 > Λ(Ca) 52: erst leicht **fallend**, dann steil steigend\n- Λ(Pb) 52 < Λ(Ca) 74: erst leicht **steigend**, dann steil steigend, kein Minimum\n\n**Typische Fehler**\n\n- auswendig gelernte V-Kurve gezeichnet, obwohl die Zahlen vertauscht waren (1 von 3 P)\n- Begründung nur mit „Pb²⁺ wird weniger“, ohne das Ersatz-Ion zu nennen\n- Reaktionsgleichung vergessen"
+  },
+  {
+   "id": "MGR13",
+   "titel": "Leitfähigkeitskurve in 4 Schritten",
+   "gruppe": "Elektroanalytik",
+   "info": "für alle Abwandlungen",
+   "text": "**Wofür?** Jede konduktometrische Titration, auch eine, die du noch nie gesehen hast. Du brauchst keine auswendig gelernte Kurve.\n\n**Die 4 Schritte**\n\n1. **Was liegt vor, was kommt dazu?** Alle Teilchen hinschreiben, auch Gegenionen. Starke Elektrolyte als Ionen, schwache (NH₃, HAc) und Niederschläge als Ganzes.\n2. **Reihenfolge festlegen.** Stark vor schwach. So viele reagierende Stoffe in der **Probe**, so viele Knicke.\n3. **Bilanz je Bereich:** Welches Ion **verschwindet**, welches **kommt dazu**? Ausrechnen:\n   - Differenz = Λ∞(kommt) − Λ∞(geht)\n   - plus → L **steigt**, minus → L **fällt**, null → **waagerecht**\n   - Betrag groß (H₃O⁺, OH⁻ beteiligt) → steil\n4. **Nach dem letzten Knick:** Was bleibt von der Maßlösung übrig?\n   - starker Elektrolyt → L steigt steil\n   - schwacher Elektrolyt (HAc, NH₃) → L bleibt fast **waagerecht**\n\n**Schnelltabelle für Schritt 3**\n\n| Was passiert? | L |\n|---|---|\n| H₃O⁺ oder OH⁻ wird ersetzt | fällt steil |\n| ein Ion gegen ein ähnliches | fällt oder steigt leicht |\n| Molekül wird zu Ionen | steigt mäßig |\n| Ionen verschwinden ersatzlos | fällt steil, fast auf null |\n| H₃O⁺ oder OH⁻ bleibt übrig | steigt steil |\n\n**Typische Abwandlungen**\n\n- **Λ∞-Werte vertauscht oder gleich:** Immer zuerst die Differenz rechnen. 74 − 52 = +22 heißt steigen.\n- **Probe und Maßlösung vertauscht:** Dann wird oft ein **Anion** ersetzt, nicht das Kation.\n- **Schwache Säure ist ein Ion** (NH₄⁺): In ihrem Bereich entstehen keine neuen Ionen, L steigt nicht.\n- **Schwache Maßlösung:** Der steile Anstieg am Ende fehlt.\n- **Kurve gegeben:** Schritte rückwärts. Für Gehalte zählt beim zweiten Knick nur die **Differenz** der Volumina.\n\n**Beispiel** NaOH und NH₃ mit Essigsäure\n\n- Bereich 1: OH⁻ (197) → Ac⁻ (41): −156, fällt steil\n- Bereich 2: NH₃ → NH₄⁺ + Ac⁻: +115, steigt mäßig\n- Bereich 3: HAc bleibt undissoziiert: 0, waagerecht"
+  },
+  {
    "id": "MGR16",
    "titel": "Starke und schwache Elektrolyte",
    "gruppe": "Elektroanalytik",
@@ -124,11 +75,60 @@
    "text": "**Woran erkennst du es?** „Äquivalentleitfähigkeit“, „Grenzleitfähigkeit“, „stark“ und „schwach“.\n\n**Die Skizze**\n\n1. Achsen: Λ nach oben, √c nach rechts.\n2. **Stark:** fast waagerechte Gerade, sinkt leicht.\n3. **Schwach:** für c → 0 sehr steil, danach flach und tief.\n4. Beide gehen für c → 0 gegen ihr **eigenes** Λ∞ (Summe der Ionenwerte). Das des schwachen kann größer sein.\n\n**Die Begründung**\n\n| | stark | schwach |\n|---|---|---|\n| Dissoziationsgrad α | 1 bei jedem c | < 1, steigt beim Verdünnen |\n| Warum sinkt Λ? | Ionen bremsen sich | weniger Ionen pro Mol |\n| Gesetz | Kohlrausch | Ostwald |\n\n$$\\Lambda = \\Lambda_\\infty - k\\sqrt{c} \\qquad \\Lambda = \\alpha\\cdot\\Lambda_\\infty$$\n\n$$K = \\frac{\\alpha^2}{1-\\alpha}\\cdot c$$\n\n**Rechnen**\n\n1. $\\Lambda = \\kappa\\cdot1000/c$ (κ in S/cm, c in mol/L, z = 1)\n2. $\\Lambda_\\infty$ = Summe der Ionenwerte\n3. $\\alpha = \\Lambda/\\Lambda_\\infty$, nur beim **schwachen** Elektrolyten\n4. K nach Ostwald\n\n**Merksätze**\n\n- Verdünnen: Λ steigt, aber **κ sinkt**.\n- Bei kleinem α gilt $\\alpha \\approx \\sqrt{K/c}$: hundertfach verdünnt, zehnfach so stark dissoziiert.\n\n**Typische Fehler**\n\n- nur Kohlrausch und Ostwald nennen, ohne den **Dissoziationsgrad** (1 von 5 P)\n- schwachen Elektrolyten als Gerade zeichnen\n- ihn bei null beginnen lassen"
   },
   {
-   "id": "MGR17",
-   "titel": "Methode oder Gerät auswählen",
-   "gruppe": "Allgemein",
-   "info": "für Anwendungsfragen",
-   "text": "**Woran erkennst du es?** Eine Probe oder eine Aufgabe ist beschrieben, du sollst ein Gerät, einen Detektor oder eine Einstellung wählen. Oder: „Nennen Sie einen Vor- und Nachteil mit Bezug zur Gehaltsanalytik.“\n\n**So gehst du vor**\n\n1. **Anforderung herauslesen:** Spuren oder viel? Ein Element oder viele? Schnell? Vor Ort? Zerstörungsfrei?\n2. **Eigenschaft nennen**, die dazu passt.\n3. **Begründen**, woher die Eigenschaft kommt.\n4. **Preis nennen:** Was gibt man dafür auf?\n\n**Spickzettel**\n\n| Anforderung | nimm | weil |\n|---|---|---|\n| Spuren, wenige Elemente | Graphitrohr-AAS | wenig Rauschen, lange Verweilzeit |\n| viele Elemente | ICP-OES | alle werden gleichzeitig angeregt |\n| Spuren mit ICP | axial | langer Lichtweg |\n| hohe Gehalte mit ICP | radial | großer linearer Bereich |\n| immer dieselben Linien | Paschen-Runge | hohe Intensität |\n| unbekannte Proben | Echelle mit CCD | ganzes Spektrum |\n| wenige Linien (HKL) | Echelette | mehr Licht |\n| schnelle Reaktion | Diodenarray | alle λ gleichzeitig |\n| schmale Banden | Gittermonochromator | gute Auflösung |\n| Kohlenwasserstoff-Spuren | FID | sehr empfindlich |\n| H₂, N₂, CO₂ | WLD | universell |\n| schwer flüchtig, zersetzlich | HPLC | kein Verdampfen nötig |\n| Kunstwerk | µ-RFA | zerstörungsfrei, kleiner Fleck |\n\n**Antwortmuster** „Ich wähle …, weil die Probe … verlangt. … liefert das, denn … . Nachteil ist …, das stört hier nicht, weil … .“\n\n**Typische Fehler**\n\n- nur die Eigenschaft nennen, nicht den Bezug zur Probe\n- „besser“ ohne Vergleich\n- „hohe Nachweisgrenze“ für gut halten"
+   "id": "MGR03",
+   "titel": "Chromat/Dichromat: K aus E",
+   "gruppe": "UV/Vis, Monochromator",
+   "info": "SoSe 20 (6 P) · Übungsblatt",
+   "text": "**Woran erkennst du es?** Zwei absorbierende Stoffe im Gleichgewicht, eine gemessene Extinktion, ein Puffer-pH.\n\n**So gehst du vor**\n\n1. x = [CrO₄²⁻], y = [Cr₂O₇²⁻] festlegen.\n2. **Stoffbilanz:** $x + 2y = 2c_0$ (jedes K₂Cr₂O₇ bringt 2 Cr).\n3. **Lambert-Beer:** $E/d = \\varepsilon_1 x + \\varepsilon_2 y$\n4. Zwei Gleichungen, zwei Unbekannte: x aus der Bilanz einsetzen, y berechnen.\n5. $[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}$\n6. $K = \\frac{y}{x^2[\\mathrm{H_3O^+}]^2}$, Wasser weglassen, Einheit L³/mol³\n\n**Umgekehrt** (K gegeben, E gesucht): y aus dem MWG durch x ausdrücken, in die Bilanz einsetzen, quadratische Gleichung lösen.\n\n**Typische Fehler**\n\n- Faktor 2 in der Bilanz vergessen\n- Schichtdicke d nicht berücksichtigt\n- pH statt [H₃O⁺] eingesetzt"
+  },
+  {
+   "id": "MGR04",
+   "titel": "Lambert-Beer anwenden",
+   "gruppe": "UV/Vis, Monochromator",
+   "info": "Grundlage für viele Aufgaben",
+   "text": "**Formeln (auswendig)**\n\n$$E = \\varepsilon\\cdot c\\cdot d = -\\lg T \\qquad T = \\frac{I}{I_0} = 10^{-E}$$\n\n**So gehst du vor**\n\n1. Ist T gegeben? Zuerst in E umrechnen. Nur **E** ist proportional zu c.\n2. Nach der gesuchten Größe umstellen.\n3. Mehrere Stoffe: **Extinktionen addieren**. Für n Stoffe braucht man n Wellenlängen.\n4. Prüfen: c < 10⁻² mol/L?\n\n**Gilt nur, wenn:** monochromatisches Licht, kleine Konzentration, keine Wechselwirkungen, Schwächung nur durch den Analyten.\n\n**Typische Fehler**\n\n- halbe Transmission mit doppelter Extinktion verwechselt (richtig: E + 0,301)\n- große T gehört zu **kleiner** Konzentration"
+  },
+  {
+   "id": "MGR07",
+   "titel": "Photometrische Titration zeichnen",
+   "gruppe": "UV/Vis, Monochromator",
+   "info": "in 3 von 6 · immer andere Angaben",
+   "text": "**Woran erkennst du es?** Zwei Metalle (oder Säuren), „photometrische Endpunktsindikation“, Angaben wer bei λ absorbiert.\n\n**So gehst du vor**\n\n1. **Wer zuerst?** Metall mit dem **stabileren** Komplex. Bei Säuren die stärkere.\n2. **Startwert:** Absorbieren die **vorliegenden** Komplexe? Ja → Start oben. „Farblose Lösung“ → Start bei 0.\n3. **Bereich 1 und 2:** Produkt minus Edukt anschauen:\n   - absorbierendes Edukt verschwindet → E **fällt** (stark absorbierend = steil)\n   - absorbierendes Produkt entsteht → E **steigt**\n   - weder noch → waagerecht\n4. **Bereich 3:** nach dem 2. Endpunkt **waagerecht**.\n5. Achsen **E (λ)** und **V**, beide Knicke mit dem Metall beschriften, einen Satz pro Bereich.\n\n**Die vier Fälle (Bi zuerst)**\n\n| Was absorbiert? | Verlauf |\n|---|---|\n| vorliegend Cu stark, Bi schwach | leicht fallend, steil fallend, 0 |\n| vorliegend Bi stark, Cu schwach | steil fallend, leicht fallend, 0 |\n| entstehend Bi stark, Cu schwach | steil steigend, leicht steigend, konstant |\n| entstehend nur Cu stark | 0, steil steigend, konstant |\n\n**Typische Fehler**\n\n- „vorliegend“ und „entstehend“ überlesen\n- waagerechter Teil am Ende fehlt\n- keine Begründung"
+  },
+  {
+   "id": "MGR12",
+   "titel": "Auflösung von Gittern",
+   "gruppe": "UV/Vis, Monochromator",
+   "info": "WiSe 25/26 (8 P)",
+   "text": "**Definition in Worten:** kleinster Wellenlängenunterschied zweier Linien, die man noch getrennt erkennt.\n\n$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N$$\n\n**So gehst du vor**\n\n1. Nötig: $R = \\lambda/\\Delta\\lambda$ aus den beiden Linien\n2. Vorhanden: $N$ = Striche pro mm mal beleuchtete Breite, dann mal Ordnung n\n3. Vergleichen\n\n**Echelle:** Ordnung aus $n\\lambda = 2d\\sin\\alpha$, d = 1/Strichzahl pro mm\n\n| | Echelette | Echelle |\n|---|---|---|\n| Striche | viele | wenige |\n| Blazewinkel | klein | groß |\n| Ordnung | 1 | ca. 75 |\n| Auflösung | kleiner | ca. 10× größer |\n| Intensität | höher | geringer |\n\n**Typische Fehler**\n\n- Auflösung mit Dispersion verwechselt\n- Strichzahlen vertauscht"
+  },
+  {
+   "id": "MGR08",
+   "titel": "BET: Oberfläche berechnen",
+   "gruppe": "Chromatographie, BET",
+   "info": "in 3 von 6 Klausuren",
+   "text": "**Woran erkennst du es?** Isotherme V(ads) gegen p/p₀, Frage nach dem Punkt für die Oberfläche.\n\n**So gehst du vor**\n\n1. **Punkt einzeichnen:** Ende des ersten steilen Anstiegs (Punkt B, p/p₀ ≈ 0,1). Dort ist die **Monoschicht** voll.\n2. **BET-Gerade:** $\\frac{p}{V_\\mathrm{ads}(p_0-p)}$ gegen $p/p_0$ im Bereich **0,05 bis 0,35**\n3. $V_m = \\frac{1}{\\text{Steigung} + \\text{Achsenabschnitt}}$\n4. $n_m = \\frac{p V_m}{R T}$ (bei Normvolumen: durch 22 414 cm³/mol teilen)\n5. $A = n_m\\cdot N_A\\cdot\\sigma$, σ(N₂) = 16,4 Å² = 1,64·10⁻¹⁹ m²\n6. durch die Einwaage teilen: m²/g\n\n**Adsorbierte Menge aus der Apparatur**\n\n$$n_\\mathrm{ads} = \\frac{p_1 V_\\mathrm{II}}{R T} - \\frac{p_2 (V_\\mathrm{I}+V_\\mathrm{II})}{R T}$$\n\n**Hysterese:** Kapillarkondensation → **Mesoporen (2–50 nm)** → Porengröße, Verteilung, Form\n\n**Typische Fehler**\n\n- Plateau oben statt Punkt B markiert\n- Å² falsch umgerechnet (1 Å² = 10⁻²⁰ m²)\n- bei p₂ nur ein Volumen eingesetzt"
+  },
+  {
+   "id": "MGR10",
+   "titel": "Van-Deemter-Kurve",
+   "gruppe": "Chromatographie, BET",
+   "info": "in den letzten 2 Klausuren",
+   "text": "**Woran erkennst du es?** „optimale Fließgeschwindigkeit“, „Trennleistung“, Kapillarsäule.\n\n**So gehst du vor**\n\n1. Maß nennen: **theoretische Bodenhöhe H**, klein = gut.\n2. Diagramm: H gegen v. Einzeln einzeichnen: **B/v** (fallend), **C·v** (steigende Gerade), **Summe** mit Minimum.\n3. Erklären: B = Longitudinaldiffusion (Rückdiffusion bei langsamem Gas). C = Massentransfer (zu wenig Wechselwirkung bei schnellem Gas).\n4. **A (Wirbelstromdiffusion) nur bei gepackten Säulen.** Bei der Kapillarsäule A = 0 dazuschreiben.\n5. $v_\\mathrm{opt}$ am **Minimum der Summenkurve** ablesen.\n\n**Rechnen**\n\n$$v_\\mathrm{opt} = \\sqrt{B/C}$$\n\n$$H_\\mathrm{min} = A + 2\\sqrt{B\\,C}$$\n\n$$N = \\frac{L}{H}$$\n\n**Typische Fehler**\n\n- „Massentransfer nimmt mit v ab“ (er nimmt **zu**)\n- nicht gesagt, welche Kurve das Minimum hat"
+  },
+  {
+   "id": "MGR09",
+   "titel": "Nachweisgrenze",
+   "gruppe": "Atomspektrometrie",
+   "info": "Definition in 3 von 6 Klausuren",
+   "text": "**Definition:** kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet.\n\n$$I_\\mathrm{NWG} = I_0 + 3\\sigma \\qquad c_\\mathrm{NWG} = \\frac{3\\sigma}{m}$$\n\n**Rechnen**\n\n1. Blindwerte: Mittelwert $I_0$ und Standardabweichung σ (Taste $\\sigma_{n-1}$)\n2. 3σ durch die Steigung m der Kalibriergeraden teilen\n\n**Warum G-AAS besser als ICP-OES?** (Konzentration in der Gasphase gleich)\n\n1. Rauschen: thermische Anregung, Boltzmann, Temperaturschwankungen bei der ICP-OES\n2. Signal: Echelle-Gitter hat wenig Intensität, Echelette-Gitter mehr\n\n**Typische Fehler**\n\n- I₀ beim Umrechnen in c nicht abgezogen\n- „gute Nachweisgrenze“ mit „hoher Nachweisgrenze“ verwechselt"
+  },
+  {
+   "id": "MGR11",
+   "titel": "Boltzmann-Verteilung anwenden",
+   "gruppe": "Atomspektrometrie",
+   "info": "Argument in 4 Klausurfragen",
+   "text": "$$\\frac{N_i}{N_0} = \\frac{p_i}{p_0}\\cdot e^{-\\frac{\\Delta E}{kT}} \\qquad \\Delta E = \\frac{hc}{\\lambda}$$\n\n**Als Begründung brauchst du sie bei**\n\n- Flamme als Strahlungsquelle: T niedrig → kaum angeregte Atome → zu wenig Intensität\n- Emission und Flammeninstabilität: exponentiell von T abhängig\n- Nachweisgrenze ICP-OES: Temperaturschwankung → Rauschen\n- AAS dagegen: fast alle Atome im Grundzustand → stabil\n\n**Rechnen**\n\n1. λ in m, $\\Delta E = hc/\\lambda$ in J\n2. **T in Kelvin**\n3. Exponent ausrechnen, dann mal $p_i/p_0$\n\n**Konstanten:** h = 6,626·10⁻³⁴ J·s, c = 2,998·10⁸ m/s, k = 1,381·10⁻²³ J/K\n\n**Typische Fehler**\n\n- °C statt K\n- Minuszeichen vergessen (Ergebnis muss unter 1 liegen, solange T nicht extrem ist)"
   }
  ]
 }

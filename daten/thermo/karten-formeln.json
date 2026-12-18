@@ -1,8 +1,8 @@
 {
  "art": "karten",
  "id": "thermo-formeln",
- "name": "Formeln mit Gültigkeit",
- "reihenfolge": 4,
+ "name": "Formeln",
+ "reihenfolge": 3,
  "standard": true,
  "karten": [
   {

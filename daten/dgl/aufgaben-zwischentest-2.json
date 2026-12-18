@@ -1,7 +1,7 @@
 {
  "art": "aufgaben",
  "id": "dgl-zwischentest-2",
- "name": "Zwischentest: Laplace & mehr",
+ "name": "Zwischentest 2: Laplace",
  "reihenfolge": 2,
  "typen": [
   {
@@ -505,6 +505,1187 @@
       {
        "titel": "In 60 Sekunden",
        "text": "Addieren, abziehen, integrieren, mit den Basislösungen malnehmen.\n\n**Typischer Fehler:** nach dem Integrieren aufhören und $(e^{t},\\frac13e^{3t})$ als $\\vec x_p$ eintragen. Das sind erst $c_1$ und $c_2$."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DZ24",
+   "titel": "Typ erkennen",
+   "gruppe": "Querbeet VL 1–7",
+   "info": "1 P · VL 1–4, 6",
+   "rezept": "DR01",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Standard",
+     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=t^{2}x+1?$$",
+     "auswahl": [
+      "linear",
+      "linear und homogen",
+      "separabel",
+      "autonom"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "linear",
+     "loesung": [
+      {
+       "titel": "Linear?",
+       "text": "$x$ kommt nur in der ersten Potenz vor, nicht in einer Funktion und nicht mal $x'$. Dass $t$ quadratisch auftaucht, ist egal. Also linear: $x'=a(t)\\,x+b(t)$ mit $a=t^2$, $b=1$."
+      },
+      {
+       "titel": "Homogen?",
+       "text": "Nein, $b(t)=1\\neq0$. Schnelltest: $x=0$ löst die DGL nicht."
+      },
+      {
+       "titel": "Separabel, autonom?",
+       "text": "$t^2x+1$ lässt sich nicht als $f(t)\\cdot g(x)$ schreiben, die $+1$ stört. Autonom hieße: rechts kommt kein $t$ vor. Hier schon."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Vier Fragen: $x$ nur linear? Ohne Rest? Als Produkt schreibbar? Ohne $t$?"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mehrere Eigenschaften zugleich",
+     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=tx?$$",
+     "auswahl": [
+      "linear",
+      "linear und homogen",
+      "separabel",
+      "autonom"
+     ],
+     "richtig": [
+      0,
+      1,
+      2
+     ],
+     "ergebnis": "- linear\n- linear und homogen\n- separabel",
+     "loesung": [
+      {
+       "titel": "Linear und homogen",
+       "text": "$x'=a(t)\\,x$ mit $a(t)=t$, ohne Störfunktion."
+      },
+      {
+       "titel": "Separabel",
+       "text": "$f(t)=t$ mal $g(x)=x$. Jede homogene lineare DGL 1. Ordnung ist auch separabel. Du hast die Wahl, $e^{A(t)}$ ist der schnellere Weg."
+      },
+      {
+       "titel": "Autonom",
+       "text": "Nein, $t$ steht ausdrücklich rechts."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$x'=a(t)x$ ist immer linear, homogen und separabel."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Autonom, aber nicht linear",
+     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=x^{2}+1?$$",
+     "auswahl": [
+      "linear",
+      "linear und homogen",
+      "separabel",
+      "autonom"
+     ],
+     "richtig": [
+      2,
+      3
+     ],
+     "ergebnis": "- separabel\n- autonom",
+     "loesung": [
+      {
+       "titel": "Linear?",
+       "text": "Nein, $x^2$ macht sie nichtlinear."
+      },
+      {
+       "titel": "Separabel und autonom",
+       "text": "Rechts steht kein $t$: autonom. Und dann ist sie mit $f(t)=1$, $g(x)=x^2+1$ auch separabel. Jede autonome DGL 1. Ordnung ist separabel."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Kein $t$ rechts: autonom und separabel auf einen Schlag.\n\n**Typischer Fehler:** autonom mit homogen verwechseln. Homogen gibt es nur bei linearen DGL."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Summe im Exponenten ist ein Produkt",
+     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=e^{t+x}?$$",
+     "auswahl": [
+      "linear",
+      "linear und homogen",
+      "separabel",
+      "autonom"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "separabel",
+     "loesung": [
+      {
+       "titel": "Umformen",
+       "text": "$e^{t+x}=e^{t}\\,e^{x}$, also $f(t)=e^{t}$ und $g(x)=e^{x}$: separabel."
+      },
+      {
+       "titel": "Linear?",
+       "text": "Nein, $x$ steht im Exponenten."
+      },
+      {
+       "titel": "Vergleich",
+       "text": "$x'=t+x$ dagegen ist linear, aber nicht separabel. Die Summe muss im Exponenten stehen."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Potenzgesetze zuerst, dann urteilen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Konstante Koeffizienten: drei Treffer",
+     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=3x+2?$$",
+     "auswahl": [
+      "linear",
+      "linear und homogen",
+      "separabel",
+      "autonom"
+     ],
+     "richtig": [
+      0,
+      2,
+      3
+     ],
+     "ergebnis": "- linear\n- separabel\n- autonom",
+     "loesung": [
+      {
+       "titel": "Linear",
+       "text": "$a=3$, $b=2$. Wegen $b\\neq0$ nicht homogen."
+      },
+      {
+       "titel": "Separabel",
+       "text": "Ja, mit $f(t)=1$ und $g(x)=3x+2$. Das übersieht man leicht, weil da ein Plus steht. Das Plus stört nur, wenn auch $t$ beteiligt ist."
+      },
+      {
+       "titel": "Autonom",
+       "text": "Ja, rechts steht kein $t$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Nur Zahlen und $x$ rechts: autonom, damit separabel. Linear zusätzlich, wenn $x$ in der ersten Potenz steht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Erst ausklammern",
+     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=tx+t?$$",
+     "auswahl": [
+      "linear",
+      "linear und homogen",
+      "separabel",
+      "autonom"
+     ],
+     "richtig": [
+      0,
+      2
+     ],
+     "ergebnis": "- linear\n- separabel",
+     "loesung": [
+      {
+       "titel": "Ausklammern",
+       "text": "$tx+t=t(x+1)$. Also $f(t)=t$, $g(x)=x+1$: separabel."
+      },
+      {
+       "titel": "Linear",
+       "text": "Ja, $a(t)=t$, $b(t)=t$. Nicht homogen, denn $x=0$ ist keine Lösung. Die konstante Lösung ist $x=-1$."
+      },
+      {
+       "titel": "Welcher Weg ist kürzer?",
+       "text": "Trennung: $x+1=Ce^{t^2/2}$, also $x=Ce^{t^2/2}-1$. Mit Variation der Konstanten kommt dasselbe heraus, aber mit einem Integral mehr."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Kommt ein Faktor in allen Summanden vor, klammere ihn aus, bevor du „nicht separabel“ sagst."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Ordnung ablesen",
+     "aufgabe": "Was stimmt für\n\n$$(x'')^3+x^4x'=t^5?$$",
+     "auswahl": [
+      "Ordnung 5, nichtlinear",
+      "Ordnung 3, nichtlinear",
+      "Ordnung 2, nichtlinear",
+      "Ordnung 2, linear"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "Ordnung 2, nichtlinear",
+     "loesung": [
+      {
+       "titel": "Ordnung",
+       "text": "Die Ordnung ist die **höchste Ableitung**, die vorkommt. Das ist $x''$, also Ordnung 2. Die Potenzen 3, 4 und 5 spielen keine Rolle."
+      },
+      {
+       "titel": "Linear?",
+       "text": "Nein, wegen $(x'')^3$ und wegen $x^4x'$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Striche zählen, nicht Exponenten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Linear trotz t-Koeffizienten",
+     "aufgabe": "Was stimmt für\n\n$$t^2x''+e^{t}x'+\\sin(t)\\,x=\\ln(t)?$$",
+     "auswahl": [
+      "2. Ordnung, nichtlinear",
+      "1. Ordnung, linear, inhomogen",
+      "2. Ordnung, linear, inhomogen",
+      "2. Ordnung, linear, homogen"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "2. Ordnung, linear, inhomogen",
+     "loesung": [
+      {
+       "titel": "Linear?",
+       "text": "Entscheidend ist nur, wie $x,\\ x',\\ x''$ auftreten: jeweils in erster Potenz, nicht miteinander multipliziert. Die Koeffizienten dürfen beliebig von $t$ abhängen. Also **linear**."
+      },
+      {
+       "titel": "Homogen?",
+       "text": "Rechts steht $\\ln(t)$, ein Term ohne $x$. Also **inhomogen**."
+      },
+      {
+       "titel": "Achtung bei der Methode",
+       "text": "Der Ansatz $e^{\\lambda t}$ funktioniert hier nicht, weil die Koeffizienten nicht konstant sind."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Deck die Funktionen von $t$ gedanklich ab. Bleibt Zahl mal $x$, $x'$, $x''$, ist es linear.\n\n**Typischer Fehler:** wegen $\\sin(t)$ oder $t^2$ „nichtlinear“ sagen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Welche ist separabel?",
+     "aufgabe": "Welche dieser DGL ist separabel?",
+     "auswahl": [
+      "$x'=e^{t-x}$",
+      "$x'=t+x$",
+      "$x'=\\sin(tx)$",
+      "$x'=t^2+x^2$"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "$x'=e^{t-x}$",
+     "loesung": [
+      {
+       "titel": "Ziel",
+       "text": "Rechte Seite als Produkt $f(t)\\cdot g(x)$ schreiben."
+      },
+      {
+       "titel": "Durchgehen",
+       "text": "$e^{t-x}=e^{t}\\cdot e^{-x}$: geht. $t+x$ und $t^2+x^2$ sind echte Summen: geht nicht. $\\sin(tx)$: das Produkt steht **in** der Funktion, $\\sin(tx)\\neq\\sin(t)\\sin(x)$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Nur Exponentialfunktionen machen aus einer Summe ein Produkt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Welche ist linear?",
+     "aufgabe": "Welche dieser DGL ist linear?",
+     "auswahl": [
+      "$x'=\\sqrt{x}$",
+      "$x'=t\\sin(x)$",
+      "$x'=t^3x+e^{t^2}$",
+      "$x''=x\\,x'$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$x'=t^3x+e^{t^2}$",
+     "loesung": [
+      {
+       "titel": "Prüfen",
+       "text": "$x'=t^3x+e^{t^2}$ hat die Form $a(t)\\,x+b(t)$: linear, so wild die Koeffizienten auch aussehen."
+      },
+      {
+       "titel": "Die anderen",
+       "text": "$t\\sin(x)$: $x$ steckt im Sinus. $x''=x\\,x'$: Produkt aus $x$ und $x'$. $\\sqrt x$: $x$ in der Potenz $\\frac12$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Nur auf $x$ und seine Ableitungen achten, nicht auf $t$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Wo gilt die Superposition?",
+     "aufgabe": "Für welche DGL ist mit zwei Lösungen $x_1$, $x_2$ auch immer $x_1+x_2$ eine Lösung?",
+     "auswahl": [
+      "$x''+x=1$",
+      "$x''+\\sin(x)=0$",
+      "$x''+t^2x=0$",
+      "$x'=x^2$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$x''+t^2x=0$",
+     "loesung": [
+      {
+       "titel": "Bedingung",
+       "text": "Superposition gilt genau bei **linearen homogenen** DGL."
+      },
+      {
+       "titel": "Durchgehen",
+       "text": "$x''+t^2x=0$ ist linear und homogen: passt. $x''+x=1$: Die Summe löst $x''+x=2$, nicht die ursprüngliche DGL. $x'=x^2$: $(x_1+x_2)^2\\neq x_1^2+x_2^2$. $x''+\\sin(x)=0$ ist ebenfalls nichtlinear."
+      },
+      {
+       "titel": "Verwandte Regel",
+       "text": "Bei einer inhomogenen linearen DGL löst die **Differenz** zweier Lösungen die homogene DGL."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Test: Ist $x=0$ Lösung und ist die DGL linear?"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Pendel-DGL einordnen",
+     "aufgabe": "Was stimmt für $x''+\\sin(x)=0$?",
+     "auswahl": [
+      "nicht autonom, nichtlinear, 2. Ordnung",
+      "autonom, nichtlinear, 1. Ordnung",
+      "autonom, nichtlinear, 2. Ordnung",
+      "autonom, linear, 2. Ordnung"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "autonom, nichtlinear, 2. Ordnung",
+     "loesung": [
+      {
+       "titel": "Autonom?",
+       "text": "$t$ kommt nicht ausdrücklich vor (dass $x$ von $t$ abhängt, zählt nicht). Also autonom."
+      },
+      {
+       "titel": "Linear?",
+       "text": "Nein, $x$ steckt im Sinus. Für kleine Winkel ersetzt man $\\sin(x)\\approx x$, dann wird daraus die lineare DGL $x''+x=0$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$t$ suchen, dann schauen, ob $x$ in einer Funktion steckt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Passende Methode wählen",
+     "aufgabe": "Welcher Weg führt bei\n\n$$x'=\\frac2t\\,x+\\cos(t),\\qquad t>0$$\n\nzum Ziel?",
+     "auswahl": [
+      "Faktor $\\frac2t$ als Eigenwert behandeln",
+      "Trennung der Variablen",
+      "homogen lösen, dann Variation der Konstanten",
+      "Ansatz $x=e^{\\lambda t}$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "homogen lösen, dann Variation der Konstanten",
+     "loesung": [
+      {
+       "titel": "Einordnen",
+       "text": "Linear mit $a(t)=\\frac2t$ und $b(t)=\\cos(t)$. Nicht separabel (Summe), Koeffizient nicht konstant."
+      },
+      {
+       "titel": "Methoden prüfen",
+       "text": "Trennung der Variablen geht nur bei $f(t)g(x)$. Ansatz $e^{\\lambda t}$ und Eigenwerte gehen nur bei konstanten Koeffizienten. Variation der Konstanten geht bei **jeder** linearen DGL."
+      },
+      {
+       "titel": "Start der Rechnung",
+       "text": "$x_h=C\\,t^2$, dann $C'(t)=\\frac{\\cos t}{t^2}$. Das Integral ist hier unschön, aber der Weg stimmt."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Linear, aber Koeffizient hängt von $t$ ab: Variation der Konstanten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wann klappt der Ansatz e^(λt)?",
+     "aufgabe": "Bei welcher DGL führt der Ansatz $x=e^{\\lambda t}$ auf ein charakteristisches Polynom?",
+     "auswahl": [
+      "$x''+\\frac1t\\,x'=0$",
+      "$x''+3x'+2x=0$",
+      "$x''+x^2=0$",
+      "$x''+t\\,x=0$"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "$x''+3x'+2x=0$",
+     "loesung": [
+      {
+       "titel": "Bedingung",
+       "text": "Linear, homogen, **konstante** Koeffizienten. Dann kürzt sich $e^{\\lambda t}$ aus jeder Ableitung heraus, und übrig bleibt ein Polynom in $\\lambda$ ohne $t$."
+      },
+      {
+       "titel": "Durchgehen",
+       "text": "$x''+3x'+2x=0$: $\\lambda^2+3\\lambda+2=0$. Bei $x''+t\\,x=0$ und $x''+\\frac1tx'=0$ bleibt ein $t$ stehen. $x''+x^2=0$ ist nichtlinear, $e^{2\\lambda t}$ kürzt sich nicht."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Nur Zahlen vor $x$, $x'$, $x''$ und rechts null."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Richtungsfeld zuordnen: x' = t",
+     "aufgabe": "Welches Richtungsfeld gehört zur DGL $x'=t$?\n\n![Vier Richtungsfelder A bis D, waagrecht t, senkrecht x](img/zt2-vier-felder.svg)",
+     "auswahl": [
+      "Feld A",
+      "Feld B",
+      "Feld C",
+      "Feld D"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Feld B",
+     "loesung": [
+      {
+       "titel": "Was ein Strich bedeutet",
+       "text": "Im Punkt $(t,x)$ hat der Strich die Steigung $x'=G(t,x)$. Eine Lösung läuft überall in Strichrichtung."
+      },
+      {
+       "titel": "Wovon hängt die Steigung ab?",
+       "text": "Bei $x'=t$ nur von $t$, nicht von $x$. Also sind alle Striche **übereinander** (in einer Spalte) gleich. Das gibt es nur in Feld B."
+      },
+      {
+       "titel": "Kontrolle",
+       "text": "Bei $t=0$ ist die Steigung 0: Die mittlere Spalte ist waagrecht. Links davon fällt es, rechts steigt es. Die Lösungen sind Parabeln $\\frac{t^2}{2}+C$."
+      },
+      {
+       "titel": "Die anderen Felder",
+       "text": "In A, C und D sind die Striche **nebeneinander** (in einer Zeile) gleich. Dort hängt die Steigung nur von $x$ ab, die DGL ist autonom."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Spalten gleich: nur $t$. Zeilen gleich: nur $x$ (autonom). Dann die waagrechten Striche suchen.\n\n**Typischer Fehler:** A wählen, weil die Steigung dort nach oben zunimmt. Das ist $x'=x$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Vom Richtungsfeld zur DGL",
+     "aufgabe": "Zu welcher DGL gehört **Feld C**?\n\n![Vier Richtungsfelder A bis D, waagrecht t, senkrecht x](img/zt2-vier-felder.svg)",
+     "auswahl": [
+      "$x'=2-x$",
+      "$x'=t(2-t)$",
+      "$x'=x(2-x)$",
+      "$x'=x(x-2)$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$x'=x(2-x)$",
+     "loesung": [
+      {
+       "titel": "Zeilen oder Spalten?",
+       "text": "In Feld C sind alle Striche einer Zeile gleich. Die Steigung hängt nur von $x$ ab. Damit fällt $x'=t(2-t)$ weg, dort wären die Spalten gleich."
+      },
+      {
+       "titel": "Waagrechte Striche",
+       "text": "Waagrecht heißt $x'=0$. Das ist bei $x=0$ **und** bei $x=2$ der Fall. Das sind die konstanten Lösungen. $x'=2-x$ hätte nur die eine bei $x=2$."
+      },
+      {
+       "titel": "Vorzeichen dazwischen",
+       "text": "Bei $x=1$ zeigen die Striche nach oben, also $x'>0$. $x(2-x)$ gibt dort $+1$, $x(x-2)$ gibt $-1$. Richtig ist $x'=x(2-x)$."
+      },
+      {
+       "titel": "Was man noch abliest",
+       "text": "Von unten und oben läuft alles auf $x=2$ zu (asymptotisch stabil) und von $x=0$ weg (instabil). Das ist die logistische DGL mit Kapazität 2."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Drei Blicke: Zeilen oder Spalten, waagrechte Reihen, Vorzeichen in einem Testpunkt.\n\n**Typischer Fehler:** nur die Nullstellen prüfen und das Vorzeichen vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Wo entsteht ein Faktor t?",
+     "aufgabe": "In welchen Fällen kommt $t\\,e^{2t}$ in der allgemeinen Lösung bzw. im Ergebnis vor?",
+     "auswahl": [
+      "$\\vec x'=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}\\vec x$",
+      "$\\vec x'=\\begin{pmatrix}2&0\\\\0&2\\end{pmatrix}\\vec x$",
+      "$x''-4x'+4x=0$",
+      "$x'=2x+e^{2t}$",
+      "$\\mathcal{L}^{-1}\\left[\\frac{1}{(s-2)^2}\\right]$",
+      "$x'=2x+e^{t}$"
+     ],
+     "richtig": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "ergebnis": "- $\\vec x'=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}\\vec x$\n- $x''-4x'+4x=0$\n- $x'=2x+e^{2t}$\n- $\\mathcal{L}^{-1}\\left[\\frac{1}{(s-2)^2}\\right]$",
+     "loesung": [
+      {
+       "titel": "Ein Prinzip an vier Stellen",
+       "text": "Ein Faktor $t$ taucht auf, wenn dieselbe e-Funktion **doppelt** gebraucht wird, aber eine zweite unabhängige Lösung fehlt."
+      },
+      {
+       "titel": "Hier ist er dabei",
+       "text": "- $x''-4x'+4x=0$: $(\\lambda-2)^2=0$, doppelte Nullstelle.\n- $x'=2x+e^{2t}$: Die Störung ist selbst homogene Lösung, **Resonanz**.\n- $\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}$: doppelter Eigenwert mit nur einem Eigenvektor, **Hauptvektor**.\n- $\\frac{1}{(s-2)^2}$: **doppelter Pol**."
+      },
+      {
+       "titel": "Hier nicht",
+       "text": "- $\\begin{pmatrix}2&0\\\\0&2\\end{pmatrix}$: auch doppelter Eigenwert, aber es gibt zwei Eigenvektoren. Es fehlt nichts, also kein $t$.\n- $x'=2x+e^{t}$: Der Exponent 1 ist nicht 2, keine Resonanz. Die Lösung ist $Ce^{2t}-e^{t}$."
+      },
+      {
+       "titel": "Warum das alles dasselbe ist",
+       "text": "$x'=2x+e^{2t}$ mit $x(0)=0$ gibt im Bildbereich $\\frac{1}{(s-2)^2}$. Und $x''-4x'+4x=0$ als System geschrieben hat eine Matrix mit doppeltem Eigenwert 2 und nur einem Eigenvektor. Es ist viermal dieselbe Situation in anderer Schreibweise."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Doppelt **und** zu wenig unabhängige Lösungen: Faktor $t$.\n\n**Typischer Fehler:** bei jedem doppelten Eigenwert ein $t$ schreiben. Bei $2I$ ist das falsch."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DZ25",
+   "titel": "Logistik und Räuber-Beute",
+   "gruppe": "Querbeet VL 1–7",
+   "info": "1 P · VL 2, 7",
+   "rezept": "DR18",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Standard",
+     "aufgabe": "Für $y'=y(6-2y)$ und $y(0)=1$: Welchem Wert nähert sich $y(t)$ für $t\\to\\infty$?",
+     "ergebnis": "$3$\n\nEingabe: `3`",
+     "loesung": [
+      {
+       "titel": "Konstante Lösungen",
+       "text": "$y(6-2y)=0$ gibt $y=0$ und $y=3$."
+      },
+      {
+       "titel": "Wohin geht es?",
+       "text": "Für $0<y<3$ ist $y'>0$: $y$ wächst. Über 3 wird $y'<0$. Also läuft jede Lösung mit $y(0)>0$ gegen 3, die **Kapazität** $\\frac ab$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Klammer null setzen: $y=\\frac ab=\\frac62$.\n\n**Typischer Fehler:** den Startwert einrechnen wollen. Er bestimmt nur, wie lange es dauert."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wann ist das Wachstum am größten?",
+     "aufgabe": "Eine Population erfüllt $y'=y\\left(4-\\frac12y\\right)$. Bei welchem Bestand $y$ ist die Wachstumsrate $y'$ am größten?",
+     "ergebnis": "$y=4$\n\nEingabe: `4`",
+     "loesung": [
+      {
+       "titel": "Rate als Funktion von y",
+       "text": "$g(y)=4y-\\frac12y^2$ ist eine nach unten offene Parabel. Gesucht ist ihr Scheitel."
+      },
+      {
+       "titel": "Ableiten",
+       "text": "$g'(y)=4-y=0$, also $y=4$. Die Rate dort ist $g(4)=16-8=8$."
+      },
+      {
+       "titel": "Merken",
+       "text": "Die Nullstellen sind $0$ und $\\frac ab=8$. Der Scheitel liegt genau in der Mitte, bei $\\frac{a}{2b}$, der **halben Kapazität**. Dort hat die S-Kurve ihren Wendepunkt."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Kapazität ausrechnen und halbieren.\n\n**Typischer Fehler:** die Kapazität 8 angeben. Dort ist das Wachstum null."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "GGP des Räuber-Beute-Modells",
+     "aufgabe": "Bestimme den Gleichgewichtspunkt mit $x>0$, $y>0$ von\n\n$$\\begin{aligned}x'&=6x-2xy\\\\y'&=3xy-12y\\end{aligned}$$",
+     "ergebnis": "$(4,\\,3)$\n\nEingabe: `4` und `3`",
+     "loesung": [
+      {
+       "titel": "Ausklammern",
+       "text": "$x(6-2y)=0$ und $y(3x-12)=0$. Wegen $x,y>0$ müssen die Klammern null sein."
+      },
+      {
+       "titel": "Lösen",
+       "text": "$y=\\frac62=3$ und $x=\\frac{12}{3}=4$."
+      },
+      {
+       "titel": "Merken",
+       "text": "$(\\frac dc,\\frac ab)$: Die **Beute**-Zahl im Gleichgewicht hängt nur von den Räuber-Koeffizienten ab und umgekehrt."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Aus der $x$-Gleichung kommt $y$, aus der $y$-Gleichung kommt $x$.\n\n**Typischer Fehler:** die Koordinaten vertauschen und $(3,4)$ eintragen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zeitliches Mittel über eine Periode",
+     "aufgabe": "Im Modell\n\n$$\\begin{aligned}x'&=5x-xy\\\\y'&=2xy-6y\\end{aligned}$$\n\nschwingen Beute $x$ und Räuber $y$ periodisch. Wie groß ist das zeitliche Mittel der Beute über eine Periode?",
+     "ergebnis": "$3$\n\nEingabe: `3`",
+     "loesung": [
+      {
+       "titel": "Satz",
+       "text": "Die Mittelwerte über eine Periode sind genau die Koordinaten des Gleichgewichtspunkts, egal wo die Lösung startet."
+      },
+      {
+       "titel": "Warum?",
+       "text": "Teile die Räuber-Gleichung durch $y$: $\\frac{y'}{y}=2x-6$. Links steht $(\\ln y)'$. Über eine Periode integriert gibt das 0, weil $y$ zum Startwert zurückkehrt. Also ist das Mittel von $2x-6$ null, das Mittel von $x$ ist $3$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "GGP ausrechnen: $(\\frac62,5)=(3,5)$. Beute ist die erste Koordinate."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Gift wirkt auf beide: Mittelwerte",
+     "aufgabe": "Das Modell $x'=6x-2xy$, $y'=3xy-12y$ ($x$ Beute, $y$ Räuber) wird durch ein Gift verändert, das beide Arten mit der Rate $\\varepsilon=3$ tötet. Wie lauten die neuen Mittelwerte?",
+     "ergebnis": "Beute $5$, Räuber $\\frac32$\n\nEingabe: `5` und `3/2`",
+     "loesung": [
+      {
+       "titel": "Neues System",
+       "text": "Von beiden Gleichungen wird $3x$ bzw. $3y$ abgezogen:\n\n$$\\begin{aligned}x'&=3x-2xy\\\\y'&=3xy-15y\\end{aligned}$$\n\n$a$ wird kleiner ($6-3$), $d$ wird größer ($12+3$)."
+      },
+      {
+       "titel": "Neuer GGP",
+       "text": "$x=\\frac{15}{3}=5$ und $y=\\frac32$."
+      },
+      {
+       "titel": "Deutung",
+       "text": "Vorher war es $(4,3)$. Das Gift **hilft** im Mittel der Beute und trifft die Räuber doppelt. Das ist das bekannte Paradox bei Insektiziden."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$\\left(\\frac{d+\\varepsilon}{c},\\ \\frac{a-\\varepsilon}{b}\\right)$.\n\n**Typischer Fehler:** $\\varepsilon$ bei beiden abziehen: $\\frac{12-3}{3}=3$ ist falsch, weil $-12y-3y=-15y$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Erhaltungsgröße: Vorfaktoren der ln",
+     "aufgabe": "Für $x'=2x-xy$, $y'=3xy-4y$ ist\n\n$$E(x,y)=\\alpha\\ln x+\\beta\\ln y-3x-y$$\n\neine Erhaltungsgröße. Bestimme $\\alpha$ und $\\beta$.",
+     "ergebnis": "$\\alpha=4,\\ \\beta=2$\n\nEingabe: `4` und `2`",
+     "loesung": [
+      {
+       "titel": "Bedingung",
+       "text": "$E$ bleibt entlang der Lösungen gleich: $E_x\\cdot x'+E_y\\cdot y'=0$."
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$E_x=\\frac\\alpha x-3$, $E_y=\\frac\\beta y-1$:\n\n$$\\begin{aligned}&\\left(\\tfrac\\alpha x-3\\right)x(2-y)\\\\+&\\left(\\tfrac\\beta y-1\\right)y(3x-4)=0\\end{aligned}$$\n\nAlso $(\\alpha-3x)(2-y)+(\\beta-y)(3x-4)=0$."
+      },
+      {
+       "titel": "Ablesen",
+       "text": "Mit $\\alpha=4$ und $\\beta=2$ steht da $-(3x-4)(2-y)+(2-y)(3x-4)=0$. Passt für alle $x,y$."
+      },
+      {
+       "titel": "Merken",
+       "text": "$E=d\\ln x+a\\ln y-c\\,x-b\\,y$: Vor $\\ln x$ steht der Sterbefaktor der Räuber, vor $\\ln y$ der Wachstumsfaktor der Beute."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$\\alpha=d$, $\\beta=a$. Über Kreuz ablesen.\n\n**Typischer Fehler:** $\\alpha=2$, $\\beta=4$: nicht über Kreuz gelesen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Start über der Kapazität",
+     "aufgabe": "Wie verhält sich die Lösung von $y'=y(6-2y)$ mit $y(0)=10$ für $t\\ge0$?",
+     "auswahl": [
+      "fällt monoton gegen 0",
+      "schwingt um 3 herum",
+      "wächst unbegrenzt",
+      "fällt monoton gegen 3"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "fällt monoton gegen 3",
+     "loesung": [
+      {
+       "titel": "Vorzeichen von y'",
+       "text": "Die Kapazität ist 3. Bei $y=10$ ist $y'=10\\cdot(6-20)=-140<0$: $y$ fällt."
+      },
+      {
+       "titel": "Wie weit?",
+       "text": "$y=3$ ist selbst eine Lösung. Lösungskurven kreuzen sich nicht (Eindeutigkeitssatz), also kann $y$ die 3 nie unterschreiten. Es fällt monoton gegen 3."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Über der Kapazität fällt es, darunter steigt es, beides gegen 3.\n\n**Typischer Fehler:** Schwingen um den Grenzwert erwarten. Eine autonome DGL 1. Ordnung kann nicht schwingen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Lösungsformel mit Anfangswert",
+     "aufgabe": "Löse $y'=y(3-y)$, $y(0)=1$. Die allgemeine Lösung ist\n\n$$y(t)=\\frac{3}{1+C\\,e^{-3t}}.$$",
+     "ergebnis": "$y(t)=\\frac{3}{1+2e^{-3t}}$\n\nEingabe: `3/(1+2*exp(-3*t))`",
+     "loesung": [
+      {
+       "titel": "Anfangswert einsetzen",
+       "text": "$y(0)=\\frac{3}{1+C}=1$, also $1+C=3$ und $C=2$."
+      },
+      {
+       "titel": "Kontrolle",
+       "text": "Für $t\\to\\infty$ geht $e^{-3t}\\to0$ und $y\\to3$, die Kapazität. Allgemein ist $C=\\frac{K-y_0}{y_0}$ mit $K=\\frac ab$."
+      },
+      {
+       "titel": "Woher die Formel kommt",
+       "text": "Trennung mit Partialbruchzerlegung: $\\frac{1}{y(3-y)}=\\frac13\\left(\\frac1y+\\frac{1}{3-y}\\right)$. Das gibt $\\frac{y}{3-y}=\\tilde Ce^{3t}$, aufgelöst nach $y$ die Formel oben."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$C=\\frac{K-y_0}{y_0}=\\frac{3-1}{1}=2$.\n\n**Typischer Fehler:** $C=1$ wählen, weil $y(0)=1$ ist."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Wann ist die halbe Kapazität erreicht?",
+     "aufgabe": "Die Lösung von $y'=y(1-y)$, $y(0)=\\frac14$ ist $y(t)=\\frac{1}{1+3e^{-t}}$. Zu welcher Zeit ist die halbe Kapazität erreicht?",
+     "ergebnis": "$t=\\ln(3)$\n\nEingabe: `ln(3)`",
+     "loesung": [
+      {
+       "titel": "Gleichung",
+       "text": "Kapazität 1, die Hälfte ist $\\frac12$: $1+3e^{-t}=2$."
+      },
+      {
+       "titel": "Auflösen",
+       "text": "$3e^{-t}=1$, also $e^{t}=3$ und $t=\\ln3\\approx1{,}1$."
+      },
+      {
+       "titel": "Bedeutung",
+       "text": "Das ist der Moment mit dem stärksten Wachstum, der Wendepunkt der S-Kurve. Allgemein gilt dort $C\\,e^{-at}=1$, also $t=\\frac{\\ln C}{a}$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Halbe Kapazität heißt: Der e-Term im Nenner ist genau 1.\n\n**Typischer Fehler:** $t=-\\ln3$ wegen eines Vorzeichenfehlers. Die Zeit muss positiv sein, weil $\\frac14<\\frac12$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: a und b aus Beobachtungen",
+     "aufgabe": "Eine Population wächst logistisch, $y'=y(a-by)$. Solange sie klein ist, wächst sie wie $e^{0{,}5t}$. Langfristig nähert sie sich $100$. Bestimme $a$ und $b$.",
+     "ergebnis": "$a=0{,}5,\\ b=0{,}005$\n\nEingabe: `1/2` und `1/200`",
+     "loesung": [
+      {
+       "titel": "a aus dem Anfang",
+       "text": "Für kleines $y$ ist $by$ vernachlässigbar: $y'\\approx a\\,y$, also $y\\approx Ce^{at}$. Vergleich: $a=0{,}5$."
+      },
+      {
+       "titel": "b aus dem Ende",
+       "text": "Kapazität $\\frac ab=100$, also $b=\\frac{a}{100}=\\frac{0{,}5}{100}=0{,}005$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$a$ ist die Rate am Anfang, $b=\\frac{a}{K}$.\n\n**Typischer Fehler:** $b=100$ setzen. Die Kapazität ist der Quotient."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Vertauschte Rollen erkennen",
+     "aufgabe": "Im Modell\n\n$$\\begin{aligned}x'&=-3x+2xy\\\\y'&=4y-xy\\end{aligned}$$\n\ngilt $x,y>0$. Wer ist die Beute, und wo liegt der Gleichgewichtspunkt $(x,y)$?",
+     "auswahl": [
+      "Beute ist $y$, GGP $(\\frac32,4)$",
+      "Beute ist $y$, GGP $(4,\\frac32)$",
+      "Beute ist $x$, GGP $(4,\\frac32)$",
+      "Beute ist $x$, GGP $(\\frac32,4)$"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Beute ist $y$, GGP $(4,\\frac32)$",
+     "loesung": [
+      {
+       "titel": "Rollen",
+       "text": "Ohne die andere Art ($xy$-Terme weg): $x'=-3x$ stirbt aus, $y'=4y$ wächst. Wer allein wächst, ist die **Beute**: $y$. Der Räuber $x$ profitiert vom Treffen ($+2xy$)."
+      },
+      {
+       "titel": "GGP",
+       "text": "$x(-3+2y)=0$ gibt $y=\\frac32$. $y(4-x)=0$ gibt $x=4$. Also $(4,\\frac32)$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Vorzeichen der linearen Terme zeigt die Rolle. Den GGP immer aus den Klammern rechnen, nicht aus der auswendigen Formel."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Logistik mit Ernte",
+     "aufgabe": "Ein Fischbestand erfüllt $y'=y(4-y)-3$ (die $3$ ist der feste Fang pro Zeit). Welchem Wert nähert sich der Bestand, wenn $y(0)=2$ ist?",
+     "ergebnis": "$3$\n\nEingabe: `3`",
+     "loesung": [
+      {
+       "titel": "Konstante Lösungen",
+       "text": "$-y^2+4y-3=0$, also $y^2-4y+3=(y-1)(y-3)=0$: $y=1$ und $y=3$."
+      },
+      {
+       "titel": "Vorzeichen",
+       "text": "Bei $y=2$: $y'=2\\cdot2-3=1>0$, der Bestand wächst. Zwischen 1 und 3 ist $y'$ überall positiv, also geht es gegen 3."
+      },
+      {
+       "titel": "Stabilität",
+       "text": "$g'(y)=4-2y$: $g'(3)=-2$ stabil, $g'(1)=2$ instabil. Startet der Bestand unter 1, stirbt er aus."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Durch den Fang verschiebt sich die Kapazität von 4 auf 3. Nullstellen neu rechnen.\n\n**Typischer Fehler:** $\\frac ab=4$ als Grenzwert angeben."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Moment mit der größten Beute",
+     "aufgabe": "Im Modell\n\n$$\\begin{aligned}x'&=8x-2xy\\\\y'&=xy-5y\\end{aligned}$$\n\nschwingen Beute $x$ und Räuber $y$ (beide positiv). In dem Moment, in dem die Beute am größten ist:\n\na) Wie viele Räuber gibt es?\n\nb) Nimmt die Zahl der Räuber gerade zu oder ab?",
+     "ergebnis": "a) $y=4$, Eingabe: `4`\n\nb) Sie nimmt zu.",
+     "loesung": [
+      {
+       "titel": "a) Maximum heißt Ableitung null",
+       "text": "Die Beute ist am größten, wenn $x'=0$ ist. Ausklammern: $x(8-2y)=0$. Weil $x>0$ ist, muss $y=4$ sein. Das ist genau die Räuberzahl im Gleichgewicht."
+      },
+      {
+       "titel": "b) Vorzeichen von y'",
+       "text": "$y'=y(x-5)$. Die Beute pendelt um den Gleichgewichtswert 5. An ihrem Maximum liegt sie darüber, also $x-5>0$ und $y'>0$: Die Räuber werden **mehr**."
+      },
+      {
+       "titel": "Die ganze Runde",
+       "text": "Viel Beute lässt die Räuber wachsen. Viele Räuber drücken die Beute. Wenig Beute lässt die Räuber schrumpfen. Dann erholt sich die Beute. Deshalb kommt das Räuber-Maximum immer **nach** dem Beute-Maximum."
+      },
+      {
+       "titel": "Im Phasenporträt",
+       "text": "Beute nach rechts, Räuber nach oben: Am rechtesten Punkt der Bahn geht es nach oben. Die Bahnen laufen gegen den Uhrzeigersinn um $(5,4)$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$x'=0$ gibt $y=\\frac ab$. Dann nur noch das Vorzeichen von $y'$ ansehen.\n\n**Typischer Fehler:** den Gleichgewichtspunkt $(5,4)$ als Zeitpunkt deuten. $x$ ist hier größer als 5, nur $y$ hat den Gleichgewichtswert."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DZ26",
+   "titel": "Existenzintervall",
+   "gruppe": "Querbeet VL 1–7",
+   "info": "1 P · VL 2, 4",
+   "rezept": "DR19",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Standard",
+     "aufgabe": "Auf welchem Intervall existiert die Lösung des AWP\n\n$$x'=t^2x+\\cos(t),\\qquad x(0)=2?$$",
+     "ergebnis": "auf ganz $\\mathbb{R}$\n\nEingabe: `-inf` und `inf`",
+     "loesung": [
+      {
+       "titel": "Typ",
+       "text": "Linear mit $a(t)=t^2$ und $b(t)=\\cos(t)$."
+      },
+      {
+       "titel": "Satz",
+       "text": "Bei linearen DGL existiert die Lösung auf dem **ganzen** Intervall, auf dem $a$ und $b$ stetig sind. Beide sind auf ganz $\\mathbb{R}$ stetig. Ausrechnen musst du die Lösung dafür nicht."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Linear? Dann nur nach Lücken in $a(t)$ und $b(t)$ suchen.\n\n**Typischer Fehler:** nach einem Blow-up suchen. Den gibt es nur bei nichtlinearen DGL."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Linear mit einer Polstelle",
+     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=\\frac{x}{t-3}+t,\\qquad x(1)=2.$$",
+     "ergebnis": "$]{-}\\infty,\\,3[$, andere Schreibweise $(-\\infty,3)$\n\nEingabe: `-inf` und `3`",
+     "loesung": [
+      {
+       "titel": "Lücke finden",
+       "text": "Linear mit $a(t)=\\frac{1}{t-3}$. Bei $t=3$ ist $a$ nicht definiert. Das teilt $\\mathbb{R}$ in $]{-}\\infty,3[$ und $]3,\\infty[$."
+      },
+      {
+       "titel": "Das richtige Stück",
+       "text": "Das Intervall muss die Startzeit enthalten. $t_0=1$ liegt links von 3, also $]{-}\\infty,3[$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Polstellen markieren, Stück mit $t_0$ nehmen.\n\n**Typischer Fehler:** $\\mathbb{R}\\setminus\\{3\\}$ angeben. Ein Existenzintervall ist zusammenhängend."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Linear, erst durch den Vorfaktor teilen",
+     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$(t^2-4)\\,x'+x=e^{t},\\qquad x(0)=1.$$",
+     "ergebnis": "$]{-}2,\\,2[$, andere Schreibweise $(-2,2)$\n\nEingabe: `-2` und `2`",
+     "loesung": [
+      {
+       "titel": "Normalform",
+       "text": "Durch $t^2-4$ teilen: $x'=-\\frac{1}{t^2-4}x+\\frac{e^{t}}{t^2-4}$. Erst jetzt sieht man die Lücken."
+      },
+      {
+       "titel": "Lücken",
+       "text": "$t^2-4=0$ bei $t=\\pm2$. Drei Stücke: $]{-}\\infty,-2[$, $]{-}2,2[$, $]2,\\infty[$."
+      },
+      {
+       "titel": "Stück mit t₀",
+       "text": "$t_0=0$ liegt im mittleren Stück: $]{-}2,2[$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Nullstellen des Faktors vor $x'$ sind die Grenzen.\n\n**Typischer Fehler:** die ursprüngliche Form ansehen und „alles stetig, also $\\mathbb{R}$“ sagen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Blow-up bei x' = x²",
+     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=x^2,\\qquad x(0)=2.$$",
+     "ergebnis": "$]{-}\\infty,\\,\\frac12[$, andere Schreibweise $(-\\infty,\\frac12)$\n\nEingabe: `-inf` und `1/2`",
+     "loesung": [
+      {
+       "titel": "Lösen",
+       "text": "Trennen: $\\int x^{-2}dx=\\int dt$, also $-\\frac1x=t+C$. Mit $x(0)=2$ ist $C=-\\frac12$:\n\n$$x(t)=\\frac{1}{\\frac{1}{2}-t}=\\frac{2}{1-2t}$$"
+      },
+      {
+       "titel": "Pol suchen",
+       "text": "Der Nenner wird null bei $t=\\frac12$. Dort geht $x\\to\\infty$."
+      },
+      {
+       "titel": "Intervall",
+       "text": "$t_0=0$ liegt links vom Pol: $]{-}\\infty,\\frac12[$. Der DGL selbst sieht man den Pol nicht an, $x^2$ ist überall glatt. Nur die Lösung verrät ihn."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Bei $x'=x^2$ liegt der Pol bei $t_0+\\frac{1}{x_0}$.\n\n**Typischer Fehler:** $\\mathbb{R}$ antworten, weil die rechte Seite überall definiert ist."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Tangens: zwischen zwei Polen",
+     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=2(1+x^2),\\qquad x(0)=1.$$",
+     "ergebnis": "$]{-}\\frac{3\\pi}{8},\\,\\frac{\\pi}{8}[$\n\nEingabe: `-3*pi/8` und `pi/8`",
+     "loesung": [
+      {
+       "titel": "Lösen",
+       "text": "$\\int\\frac{dx}{1+x^2}=\\int2\\,dt$ gibt $\\arctan(x)=2t+C$. Mit $x(0)=1$: $C=\\arctan(1)=\\frac\\pi4$. Also $x(t)=\\tan\\left(2t+\\frac\\pi4\\right)$."
+      },
+      {
+       "titel": "Pole des Tangens",
+       "text": "Der Tangens ist definiert, solange sein Argument zwischen $-\\frac\\pi2$ und $\\frac\\pi2$ liegt:\n\n$$-\\frac\\pi2<2t+\\frac\\pi4<\\frac\\pi2$$"
+      },
+      {
+       "titel": "Auflösen",
+       "text": "$\\frac\\pi4$ abziehen, durch 2 teilen: $-\\frac{3\\pi}{8}<t<\\frac\\pi8$. Enthält $t_0=0$, passt."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Argument des Tangens zwischen $\\pm\\frac\\pi2$ einsperren und nach $t$ auflösen.\n\n**Typischer Fehler:** das Intervall $]{-}\\frac\\pi2,\\frac\\pi2[$ für $t$ hinschreiben. Es gilt für das ganze Argument."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Argument des ln muss positiv sein",
+     "aufgabe": "Das AWP $x'=-2t\\,e^{-x}$, $x(0)=\\ln4$ hat die Lösung $x(t)=\\ln(4-t^2)$. Bestimme das maximale Existenzintervall.",
+     "ergebnis": "$]{-}2,\\,2[$, andere Schreibweise $(-2,2)$\n\nEingabe: `-2` und `2`",
+     "loesung": [
+      {
+       "titel": "Bedingung",
+       "text": "$\\ln$ gibt es nur für positive Argumente: $4-t^2>0$, also $t^2<4$."
+      },
+      {
+       "titel": "Intervall",
+       "text": "$-2<t<2$. Am Rand geht $x\\to-\\infty$. $t_0=0$ liegt drin."
+      },
+      {
+       "titel": "Probe der Lösung",
+       "text": "$x'=\\frac{-2t}{4-t^2}$ und $e^{-x}=\\frac{1}{4-t^2}$. Passt."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Argument des ln größer null setzen, Stück mit $t_0$ nehmen.\n\n**Typischer Fehler:** die Randpunkte mitnehmen. $\\ln(0)$ ist nicht definiert."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Global trotz Nichtlinearität",
+     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=2t\\,e^{-x},\\qquad x(0)=0.$$",
+     "ergebnis": "ganz $\\mathbb{R}$\n\nEingabe: `-inf` und `inf`",
+     "loesung": [
+      {
+       "titel": "Lösen",
+       "text": "$\\int e^{x}dx=\\int2t\\,dt$: $e^{x}=t^2+C$. Aus $x(0)=0$ folgt $C=1$, also $x(t)=\\ln(t^2+1)$."
+      },
+      {
+       "titel": "Argument prüfen",
+       "text": "$t^2+1\\ge1>0$ für alle $t$. Es gibt keine Grenze, die Lösung existiert auf ganz $\\mathbb{R}$."
+      },
+      {
+       "titel": "Vergleich",
+       "text": "Mit $x(0)=-\\ln2$ wäre $C=\\frac12$, auch global. Mit einem Minus vor $2t$ dagegen endet es, siehe $\\ln(4-t^2)$. Nichtlinear heißt also nicht automatisch Blow-up."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Lösen, dann das Argument des ln prüfen.\n\n**Typischer Fehler:** bei nichtlinearen DGL immer ein endliches Intervall erwarten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wurzel: Radikand und Nenner",
+     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=-\\frac tx,\\qquad x(0)=3.$$",
+     "ergebnis": "$]{-}3,\\,3[$, andere Schreibweise $(-3,3)$\n\nEingabe: `-3` und `3`",
+     "loesung": [
+      {
+       "titel": "Lösen",
+       "text": "$\\int x\\,dx=-\\int t\\,dt$: $x^2=C-t^2$ mit $C=9$. Wegen $x(0)=3>0$ gilt das positive Vorzeichen: $x=\\sqrt{9-t^2}$."
+      },
+      {
+       "titel": "Bedingungen",
+       "text": "Radikand $\\ge0$ gibt $|t|\\le3$. Bei $t=\\pm3$ ist aber $x=0$, und in der DGL steht $x$ im Nenner. Die Randpunkte gehören also nicht dazu."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Halbkreis mit Radius 3, offene Enden.\n\n**Typischer Fehler:** $[-3,3]$ mit geschlossenen Klammern."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Der Startwert entscheidet",
+     "aufgabe": "Die DGL $x'=e^{-t}x^2$ hat für $x(0)=3$ die Lösung\n\n$$x(t)=\\frac{3}{3e^{-t}-2}.$$\n\nBestimme das maximale Existenzintervall.",
+     "ergebnis": "$]{-}\\infty,\\,\\ln\\frac32[$\n\nEingabe: `-inf` und `ln(3/2)`",
+     "loesung": [
+      {
+       "titel": "Nenner null setzen",
+       "text": "$3e^{-t}=2$, also $e^{t}=\\frac32$ und $t=\\ln\\frac32\\approx0{,}41$."
+      },
+      {
+       "titel": "Stück mit t₀",
+       "text": "$t_0=0$ liegt links davon. Für $t\\to-\\infty$ wird der Nenner immer größer, dort gibt es kein Problem. Also $]{-}\\infty,\\ln\\frac32[$."
+      },
+      {
+       "titel": "Vergleich",
+       "text": "Mit $x(0)=\\frac12$ ist $x=\\frac{1}{1+e^{-t}}$: Der Nenner ist immer positiv, die Lösung existiert auf ganz $\\mathbb{R}$. Dieselbe DGL, anderer Startwert, anderes Intervall."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Nenner der **Lösung** gleich null, dann die Seite mit $t_0$.\n\n**Typischer Fehler:** $-\\ln\\frac32$ durch Vorzeichenfehler bei $e^{-t}=\\frac23$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Start rechts vom Pol",
+     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=x^2,\\qquad x(2)=-1.$$",
+     "ergebnis": "$]1,\\,\\infty[$, andere Schreibweise $(1,\\infty)$\n\nEingabe: `1` und `inf`",
+     "loesung": [
+      {
+       "titel": "Lösen",
+       "text": "$-\\frac1x=t+C$. Bei $t=2$, $x=-1$: $1=2+C$, also $C=-1$ und $x(t)=-\\frac{1}{t-1}$."
+      },
+      {
+       "titel": "Pol",
+       "text": "Bei $t=1$. Die Startzeit $t_0=2$ liegt **rechts** davon."
+      },
+      {
+       "titel": "Intervall",
+       "text": "$]1,\\infty[$. Nach rechts geht $x\\to0$ von unten, es passiert nichts Schlimmes."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Pol bei $t_0+\\frac1{x_0}=2-1=1$, Start rechts davon.\n\n**Typischer Fehler:** gewohnheitsmäßig $]{-}\\infty,1[$ hinschreiben. Dort liegt $t_0$ nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Linear: mehrere Schranken gleichzeitig",
+     "aufgabe": "Bestimme das maximale Existenzintervall (für $t>0$) der Lösung von\n\n$$\\sqrt t\\;x'+\\frac{x}{t-5}=\\ln(t),\\qquad x(1)=0.$$",
+     "ergebnis": "$]0,\\,5[$, andere Schreibweise $(0,5)$\n\nEingabe: `0` und `5`",
+     "loesung": [
+      {
+       "titel": "Alle Einschränkungen sammeln",
+       "text": "$\\sqrt t$ im Nenner nach dem Teilen: $t>0$. $\\frac{1}{t-5}$: $t\\neq5$. $\\ln(t)$: $t>0$."
+      },
+      {
+       "titel": "Stücke",
+       "text": "Es bleiben $]0,5[$ und $]5,\\infty[$. $t_0=1$ liegt im ersten."
+      },
+      {
+       "titel": "Satz",
+       "text": "Die DGL ist linear, also existiert die Lösung auf dem ganzen Stück $]0,5[$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Jeden Koeffizienten und die Störfunktion einzeln auf Lücken prüfen, engstes Stück um $t_0$ nehmen.\n\n**Typischer Fehler:** nur den Vorfaktor von $x'$ ansehen und die 5 übersehen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "tan(t) als Koeffizient",
+     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=\\tan(t)\\,x,\\qquad x(\\pi)=1.$$",
+     "ergebnis": "$]\\frac\\pi2,\\,\\frac{3\\pi}2[$\n\nEingabe: `pi/2` und `3*pi/2`",
+     "loesung": [
+      {
+       "titel": "Lücken",
+       "text": "$\\tan(t)=\\frac{\\sin t}{\\cos t}$ ist bei den Nullstellen von $\\cos t$ nicht definiert: $\\dots,\\frac\\pi2,\\frac{3\\pi}2,\\dots$"
+      },
+      {
+       "titel": "Stück mit t₀",
+       "text": "$t_0=\\pi\\approx3{,}14$ liegt zwischen $\\frac\\pi2\\approx1{,}57$ und $\\frac{3\\pi}2\\approx4{,}71$."
+      },
+      {
+       "titel": "Lösung zur Kontrolle",
+       "text": "$x(t)=-\\frac{1}{\\cos(t)}$. Bei $t=\\pi$: $-\\frac{1}{-1}=1$. An beiden Rändern geht sie gegen $\\infty$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Polstellen des Tangens links und rechts von $t_0$ suchen.\n\n**Typischer Fehler:** automatisch $]{-}\\frac\\pi2,\\frac\\pi2[$ nehmen. Dort liegt $\\pi$ nicht."
       }
      ]
     }
@@ -2728,7 +3909,7 @@
   {
    "id": "DZ21",
    "titel": "Stabilität aus Eigenwerten",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "info": "1 P · VL 8",
    "rezept": "DR17",
    "varianten": [
@@ -3334,7 +4515,7 @@
   {
    "id": "DZ22",
    "titel": "Phasenporträt zuordnen",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "info": "1 P · VL 8",
    "rezept": "DR17",
    "varianten": [
@@ -3953,7 +5134,7 @@
   {
    "id": "DZ23",
    "titel": "GGP und Jacobi-Matrix",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "info": "2 P · VL 7, 8",
    "rezept": "DR17",
    "varianten": [
@@ -4352,1187 +5533,6 @@
       {
        "titel": "In 60 Sekunden",
        "text": "Inneres Gleichgewicht bei Räuber-Beute: immer $\\pm i\\sqrt{ad}$, hier $\\pm i\\sqrt{2\\cdot3}$.\n\n**Typischer Fehler:** aus $\\pm i\\sqrt6$ direkt „stabil“ folgern. Das Ergebnis stimmt hier, die Begründung nicht."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "DZ24",
-   "titel": "Typ erkennen",
-   "gruppe": "Querbeet VL 1–7",
-   "info": "1 P · VL 1–4, 6",
-   "rezept": "DR01",
-   "varianten": [
-    {
-     "stufe": 1,
-     "spielart": "Standard",
-     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=t^{2}x+1?$$",
-     "auswahl": [
-      "linear",
-      "linear und homogen",
-      "separabel",
-      "autonom"
-     ],
-     "richtig": [
-      0
-     ],
-     "ergebnis": "linear",
-     "loesung": [
-      {
-       "titel": "Linear?",
-       "text": "$x$ kommt nur in der ersten Potenz vor, nicht in einer Funktion und nicht mal $x'$. Dass $t$ quadratisch auftaucht, ist egal. Also linear: $x'=a(t)\\,x+b(t)$ mit $a=t^2$, $b=1$."
-      },
-      {
-       "titel": "Homogen?",
-       "text": "Nein, $b(t)=1\\neq0$. Schnelltest: $x=0$ löst die DGL nicht."
-      },
-      {
-       "titel": "Separabel, autonom?",
-       "text": "$t^2x+1$ lässt sich nicht als $f(t)\\cdot g(x)$ schreiben, die $+1$ stört. Autonom hieße: rechts kommt kein $t$ vor. Hier schon."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Vier Fragen: $x$ nur linear? Ohne Rest? Als Produkt schreibbar? Ohne $t$?"
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Mehrere Eigenschaften zugleich",
-     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=tx?$$",
-     "auswahl": [
-      "linear",
-      "linear und homogen",
-      "separabel",
-      "autonom"
-     ],
-     "richtig": [
-      0,
-      1,
-      2
-     ],
-     "ergebnis": "- linear\n- linear und homogen\n- separabel",
-     "loesung": [
-      {
-       "titel": "Linear und homogen",
-       "text": "$x'=a(t)\\,x$ mit $a(t)=t$, ohne Störfunktion."
-      },
-      {
-       "titel": "Separabel",
-       "text": "$f(t)=t$ mal $g(x)=x$. Jede homogene lineare DGL 1. Ordnung ist auch separabel. Du hast die Wahl, $e^{A(t)}$ ist der schnellere Weg."
-      },
-      {
-       "titel": "Autonom",
-       "text": "Nein, $t$ steht ausdrücklich rechts."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "$x'=a(t)x$ ist immer linear, homogen und separabel."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Autonom, aber nicht linear",
-     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=x^{2}+1?$$",
-     "auswahl": [
-      "linear",
-      "linear und homogen",
-      "separabel",
-      "autonom"
-     ],
-     "richtig": [
-      2,
-      3
-     ],
-     "ergebnis": "- separabel\n- autonom",
-     "loesung": [
-      {
-       "titel": "Linear?",
-       "text": "Nein, $x^2$ macht sie nichtlinear."
-      },
-      {
-       "titel": "Separabel und autonom",
-       "text": "Rechts steht kein $t$: autonom. Und dann ist sie mit $f(t)=1$, $g(x)=x^2+1$ auch separabel. Jede autonome DGL 1. Ordnung ist separabel."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Kein $t$ rechts: autonom und separabel auf einen Schlag.\n\n**Typischer Fehler:** autonom mit homogen verwechseln. Homogen gibt es nur bei linearen DGL."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Summe im Exponenten ist ein Produkt",
-     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=e^{t+x}?$$",
-     "auswahl": [
-      "linear",
-      "linear und homogen",
-      "separabel",
-      "autonom"
-     ],
-     "richtig": [
-      2
-     ],
-     "ergebnis": "separabel",
-     "loesung": [
-      {
-       "titel": "Umformen",
-       "text": "$e^{t+x}=e^{t}\\,e^{x}$, also $f(t)=e^{t}$ und $g(x)=e^{x}$: separabel."
-      },
-      {
-       "titel": "Linear?",
-       "text": "Nein, $x$ steht im Exponenten."
-      },
-      {
-       "titel": "Vergleich",
-       "text": "$x'=t+x$ dagegen ist linear, aber nicht separabel. Die Summe muss im Exponenten stehen."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Potenzgesetze zuerst, dann urteilen."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Konstante Koeffizienten: drei Treffer",
-     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=3x+2?$$",
-     "auswahl": [
-      "linear",
-      "linear und homogen",
-      "separabel",
-      "autonom"
-     ],
-     "richtig": [
-      0,
-      2,
-      3
-     ],
-     "ergebnis": "- linear\n- separabel\n- autonom",
-     "loesung": [
-      {
-       "titel": "Linear",
-       "text": "$a=3$, $b=2$. Wegen $b\\neq0$ nicht homogen."
-      },
-      {
-       "titel": "Separabel",
-       "text": "Ja, mit $f(t)=1$ und $g(x)=3x+2$. Das übersieht man leicht, weil da ein Plus steht. Das Plus stört nur, wenn auch $t$ beteiligt ist."
-      },
-      {
-       "titel": "Autonom",
-       "text": "Ja, rechts steht kein $t$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Nur Zahlen und $x$ rechts: autonom, damit separabel. Linear zusätzlich, wenn $x$ in der ersten Potenz steht."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Erst ausklammern",
-     "aufgabe": "Welche Eigenschaften hat die DGL\n\n$$x'=tx+t?$$",
-     "auswahl": [
-      "linear",
-      "linear und homogen",
-      "separabel",
-      "autonom"
-     ],
-     "richtig": [
-      0,
-      2
-     ],
-     "ergebnis": "- linear\n- separabel",
-     "loesung": [
-      {
-       "titel": "Ausklammern",
-       "text": "$tx+t=t(x+1)$. Also $f(t)=t$, $g(x)=x+1$: separabel."
-      },
-      {
-       "titel": "Linear",
-       "text": "Ja, $a(t)=t$, $b(t)=t$. Nicht homogen, denn $x=0$ ist keine Lösung. Die konstante Lösung ist $x=-1$."
-      },
-      {
-       "titel": "Welcher Weg ist kürzer?",
-       "text": "Trennung: $x+1=Ce^{t^2/2}$, also $x=Ce^{t^2/2}-1$. Mit Variation der Konstanten kommt dasselbe heraus, aber mit einem Integral mehr."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Kommt ein Faktor in allen Summanden vor, klammere ihn aus, bevor du „nicht separabel“ sagst."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Ordnung ablesen",
-     "aufgabe": "Was stimmt für\n\n$$(x'')^3+x^4x'=t^5?$$",
-     "auswahl": [
-      "Ordnung 5, nichtlinear",
-      "Ordnung 3, nichtlinear",
-      "Ordnung 2, nichtlinear",
-      "Ordnung 2, linear"
-     ],
-     "richtig": [
-      2
-     ],
-     "ergebnis": "Ordnung 2, nichtlinear",
-     "loesung": [
-      {
-       "titel": "Ordnung",
-       "text": "Die Ordnung ist die **höchste Ableitung**, die vorkommt. Das ist $x''$, also Ordnung 2. Die Potenzen 3, 4 und 5 spielen keine Rolle."
-      },
-      {
-       "titel": "Linear?",
-       "text": "Nein, wegen $(x'')^3$ und wegen $x^4x'$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Striche zählen, nicht Exponenten."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Linear trotz t-Koeffizienten",
-     "aufgabe": "Was stimmt für\n\n$$t^2x''+e^{t}x'+\\sin(t)\\,x=\\ln(t)?$$",
-     "auswahl": [
-      "2. Ordnung, nichtlinear",
-      "1. Ordnung, linear, inhomogen",
-      "2. Ordnung, linear, inhomogen",
-      "2. Ordnung, linear, homogen"
-     ],
-     "richtig": [
-      2
-     ],
-     "ergebnis": "2. Ordnung, linear, inhomogen",
-     "loesung": [
-      {
-       "titel": "Linear?",
-       "text": "Entscheidend ist nur, wie $x,\\ x',\\ x''$ auftreten: jeweils in erster Potenz, nicht miteinander multipliziert. Die Koeffizienten dürfen beliebig von $t$ abhängen. Also **linear**."
-      },
-      {
-       "titel": "Homogen?",
-       "text": "Rechts steht $\\ln(t)$, ein Term ohne $x$. Also **inhomogen**."
-      },
-      {
-       "titel": "Achtung bei der Methode",
-       "text": "Der Ansatz $e^{\\lambda t}$ funktioniert hier nicht, weil die Koeffizienten nicht konstant sind."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Deck die Funktionen von $t$ gedanklich ab. Bleibt Zahl mal $x$, $x'$, $x''$, ist es linear.\n\n**Typischer Fehler:** wegen $\\sin(t)$ oder $t^2$ „nichtlinear“ sagen."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Welche ist separabel?",
-     "aufgabe": "Welche dieser DGL ist separabel?",
-     "auswahl": [
-      "$x'=e^{t-x}$",
-      "$x'=t+x$",
-      "$x'=\\sin(tx)$",
-      "$x'=t^2+x^2$"
-     ],
-     "richtig": [
-      0
-     ],
-     "ergebnis": "$x'=e^{t-x}$",
-     "loesung": [
-      {
-       "titel": "Ziel",
-       "text": "Rechte Seite als Produkt $f(t)\\cdot g(x)$ schreiben."
-      },
-      {
-       "titel": "Durchgehen",
-       "text": "$e^{t-x}=e^{t}\\cdot e^{-x}$: geht. $t+x$ und $t^2+x^2$ sind echte Summen: geht nicht. $\\sin(tx)$: das Produkt steht **in** der Funktion, $\\sin(tx)\\neq\\sin(t)\\sin(x)$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Nur Exponentialfunktionen machen aus einer Summe ein Produkt."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Welche ist linear?",
-     "aufgabe": "Welche dieser DGL ist linear?",
-     "auswahl": [
-      "$x'=\\sqrt{x}$",
-      "$x'=t\\sin(x)$",
-      "$x'=t^3x+e^{t^2}$",
-      "$x''=x\\,x'$"
-     ],
-     "richtig": [
-      2
-     ],
-     "ergebnis": "$x'=t^3x+e^{t^2}$",
-     "loesung": [
-      {
-       "titel": "Prüfen",
-       "text": "$x'=t^3x+e^{t^2}$ hat die Form $a(t)\\,x+b(t)$: linear, so wild die Koeffizienten auch aussehen."
-      },
-      {
-       "titel": "Die anderen",
-       "text": "$t\\sin(x)$: $x$ steckt im Sinus. $x''=x\\,x'$: Produkt aus $x$ und $x'$. $\\sqrt x$: $x$ in der Potenz $\\frac12$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Nur auf $x$ und seine Ableitungen achten, nicht auf $t$."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Wo gilt die Superposition?",
-     "aufgabe": "Für welche DGL ist mit zwei Lösungen $x_1$, $x_2$ auch immer $x_1+x_2$ eine Lösung?",
-     "auswahl": [
-      "$x''+x=1$",
-      "$x''+\\sin(x)=0$",
-      "$x''+t^2x=0$",
-      "$x'=x^2$"
-     ],
-     "richtig": [
-      2
-     ],
-     "ergebnis": "$x''+t^2x=0$",
-     "loesung": [
-      {
-       "titel": "Bedingung",
-       "text": "Superposition gilt genau bei **linearen homogenen** DGL."
-      },
-      {
-       "titel": "Durchgehen",
-       "text": "$x''+t^2x=0$ ist linear und homogen: passt. $x''+x=1$: Die Summe löst $x''+x=2$, nicht die ursprüngliche DGL. $x'=x^2$: $(x_1+x_2)^2\\neq x_1^2+x_2^2$. $x''+\\sin(x)=0$ ist ebenfalls nichtlinear."
-      },
-      {
-       "titel": "Verwandte Regel",
-       "text": "Bei einer inhomogenen linearen DGL löst die **Differenz** zweier Lösungen die homogene DGL."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Test: Ist $x=0$ Lösung und ist die DGL linear?"
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Pendel-DGL einordnen",
-     "aufgabe": "Was stimmt für $x''+\\sin(x)=0$?",
-     "auswahl": [
-      "nicht autonom, nichtlinear, 2. Ordnung",
-      "autonom, nichtlinear, 1. Ordnung",
-      "autonom, nichtlinear, 2. Ordnung",
-      "autonom, linear, 2. Ordnung"
-     ],
-     "richtig": [
-      2
-     ],
-     "ergebnis": "autonom, nichtlinear, 2. Ordnung",
-     "loesung": [
-      {
-       "titel": "Autonom?",
-       "text": "$t$ kommt nicht ausdrücklich vor (dass $x$ von $t$ abhängt, zählt nicht). Also autonom."
-      },
-      {
-       "titel": "Linear?",
-       "text": "Nein, $x$ steckt im Sinus. Für kleine Winkel ersetzt man $\\sin(x)\\approx x$, dann wird daraus die lineare DGL $x''+x=0$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "$t$ suchen, dann schauen, ob $x$ in einer Funktion steckt."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Passende Methode wählen",
-     "aufgabe": "Welcher Weg führt bei\n\n$$x'=\\frac2t\\,x+\\cos(t),\\qquad t>0$$\n\nzum Ziel?",
-     "auswahl": [
-      "Faktor $\\frac2t$ als Eigenwert behandeln",
-      "Trennung der Variablen",
-      "homogen lösen, dann Variation der Konstanten",
-      "Ansatz $x=e^{\\lambda t}$"
-     ],
-     "richtig": [
-      2
-     ],
-     "ergebnis": "homogen lösen, dann Variation der Konstanten",
-     "loesung": [
-      {
-       "titel": "Einordnen",
-       "text": "Linear mit $a(t)=\\frac2t$ und $b(t)=\\cos(t)$. Nicht separabel (Summe), Koeffizient nicht konstant."
-      },
-      {
-       "titel": "Methoden prüfen",
-       "text": "Trennung der Variablen geht nur bei $f(t)g(x)$. Ansatz $e^{\\lambda t}$ und Eigenwerte gehen nur bei konstanten Koeffizienten. Variation der Konstanten geht bei **jeder** linearen DGL."
-      },
-      {
-       "titel": "Start der Rechnung",
-       "text": "$x_h=C\\,t^2$, dann $C'(t)=\\frac{\\cos t}{t^2}$. Das Integral ist hier unschön, aber der Weg stimmt."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Linear, aber Koeffizient hängt von $t$ ab: Variation der Konstanten."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Wann klappt der Ansatz e^(λt)?",
-     "aufgabe": "Bei welcher DGL führt der Ansatz $x=e^{\\lambda t}$ auf ein charakteristisches Polynom?",
-     "auswahl": [
-      "$x''+\\frac1t\\,x'=0$",
-      "$x''+3x'+2x=0$",
-      "$x''+x^2=0$",
-      "$x''+t\\,x=0$"
-     ],
-     "richtig": [
-      1
-     ],
-     "ergebnis": "$x''+3x'+2x=0$",
-     "loesung": [
-      {
-       "titel": "Bedingung",
-       "text": "Linear, homogen, **konstante** Koeffizienten. Dann kürzt sich $e^{\\lambda t}$ aus jeder Ableitung heraus, und übrig bleibt ein Polynom in $\\lambda$ ohne $t$."
-      },
-      {
-       "titel": "Durchgehen",
-       "text": "$x''+3x'+2x=0$: $\\lambda^2+3\\lambda+2=0$. Bei $x''+t\\,x=0$ und $x''+\\frac1tx'=0$ bleibt ein $t$ stehen. $x''+x^2=0$ ist nichtlinear, $e^{2\\lambda t}$ kürzt sich nicht."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Nur Zahlen vor $x$, $x'$, $x''$ und rechts null."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Richtungsfeld zuordnen: x' = t",
-     "aufgabe": "Welches Richtungsfeld gehört zur DGL $x'=t$?\n\n![Vier Richtungsfelder A bis D, waagrecht t, senkrecht x](img/zt2-vier-felder.svg)",
-     "auswahl": [
-      "Feld A",
-      "Feld B",
-      "Feld C",
-      "Feld D"
-     ],
-     "richtig": [
-      1
-     ],
-     "ergebnis": "Feld B",
-     "loesung": [
-      {
-       "titel": "Was ein Strich bedeutet",
-       "text": "Im Punkt $(t,x)$ hat der Strich die Steigung $x'=G(t,x)$. Eine Lösung läuft überall in Strichrichtung."
-      },
-      {
-       "titel": "Wovon hängt die Steigung ab?",
-       "text": "Bei $x'=t$ nur von $t$, nicht von $x$. Also sind alle Striche **übereinander** (in einer Spalte) gleich. Das gibt es nur in Feld B."
-      },
-      {
-       "titel": "Kontrolle",
-       "text": "Bei $t=0$ ist die Steigung 0: Die mittlere Spalte ist waagrecht. Links davon fällt es, rechts steigt es. Die Lösungen sind Parabeln $\\frac{t^2}{2}+C$."
-      },
-      {
-       "titel": "Die anderen Felder",
-       "text": "In A, C und D sind die Striche **nebeneinander** (in einer Zeile) gleich. Dort hängt die Steigung nur von $x$ ab, die DGL ist autonom."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Spalten gleich: nur $t$. Zeilen gleich: nur $x$ (autonom). Dann die waagrechten Striche suchen.\n\n**Typischer Fehler:** A wählen, weil die Steigung dort nach oben zunimmt. Das ist $x'=x$."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Vom Richtungsfeld zur DGL",
-     "aufgabe": "Zu welcher DGL gehört **Feld C**?\n\n![Vier Richtungsfelder A bis D, waagrecht t, senkrecht x](img/zt2-vier-felder.svg)",
-     "auswahl": [
-      "$x'=2-x$",
-      "$x'=t(2-t)$",
-      "$x'=x(2-x)$",
-      "$x'=x(x-2)$"
-     ],
-     "richtig": [
-      2
-     ],
-     "ergebnis": "$x'=x(2-x)$",
-     "loesung": [
-      {
-       "titel": "Zeilen oder Spalten?",
-       "text": "In Feld C sind alle Striche einer Zeile gleich. Die Steigung hängt nur von $x$ ab. Damit fällt $x'=t(2-t)$ weg, dort wären die Spalten gleich."
-      },
-      {
-       "titel": "Waagrechte Striche",
-       "text": "Waagrecht heißt $x'=0$. Das ist bei $x=0$ **und** bei $x=2$ der Fall. Das sind die konstanten Lösungen. $x'=2-x$ hätte nur die eine bei $x=2$."
-      },
-      {
-       "titel": "Vorzeichen dazwischen",
-       "text": "Bei $x=1$ zeigen die Striche nach oben, also $x'>0$. $x(2-x)$ gibt dort $+1$, $x(x-2)$ gibt $-1$. Richtig ist $x'=x(2-x)$."
-      },
-      {
-       "titel": "Was man noch abliest",
-       "text": "Von unten und oben läuft alles auf $x=2$ zu (asymptotisch stabil) und von $x=0$ weg (instabil). Das ist die logistische DGL mit Kapazität 2."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Drei Blicke: Zeilen oder Spalten, waagrechte Reihen, Vorzeichen in einem Testpunkt.\n\n**Typischer Fehler:** nur die Nullstellen prüfen und das Vorzeichen vergessen."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Wo entsteht ein Faktor t?",
-     "aufgabe": "In welchen Fällen kommt $t\\,e^{2t}$ in der allgemeinen Lösung bzw. im Ergebnis vor?",
-     "auswahl": [
-      "$\\vec x'=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}\\vec x$",
-      "$\\vec x'=\\begin{pmatrix}2&0\\\\0&2\\end{pmatrix}\\vec x$",
-      "$x''-4x'+4x=0$",
-      "$x'=2x+e^{2t}$",
-      "$\\mathcal{L}^{-1}\\left[\\frac{1}{(s-2)^2}\\right]$",
-      "$x'=2x+e^{t}$"
-     ],
-     "richtig": [
-      0,
-      2,
-      3,
-      4
-     ],
-     "ergebnis": "- $\\vec x'=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}\\vec x$\n- $x''-4x'+4x=0$\n- $x'=2x+e^{2t}$\n- $\\mathcal{L}^{-1}\\left[\\frac{1}{(s-2)^2}\\right]$",
-     "loesung": [
-      {
-       "titel": "Ein Prinzip an vier Stellen",
-       "text": "Ein Faktor $t$ taucht auf, wenn dieselbe e-Funktion **doppelt** gebraucht wird, aber eine zweite unabhängige Lösung fehlt."
-      },
-      {
-       "titel": "Hier ist er dabei",
-       "text": "- $x''-4x'+4x=0$: $(\\lambda-2)^2=0$, doppelte Nullstelle.\n- $x'=2x+e^{2t}$: Die Störung ist selbst homogene Lösung, **Resonanz**.\n- $\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}$: doppelter Eigenwert mit nur einem Eigenvektor, **Hauptvektor**.\n- $\\frac{1}{(s-2)^2}$: **doppelter Pol**."
-      },
-      {
-       "titel": "Hier nicht",
-       "text": "- $\\begin{pmatrix}2&0\\\\0&2\\end{pmatrix}$: auch doppelter Eigenwert, aber es gibt zwei Eigenvektoren. Es fehlt nichts, also kein $t$.\n- $x'=2x+e^{t}$: Der Exponent 1 ist nicht 2, keine Resonanz. Die Lösung ist $Ce^{2t}-e^{t}$."
-      },
-      {
-       "titel": "Warum das alles dasselbe ist",
-       "text": "$x'=2x+e^{2t}$ mit $x(0)=0$ gibt im Bildbereich $\\frac{1}{(s-2)^2}$. Und $x''-4x'+4x=0$ als System geschrieben hat eine Matrix mit doppeltem Eigenwert 2 und nur einem Eigenvektor. Es ist viermal dieselbe Situation in anderer Schreibweise."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Doppelt **und** zu wenig unabhängige Lösungen: Faktor $t$.\n\n**Typischer Fehler:** bei jedem doppelten Eigenwert ein $t$ schreiben. Bei $2I$ ist das falsch."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "DZ25",
-   "titel": "Logistik und Räuber-Beute",
-   "gruppe": "Querbeet VL 1–7",
-   "info": "1 P · VL 2, 7",
-   "rezept": "DR18",
-   "varianten": [
-    {
-     "stufe": 1,
-     "spielart": "Standard",
-     "aufgabe": "Für $y'=y(6-2y)$ und $y(0)=1$: Welchem Wert nähert sich $y(t)$ für $t\\to\\infty$?",
-     "ergebnis": "$3$\n\nEingabe: `3`",
-     "loesung": [
-      {
-       "titel": "Konstante Lösungen",
-       "text": "$y(6-2y)=0$ gibt $y=0$ und $y=3$."
-      },
-      {
-       "titel": "Wohin geht es?",
-       "text": "Für $0<y<3$ ist $y'>0$: $y$ wächst. Über 3 wird $y'<0$. Also läuft jede Lösung mit $y(0)>0$ gegen 3, die **Kapazität** $\\frac ab$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Klammer null setzen: $y=\\frac ab=\\frac62$.\n\n**Typischer Fehler:** den Startwert einrechnen wollen. Er bestimmt nur, wie lange es dauert."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Wann ist das Wachstum am größten?",
-     "aufgabe": "Eine Population erfüllt $y'=y\\left(4-\\frac12y\\right)$. Bei welchem Bestand $y$ ist die Wachstumsrate $y'$ am größten?",
-     "ergebnis": "$y=4$\n\nEingabe: `4`",
-     "loesung": [
-      {
-       "titel": "Rate als Funktion von y",
-       "text": "$g(y)=4y-\\frac12y^2$ ist eine nach unten offene Parabel. Gesucht ist ihr Scheitel."
-      },
-      {
-       "titel": "Ableiten",
-       "text": "$g'(y)=4-y=0$, also $y=4$. Die Rate dort ist $g(4)=16-8=8$."
-      },
-      {
-       "titel": "Merken",
-       "text": "Die Nullstellen sind $0$ und $\\frac ab=8$. Der Scheitel liegt genau in der Mitte, bei $\\frac{a}{2b}$, der **halben Kapazität**. Dort hat die S-Kurve ihren Wendepunkt."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Kapazität ausrechnen und halbieren.\n\n**Typischer Fehler:** die Kapazität 8 angeben. Dort ist das Wachstum null."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "GGP des Räuber-Beute-Modells",
-     "aufgabe": "Bestimme den Gleichgewichtspunkt mit $x>0$, $y>0$ von\n\n$$\\begin{aligned}x'&=6x-2xy\\\\y'&=3xy-12y\\end{aligned}$$",
-     "ergebnis": "$(4,\\,3)$\n\nEingabe: `4` und `3`",
-     "loesung": [
-      {
-       "titel": "Ausklammern",
-       "text": "$x(6-2y)=0$ und $y(3x-12)=0$. Wegen $x,y>0$ müssen die Klammern null sein."
-      },
-      {
-       "titel": "Lösen",
-       "text": "$y=\\frac62=3$ und $x=\\frac{12}{3}=4$."
-      },
-      {
-       "titel": "Merken",
-       "text": "$(\\frac dc,\\frac ab)$: Die **Beute**-Zahl im Gleichgewicht hängt nur von den Räuber-Koeffizienten ab und umgekehrt."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Aus der $x$-Gleichung kommt $y$, aus der $y$-Gleichung kommt $x$.\n\n**Typischer Fehler:** die Koordinaten vertauschen und $(3,4)$ eintragen."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Zeitliches Mittel über eine Periode",
-     "aufgabe": "Im Modell\n\n$$\\begin{aligned}x'&=5x-xy\\\\y'&=2xy-6y\\end{aligned}$$\n\nschwingen Beute $x$ und Räuber $y$ periodisch. Wie groß ist das zeitliche Mittel der Beute über eine Periode?",
-     "ergebnis": "$3$\n\nEingabe: `3`",
-     "loesung": [
-      {
-       "titel": "Satz",
-       "text": "Die Mittelwerte über eine Periode sind genau die Koordinaten des Gleichgewichtspunkts, egal wo die Lösung startet."
-      },
-      {
-       "titel": "Warum?",
-       "text": "Teile die Räuber-Gleichung durch $y$: $\\frac{y'}{y}=2x-6$. Links steht $(\\ln y)'$. Über eine Periode integriert gibt das 0, weil $y$ zum Startwert zurückkehrt. Also ist das Mittel von $2x-6$ null, das Mittel von $x$ ist $3$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "GGP ausrechnen: $(\\frac62,5)=(3,5)$. Beute ist die erste Koordinate."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Gift wirkt auf beide: Mittelwerte",
-     "aufgabe": "Das Modell $x'=6x-2xy$, $y'=3xy-12y$ ($x$ Beute, $y$ Räuber) wird durch ein Gift verändert, das beide Arten mit der Rate $\\varepsilon=3$ tötet. Wie lauten die neuen Mittelwerte?",
-     "ergebnis": "Beute $5$, Räuber $\\frac32$\n\nEingabe: `5` und `3/2`",
-     "loesung": [
-      {
-       "titel": "Neues System",
-       "text": "Von beiden Gleichungen wird $3x$ bzw. $3y$ abgezogen:\n\n$$\\begin{aligned}x'&=3x-2xy\\\\y'&=3xy-15y\\end{aligned}$$\n\n$a$ wird kleiner ($6-3$), $d$ wird größer ($12+3$)."
-      },
-      {
-       "titel": "Neuer GGP",
-       "text": "$x=\\frac{15}{3}=5$ und $y=\\frac32$."
-      },
-      {
-       "titel": "Deutung",
-       "text": "Vorher war es $(4,3)$. Das Gift **hilft** im Mittel der Beute und trifft die Räuber doppelt. Das ist das bekannte Paradox bei Insektiziden."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "$\\left(\\frac{d+\\varepsilon}{c},\\ \\frac{a-\\varepsilon}{b}\\right)$.\n\n**Typischer Fehler:** $\\varepsilon$ bei beiden abziehen: $\\frac{12-3}{3}=3$ ist falsch, weil $-12y-3y=-15y$."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Erhaltungsgröße: Vorfaktoren der ln",
-     "aufgabe": "Für $x'=2x-xy$, $y'=3xy-4y$ ist\n\n$$E(x,y)=\\alpha\\ln x+\\beta\\ln y-3x-y$$\n\neine Erhaltungsgröße. Bestimme $\\alpha$ und $\\beta$.",
-     "ergebnis": "$\\alpha=4,\\ \\beta=2$\n\nEingabe: `4` und `2`",
-     "loesung": [
-      {
-       "titel": "Bedingung",
-       "text": "$E$ bleibt entlang der Lösungen gleich: $E_x\\cdot x'+E_y\\cdot y'=0$."
-      },
-      {
-       "titel": "Einsetzen",
-       "text": "$E_x=\\frac\\alpha x-3$, $E_y=\\frac\\beta y-1$:\n\n$$\\begin{aligned}&\\left(\\tfrac\\alpha x-3\\right)x(2-y)\\\\+&\\left(\\tfrac\\beta y-1\\right)y(3x-4)=0\\end{aligned}$$\n\nAlso $(\\alpha-3x)(2-y)+(\\beta-y)(3x-4)=0$."
-      },
-      {
-       "titel": "Ablesen",
-       "text": "Mit $\\alpha=4$ und $\\beta=2$ steht da $-(3x-4)(2-y)+(2-y)(3x-4)=0$. Passt für alle $x,y$."
-      },
-      {
-       "titel": "Merken",
-       "text": "$E=d\\ln x+a\\ln y-c\\,x-b\\,y$: Vor $\\ln x$ steht der Sterbefaktor der Räuber, vor $\\ln y$ der Wachstumsfaktor der Beute."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "$\\alpha=d$, $\\beta=a$. Über Kreuz ablesen.\n\n**Typischer Fehler:** $\\alpha=2$, $\\beta=4$: nicht über Kreuz gelesen."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Start über der Kapazität",
-     "aufgabe": "Wie verhält sich die Lösung von $y'=y(6-2y)$ mit $y(0)=10$ für $t\\ge0$?",
-     "auswahl": [
-      "fällt monoton gegen 0",
-      "schwingt um 3 herum",
-      "wächst unbegrenzt",
-      "fällt monoton gegen 3"
-     ],
-     "richtig": [
-      3
-     ],
-     "ergebnis": "fällt monoton gegen 3",
-     "loesung": [
-      {
-       "titel": "Vorzeichen von y'",
-       "text": "Die Kapazität ist 3. Bei $y=10$ ist $y'=10\\cdot(6-20)=-140<0$: $y$ fällt."
-      },
-      {
-       "titel": "Wie weit?",
-       "text": "$y=3$ ist selbst eine Lösung. Lösungskurven kreuzen sich nicht (Eindeutigkeitssatz), also kann $y$ die 3 nie unterschreiten. Es fällt monoton gegen 3."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Über der Kapazität fällt es, darunter steigt es, beides gegen 3.\n\n**Typischer Fehler:** Schwingen um den Grenzwert erwarten. Eine autonome DGL 1. Ordnung kann nicht schwingen."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Lösungsformel mit Anfangswert",
-     "aufgabe": "Löse $y'=y(3-y)$, $y(0)=1$. Die allgemeine Lösung ist\n\n$$y(t)=\\frac{3}{1+C\\,e^{-3t}}.$$",
-     "ergebnis": "$y(t)=\\frac{3}{1+2e^{-3t}}$\n\nEingabe: `3/(1+2*exp(-3*t))`",
-     "loesung": [
-      {
-       "titel": "Anfangswert einsetzen",
-       "text": "$y(0)=\\frac{3}{1+C}=1$, also $1+C=3$ und $C=2$."
-      },
-      {
-       "titel": "Kontrolle",
-       "text": "Für $t\\to\\infty$ geht $e^{-3t}\\to0$ und $y\\to3$, die Kapazität. Allgemein ist $C=\\frac{K-y_0}{y_0}$ mit $K=\\frac ab$."
-      },
-      {
-       "titel": "Woher die Formel kommt",
-       "text": "Trennung mit Partialbruchzerlegung: $\\frac{1}{y(3-y)}=\\frac13\\left(\\frac1y+\\frac{1}{3-y}\\right)$. Das gibt $\\frac{y}{3-y}=\\tilde Ce^{3t}$, aufgelöst nach $y$ die Formel oben."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "$C=\\frac{K-y_0}{y_0}=\\frac{3-1}{1}=2$.\n\n**Typischer Fehler:** $C=1$ wählen, weil $y(0)=1$ ist."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Wann ist die halbe Kapazität erreicht?",
-     "aufgabe": "Die Lösung von $y'=y(1-y)$, $y(0)=\\frac14$ ist $y(t)=\\frac{1}{1+3e^{-t}}$. Zu welcher Zeit ist die halbe Kapazität erreicht?",
-     "ergebnis": "$t=\\ln(3)$\n\nEingabe: `ln(3)`",
-     "loesung": [
-      {
-       "titel": "Gleichung",
-       "text": "Kapazität 1, die Hälfte ist $\\frac12$: $1+3e^{-t}=2$."
-      },
-      {
-       "titel": "Auflösen",
-       "text": "$3e^{-t}=1$, also $e^{t}=3$ und $t=\\ln3\\approx1{,}1$."
-      },
-      {
-       "titel": "Bedeutung",
-       "text": "Das ist der Moment mit dem stärksten Wachstum, der Wendepunkt der S-Kurve. Allgemein gilt dort $C\\,e^{-at}=1$, also $t=\\frac{\\ln C}{a}$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Halbe Kapazität heißt: Der e-Term im Nenner ist genau 1.\n\n**Typischer Fehler:** $t=-\\ln3$ wegen eines Vorzeichenfehlers. Die Zeit muss positiv sein, weil $\\frac14<\\frac12$."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Umkehr: a und b aus Beobachtungen",
-     "aufgabe": "Eine Population wächst logistisch, $y'=y(a-by)$. Solange sie klein ist, wächst sie wie $e^{0{,}5t}$. Langfristig nähert sie sich $100$. Bestimme $a$ und $b$.",
-     "ergebnis": "$a=0{,}5,\\ b=0{,}005$\n\nEingabe: `1/2` und `1/200`",
-     "loesung": [
-      {
-       "titel": "a aus dem Anfang",
-       "text": "Für kleines $y$ ist $by$ vernachlässigbar: $y'\\approx a\\,y$, also $y\\approx Ce^{at}$. Vergleich: $a=0{,}5$."
-      },
-      {
-       "titel": "b aus dem Ende",
-       "text": "Kapazität $\\frac ab=100$, also $b=\\frac{a}{100}=\\frac{0{,}5}{100}=0{,}005$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "$a$ ist die Rate am Anfang, $b=\\frac{a}{K}$.\n\n**Typischer Fehler:** $b=100$ setzen. Die Kapazität ist der Quotient."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Vertauschte Rollen erkennen",
-     "aufgabe": "Im Modell\n\n$$\\begin{aligned}x'&=-3x+2xy\\\\y'&=4y-xy\\end{aligned}$$\n\ngilt $x,y>0$. Wer ist die Beute, und wo liegt der Gleichgewichtspunkt $(x,y)$?",
-     "auswahl": [
-      "Beute ist $y$, GGP $(\\frac32,4)$",
-      "Beute ist $y$, GGP $(4,\\frac32)$",
-      "Beute ist $x$, GGP $(4,\\frac32)$",
-      "Beute ist $x$, GGP $(\\frac32,4)$"
-     ],
-     "richtig": [
-      1
-     ],
-     "ergebnis": "Beute ist $y$, GGP $(4,\\frac32)$",
-     "loesung": [
-      {
-       "titel": "Rollen",
-       "text": "Ohne die andere Art ($xy$-Terme weg): $x'=-3x$ stirbt aus, $y'=4y$ wächst. Wer allein wächst, ist die **Beute**: $y$. Der Räuber $x$ profitiert vom Treffen ($+2xy$)."
-      },
-      {
-       "titel": "GGP",
-       "text": "$x(-3+2y)=0$ gibt $y=\\frac32$. $y(4-x)=0$ gibt $x=4$. Also $(4,\\frac32)$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Vorzeichen der linearen Terme zeigt die Rolle. Den GGP immer aus den Klammern rechnen, nicht aus der auswendigen Formel."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Logistik mit Ernte",
-     "aufgabe": "Ein Fischbestand erfüllt $y'=y(4-y)-3$ (die $3$ ist der feste Fang pro Zeit). Welchem Wert nähert sich der Bestand, wenn $y(0)=2$ ist?",
-     "ergebnis": "$3$\n\nEingabe: `3`",
-     "loesung": [
-      {
-       "titel": "Konstante Lösungen",
-       "text": "$-y^2+4y-3=0$, also $y^2-4y+3=(y-1)(y-3)=0$: $y=1$ und $y=3$."
-      },
-      {
-       "titel": "Vorzeichen",
-       "text": "Bei $y=2$: $y'=2\\cdot2-3=1>0$, der Bestand wächst. Zwischen 1 und 3 ist $y'$ überall positiv, also geht es gegen 3."
-      },
-      {
-       "titel": "Stabilität",
-       "text": "$g'(y)=4-2y$: $g'(3)=-2$ stabil, $g'(1)=2$ instabil. Startet der Bestand unter 1, stirbt er aus."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Durch den Fang verschiebt sich die Kapazität von 4 auf 3. Nullstellen neu rechnen.\n\n**Typischer Fehler:** $\\frac ab=4$ als Grenzwert angeben."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Moment mit der größten Beute",
-     "aufgabe": "Im Modell\n\n$$\\begin{aligned}x'&=8x-2xy\\\\y'&=xy-5y\\end{aligned}$$\n\nschwingen Beute $x$ und Räuber $y$ (beide positiv). In dem Moment, in dem die Beute am größten ist:\n\na) Wie viele Räuber gibt es?\n\nb) Nimmt die Zahl der Räuber gerade zu oder ab?",
-     "ergebnis": "a) $y=4$, Eingabe: `4`\n\nb) Sie nimmt zu.",
-     "loesung": [
-      {
-       "titel": "a) Maximum heißt Ableitung null",
-       "text": "Die Beute ist am größten, wenn $x'=0$ ist. Ausklammern: $x(8-2y)=0$. Weil $x>0$ ist, muss $y=4$ sein. Das ist genau die Räuberzahl im Gleichgewicht."
-      },
-      {
-       "titel": "b) Vorzeichen von y'",
-       "text": "$y'=y(x-5)$. Die Beute pendelt um den Gleichgewichtswert 5. An ihrem Maximum liegt sie darüber, also $x-5>0$ und $y'>0$: Die Räuber werden **mehr**."
-      },
-      {
-       "titel": "Die ganze Runde",
-       "text": "Viel Beute lässt die Räuber wachsen. Viele Räuber drücken die Beute. Wenig Beute lässt die Räuber schrumpfen. Dann erholt sich die Beute. Deshalb kommt das Räuber-Maximum immer **nach** dem Beute-Maximum."
-      },
-      {
-       "titel": "Im Phasenporträt",
-       "text": "Beute nach rechts, Räuber nach oben: Am rechtesten Punkt der Bahn geht es nach oben. Die Bahnen laufen gegen den Uhrzeigersinn um $(5,4)$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "$x'=0$ gibt $y=\\frac ab$. Dann nur noch das Vorzeichen von $y'$ ansehen.\n\n**Typischer Fehler:** den Gleichgewichtspunkt $(5,4)$ als Zeitpunkt deuten. $x$ ist hier größer als 5, nur $y$ hat den Gleichgewichtswert."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "DZ26",
-   "titel": "Existenzintervall",
-   "gruppe": "Querbeet VL 1–7",
-   "info": "1 P · VL 2, 4",
-   "rezept": "DR19",
-   "varianten": [
-    {
-     "stufe": 1,
-     "spielart": "Standard",
-     "aufgabe": "Auf welchem Intervall existiert die Lösung des AWP\n\n$$x'=t^2x+\\cos(t),\\qquad x(0)=2?$$",
-     "ergebnis": "auf ganz $\\mathbb{R}$\n\nEingabe: `-inf` und `inf`",
-     "loesung": [
-      {
-       "titel": "Typ",
-       "text": "Linear mit $a(t)=t^2$ und $b(t)=\\cos(t)$."
-      },
-      {
-       "titel": "Satz",
-       "text": "Bei linearen DGL existiert die Lösung auf dem **ganzen** Intervall, auf dem $a$ und $b$ stetig sind. Beide sind auf ganz $\\mathbb{R}$ stetig. Ausrechnen musst du die Lösung dafür nicht."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Linear? Dann nur nach Lücken in $a(t)$ und $b(t)$ suchen.\n\n**Typischer Fehler:** nach einem Blow-up suchen. Den gibt es nur bei nichtlinearen DGL."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Linear mit einer Polstelle",
-     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=\\frac{x}{t-3}+t,\\qquad x(1)=2.$$",
-     "ergebnis": "$]{-}\\infty,\\,3[$, andere Schreibweise $(-\\infty,3)$\n\nEingabe: `-inf` und `3`",
-     "loesung": [
-      {
-       "titel": "Lücke finden",
-       "text": "Linear mit $a(t)=\\frac{1}{t-3}$. Bei $t=3$ ist $a$ nicht definiert. Das teilt $\\mathbb{R}$ in $]{-}\\infty,3[$ und $]3,\\infty[$."
-      },
-      {
-       "titel": "Das richtige Stück",
-       "text": "Das Intervall muss die Startzeit enthalten. $t_0=1$ liegt links von 3, also $]{-}\\infty,3[$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Polstellen markieren, Stück mit $t_0$ nehmen.\n\n**Typischer Fehler:** $\\mathbb{R}\\setminus\\{3\\}$ angeben. Ein Existenzintervall ist zusammenhängend."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Linear, erst durch den Vorfaktor teilen",
-     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$(t^2-4)\\,x'+x=e^{t},\\qquad x(0)=1.$$",
-     "ergebnis": "$]{-}2,\\,2[$, andere Schreibweise $(-2,2)$\n\nEingabe: `-2` und `2`",
-     "loesung": [
-      {
-       "titel": "Normalform",
-       "text": "Durch $t^2-4$ teilen: $x'=-\\frac{1}{t^2-4}x+\\frac{e^{t}}{t^2-4}$. Erst jetzt sieht man die Lücken."
-      },
-      {
-       "titel": "Lücken",
-       "text": "$t^2-4=0$ bei $t=\\pm2$. Drei Stücke: $]{-}\\infty,-2[$, $]{-}2,2[$, $]2,\\infty[$."
-      },
-      {
-       "titel": "Stück mit t₀",
-       "text": "$t_0=0$ liegt im mittleren Stück: $]{-}2,2[$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Nullstellen des Faktors vor $x'$ sind die Grenzen.\n\n**Typischer Fehler:** die ursprüngliche Form ansehen und „alles stetig, also $\\mathbb{R}$“ sagen."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Blow-up bei x' = x²",
-     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=x^2,\\qquad x(0)=2.$$",
-     "ergebnis": "$]{-}\\infty,\\,\\frac12[$, andere Schreibweise $(-\\infty,\\frac12)$\n\nEingabe: `-inf` und `1/2`",
-     "loesung": [
-      {
-       "titel": "Lösen",
-       "text": "Trennen: $\\int x^{-2}dx=\\int dt$, also $-\\frac1x=t+C$. Mit $x(0)=2$ ist $C=-\\frac12$:\n\n$$x(t)=\\frac{1}{\\frac{1}{2}-t}=\\frac{2}{1-2t}$$"
-      },
-      {
-       "titel": "Pol suchen",
-       "text": "Der Nenner wird null bei $t=\\frac12$. Dort geht $x\\to\\infty$."
-      },
-      {
-       "titel": "Intervall",
-       "text": "$t_0=0$ liegt links vom Pol: $]{-}\\infty,\\frac12[$. Der DGL selbst sieht man den Pol nicht an, $x^2$ ist überall glatt. Nur die Lösung verrät ihn."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Bei $x'=x^2$ liegt der Pol bei $t_0+\\frac{1}{x_0}$.\n\n**Typischer Fehler:** $\\mathbb{R}$ antworten, weil die rechte Seite überall definiert ist."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Tangens: zwischen zwei Polen",
-     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=2(1+x^2),\\qquad x(0)=1.$$",
-     "ergebnis": "$]{-}\\frac{3\\pi}{8},\\,\\frac{\\pi}{8}[$\n\nEingabe: `-3*pi/8` und `pi/8`",
-     "loesung": [
-      {
-       "titel": "Lösen",
-       "text": "$\\int\\frac{dx}{1+x^2}=\\int2\\,dt$ gibt $\\arctan(x)=2t+C$. Mit $x(0)=1$: $C=\\arctan(1)=\\frac\\pi4$. Also $x(t)=\\tan\\left(2t+\\frac\\pi4\\right)$."
-      },
-      {
-       "titel": "Pole des Tangens",
-       "text": "Der Tangens ist definiert, solange sein Argument zwischen $-\\frac\\pi2$ und $\\frac\\pi2$ liegt:\n\n$$-\\frac\\pi2<2t+\\frac\\pi4<\\frac\\pi2$$"
-      },
-      {
-       "titel": "Auflösen",
-       "text": "$\\frac\\pi4$ abziehen, durch 2 teilen: $-\\frac{3\\pi}{8}<t<\\frac\\pi8$. Enthält $t_0=0$, passt."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Argument des Tangens zwischen $\\pm\\frac\\pi2$ einsperren und nach $t$ auflösen.\n\n**Typischer Fehler:** das Intervall $]{-}\\frac\\pi2,\\frac\\pi2[$ für $t$ hinschreiben. Es gilt für das ganze Argument."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Argument des ln muss positiv sein",
-     "aufgabe": "Das AWP $x'=-2t\\,e^{-x}$, $x(0)=\\ln4$ hat die Lösung $x(t)=\\ln(4-t^2)$. Bestimme das maximale Existenzintervall.",
-     "ergebnis": "$]{-}2,\\,2[$, andere Schreibweise $(-2,2)$\n\nEingabe: `-2` und `2`",
-     "loesung": [
-      {
-       "titel": "Bedingung",
-       "text": "$\\ln$ gibt es nur für positive Argumente: $4-t^2>0$, also $t^2<4$."
-      },
-      {
-       "titel": "Intervall",
-       "text": "$-2<t<2$. Am Rand geht $x\\to-\\infty$. $t_0=0$ liegt drin."
-      },
-      {
-       "titel": "Probe der Lösung",
-       "text": "$x'=\\frac{-2t}{4-t^2}$ und $e^{-x}=\\frac{1}{4-t^2}$. Passt."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Argument des ln größer null setzen, Stück mit $t_0$ nehmen.\n\n**Typischer Fehler:** die Randpunkte mitnehmen. $\\ln(0)$ ist nicht definiert."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Global trotz Nichtlinearität",
-     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=2t\\,e^{-x},\\qquad x(0)=0.$$",
-     "ergebnis": "ganz $\\mathbb{R}$\n\nEingabe: `-inf` und `inf`",
-     "loesung": [
-      {
-       "titel": "Lösen",
-       "text": "$\\int e^{x}dx=\\int2t\\,dt$: $e^{x}=t^2+C$. Aus $x(0)=0$ folgt $C=1$, also $x(t)=\\ln(t^2+1)$."
-      },
-      {
-       "titel": "Argument prüfen",
-       "text": "$t^2+1\\ge1>0$ für alle $t$. Es gibt keine Grenze, die Lösung existiert auf ganz $\\mathbb{R}$."
-      },
-      {
-       "titel": "Vergleich",
-       "text": "Mit $x(0)=-\\ln2$ wäre $C=\\frac12$, auch global. Mit einem Minus vor $2t$ dagegen endet es, siehe $\\ln(4-t^2)$. Nichtlinear heißt also nicht automatisch Blow-up."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Lösen, dann das Argument des ln prüfen.\n\n**Typischer Fehler:** bei nichtlinearen DGL immer ein endliches Intervall erwarten."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Wurzel: Radikand und Nenner",
-     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=-\\frac tx,\\qquad x(0)=3.$$",
-     "ergebnis": "$]{-}3,\\,3[$, andere Schreibweise $(-3,3)$\n\nEingabe: `-3` und `3`",
-     "loesung": [
-      {
-       "titel": "Lösen",
-       "text": "$\\int x\\,dx=-\\int t\\,dt$: $x^2=C-t^2$ mit $C=9$. Wegen $x(0)=3>0$ gilt das positive Vorzeichen: $x=\\sqrt{9-t^2}$."
-      },
-      {
-       "titel": "Bedingungen",
-       "text": "Radikand $\\ge0$ gibt $|t|\\le3$. Bei $t=\\pm3$ ist aber $x=0$, und in der DGL steht $x$ im Nenner. Die Randpunkte gehören also nicht dazu."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Halbkreis mit Radius 3, offene Enden.\n\n**Typischer Fehler:** $[-3,3]$ mit geschlossenen Klammern."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Der Startwert entscheidet",
-     "aufgabe": "Die DGL $x'=e^{-t}x^2$ hat für $x(0)=3$ die Lösung\n\n$$x(t)=\\frac{3}{3e^{-t}-2}.$$\n\nBestimme das maximale Existenzintervall.",
-     "ergebnis": "$]{-}\\infty,\\,\\ln\\frac32[$\n\nEingabe: `-inf` und `ln(3/2)`",
-     "loesung": [
-      {
-       "titel": "Nenner null setzen",
-       "text": "$3e^{-t}=2$, also $e^{t}=\\frac32$ und $t=\\ln\\frac32\\approx0{,}41$."
-      },
-      {
-       "titel": "Stück mit t₀",
-       "text": "$t_0=0$ liegt links davon. Für $t\\to-\\infty$ wird der Nenner immer größer, dort gibt es kein Problem. Also $]{-}\\infty,\\ln\\frac32[$."
-      },
-      {
-       "titel": "Vergleich",
-       "text": "Mit $x(0)=\\frac12$ ist $x=\\frac{1}{1+e^{-t}}$: Der Nenner ist immer positiv, die Lösung existiert auf ganz $\\mathbb{R}$. Dieselbe DGL, anderer Startwert, anderes Intervall."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Nenner der **Lösung** gleich null, dann die Seite mit $t_0$.\n\n**Typischer Fehler:** $-\\ln\\frac32$ durch Vorzeichenfehler bei $e^{-t}=\\frac23$."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Start rechts vom Pol",
-     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=x^2,\\qquad x(2)=-1.$$",
-     "ergebnis": "$]1,\\,\\infty[$, andere Schreibweise $(1,\\infty)$\n\nEingabe: `1` und `inf`",
-     "loesung": [
-      {
-       "titel": "Lösen",
-       "text": "$-\\frac1x=t+C$. Bei $t=2$, $x=-1$: $1=2+C$, also $C=-1$ und $x(t)=-\\frac{1}{t-1}$."
-      },
-      {
-       "titel": "Pol",
-       "text": "Bei $t=1$. Die Startzeit $t_0=2$ liegt **rechts** davon."
-      },
-      {
-       "titel": "Intervall",
-       "text": "$]1,\\infty[$. Nach rechts geht $x\\to0$ von unten, es passiert nichts Schlimmes."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Pol bei $t_0+\\frac1{x_0}=2-1=1$, Start rechts davon.\n\n**Typischer Fehler:** gewohnheitsmäßig $]{-}\\infty,1[$ hinschreiben. Dort liegt $t_0$ nicht."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Linear: mehrere Schranken gleichzeitig",
-     "aufgabe": "Bestimme das maximale Existenzintervall (für $t>0$) der Lösung von\n\n$$\\sqrt t\\;x'+\\frac{x}{t-5}=\\ln(t),\\qquad x(1)=0.$$",
-     "ergebnis": "$]0,\\,5[$, andere Schreibweise $(0,5)$\n\nEingabe: `0` und `5`",
-     "loesung": [
-      {
-       "titel": "Alle Einschränkungen sammeln",
-       "text": "$\\sqrt t$ im Nenner nach dem Teilen: $t>0$. $\\frac{1}{t-5}$: $t\\neq5$. $\\ln(t)$: $t>0$."
-      },
-      {
-       "titel": "Stücke",
-       "text": "Es bleiben $]0,5[$ und $]5,\\infty[$. $t_0=1$ liegt im ersten."
-      },
-      {
-       "titel": "Satz",
-       "text": "Die DGL ist linear, also existiert die Lösung auf dem ganzen Stück $]0,5[$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Jeden Koeffizienten und die Störfunktion einzeln auf Lücken prüfen, engstes Stück um $t_0$ nehmen.\n\n**Typischer Fehler:** nur den Vorfaktor von $x'$ ansehen und die 5 übersehen."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "tan(t) als Koeffizient",
-     "aufgabe": "Bestimme das maximale Existenzintervall der Lösung von\n\n$$x'=\\tan(t)\\,x,\\qquad x(\\pi)=1.$$",
-     "ergebnis": "$]\\frac\\pi2,\\,\\frac{3\\pi}2[$\n\nEingabe: `pi/2` und `3*pi/2`",
-     "loesung": [
-      {
-       "titel": "Lücken",
-       "text": "$\\tan(t)=\\frac{\\sin t}{\\cos t}$ ist bei den Nullstellen von $\\cos t$ nicht definiert: $\\dots,\\frac\\pi2,\\frac{3\\pi}2,\\dots$"
-      },
-      {
-       "titel": "Stück mit t₀",
-       "text": "$t_0=\\pi\\approx3{,}14$ liegt zwischen $\\frac\\pi2\\approx1{,}57$ und $\\frac{3\\pi}2\\approx4{,}71$."
-      },
-      {
-       "titel": "Lösung zur Kontrolle",
-       "text": "$x(t)=-\\frac{1}{\\cos(t)}$. Bei $t=\\pi$: $-\\frac{1}{-1}=1$. An beiden Rändern geht sie gegen $\\infty$."
-      },
-      {
-       "titel": "In 60 Sekunden",
-       "text": "Polstellen des Tangens links und rechts von $t_0$ suchen.\n\n**Typischer Fehler:** automatisch $]{-}\\frac\\pi2,\\frac\\pi2[$ nehmen. Dort liegt $\\pi$ nicht."
       }
      ]
     }

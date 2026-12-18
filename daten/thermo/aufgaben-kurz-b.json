@@ -2,12 +2,11 @@
  "art": "aufgaben",
  "id": "thermo-kurz-b",
  "name": "Kurzfragen: reale Stoffe",
- "reihenfolge": 12,
+ "reihenfolge": 21,
  "typen": [
   {
    "id": "TQ06",
    "titel": "Phasendiagramme und Nassdampf",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 4, Tutorium 6–7",
    "rezept": "TR10",
    "varianten": [
@@ -397,7 +396,6 @@
   {
    "id": "TQ07",
    "titel": "Behälter, Entnahme, Drossel",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 4 und 6, Tutorium 6–7",
    "rezept": "TR11",
    "varianten": [
@@ -778,7 +776,6 @@
   {
    "id": "TQ08",
    "titel": "Realgas, Mischung, Phasenregel",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 4 und 8.1–8.3",
    "varianten": [
     {

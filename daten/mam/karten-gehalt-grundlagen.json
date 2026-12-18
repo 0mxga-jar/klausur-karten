@@ -2,7 +2,7 @@
  "art": "karten",
  "id": "mam-gehalt-grundlagen",
  "name": "Teil 1: Grundlagen",
- "reihenfolge": 2,
+ "reihenfolge": 3,
  "standard": true,
  "karten": [
   {
@@ -145,7 +145,7 @@
   },
   {
    "id": "MG124",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Lambert-Beersches Gesetz und Zusammenhang mit der Transmission?",
    "antwort": "$$E = \\lg\\frac{I_0}{I} = \\varepsilon\\cdot c\\cdot d \\qquad T = \\frac{I}{I_0} = 10^{-E}$$\n\nε in L/(mol·cm), c in mol/L, d in cm, E ohne Einheit.",
    "nachfragen": [
@@ -157,67 +157,67 @@
   },
   {
    "id": "MG125",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Wann gilt das Lambert-Beersche Gesetz? Nenne vier Bedingungen.",
    "antwort": "1. **monochromatische** Strahlung\n2. **kleine Konzentration** (c < 10⁻² mol/L)\n3. keine Wechselwirkungen zwischen den Teilchen (keine Dissoziation, Assoziation)\n4. Lichtschwächung **nur durch den Analyten** (keine Streuung, keine andere absorbierende Substanz)"
   },
   {
    "id": "MG126",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Warum addieren sich Extinktionen, Transmissionen aber nicht?",
    "antwort": "Jeder Stoff schwächt das Licht um einen eigenen **Faktor**. Faktoren multiplizieren sich ($T = T_1\\cdot T_2$), ihre Logarithmen addieren sich: $E = (\\varepsilon_1 c_1 + \\varepsilon_2 c_2)\\cdot d$."
   },
   {
    "id": "MG127",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Welche Lampe nimmt man für UV, welche für den sichtbaren Bereich?",
    "antwort": "**UV: Deuteriumlampe** (160–375 nm, Kontinuum). **Vis: Wolfram-Halogenlampe** (thermischer Strahler)."
   },
   {
    "id": "MG128",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Welches Küvettenmaterial für welchen Bereich?",
    "antwort": "**Quarzglas (SiO₂)** für UV und Vis. **Glas oder Kunststoff** nur für Vis, sie absorbieren im UV selbst."
   },
   {
    "id": "MG129",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Was macht ein Monochromator?",
    "antwort": "Er zerlegt das Licht und lässt nur einen schmalen Wellenlängenbereich durch. Dispergierendes Element: **Gitter** (Beugung/Interferenz) oder **Prisma** (Brechung). Davor und dahinter sitzen Spalte."
   },
   {
    "id": "MG130",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Gitter gegen Prisma: die wichtigsten Unterschiede?",
    "antwort": "| | Gitter | Prisma |\n|---|---|---|\n| Prinzip | Beugung, Interferenz | Brechung (n hängt von λ ab) |\n| Dispersion | linear | nicht linear, im UV besser |\n| Auflösung | besser | schlechter |\n| mehrere Ordnungen | ja, können überlappen | nein |\n| Preis, Größe | teurer, größer | billig, klein |"
   },
   {
    "id": "MG131",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Was ist ein Blazewinkel?",
    "antwort": "Die Neigung der reflektierenden Flanken eines Gitters. Er lenkt den größten Teil der Intensität in **eine** gewünschte Beugungsordnung. Klein beim Echelette-, groß beim Echelle-Gitter."
   },
   {
    "id": "MG132",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Was ist ein Diodenarray-Detektor und was bringt er?",
    "antwort": "Eine Reihe von ca. 1000 Photodioden. Jede misst eine andere Wellenlänge, also wird das **ganze Spektrum gleichzeitig** aufgenommen. Das Licht geht dabei erst durch die Probe und wird **danach** zerlegt (Polychromator)."
   },
   {
    "id": "MG133",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Photometrische Titration: Wie liest du die Kurve?",
    "antwort": "Man misst E bei einer festen Wellenlänge gegen das Volumen der Maßlösung. Solange ein absorbierender Stoff entsteht oder verschwindet, gibt es eine **Gerade mit Steigung**. Am Äquivalenzpunkt ändert sich die Steigung: **Knick = Endpunkt**."
   },
   {
    "id": "MG134",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Mehrere Metalle, ein Komplexbildner: Welches Metall wird zuerst titriert?",
    "antwort": "Das mit dem **stabileren Komplex** (größere Stabilitätskonstante). Erst wenn es verbraucht ist, reagiert das nächste."
   },
   {
    "id": "MG135",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Was ist ein isosbestischer Punkt?",
    "antwort": "Eine Wellenlänge, bei der zwei ineinander übergehende Stoffe **gleich stark absorbieren**. E bleibt dort während der ganzen Umwandlung konstant. Er zeigt, dass nur zwei absorbierende Formen beteiligt sind."
   },
@@ -308,49 +308,49 @@
   },
   {
    "id": "MG150",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Wie funktioniert jede Chromatographie?",
    "antwort": "Ein Stoffgemisch verteilt sich zwischen einer **stationären (ruhenden)** und einer **mobilen (bewegten) Phase**. Stoffe, die stärker mit der stationären Phase wechselwirken, wandern langsamer. So werden sie getrennt."
   },
   {
    "id": "MG151",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Chromatogramm: Was liest du wo ab?",
    "antwort": "![Vereinfachtes Chromatogramm](img/g-chromatogramm.svg)\n\n- **Totzeit**: Zeit eines Stoffs ohne Wechselwirkung\n- **Retentionszeit**: welcher Stoff (qualitativ)\n- **Peakfläche**: wie viel (quantitativ)\n- **Peakbreite**: wie gut die Säule trennt"
   },
   {
    "id": "MG152",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Van-Deemter-Gleichung: Wofür stehen A, B und C?",
    "antwort": "$$H = A + \\frac{B}{v} + C\\cdot v$$\n\n- **A**: Wirbelstromdiffusion (nur gepackte Säulen)\n- **B**: Longitudinaldiffusion (stört bei langsamer Strömung)\n- **C**: Massentransfer (stört bei schneller Strömung)"
   },
   {
    "id": "MG153",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Warum sind H₂ und He gute Trägergase?",
    "antwort": "Analyten diffundieren in diesen leichten Gasen schnell. Der Stoffaustausch mit der stationären Phase ist schnell, der C-Term klein. Man darf schneller strömen, ohne Trennleistung zu verlieren."
   },
   {
    "id": "MG154",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "GC oder HPLC: Wann nimmt man was?",
    "antwort": "**GC**: Stoffe, die sich **unzersetzt verdampfen** lassen (leicht flüchtig, thermisch stabil). Mobile Phase Gas. **HPLC**: schwer flüchtige, temperaturempfindliche, große oder ionische Stoffe. Mobile Phase ist eine Flüssigkeit unter hohem Druck."
   },
   {
    "id": "MG155",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Adsorptiv, Adsorbat, Adsorbens: Wer ist wer?",
    "antwort": "**Adsorptiv**: freies Teilchen in der Gasphase. **Adsorbat**: das Teilchen, das auf der Oberfläche sitzt. **Adsorbens**: der Feststoff, an dem adsorbiert wird."
   },
   {
    "id": "MG156",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Physisorption gegen Chemisorption?",
    "antwort": "| | Physisorption | Chemisorption |\n|---|---|---|\n| Bindung | schwach (van der Waals) | stark (chemische Bindung) |\n| Schichten | mehrere möglich | nur eine |\n| umkehrbar | ja | meist nicht |\n| Beispiel | N₂ bei 77 K | O₂ an Metall |"
   },
   {
    "id": "MG157",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Langmuir gegen BET: Was ist der Unterschied?",
    "antwort": "**Langmuir**: nur eine Schicht (Monoschicht), alle Plätze gleich, Kurve läuft in ein Plateau. **BET**: Erweiterung auf mehrere Schichten, die erste ist anders gebunden als die übrigen."
   },

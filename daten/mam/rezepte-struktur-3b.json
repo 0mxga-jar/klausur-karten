@@ -1,8 +1,8 @@
 {
  "art": "rezepte",
  "id": "mam-struktur-3b-rezepte",
- "name": "Teil 2: Rezepte MS II",
- "reihenfolge": 6,
+ "name": "Teil 2: MS Mechanismen",
+ "reihenfolge": 14,
  "rezepte": [
   {
    "id": "MSR25",

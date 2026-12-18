@@ -1,12 +1,12 @@
 {
  "art": "aufgaben",
  "id": "thermo-gas",
- "name": "Ideales Gas, Entropie, Exergie",
+ "name": "Gas, Entropie, Exergie",
  "reihenfolge": 1,
  "typen": [
   {
    "id": "TK01",
-   "titel": "Geschlossenes System, ideales Gas",
+   "titel": "Geschlossen, ideales Gas",
    "gruppe": "Ideales Gas",
    "info": "in 5 von 22 Klausuren · 14–23 P",
    "rezept": "TR03",
@@ -1028,7 +1028,7 @@
   },
   {
    "id": "TK03",
-   "titel": "Verdichter, Turbine, Düse, Leitung",
+   "titel": "Verdichter, Turbine, Düse",
    "gruppe": "Ideales Gas",
    "info": "in 5 von 22 Klausuren · 12–23 P",
    "rezept": "TR05",
@@ -2047,7 +2047,7 @@
   },
   {
    "id": "TK14",
-   "titel": "Entropie und Exergie: WÜ, Mischer",
+   "titel": "Wärmeübertrager, Mischer",
    "gruppe": "Entropie und Exergie",
    "info": "1 Klausur ganz, Teile in 16 · 15 P",
    "rezept": "TR09",

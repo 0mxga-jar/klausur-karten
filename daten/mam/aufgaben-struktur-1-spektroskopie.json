@@ -2,12 +2,12 @@
  "art": "aufgaben",
  "id": "mam-struktur-1-spektroskopie",
  "name": "Teil 2: UV, IR, NMR kurz",
- "reihenfolge": 2,
+ "reihenfolge": 11,
  "typen": [
   {
    "id": "MSA01",
    "titel": "UV: Spektren zuordnen",
-   "gruppe": "UV/Vis (Aufgabe 1)",
+   "gruppe": "UV/Vis",
    "info": "in 4 von 6 Klausuren · 4–5,5 P",
    "rezept": "MSR01",
    "varianten": [
@@ -452,7 +452,7 @@
   {
    "id": "MSA02",
    "titel": "UV: Übergänge und MO-Diagramm",
-   "gruppe": "UV/Vis (Aufgabe 1)",
+   "gruppe": "UV/Vis",
    "info": "in 3 von 6 Klausuren · 5,5 P",
    "rezept": "MSR02",
    "varianten": [
@@ -699,7 +699,7 @@
   {
    "id": "MSA03",
    "titel": "UV: Auxochrom, Farbe, pH",
-   "gruppe": "UV/Vis (Aufgabe 1)",
+   "gruppe": "UV/Vis",
    "info": "in 3 von 6 Klausuren · 4–5,5 P",
    "rezept": "MSR01",
    "varianten": [
@@ -1016,7 +1016,7 @@
   {
    "id": "MSA04",
    "titel": "IR: Substanz erkennen",
-   "gruppe": "IR (Aufgabe 2)",
+   "gruppe": "IR",
    "info": "in 4 von 6 Klausuren · 4,5–6,5 P",
    "rezept": "MSR03",
    "varianten": [
@@ -1543,7 +1543,7 @@
   {
    "id": "MSA05",
    "titel": "IR: Normalschwingungen zeichnen",
-   "gruppe": "IR (Aufgabe 2)",
+   "gruppe": "IR",
    "info": "WiSe 23/24 · 6 P",
    "rezept": "MSR04",
    "varianten": [
@@ -1796,7 +1796,7 @@
   {
    "id": "MSA06",
    "titel": "IR: Federmodell, Oberton, Raman",
-   "gruppe": "IR (Aufgabe 2)",
+   "gruppe": "IR",
    "info": "in 2 von 6 Klausuren · 5 P",
    "rezept": "MSR04",
    "varianten": [
@@ -2066,7 +2066,7 @@
   {
    "id": "MSA07",
    "titel": "Signalzahl ¹H und ¹³C",
-   "gruppe": "NMR kurz (Aufgabe 3)",
+   "gruppe": "NMR kurz",
    "info": "in 6 von 6 Klausuren · 2–4 P",
    "rezept": "MSR05",
    "varianten": [
@@ -2470,7 +2470,7 @@
       },
       {
        "titel": "Die zwei H einer CH₂-Gruppe",
-       "text": "**Ersatzprobe:** Ersetze in Gedanken erst das eine, dann das andere H durch ein anderes Atom. Entstehen gleiche Moleküle oder Spiegelbilder, ist es **ein** Signal. Entstehen Diastereomere, sind es **zwei**.\n\nErsetze ein H an C-2 durch D. Dadurch wird C-2 zum Chiralitätszentrum. Weil die beiden Seiten jetzt verschieden sind, wird auch C-3 zu einem. Zwei Zentren: Je nachdem, welches H du ersetzt, entstehen **Diastereomere**. Also sind Hₐ und H_b verschieden, obwohl Pentan-3-ol selbst **nicht** chiral ist."
+       "text": "**Ersatzprobe:** Ersetze in Gedanken erst das eine, dann das andere H durch ein anderes Atom. Entstehen gleiche Moleküle oder Spiegelbilder, ist es **ein** Signal. Entstehen Diastereomere, sind es **zwei**.\n\nErsetze ein H an C-2 durch D. Dadurch wird C-2 zum Chiralitätszentrum. Weil die beiden Seiten jetzt verschieden sind, wird auch C-3 zu einem. Zwei Zentren: Je nachdem, welches H du ersetzt, entstehen **Diastereomere**. Also sind Hₐ und $H_b$ verschieden, obwohl Pentan-3-ol selbst **nicht** chiral ist."
       },
       {
        "titel": "¹H zählen",
@@ -2542,7 +2542,7 @@
       },
       {
        "titel": "Warum hilft die freie Drehung nicht?",
-       "text": "Die C–C-Bindung dreht sich schnell. Trotzdem kommen die beiden H nie in **dieselbe** Umgebung: Steht Hₐ neben Cl, schaut H_b auf CH₃. Dreht man weiter, bis H_b neben Cl steht, schaut Hₐ auf H. Die Umgebungen bleiben verschieden, also auch der Mittelwert."
+       "text": "Die C–C-Bindung dreht sich schnell. Trotzdem kommen die beiden H nie in **dieselbe** Umgebung: Steht Hₐ neben Cl, schaut $H_b$ auf CH₃. Dreht man weiter, bis $H_b$ neben Cl steht, schaut Hₐ auf H. Die Umgebungen bleiben verschieden, also auch der Mittelwert."
       },
       {
        "titel": "¹H zählen",
@@ -2756,7 +2756,7 @@
   {
    "id": "MSA08",
    "titel": "Multiplett auswerten",
-   "gruppe": "NMR kurz (Aufgabe 3)",
+   "gruppe": "NMR kurz",
    "info": "in 6 von 6 Klausuren · 3–4 P",
    "rezept": "MSR06",
    "varianten": [
@@ -3441,7 +3441,7 @@
   {
    "id": "MSA09",
    "titel": "Multiplett vorhersagen",
-   "gruppe": "NMR kurz (Aufgabe 3)",
+   "gruppe": "NMR kurz",
    "info": "Umkehrung, hilft auch Aufgabe 4",
    "rezept": "MSR06",
    "varianten": [
@@ -3616,8 +3616,8 @@
     {
      "stufe": 3,
      "spielart": "Diastereotope CH₂: drei Dubletts von Dubletts",
-     "aufgabe": "2-Chlorbutandisäure HOOC–CHCl–CH₂–COOH wird in D₂O gemessen (OH ist ausgetauscht). Messfrequenz 400 MHz. \n\nGegeben: CH bei 4,65 ppm, die CH₂-Gruppe liefert Signale bei 3,15 **und** 3,02 ppm. J(geminal) = 17,0 Hz, J(CH, Hₐ) = 8,0 Hz, J(CH, H_b) = 6,2 Hz.\n\na) Warum gibt eine einzige CH₂-Gruppe zwei Signale?\n\nb) Sage alle drei Signale voraus und berechne die Linien.\n\nc) Wie viele Linien hat das ganze Spektrum?\n\n![Strukturformel von 2-Chlorbutandisäure](img/struktur-1-vh06-mol.svg)\n\n*Werte gerundet, Dacheffekt vernachlässigt.*",
-     "ergebnis": "a) diastereotope H neben dem Chiralitätszentrum; b) CH: dd (8,0; 6,2); Hₐ: dd (17,0; 8,0); H_b: dd (17,0; 6,2); c) 12 Linien",
+     "aufgabe": "2-Chlorbutandisäure HOOC–CHCl–CH₂–COOH wird in D₂O gemessen (OH ist ausgetauscht). Messfrequenz 400 MHz. \n\nGegeben: CH bei 4,65 ppm, die CH₂-Gruppe liefert Signale bei 3,15 **und** 3,02 ppm. J(geminal) = 17,0 Hz, J(CH, Hₐ) = 8,0 Hz, J(CH, $H_b$) = 6,2 Hz.\n\na) Warum gibt eine einzige CH₂-Gruppe zwei Signale?\n\nb) Sage alle drei Signale voraus und berechne die Linien.\n\nc) Wie viele Linien hat das ganze Spektrum?\n\n![Strukturformel von 2-Chlorbutandisäure](img/struktur-1-vh06-mol.svg)\n\n*Werte gerundet, Dacheffekt vernachlässigt.*",
+     "ergebnis": "a) diastereotope H neben dem Chiralitätszentrum; b) CH: dd (8,0; 6,2); Hₐ: dd (17,0; 8,0); $H_b$: dd (17,0; 6,2); c) 12 Linien",
      "loesung": [
       {
        "titel": "a) Diastereotopie",
@@ -3625,7 +3625,7 @@
       },
       {
        "titel": "b) Wer koppelt mit wem?",
-       "text": "Drei H, jedes mit zwei verschiedenen Partnern:\n\n| Signal | Partner 1 | Partner 2 | Muster |\n|---|---|---|---|\n| CH 4,65 | Hₐ 8,0 | H_b 6,2 | dd |\n| Hₐ 3,15 | H_b 17,0 | CH 8,0 | dd |\n| H_b 3,02 | Hₐ 17,0 | CH 6,2 | dd |"
+       "text": "Drei H, jedes mit zwei verschiedenen Partnern:\n\n| Signal | Partner 1 | Partner 2 | Muster |\n|---|---|---|---|\n| CH 4,65 | Hₐ 8,0 | $H_b$ 6,2 | dd |\n| Hₐ 3,15 | $H_b$ 17,0 | CH 8,0 | dd |\n| $H_b$ 3,02 | Hₐ 17,0 | CH 6,2 | dd |"
       },
       {
        "titel": "b) Linien von Hₐ ausführlich",
@@ -3633,7 +3633,7 @@
       },
       {
        "titel": "b) Die beiden anderen",
-       "text": "- CH: 1860,0 ± 4,0 ± 3,1 → 1867,1 · 1860,9 · 1859,1 · 1852,9 Hz\n- H_b: 1208,0 ± 8,5 ± 3,1 → 1219,6 · 1213,4 · 1202,6 · 1196,4 Hz\n\nBeim CH sieht man vier fast gleichmäßig verteilte Linien, die leicht mit einem Quartett verwechselt werden:\n\n![Vorhergesagtes Signal: dd](img/struktur-1-vh06.svg)"
+       "text": "- CH: 1860,0 ± 4,0 ± 3,1 → 1867,1 · 1860,9 · 1859,1 · 1852,9 Hz\n- $H_b$: 1208,0 ± 8,5 ± 3,1 → 1219,6 · 1213,4 · 1202,6 · 1196,4 Hz\n\nBeim CH sieht man vier fast gleichmäßig verteilte Linien, die leicht mit einem Quartett verwechselt werden:\n\n![Vorhergesagtes Signal: dd](img/struktur-1-vh06.svg)"
       },
       {
        "titel": "c) Zählen",
@@ -3641,7 +3641,7 @@
       },
       {
        "titel": "Probe über die Partner",
-       "text": "Jedes J muss bei **beiden** Partnern stehen: 17,0 (Hₐ, H_b), 8,0 (CH, Hₐ), 6,2 (CH, H_b) ✓."
+       "text": "Jedes J muss bei **beiden** Partnern stehen: 17,0 (Hₐ, $H_b$), 8,0 (CH, Hₐ), 6,2 (CH, $H_b$) ✓."
       },
       {
        "titel": "Welche Themen hier zusammenkommen",

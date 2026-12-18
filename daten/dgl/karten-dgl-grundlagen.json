@@ -298,7 +298,7 @@
   },
   {
    "id": "DG27",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Was ist ein **Gleichgewichtspunkt**, und wie findest du alle?",
    "antwort": "Ein Punkt $\\vec x_0$ mit $\\vec F(\\vec x_0)=\\vec 0$. Wer dort startet, bleibt dort: $\\vec x(t)=\\vec x_0$ ist eine **konstante Lösung**.\n\n**Finden:** Alle Gleichungen **gleichzeitig** null setzen.\n\n**Beispiel:**\n\n$$\\begin{aligned}x'&=x\\,(3-x-y)\\\\y'&=y\\,(x-1)\\end{aligned}$$\n\nNimm die einfachere Gleichung und unterscheide Fälle. Aus $y(x-1)=0$:\n\n- **Fall $y=0$:** oben $x(3-x)=0$, also $(0,0)$ und $(3,0)$\n- **Fall $x=1$:** oben $1\\cdot(2-y)=0$, also $(1,2)$\n\nDrei Gleichgewichtspunkte. Faktoren wie $e^{y}$ oder $y^2+1$ sind nie null und fallen weg.",
    "fehler": [
@@ -315,7 +315,7 @@
   },
   {
    "id": "DG28",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Was bedeuten attraktiv, stabil, asymptotisch stabil und instabil?",
    "antwort": "Es geht um Lösungen, die **nahe** am Gleichgewichtspunkt starten.\n\n- **Stabil:** Sie bleiben für immer in der Nähe.\n- **Attraktiv:** Sie laufen für $t\\to\\infty$ in den Punkt hinein.\n- **Asymptotisch stabil:** beides, stabil **und** attraktiv.\n- **Instabil:** nicht stabil. Schon eine einzige Lösung, die wegläuft, genügt.\n\n![Drei Beispiele: stabil, asymptotisch stabil, instabil](img/dk-stabil.svg)\n\n**Beispiele:** Schwingung ohne Reibung: stabil, aber nicht attraktiv. Mit Reibung: asymptotisch stabil. Pendel, das auf dem Kopf steht: instabil.",
    "fehler": [
@@ -325,7 +325,7 @@
   },
   {
    "id": "DG29",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Stabilität von $\\vec 0$ bei $\\vec x\\,'=A\\vec x$ ($A$ konstant): Wie lautet der Satz, **mit** Grenzfall?",
    "antwort": "Entscheidend ist der **größte Realteil** der Eigenwerte:\n\n| größter Realteil | Ergebnis |\n|---|---|\n| negativ | asymptotisch stabil |\n| positiv | instabil |\n| null | Vielfachheit prüfen |\n\n**Grenzfall null:** Schau dir alle Eigenwerte mit Realteil $0$ an.\n\n- überall $m_g=m_a$ (genug Eigenvektoren): **stabil**, aber nicht asymptotisch\n- einmal $m_g<m_a$ (Hauptvektor nötig): **instabil**, weil $t\\cdot\\vec v$ wächst\n\n**Vorsicht beim Abschreiben:** In der Kurzfassung auf den Folien zu Vorlesung 8 ist der Grenzfall verdreht. Richtig ist: Gleichheit heißt stabil.",
    "fehler": [
@@ -341,7 +341,7 @@
   },
   {
    "id": "DG30",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Wie untersuchst du einen Gleichgewichtspunkt eines **nichtlinearen** Systems? Wann schweigt der Satz?",
    "antwort": "1. Jacobi-Matrix $F'(x,y)$ ausrechnen.\n2. Gleichgewichtspunkt einsetzen. Es entsteht eine Zahlenmatrix.\n3. Eigenwerte bestimmen und Realteile ansehen:\n\n| Realteile | Ergebnis |\n|---|---|\n| alle $<0$ | asymptotisch stabil |\n| mindestens einer $>0$ | instabil |\n| sonst (größter $=0$) | **keine Aussage** |\n\n**Unterschied zum linearen Fall:** Bei Realteil $0$ gibt es hier **keine** Regel mit Vielfachheiten. Die weggelassenen kleinen Terme entscheiden dann, und die kennt die Jacobi-Matrix nicht.\n\nSo kommt der Satz in der Klausur auch vor: „Der Satz macht keine Aussage“ war zweimal die richtige Antwort.",
    "pflicht": [
@@ -354,7 +354,7 @@
   },
   {
    "id": "DG31",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Welches Phasenporträt gehört zu welchen Eigenwerten?",
    "antwort": "![Sechs Phasenporträts mit Namen und Eigenwerten](img/dk-portraits.svg)\n\n- **Knoten:** reell, gleiches Vorzeichen\n- **Sattel:** reell, verschiedene Vorzeichen. Immer instabil.\n- **Strudel:** komplex $\\alpha\\pm i\\beta$ mit $\\alpha\\neq0$\n- **Zentrum:** rein imaginär, geschlossene Bahnen\n- **Knoten mit einem Eigenvektor:** doppelt, $m_g=1$\n- **Sternknoten:** nur bei $A=\\lambda I$, alle Bahnen gerade\n\n**Pfeilrichtung:** Realteil negativ: nach innen. Positiv: nach außen.\n\n**Gerade Bahnen** gibt es nur auf den Richtungen der (reellen) Eigenvektoren. Damit schließt du beim Ankreuzen schnell falsche Bilder aus.",
    "fehler": [
@@ -364,14 +364,14 @@
   },
   {
    "id": "DG32",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Skalare DGL $x'=g(x)$: Wie siehst du ohne Lösen, welche Gleichgewichte stabil sind?",
    "antwort": "**Regel:** Ist $g(x_0)=0$, dann gilt\n\n- $g'(x_0)<0$: asymptotisch stabil\n- $g'(x_0)>0$: instabil\n- $g'(x_0)=0$: so nicht entscheidbar, Vorzeichen von $g$ ansehen\n\n**Anschaulich:** $g>0$ heißt $x$ steigt, $g<0$ heißt $x$ fällt. Fällt $g$ durch die Nullstelle, schiebt dich die DGL von beiden Seiten zurück.\n\n**Beispiel:** $x'=x(3-x)=3x-x^2$, $g'=3-2x$\n\n- $x=0$: $g'(0)=3>0$, instabil\n- $x=3$: $g'(3)=-3<0$, asymptotisch stabil\n\nDas passt zur Logistik: Alles läuft auf $3$ zu.",
    "info": "Vorlesung 2 und 8"
   },
   {
    "id": "DG33",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Was ist eine **Erhaltungsgröße**, und wie prüfst du sie in zwei Zeilen?",
    "antwort": "Eine Funktion $E(x,y)$, die sich **entlang jeder Lösung nicht ändert**. Für $x'=f$, $y'=g$ heißt das mit der Kettenregel:\n\n$$\\frac{dE}{dt}=E_x\\cdot f+E_y\\cdot g=0$$\n\n**Beispiel:** $x'=4y^3$, $y'=-2x$ und $E=x^2+y^4$:\n\n$$2x\\cdot4y^3+4y^3\\cdot(-2x)=0\\;\\checkmark$$\n\n**Umgekehrt** (Probetest 14b): Zu gegebenem $E$ passt immer\n\n$$x'=E_y,\\qquad y'=-E_x$$\n\noder ein Vielfaches davon.\n\n**Nutzen:** Die Bahnen sind Höhenlinien von $E$. Du siehst das Phasenbild, ohne $x(t)$ zu kennen.",
    "fehler": [
@@ -387,7 +387,7 @@
   },
   {
    "id": "DG34",
-   "gruppe": "Gleichgewicht und Stabilität",
+   "gruppe": "Stabilität",
    "frage": "Räuber-Beute-Modell (Lotka-Volterra):\n\n$$\\begin{aligned}x'&=ax-bxy\\\\y'&=cxy-dy\\end{aligned}$$\n\nWas musst du darüber wissen?",
    "antwort": "$x$ Beute, $y$ Räuber, alle Zahlen positiv.\n\n- **Gleichgewichte:** $(0,0)$ ist ein Sattel. Der interessante Punkt ist $\\left(\\frac dc,\\frac ab\\right)$.\n- **Dort** hat die Jacobi-Matrix die Eigenwerte $\\pm i\\sqrt{ad}$. Der Satz schweigt.\n- **Erhaltungsgröße** hilft weiter: $E=d\\ln x+a\\ln y-cx-by$. Die Bahnen sind geschlossen.\n\n![Geschlossene Bahnen im Räuber-Beute-Modell](img/dk-lotka.svg)\n\n- **Zeitliche Mittelwerte** sind genau $\\frac dc$ und $\\frac ab$.\n- **Gift gegen beide** (Rate $\\varepsilon$): neue Mittel $\\frac{d+\\varepsilon}{c}$ und $\\frac{a-\\varepsilon}{b}$. Also **mehr** Beute und weniger Räuber.\n\n**Merke überkreuz:** Das Gleichgewicht der Beute steht in der Räubergleichung.",
    "fehler": [

@@ -1,7 +1,7 @@
 {
  "art": "rezepte",
  "id": "thermo-rezepte-kreis",
- "name": "Rezepte Kreisprozesse",
+ "name": "Kreisprozesse",
  "reihenfolge": 3,
  "rezepte": [
   {
@@ -48,7 +48,7 @@
   },
   {
    "id": "TR23",
-   "titel": "Zweistufig mit Mitteldruckbehälter",
+   "titel": "Zweistufig mit Behälter",
    "gruppe": "Kreisprozesse",
    "info": "Teil von TUB 2019 · 18–29 P",
    "text": "**Woran erkennst du es?** Zwei Verdichter, drei Drücke, ein Behälter oder Zwischenkühler, oft große Temperaturdifferenz (unter −25 °C oder über 60 °C).\n\n**Erst klären, welche Schaltung es ist**\n\n| Schaltung | Was vor Verdichter 2 ankommt |\n|---|---|\n| Mitteldruckbehälter | Sattdampf: $h_3 = h''$, $s_3 = s''$ |\n| Zwischenkühler mit Wasser | überhitzter Dampf bei $p_M$ und $T_3$ |\n| Sattdampf zugemischt | Mischzustand aus der Bilanz, $s_3$ interpolieren |\n| Teilstrom nach Verdichter 1 | direkt Zustand 2, $s_2$ interpolieren |\n| Zwei Verdampfer | Mischung aus Verdichter 1 und oberem Verdampfer |\n\n**So gehst du vor (Mitteldruckbehälter)**\n\n1. Drei Drücke bestimmen. Ohne Angabe: gleiche Druckverhältnisse, $p_M = \\sqrt{p_1 p_2}$.\n2. log p,h-Skizze mit **zwei** Kreisen, die sich auf der mittleren Isobaren treffen.\n3. Verdichter 1 und Verdichter 2 einzeln rechnen, jeweils $s$ = const, dann $\\eta_{sV}$. Sie hängen nicht voneinander ab.\n4. Unterer Strom aus der Kälteleistung: $\\dot m_{ND} = \\dot Q_0/(h_1 - h_7)$ mit $h_7 = h'(p_M)$.\n5. Behälter, adiabat, jeder Kreis behält seine Masse:\n\n$$\\dot m_{HD} = \\dot m_{ND}\\,\\frac{h_2 - h_7}{h_3 - h_6},\\quad h_6 = h_5$$\n\n6. $P = \\dot m_{ND}(h_2 - h_1) + \\dot m_{HD}(h_4 - h_3)$, dann $\\varepsilon$.\n7. Probe: $\\dot Q_0 + P = \\dot m_{HD}(h_4 - h_5)$.\n\n**Kurzbeispiel** Propen, −35 / 0 / 40 °C, $\\dot Q_0 = 100\\,\\mathrm{kW}$, $h_2 = 617{,}69\\,\\mathrm{kJ/kg}$.\n\n- $\\dot m_{ND} = 100/(542{,}52 - 200{,}00) = 0{,}2920\\,\\mathrm{kg/s}$\n- $\\dot m_{HD} = 0{,}2920\\cdot(617{,}69 - 200{,}00)/(577{,}59 - 305{,}02) = 0{,}4475\\,\\mathrm{kg/s}$\n\n**Warum zweistufig?** Kühleres Heißgas, kleineres Druckverhältnis je Stufe, Drosseldampf wird nicht ganz nach unten entspannt. Ergebnis: größeres $\\varepsilon$.\n\n**Typische Fehler**\n\n- beide Verdichter mit demselben Massenstrom\n- Verdichter 2 bei Zustand 2 gestartet, obwohl ein Behälter dazwischen ist\n- arithmetisches Mittel für $p_M$\n- $\\dot m_{HD} < \\dot m_{ND}$ stehen gelassen: Beim Mitteldruckbehälter muss oben mehr strömen\n\n**Punkte ohne Vorergebnis**\n\nSkizze · $p_M$ · Verdichter 2 (startet bei Tabellenwerten) · $\\dot m_{ND}$ · Behälterbilanz als Ansatz · Begründung „warum zweistufig“"

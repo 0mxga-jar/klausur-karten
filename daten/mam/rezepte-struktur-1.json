@@ -1,12 +1,12 @@
 {
  "art": "rezepte",
  "id": "mam-struktur-rezepte-1",
- "name": "Teil 2: Rezepte UV, IR, NMR kurz",
- "reihenfolge": 2,
+ "name": "Teil 2: UV, IR, NMR kurz",
+ "reihenfolge": 11,
  "rezepte": [
   {
    "id": "MSR01",
-   "titel": "UV-Spektren zuordnen und begründen",
+   "titel": "UV-Spektren begründen",
    "gruppe": "UV/Vis",
    "info": "in 4 von 6 Klausuren · 4–5,5 P",
    "text": "**Woran erkennst du es?** Zwei bis vier Strukturformeln, ebenso viele Kurven, dazu „Begründung der Zuordnung“.\n\n**So gehst du vor**\n\n1. **Konjugiertes System markieren.** Fahr mit dem Stift an Doppel–Einfach–Doppel entlang, Aromaten und C=O zählen mit. Ein CH₂ dazwischen unterbricht.\n2. **Längstes System = größtes λmax.** Kurven nach der Wellenlänge sortieren und zuordnen.\n3. **Gleich langes System?** Dann entscheiden Gruppen am Chromophor:\n   - freies Elektronenpaar (OH, OR, NR₂, SR) oder CH₃\n   - Akzeptor (NO₂, C=O) erweitert das System\n   - verdrillte Ringe schwächen es\n4. **Begründung schreiben:** Grund → Abstand → Richtung.\n5. Bei Farbfragen: λmax unter 400 nm farblos, sonst Komplementärfarbe.\n\n**Satzbausteine zum Abschreiben**\n\n| Fall | Satz |\n|---|---|\n| mehr C=C | „Das konjugierte π-System ist größer, der HOMO–LUMO-Abstand kleiner, π→π∗ ist bathochrom verschoben.“ |\n| OH, NR₂ | „Die auxochrome Gruppe bringt ein freies Elektronenpaar mit, das mit dem π-System wechselwirkt. Bathochrom.“ |\n| CH₃ | „CH₃ wirkt durch **Hyperkonjugation** schwach auxochrom (ca. +5 nm).“ |\n| NO₂ | „NO₂ erweitert das konjugierte System (−M), bathochrom.“ |\n| verdrillt | „Die Ringe sind aus der Ebene gedreht, die Konjugation ist gestört, hypsochrom.“ |\n\n**Größenordnungen:** +30 nm je weiterer konjugierter C=C, +5 je CH₃, OR ca. +6, SR ca. +30, NR₂ ca. +60.\n\n**Farbe:** absorbiert blau (435–480) → gelb · blaugrün (490–500) → rot · grün (500–560) → purpur · gelb (580–595) → blau.\n\n**Beispiel:** Azobenzol 318 nm, 4-Aminoazobenzol 385 nm. Gleicher Chromophor, NH₂ ist ein Auxochrom: bathochrom.\n\n**Typische Fehler**\n\n- „kürzerwellig“ oder „mehr Energie“ statt **längerwellig, weniger Energie**\n- isolierte Doppelbindungen mitzählen\n- bei CH₃ das Wort Hyperkonjugation vergessen (0,5 P Abzug)\n- „hypsochrom“ und „bathochrom“ vertauschen (0 P)"
@@ -20,14 +20,14 @@
   },
   {
    "id": "MSR03",
-   "titel": "IR: Bande, Bindung, Schwingungsart",
+   "titel": "IR: Bande und Schwingung",
    "gruppe": "IR",
    "info": "in 4 von 6 Klausuren · 4,5–6,5 P",
    "text": "**Woran erkennst du es?** Ein IR-Spektrum mit zwei bis vier markierten Banden, dazu mehrere Strukturen zum Ankreuzen. Seit SoSe 22 lag meist keine Tabelle bei: **Banden auswendig**.\n\n![IR-Lineal: Balken mit den Wellenzahlbereichen der wichtigsten Bindungen von O–H bis zum Aromatenmuster](img/struktur-1-lineal.svg)\n\n**So gehst du vor**\n\n1. **Über 3000 anfangen.** Breit = O–H. Zwei Spitzen = NH₂, eine = NH. Scharf bei 3300 = ≡C–H. Knapp über 3000 = Aromat oder C=C.\n2. **2300–2000:** C≡N (deutlich) oder C≡C (schwach).\n3. **Um 1700:** C=O ja oder nein? Ester 1740, Aldehyd 1730, Keton 1715, Säure 1715, Amid 1680.\n4. **Begleiter suchen:** Aldehyd → 2820/2720. Ester → 1240. Säure → breites O–H. NH₂ → 1600. Alkin → 3300 **und** 2120.\n5. **Kandidaten streichen:** je ein Satz, welche Bande fehlt oder zu viel wäre.\n6. **Tabelle ausfüllen:** Strukturmotiv, Valenz ja/nein, Bindung mit Pfeilen längs der Bindung.\n\n**Valenz oder nicht?**\n\n| Bande | Valenz-Grundschwingung? |\n|---|---|\n| O–H, N–H, C–H, C≡N, C=O, C=C, C–O, NO₂ | ja |\n| NH₂ bei ca. 1600 | **nein**, Deformation |\n| CH₂/CH₃ bei 1465, 1380 | **nein**, Deformation |\n| Aromat bei 900–680 | **nein**, Deformation aus der Ebene |\n| CHO-Doppelbande 2820/2720 | **nein**, Fermiresonanz |\n\n**Beispiel:** 3370/3290 (zwei), 2960–2870, 1610 → NH₂ ja, C–H ja, NH₂ **nein** → primäres Amin.\n\n**Typische Fehler**\n\n- Die zwei N–H-Banden für „nicht reine Valenz“ halten und 1600 als Valenz eintragen (kostete 1,5 P)\n- 1600 deuten, ohne über 3000 nachzusehen: C=C oder δ(NH₂)?\n- Nur „Alkohol“ schreiben statt der Bindung **O–H**\n- Die fehlende C=O-Bande nicht als Argument benutzen"
   },
   {
    "id": "MSR04",
-   "titel": "Normalschwingungen und Federmodell",
+   "titel": "Normalschwingungen",
    "gruppe": "IR",
    "info": "WiSe 22/23 und 23/24 · 5–6 P",
    "text": "**Woran erkennst du es?** Ein Molekül mit drei Atomen und leere Kästchen für Pfeile. Oder Fragen nach den Größen, die eine Frequenz bestimmen, nach Oberton, Fermiresonanz, Raman.\n\n**So gehst du vor (dreiatomiges Molekül)**\n\n1. **Linear oder gewinkelt?** Linear: CO₂, CS₂, HCN, N₂O, OCS, XCN. Gewinkelt: H₂O, SO₂.\n2. **Zählen:** linear $3N-5 = 4$, gewinkelt $3N-6 = 3$.\n3. **Zeichnen:** zwei Valenzschwingungen (Pfeile längs der Bindung), Rest Deformation (Pfeile quer). Linear gibt es zwei gleiche Deformationen, in der Ebene (↑ ↓ ↑) und aus der Ebene (+ − +). **Das mittlere Atom schwingt immer gegen die äußeren.**\n4. **Zuordnen:** Valenz über Deformation. Stärkere Bindung oder leichteres Atom = höhere Wellenzahl.\n5. **Übrige Banden:** Obertöne (2 · ν) und Summen ausrechnen.\n\n![Vier Normalschwingungen von CO₂ mit Pfeilen](img/struktur-1-nv-co2.svg)\n\n**Federmodell**\n\n$$\\tilde\\nu = \\frac{1}{2\\pi c}\\sqrt{\\frac{k}{\\mu}}\\qquad \\mu = \\frac{m_1m_2}{m_1+m_2}$$\n\n- Bindung stärker (k größer) → Wellenzahl **größer**\n- Atome schwerer (µ größer) → Wellenzahl **kleiner** (O–H 3600, O–D 2500)\n\n**Auswahlregeln**\n\n| | Bedingung | Beispiel |\n|---|---|---|\n| IR | **Dipolmoment** ändert sich | νas von CO₂ |\n| Raman | **Polarisierbarkeit** ändert sich | νs von CO₂, symmetrische C≡C |\n\n**Oberton:** knapp unter 2 · ν, schwach. **Fermiresonanz:** Kopplung einer Grundschwingung mit einem Oberton oder einer Kombination **ähnlicher** Frequenz, gibt zwei Banden statt einer.\n\n**Beispiel:** CO₂ im Raman: 2 · 667 = 1334 liegt auf νs (ca. 1340) → zwei Linien, 1388 und 1285.\n\n**Typische Fehler**\n\n- Mittleres Atom bewegt sich mit den äußeren mit (1 P Abzug)\n- „Dipolmoment“ als Grund für die **Lage** nennen. Es bestimmt die **Intensität** (0 P)\n- Nur eine Deformation beim linearen Molekül"

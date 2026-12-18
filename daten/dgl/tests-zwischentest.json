@@ -1,7 +1,7 @@
 {
  "art": "tests",
  "id": "dgl-tests-zt",
- "name": "Zwischentest-Simulation",
+ "name": "Zwischentest",
  "reihenfolge": 1,
  "tests": [
   {
@@ -136,11 +136,12 @@
       2
      ]
     }
-   ]
+   ],
+   "gruppe": "Zwischentest"
   },
   {
    "id": "DT2",
-   "titel": "Mit Laplace und Stabilität",
+   "titel": "Mit Laplace",
    "minuten": 30,
    "hinweis": "14 Fragen, 20 Punkte. So könnte der echte Test aussehen, wenn VL 8 bis 10 drankommen. 1 Blatt A4.",
    "slots": [
@@ -284,11 +285,12 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Zwischentest"
   },
   {
    "id": "DT3",
-   "titel": "Schwerer als der echte Test",
+   "titel": "Schwerer als echt",
    "minuten": 30,
    "hinweis": "14 Fragen, 20 Punkte, alles Stufe 3. Schaffst du hier in 30 Minuten die Hälfte, bist du gut vorbereitet. 1 Blatt A4.",
    "slots": [
@@ -432,7 +434,8 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Zwischentest"
   },
   {
    "id": "DT4",
@@ -593,7 +596,8 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Zwischentest"
   },
   {
    "id": "DT5",
@@ -731,7 +735,8 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Zwischentest"
   },
   {
    "id": "DT6",
@@ -842,7 +847,8 @@
       2
      ]
     }
-   ]
+   ],
+   "gruppe": "Zwischentest"
   }
  ]
 }

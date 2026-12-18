@@ -2,7 +2,7 @@
  "art": "karten",
  "id": "eis-skizzen",
  "name": "Skizzenregeln",
- "reihenfolge": 3,
+ "reihenfolge": 5,
  "standard": true,
  "fehlerTitel": "Typische Fehler",
  "karten": [

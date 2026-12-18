@@ -1,8 +1,8 @@
 {
  "art": "karten",
  "id": "eis-ansatz-fallen",
- "name": "Welcher Ansatz? Fallen",
- "reihenfolge": 5,
+ "name": "Welcher Ansatz?",
+ "reihenfolge": 4,
  "standard": true,
  "karten": [
   {

@@ -1,13 +1,12 @@
 {
  "art": "aufgaben",
  "id": "eis-rechnen-basis-2",
- "name": "Teil 2: Stoff rechnen",
- "reihenfolge": 6,
+ "name": "Teil 2: Stoff",
+ "reihenfolge": 11,
  "typen": [
   {
    "id": "ER05",
    "titel": "Verdunstung, einseitige Diffusion",
-   "gruppe": "Teil 2: Stoff",
    "info": "in 4 von 10 Klausuren · 7–18 P",
    "rezept": "EZ25",
    "varianten": [
@@ -302,7 +301,7 @@
     {
      "stufe": 3,
      "spielart": "Beharrungstemperatur aus zwei Bilanzen",
-     "aufgabe": "**Nasse Matten im Rechenzentrum (15 P, 25 min)**\n\nEin Rechenzentrum kühlt Zuluft mit nassen Matten. Die Luft (32 °C, 40 % relative Feuchte) strömt an den ständig nassen Matten vorbei. Wasser wird nicht vorgekühlt. Nach kurzer Zeit stellt sich an der nassen Oberfläche eine feste Temperatur $\\vartheta_W$ ein.\n\n**Annahmen:** stationär, Matten haben überall $\\vartheta_W$, Strahlung vernachlässigbar, Dampfanteil klein, ideale Gase, Zustand der Luft entlang der Matte konstant.\n\n**Daten:** $\\alpha =25\\,\\mathrm{W/(m^2\\,K)}$, $\\beta =0{,}022\\,\\mathrm{m/s}$, $p_{\\mathrm{sat}}(32\\,\\mathrm{^{\\circ}C})=4759\\,\\mathrm{Pa}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$, $\\Delta h_{\\mathrm{lv}}=2450\\,\\mathrm{kJ/kg}$\n\n| ϑ_W in °C | 16 | 18 | 20 | 22 | 24 |\n|---|---|---|---|---|---|\n| p_sat in Pa | 1818 | 2064 | 2339 | 2645 | 2985 |\n\na) Skizziere die Matte mit den beiden Energieströmen und stelle die stationäre Energiebilanz je m² auf. (3 P)\n\nb) Setze die Transportansätze ein. Warum lässt sich die Gleichung nicht direkt nach $\\vartheta_W$ auflösen? (3 P)\n\nc) Bestimme $\\vartheta_W$ mit der Tabelle. (5 P)\n\nd) Die Matten sollen der Luft 12 kW entziehen. Welche Mattenfläche und wie viel Wasser pro Stunde braucht man? (3 P)\n\ne) Wie ändert sich $\\vartheta_W$ bei 100 % relativer Feuchte? (1 P)",
+     "aufgabe": "**Nasse Matten im Rechenzentrum (15 P, 25 min)**\n\nEin Rechenzentrum kühlt Zuluft mit nassen Matten. Die Luft (32 °C, 40 % relative Feuchte) strömt an den ständig nassen Matten vorbei. Wasser wird nicht vorgekühlt. Nach kurzer Zeit stellt sich an der nassen Oberfläche eine feste Temperatur $\\vartheta_W$ ein.\n\n**Annahmen:** stationär, Matten haben überall $\\vartheta_W$, Strahlung vernachlässigbar, Dampfanteil klein, ideale Gase, Zustand der Luft entlang der Matte konstant.\n\n**Daten:** $\\alpha =25\\,\\mathrm{W/(m^2\\,K)}$, $\\beta =0{,}022\\,\\mathrm{m/s}$, $p_{\\mathrm{sat}}(32\\,\\mathrm{^{\\circ}C})=4759\\,\\mathrm{Pa}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$, $\\Delta h_{\\mathrm{lv}}=2450\\,\\mathrm{kJ/kg}$\n\n| $\\vartheta_W$ in °C | 16 | 18 | 20 | 22 | 24 |\n|---|---|---|---|---|---|\n| $p_{\\mathrm{sat}}$ in Pa | 1818 | 2064 | 2339 | 2645 | 2985 |\n\na) Skizziere die Matte mit den beiden Energieströmen und stelle die stationäre Energiebilanz je m² auf. (3 P)\n\nb) Setze die Transportansätze ein. Warum lässt sich die Gleichung nicht direkt nach $\\vartheta_W$ auflösen? (3 P)\n\nc) Bestimme $\\vartheta_W$ mit der Tabelle. (5 P)\n\nd) Die Matten sollen der Luft 12 kW entziehen. Welche Mattenfläche und wie viel Wasser pro Stunde braucht man? (3 P)\n\ne) Wie ändert sich $\\vartheta_W$ bei 100 % relativer Feuchte? (1 P)",
      "ergebnis": "c) $\\vartheta_W\\approx 21{,}2\\,\\mathrm{^{\\circ}C}$\nd) $A=44\\,\\mathrm{m^2}$ und 17,6 kg Wasser pro Stunde\ne) $\\vartheta_W=32\\,\\mathrm{^{\\circ}C}$, keine Kühlung mehr",
      "loesung": [
       {
@@ -315,7 +314,7 @@
       },
       {
        "titel": "c) Beide Seiten vergleichen (5 P)",
-       "text": "Beispiel für 20 °C: $c_S=\\frac{2339}{8{,}314\\cdot 293{,}15}=0{,}9597\\,\\mathrm{mol/m^3}$\n\n$$\\begin{aligned}\\dot{h}&=0{,}022\\cdot 0{,}209\\cdot 0{,}018\\cdot 2{,}45\\cdot 10^6\\\\&=203\\,\\mathrm{W/m^2}\\end{aligned}$$\n\n$$\\dot{q}=25\\cdot (32-20)=300\\,\\mathrm{W/m^2}$$\n\n| ϑ_W in °C | Wärme aus Luft in W/m² | Verdampfen in W/m² |\n|---|---|---|\n| 18 | 350 | 99 |\n| 20 | 300 | 203 |\n| 22 | 250 | 318 |\n| 24 | 200 | 444 |\n\nBei 20 °C kommt noch mehr Wärme an, als verdampft: Die Matte würde wärmer. Bei 22 °C ist es umgekehrt. Dazwischen liegt der Schnittpunkt."
+       "text": "Beispiel für 20 °C: $c_S=\\frac{2339}{8{,}314\\cdot 293{,}15}=0{,}9597\\,\\mathrm{mol/m^3}$\n\n$$\\begin{aligned}\\dot{h}&=0{,}022\\cdot 0{,}209\\cdot 0{,}018\\cdot 2{,}45\\cdot 10^6\\\\&=203\\,\\mathrm{W/m^2}\\end{aligned}$$\n\n$$\\dot{q}=25\\cdot (32-20)=300\\,\\mathrm{W/m^2}$$\n\n| $\\vartheta_W$ in °C | Wärme aus Luft in W/m² | Verdampfen in W/m² |\n|---|---|---|\n| 18 | 350 | 99 |\n| 20 | 300 | 203 |\n| 22 | 250 | 318 |\n| 24 | 200 | 444 |\n\nBei 20 °C kommt noch mehr Wärme an, als verdampft: Die Matte würde wärmer. Bei 22 °C ist es umgekehrt. Dazwischen liegt der Schnittpunkt."
       },
       {
        "titel": "Schnittpunkt bestimmen",
@@ -458,7 +457,7 @@
     {
      "stufe": 3,
      "spielart": "Kondensation: Strom läuft zur Fläche hin",
-     "aufgabe": "**Kalte Flasche im Sommer (16 P, 27 min)**\n\nEine Glasflasche kommt mit 5 °C aus dem Kühlschrank und steht in schwüler Sommerluft (28 °C, 65 % relative Feuchte, 1 bar). Sie beschlägt sofort.\n\n**Annahmen:** Inhalt und Außenfläche haben dieselbe Temperatur, Luft an der nassen Fläche ist gesättigt, kleiner Dampfanteil (Mitschleppen vernachlässigbar), Glasmasse und Strahlung vernachlässigbar, ideale Gase.\n\n**Daten:** $A=0{,}045\\,\\mathrm{m^2}$, $\\beta =6\\cdot 10^{-3}\\,\\mathrm{m/s}$, $\\alpha =7\\,\\mathrm{W/(m^2\\ K)}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$, $\\Delta h_{\\mathrm{lv}}=2480\\,\\mathrm{kJ/kg}$, Inhalt 0,50 kg mit $c=4200\\,\\mathrm{J/(kg\\ K)}$\n\n| ϑ in °C | 5 | 20 | 25 | 28 |\n|---|---|---|---|---|\n| p_sat in Pa | 873 | 2339 | 3169 | 3783 |\n\na) Berechne die Dampfkonzentration direkt an der Flasche und in der Raumluft. In welche Richtung wandert der Wasserdampf? (4 P)\n\nb) Wie viel Gramm Wasser schlagen sich anfangs pro Stunde nieder? (2 P)\n\n**Zwischeneinstieg:** Rechne ab hier mit $\\dot{M}_W=3{,}0\\cdot 10^{-6}\\,\\mathrm{kg/s}$ weiter.\n\nc) Skizziere die Flasche mit Bilanzgrenze und allen Energieströmen. Wie groß sind sie, und welcher Anteil kommt aus der Kondensation? (4 P)\n\nd) Um wie viel Kelvin pro Minute wird der Inhalt anfangs wärmer? (2 P)\n\ne) Bis zu welcher Flaschentemperatur beschlägt sie überhaupt? (2 P)\n\nf) Jemand rechnet mit $\\vartheta (t)=\\vartheta_U+(\\vartheta_0-\\vartheta_U)e^{-t/\\tau}$ und $\\tau =Mc/(\\alpha A)$. Nenne zwei Gründe, warum das hier nicht stimmt. Ist die Flasche in Wirklichkeit schneller oder langsamer warm? (2 P)",
+     "aufgabe": "**Kalte Flasche im Sommer (16 P, 27 min)**\n\nEine Glasflasche kommt mit 5 °C aus dem Kühlschrank und steht in schwüler Sommerluft (28 °C, 65 % relative Feuchte, 1 bar). Sie beschlägt sofort.\n\n**Annahmen:** Inhalt und Außenfläche haben dieselbe Temperatur, Luft an der nassen Fläche ist gesättigt, kleiner Dampfanteil (Mitschleppen vernachlässigbar), Glasmasse und Strahlung vernachlässigbar, ideale Gase.\n\n**Daten:** $A=0{,}045\\,\\mathrm{m^2}$, $\\beta =6\\cdot 10^{-3}\\,\\mathrm{m/s}$, $\\alpha =7\\,\\mathrm{W/(m^2\\ K)}$, $\\tilde{M}_W=18\\,\\mathrm{g/mol}$, $\\Delta h_{\\mathrm{lv}}=2480\\,\\mathrm{kJ/kg}$, Inhalt 0,50 kg mit $c=4200\\,\\mathrm{J/(kg\\ K)}$\n\n| ϑ in °C | 5 | 20 | 25 | 28 |\n|---|---|---|---|---|\n| $p_{\\mathrm{sat}}$ in Pa | 873 | 2339 | 3169 | 3783 |\n\na) Berechne die Dampfkonzentration direkt an der Flasche und in der Raumluft. In welche Richtung wandert der Wasserdampf? (4 P)\n\nb) Wie viel Gramm Wasser schlagen sich anfangs pro Stunde nieder? (2 P)\n\n**Zwischeneinstieg:** Rechne ab hier mit $\\dot{M}_W=3{,}0\\cdot 10^{-6}\\,\\mathrm{kg/s}$ weiter.\n\nc) Skizziere die Flasche mit Bilanzgrenze und allen Energieströmen. Wie groß sind sie, und welcher Anteil kommt aus der Kondensation? (4 P)\n\nd) Um wie viel Kelvin pro Minute wird der Inhalt anfangs wärmer? (2 P)\n\ne) Bis zu welcher Flaschentemperatur beschlägt sie überhaupt? (2 P)\n\nf) Jemand rechnet mit $\\vartheta (t)=\\vartheta_U+(\\vartheta_0-\\vartheta_U)e^{-t/\\tau}$ und $\\tau =Mc/(\\alpha A)$. Nenne zwei Gründe, warum das hier nicht stimmt. Ist die Flasche in Wirklichkeit schneller oder langsamer warm? (2 P)",
      "ergebnis": "a) $c_S=0{,}378\\,\\mathrm{mol/m^3}$, $c_\\infty =0{,}982\\,\\mathrm{mol/m^3}$: von der Luft **zur Flasche**\nb) 10,6 g/h\nc) Luft 7,25 W, Kondensation 7,44 W, das sind 51 %\nd) 0,42 K/min\ne) bis etwa 21 °C (Taupunkt)\nf) Kondensation fehlt und ist nicht konstant; in Wirklichkeit schneller",
      "loesung": [
       {
@@ -496,7 +495,6 @@
   {
    "id": "ER06",
    "titel": "Reaktor: Stoffbilanz mit Reaktion",
-   "gruppe": "Teil 2: Stoff",
    "info": "in 3 von 10 Klausuren · 9–19 P",
    "rezept": "EZ26",
    "varianten": [
@@ -1085,7 +1083,6 @@
   {
    "id": "ER07",
    "titel": "Stoffübergang und Permeation",
-   "gruppe": "Teil 2: Stoff",
    "info": "in 3 von 10 Klausuren · 10–17 P",
    "rezept": "EZ27",
    "varianten": [
@@ -1442,7 +1439,6 @@
   {
    "id": "ER08",
    "titel": "Strahlung in der Energiebilanz",
-   "gruppe": "Teil 2: Wärme",
    "info": "nur Tutorium 7 und Übung 4",
    "rezept": "EZ28",
    "varianten": [

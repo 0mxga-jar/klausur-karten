@@ -1,7 +1,7 @@
 {
  "art": "weglassen",
  "id": "mam-struktur-weglassen",
- "name": "Teil 2: Kannst du weglassen",
+ "name": "Teil 2: Strukturanalytik",
  "punkte": [
   {
    "was": "Retro-Diels-Alder-Reaktion, McLafferty+1, Allylspaltung",
@@ -55,5 +55,6 @@
    "was": "Peptid-Nomenklatur mit c-, x-, z-Ionen und Namen aller Aminosäuren",
    "warum": "Gefragt waren nur die m/z von Dikationen, b₂ als Oxazolon und b → a unter CO-Verlust."
   }
- ]
+ ],
+ "reihenfolge": 2
 }

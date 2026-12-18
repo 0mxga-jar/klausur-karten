@@ -36,6 +36,206 @@
    "info": "4× gefragt · zuletzt WiSe 23/24 · 5–6 P"
   },
   {
+   "id": "MG14",
+   "gruppe": "Elektroanalytik",
+   "frage": "Potentiostatische Coulometrie: Zeichne die Strom-Zeit-Kurve und gib den Zusammenhang zwischen Strom und Zeit an (alle Parameter benennen).",
+   "antwort": "![Exponentiell abfallender Strom, Fläche ist die Ladung](img/g-coulometrie.svg)\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\cdot D}{\\delta\\cdot V}\\cdot t}$$\n\n- $I_0$: Anfangsstrom (A)\n- $A$: Elektrodenfläche (cm²)\n- $D$: Diffusionskoeffizient des Analyten (cm²/s)\n- $\\delta$: Dicke der Nernstschen Diffusionsschicht (cm)\n- $V$: Volumen der Lösung (cm³)\n- $t$: Zeit (s)\n\n**Warum exponentiell?** Das Potential ist konstant, es wird nur der Analyt umgesetzt. Der Strom hängt davon ab, wie schnell der Analyt durch die Diffusionsschicht zur Elektrode kommt, also von seiner Konzentration. Diese nimmt während der Elektrolyse ab, damit sinkt auch der Strom.\n\nDie Fläche unter der Kurve ist die Ladung $Q = \\int I\\,dt$. Daraus folgt mit dem Faradayschen Gesetz die Stoffmenge $n = Q/(z\\cdot F)$.",
+   "pflicht": [
+    "Achsen I und t, Start bei I₀, exponentieller Abfall gegen 0",
+    "I(t) = I₀·exp(–A·D·t/(δ·V))",
+    "alle Parameter benannt"
+   ],
+   "fehler": [
+    "Parameter nicht benannt.",
+    "A·D in den Nenner geschrieben. Merkhilfe: große Fläche und schnelle Diffusion machen die Messung **schneller**, also in den Zähler."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie wird die Messung schneller?",
+     "a": "A vergrößern (Netzelektrode), V verkleinern, kräftig rühren (δ kleiner), Temperatur erhöhen (D größer)."
+    }
+   ],
+   "info": "4× gefragt · zuletzt WiSe 25/26 · Teil a, 2 P"
+  },
+  {
+   "id": "MG15",
+   "gruppe": "Elektroanalytik",
+   "frage": "Potentiostatische Coulometrie: Nach welcher Zeit ist der Strom auf 0,1 % gefallen? I₀ = 0,2 A, A = 4 cm², V = 5 cm³, D = 5,0·10⁻⁵ cm²/s, δ = 10⁻⁵ m.",
+   "antwort": "**1. Einheiten angleichen** (alles in cm): $\\delta = 10^{-5}\\,\\mathrm{m} = 10^{-3}\\,\\mathrm{cm}$\n\n**2. Ansatz:** „annähernd vollständig (0,1 %)“ heißt $I(t) = 0{,}001\\cdot I_0$\n\n$$0{,}001 = e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n**3. Nach t umstellen** (ln auf beiden Seiten):\n\n$$t = -\\ln(0{,}001)\\cdot\\frac{\\delta\\cdot V}{A\\cdot D}$$\n\n**4. Einsetzen:**\n\n$$\\begin{aligned} t &= 6{,}908\\cdot\\frac{10^{-3}\\,\\mathrm{cm}\\cdot 5\\,\\mathrm{cm^3}}{4\\,\\mathrm{cm^2}\\cdot 5{,}0\\cdot10^{-5}\\,\\mathrm{cm^2\\,s^{-1}}} \\\\ &= 6{,}908\\cdot 25\\,\\mathrm{s} \\end{aligned}$$\n\n$$\\underline{t \\approx 173\\,\\mathrm{s}}$$\n\n**I₀ kürzt sich raus**, die Angabe brauchst du hier nicht.\n\nAndere Zahlen aus alten Klausuren: mit A = 2 cm² sind es 345 s. Mit A = 1 cm², V = 2 cm³, D = 1,25·10⁻⁵ cm²/s und δ = 10⁻⁴ m sind es 11 052 s (rund 3,1 h).",
+   "pflicht": [
+    "δ von m in cm umgerechnet",
+    "I/I₀ = 0,001 angesetzt",
+    "Rechenweg sichtbar, Ergebnis mit Einheit unterstrichen"
+   ],
+   "fehler": [
+    "δ in Metern lassen: Ergebnis um den Faktor 100 falsch.",
+    "0,1 % als 0,1 einsetzen. Richtig ist 0,001, ln(0,001) = –6,908."
+   ],
+   "nachfragen": [
+    {
+     "f": "Welche Ladung ist bis dahin geflossen?",
+     "a": "$Q = I_0\\cdot\\frac{\\delta V}{A D}\\cdot(1-0{,}001) = 0{,}2\\,\\mathrm{A}\\cdot 25\\,\\mathrm{s}\\cdot 0{,}999 = 5{,}0\\,\\mathrm{C}$"
+    }
+   ],
+   "info": "4× gefragt (immer andere Zahlen) · zuletzt WiSe 25/26 · Teil b, 1–2 P"
+  },
+  {
+   "id": "MG16",
+   "gruppe": "Elektroanalytik",
+   "frage": "Ein Gemisch aus NH₃ und NaOH (ähnliche Konzentration) wird mit HCl titriert, der Endpunkt wird konduktometrisch bestimmt. Skizziere die Titrationskurve, gib die Reaktionsgleichungen an und begründe den Verlauf.",
+   "antwort": "![Konduktometrische Titrationskurve mit zwei Äquivalenzpunkten](img/g-kond-nh3-naoh.svg)\n\n**Bereich 1: NaOH (starke Base) reagiert zuerst**\n\n$$\\begin{aligned} &\\mathrm{Na^+ + OH^- + H_3O^+ + Cl^-} \\\\ &\\to \\mathrm{Na^+ + Cl^- + 2\\,H_2O} \\end{aligned}$$\n\nDie sehr gut leitenden **OH⁻-Ionen** werden zu Wasser neutralisiert und durch schlechter leitende Cl⁻-Ionen ersetzt. Die Leitfähigkeit **sinkt**.\n\n**Bereich 2: NH₃ (schwache Base) reagiert**\n\n$$\\begin{aligned} &\\mathrm{NH_3 + H_3O^+ + Cl^-} \\\\ &\\to \\mathrm{NH_4^+ + Cl^- + H_2O} \\end{aligned}$$\n\nAus dem ungeladenen NH₃ entstehen **NH₄⁺-Ionen**, dazu kommen Cl⁻-Ionen. Die Zahl der Ionen nimmt zu, die Leitfähigkeit **steigt mäßig**.\n\n**Bereich 3: HCl im Überschuss**\n\n$$\\mathrm{HCl + H_2O \\to H_3O^+ + Cl^-}$$\n\nBeide Basen sind verbraucht. Die extrem gut leitenden **H₃O⁺-Ionen** bleiben in Lösung, die Leitfähigkeit **steigt steil**.\n\n**Endpunkte:** die zwei Knicke. Knick 1 = Äquivalenzpunkt von NaOH, Knick 2 = Äquivalenzpunkt von NH₃. Die Differenz der Volumina gehört zu NH₃.",
+   "pflicht": [
+    "drei Geradenstücke: fallend, mäßig steigend, steil steigend",
+    "beide Äquivalenzpunkte beschriftet, Achsen L und V(HCl)",
+    "Reaktionsgleichungen in Ionenform für NaOH und NH₃",
+    "Begründung mit OH⁻, NH₄⁺ und H₃O⁺"
+   ],
+   "fehler": [
+    "Reihenfolge vertauscht: Die **starke** Base reagiert immer zuerst.",
+    "Nur eine Gleichung oder keine Ionenform.",
+    "Äquivalenzpunkte nicht zugeordnet."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie steil sind die Stücke mit den Zahlen aus der Vorlesung?",
+     "a": "Je mol HCl ändert sich die Leitfähigkeit um: Bereich 1: 76 – 197 = –121, Bereich 2: 74 + 76 = +150, Bereich 3: 350 + 76 = +426 (S·cm²/mol). In der Klausur genügen fallend, mäßig steigend, steil steigend."
+    },
+    {
+     "f": "Warum leiten H₃O⁺ und OH⁻ so gut?",
+     "a": "Nicht das Ion wandert, sondern die Ladung wird über Wasserstoffbrücken von Molekül zu Molekül weitergegeben (Grotthuß-Mechanismus)."
+    }
+   ],
+   "info": "4× gefragt · zuletzt WiSe 23/24 · 3–4 P"
+  },
+  {
+   "id": "MG18",
+   "gruppe": "Elektroanalytik",
+   "frage": "PbCl₂-Lösung wird mit CaCrO₄ titriert (Fällung, konduktometrischer Endpunkt). Gegeben: Λ∞(Pb²⁺) = **74**, Λ∞(Ca²⁺) = **52** S·cm²/mol. Skizziere und begründe die Kurve.",
+   "antwort": "$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,Cl^- + Ca^{2+} + CrO_4^{2-}} \\\\ &\\to \\mathrm{PbCrO_4\\!\\downarrow + Ca^{2+} + 2\\,Cl^-} \\end{aligned}$$\n\n![Leitfähigkeit fällt bis zum Äquivalenzpunkt und steigt dann](img/g-kond-pb-faellt.svg)\n\n**Bereich 1, vor dem Äquivalenzpunkt:** CrO₄²⁻ fällt sofort als schwer lösliches PbCrO₄ aus. Für jedes Pb²⁺, das verschwindet, bleibt ein Ca²⁺ in Lösung, die Cl⁻-Konzentration ändert sich nicht. **Pb²⁺ leitet besser (74) als Ca²⁺ (52)**, also **sinkt** die Leitfähigkeit L leicht.\n\n**Äquivalenzpunkt:** Alles Pb²⁺ ist gefällt, L ist minimal.\n\n**Bereich 2, danach:** Es fällt nichts mehr aus. Mit jeder Zugabe bleiben **Ca²⁺ und CrO₄²⁻** zusätzlich in Lösung. L **steigt steil**.\n\n**Endpunkt** = Schnittpunkt der beiden Geraden.",
+   "pflicht": [
+    "Ionengleichung Pb²⁺ + CrO₄²⁻ → PbCrO₄↓ (mit Ca²⁺ und Cl⁻)",
+    "Vergleich der **gegebenen** Λ∞-Werte: Pb²⁺ wird durch das Kation der Maßlösung ersetzt",
+    "steiler Anstieg nach dem Äquivalenzpunkt durch überschüssige Ionen",
+    "Achsen L und V, Äquivalenzpunkt markiert"
+   ],
+   "fehler": [
+    "Nur mit der Pb²⁺-Konzentration begründen: „Fehlt: Reaktionsgleichung, Begründung mit Leitfähigkeit L“, 2 von 4 Punkten.",
+    "Vergessen, dass Ca²⁺ das Pb²⁺ **ersetzt**. Entscheidend ist der Unterschied der beiden Werte."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum bleibt Cl⁻ außen vor?",
+     "a": "Seine Menge ändert sich nicht. Es liefert nur einen konstanten Beitrag zur Leitfähigkeit."
+    }
+   ],
+   "info": "4× gefragt · dieser Fall 2× (WiSe 21/22, SoSe 22) · 4 P"
+  },
+  {
+   "id": "MG19",
+   "gruppe": "Elektroanalytik",
+   "frage": "PbCl₂-Lösung wird mit CaCrO₄ titriert (Fällung, konduktometrischer Endpunkt). Gegeben: Λ∞(Pb²⁺) = **52**, Λ∞(Ca²⁺) = **74** S·cm²/mol. Skizziere und begründe die Kurve.",
+   "antwort": "$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,Cl^- + Ca^{2+} + CrO_4^{2-}} \\\\ &\\to \\mathrm{PbCrO_4\\!\\downarrow + Ca^{2+} + 2\\,Cl^-} \\end{aligned}$$\n\n![Leitfähigkeit steigt erst schwach, dann steil](img/g-kond-pb-steigt.svg)\n\n**Achtung:** Die Zahlen sind gegenüber älteren Klausuren **vertauscht**. Die Kurve hat hier **kein Minimum**.\n\n**Bereich 1, vor dem Äquivalenzpunkt:** CrO₄²⁻ fällt mit Pb²⁺ als PbCrO₄ aus. Jedes Pb²⁺ wird durch ein Ca²⁺ ersetzt, Cl⁻ bleibt konstant. **Ca²⁺ leitet besser (74) als Pb²⁺ (52)**, also **steigt** die Leitfähigkeit L **leicht**.\n\n**Bereich 2, danach:** Es fällt nichts mehr aus. Ca²⁺ **und** CrO₄²⁻ bleiben beide in Lösung. L **steigt deutlich steiler**.\n\n**Äquivalenzpunkt** = Knick, an dem die Steigung größer wird (Schnittpunkt der beiden Geraden).",
+   "pflicht": [
+    "Ionengleichung Pb²⁺ + CrO₄²⁻ → PbCrO₄↓ (mit Ca²⁺ und Cl⁻)",
+    "Vergleich der **gegebenen** Λ∞-Werte: Pb²⁺ wird durch das Kation der Maßlösung ersetzt",
+    "steiler Anstieg nach dem Äquivalenzpunkt durch überschüssige Ionen",
+    "Achsen L und V, Äquivalenzpunkt markiert"
+   ],
+   "fehler": [
+    "Auswendig die V-Form aus älteren Klausuren gezeichnet: nur 1 von 3 Punkten. Erst die **Zahlen vergleichen**, dann zeichnen."
+   ],
+   "info": "4× gefragt · dieser Fall zuletzt WiSe 25/26 · 3 P"
+  },
+  {
+   "id": "MG20",
+   "gruppe": "Elektroanalytik",
+   "frage": "Pb²⁺ wird mit K₂CrO₄ gefällt, der Endpunkt wird konduktometrisch bestimmt. Gegeben: Λ∞(Pb²⁺) = 52, Λ∞(K⁺) = 74 S·cm²/mol. Skizziere und begründe die Kurve.",
+   "antwort": "$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,K^+ + CrO_4^{2-}} \\\\ &\\to \\mathrm{PbCrO_4\\!\\downarrow + 2\\,K^+} \\end{aligned}$$\n\n(Das Gegenion von Pb²⁺, z. B. NO₃⁻, bleibt unverändert in Lösung.)\n\n![Leitfähigkeit steigt erst schwach, dann steil](img/g-kond-pb-k.svg)\n\n**Bereich 1:** CrO₄²⁻ fällt mit Pb²⁺ aus. Ein Pb²⁺ wird durch **zwei K⁺** ersetzt. K⁺ leitet besser (74) als Pb²⁺ (52), die Leitfähigkeit **steigt** schon vor dem Äquivalenzpunkt **leicht an**.\n\n**Bereich 2:** Nach dem Äquivalenzpunkt bleiben K⁺ **und** CrO₄²⁻ zusätzlich in Lösung, die Leitfähigkeit **steigt steiler**.\n\n**Äquivalenzpunkt** = Knick zwischen den beiden Geraden.",
+   "pflicht": [
+    "Ionengleichung mit 2 K⁺",
+    "Vergleich K⁺ gegen Pb²⁺ mit den gegebenen Werten",
+    "Knick als Äquivalenzpunkt, danach steiler Anstieg"
+   ],
+   "fehler": [
+    "Ein Minimum zeichnen. Das gibt es nur, wenn das gefällte Ion besser leitet als das Ion, das es ersetzt."
+   ],
+   "info": "4× gefragt · dieser Fall SoSe 20 · 3 P"
+  },
+  {
+   "id": "MG39",
+   "gruppe": "Elektroanalytik",
+   "frage": "Gleichstrompolarographie: Skizziere den typischen Strom-Zeit-Verlauf und erkläre seine Ursache.",
+   "antwort": "![Periodischer Stromverlauf durch den wachsenden Tropfen und Pulspolarographie](img/g-polaro-it.svg)\n\nMan arbeitet mit einer **Quecksilbertropfelektrode**. Aus einer Kapillare wächst ein Tropfen (Lebensdauer ca. 2–4 s), fällt ab, dann beginnt der nächste.\n\n- Während der Tropfen **wächst**, wird seine **Oberfläche größer**. Es kann mehr Analyt umgesetzt werden, der **Strom steigt** (erst schnell, dann langsamer).\n- **Fällt der Tropfen ab**, ist die Elektrodenfläche plötzlich fast null und der **Strom bricht ein**. Mit dem nächsten Tropfen beginnt alles von vorn.\n\nDas ergibt einen **periodischen, gezackten** Verlauf. Er hängt nur vom Tropfen ab, nicht vom Analyten oder seiner Konzentration. Im Polarogramm (Strom gegen Spannung) sieht man deshalb starke Zacken auf der Stufe, die das Ablesen des Diffusionsgrenzstroms erschweren.",
+   "pflicht": [
+    "Skizze I gegen t mit periodischem Anstieg und Abfall",
+    "Quecksilbertropfen wächst → Oberfläche größer → Strom steigt",
+    "Tropfen fällt ab → Strom sinkt auf fast null"
+   ],
+   "fehler": [
+    "Im Diagramm I gegen U statt I gegen t zeichnen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum überhaupt Quecksilbertropfen?",
+     "a": "Immer frische Oberfläche (keine Vergiftung), hohe Überspannung für Wasserstoff, viele Metalle lösen sich als Amalgam."
+    }
+   ],
+   "info": "1× gefragt · WiSe 23/24 · 6 P (mit MG40)"
+  },
+  {
+   "id": "MG40",
+   "gruppe": "Elektroanalytik",
+   "frage": "Wie lassen sich die gezackten Messdaten der Gleichstrompolarographie einfach glätten und empfindlicher machen?",
+   "antwort": "Mit der **Pulspolarographie**.\n\nStatt die Spannung ständig anzulegen, gibt man bei jedem Tropfen nur einen kurzen **Spannungspuls** und misst den Strom nur **am Ende der Tropfenlebenszeit**, kurz bevor der Tropfen abfällt. Tropfen und Messung werden dazu synchronisiert.\n\n**Warum das hilft**\n- Am Ende ändert sich die **Tropfenoberfläche kaum noch**, der Strom ist nahezu konstant. Man bekommt pro Tropfen genau einen Messwert bei gleicher Oberfläche: glatte Stufe ohne Zacken.\n- Der störende **kapazitive Strom** (Aufladen der Doppelschicht) ist am Pulsende schon abgeklungen. Man misst fast nur den Faradayschen Strom des Analyten. Das Signal/Rausch-Verhältnis und damit die **Empfindlichkeit** werden besser.",
+   "pflicht": [
+    "Pulspolarographie",
+    "kurzer Spannungspuls, Messung am Ende der Tropfenlebenszeit",
+    "Oberfläche dann fast konstant; kapazitiver Strom abgeklungen → bessere Empfindlichkeit"
+   ],
+   "fehler": [
+    "Nur den Namen nennen, ohne zu erklären, wann gemessen wird."
+   ],
+   "info": "1× gefragt · WiSe 23/24 · 6 P (mit MG39)"
+  },
+  {
+   "id": "MG44",
+   "gruppe": "Elektroanalytik",
+   "frage": "Coulometrische Titration: Chromat wird in saurer Lösung mit elektrolytisch erzeugtem Fe²⁺ bestimmt. Welche Reagenzvorstufe nimmt man? Gib Elektroden-, Sekundär- und Gesamtreaktion an.",
+   "antwort": "**Reagenzvorstufe:** ein **Fe³⁺-Salz** im Überschuss, z. B. Eisen(III)-sulfat oder FeCl₃.\n\n**Elektrodenreaktion** (an der **Katode**, Reduktion):\n\n$$\\mathrm{Fe^{3+} + e^- \\to Fe^{2+}}$$\n\n**Sekundärreaktion** (in der Lösung):\n\n$$\\begin{aligned} &\\mathrm{CrO_4^{2-} + 3\\,Fe^{2+} + 8\\,H^+} \\\\ &\\to \\mathrm{Cr^{3+} + 3\\,Fe^{3+} + 4\\,H_2O} \\end{aligned}$$\n\n**Gesamtreaktion** (Summe, Fe³⁺ fällt heraus):\n\n$$\\mathrm{CrO_4^{2-} + 8\\,H^+ + 3\\,e^- \\to Cr^{3+} + 4\\,H_2O}$$\n\nPro Chrom fließen **3 Elektronen**, also $z = 3$. Fe³⁺ wird nicht verbraucht, es überträgt nur die Elektronen. Das Fe²⁺ entsteht direkt in der Lösung, man braucht keine Maßlösung und keinen Titer.",
+   "pflicht": [
+    "Fe³⁺ als Vorstufe",
+    "Reduktion an der Katode",
+    "Sekundärreaktion mit 3 Fe²⁺ und 8 H⁺",
+    "Gesamtreaktion mit 3 Elektronen"
+   ],
+   "fehler": [
+    "Anode statt Katode nennen. Fe³⁺ → Fe²⁺ ist eine **Reduktion**, die läuft an der Katode."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum ist I hier konstant?",
+     "a": "Die Vorstufe ist im großen Überschuss da. Der Strom kann immer fließen, die Stromausbeute bleibt bei 100 %. Dann gilt einfach Q = I·t."
+    }
+   ],
+   "info": "1× gefragt · SoSe 20 · Teil a, 2 P · Übungsblatt: Sb³⁺ mit Br₂"
+  },
+  {
+   "id": "MG45",
+   "gruppe": "Elektroanalytik",
+   "frage": "Coulometrische Titration von Chromat mit Fe²⁺: I = 25 mA, Endpunkt nach 300 s, M(Cr) = 52,00 g/mol. Wie viel µg Cr?",
+   "antwort": "**1. Ladung:** $Q = I\\cdot t = 0{,}025\\,\\mathrm{A}\\cdot300\\,\\mathrm{s} = 7{,}5\\,\\mathrm{C}$\n\n**2. Stoffmenge (Faraday):** Cr(VI) → Cr(III), also $z = 3$\n\n$$\\begin{aligned} n &= \\frac{Q}{z\\cdot F} \\\\ &= \\frac{7{,}5\\,\\mathrm{C}}{3\\cdot96\\,485\\,\\mathrm{C/mol}} \\\\ &= 2{,}591\\cdot10^{-5}\\,\\mathrm{mol} \\end{aligned}$$\n\n**3. Masse:**\n\n$$\\begin{aligned} m &= n\\cdot M \\\\ &= 2{,}591\\cdot10^{-5}\\,\\mathrm{mol}\\cdot52{,}00\\,\\mathrm{g/mol} \\\\ &= 1{,}347\\cdot10^{-3}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 1347\\,\\mathrm{\\mu g}}$$",
+   "pflicht": [
+    "Q = I·t in Coulomb",
+    "z = 3 begründet",
+    "Umrechnung in µg, Ergebnis unterstrichen"
+   ],
+   "fehler": [
+    "mA nicht in A umrechnen.",
+    "z = 1 nehmen (gehört zu Fe³⁺/Fe²⁺). Für Chrom zählt z = 3."
+   ],
+   "info": "1× gefragt · SoSe 20 · Teil b, 2 P"
+  },
+  {
    "id": "MG02",
    "gruppe": "Atomspektrometrie",
    "frage": "Flammen-AAS: Warum führt es zu einer Minderbestimmung, wenn ein Teil des Analyten in der Flamme ionisiert wird? (mit Skizze)",
@@ -161,33 +361,6 @@
    "info": "4× gefragt · zuletzt WiSe 23/24 · Teil b, 2 P"
   },
   {
-   "id": "MG09",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "Beschreibe, wie eine Deuteriumlampe ein kontinuierliches Spektrum (160 bis 375 nm) für die UV-Spektrometrie erzeugt.",
-   "antwort": "**1. Anregung:** In der Lampe brennt eine **Bogenentladung in D₂-Gas bei niedrigem Druck**. Elektronen stoßen auf D₂-Moleküle und übertragen Energie $E_e$. Das Molekül geht in einen angeregten Zustand mit **festgelegter (gequantelter) Energie** über.\n\n**2. Dissoziation:** Das angeregte Molekül ist instabil und zerfällt in zwei D-Atome. Dabei wird ein Photon frei:\n\n$$\\mathrm{D_2} + E_e \\to \\mathrm{D_2^*} \\to \\mathrm{D' + D''} + h\\nu$$\n\n**3. Energiebilanz:**\n\n$$E_e - E_B(\\mathrm{D_2}) = E_\\mathrm{kin}(\\mathrm{D'}) + E_\\mathrm{kin}(\\mathrm{D''}) + h\\nu$$\n\n$E_e$ und die Bindungsenergie $E_B$ sind feste Werte. Der Rest verteilt sich auf die Bewegung der zwei Atome und auf das Photon.\n\n**4. Warum kontinuierlich?** Die **kinetische Energie der Atome ist nicht gequantelt**, sie kann jeden Wert annehmen. Fliegen die Atome schnell weg, bleibt wenig für das Photon (große Wellenlänge). Sind sie langsam, ist das Photon energiereich (kleine Wellenlänge). Über sehr viele Zerfälle kommen **alle Photonenenergien** vor: kontinuierliches Spektrum.\n\n![Aufteilung der Energie auf Bindung, Bewegung und Photon](img/g-d2.svg)",
-   "pflicht": [
-    "Bogenentladung in D₂ bei niedrigem Druck",
-    "D₂ + E_e → D₂* → D' + D'' + hν",
-    "Energiebilanz mit Bindungsenergie, E_kin beider Atome und hν",
-    "kinetische Energie nicht gequantelt → Photonenenergie kontinuierlich"
-   ],
-   "fehler": [
-    "Stichworte ohne Energiebilanz („Energie wird zufällig verteilt“): „zu kurz und ungenau“, nur 1 von 4 Punkten.",
-    "Vergessen, dass der angeregte Zustand selbst gequantelt ist. Erst die Bewegungsenergie macht das Spektrum kontinuierlich."
-   ],
-   "nachfragen": [
-    {
-     "f": "Warum nimmt man D₂ statt H₂?",
-     "a": "Die Lampe ist bei gleicher Leistung heller und hält länger."
-    },
-    {
-     "f": "Womit misst man im sichtbaren Bereich?",
-     "a": "Mit einer Wolfram-Halogenlampe. Das ist ein thermischer Strahler (schwarzer Körper), der im UV kaum Intensität hat."
-    }
-   ],
-   "info": "4× gefragt · zuletzt WiSe 25/26 · 3–5 P"
-  },
-  {
    "id": "MG10",
    "gruppe": "Atomspektrometrie",
    "frage": "Erkläre mit Skizze, wie die Hohlkatodenlampe (HKL) die charakteristische Strahlung für die AAS erzeugt.",
@@ -223,8 +396,223 @@
    "info": "3× gefragt · zuletzt WiSe 25/26 · Teil b, 2–3 P"
   },
   {
+   "id": "MG21",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Worin unterscheiden sich das Atomfluoreszenz- und das Atomemissionsspektrum eines Elements? Worauf ist das zurückzuführen?",
+   "antwort": "Der Unterschied kommt von der **Art der Anregung**.\n\n![Termschemata und Spektren von Fluoreszenz und Emission](img/g-termschema.svg)\n\n| | Atomfluoreszenz | Atomemission |\n|---|---|---|\n| Anregung durch | **Licht** (elektromagnetische Strahlung, hν) | **Temperatur / Stöße** (kinetische Energie) |\n| Auswahlregeln | gelten, z. B. Δl = ±1, viele Übergänge sind **verboten** | **keine Auswahlregeln** bei der Anregung |\n| erreichte Zustände | nur wenige angeregte Zustände | viele angeregte Zustände |\n| Spektrum | **wenige Linien** (linienarm) | **viele Linien** (linienreich) |\n\nIn beiden Fällen fallen die Elektronen in tiefere Zustände zurück und geben Licht mit $h\\nu = \\Delta E$ ab. Bei der Fluoreszenz können aber nur die Zustände leuchten, die vorher durch Lichtabsorption erreicht wurden.",
+   "pflicht": [
+    "Fluoreszenz: Anregung durch Licht; Emission: durch Temperatur/Stoß",
+    "Auswahlregeln bzw. verbotene Übergänge nur bei Anregung durch Licht",
+    "wenige Linien gegen viele Linien"
+   ],
+   "fehler": [
+    "Nur „Fluoreszenz hat weniger Linien“ ohne den Grund (Auswahlregeln)."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und das Absorptionsspektrum?",
+     "a": "Auch Anregung durch Licht, also Auswahlregeln und wenige Linien. Man sieht dunkle Linien im Licht der Quelle."
+    }
+   ],
+   "info": "3× gefragt · zuletzt WiSe 23/24 · 4–5 P"
+  },
+  {
+   "id": "MG29",
+   "gruppe": "Atomspektrometrie",
+   "frage": "ICP-OES: Benenne, skizziere und beschreibe die zwei Messgeometrien. Nenne je einen Vor- und Nachteil mit Bezug zur Gehaltsanalytik.",
+   "antwort": "![Axiale und radiale Beobachtung des Plasmas](img/g-axial-radial.svg)\n\n**Axiale Beobachtung:** Das Spektrometer blickt **längs der Plasmaachse**, also von oben in das Plasma.\n- *Vorteil:* Der Lichtweg durch das Plasma ist lang, man erfasst mehr angeregte Analytatome. Höhere Intensität, **bessere (kleinere) Nachweisgrenze**. Gut für Spurenanalytik.\n- *Nachteil:* Man erfasst auch mehr Untergrund, Matrixeinflüsse und kühlere Randzonen, in denen das Licht wieder absorbiert wird (Selbstabsorption). Der **lineare Bereich der Kalibriergeraden ist kleiner**.\n\n**Radiale Beobachtung:** Das Spektrometer blickt **von der Seite**, quer zur Plasmaachse.\n- *Vorteil:* Man sieht nur eine schmale Zone, wenig Untergrund und Matrixstörungen. **Größerer linearer Bereich**, gut für hohe Gehalte und salzreiche Proben.\n- *Nachteil:* Kurzer Lichtweg, weniger Analytatome, kleinere Intensität, **schlechtere Nachweisgrenze**.",
+   "pflicht": [
+    "Namen axial und radial, Skizze mit Blickrichtung",
+    "axial: langer Weg → bessere Nachweisgrenze, aber kleinerer linearer Bereich",
+    "radial: weniger Störungen → größerer linearer Bereich, aber schlechtere Nachweisgrenze"
+   ],
+   "fehler": [
+    "Vor- und Nachteil ohne Bezug zur Gehaltsanalytik. Nimm die Begriffe **Nachweisgrenze** und **linearer Bereich der Kalibriergeraden**.",
+    "Beide Geometrien müssen beschrieben **und** begründet werden, sonst gibt es nur Teilpunkte (3,5 von 5)."
+   ],
+   "info": "2× gefragt · zuletzt WiSe 25/26 · 5–6 P"
+  },
+  {
+   "id": "MG41",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Nenne und skizziere zwei simultan messende ICP-OES-Spektrometer. Gib je einen Vor- und Nachteil mit Bezug zur Gehaltsanalytik an.",
+   "antwort": "**1. Paschen-Runge-Spektrometer (Rowland-Kreis)**\n\n![Paschen-Runge-Aufstellung mit Konkavgitter](img/g-rowland.svg)\n\nEintrittsspalt, **Konkavgitter** und mehrere feste Austrittsspalte mit Detektoren sitzen auf einem Kreis. Das Gitter bildet jede Wellenlänge auf ihren eigenen Detektor ab.\n- *Vorteil:* **hohe Intensität** (nur ein optisches Element), gute Nachweisgrenze, sehr schnell, ideal für Routineanalysen.\n- *Nachteil:* **unflexibel**. Man kann nur die Elemente und Linien messen, für die ein Austrittsspalt mit Detektor fest eingebaut ist. Bei Störung kann man nicht auf eine andere Linie ausweichen.\n\n**2. Echelle-Spektrometer**\n\n![Echelle-Spektrometer mit Prisma und CCD](img/g-echelle-spektrometer.svg)\n\nEin **Echelle-Gitter** zerlegt das Licht in hoher Ordnung, ein **Prisma** trennt quer dazu die überlappenden Ordnungen. Es entsteht ein zweidimensionales Spektrum (Echellogramm) auf einem **CCD-Detektor**.\n- *Vorteil:* **sehr hohe Auflösung** und das **ganze Spektrum** (160–800 nm) auf einmal. Viele Elemente gleichzeitig, Linien frei wählbar, kaum spektrale Störungen.\n- *Nachteil:* **geringere Lichtintensität**, dadurch schlechteres Signal/Rausch-Verhältnis und schlechtere Nachweisgrenze.",
+   "pflicht": [
+    "Paschen-Runge / Rowland-Kreis mit Konkavgitter und festen Detektoren",
+    "Echelle-Gitter + Prisma + CCD",
+    "Intensität gegen Flexibilität bzw. Auflösung gegen Intensität"
+   ],
+   "fehler": [
+    "„Schlechte Auflösung“ oder „das Gerät ist fest“ als Nachteil des Rowland-Spektrometers: als falsch/ungenau markiert. Schreibe: nur fest eingestellte Linien messbar.",
+    "Einen Czerny-Turner-Aufbau nennen. Der misst **nacheinander** (sequentiell)."
+   ],
+   "info": "1× gefragt · WiSe 22/23 · 6 P"
+  },
+  {
+   "id": "MG46",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Warum reagiert die Atomemission empfindlicher auf Temperaturschwankungen der Flamme als Atomabsorption und Atomfluoreszenz?",
+   "antwort": "**Emission:** Das Signal kommt von den **thermisch angeregten Atomen** N(i). Ihre Zahl folgt der **Boltzmann-Verteilung**:\n\n$$\\frac{N_i}{N_0} = \\frac{p_i}{p_0}\\cdot e^{-\\frac{\\Delta E}{k\\,T}}$$\n\nN(i) hängt **exponentiell** von der Temperatur ab und ist sehr klein. Eine kleine Schwankung von T ändert N(i) und damit die Intensität stark. Beispiel Natrium (589 nm) bei 2500 K: 10 K mehr erhöhen die Emission um rund 4 %.\n\n**Absorption und Fluoreszenz:** Das Signal hängt von den Atomen im **Grundzustand** N(0) ab, denn angeregt wird mit **Licht** aus einer äußeren Quelle. Über 99,9 % der Atome sind im Grundzustand. Bei 10 K mehr ändert sich N(0) um weniger als 0,001 %. Das Signal bleibt praktisch gleich.",
+   "pflicht": [
+    "Emission ~ angeregte Atome N(i), Boltzmann, exponentiell in T",
+    "Absorption/Fluoreszenz ~ Grundzustandsatome N(0), fast unabhängig von T"
+   ],
+   "fehler": [
+    "Nur sagen, dass das Plasma schwankt, ohne N(i) und N(0) zu vergleichen."
+   ],
+   "info": "1× gefragt · SoSe 20 · 3 P · auch im Übungsblatt"
+  },
+  {
+   "id": "MG09",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Beschreibe, wie eine Deuteriumlampe ein kontinuierliches Spektrum (160 bis 375 nm) für die UV-Spektrometrie erzeugt.",
+   "antwort": "**1. Anregung:** In der Lampe brennt eine **Bogenentladung in D₂-Gas bei niedrigem Druck**. Elektronen stoßen auf D₂-Moleküle und übertragen Energie $E_e$. Das Molekül geht in einen angeregten Zustand mit **festgelegter (gequantelter) Energie** über.\n\n**2. Dissoziation:** Das angeregte Molekül ist instabil und zerfällt in zwei D-Atome. Dabei wird ein Photon frei:\n\n$$\\mathrm{D_2} + E_e \\to \\mathrm{D_2^*} \\to \\mathrm{D' + D''} + h\\nu$$\n\n**3. Energiebilanz:**\n\n$$E_e - E_B(\\mathrm{D_2}) = E_\\mathrm{kin}(\\mathrm{D'}) + E_\\mathrm{kin}(\\mathrm{D''}) + h\\nu$$\n\n$E_e$ und die Bindungsenergie $E_B$ sind feste Werte. Der Rest verteilt sich auf die Bewegung der zwei Atome und auf das Photon.\n\n**4. Warum kontinuierlich?** Die **kinetische Energie der Atome ist nicht gequantelt**, sie kann jeden Wert annehmen. Fliegen die Atome schnell weg, bleibt wenig für das Photon (große Wellenlänge). Sind sie langsam, ist das Photon energiereich (kleine Wellenlänge). Über sehr viele Zerfälle kommen **alle Photonenenergien** vor: kontinuierliches Spektrum.\n\n![Aufteilung der Energie auf Bindung, Bewegung und Photon](img/g-d2.svg)",
+   "pflicht": [
+    "Bogenentladung in D₂ bei niedrigem Druck",
+    "D₂ + $E_e$ → D₂* → D' + D'' + hν",
+    "Energiebilanz mit Bindungsenergie, $E_{\\mathrm{kin}}$ beider Atome und hν",
+    "kinetische Energie nicht gequantelt → Photonenenergie kontinuierlich"
+   ],
+   "fehler": [
+    "Stichworte ohne Energiebilanz („Energie wird zufällig verteilt“): „zu kurz und ungenau“, nur 1 von 4 Punkten.",
+    "Vergessen, dass der angeregte Zustand selbst gequantelt ist. Erst die Bewegungsenergie macht das Spektrum kontinuierlich."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum nimmt man D₂ statt H₂?",
+     "a": "Die Lampe ist bei gleicher Leistung heller und hält länger."
+    },
+    {
+     "f": "Womit misst man im sichtbaren Bereich?",
+     "a": "Mit einer Wolfram-Halogenlampe. Das ist ein thermischer Strahler (schwarzer Körper), der im UV kaum Intensität hat."
+    }
+   ],
+   "info": "4× gefragt · zuletzt WiSe 25/26 · 3–5 P"
+  },
+  {
+   "id": "MG17",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "UV-Vis-Geräte haben meist einen Gittermonochromator. Nenne und begründe zwei anwendungsorientierte Vorteile von Geräten mit Prisma und ortsauflösendem Detektor.",
+   "antwort": "**1. Sehr schnelle Messung, gute Zeitauflösung.**\nDas Prisma zerlegt das Licht, der ortsauflösende Detektor (Diodenarray) misst **alle Wellenlängen gleichzeitig**. Es muss **nichts bewegt werden** (kein Drehen eines Gitters, kein Abfahren der Wellenlängen). Ein ganzes Spektrum dauert nur Millisekunden bis Sekunden.\n*Anwendung:* Verfolgen schneller Reaktionen (Kinetik, in situ), Prozesskontrolle, Detektor in der HPLC.\n\n**2. Klein, robust, billig und tragbar.**\nEs gibt keine bewegliche Mechanik und nur wenige Bauteile. Das Gerät ist kompakt und preiswert.\n*Anwendung:* Messung **vor Ort** außerhalb des Labors, z. B. Blutproben in der Arztpraxis oder Wasseranalytik im Feld.\n\nDafür nimmt man in Kauf, dass die Auflösung kleiner und die Dispersion nicht linear ist. Die breiten Banden in der UV-Vis-Spektroskopie vertragen das gut.",
+   "pflicht": [
+    "alle Wellenlängen gleichzeitig, keine beweglichen Teile → schnell, gute Zeitauflösung",
+    "klein, billig, transportabel → Einsatz vor Ort",
+    "zu jedem Vorteil **Begründung und Anwendung**"
+   ],
+   "fehler": [
+    "Vorteil ohne Anwendung nennen. Die Frage verlangt „anwendungsorientiert“: 3 von 4 Punkten.",
+    "Gute Auflösung als Vorteil des Prismas nennen. Die bessere Auflösung hat das Gitter."
+   ],
+   "info": "4× gefragt · zuletzt WiSe 22/23 · 3–4 P"
+  },
+  {
+   "id": "MG26",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Bi(III)- und Cu(II)-Komplexe werden mit einem stärkeren Komplexbildner titriert, gemessen bei 745 nm. Der **vorliegende** Cu-Komplex absorbiert sehr stark, der vorliegende Bi-Komplex schwach. Die neuen Komplexe absorbieren nicht, der neue Bi-Komplex ist stabiler. Zeichne die Titrationskurve und erkläre sie.",
+   "antwort": "![Extinktion sinkt erst schwach, dann stark, dann konstant](img/g-photo-cu-vor.svg)\n\n**Start:** hohe Extinktion, weil beide vorliegenden Komplexe absorbieren (vor allem Cu).\n\n**Bereich 1, Bi(III) reagiert zuerst**, weil der entstehende Bi-Komplex der **stabilere** ist. Der schwach absorbierende Bi-Komplex verschwindet, das Produkt absorbiert nicht: E **sinkt leicht**.\n\n**1. Knick = Äquivalenzpunkt Bi(III).**\n\n**Bereich 2, Cu(II) reagiert.** Der stark absorbierende Cu-Komplex wird abgebaut: E **sinkt steil** bis fast null.\n\n**2. Knick = Äquivalenzpunkt Cu(II).**\n\n**Bereich 3:** Nichts reagiert mehr, kein Stoff absorbiert: E bleibt **konstant** bei etwa null.",
+   "pflicht": [
+    "Reihenfolge Bi vor Cu, begründet mit der Stabilität",
+    "flach fallend, steil fallend, dann konstant",
+    "beide Endpunkte beschriftet, Achsen E und V"
+   ],
+   "fehler": [
+    "Steigende Kurve gezeichnet, obwohl die **vorliegenden** Komplexe absorbieren: 1 von 4 Punkten.",
+    "Begründung fehlt (wer reagiert zuerst und warum)."
+   ],
+   "nachfragen": [
+    {
+     "f": "Kann die Kurve nach dem 2. Endpunkt leicht fallen?",
+     "a": "Wenn noch etwas absorbiert, ja: Die zugegebene Maßlösung verdünnt die Probe. Im Schema zeichnet man sie waagerecht."
+    }
+   ],
+   "info": "3× gefragt, jedes Mal andere Angaben · dieser Fall WiSe 21/22 · 4 P"
+  },
+  {
+   "id": "MG27",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Titration von Bi(III) und Cu(II) mit photometrischem Endpunkt: Der **vorliegende** Bi-Komplex absorbiert bei 745 nm sehr stark, der vorliegende Cu-Komplex schwach. Die neuen Komplexe absorbieren nicht, der neue Bi-Komplex ist stabiler. Zeichne die Kurve und erkläre sie.",
+   "antwort": "![Extinktion sinkt erst steil, dann schwach, dann konstant](img/g-photo-bi-vor.svg)\n\n**Bereich 1:** Bi(III) reagiert zuerst (Produkt ist stabiler). Der **stark** absorbierende Bi-Komplex verschwindet: E **sinkt steil**.\n\n**1. Knick = Äquivalenzpunkt Bi(III).**\n\n**Bereich 2:** Cu(II) reagiert. Der **schwach** absorbierende Cu-Komplex verschwindet: E **sinkt nur noch leicht** bis etwa null.\n\n**2. Knick = Äquivalenzpunkt Cu(II).**\n\n**Bereich 3:** Nichts absorbiert mehr, E bleibt **konstant** bei etwa null.",
+   "pflicht": [
+    "Reihenfolge Bi vor Cu (Stabilität)",
+    "steil fallend, flach fallend, dann konstant",
+    "beide Endpunkte beschriftet"
+   ],
+   "fehler": [
+    "Die Kurve nach dem 2. Endpunkt weiter fallen lassen oder dort aufhören."
+   ],
+   "info": "3× gefragt, jedes Mal andere Angaben · dieser Fall SoSe 22 · 4 P"
+  },
+  {
+   "id": "MG28",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Eine **farblose** Lösung mit Bi(III)- und Cu(II)-Komplexen wird titriert (745 nm). Der **entstehende** Bi-Komplex ist stabiler und absorbiert sehr stark, der entstehende Cu-Komplex absorbiert schwach. Zeichne die Titrationskurve und erkläre sie.",
+   "antwort": "![Extinktion steigt steil, dann schwach, dann konstant](img/g-photo-bi-neu.svg)\n\n**Start bei E = 0:** Die Lösung ist farblos, am Anfang absorbiert nichts.\n\n**Bereich 1:** Bi(III) reagiert zuerst, weil sein Produkt stabiler ist. Der entstehende Bi-Komplex absorbiert **stark**: E **steigt steil**.\n\n**1. Knick = Äquivalenzpunkt Bi(III).**\n\n**Bereich 2:** Cu(II) reagiert. Der entstehende Cu-Komplex absorbiert **schwach**: E **steigt nur noch leicht**.\n\n**2. Knick = Äquivalenzpunkt Cu(II).**\n\n**Bereich 3:** Es entsteht kein Komplex mehr, E bleibt **konstant** (nicht null, denn die Produkte absorbieren weiter).",
+   "pflicht": [
+    "Start bei E = 0",
+    "Reihenfolge Bi vor Cu (Stabilität)",
+    "steil steigend, flach steigend, dann konstant auf hohem Niveau",
+    "beide Endpunkte beschriftet"
+   ],
+   "fehler": [
+    "Korrigierte Lösung mit 2,5 von 4 Punkten: Die Kurve begann über null und hörte am 2. Endpunkt auf. Zeichne Start bei null **und** den waagerechten Teil danach."
+   ],
+   "info": "3× gefragt, jedes Mal andere Angaben · dieser Fall WiSe 22/23 · 4 P"
+  },
+  {
+   "id": "MG33",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Nenne und skizziere die Unterschiede zwischen einem Echelle- und einem Echelette-Gitter.",
+   "antwort": "![Profil von Echelette- und Echelle-Gitter](img/g-gitter.svg)\n\n| | Echelette | Echelle |\n|---|---|---|\n| Striche | **viele**, z. B. 1200/mm (kleines d) | **wenige**, z. B. 79/mm (großes d) |\n| Blazewinkel | **klein**, ca. 10° | **groß**, ca. 63° |\n| genutzte Flanke | lange, flache Seite | kurze, steile Seite |\n| Beugungsordnung | **niedrig**, n = 1 | **sehr hoch**, z. B. n = 75 bei 300 nm |\n| Auflösung λ/Δλ bei 300 nm | ca. 62 000 | ca. 760 000 |\n| Besonderheit | Ordnungen überlappen kaum, ein Gitter reicht | Ordnungen überlappen, man braucht ein **zweites dispergierendes Element** (Prisma) und einen 2D-Detektor |\n| Intensität | höher | geringer |\n\nBedingung für konstruktive Interferenz: Echelette $n\\lambda = d(\\sin i + \\sin r)$, Echelle (mit $i \\approx r \\approx \\alpha$) $n\\lambda = 2d\\sin\\alpha$.",
+   "pflicht": [
+    "Strichzahl, Blazewinkel und Ordnung im Vergleich",
+    "beide Profile skizziert",
+    "Echelle braucht zusätzliche Trennung der Ordnungen (Prisma)"
+   ],
+   "fehler": [
+    "Strichzahlen vertauschen: Echelle hat **weniger** Striche und trotzdem die bessere Auflösung."
+   ],
+   "info": "1× gefragt, neu in WiSe 25/26 · 8 P (mit MG34)"
+  },
+  {
+   "id": "MG34",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Definiere „Auflösung“ eines Gittermonochromators in Worten und als Formel. Warum löst das Echelle-Gitter besser auf als das Echelette-Gitter?",
+   "antwort": "**In Worten:** Die Auflösung (das Auflösungsvermögen) gibt an, welchen kleinsten Wellenlängenunterschied Δλ zwei benachbarte Linien haben dürfen, damit man sie noch als **zwei getrennte Linien** erkennt.\n\n**Formel:**\n\n$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N$$\n\n- $n$: Beugungsordnung\n- $N$: Zahl der beleuchteten Gitterstriche\n\n**Erklärung:** Das Echelle-Gitter hat zwar weniger Striche (kleineres N), es arbeitet aber in einer **sehr hohen Ordnung** n. Durch den großen Blazewinkel und das große d ist der Gangunterschied zwischen benachbarten Strahlen viele Wellenlängen groß ($n\\lambda = 2d\\sin\\alpha$). Eine kleine Änderung von λ ergibt dann eine große Änderung des Gangunterschieds, die Linien werden weit aufgespalten.\n\nDas große n überwiegt das kleinere N, das Produkt $n\\cdot N$ ist etwa zehnmal so groß (763 000 gegen 62 400 bei 300 nm).",
+   "pflicht": [
+    "kleinster noch trennbarer Wellenlängenunterschied zweier Linien",
+    "R = λ/Δλ = n·N mit benannten Größen",
+    "Echelle: hohe Beugungsordnung durch großen Blazewinkel überwiegt die kleinere Strichzahl"
+   ],
+   "fehler": [
+    "Auflösung mit Dispersion verwechseln. Dispersion = wie weit das Licht räumlich aufgefächert wird."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was sagt R = 62 400 bei 300 nm aus?",
+     "a": "$\\Delta\\lambda = 300\\,\\mathrm{nm}/62\\,400 \\approx 0{,}005\\,\\mathrm{nm}$. Zwei Linien mit diesem Abstand sind gerade noch getrennt."
+    }
+   ],
+   "info": "1× gefragt, neu in WiSe 25/26 · 8 P (mit MG33)"
+  },
+  {
+   "id": "MG42",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "3,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser bei pH 5,6 ergeben in einer 1,5-cm-Küvette (400 nm) E = 0,767. ε(CrO₄²⁻) = 1880, ε(Cr₂O₇²⁻) = 189 L/(mol·cm). Berechne K für 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.",
+   "antwort": "Abkürzung: $x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Zwei Unbekannte, also zwei Gleichungen.\n\n**1. Stoffbilanz für Chrom:** Ein Dichromat enthält zwei Cr. Insgesamt $2\\cdot3{,}0\\cdot10^{-4} = 6{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 6{,}0\\cdot10^{-4}$$\n\n**2. Lambert-Beer** (Extinktionen addieren sich):\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}767}{1{,}5} = 0{,}5113$$\n\n**3. Einsetzen** von $x = 6{,}0\\cdot10^{-4} - 2y$:\n\n$$1{,}128 - 3760\\,y + 189\\,y = 0{,}5113$$\n\n$$y = \\frac{1{,}128 - 0{,}5113}{3571} = 1{,}727\\cdot10^{-4}\\ \\mathrm{mol/L}$$\n\n$$x = 6{,}0\\cdot10^{-4} - 2y = 2{,}546\\cdot10^{-4}\\ \\mathrm{mol/L}$$\n\n**4. pH:** $[\\mathrm{H_3O^+}] = 10^{-5{,}6} = 2{,}51\\cdot10^{-6}$ mol/L\n\n**5. Massenwirkungsgesetz** (Wasser steht nicht drin):\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}727\\cdot10^{-4}}{(2{,}546\\cdot10^{-4})^2\\,(2{,}51\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\ \\mathrm{L^3/mol^3}}$$",
+   "pflicht": [
+    "Cr-Bilanz x + 2y",
+    "Extinktionen addieren, durch d = 1,5 cm teilen",
+    "K ohne Wasser, [H₃O⁺] im Quadrat, Einheit L³/mol³"
+   ],
+   "fehler": [
+    "Faktor 2 in der Cr-Bilanz vergessen.",
+    "Schichtdicke 1,5 cm vergessen und mit 1 cm gerechnet."
+   ],
+   "info": "1× gefragt · SoSe 20 · 6 P · auch im Übungsblatt"
+  },
+  {
    "id": "MG12",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Gegeben ist eine Physisorptionsisotherme mit Hysterese (V(ads) gegen p/p₀). An welchem Punkt liest man das Gasvolumen ab, aus dem die Oberfläche berechnet wird? Einzeichnen, begründen, Rechnung erklären.",
    "antwort": "![Isotherme mit Punkt B und BET-Bereich](img/g-bet-isotherme.svg)\n\n**Punkt:** am Ende des ersten steilen Anstiegs, wo der flache, fast lineare Teil beginnt (Punkt B, ungefähr bei p/p₀ ≈ 0,1).\n\n**Begründung:** Dort ist die Oberfläche gerade mit einer **Monoschicht** (einer Moleküllage) bedeckt. Bei größerem Druck bilden sich mehrere Schichten, danach füllen sich Poren (Kapillarkondensation).\n\n**Rechnung nach BET** (Brunauer, Emmett, Teller): Man misst V(ads) bei mehreren Drücken im **linearen Bereich 0,05 < p/p₀ < 0,35** und trägt die linearisierte BET-Gleichung auf:\n\n$$\\frac{p}{V_\\mathrm{ads}(p_0-p)} = \\frac{C-1}{C\\,V_m}\\cdot\\frac{p}{p_0} + \\frac{1}{C\\,V_m}$$\n\n![BET-Gerade mit Steigung und Achsenabschnitt](img/g-bet-gerade.svg)\n\nAus Steigung $a$ und Achsenabschnitt $b$ folgt das Monoschichtvolumen:\n\n$$V_m = \\frac{1}{a+b}$$\n\nUmrechnen in Stoffmenge und Oberfläche:\n\n$$n_m = \\frac{p\\,V_m}{R\\,T} \\qquad A = n_m\\cdot N_A\\cdot\\sigma$$\n\nσ ist der Platzbedarf eines Moleküls, für N₂ etwa 16,4 Å² = 1,64·10⁻¹⁹ m². Geteilt durch die Einwaage erhält man die spezifische Oberfläche in m²/g.",
    "pflicht": [
@@ -247,7 +635,7 @@
   },
   {
    "id": "MG13",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Welche Information über das Adsorbens liefert die Hysterese zwischen Adsorptions- und Desorptionsisotherme?",
    "antwort": "Die Hysterese zeigt, dass das Adsorbens **Mesoporen** hat (Durchmesser **2 bis 50 nm**). Aus ihr erhält man **Porengröße, Porengrößenverteilung, Porenform** und das Porenvolumen.\n\n**Ursache: Kapillarkondensation.**\n- **Adsorption:** Die Schicht an der Porenwand wird immer dicker, bis sich die Pore bei einem bestimmten p/p₀ schlagartig mit flüssigem Adsorbat füllt.\n- **Desorption:** Die gefüllte Pore leert sich über einen **gekrümmten Meniskus**. Über ihm ist der Dampfdruck kleiner, deshalb verdampft das Adsorbat erst bei **niedrigerem** p/p₀. Beide Äste liegen also auseinander.\n\n**Auswertung:** Je kleiner die Pore, desto kleiner der Druck p/p₀, bei dem sie sich leert (Kelvin-Gleichung). Aus der Lage des Desorptionsastes folgt deshalb die Porengröße, aus seiner Steilheit die Breite der Verteilung (steil: einheitliche Poren). Die Form der Schleife gibt die Porenform an (z. B. Zylinder oder Flaschenhals).",
    "pflicht": [
@@ -267,171 +655,8 @@
    "info": "3× gefragt · zuletzt WiSe 25/26 · Teil b, 2 P"
   },
   {
-   "id": "MG14",
-   "gruppe": "Elektroanalytik",
-   "frage": "Potentiostatische Coulometrie: Zeichne die Strom-Zeit-Kurve und gib den Zusammenhang zwischen Strom und Zeit an (alle Parameter benennen).",
-   "antwort": "![Exponentiell abfallender Strom, Fläche ist die Ladung](img/g-coulometrie.svg)\n\n$$I(t) = I_0\\cdot e^{-\\frac{A\\cdot D}{\\delta\\cdot V}\\cdot t}$$\n\n- $I_0$: Anfangsstrom (A)\n- $A$: Elektrodenfläche (cm²)\n- $D$: Diffusionskoeffizient des Analyten (cm²/s)\n- $\\delta$: Dicke der Nernstschen Diffusionsschicht (cm)\n- $V$: Volumen der Lösung (cm³)\n- $t$: Zeit (s)\n\n**Warum exponentiell?** Das Potential ist konstant, es wird nur der Analyt umgesetzt. Der Strom hängt davon ab, wie schnell der Analyt durch die Diffusionsschicht zur Elektrode kommt, also von seiner Konzentration. Diese nimmt während der Elektrolyse ab, damit sinkt auch der Strom.\n\nDie Fläche unter der Kurve ist die Ladung $Q = \\int I\\,dt$. Daraus folgt mit dem Faradayschen Gesetz die Stoffmenge $n = Q/(z\\cdot F)$.",
-   "pflicht": [
-    "Achsen I und t, Start bei I₀, exponentieller Abfall gegen 0",
-    "I(t) = I₀·exp(–A·D·t/(δ·V))",
-    "alle Parameter benannt"
-   ],
-   "fehler": [
-    "Parameter nicht benannt.",
-    "A·D in den Nenner geschrieben. Merkhilfe: große Fläche und schnelle Diffusion machen die Messung **schneller**, also in den Zähler."
-   ],
-   "nachfragen": [
-    {
-     "f": "Wie wird die Messung schneller?",
-     "a": "A vergrößern (Netzelektrode), V verkleinern, kräftig rühren (δ kleiner), Temperatur erhöhen (D größer)."
-    }
-   ],
-   "info": "4× gefragt · zuletzt WiSe 25/26 · Teil a, 2 P"
-  },
-  {
-   "id": "MG15",
-   "gruppe": "Elektroanalytik",
-   "frage": "Potentiostatische Coulometrie: Nach welcher Zeit ist der Strom auf 0,1 % gefallen? I₀ = 0,2 A, A = 4 cm², V = 5 cm³, D = 5,0·10⁻⁵ cm²/s, δ = 10⁻⁵ m.",
-   "antwort": "**1. Einheiten angleichen** (alles in cm): $\\delta = 10^{-5}\\,\\mathrm{m} = 10^{-3}\\,\\mathrm{cm}$\n\n**2. Ansatz:** „annähernd vollständig (0,1 %)“ heißt $I(t) = 0{,}001\\cdot I_0$\n\n$$0{,}001 = e^{-\\frac{A\\,D}{\\delta\\,V}\\,t}$$\n\n**3. Nach t umstellen** (ln auf beiden Seiten):\n\n$$t = -\\ln(0{,}001)\\cdot\\frac{\\delta\\cdot V}{A\\cdot D}$$\n\n**4. Einsetzen:**\n\n$$\\begin{aligned} t &= 6{,}908\\cdot\\frac{10^{-3}\\,\\mathrm{cm}\\cdot 5\\,\\mathrm{cm^3}}{4\\,\\mathrm{cm^2}\\cdot 5{,}0\\cdot10^{-5}\\,\\mathrm{cm^2\\,s^{-1}}} \\\\ &= 6{,}908\\cdot 25\\,\\mathrm{s} \\end{aligned}$$\n\n$$\\underline{t \\approx 173\\,\\mathrm{s}}$$\n\n**I₀ kürzt sich raus**, die Angabe brauchst du hier nicht.\n\nAndere Zahlen aus alten Klausuren: mit A = 2 cm² sind es 345 s. Mit A = 1 cm², V = 2 cm³, D = 1,25·10⁻⁵ cm²/s und δ = 10⁻⁴ m sind es 11 052 s (rund 3,1 h).",
-   "pflicht": [
-    "δ von m in cm umgerechnet",
-    "I/I₀ = 0,001 angesetzt",
-    "Rechenweg sichtbar, Ergebnis mit Einheit unterstrichen"
-   ],
-   "fehler": [
-    "δ in Metern lassen: Ergebnis um den Faktor 100 falsch.",
-    "0,1 % als 0,1 einsetzen. Richtig ist 0,001, ln(0,001) = –6,908."
-   ],
-   "nachfragen": [
-    {
-     "f": "Welche Ladung ist bis dahin geflossen?",
-     "a": "$Q = I_0\\cdot\\frac{\\delta V}{A D}\\cdot(1-0{,}001) = 0{,}2\\,\\mathrm{A}\\cdot 25\\,\\mathrm{s}\\cdot 0{,}999 = 5{,}0\\,\\mathrm{C}$"
-    }
-   ],
-   "info": "4× gefragt (immer andere Zahlen) · zuletzt WiSe 25/26 · Teil b, 1–2 P"
-  },
-  {
-   "id": "MG16",
-   "gruppe": "Elektroanalytik",
-   "frage": "Ein Gemisch aus NH₃ und NaOH (ähnliche Konzentration) wird mit HCl titriert, der Endpunkt wird konduktometrisch bestimmt. Skizziere die Titrationskurve, gib die Reaktionsgleichungen an und begründe den Verlauf.",
-   "antwort": "![Konduktometrische Titrationskurve mit zwei Äquivalenzpunkten](img/g-kond-nh3-naoh.svg)\n\n**Bereich 1: NaOH (starke Base) reagiert zuerst**\n\n$$\\begin{aligned} &\\mathrm{Na^+ + OH^- + H_3O^+ + Cl^-} \\\\ &\\to \\mathrm{Na^+ + Cl^- + 2\\,H_2O} \\end{aligned}$$\n\nDie sehr gut leitenden **OH⁻-Ionen** werden zu Wasser neutralisiert und durch schlechter leitende Cl⁻-Ionen ersetzt. Die Leitfähigkeit **sinkt**.\n\n**Bereich 2: NH₃ (schwache Base) reagiert**\n\n$$\\begin{aligned} &\\mathrm{NH_3 + H_3O^+ + Cl^-} \\\\ &\\to \\mathrm{NH_4^+ + Cl^- + H_2O} \\end{aligned}$$\n\nAus dem ungeladenen NH₃ entstehen **NH₄⁺-Ionen**, dazu kommen Cl⁻-Ionen. Die Zahl der Ionen nimmt zu, die Leitfähigkeit **steigt mäßig**.\n\n**Bereich 3: HCl im Überschuss**\n\n$$\\mathrm{HCl + H_2O \\to H_3O^+ + Cl^-}$$\n\nBeide Basen sind verbraucht. Die extrem gut leitenden **H₃O⁺-Ionen** bleiben in Lösung, die Leitfähigkeit **steigt steil**.\n\n**Endpunkte:** die zwei Knicke. Knick 1 = Äquivalenzpunkt von NaOH, Knick 2 = Äquivalenzpunkt von NH₃. Die Differenz der Volumina gehört zu NH₃.",
-   "pflicht": [
-    "drei Geradenstücke: fallend, mäßig steigend, steil steigend",
-    "beide Äquivalenzpunkte beschriftet, Achsen L und V(HCl)",
-    "Reaktionsgleichungen in Ionenform für NaOH und NH₃",
-    "Begründung mit OH⁻, NH₄⁺ und H₃O⁺"
-   ],
-   "fehler": [
-    "Reihenfolge vertauscht: Die **starke** Base reagiert immer zuerst.",
-    "Nur eine Gleichung oder keine Ionenform.",
-    "Äquivalenzpunkte nicht zugeordnet."
-   ],
-   "nachfragen": [
-    {
-     "f": "Wie steil sind die Stücke mit den Zahlen aus der Vorlesung?",
-     "a": "Je mol HCl ändert sich die Leitfähigkeit um: Bereich 1: 76 – 197 = –121, Bereich 2: 74 + 76 = +150, Bereich 3: 350 + 76 = +426 (S·cm²/mol). In der Klausur genügen fallend, mäßig steigend, steil steigend."
-    },
-    {
-     "f": "Warum leiten H₃O⁺ und OH⁻ so gut?",
-     "a": "Nicht das Ion wandert, sondern die Ladung wird über Wasserstoffbrücken von Molekül zu Molekül weitergegeben (Grotthuß-Mechanismus)."
-    }
-   ],
-   "info": "4× gefragt · zuletzt WiSe 23/24 · 3–4 P"
-  },
-  {
-   "id": "MG17",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "UV-Vis-Geräte haben meist einen Gittermonochromator. Nenne und begründe zwei anwendungsorientierte Vorteile von Geräten mit Prisma und ortsauflösendem Detektor.",
-   "antwort": "**1. Sehr schnelle Messung, gute Zeitauflösung.**\nDas Prisma zerlegt das Licht, der ortsauflösende Detektor (Diodenarray) misst **alle Wellenlängen gleichzeitig**. Es muss **nichts bewegt werden** (kein Drehen eines Gitters, kein Abfahren der Wellenlängen). Ein ganzes Spektrum dauert nur Millisekunden bis Sekunden.\n*Anwendung:* Verfolgen schneller Reaktionen (Kinetik, in situ), Prozesskontrolle, Detektor in der HPLC.\n\n**2. Klein, robust, billig und tragbar.**\nEs gibt keine bewegliche Mechanik und nur wenige Bauteile. Das Gerät ist kompakt und preiswert.\n*Anwendung:* Messung **vor Ort** außerhalb des Labors, z. B. Blutproben in der Arztpraxis oder Wasseranalytik im Feld.\n\nDafür nimmt man in Kauf, dass die Auflösung kleiner und die Dispersion nicht linear ist. Die breiten Banden in der UV-Vis-Spektroskopie vertragen das gut.",
-   "pflicht": [
-    "alle Wellenlängen gleichzeitig, keine beweglichen Teile → schnell, gute Zeitauflösung",
-    "klein, billig, transportabel → Einsatz vor Ort",
-    "zu jedem Vorteil **Begründung und Anwendung**"
-   ],
-   "fehler": [
-    "Vorteil ohne Anwendung nennen. Die Frage verlangt „anwendungsorientiert“: 3 von 4 Punkten.",
-    "Gute Auflösung als Vorteil des Prismas nennen. Die bessere Auflösung hat das Gitter."
-   ],
-   "info": "4× gefragt · zuletzt WiSe 22/23 · 3–4 P"
-  },
-  {
-   "id": "MG18",
-   "gruppe": "Elektroanalytik",
-   "frage": "PbCl₂-Lösung wird mit CaCrO₄ titriert (Fällung, konduktometrischer Endpunkt). Gegeben: Λ∞(Pb²⁺) = **74**, Λ∞(Ca²⁺) = **52** S·cm²/mol. Skizziere und begründe die Kurve.",
-   "antwort": "$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,Cl^- + Ca^{2+} + CrO_4^{2-}} \\\\ &\\to \\mathrm{PbCrO_4\\!\\downarrow + Ca^{2+} + 2\\,Cl^-} \\end{aligned}$$\n\n![Leitfähigkeit fällt bis zum Äquivalenzpunkt und steigt dann](img/g-kond-pb-faellt.svg)\n\n**Bereich 1, vor dem Äquivalenzpunkt:** CrO₄²⁻ fällt sofort als schwer lösliches PbCrO₄ aus. Für jedes Pb²⁺, das verschwindet, bleibt ein Ca²⁺ in Lösung, die Cl⁻-Konzentration ändert sich nicht. **Pb²⁺ leitet besser (74) als Ca²⁺ (52)**, also **sinkt** die Leitfähigkeit L leicht.\n\n**Äquivalenzpunkt:** Alles Pb²⁺ ist gefällt, L ist minimal.\n\n**Bereich 2, danach:** Es fällt nichts mehr aus. Mit jeder Zugabe bleiben **Ca²⁺ und CrO₄²⁻** zusätzlich in Lösung. L **steigt steil**.\n\n**Endpunkt** = Schnittpunkt der beiden Geraden.",
-   "pflicht": [
-    "Ionengleichung Pb²⁺ + CrO₄²⁻ → PbCrO₄↓ (mit Ca²⁺ und Cl⁻)",
-    "Vergleich der **gegebenen** Λ∞-Werte: Pb²⁺ wird durch das Kation der Maßlösung ersetzt",
-    "steiler Anstieg nach dem Äquivalenzpunkt durch überschüssige Ionen",
-    "Achsen L und V, Äquivalenzpunkt markiert"
-   ],
-   "fehler": [
-    "Nur mit der Pb²⁺-Konzentration begründen: „Fehlt: Reaktionsgleichung, Begründung mit Leitfähigkeit L“, 2 von 4 Punkten.",
-    "Vergessen, dass Ca²⁺ das Pb²⁺ **ersetzt**. Entscheidend ist der Unterschied der beiden Werte."
-   ],
-   "nachfragen": [
-    {
-     "f": "Warum bleibt Cl⁻ außen vor?",
-     "a": "Seine Menge ändert sich nicht. Es liefert nur einen konstanten Beitrag zur Leitfähigkeit."
-    }
-   ],
-   "info": "4× gefragt · dieser Fall 2× (WiSe 21/22, SoSe 22) · 4 P"
-  },
-  {
-   "id": "MG19",
-   "gruppe": "Elektroanalytik",
-   "frage": "PbCl₂-Lösung wird mit CaCrO₄ titriert (Fällung, konduktometrischer Endpunkt). Gegeben: Λ∞(Pb²⁺) = **52**, Λ∞(Ca²⁺) = **74** S·cm²/mol. Skizziere und begründe die Kurve.",
-   "antwort": "$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,Cl^- + Ca^{2+} + CrO_4^{2-}} \\\\ &\\to \\mathrm{PbCrO_4\\!\\downarrow + Ca^{2+} + 2\\,Cl^-} \\end{aligned}$$\n\n![Leitfähigkeit steigt erst schwach, dann steil](img/g-kond-pb-steigt.svg)\n\n**Achtung:** Die Zahlen sind gegenüber älteren Klausuren **vertauscht**. Die Kurve hat hier **kein Minimum**.\n\n**Bereich 1, vor dem Äquivalenzpunkt:** CrO₄²⁻ fällt mit Pb²⁺ als PbCrO₄ aus. Jedes Pb²⁺ wird durch ein Ca²⁺ ersetzt, Cl⁻ bleibt konstant. **Ca²⁺ leitet besser (74) als Pb²⁺ (52)**, also **steigt** die Leitfähigkeit L **leicht**.\n\n**Bereich 2, danach:** Es fällt nichts mehr aus. Ca²⁺ **und** CrO₄²⁻ bleiben beide in Lösung. L **steigt deutlich steiler**.\n\n**Äquivalenzpunkt** = Knick, an dem die Steigung größer wird (Schnittpunkt der beiden Geraden).",
-   "pflicht": [
-    "Ionengleichung Pb²⁺ + CrO₄²⁻ → PbCrO₄↓ (mit Ca²⁺ und Cl⁻)",
-    "Vergleich der **gegebenen** Λ∞-Werte: Pb²⁺ wird durch das Kation der Maßlösung ersetzt",
-    "steiler Anstieg nach dem Äquivalenzpunkt durch überschüssige Ionen",
-    "Achsen L und V, Äquivalenzpunkt markiert"
-   ],
-   "fehler": [
-    "Auswendig die V-Form aus älteren Klausuren gezeichnet: nur 1 von 3 Punkten. Erst die **Zahlen vergleichen**, dann zeichnen."
-   ],
-   "info": "4× gefragt · dieser Fall zuletzt WiSe 25/26 · 3 P"
-  },
-  {
-   "id": "MG20",
-   "gruppe": "Elektroanalytik",
-   "frage": "Pb²⁺ wird mit K₂CrO₄ gefällt, der Endpunkt wird konduktometrisch bestimmt. Gegeben: Λ∞(Pb²⁺) = 52, Λ∞(K⁺) = 74 S·cm²/mol. Skizziere und begründe die Kurve.",
-   "antwort": "$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,K^+ + CrO_4^{2-}} \\\\ &\\to \\mathrm{PbCrO_4\\!\\downarrow + 2\\,K^+} \\end{aligned}$$\n\n(Das Gegenion von Pb²⁺, z. B. NO₃⁻, bleibt unverändert in Lösung.)\n\n![Leitfähigkeit steigt erst schwach, dann steil](img/g-kond-pb-k.svg)\n\n**Bereich 1:** CrO₄²⁻ fällt mit Pb²⁺ aus. Ein Pb²⁺ wird durch **zwei K⁺** ersetzt. K⁺ leitet besser (74) als Pb²⁺ (52), die Leitfähigkeit **steigt** schon vor dem Äquivalenzpunkt **leicht an**.\n\n**Bereich 2:** Nach dem Äquivalenzpunkt bleiben K⁺ **und** CrO₄²⁻ zusätzlich in Lösung, die Leitfähigkeit **steigt steiler**.\n\n**Äquivalenzpunkt** = Knick zwischen den beiden Geraden.",
-   "pflicht": [
-    "Ionengleichung mit 2 K⁺",
-    "Vergleich K⁺ gegen Pb²⁺ mit den gegebenen Werten",
-    "Knick als Äquivalenzpunkt, danach steiler Anstieg"
-   ],
-   "fehler": [
-    "Ein Minimum zeichnen. Das gibt es nur, wenn das gefällte Ion besser leitet als das Ion, das es ersetzt."
-   ],
-   "info": "4× gefragt · dieser Fall SoSe 20 · 3 P"
-  },
-  {
-   "id": "MG21",
-   "gruppe": "Atomspektrometrie",
-   "frage": "Worin unterscheiden sich das Atomfluoreszenz- und das Atomemissionsspektrum eines Elements? Worauf ist das zurückzuführen?",
-   "antwort": "Der Unterschied kommt von der **Art der Anregung**.\n\n![Termschemata und Spektren von Fluoreszenz und Emission](img/g-termschema.svg)\n\n| | Atomfluoreszenz | Atomemission |\n|---|---|---|\n| Anregung durch | **Licht** (elektromagnetische Strahlung, hν) | **Temperatur / Stöße** (kinetische Energie) |\n| Auswahlregeln | gelten, z. B. Δl = ±1, viele Übergänge sind **verboten** | **keine Auswahlregeln** bei der Anregung |\n| erreichte Zustände | nur wenige angeregte Zustände | viele angeregte Zustände |\n| Spektrum | **wenige Linien** (linienarm) | **viele Linien** (linienreich) |\n\nIn beiden Fällen fallen die Elektronen in tiefere Zustände zurück und geben Licht mit $h\\nu = \\Delta E$ ab. Bei der Fluoreszenz können aber nur die Zustände leuchten, die vorher durch Lichtabsorption erreicht wurden.",
-   "pflicht": [
-    "Fluoreszenz: Anregung durch Licht; Emission: durch Temperatur/Stoß",
-    "Auswahlregeln bzw. verbotene Übergänge nur bei Anregung durch Licht",
-    "wenige Linien gegen viele Linien"
-   ],
-   "fehler": [
-    "Nur „Fluoreszenz hat weniger Linien“ ohne den Grund (Auswahlregeln)."
-   ],
-   "nachfragen": [
-    {
-     "f": "Und das Absorptionsspektrum?",
-     "a": "Auch Anregung durch Licht, also Auswahlregeln und wenige Linien. Man sieht dunkle Linien im Licht der Quelle."
-    }
-   ],
-   "info": "3× gefragt · zuletzt WiSe 23/24 · 4–5 P"
-  },
-  {
    "id": "MG22",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Gaschromatographie: Welche Funktion haben die mobile und die stationäre Phase?",
    "antwort": "**Mobile Phase:** das strömende **Trägergas** (H₂, He oder N₂). Es **transportiert** den verdampften Analyten durch die Säule zum Detektor. Es muss **chemisch inert** sein, darf also nicht mit Analyt oder Säule reagieren.\n\n**Stationäre Phase:** ruht in der Säule. Sie ist ein **Feststoff** (gepackte Säule) oder ein **Flüssigkeitsfilm** auf der Innenwand (Kapillarsäule). Sie tritt mit den Bestandteilen der Probe unterschiedlich stark in **Wechselwirkung** (Adsorption an der Oberfläche oder Verteilung/Lösen im Film).\n\n**Trennung:** Stoffe, die stärker mit der stationären Phase wechselwirken, werden länger zurückgehalten (Retention). Sie kommen später am Detektor an und haben eine größere Retentionszeit.",
    "pflicht": [
@@ -446,7 +671,7 @@
   },
   {
    "id": "MG23",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Gaschromatographie: Vergleiche gepackte Säulen und Kapillarsäulen.",
    "antwort": "| | gepackte Säule | Kapillarsäule |\n|---|---|---|\n| Form | **kurz und dick**: 2–4 m, Ø 1–5 mm | **lang und dünn**: 25–50 m, Ø ca. 0,25 mm |\n| stationäre Phase | poröser **Feststoff** (oder belegte Körnchen) füllt das ganze Rohr | dünner **Film** (Flüssigkeit/Polymer) nur auf der Innenwand, Mitte ist frei |\n| Trennprinzip | vor allem Adsorption/Desorption | vor allem Verteilung (Löslichkeit, Polarität) |\n| Trennleistung | **schlechter** | **deutlich besser** (viele theoretische Böden) |\n| Wirbelstromdiffusion (A-Term) | vorhanden | entfällt |\n| Probenmenge | größer | sehr klein |\n\nKapillarsäulen sind aus Quarzglas mit einer Kunststoffschicht außen. Dadurch sind sie biegsam und wenig spröde.",
    "pflicht": [
@@ -461,7 +686,7 @@
   },
   {
    "id": "MG24",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Was bedeutet WLD und wie funktioniert dieser GC-Detektor?",
    "antwort": "**WLD = Wärmeleitfähigkeitsdetektor** (englisch TCD).\n\nIn einem temperierten Block sitzen elektrisch geheizte **Heizdrähte**: in der **Messzelle** (Trägergas + Probe) und in der **Referenzzelle** (nur Trägergas). Das vorbeiströmende Gas kühlt die Drähte.\n\nKommt ein Analyt, **ändert sich die Wärmeleitfähigkeit** des Gases. Damit ändert sich die Temperatur des Drahtes und so sein **elektrischer Widerstand**. Der Unterschied zur Referenz wird mit einer **Wheatstone-Brücke** gemessen.\n\n- Beispiel He mit CO: CO leitet Wärme schlechter als He → Draht wird heißer → Widerstand **steigt**.\n- Beispiel Ar mit H₂: H₂ leitet besser → Draht wird kälter → Widerstand **sinkt**.\n\n**Eigenschaften:** universell (erkennt alle Gase, auch H₂, N₂, CO₂), zerstörungsfrei, aber weniger empfindlich als der FID.",
    "pflicht": [
@@ -476,7 +701,7 @@
   },
   {
    "id": "MG25",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Was bedeutet FID und wie funktioniert dieser GC-Detektor?",
    "antwort": "**FID = Flammenionisationsdetektor.**\n\nDas Gas aus der Säule strömt in eine kleine **H₂/Luft-Flamme**. Kohlenwasserstoffe werden dort zu CH₄ reduziert, bilden **CH-Radikale** und reagieren bei der Oxidation weiter zu Ionen:\n\n$$\\mathrm{CH^\\bullet + O \\to CHO^+ + e^-}$$\n\nZwischen Flammendüse und Sammelelektrode liegt eine Spannung. Die gebildeten **Ionen und Elektronen** ergeben einen kleinen **Strom**, der verstärkt und gemessen wird. Die **Peakfläche ist proportional zur Kohlenstoffmenge** im Analyten.\n\n**Eigenschaften:** sehr empfindlich, großer linearer Bereich, aber nur für brennbare organische Verbindungen (nicht für H₂O, CO₂, N₂, Edelgase). Die Probe wird zerstört.",
    "pflicht": [
@@ -490,77 +715,8 @@
    "info": "2× gefragt · zuletzt WiSe 22/23 · Teil b, 1 P"
   },
   {
-   "id": "MG26",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "Bi(III)- und Cu(II)-Komplexe werden mit einem stärkeren Komplexbildner titriert, gemessen bei 745 nm. Der **vorliegende** Cu-Komplex absorbiert sehr stark, der vorliegende Bi-Komplex schwach. Die neuen Komplexe absorbieren nicht, der neue Bi-Komplex ist stabiler. Zeichne die Titrationskurve und erkläre sie.",
-   "antwort": "![Extinktion sinkt erst schwach, dann stark, dann konstant](img/g-photo-cu-vor.svg)\n\n**Start:** hohe Extinktion, weil beide vorliegenden Komplexe absorbieren (vor allem Cu).\n\n**Bereich 1, Bi(III) reagiert zuerst**, weil der entstehende Bi-Komplex der **stabilere** ist. Der schwach absorbierende Bi-Komplex verschwindet, das Produkt absorbiert nicht: E **sinkt leicht**.\n\n**1. Knick = Äquivalenzpunkt Bi(III).**\n\n**Bereich 2, Cu(II) reagiert.** Der stark absorbierende Cu-Komplex wird abgebaut: E **sinkt steil** bis fast null.\n\n**2. Knick = Äquivalenzpunkt Cu(II).**\n\n**Bereich 3:** Nichts reagiert mehr, kein Stoff absorbiert: E bleibt **konstant** bei etwa null.",
-   "pflicht": [
-    "Reihenfolge Bi vor Cu, begründet mit der Stabilität",
-    "flach fallend, steil fallend, dann konstant",
-    "beide Endpunkte beschriftet, Achsen E und V"
-   ],
-   "fehler": [
-    "Steigende Kurve gezeichnet, obwohl die **vorliegenden** Komplexe absorbieren: 1 von 4 Punkten.",
-    "Begründung fehlt (wer reagiert zuerst und warum)."
-   ],
-   "nachfragen": [
-    {
-     "f": "Kann die Kurve nach dem 2. Endpunkt leicht fallen?",
-     "a": "Wenn noch etwas absorbiert, ja: Die zugegebene Maßlösung verdünnt die Probe. Im Schema zeichnet man sie waagerecht."
-    }
-   ],
-   "info": "3× gefragt, jedes Mal andere Angaben · dieser Fall WiSe 21/22 · 4 P"
-  },
-  {
-   "id": "MG27",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "Titration von Bi(III) und Cu(II) mit photometrischem Endpunkt: Der **vorliegende** Bi-Komplex absorbiert bei 745 nm sehr stark, der vorliegende Cu-Komplex schwach. Die neuen Komplexe absorbieren nicht, der neue Bi-Komplex ist stabiler. Zeichne die Kurve und erkläre sie.",
-   "antwort": "![Extinktion sinkt erst steil, dann schwach, dann konstant](img/g-photo-bi-vor.svg)\n\n**Bereich 1:** Bi(III) reagiert zuerst (Produkt ist stabiler). Der **stark** absorbierende Bi-Komplex verschwindet: E **sinkt steil**.\n\n**1. Knick = Äquivalenzpunkt Bi(III).**\n\n**Bereich 2:** Cu(II) reagiert. Der **schwach** absorbierende Cu-Komplex verschwindet: E **sinkt nur noch leicht** bis etwa null.\n\n**2. Knick = Äquivalenzpunkt Cu(II).**\n\n**Bereich 3:** Nichts absorbiert mehr, E bleibt **konstant** bei etwa null.",
-   "pflicht": [
-    "Reihenfolge Bi vor Cu (Stabilität)",
-    "steil fallend, flach fallend, dann konstant",
-    "beide Endpunkte beschriftet"
-   ],
-   "fehler": [
-    "Die Kurve nach dem 2. Endpunkt weiter fallen lassen oder dort aufhören."
-   ],
-   "info": "3× gefragt, jedes Mal andere Angaben · dieser Fall SoSe 22 · 4 P"
-  },
-  {
-   "id": "MG28",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "Eine **farblose** Lösung mit Bi(III)- und Cu(II)-Komplexen wird titriert (745 nm). Der **entstehende** Bi-Komplex ist stabiler und absorbiert sehr stark, der entstehende Cu-Komplex absorbiert schwach. Zeichne die Titrationskurve und erkläre sie.",
-   "antwort": "![Extinktion steigt steil, dann schwach, dann konstant](img/g-photo-bi-neu.svg)\n\n**Start bei E = 0:** Die Lösung ist farblos, am Anfang absorbiert nichts.\n\n**Bereich 1:** Bi(III) reagiert zuerst, weil sein Produkt stabiler ist. Der entstehende Bi-Komplex absorbiert **stark**: E **steigt steil**.\n\n**1. Knick = Äquivalenzpunkt Bi(III).**\n\n**Bereich 2:** Cu(II) reagiert. Der entstehende Cu-Komplex absorbiert **schwach**: E **steigt nur noch leicht**.\n\n**2. Knick = Äquivalenzpunkt Cu(II).**\n\n**Bereich 3:** Es entsteht kein Komplex mehr, E bleibt **konstant** (nicht null, denn die Produkte absorbieren weiter).",
-   "pflicht": [
-    "Start bei E = 0",
-    "Reihenfolge Bi vor Cu (Stabilität)",
-    "steil steigend, flach steigend, dann konstant auf hohem Niveau",
-    "beide Endpunkte beschriftet"
-   ],
-   "fehler": [
-    "Korrigierte Lösung mit 2,5 von 4 Punkten: Die Kurve begann über null und hörte am 2. Endpunkt auf. Zeichne Start bei null **und** den waagerechten Teil danach."
-   ],
-   "info": "3× gefragt, jedes Mal andere Angaben · dieser Fall WiSe 22/23 · 4 P"
-  },
-  {
-   "id": "MG29",
-   "gruppe": "Atomspektrometrie",
-   "frage": "ICP-OES: Benenne, skizziere und beschreibe die zwei Messgeometrien. Nenne je einen Vor- und Nachteil mit Bezug zur Gehaltsanalytik.",
-   "antwort": "![Axiale und radiale Beobachtung des Plasmas](img/g-axial-radial.svg)\n\n**Axiale Beobachtung:** Das Spektrometer blickt **längs der Plasmaachse**, also von oben in das Plasma.\n- *Vorteil:* Der Lichtweg durch das Plasma ist lang, man erfasst mehr angeregte Analytatome. Höhere Intensität, **bessere (kleinere) Nachweisgrenze**. Gut für Spurenanalytik.\n- *Nachteil:* Man erfasst auch mehr Untergrund, Matrixeinflüsse und kühlere Randzonen, in denen das Licht wieder absorbiert wird (Selbstabsorption). Der **lineare Bereich der Kalibriergeraden ist kleiner**.\n\n**Radiale Beobachtung:** Das Spektrometer blickt **von der Seite**, quer zur Plasmaachse.\n- *Vorteil:* Man sieht nur eine schmale Zone, wenig Untergrund und Matrixstörungen. **Größerer linearer Bereich**, gut für hohe Gehalte und salzreiche Proben.\n- *Nachteil:* Kurzer Lichtweg, weniger Analytatome, kleinere Intensität, **schlechtere Nachweisgrenze**.",
-   "pflicht": [
-    "Namen axial und radial, Skizze mit Blickrichtung",
-    "axial: langer Weg → bessere Nachweisgrenze, aber kleinerer linearer Bereich",
-    "radial: weniger Störungen → größerer linearer Bereich, aber schlechtere Nachweisgrenze"
-   ],
-   "fehler": [
-    "Vor- und Nachteil ohne Bezug zur Gehaltsanalytik. Nimm die Begriffe **Nachweisgrenze** und **linearer Bereich der Kalibriergeraden**.",
-    "Beide Geometrien müssen beschrieben **und** begründet werden, sonst gibt es nur Teilpunkte (3,5 von 5)."
-   ],
-   "info": "2× gefragt · zuletzt WiSe 25/26 · 5–6 P"
-  },
-  {
    "id": "MG30",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Was ist bei der Gaschromatographie das Maß für die Trennleistung, wenn man die optimale Fließgeschwindigkeit sucht?",
    "antwort": "Die **theoretische Bodenhöhe H** (Höhenäquivalent eines theoretischen Bodens).\n\nMan denkt sich die Säule aus vielen Böden zusammengesetzt. Auf jedem Boden stellt sich einmal das Gleichgewicht zwischen mobiler und stationärer Phase ein. **Je kleiner H, desto mehr Böden passen in die Säule** ($N = L/H$) und **desto besser ist die Trennleistung**.",
    "pflicht": [
@@ -574,7 +730,7 @@
   },
   {
    "id": "MG31",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Wie hängt die Bodenhöhe H einer **Kapillarsäule** von der Fließgeschwindigkeit v der mobilen Phase ab? Diagramm und Erklärung in Worten.",
    "antwort": "![Van-Deemter-Kurve mit B-Term, C-Term und Summe](img/g-vandeemter.svg)\n\nVan-Deemter-Gleichung: $H = A + \\frac{B}{v} + C\\cdot v$\n\n- **B/v, Longitudinaldiffusion:** Bei kleiner Geschwindigkeit bleibt der Stoff lange in der Säule und diffundiert vor und zurück (Rückdiffusion). Die Zone wird breit, H ist groß. Mit **steigender** Geschwindigkeit wird der Beitrag **kleiner**.\n- **C·v, Massentransfer:** Der Austausch zwischen mobiler und stationärer Phase braucht Zeit. Strömt das Gas zu schnell, stellt sich das Gleichgewicht nicht mehr ein, es gibt zu wenig Wechselwirkung mit der stationären Phase. Der Beitrag **steigt linear** mit der Geschwindigkeit.\n- **A, Wirbelstromdiffusion:** verschieden lange Wege um die Körner. Das gibt es **nur bei gepackten Säulen**. Bei der Kapillarsäule ist **A = 0**.\n\nDie Summe der Beiträge hat ein **Minimum**: erst fällt H steil ab, dann steigt es langsam und fast linear.",
    "pflicht": [
@@ -591,7 +747,7 @@
   },
   {
    "id": "MG32",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Wie findet man mit dem van-Deemter-Diagramm die beste Fließgeschwindigkeit?",
    "antwort": "Man nimmt die **Summenkurve** H(v), also die Summe aus Longitudinaldiffusion (B/v) und Massentransfer (C·v). Die optimale Geschwindigkeit $v_\\mathrm{opt}$ liegt am **Minimum dieser Summenkurve**. Dort ist die Bodenhöhe am kleinsten, die Zahl der Böden am größten und damit die Trennleistung am besten.\n\n- links vom Minimum: zu langsam, Rückdiffusion\n- rechts vom Minimum: zu schnell, zu wenig Wechselwirkung\n\nRechnerisch für die Kapillarsäule: $v_\\mathrm{opt} = \\sqrt{B/C}$.",
    "pflicht": [
@@ -610,40 +766,26 @@
    "info": "2× gefragt · zuletzt WiSe 25/26 · Teil c, 1 P"
   },
   {
-   "id": "MG33",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "Nenne und skizziere die Unterschiede zwischen einem Echelle- und einem Echelette-Gitter.",
-   "antwort": "![Profil von Echelette- und Echelle-Gitter](img/g-gitter.svg)\n\n| | Echelette | Echelle |\n|---|---|---|\n| Striche | **viele**, z. B. 1200/mm (kleines d) | **wenige**, z. B. 79/mm (großes d) |\n| Blazewinkel | **klein**, ca. 10° | **groß**, ca. 63° |\n| genutzte Flanke | lange, flache Seite | kurze, steile Seite |\n| Beugungsordnung | **niedrig**, n = 1 | **sehr hoch**, z. B. n = 75 bei 300 nm |\n| Auflösung λ/Δλ bei 300 nm | ca. 62 000 | ca. 760 000 |\n| Besonderheit | Ordnungen überlappen kaum, ein Gitter reicht | Ordnungen überlappen, man braucht ein **zweites dispergierendes Element** (Prisma) und einen 2D-Detektor |\n| Intensität | höher | geringer |\n\nBedingung für konstruktive Interferenz: Echelette $n\\lambda = d(\\sin i + \\sin r)$, Echelle (mit $i \\approx r \\approx \\alpha$) $n\\lambda = 2d\\sin\\alpha$.",
+   "id": "MG43",
+   "gruppe": "Chromatographie, BET",
+   "frage": "Beschreibe in vier Schritten, wie man mit einer volumetrischen Apparatur (zwei Volumina, zwei Hähne, Manometer) die adsorbierte Gasmenge misst und berechnet.",
+   "antwort": "![Apparatur mit Volumen I (Adsorbens), Volumen II, zwei Hähnen und Manometer](img/g-bet-apparatur.svg)\n\n**Schritt 1, Vorbereitung:** Das Adsorbens liegt in Volumen I. Das ganze System wird **evakuiert** und auf eine konstante Temperatur T gebracht. Beide Hähne werden geschlossen.\n\n**Schritt 2, Gas dosieren:** Hahn 2 öffnen, Gas in Volumen II einlassen, Hahn 2 schließen. Druck $p_1$ ablesen. Gesamte Gasmenge:\n\n$$n_\\mathrm{ges} = \\frac{p_1\\cdot V_\\mathrm{II}}{R\\,T}$$\n\n**Schritt 3, adsorbieren:** Hahn 1 öffnen, das Gas verteilt sich auf beide Volumina und wird teilweise adsorbiert. Warten, bis das **Adsorptionsgleichgewicht** erreicht ist (Druck konstant). Druck $p_2$ ablesen. Noch in der Gasphase:\n\n$$n_\\mathrm{Gas} = \\frac{p_2\\cdot(V_\\mathrm{I}+V_\\mathrm{II})}{R\\,T}$$\n\n**Schritt 4, berechnen:** Was fehlt, sitzt auf der Oberfläche:\n\n$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas}$$\n\nMit weiteren Gasdosen wiederholt man Schritt 2 bis 4 und erhält Punkt für Punkt die Isotherme.",
    "pflicht": [
-    "Strichzahl, Blazewinkel und Ordnung im Vergleich",
-    "beide Profile skizziert",
-    "Echelle braucht zusätzliche Trennung der Ordnungen (Prisma)"
+    "Evakuieren und Temperieren, Hähne zu",
+    "p₁ in V(II) → n(ges)",
+    "Gleichgewicht abwarten, p₂ in V(I) + V(II) → n(Gas)",
+    "n(ads) = n(ges) – n(Gas)"
    ],
    "fehler": [
-    "Strichzahlen vertauschen: Echelle hat **weniger** Striche und trotzdem die bessere Auflösung."
-   ],
-   "info": "1× gefragt, neu in WiSe 25/26 · 8 P (mit MG34)"
-  },
-  {
-   "id": "MG34",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "Definiere „Auflösung“ eines Gittermonochromators in Worten und als Formel. Warum löst das Echelle-Gitter besser auf als das Echelette-Gitter?",
-   "antwort": "**In Worten:** Die Auflösung (das Auflösungsvermögen) gibt an, welchen kleinsten Wellenlängenunterschied Δλ zwei benachbarte Linien haben dürfen, damit man sie noch als **zwei getrennte Linien** erkennt.\n\n**Formel:**\n\n$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N$$\n\n- $n$: Beugungsordnung\n- $N$: Zahl der beleuchteten Gitterstriche\n\n**Erklärung:** Das Echelle-Gitter hat zwar weniger Striche (kleineres N), es arbeitet aber in einer **sehr hohen Ordnung** n. Durch den großen Blazewinkel und das große d ist der Gangunterschied zwischen benachbarten Strahlen viele Wellenlängen groß ($n\\lambda = 2d\\sin\\alpha$). Eine kleine Änderung von λ ergibt dann eine große Änderung des Gangunterschieds, die Linien werden weit aufgespalten.\n\nDas große n überwiegt das kleinere N, das Produkt $n\\cdot N$ ist etwa zehnmal so groß (763 000 gegen 62 400 bei 300 nm).",
-   "pflicht": [
-    "kleinster noch trennbarer Wellenlängenunterschied zweier Linien",
-    "R = λ/Δλ = n·N mit benannten Größen",
-    "Echelle: hohe Beugungsordnung durch großen Blazewinkel überwiegt die kleinere Strichzahl"
-   ],
-   "fehler": [
-    "Auflösung mit Dispersion verwechseln. Dispersion = wie weit das Licht räumlich aufgefächert wird."
+    "Beim zweiten Schritt nur V(II) statt V(I) + V(II) einsetzen."
    ],
    "nachfragen": [
     {
-     "f": "Was sagt R = 62 400 bei 300 nm aus?",
-     "a": "$\\Delta\\lambda = 300\\,\\mathrm{nm}/62\\,400 \\approx 0{,}005\\,\\mathrm{nm}$. Zwei Linien mit diesem Abstand sind gerade noch getrennt."
+     "f": "Warum muss man V(I) vorher kennen?",
+     "a": "V(I) ist das freie Gasvolumen um das Adsorbens. Man bestimmt es mit einem Gas, das nicht adsorbiert (Helium)."
     }
    ],
-   "info": "1× gefragt, neu in WiSe 25/26 · 8 P (mit MG33)"
+   "info": "1× gefragt · WiSe 21/22 · 6 P"
   },
   {
    "id": "MG35",
@@ -702,148 +844,6 @@
     "Zwei Gründe nennen, aber nicht erklären."
    ],
    "info": "1× gefragt, neu in WiSe 25/26 · Teil c, 2 P"
-  },
-  {
-   "id": "MG39",
-   "gruppe": "Elektroanalytik",
-   "frage": "Gleichstrompolarographie: Skizziere den typischen Strom-Zeit-Verlauf und erkläre seine Ursache.",
-   "antwort": "![Periodischer Stromverlauf durch den wachsenden Tropfen und Pulspolarographie](img/g-polaro-it.svg)\n\nMan arbeitet mit einer **Quecksilbertropfelektrode**. Aus einer Kapillare wächst ein Tropfen (Lebensdauer ca. 2–4 s), fällt ab, dann beginnt der nächste.\n\n- Während der Tropfen **wächst**, wird seine **Oberfläche größer**. Es kann mehr Analyt umgesetzt werden, der **Strom steigt** (erst schnell, dann langsamer).\n- **Fällt der Tropfen ab**, ist die Elektrodenfläche plötzlich fast null und der **Strom bricht ein**. Mit dem nächsten Tropfen beginnt alles von vorn.\n\nDas ergibt einen **periodischen, gezackten** Verlauf. Er hängt nur vom Tropfen ab, nicht vom Analyten oder seiner Konzentration. Im Polarogramm (Strom gegen Spannung) sieht man deshalb starke Zacken auf der Stufe, die das Ablesen des Diffusionsgrenzstroms erschweren.",
-   "pflicht": [
-    "Skizze I gegen t mit periodischem Anstieg und Abfall",
-    "Quecksilbertropfen wächst → Oberfläche größer → Strom steigt",
-    "Tropfen fällt ab → Strom sinkt auf fast null"
-   ],
-   "fehler": [
-    "Im Diagramm I gegen U statt I gegen t zeichnen."
-   ],
-   "nachfragen": [
-    {
-     "f": "Warum überhaupt Quecksilbertropfen?",
-     "a": "Immer frische Oberfläche (keine Vergiftung), hohe Überspannung für Wasserstoff, viele Metalle lösen sich als Amalgam."
-    }
-   ],
-   "info": "1× gefragt · WiSe 23/24 · 6 P (mit MG40)"
-  },
-  {
-   "id": "MG40",
-   "gruppe": "Elektroanalytik",
-   "frage": "Wie lassen sich die gezackten Messdaten der Gleichstrompolarographie einfach glätten und empfindlicher machen?",
-   "antwort": "Mit der **Pulspolarographie**.\n\nStatt die Spannung ständig anzulegen, gibt man bei jedem Tropfen nur einen kurzen **Spannungspuls** und misst den Strom nur **am Ende der Tropfenlebenszeit**, kurz bevor der Tropfen abfällt. Tropfen und Messung werden dazu synchronisiert.\n\n**Warum das hilft**\n- Am Ende ändert sich die **Tropfenoberfläche kaum noch**, der Strom ist nahezu konstant. Man bekommt pro Tropfen genau einen Messwert bei gleicher Oberfläche: glatte Stufe ohne Zacken.\n- Der störende **kapazitive Strom** (Aufladen der Doppelschicht) ist am Pulsende schon abgeklungen. Man misst fast nur den Faradayschen Strom des Analyten. Das Signal/Rausch-Verhältnis und damit die **Empfindlichkeit** werden besser.",
-   "pflicht": [
-    "Pulspolarographie",
-    "kurzer Spannungspuls, Messung am Ende der Tropfenlebenszeit",
-    "Oberfläche dann fast konstant; kapazitiver Strom abgeklungen → bessere Empfindlichkeit"
-   ],
-   "fehler": [
-    "Nur den Namen nennen, ohne zu erklären, wann gemessen wird."
-   ],
-   "info": "1× gefragt · WiSe 23/24 · 6 P (mit MG39)"
-  },
-  {
-   "id": "MG41",
-   "gruppe": "Atomspektrometrie",
-   "frage": "Nenne und skizziere zwei simultan messende ICP-OES-Spektrometer. Gib je einen Vor- und Nachteil mit Bezug zur Gehaltsanalytik an.",
-   "antwort": "**1. Paschen-Runge-Spektrometer (Rowland-Kreis)**\n\n![Paschen-Runge-Aufstellung mit Konkavgitter](img/g-rowland.svg)\n\nEintrittsspalt, **Konkavgitter** und mehrere feste Austrittsspalte mit Detektoren sitzen auf einem Kreis. Das Gitter bildet jede Wellenlänge auf ihren eigenen Detektor ab.\n- *Vorteil:* **hohe Intensität** (nur ein optisches Element), gute Nachweisgrenze, sehr schnell, ideal für Routineanalysen.\n- *Nachteil:* **unflexibel**. Man kann nur die Elemente und Linien messen, für die ein Austrittsspalt mit Detektor fest eingebaut ist. Bei Störung kann man nicht auf eine andere Linie ausweichen.\n\n**2. Echelle-Spektrometer**\n\n![Echelle-Spektrometer mit Prisma und CCD](img/g-echelle-spektrometer.svg)\n\nEin **Echelle-Gitter** zerlegt das Licht in hoher Ordnung, ein **Prisma** trennt quer dazu die überlappenden Ordnungen. Es entsteht ein zweidimensionales Spektrum (Echellogramm) auf einem **CCD-Detektor**.\n- *Vorteil:* **sehr hohe Auflösung** und das **ganze Spektrum** (160–800 nm) auf einmal. Viele Elemente gleichzeitig, Linien frei wählbar, kaum spektrale Störungen.\n- *Nachteil:* **geringere Lichtintensität**, dadurch schlechteres Signal/Rausch-Verhältnis und schlechtere Nachweisgrenze.",
-   "pflicht": [
-    "Paschen-Runge / Rowland-Kreis mit Konkavgitter und festen Detektoren",
-    "Echelle-Gitter + Prisma + CCD",
-    "Intensität gegen Flexibilität bzw. Auflösung gegen Intensität"
-   ],
-   "fehler": [
-    "„Schlechte Auflösung“ oder „das Gerät ist fest“ als Nachteil des Rowland-Spektrometers: als falsch/ungenau markiert. Schreibe: nur fest eingestellte Linien messbar.",
-    "Einen Czerny-Turner-Aufbau nennen. Der misst **nacheinander** (sequentiell)."
-   ],
-   "info": "1× gefragt · WiSe 22/23 · 6 P"
-  },
-  {
-   "id": "MG42",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "3,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser bei pH 5,6 ergeben in einer 1,5-cm-Küvette (400 nm) E = 0,767. ε(CrO₄²⁻) = 1880, ε(Cr₂O₇²⁻) = 189 L/(mol·cm). Berechne K für 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.",
-   "antwort": "Abkürzung: $x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Zwei Unbekannte, also zwei Gleichungen.\n\n**1. Stoffbilanz für Chrom:** Ein Dichromat enthält zwei Cr. Insgesamt $2\\cdot3{,}0\\cdot10^{-4} = 6{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 6{,}0\\cdot10^{-4}$$\n\n**2. Lambert-Beer** (Extinktionen addieren sich):\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}767}{1{,}5} = 0{,}5113$$\n\n**3. Einsetzen** von $x = 6{,}0\\cdot10^{-4} - 2y$:\n\n$$1{,}128 - 3760\\,y + 189\\,y = 0{,}5113$$\n\n$$y = \\frac{1{,}128 - 0{,}5113}{3571} = 1{,}727\\cdot10^{-4}\\ \\mathrm{mol/L}$$\n\n$$x = 6{,}0\\cdot10^{-4} - 2y = 2{,}546\\cdot10^{-4}\\ \\mathrm{mol/L}$$\n\n**4. pH:** $[\\mathrm{H_3O^+}] = 10^{-5{,}6} = 2{,}51\\cdot10^{-6}$ mol/L\n\n**5. Massenwirkungsgesetz** (Wasser steht nicht drin):\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}727\\cdot10^{-4}}{(2{,}546\\cdot10^{-4})^2\\,(2{,}51\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\ \\mathrm{L^3/mol^3}}$$",
-   "pflicht": [
-    "Cr-Bilanz x + 2y",
-    "Extinktionen addieren, durch d = 1,5 cm teilen",
-    "K ohne Wasser, [H₃O⁺] im Quadrat, Einheit L³/mol³"
-   ],
-   "fehler": [
-    "Faktor 2 in der Cr-Bilanz vergessen.",
-    "Schichtdicke 1,5 cm vergessen und mit 1 cm gerechnet."
-   ],
-   "info": "1× gefragt · SoSe 20 · 6 P · auch im Übungsblatt"
-  },
-  {
-   "id": "MG43",
-   "gruppe": "Chromatographie und Adsorption",
-   "frage": "Beschreibe in vier Schritten, wie man mit einer volumetrischen Apparatur (zwei Volumina, zwei Hähne, Manometer) die adsorbierte Gasmenge misst und berechnet.",
-   "antwort": "![Apparatur mit Volumen I (Adsorbens), Volumen II, zwei Hähnen und Manometer](img/g-bet-apparatur.svg)\n\n**Schritt 1, Vorbereitung:** Das Adsorbens liegt in Volumen I. Das ganze System wird **evakuiert** und auf eine konstante Temperatur T gebracht. Beide Hähne werden geschlossen.\n\n**Schritt 2, Gas dosieren:** Hahn 2 öffnen, Gas in Volumen II einlassen, Hahn 2 schließen. Druck $p_1$ ablesen. Gesamte Gasmenge:\n\n$$n_\\mathrm{ges} = \\frac{p_1\\cdot V_\\mathrm{II}}{R\\,T}$$\n\n**Schritt 3, adsorbieren:** Hahn 1 öffnen, das Gas verteilt sich auf beide Volumina und wird teilweise adsorbiert. Warten, bis das **Adsorptionsgleichgewicht** erreicht ist (Druck konstant). Druck $p_2$ ablesen. Noch in der Gasphase:\n\n$$n_\\mathrm{Gas} = \\frac{p_2\\cdot(V_\\mathrm{I}+V_\\mathrm{II})}{R\\,T}$$\n\n**Schritt 4, berechnen:** Was fehlt, sitzt auf der Oberfläche:\n\n$$n_\\mathrm{ads} = n_\\mathrm{ges} - n_\\mathrm{Gas}$$\n\nMit weiteren Gasdosen wiederholt man Schritt 2 bis 4 und erhält Punkt für Punkt die Isotherme.",
-   "pflicht": [
-    "Evakuieren und Temperieren, Hähne zu",
-    "p₁ in V(II) → n(ges)",
-    "Gleichgewicht abwarten, p₂ in V(I) + V(II) → n(Gas)",
-    "n(ads) = n(ges) – n(Gas)"
-   ],
-   "fehler": [
-    "Beim zweiten Schritt nur V(II) statt V(I) + V(II) einsetzen."
-   ],
-   "nachfragen": [
-    {
-     "f": "Warum muss man V(I) vorher kennen?",
-     "a": "V(I) ist das freie Gasvolumen um das Adsorbens. Man bestimmt es mit einem Gas, das nicht adsorbiert (Helium)."
-    }
-   ],
-   "info": "1× gefragt · WiSe 21/22 · 6 P"
-  },
-  {
-   "id": "MG44",
-   "gruppe": "Elektroanalytik",
-   "frage": "Coulometrische Titration: Chromat wird in saurer Lösung mit elektrolytisch erzeugtem Fe²⁺ bestimmt. Welche Reagenzvorstufe nimmt man? Gib Elektroden-, Sekundär- und Gesamtreaktion an.",
-   "antwort": "**Reagenzvorstufe:** ein **Fe³⁺-Salz** im Überschuss, z. B. Eisen(III)-sulfat oder FeCl₃.\n\n**Elektrodenreaktion** (an der **Katode**, Reduktion):\n\n$$\\mathrm{Fe^{3+} + e^- \\to Fe^{2+}}$$\n\n**Sekundärreaktion** (in der Lösung):\n\n$$\\begin{aligned} &\\mathrm{CrO_4^{2-} + 3\\,Fe^{2+} + 8\\,H^+} \\\\ &\\to \\mathrm{Cr^{3+} + 3\\,Fe^{3+} + 4\\,H_2O} \\end{aligned}$$\n\n**Gesamtreaktion** (Summe, Fe³⁺ fällt heraus):\n\n$$\\mathrm{CrO_4^{2-} + 8\\,H^+ + 3\\,e^- \\to Cr^{3+} + 4\\,H_2O}$$\n\nPro Chrom fließen **3 Elektronen**, also $z = 3$. Fe³⁺ wird nicht verbraucht, es überträgt nur die Elektronen. Das Fe²⁺ entsteht direkt in der Lösung, man braucht keine Maßlösung und keinen Titer.",
-   "pflicht": [
-    "Fe³⁺ als Vorstufe",
-    "Reduktion an der Katode",
-    "Sekundärreaktion mit 3 Fe²⁺ und 8 H⁺",
-    "Gesamtreaktion mit 3 Elektronen"
-   ],
-   "fehler": [
-    "Anode statt Katode nennen. Fe³⁺ → Fe²⁺ ist eine **Reduktion**, die läuft an der Katode."
-   ],
-   "nachfragen": [
-    {
-     "f": "Warum ist I hier konstant?",
-     "a": "Die Vorstufe ist im großen Überschuss da. Der Strom kann immer fließen, die Stromausbeute bleibt bei 100 %. Dann gilt einfach Q = I·t."
-    }
-   ],
-   "info": "1× gefragt · SoSe 20 · Teil a, 2 P · Übungsblatt: Sb³⁺ mit Br₂"
-  },
-  {
-   "id": "MG45",
-   "gruppe": "Elektroanalytik",
-   "frage": "Coulometrische Titration von Chromat mit Fe²⁺: I = 25 mA, Endpunkt nach 300 s, M(Cr) = 52,00 g/mol. Wie viel µg Cr?",
-   "antwort": "**1. Ladung:** $Q = I\\cdot t = 0{,}025\\,\\mathrm{A}\\cdot300\\,\\mathrm{s} = 7{,}5\\,\\mathrm{C}$\n\n**2. Stoffmenge (Faraday):** Cr(VI) → Cr(III), also $z = 3$\n\n$$\\begin{aligned} n &= \\frac{Q}{z\\cdot F} \\\\ &= \\frac{7{,}5\\,\\mathrm{C}}{3\\cdot96\\,485\\,\\mathrm{C/mol}} \\\\ &= 2{,}591\\cdot10^{-5}\\,\\mathrm{mol} \\end{aligned}$$\n\n**3. Masse:**\n\n$$\\begin{aligned} m &= n\\cdot M \\\\ &= 2{,}591\\cdot10^{-5}\\,\\mathrm{mol}\\cdot52{,}00\\,\\mathrm{g/mol} \\\\ &= 1{,}347\\cdot10^{-3}\\,\\mathrm{g} \\end{aligned}$$\n\n$$\\underline{m \\approx 1347\\,\\mathrm{\\mu g}}$$",
-   "pflicht": [
-    "Q = I·t in Coulomb",
-    "z = 3 begründet",
-    "Umrechnung in µg, Ergebnis unterstrichen"
-   ],
-   "fehler": [
-    "mA nicht in A umrechnen.",
-    "z = 1 nehmen (gehört zu Fe³⁺/Fe²⁺). Für Chrom zählt z = 3."
-   ],
-   "info": "1× gefragt · SoSe 20 · Teil b, 2 P"
-  },
-  {
-   "id": "MG46",
-   "gruppe": "Atomspektrometrie",
-   "frage": "Warum reagiert die Atomemission empfindlicher auf Temperaturschwankungen der Flamme als Atomabsorption und Atomfluoreszenz?",
-   "antwort": "**Emission:** Das Signal kommt von den **thermisch angeregten Atomen** N(i). Ihre Zahl folgt der **Boltzmann-Verteilung**:\n\n$$\\frac{N_i}{N_0} = \\frac{p_i}{p_0}\\cdot e^{-\\frac{\\Delta E}{k\\,T}}$$\n\nN(i) hängt **exponentiell** von der Temperatur ab und ist sehr klein. Eine kleine Schwankung von T ändert N(i) und damit die Intensität stark. Beispiel Natrium (589 nm) bei 2500 K: 10 K mehr erhöhen die Emission um rund 4 %.\n\n**Absorption und Fluoreszenz:** Das Signal hängt von den Atomen im **Grundzustand** N(0) ab, denn angeregt wird mit **Licht** aus einer äußeren Quelle. Über 99,9 % der Atome sind im Grundzustand. Bei 10 K mehr ändert sich N(0) um weniger als 0,001 %. Das Signal bleibt praktisch gleich.",
-   "pflicht": [
-    "Emission ~ angeregte Atome N(i), Boltzmann, exponentiell in T",
-    "Absorption/Fluoreszenz ~ Grundzustandsatome N(0), fast unabhängig von T"
-   ],
-   "fehler": [
-    "Nur sagen, dass das Plasma schwankt, ohne N(i) und N(0) zu vergleichen."
-   ],
-   "info": "1× gefragt · SoSe 20 · 3 P · auch im Übungsblatt"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "art": "karten",
  "id": "mam-gehalt-neu",
- "name": "Teil 1: Könnte neu drankommen",
- "reihenfolge": 3,
+ "name": "Teil 1: Könnte neu kommen",
+ "reihenfolge": 4,
  "standard": false,
  "karten": [
   {
@@ -70,7 +70,7 @@
   },
   {
    "id": "MG206",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "gruppe": "UV/Vis, Monochromator",
    "frage": "Skizziere und beschreibe, wie ein SEV-Detektor arbeitet. Wofür steht SEV?",
    "antwort": "**SEV = Sekundärelektronenvervielfacher** (Photomultiplier).\n\n![Aufbau eines Sekundärelektronenvervielfachers](img/g-sev.svg)\n\n1. Ein Photon trifft die **Photokatode** und schlägt ein Elektron heraus (äußerer photoelektrischer Effekt).\n2. Das Elektron wird durch eine Spannung zur ersten **Dynode** beschleunigt und schlägt dort mehrere **Sekundärelektronen** heraus.\n3. Das wiederholt sich an jeder weiteren Dynode, die Elektronenzahl wächst **lawinenartig**.\n4. An der **Anode** kommt ein messbarer Strom an. Aus einem Photon werden bis zu 10⁸ Elektronen.\n\nDer Strom ist proportional zur Lichtintensität. Deshalb kann man auch sehr schwaches Licht messen.",
    "pflicht": [
@@ -78,6 +78,45 @@
     "äußerer Photoeffekt an der Photokatode",
     "Vervielfachung an den Dynoden, Beschleunigungsspannung",
     "Strom an der Anode ~ Intensität"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG208",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Welche zwei Arten elektronischer Übergänge machen anorganische Ionen farbig? Eine [Ti(H₂O)₆]³⁺-Lösung ist rötlich-violett: Welcher Übergang, welche Wellenlänge und Energie?",
+   "antwort": "1. **d-d-Übergänge** (Ligandenfeld): Elektron springt zwischen den aufgespaltenen d-Orbitalen. Schwach, oft verboten (kleines ε).\n2. **Charge-Transfer-Übergänge**: Elektron geht vom Liganden zum Metall oder umgekehrt. Sehr intensiv (großes ε), z. B. Permanganat, Chromat.\n\n**Ti³⁺ ist d¹:** Es ist ein **d-d-Übergang** $t_{2g} \\to e_g$. Die Lösung sieht rötlich-violett aus, also wird die **Komplementärfarbe Grün bis Blaugrün** absorbiert, etwa **500 nm**.\n\n$$E = \\frac{N_A\\,h\\,c}{\\lambda} = \\frac{0{,}1196\\,\\mathrm{J\\,m/mol}}{500\\cdot10^{-9}\\,\\mathrm{m}}$$\n\n$$\\underline{E \\approx 239\\,\\mathrm{kJ/mol}}$$",
+   "pflicht": [
+    "d-d und Charge-Transfer",
+    "Ti³⁺ d¹, t₂g → $e_g$",
+    "ca. 500 nm, ca. 240 kJ/mol"
+   ],
+   "info": "noch nie gefragt · steht im Übungsblatt"
+  },
+  {
+   "id": "MG209",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Bi³⁺ und Cu²⁺ werden nacheinander mit EDTA titriert (745 nm). Der deutlich stabilere Bi-EDTA-Komplex absorbiert **nicht**, der Cu-EDTA-Komplex sehr stark. Zeichne die Kurve.",
+   "antwort": "![Extinktion null bis zum ersten Endpunkt, dann steil steigend, dann konstant](img/g-photo-cu-neu.svg)\n\n**Bereich 1:** Bi³⁺ reagiert zuerst (stabilerer Komplex). Er absorbiert nicht: E bleibt **null**.\n\n**1. Endpunkt (Bi³⁺):** Hier beginnt die Extinktion zu steigen.\n\n**Bereich 2:** Cu²⁺ reagiert, der stark absorbierende Cu-EDTA-Komplex entsteht: E **steigt steil und linear**.\n\n**2. Endpunkt (Cu²⁺):** Alles Cu²⁺ ist umgesetzt.\n\n**Bereich 3:** Überschüssiges EDTA absorbiert nicht: E bleibt **konstant**.",
+   "pflicht": [
+    "waagerecht bei null – steil steigend – waagerecht oben",
+    "Bi zuerst wegen Stabilität",
+    "beide Endpunkte beschriftet"
+   ],
+   "info": "dieser Fall steht im Übungsblatt · die anderen drei kamen dran"
+  },
+  {
+   "id": "MG210",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Zwei schwache Säuren werden mit NaOH titriert, gemessen bei 500 nm. Säure 2 ist stärker als Säure 1. Nur die deprotonierten Formen absorbieren, die von Säure 1 stärker als die von Säure 2. Zeichne die Kurve.",
+   "antwort": "![Extinktion steigt erst schwach, dann stark, dann konstant](img/g-photo-saeuren.svg)\n\n**Start bei E = 0**, denn die protonierten Formen absorbieren nicht.\n\n**Bereich 1:** Die **stärkere Säure 2** gibt ihr Proton zuerst ab. Ihre Base absorbiert **schwach**: E steigt leicht.\n\n**1. Knick = Endpunkt Säure 2.**\n\n**Bereich 2:** Säure 1 wird deprotoniert, ihre Base absorbiert **stark**: E steigt steil.\n\n**2. Knick = Endpunkt Säure 1.**\n\n**Bereich 3:** Keine weitere Base entsteht, E bleibt konstant.",
+   "pflicht": [
+    "stärkere Säure zuerst",
+    "erst flacher, dann steiler Anstieg, dann konstant",
+    "Endpunkte zugeordnet"
+   ],
+   "fehler": [
+    "Bei Säuren entscheidet die **Säurestärke** über die Reihenfolge, bei Komplexen die Stabilität."
    ],
    "info": "noch nie gefragt · steht im Übungsblatt"
   },
@@ -96,45 +135,6 @@
     "Die Reihenfolge vertauschen oder nur einen Knick zeichnen."
    ],
    "info": "noch nie gefragt · steht auf der Vorlesungsfolie · Gegenstück zu NH₃/NaOH (4× gefragt)"
-  },
-  {
-   "id": "MG208",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "Welche zwei Arten elektronischer Übergänge machen anorganische Ionen farbig? Eine [Ti(H₂O)₆]³⁺-Lösung ist rötlich-violett: Welcher Übergang, welche Wellenlänge und Energie?",
-   "antwort": "1. **d-d-Übergänge** (Ligandenfeld): Elektron springt zwischen den aufgespaltenen d-Orbitalen. Schwach, oft verboten (kleines ε).\n2. **Charge-Transfer-Übergänge**: Elektron geht vom Liganden zum Metall oder umgekehrt. Sehr intensiv (großes ε), z. B. Permanganat, Chromat.\n\n**Ti³⁺ ist d¹:** Es ist ein **d-d-Übergang** $t_{2g} \\to e_g$. Die Lösung sieht rötlich-violett aus, also wird die **Komplementärfarbe Grün bis Blaugrün** absorbiert, etwa **500 nm**.\n\n$$E = \\frac{N_A\\,h\\,c}{\\lambda} = \\frac{0{,}1196\\,\\mathrm{J\\,m/mol}}{500\\cdot10^{-9}\\,\\mathrm{m}}$$\n\n$$\\underline{E \\approx 239\\,\\mathrm{kJ/mol}}$$",
-   "pflicht": [
-    "d-d und Charge-Transfer",
-    "Ti³⁺ d¹, t₂g → e_g",
-    "ca. 500 nm, ca. 240 kJ/mol"
-   ],
-   "info": "noch nie gefragt · steht im Übungsblatt"
-  },
-  {
-   "id": "MG209",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "Bi³⁺ und Cu²⁺ werden nacheinander mit EDTA titriert (745 nm). Der deutlich stabilere Bi-EDTA-Komplex absorbiert **nicht**, der Cu-EDTA-Komplex sehr stark. Zeichne die Kurve.",
-   "antwort": "![Extinktion null bis zum ersten Endpunkt, dann steil steigend, dann konstant](img/g-photo-cu-neu.svg)\n\n**Bereich 1:** Bi³⁺ reagiert zuerst (stabilerer Komplex). Er absorbiert nicht: E bleibt **null**.\n\n**1. Endpunkt (Bi³⁺):** Hier beginnt die Extinktion zu steigen.\n\n**Bereich 2:** Cu²⁺ reagiert, der stark absorbierende Cu-EDTA-Komplex entsteht: E **steigt steil und linear**.\n\n**2. Endpunkt (Cu²⁺):** Alles Cu²⁺ ist umgesetzt.\n\n**Bereich 3:** Überschüssiges EDTA absorbiert nicht: E bleibt **konstant**.",
-   "pflicht": [
-    "waagerecht bei null – steil steigend – waagerecht oben",
-    "Bi zuerst wegen Stabilität",
-    "beide Endpunkte beschriftet"
-   ],
-   "info": "dieser Fall steht im Übungsblatt · die anderen drei kamen dran"
-  },
-  {
-   "id": "MG210",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "frage": "Zwei schwache Säuren werden mit NaOH titriert, gemessen bei 500 nm. Säure 2 ist stärker als Säure 1. Nur die deprotonierten Formen absorbieren, die von Säure 1 stärker als die von Säure 2. Zeichne die Kurve.",
-   "antwort": "![Extinktion steigt erst schwach, dann stark, dann konstant](img/g-photo-saeuren.svg)\n\n**Start bei E = 0**, denn die protonierten Formen absorbieren nicht.\n\n**Bereich 1:** Die **stärkere Säure 2** gibt ihr Proton zuerst ab. Ihre Base absorbiert **schwach**: E steigt leicht.\n\n**1. Knick = Endpunkt Säure 2.**\n\n**Bereich 2:** Säure 1 wird deprotoniert, ihre Base absorbiert **stark**: E steigt steil.\n\n**2. Knick = Endpunkt Säure 1.**\n\n**Bereich 3:** Keine weitere Base entsteht, E bleibt konstant.",
-   "pflicht": [
-    "stärkere Säure zuerst",
-    "erst flacher, dann steiler Anstieg, dann konstant",
-    "Endpunkte zugeordnet"
-   ],
-   "fehler": [
-    "Bei Säuren entscheidet die **Säurestärke** über die Reihenfolge, bei Komplexen die Stabilität."
-   ],
-   "info": "noch nie gefragt · steht im Übungsblatt"
   },
   {
    "id": "MG211",
@@ -173,11 +173,11 @@
    "id": "MG213",
    "gruppe": "Elektroanalytik",
    "frage": "Strom-Spannungs-Kurve für die Abscheidung von Kupfer (0,1 mol/L Cu²⁺, pH 1) an Platinelektroden: Skizziere, beschreibe und berechne die Zersetzungsspannung.",
-   "antwort": "![Strom-Spannungs-Kurve mit Zersetzungsspannung](img/g-strom-spannung.svg)\n\n**Unterhalb von U_Z:** Es scheiden sich nur Spuren Cu und O₂ ab. Sie bauen eine **Polarisationsspannung** auf, die der angelegten Spannung entgegenwirkt. Es fließt fast kein Strom.\n\n**Oberhalb von U_Z:** Die Elektrolyse läuft, der Strom steigt linear: $I = (U - U_Z)/R$.\n\n**Katode:** $\\mathrm{Cu^{2+} + 2\\,e^- \\to Cu}$\n\n$$E_K = 0{,}34 + \\frac{0{,}059}{2}\\lg(0{,}1) = 0{,}31\\,\\mathrm{V}$$\n\n**Anode:** $\\mathrm{2\\,H_2O \\to O_2 + 4\\,H^+ + 4\\,e^-}$\n\n$$E_A = 1{,}23 - 0{,}059\\cdot\\mathrm{pH} = 1{,}17\\,\\mathrm{V}$$\n\n$$\\underline{U_Z = E_A - E_K \\approx 0{,}86\\,\\mathrm{V}}$$\n\nIn der Praxis kommt die **Überspannung** von O₂ an Platin dazu. Die Vorlesung rechnet mit E(Anode) ≈ 1,88 V und kommt so auf U_Z ≈ 1,57 V.",
+   "antwort": "![Strom-Spannungs-Kurve mit Zersetzungsspannung](img/g-strom-spannung.svg)\n\n**Unterhalb von $U_Z$:** Es scheiden sich nur Spuren Cu und O₂ ab. Sie bauen eine **Polarisationsspannung** auf, die der angelegten Spannung entgegenwirkt. Es fließt fast kein Strom.\n\n**Oberhalb von $U_Z$:** Die Elektrolyse läuft, der Strom steigt linear: $I = (U - U_Z)/R$.\n\n**Katode:** $\\mathrm{Cu^{2+} + 2\\,e^- \\to Cu}$\n\n$$E_K = 0{,}34 + \\frac{0{,}059}{2}\\lg(0{,}1) = 0{,}31\\,\\mathrm{V}$$\n\n**Anode:** $\\mathrm{2\\,H_2O \\to O_2 + 4\\,H^+ + 4\\,e^-}$\n\n$$E_A = 1{,}23 - 0{,}059\\cdot\\mathrm{pH} = 1{,}17\\,\\mathrm{V}$$\n\n$$\\underline{U_Z = E_A - E_K \\approx 0{,}86\\,\\mathrm{V}}$$\n\nIn der Praxis kommt die **Überspannung** von O₂ an Platin dazu. Die Vorlesung rechnet mit E(Anode) ≈ 1,88 V und kommt so auf $U_Z$ ≈ 1,57 V.",
    "pflicht": [
-    "Kurve mit Knick bei U_Z",
+    "Kurve mit Knick bei $U_Z$",
     "Katode Cu²⁺/Cu mit Nernst, Anode O₂/H₂O mit pH",
-    "U_Z = E(Anode) – E(Katode), Überspannung erwähnt"
+    "$U_Z$ = E(Anode) – E(Katode), Überspannung erwähnt"
    ],
    "nachfragen": [
     {
@@ -252,7 +252,7 @@
   },
   {
    "id": "MG219",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "frage": "Nenne vier verschiedene Wechselwirkungen bzw. Trennprinzipien, auf denen chromatographische Verfahren beruhen.",
    "antwort": "1. **Adsorption:** Anlagerung an die Oberfläche eines festen Trägers, umkehrbar (Adsorptionschromatographie).\n2. **Verteilung:** unterschiedliche Löslichkeit/Polarität in einer flüssigen stationären und der mobilen Phase (Verteilungschromatographie).\n3. **Ionenaustausch:** elektrostatische Anziehung zwischen Ionen und geladenen Gruppen des Harzes.\n4. **Größenausschluss:** kleine Moleküle dringen in Poren ein und kommen später, große laufen außen vorbei und kommen zuerst.\n\nDazu noch: **Affinität**, also spezifische Bindung wie Antikörper–Antigen oder Enzym–Substrat.",
    "pflicht": [

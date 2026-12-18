@@ -2,12 +2,11 @@
  "art": "aufgaben",
  "id": "eis-vertiefung-theorie",
  "name": "Teil 1: Vertiefung",
- "reihenfolge": 2,
+ "reihenfolge": 3,
  "typen": [
   {
    "id": "ET21",
    "titel": "Instationäre Profile zeichnen",
-   "gruppe": "Teil 1: Vertiefung",
    "info": "10 von 10 Klausuren · Ø 7 P",
    "rezept": "EZ41",
    "varianten": [
@@ -728,7 +727,6 @@
   {
    "id": "ET22",
    "titel": "Momentaufnahme und Verfahren",
-   "gruppe": "Teil 1: Vertiefung",
    "info": "SoSe 2025: 2 P · früher bis 6 P",
    "rezept": "EZ42",
    "varianten": [
@@ -1106,7 +1104,6 @@
   {
    "id": "ET23",
    "titel": "Rippen: Profile und Wirkung",
-   "gruppe": "Teil 1: Vertiefung",
    "info": "7 von 10 Klausuren · Ø 6 P",
    "rezept": "EZ43",
    "varianten": [
@@ -1608,7 +1605,6 @@
   {
    "id": "ET24",
    "titel": "Rippen: mL und Wärmestrom",
-   "gruppe": "Teil 1: Vertiefung",
    "info": "5 von 10 Klausuren · 5–9 P",
    "rezept": "EZ44",
    "varianten": [
@@ -1841,7 +1837,6 @@
   {
    "id": "ET25",
    "titel": "Differentielle Bilanz kurz",
-   "gruppe": "Teil 1: Vertiefung",
    "info": "3 von 10 Klausuren · 7–9 P",
    "rezept": "EZ45",
    "varianten": [
@@ -2170,7 +2165,6 @@
   {
    "id": "ET26",
    "titel": "Reaktion und Hatta-Zahl",
-   "gruppe": "Teil 1: Vertiefung",
    "info": "WiSe 19/20: 3 P · Tutorium 12",
    "rezept": "EZ46",
    "varianten": [

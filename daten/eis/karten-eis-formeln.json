@@ -2,7 +2,7 @@
  "art": "karten",
  "id": "eis-formeln",
  "name": "Formeln",
- "reihenfolge": 6,
+ "reihenfolge": 3,
  "standard": true,
  "karten": [
   {
@@ -327,6 +327,13 @@
    "info": "gehört aufs A4-Blatt · SoSe 16"
   },
   {
+   "id": "EK145",
+   "gruppe": "Differentielle Bilanz, Quellen",
+   "frage": "Formel: Temperaturprofil in einem Körper mit gleichmäßiger Quelle $\\dot w$",
+   "antwort": "**Platte, Zylinder, Kugel, symmetrisch gekühlt** ($n$ = 0, 1, 2; $R$: halbe Dicke bzw. Radius):\n\n$$\\vartheta(r)=\\vartheta_U+\\frac{\\dot wR}{(1+n)\\alpha}+\\frac{\\dot w\\,(R^2-r^2)}{2(1+n)\\lambda}$$\n\nMitte am heißesten, Parabel. Der erste Zusatz ist der Sprung in der Grenzschicht, der zweite die Leitung im Körper.\n\n**Rohrwand, innen $\\vartheta_1$ bei $r_1$, außen isoliert bei $r_2$:**\n\n$$\\vartheta=\\vartheta_1+\\frac{\\dot w}{2\\lambda}\\left[r_2^2\\ln\\frac r{r_1}+\\frac{r_1^2-r^2}2\\right]$$\n\n**Weg dorthin:** $\\dfrac{d}{dr}(r\\vartheta')=-\\dfrac{\\dot w r}\\lambda$, zweimal integrieren, Konstanten aus $\\vartheta'(r_2)=0$ und $\\vartheta(r_1)=\\vartheta_1$.\n\n**Probe:** An der gekühlten Oberfläche muss der ganze erzeugte Strom ankommen, $\\dot w V=\\dot qA$ (bei der Rohrwand ist das die Innenseite).",
+   "info": "gehört aufs A4-Blatt · WiSe 18/19"
+  },
+  {
    "id": "EK138",
    "gruppe": "Rippe und Reaktion",
    "frage": "DGL der Rippe. Wie lauten $m$ und $mL$?",
@@ -387,13 +394,6 @@
    "frage": "Formel: sehr dicke Schicht mit Reaktion. Wie tief kommt der Stoff?",
    "antwort": "$$c=c_0\\,e^{-y\\sqrt{k_1/D}}\\qquad\\dot n_0=c_0\\sqrt{k_1D}$$\n\n**Eindringtiefe:**\n\n- $\\sqrt{D/k_1}$: noch 37 % da\n- $3\\sqrt{D/k_1}$: noch 5 % da\n\n**Beispiel:** $k_1$ = 0,01 1/s, $D=10^{-9}$ m²/s: 37 % nach 0,32 mm, 5 % nach rund 0,9 mm.\n\n**Was passiert bei halber Randkonzentration?** Gleiche Tiefe, halber Strom. Die Tiefe hängt nur von $D$ und $k_1$ ab.\n\n**Wann gilt das?** Ab $Ha>3$. Dann merkt der Stoff den Boden nicht mehr. Dickere Schicht bringt nichts.",
    "info": "gehört aufs A4-Blatt · Tutorium 12"
-  },
-  {
-   "id": "EK145",
-   "gruppe": "Differentielle Bilanz, Quellen",
-   "frage": "Formel: Temperaturprofil in einem Körper mit gleichmäßiger Quelle $\\dot w$",
-   "antwort": "**Platte, Zylinder, Kugel, symmetrisch gekühlt** ($n$ = 0, 1, 2; $R$: halbe Dicke bzw. Radius):\n\n$$\\vartheta(r)=\\vartheta_U+\\frac{\\dot wR}{(1+n)\\alpha}+\\frac{\\dot w\\,(R^2-r^2)}{2(1+n)\\lambda}$$\n\nMitte am heißesten, Parabel. Der erste Zusatz ist der Sprung in der Grenzschicht, der zweite die Leitung im Körper.\n\n**Rohrwand, innen $\\vartheta_1$ bei $r_1$, außen isoliert bei $r_2$:**\n\n$$\\vartheta=\\vartheta_1+\\frac{\\dot w}{2\\lambda}\\left[r_2^2\\ln\\frac r{r_1}+\\frac{r_1^2-r^2}2\\right]$$\n\n**Weg dorthin:** $\\dfrac{d}{dr}(r\\vartheta')=-\\dfrac{\\dot w r}\\lambda$, zweimal integrieren, Konstanten aus $\\vartheta'(r_2)=0$ und $\\vartheta(r_1)=\\vartheta_1$.\n\n**Probe:** An der gekühlten Oberfläche muss der ganze erzeugte Strom ankommen, $\\dot w V=\\dot qA$ (bei der Rohrwand ist das die Innenseite).",
-   "info": "gehört aufs A4-Blatt · WiSe 18/19"
   },
   {
    "id": "EK146",

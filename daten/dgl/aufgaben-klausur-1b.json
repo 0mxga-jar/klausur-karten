@@ -1,13 +1,13 @@
 {
  "art": "aufgaben",
  "id": "dgl-klausur-1b",
- "name": "Klausur: Lösen II",
+ "name": "Klausur 2: Ansätze",
  "reihenfolge": 11,
  "typen": [
   {
    "id": "DK05",
    "titel": "Eindeutigkeit, Anzahl, Verhalten",
-   "gruppe": "Verständnis und 1. Ordnung",
+   "gruppe": "DGL 1. Ordnung",
    "info": "8 von 13 Klausuren · 2–6 P",
    "rezept": "DR26",
    "varianten": [
@@ -456,7 +456,7 @@
   {
    "id": "DK06",
    "titel": "Linear 1. Ordnung, Substitution",
-   "gruppe": "Verständnis und 1. Ordnung",
+   "gruppe": "DGL 1. Ordnung",
    "info": "4 von 13 Klausuren · 3–10 P",
    "rezept": "DR27",
    "varianten": [
@@ -965,7 +965,7 @@
   {
    "id": "DK07",
    "titel": "FS zeigen, Variation der Konst.",
-   "gruppe": "Höhere Ordnung und Systeme",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "6 von 13 Klausuren · 2–11 P",
    "rezept": "DR28",
    "varianten": [
@@ -1418,7 +1418,7 @@
   {
    "id": "DK08",
    "titel": "DGL bauen, als System schreiben",
-   "gruppe": "Höhere Ordnung und Systeme",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "5 von 13 Klausuren · 2–10 P",
    "rezept": "DR29",
    "varianten": [

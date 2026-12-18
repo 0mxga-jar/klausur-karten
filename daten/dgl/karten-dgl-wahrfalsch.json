@@ -2,7 +2,7 @@
  "art": "karten",
  "id": "dgl-wahrfalsch",
  "name": "Wahr oder falsch?",
- "reihenfolge": 20,
+ "reihenfolge": 6,
  "standard": true,
  "karten": [
   {

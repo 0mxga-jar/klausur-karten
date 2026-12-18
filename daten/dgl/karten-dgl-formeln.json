@@ -2,7 +2,7 @@
  "art": "karten",
  "id": "dgl-formeln",
  "name": "Formeln",
- "reihenfolge": 2,
+ "reihenfolge": 3,
  "standard": true,
  "karten": [
   {
@@ -36,6 +36,17 @@
     "$C_0$ erst ganz am Schluss anhängen. Es gehört in die Klammer und wird mit $e^A$ malgenommen."
    ],
    "info": "Vorlesung 1 und 2 · Klausur SS18"
+  },
+  {
+   "id": "DF08",
+   "gruppe": "DGL 1. Ordnung",
+   "frage": "Euler-Verfahren: Formel, und zwei Schritte für $x'=x+t$, $x(0)=1$, $h=\\frac12$.",
+   "antwort": "$$x_{i+1}=x_i+h\\cdot G(t_i,x_i),\\qquad t_{i+1}=t_i+h$$\n\nIn Worten: neuer Wert = alter Wert + Schrittweite mal Steigung **am alten Punkt**.\n\n| $t_i$ | $x_i$ | Steigung $x_i+t_i$ | $x_{i+1}$ |\n|---|---|---|---|\n| 0 | 1 | 1 | 1,5 |\n| 0,5 | 1,5 | 2 | 2,5 |\n\n![Euler-Polygonzug und exakte Lösung](img/dk-euler.svg)\n\nDie exakte Lösung $2e^t-t-1$ hat bei $t=1$ den Wert $3{,}44$. Euler liegt darunter, weil die Kurve nach oben wegbiegt. Kleineres $h$ macht den Fehler kleiner.",
+   "fehler": [
+    "Die Steigung am neuen Punkt berechnen. Es zählt $G(t_i,x_i)$.",
+    "$t_i$ beim zweiten Schritt nicht weiterzählen."
+   ],
+   "info": "Test: Frage 4"
   },
   {
    "id": "DF04",
@@ -74,17 +85,6 @@
    "frage": "Was ist $\\displaystyle\\int t\\,e^{at}\\,dt$?",
    "antwort": "$$\\int t\\,e^{at}\\,dt=\\Big(\\frac ta-\\frac1{a^2}\\Big)e^{at}+c$$\n\n**Die zwei Fälle, die fast immer kommen:**\n\n$$\\begin{aligned}\\int t\\,e^{t}\\,dt&=(t-1)\\,e^{t}\\\\\\int t\\,e^{-t}\\,dt&=-(t+1)\\,e^{-t}\\end{aligned}$$\n\n**Woher?** Partielle Integration: $t$ ableiten (verschwindet), $e^{at}$ integrieren.\n\n**Nicht verwechseln:** $\\int t\\,e^{t^2}dt=\\frac12e^{t^2}$ geht durch Substitution, weil $t$ (fast) die innere Ableitung ist. Bei $t\\,e^{at}$ ist die innere Ableitung nur eine Zahl.\n\n**Probe durch Ableiten** dauert zehn Sekunden: $\\big(-(t+1)e^{-t}\\big)'=-e^{-t}+(t+1)e^{-t}=t\\,e^{-t}$. Stimmt.",
    "info": "kommt bei Variation der Konstanten"
-  },
-  {
-   "id": "DF08",
-   "gruppe": "DGL 1. Ordnung",
-   "frage": "Euler-Verfahren: Formel, und zwei Schritte für $x'=x+t$, $x(0)=1$, $h=\\frac12$.",
-   "antwort": "$$x_{i+1}=x_i+h\\cdot G(t_i,x_i),\\qquad t_{i+1}=t_i+h$$\n\nIn Worten: neuer Wert = alter Wert + Schrittweite mal Steigung **am alten Punkt**.\n\n| $t_i$ | $x_i$ | Steigung $x_i+t_i$ | $x_{i+1}$ |\n|---|---|---|---|\n| 0 | 1 | 1 | 1,5 |\n| 0,5 | 1,5 | 2 | 2,5 |\n\n![Euler-Polygonzug und exakte Lösung](img/dk-euler.svg)\n\nDie exakte Lösung $2e^t-t-1$ hat bei $t=1$ den Wert $3{,}44$. Euler liegt darunter, weil die Kurve nach oben wegbiegt. Kleineres $h$ macht den Fehler kleiner.",
-   "fehler": [
-    "Die Steigung am neuen Punkt berechnen. Es zählt $G(t_i,x_i)$.",
-    "$t_i$ beim zweiten Schritt nicht weiterzählen."
-   ],
-   "info": "Test: Frage 4"
   },
   {
    "id": "DF09",

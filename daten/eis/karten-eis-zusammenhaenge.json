@@ -18,6 +18,46 @@
    ]
   },
   {
+   "id": "EK414",
+   "gruppe": "Das große Ganze",
+   "frage": "Warum steht in so vielen EIS-Formeln ein Logarithmus?",
+   "antwort": "**Weil ln immer dann entsteht, wenn du über „1 durch etwas“ summierst.** $\\displaystyle\\int\\frac{dx}{x}=\\ln x$.\n\nDie vier großen Stellen:\n\n1. **Rohrwand:** $\\ln\\dfrac{r_2}{r_1}$. Die Fläche wächst mit $r$, der Widerstand jeder Schicht geht wie $1/r$.\n2. **Zeit beim Abkühlen:** $t=\\tau\\ln\\dfrac{\\theta_0}\\theta$. Die Geschwindigkeit geht mit dem Abstand θ, also $dt\\sim d\\theta/\\theta$.\n3. **$\\Delta\\bar\\vartheta_{\\text{log}}$:** Derselbe Vorgang entlang des Apparats, der Abstand nimmt wie eine e-Funktion ab. Der Mittelwert davon hat ein ln.\n4. **Einseitige Diffusion:** $\\ln\\dfrac{1-\\tilde x_2}{1-\\tilde x_1}$. Der Faktor $\\dfrac1{1-\\tilde x}$ aus der Strömung wird aufsummiert.\n\n**Merkwürdige Gemeinsamkeit:** Im ln steht immer ein **Verhältnis** gleicher Größen. Einheiten kürzen sich. Steht bei dir eine Einheit im ln, ist etwas falsch.\n\n**Kopfrechnen:** Sind beide Werte ähnlich groß, ist das ln-Mittel fast der normale Mittelwert.",
+   "nachfragen": [
+    {
+     "f": "Warum nimmt man bei $\\Delta\\bar\\vartheta_{\\text{log}}$ nicht einfach den Mittelwert?",
+     "a": "Weil der Abstand nicht gleichmäßig fällt, sondern erst schnell, dann langsam. Er ist länger klein als groß, also liegt der echte Mittelwert tiefer."
+    }
+   ]
+  },
+  {
+   "id": "EK419",
+   "gruppe": "Das große Ganze",
+   "frage": "Warum verrät die Krümmung eines Profils, was an einer Stelle los ist?",
+   "antwort": "![Dünne Scheibe in einem gekrümmten Profil](img/ek-scheibe.svg)\n\n\n**Die Steigung ist der Strom. Die Krümmung ist der Unterschied zwischen dem Strom, der in eine dünne Scheibe hineingeht, und dem, der herauskommt.**\n\nGleiche Steigung links und rechts: rein gleich raus, nichts passiert, Gerade.\n\nVerschiedene Steigung: Es fehlt etwas oder bleibt etwas übrig. Dafür gibt es genau vier Erklärungen:\n\n1. **Es wird wärmer oder kälter** (instationär). ∩ kühlt ab, ∪ erwärmt sich.\n2. **Quelle oder Senke.** ∩ bei Heizung, ∪ bei Verbrauch.\n3. **Seitlicher Abfluss**, wie bei der Rippe.\n4. **Die Fläche ändert sich**, wie im Rohr.\n\n**Alle DGLs in diesem Fach sagen genau das:**\n\n$$\\lambda\\,\\vartheta''+\\text{Quelle}-\\text{seitlicher Verlust}=\\varrho c\\,\\frac{\\partial\\vartheta}{\\partial t}$$\n\nStreiche, was in der Aufgabe nicht vorkommt, und du hast die DGL.\n\n**Beim Deuten:** Erst fragen, ob Quellen, Mantel oder Rohrgeometrie im Spiel sind. Wenn nein, bleibt nur der zeitliche Verlauf.",
+   "nachfragen": [
+    {
+     "f": "Rippe, stationär: Warum ist das Profil gekrümmt, obwohl keine Quelle da ist?",
+     "a": "Unterwegs geht Wärme seitlich an die Luft. Im Inneren fließt immer weniger weiter, also wird das Gefälle zur Spitze hin flacher."
+    }
+   ]
+  },
+  {
+   "id": "EK428",
+   "gruppe": "Das große Ganze",
+   "frage": "Wie hängt der ganze Stoff von EIS zusammen? Die Landkarte in einer Minute.",
+   "antwort": "**Jede Aufgabe ist: Bilanz + Transportgesetz + Randbedingung.**\n\n**1. Bilanz:** Änderung = rein − raus + Quelle. Gilt immer.\n\n**2. Gesetz:** Was kostet das „rein“ und „raus“? Fourier, Fick, $\\alpha\\Delta\\vartheta$, $\\beta\\Delta c$, $T^4$, Strömung.\n\n**3. Rand:** Was passiert an den Grenzen? Damit werden die Konstanten fest.\n\n**Die Themen unterscheiden sich nur in zwei Fragen:**\n\n| | ändert sich nicht mit $t$ | ändert sich mit $t$ |\n|---|---|---|\n| **innen überall gleich** | Reaktor stationär, Akku-Endwert | Kaffee, Auswaschen |\n| **Profil in einer Richtung** | Wand, Rohr, Rippe, Wärmeübertrager, Verdunstung | Kurzzeit, Langzeit |\n\nOben links: eine Gleichung. Oben rechts: e-Funktion in $t$. Unten links: DGL in $x$ (Gerade, ln, cosh, e-Funktion). Unten rechts: DGL in $x$ und $t$, dafür gibt es den Anhang.\n\n**Wenn du eine Aufgabe nicht kennst:** Feld suchen, Bilanz zeichnen, Gesetze einsetzen. So sind auch die neuen Aufgaben gemacht.",
+   "nachfragen": [
+    {
+     "f": "In welches Feld gehört der Wärmeübertrager?",
+     "a": "Unten links: stationär, aber die Temperatur ändert sich mit der Länge."
+    },
+    {
+     "f": "Und ein Reaktor kurz nach dem Anfahren?",
+     "a": "Oben rechts: durchmischt, aber zeitabhängig."
+    }
+   ]
+  },
+  {
    "id": "EK402",
    "gruppe": "Wärme durch Wände",
    "frage": "Warum ist das Profil in einer Platte gerade, im Rohr aber gekrümmt?",
@@ -82,6 +122,18 @@
    ]
   },
   {
+   "id": "EK408",
+   "gruppe": "Wärme durch Wände",
+   "frage": "Nu und Bi sind beide $\\alpha L/\\lambda$. Warum braucht man zwei Zahlen?",
+   "antwort": "**Weil sie zwei verschiedene Nachbarn vergleichen.** α gehört zur Grenze. Links davon liegt der Körper, rechts das Fluid.\n\n- **Bi schaut in den Körper:** Ist der Körper selbst das Hindernis? λ vom **Körper**.\n- **Nu schaut ins Fluid:** Wie viel hilft die Strömung gegenüber ruhendem Fluid? λ vom **Fluid**.\n\n**Wozu man sie benutzt**\n\n| | Nu | Bi |\n|---|---|---|\n| Du kennst | Nu aus der Aufgabe | α, λ, R |\n| Du willst | α ausrechnen | Ansatz wählen |\n| Typisch | 10 bis 1000 | 0,001 bis 100 |\n\n**Reihenfolge in einer Aufgabe:** erst Nu → α, dann α → Bi.\n\n**Verhältnis:** $\\dfrac{Nu}{Bi}=\\dfrac{\\lambda_{\\text{Körper}}}{\\lambda_{\\text{Fluid}}}$. Das ist auch das Verhältnis der beiden Steigungen an der Wand: Dort, wo λ klein ist, ist es steil.\n\n**Für Stoff** genauso: Sh mit $D$ im Fluid, $Bi_D$ mit $D$ im Körper.",
+   "nachfragen": [
+    {
+     "f": "Kann Bi klein und Nu groß sein?",
+     "a": "Ja, ganz normal: Metallkugel im Luftstrom. Metall leitet viel besser als Luft."
+    }
+   ]
+  },
+  {
    "id": "EK407",
    "gruppe": "Zeitliche Vorgänge",
    "frage": "Was bedeutet die Biot-Zahl anschaulich?",
@@ -94,14 +146,54 @@
    ]
   },
   {
-   "id": "EK408",
-   "gruppe": "Wärme durch Wände",
-   "frage": "Nu und Bi sind beide $\\alpha L/\\lambda$. Warum braucht man zwei Zahlen?",
-   "antwort": "**Weil sie zwei verschiedene Nachbarn vergleichen.** α gehört zur Grenze. Links davon liegt der Körper, rechts das Fluid.\n\n- **Bi schaut in den Körper:** Ist der Körper selbst das Hindernis? λ vom **Körper**.\n- **Nu schaut ins Fluid:** Wie viel hilft die Strömung gegenüber ruhendem Fluid? λ vom **Fluid**.\n\n**Wozu man sie benutzt**\n\n| | Nu | Bi |\n|---|---|---|\n| Du kennst | Nu aus der Aufgabe | α, λ, R |\n| Du willst | α ausrechnen | Ansatz wählen |\n| Typisch | 10 bis 1000 | 0,001 bis 100 |\n\n**Reihenfolge in einer Aufgabe:** erst Nu → α, dann α → Bi.\n\n**Verhältnis:** $\\dfrac{Nu}{Bi}=\\dfrac{\\lambda_{\\text{Körper}}}{\\lambda_{\\text{Fluid}}}$. Das ist auch das Verhältnis der beiden Steigungen an der Wand: Dort, wo λ klein ist, ist es steil.\n\n**Für Stoff** genauso: Sh mit $D$ im Fluid, $Bi_D$ mit $D$ im Körper.",
+   "id": "EK423",
+   "gruppe": "Zeitliche Vorgänge",
+   "frage": "Warum dauert es viermal so lange, bis Wärme doppelt so tief eindringt?",
+   "antwort": "![Profile zu den Zeiten t, 4t und 9t](img/ek-wurzel.svg)\n\n\n**Je tiefer die Wärme schon ist, desto flacher ist das Gefälle, und desto langsamer kommt Nachschub.**\n\nZwei Effekte kommen zusammen, wenn die Tiefe sich verdoppelt:\n\n1. Es muss **doppelt so viel** Material erwärmt werden.\n2. Das Gefälle ist **halb so steil**, also fließt nur **halb so viel** Wärme.\n\nDoppelte Menge bei halbem Strom: vierfache Zeit. Daher $x\\sim\\sqrt{at}$.\n\n**Andere Sicht:** Jedes Teilchen stolpert zufällig umher. Beim Zufallsweg kommt man nach 100 Schritten nur etwa 10 Schritte weit.\n\n**Wo die Wurzel noch steht**\n\n- eingedrungene Menge $\\sim\\sqrt t$\n- Strom am Rand $\\sim1/\\sqrt t$\n- Garzeit $\\sim R^2$: halb so dick, ein Viertel der Zeit\n- Verdunstung im Rohr: Spiegel sinkt mit $\\sqrt t$\n\n**Gefühl für Zahlen:** Diffusion in Wasser ($D=10^{-9}$ m²/s) schafft 1 mm in rund einer Viertelstunde, aber 10 cm erst in Monaten. Deshalb rührt man um.",
    "nachfragen": [
     {
-     "f": "Kann Bi klein und Nu groß sein?",
-     "a": "Ja, ganz normal: Metallkugel im Luftstrom. Metall leitet viel besser als Luft."
+     "f": "Warum ist der Wärmestrom am Anfang so riesig?",
+     "a": "Bei $t=0$ liegt der ganze Temperaturunterschied auf einer hauchdünnen Schicht. Steiler geht es nicht."
+    }
+   ]
+  },
+  {
+   "id": "EK424",
+   "gruppe": "Zeitliche Vorgänge",
+   "frage": "Warum gibt es zwei Lösungen, Kurzzeit und Langzeit? Was passiert dabei im Körper?",
+   "antwort": "![Zeitlicher Verlauf in einer beidseitig erwärmten Platte](img/ek-kurz-lang.svg)\n\n\n**Es ist ein Vorgang mit zwei Phasen. Jede Formel beschreibt nur eine davon gut.**\n\n**Phase 1, die Wärme ist unterwegs.** Am Rand ist es heiß, die Mitte weiß noch von nichts. Für den Körper ist es egal, wie dick er ist. Deshalb rechnet man, als wäre er unendlich (erfc). Die Tiefe wächst mit $\\sqrt t$.\n\n**Phase 2, die Wellen von beiden Seiten haben sich getroffen.** Jetzt hebt sich das ganze Profil. Die **Form bleibt gleich** (Cosinus), nur die Höhe schrumpft mit einer e-Funktion. Deshalb reicht ein einziges $\\mu_1$ und ein $C_1$.\n\n**Warum genügt ein Glied?** Am Anfang hat das Profil scharfe Kanten. Um sie zu bauen, braucht man viele Wellen (Fourier-Reihe). Die feinen Wellen glätten sich schnell. Nach $t^+\\approx0{,}2$ ist nur die größte übrig.\n\n**Auswahl:** Frage nach dem Rand oder einer dünnen Schicht → Phase 1. Frage nach der Mitte → Phase 2.",
+   "nachfragen": [
+    {
+     "f": "Ein Haus und ein Hühnerei: Welches ist „halbunendlich“?",
+     "a": "Kommt auf die Zeit an. Eine 30-cm-Wand ist es über Stunden, ein Ei nur für etwa vier Minuten."
+    },
+    {
+     "f": "Und wenn Bi sehr klein ist?",
+     "a": "Dann gibt es Phase 1 praktisch nicht. Der Körper ist sofort innen ausgeglichen, es bleibt die einfache e-Funktion."
+    }
+   ]
+  },
+  {
+   "id": "EK425",
+   "gruppe": "Zeitliche Vorgänge",
+   "frage": "Warum fühlt sich Metall kälter an als Holz, obwohl beide gleich warm sind?",
+   "antwort": "![Kontakt von Haut mit Metall und mit Holz](img/ek-kontakt.svg)\n\n\n**Du spürst nicht die Temperatur des Gegenstands, sondern die Temperatur an der Berührungsstelle.**\n\nBeim Anfassen fließt Wärme aus der Haut. Metall leitet sie sofort ins Innere weiter und bleibt an der Oberfläche kalt. Holz kann sie nicht weiterleiten, seine Oberfläche wird sofort warm.\n\nWer gewinnt, entscheidet der **Wärmeeindringkoeffizient**\n\n$$b=\\sqrt{\\lambda\\varrho c}$$\n\nEr sagt, wie gut ein Stoff Wärme schlucken kann, ohne an der Oberfläche warm zu werden. Die Kontakttemperatur ist der mit $b$ gewichtete Mittelwert.\n\n**Umgekehrt in der Sauna:** Das Holz hat 80 °C und du kannst dich setzen. An einem Nagel im selben Holz verbrennst du dich.\n\n**Wo $b$ sonst vorkommt:** Wärme, die in einen dicken Körper eindringt, $q\\sim b\\sqrt t$. Und die Oberfläche unter Sonne: $\\Delta\\vartheta\\sim\\sqrt t/b$. Sandstrand (kleines $b$) wird glühend heiß, Fels (größeres $b$) weniger.",
+   "nachfragen": [
+    {
+     "f": "Welche Stoffwerte machen $b$ groß?",
+     "a": "Gut leiten **und** viel speichern. Metalle, dann Wasser und Stein. Schaumstoff hat beides klein."
+    }
+   ]
+  },
+  {
+   "id": "EK426",
+   "gruppe": "Zeitliche Vorgänge",
+   "frage": "Warum gehen bei einem Wärmeübergang (3. Art) alle Randtangenten durch denselben Punkt?",
+   "antwort": "![Randtangenten mit gemeinsamem Fixpunkt](img/ek-rb3-rb1.svg)\n\n\n**Man kann den Übergang durch eine gedachte Extraschicht ersetzen.**\n\nStell dir vor, vor dem Körper klebt eine Schicht aus demselben Material, Dicke $\\lambda/\\alpha$, außen auf $\\vartheta_\\infty$. Sie hat genau denselben Widerstand wie der Übergang. In ihr läuft das Profil gerade von $\\vartheta_\\infty$ zum Randwert.\n\nDie Außenkante dieser Schicht ist **immer** am selben Ort und **immer** auf $\\vartheta_\\infty$. Also läuft jede Randtangente dorthin, egal zu welcher Zeit.\n\n**Daraus siehst du alle drei Randbedingungen als eine:**\n\n- **α sehr groß:** Schicht hat Dicke null, der Fixpunkt liegt auf dem Rand → Randwert fest, **1. Art**\n- **α endlich:** Fixpunkt ein Stück davor → **3. Art**\n- **Fixpunkt unendlich weit weg:** alle Tangenten parallel → **2. Art**\n- isoliert: parallel und waagerecht\n\n**Für die Skizze:** Erst den Punkt markieren, dann Randtangenten, dann die Kurven hineinlaufen lassen.",
+   "nachfragen": [
+    {
+     "f": "Wo liegt der Punkt bei großem Bi?",
+     "a": "Nah am Rand, im Abstand $R/Bi$. Deshalb darf man dann gleich 1. Art nehmen."
     }
    ]
   },
@@ -170,14 +262,14 @@
    ]
   },
   {
-   "id": "EK414",
-   "gruppe": "Das große Ganze",
-   "frage": "Warum steht in so vielen EIS-Formeln ein Logarithmus?",
-   "antwort": "**Weil ln immer dann entsteht, wenn du über „1 durch etwas“ summierst.** $\\displaystyle\\int\\frac{dx}{x}=\\ln x$.\n\nDie vier großen Stellen:\n\n1. **Rohrwand:** $\\ln\\dfrac{r_2}{r_1}$. Die Fläche wächst mit $r$, der Widerstand jeder Schicht geht wie $1/r$.\n2. **Zeit beim Abkühlen:** $t=\\tau\\ln\\dfrac{\\theta_0}\\theta$. Die Geschwindigkeit geht mit dem Abstand θ, also $dt\\sim d\\theta/\\theta$.\n3. **$\\Delta\\bar\\vartheta_{\\text{log}}$:** Derselbe Vorgang entlang des Apparats, der Abstand nimmt wie eine e-Funktion ab. Der Mittelwert davon hat ein ln.\n4. **Einseitige Diffusion:** $\\ln\\dfrac{1-\\tilde x_2}{1-\\tilde x_1}$. Der Faktor $\\dfrac1{1-\\tilde x}$ aus der Strömung wird aufsummiert.\n\n**Merkwürdige Gemeinsamkeit:** Im ln steht immer ein **Verhältnis** gleicher Größen. Einheiten kürzen sich. Steht bei dir eine Einheit im ln, ist etwas falsch.\n\n**Kopfrechnen:** Sind beide Werte ähnlich groß, ist das ln-Mittel fast der normale Mittelwert.",
+   "id": "EK427",
+   "gruppe": "Alles mit e-Funktion",
+   "frage": "Warum schaffen zwei kleine Rührkessel hintereinander mehr als ein großer?",
+   "antwort": "![Konzentrationsverlauf in einem, zwei Kesseln und im Rohr](img/ek-kessel.svg)\n\n\n**Weil im großen Kessel alles sofort auf die niedrige Endkonzentration verdünnt wird. Dann reagiert es überall langsam.**\n\nDie Reaktion 1. Ordnung ist umso schneller, je mehr da ist ($k_1c$). Im einzelnen Kessel herrscht überall die kleine Ablaufkonzentration, das ist die schlechteste Stelle.\n\nTeilst du das Volumen, arbeitet der erste Kessel bei **höherer** Konzentration und schafft mehr je Kubikmeter. Nur der zweite muss mit wenig auskommen.\n\n**Beispiel** ($k_1V/\\dot V$ = 4, gleiches Gesamtvolumen): Rest\n\n- ein Kessel: 20 %\n- zwei Kessel: 11,1 %\n- Strömungsrohr (unendlich viele Kessel): 1,8 %\n\n**Dieselbe Idee wie beim Gegenstrom:** Nicht alles auf einmal vermischen, sondern das Gefälle über die Länge erhalten. Mischen verschenkt Antrieb.\n\n**Rohr:** Jede Scheibe reagiert für sich, wie ein kleiner Behälter auf einem Förderband. Deshalb $c=c_0e^{-k_1t}$ mit $t=$ Aufenthaltszeit.",
    "nachfragen": [
     {
-     "f": "Warum nimmt man bei $\\Delta\\bar\\vartheta_{\\text{log}}$ nicht einfach den Mittelwert?",
-     "a": "Weil der Abstand nicht gleichmäßig fällt, sondern erst schnell, dann langsam. Er ist länger klein als groß, also liegt der echte Mittelwert tiefer."
+     "f": "Warum ist das letzte Prozent so teuer?",
+     "a": "Bei kleiner Konzentration läuft die Reaktion kaum noch. Ein Kessel für 99 % Abbau ist elfmal so groß wie einer für 90 %."
     }
    ]
   },
@@ -234,18 +326,6 @@
    ]
   },
   {
-   "id": "EK419",
-   "gruppe": "Das große Ganze",
-   "frage": "Warum verrät die Krümmung eines Profils, was an einer Stelle los ist?",
-   "antwort": "![Dünne Scheibe in einem gekrümmten Profil](img/ek-scheibe.svg)\n\n\n**Die Steigung ist der Strom. Die Krümmung ist der Unterschied zwischen dem Strom, der in eine dünne Scheibe hineingeht, und dem, der herauskommt.**\n\nGleiche Steigung links und rechts: rein gleich raus, nichts passiert, Gerade.\n\nVerschiedene Steigung: Es fehlt etwas oder bleibt etwas übrig. Dafür gibt es genau vier Erklärungen:\n\n1. **Es wird wärmer oder kälter** (instationär). ∩ kühlt ab, ∪ erwärmt sich.\n2. **Quelle oder Senke.** ∩ bei Heizung, ∪ bei Verbrauch.\n3. **Seitlicher Abfluss**, wie bei der Rippe.\n4. **Die Fläche ändert sich**, wie im Rohr.\n\n**Alle DGLs in diesem Fach sagen genau das:**\n\n$$\\lambda\\,\\vartheta''+\\text{Quelle}-\\text{seitlicher Verlust}=\\varrho c\\,\\frac{\\partial\\vartheta}{\\partial t}$$\n\nStreiche, was in der Aufgabe nicht vorkommt, und du hast die DGL.\n\n**Beim Deuten:** Erst fragen, ob Quellen, Mantel oder Rohrgeometrie im Spiel sind. Wenn nein, bleibt nur der zeitliche Verlauf.",
-   "nachfragen": [
-    {
-     "f": "Rippe, stationär: Warum ist das Profil gekrümmt, obwohl keine Quelle da ist?",
-     "a": "Unterwegs geht Wärme seitlich an die Luft. Im Inneren fließt immer weniger weiter, also wird das Gefälle zur Spitze hin flacher."
-    }
-   ]
-  },
-  {
    "id": "EK420",
    "gruppe": "Rippe und Reaktion",
    "frage": "Warum bringt eine längere Rippe irgendwann nichts mehr?",
@@ -278,86 +358,6 @@
     {
      "f": "Was passiert, wenn die Bakterien viermal so schnell sind?",
      "a": "$\\sqrt{k_1}$ verdoppelt sich: halbe Eindringtiefe, bei dickem Film doppelter Umsatz. Nicht viermal, weil die Diffusion nicht hinterherkommt."
-    }
-   ]
-  },
-  {
-   "id": "EK423",
-   "gruppe": "Zeitliche Vorgänge",
-   "frage": "Warum dauert es viermal so lange, bis Wärme doppelt so tief eindringt?",
-   "antwort": "![Profile zu den Zeiten t, 4t und 9t](img/ek-wurzel.svg)\n\n\n**Je tiefer die Wärme schon ist, desto flacher ist das Gefälle, und desto langsamer kommt Nachschub.**\n\nZwei Effekte kommen zusammen, wenn die Tiefe sich verdoppelt:\n\n1. Es muss **doppelt so viel** Material erwärmt werden.\n2. Das Gefälle ist **halb so steil**, also fließt nur **halb so viel** Wärme.\n\nDoppelte Menge bei halbem Strom: vierfache Zeit. Daher $x\\sim\\sqrt{at}$.\n\n**Andere Sicht:** Jedes Teilchen stolpert zufällig umher. Beim Zufallsweg kommt man nach 100 Schritten nur etwa 10 Schritte weit.\n\n**Wo die Wurzel noch steht**\n\n- eingedrungene Menge $\\sim\\sqrt t$\n- Strom am Rand $\\sim1/\\sqrt t$\n- Garzeit $\\sim R^2$: halb so dick, ein Viertel der Zeit\n- Verdunstung im Rohr: Spiegel sinkt mit $\\sqrt t$\n\n**Gefühl für Zahlen:** Diffusion in Wasser ($D=10^{-9}$ m²/s) schafft 1 mm in rund einer Viertelstunde, aber 10 cm erst in Monaten. Deshalb rührt man um.",
-   "nachfragen": [
-    {
-     "f": "Warum ist der Wärmestrom am Anfang so riesig?",
-     "a": "Bei $t=0$ liegt der ganze Temperaturunterschied auf einer hauchdünnen Schicht. Steiler geht es nicht."
-    }
-   ]
-  },
-  {
-   "id": "EK424",
-   "gruppe": "Zeitliche Vorgänge",
-   "frage": "Warum gibt es zwei Lösungen, Kurzzeit und Langzeit? Was passiert dabei im Körper?",
-   "antwort": "![Zeitlicher Verlauf in einer beidseitig erwärmten Platte](img/ek-kurz-lang.svg)\n\n\n**Es ist ein Vorgang mit zwei Phasen. Jede Formel beschreibt nur eine davon gut.**\n\n**Phase 1, die Wärme ist unterwegs.** Am Rand ist es heiß, die Mitte weiß noch von nichts. Für den Körper ist es egal, wie dick er ist. Deshalb rechnet man, als wäre er unendlich (erfc). Die Tiefe wächst mit $\\sqrt t$.\n\n**Phase 2, die Wellen von beiden Seiten haben sich getroffen.** Jetzt hebt sich das ganze Profil. Die **Form bleibt gleich** (Cosinus), nur die Höhe schrumpft mit einer e-Funktion. Deshalb reicht ein einziges $\\mu_1$ und ein $C_1$.\n\n**Warum genügt ein Glied?** Am Anfang hat das Profil scharfe Kanten. Um sie zu bauen, braucht man viele Wellen (Fourier-Reihe). Die feinen Wellen glätten sich schnell. Nach $t^+\\approx0{,}2$ ist nur die größte übrig.\n\n**Auswahl:** Frage nach dem Rand oder einer dünnen Schicht → Phase 1. Frage nach der Mitte → Phase 2.",
-   "nachfragen": [
-    {
-     "f": "Ein Haus und ein Hühnerei: Welches ist „halbunendlich“?",
-     "a": "Kommt auf die Zeit an. Eine 30-cm-Wand ist es über Stunden, ein Ei nur für etwa vier Minuten."
-    },
-    {
-     "f": "Und wenn Bi sehr klein ist?",
-     "a": "Dann gibt es Phase 1 praktisch nicht. Der Körper ist sofort innen ausgeglichen, es bleibt die einfache e-Funktion."
-    }
-   ]
-  },
-  {
-   "id": "EK425",
-   "gruppe": "Zeitliche Vorgänge",
-   "frage": "Warum fühlt sich Metall kälter an als Holz, obwohl beide gleich warm sind?",
-   "antwort": "![Kontakt von Haut mit Metall und mit Holz](img/ek-kontakt.svg)\n\n\n**Du spürst nicht die Temperatur des Gegenstands, sondern die Temperatur an der Berührungsstelle.**\n\nBeim Anfassen fließt Wärme aus der Haut. Metall leitet sie sofort ins Innere weiter und bleibt an der Oberfläche kalt. Holz kann sie nicht weiterleiten, seine Oberfläche wird sofort warm.\n\nWer gewinnt, entscheidet der **Wärmeeindringkoeffizient**\n\n$$b=\\sqrt{\\lambda\\varrho c}$$\n\nEr sagt, wie gut ein Stoff Wärme schlucken kann, ohne an der Oberfläche warm zu werden. Die Kontakttemperatur ist der mit $b$ gewichtete Mittelwert.\n\n**Umgekehrt in der Sauna:** Das Holz hat 80 °C und du kannst dich setzen. An einem Nagel im selben Holz verbrennst du dich.\n\n**Wo $b$ sonst vorkommt:** Wärme, die in einen dicken Körper eindringt, $q\\sim b\\sqrt t$. Und die Oberfläche unter Sonne: $\\Delta\\vartheta\\sim\\sqrt t/b$. Sandstrand (kleines $b$) wird glühend heiß, Fels (größeres $b$) weniger.",
-   "nachfragen": [
-    {
-     "f": "Welche Stoffwerte machen $b$ groß?",
-     "a": "Gut leiten **und** viel speichern. Metalle, dann Wasser und Stein. Schaumstoff hat beides klein."
-    }
-   ]
-  },
-  {
-   "id": "EK426",
-   "gruppe": "Zeitliche Vorgänge",
-   "frage": "Warum gehen bei einem Wärmeübergang (3. Art) alle Randtangenten durch denselben Punkt?",
-   "antwort": "![Randtangenten mit gemeinsamem Fixpunkt](img/ek-rb3-rb1.svg)\n\n\n**Man kann den Übergang durch eine gedachte Extraschicht ersetzen.**\n\nStell dir vor, vor dem Körper klebt eine Schicht aus demselben Material, Dicke $\\lambda/\\alpha$, außen auf $\\vartheta_\\infty$. Sie hat genau denselben Widerstand wie der Übergang. In ihr läuft das Profil gerade von $\\vartheta_\\infty$ zum Randwert.\n\nDie Außenkante dieser Schicht ist **immer** am selben Ort und **immer** auf $\\vartheta_\\infty$. Also läuft jede Randtangente dorthin, egal zu welcher Zeit.\n\n**Daraus siehst du alle drei Randbedingungen als eine:**\n\n- **α sehr groß:** Schicht hat Dicke null, der Fixpunkt liegt auf dem Rand → Randwert fest, **1. Art**\n- **α endlich:** Fixpunkt ein Stück davor → **3. Art**\n- **Fixpunkt unendlich weit weg:** alle Tangenten parallel → **2. Art**\n- isoliert: parallel und waagerecht\n\n**Für die Skizze:** Erst den Punkt markieren, dann Randtangenten, dann die Kurven hineinlaufen lassen.",
-   "nachfragen": [
-    {
-     "f": "Wo liegt der Punkt bei großem Bi?",
-     "a": "Nah am Rand, im Abstand $R/Bi$. Deshalb darf man dann gleich 1. Art nehmen."
-    }
-   ]
-  },
-  {
-   "id": "EK427",
-   "gruppe": "Alles mit e-Funktion",
-   "frage": "Warum schaffen zwei kleine Rührkessel hintereinander mehr als ein großer?",
-   "antwort": "![Konzentrationsverlauf in einem, zwei Kesseln und im Rohr](img/ek-kessel.svg)\n\n\n**Weil im großen Kessel alles sofort auf die niedrige Endkonzentration verdünnt wird. Dann reagiert es überall langsam.**\n\nDie Reaktion 1. Ordnung ist umso schneller, je mehr da ist ($k_1c$). Im einzelnen Kessel herrscht überall die kleine Ablaufkonzentration, das ist die schlechteste Stelle.\n\nTeilst du das Volumen, arbeitet der erste Kessel bei **höherer** Konzentration und schafft mehr je Kubikmeter. Nur der zweite muss mit wenig auskommen.\n\n**Beispiel** ($k_1V/\\dot V$ = 4, gleiches Gesamtvolumen): Rest\n\n- ein Kessel: 20 %\n- zwei Kessel: 11,1 %\n- Strömungsrohr (unendlich viele Kessel): 1,8 %\n\n**Dieselbe Idee wie beim Gegenstrom:** Nicht alles auf einmal vermischen, sondern das Gefälle über die Länge erhalten. Mischen verschenkt Antrieb.\n\n**Rohr:** Jede Scheibe reagiert für sich, wie ein kleiner Behälter auf einem Förderband. Deshalb $c=c_0e^{-k_1t}$ mit $t=$ Aufenthaltszeit.",
-   "nachfragen": [
-    {
-     "f": "Warum ist das letzte Prozent so teuer?",
-     "a": "Bei kleiner Konzentration läuft die Reaktion kaum noch. Ein Kessel für 99 % Abbau ist elfmal so groß wie einer für 90 %."
-    }
-   ]
-  },
-  {
-   "id": "EK428",
-   "gruppe": "Das große Ganze",
-   "frage": "Wie hängt der ganze Stoff von EIS zusammen? Die Landkarte in einer Minute.",
-   "antwort": "**Jede Aufgabe ist: Bilanz + Transportgesetz + Randbedingung.**\n\n**1. Bilanz:** Änderung = rein − raus + Quelle. Gilt immer.\n\n**2. Gesetz:** Was kostet das „rein“ und „raus“? Fourier, Fick, $\\alpha\\Delta\\vartheta$, $\\beta\\Delta c$, $T^4$, Strömung.\n\n**3. Rand:** Was passiert an den Grenzen? Damit werden die Konstanten fest.\n\n**Die Themen unterscheiden sich nur in zwei Fragen:**\n\n| | ändert sich nicht mit $t$ | ändert sich mit $t$ |\n|---|---|---|\n| **innen überall gleich** | Reaktor stationär, Akku-Endwert | Kaffee, Auswaschen |\n| **Profil in einer Richtung** | Wand, Rohr, Rippe, Wärmeübertrager, Verdunstung | Kurzzeit, Langzeit |\n\nOben links: eine Gleichung. Oben rechts: e-Funktion in $t$. Unten links: DGL in $x$ (Gerade, ln, cosh, e-Funktion). Unten rechts: DGL in $x$ und $t$, dafür gibt es den Anhang.\n\n**Wenn du eine Aufgabe nicht kennst:** Feld suchen, Bilanz zeichnen, Gesetze einsetzen. So sind auch die neuen Aufgaben gemacht.",
-   "nachfragen": [
-    {
-     "f": "In welches Feld gehört der Wärmeübertrager?",
-     "a": "Unten links: stationär, aber die Temperatur ändert sich mit der Länge."
-    },
-    {
-     "f": "Und ein Reaktor kurz nach dem Anfahren?",
-     "a": "Oben rechts: durchmischt, aber zeitabhängig."
     }
    ]
   }

@@ -1,13 +1,12 @@
 {
  "art": "aufgaben",
  "id": "eis-rechnen-basis-1",
- "name": "Teil 2: Wärme rechnen",
- "reihenfolge": 5,
+ "name": "Teil 2: Wärme",
+ "reihenfolge": 10,
  "typen": [
   {
    "id": "ER01",
    "titel": "Wärmeübertrager mit Kennfeld",
-   "gruppe": "Teil 2: Wärme",
    "info": "in 3 von 10 Klausuren · 11–14 P",
    "rezept": "EZ21",
    "varianten": [
@@ -432,7 +431,6 @@
   {
    "id": "ER02",
    "titel": "Wärmeübertrager: mittlere Δϑ",
-   "gruppe": "Teil 2: Wärme",
    "info": "in 2 von 10 Klausuren · 10–11 P",
    "rezept": "EZ22",
    "varianten": [
@@ -765,7 +763,6 @@
   {
    "id": "ER03",
    "titel": "Abkühlen und Aufheizen",
-   "gruppe": "Teil 2: Wärme",
    "info": "in 5 von 10 Klausuren · 12–19 P",
    "rezept": "EZ23",
    "varianten": [
@@ -1369,8 +1366,7 @@
   },
   {
    "id": "ER04",
-   "titel": "Wärmedurchgang: Rohr, Wand, Quelle",
-   "gruppe": "Teil 2: Wärme",
+   "titel": "Wärmedurchgang mit Zahlen",
    "info": "in 3 von 10 Klausuren · 10–19 P",
    "rezept": "EZ24",
    "varianten": [

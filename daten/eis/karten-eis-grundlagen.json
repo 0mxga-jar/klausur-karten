@@ -1,7 +1,7 @@
 {
  "art": "karten",
  "id": "eis-grundlagen",
- "name": "Grundlagen (Teil 1)",
+ "name": "Grundlagen",
  "reihenfolge": 1,
  "standard": true,
  "karten": [
@@ -352,7 +352,7 @@
    "antwort": "![Tangente an die Grenzschicht trifft die Umgebungstemperatur](img/ek-tangente.svg)\n\n1. Tangente an die Kurve legen, **genau an der Wand, auf der Fluidseite**.\n2. Ablesen, nach welcher Strecke $s$ sie $\\vartheta_\\infty$ trifft.\n3. Dann gilt:\n\n$$s=\\frac{\\lambda_{\\text{Fluid}}}{\\alpha}\\quad\\Rightarrow\\quad\\alpha=\\frac{\\lambda_{\\text{Fluid}}}{s}$$\n\n**Beispiel:** Luft (λ = 0,026), Tangente trifft nach 5 mm: $\\alpha=0{,}026/0{,}005=5{,}2\\ \\mathrm{W/(m^2K)}$.\n\n**Im Körper** gilt dasselbe mit $\\lambda_{\\text{Körper}}$: Die verlängerte Tangente trifft $\\vartheta_\\infty$ im Abstand $\\lambda_{\\text{Körper}}/\\alpha$ außerhalb.",
    "pflicht": [
     "Tangente an der Wand",
-    "α = λ_Fluid / Strecke"
+    "α = $\\lambda_{\\mathrm{Fluid}}$ / Strecke"
    ],
    "fehler": [
     "Achse in cm oder mm: vor dem Rechnen in Meter umwandeln."

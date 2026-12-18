@@ -2,7 +2,7 @@
  "art": "karten",
  "id": "eis-vertiefung-karten",
  "name": "Vertiefung",
- "reihenfolge": 4,
+ "reihenfolge": 6,
  "standard": true,
  "karten": [
   {
@@ -105,7 +105,7 @@
   },
   {
    "id": "EK209",
-   "gruppe": "Kurzzeit (halbunendlich)",
+   "gruppe": "Kurzzeitlösung",
    "frage": "Momentaufnahme eines Temperaturprofils ohne Quelle. Woran siehst du, ob es dort wärmer oder kälter wird?",
    "antwort": "![Krümmung nach oben kühlt ab, durchhängend wird wärmer](img/ek-momentaufnahme.svg)\n\n\n**An der Krümmung:**\n\n$$\\frac{\\partial\\vartheta}{\\partial t}=a\\,\\frac{\\partial^2\\vartheta}{\\partial x^2}$$\n\n- Bauch nach oben (∩), zweite Ableitung negativ: **kühlt ab**\n- hängt durch (∪), zweite Ableitung positiv: **wird wärmer**\n- Gerade: bleibt\n\n**Merksatz: Die Kurve will gerade werden.** Jeder Punkt bewegt sich zur Verbindungslinie seiner Nachbarn.\n\nBei einem Wendepunkt wird es auf einer Seite wärmer und auf der anderen kälter.\n\nMit Quelle stimmt das nicht mehr: Dann kann ein ∩-Profil stationär sein.",
    "pflicht": [
@@ -119,7 +119,7 @@
   },
   {
    "id": "EK210",
-   "gruppe": "Kurzzeit (halbunendlich)",
+   "gruppe": "Kurzzeitlösung",
    "frage": "Was heißt „halbunendlicher Körper“? Wie prüfst du, ob die Kurzzeitlösung noch gilt?",
    "antwort": "**Es ist eine Frage der Zeit, nicht der Größe.** Solange die Störung das andere Ende noch nicht erreicht hat, merkt der Körper nicht, dass er endlich ist.\n\n**Prüfen:** ξ an der Stelle ausrechnen, die zuletzt etwas merkt:\n\n$$\\xi=\\frac{x}{2\\sqrt{at}}$$\n\n- beidseitig erwärmt: $x$ bis zur **Mitte**\n- eine Seite isoliert: $x$ bis zur **Rückseite**\n\n**Gültig, wenn $\\xi>1{,}8$:** Dort ist erfc = 0,011, also erst 1 % angekommen.\n\n**Als Faustzahl für die Zeit:** $t<\\dfrac{x^2}{13\\,a}$.\n\n**Kommentar für die Klausur:** „In der Mitte hat sich die Temperatur praktisch noch nicht geändert, die Annahme halbunendlich ist zulässig.“",
    "pflicht": [
@@ -130,7 +130,7 @@
   },
   {
    "id": "EK211",
-   "gruppe": "Kurzzeit (halbunendlich)",
+   "gruppe": "Kurzzeitlösung",
    "frage": "Wie lange dauert es, bis dieselbe Temperatur doppelt so tief angekommen ist?",
    "antwort": "**Viermal so lange.** Gleiche Temperatur heißt gleiches $\\xi=\\dfrac{x}{2\\sqrt{at}}$. Verdoppelst du $x$, muss $\\sqrt t$ doppelt so groß werden, also $t$ viermal.\n\n$$x\\sim\\sqrt{t}\\qquad t\\sim x^2$$\n\n**Beispiele**\n\n- 1 cm in 5 min → 3 cm in 45 min\n- halbe Dicke → ein Viertel der Zeit (Essen klein schneiden)\n\n**Auch bei der Langzeitlösung** steht $t\\sim R^2/a$. Dort gilt ×4 aber nur, wenn Bi gleich bleibt. Bei doppelter Dicke steigt auch Bi.",
    "pflicht": [
@@ -143,7 +143,7 @@
   },
   {
    "id": "EK212",
-   "gruppe": "Kurzzeit (halbunendlich)",
+   "gruppe": "Kurzzeitlösung",
    "frage": "Konstanter Wärmestrom auf eine Oberfläche (2. Art): Wie heiß wird sie?",
    "antwort": "Aus dem Anhang:\n\n$$\\vartheta(x,t)=\\vartheta_0+\\frac{2\\dot q_0}{b}\\sqrt t\\;\\mathrm{ierfc}\\,\\xi$$\n\n**An der Oberfläche** ist ξ = 0 und ierfc(0) = 0,5642 $=1/\\sqrt\\pi$:\n\n$$\\vartheta_S(t)=\\vartheta_0+\\frac{2\\dot q_0}{b}\\sqrt{\\frac t\\pi}$$\n\nWärmeeindringkoeffizient: $b=\\sqrt{\\lambda\\varrho c}=\\lambda/\\sqrt a$.\n\n**Beispiel:** Sonne 500 W/m² auf Beton ($b$ = 1643 in SI), 1 h: Oberfläche wird um 20,6 K wärmer.\n\n**Anders als bei der 1. Art** steigt die Oberfläche immer weiter, aber mit $\\sqrt t$ immer langsamer.",
    "pflicht": [
@@ -156,7 +156,7 @@
   },
   {
    "id": "EK213",
-   "gruppe": "Kurzzeit (halbunendlich)",
+   "gruppe": "Kurzzeitlösung",
    "frage": "Zwei Körper mit verschiedener Temperatur werden zusammengedrückt. Welche Temperatur stellt sich an der Kontaktstelle ein?",
    "antwort": "$$\\vartheta_K=\\frac{b_1\\vartheta_{0,1}+b_2\\vartheta_{0,2}}{b_1+b_2}\\qquad b=\\sqrt{\\lambda\\varrho c}$$\n\n**Ein gewichteter Mittelwert mit $b$ als Gewicht.** Er stellt sich sofort ein und bleibt **konstant**, solange beide Körper halbunendlich wirken.\n\n**Beispiel:** Haut 34 °C ($b$ = 1400), Gegenstand 5 °C:\n\n- Metall ($b$ = 24 000): 7 °C, fühlt sich eiskalt an\n- Holz ($b$ = 400): 28 °C, fühlt sich nur kühl an\n\n**Danach** rechnest du in jedem Körper mit der Kurzzeitlösung 1. Art weiter, mit $\\vartheta_S=\\vartheta_K$.",
    "pflicht": [
@@ -170,7 +170,7 @@
   },
   {
    "id": "EK214",
-   "gruppe": "Kurzzeit (halbunendlich)",
+   "gruppe": "Kurzzeitlösung",
    "frage": "Bei der Kurzzeitlösung läuft $\\vartheta^+$ von 0 nach 1, bei der Langzeitlösung von 1 nach 0. Warum, und was folgt daraus?",
    "antwort": "Es sind **zwei verschiedene Definitionen**:\n\n**Kurzzeit:** Anteil des Weges, der **geschafft** ist\n\n$$\\vartheta^+=\\frac{\\vartheta-\\vartheta_0}{\\vartheta_S-\\vartheta_0}$$\n\n**Langzeit:** Anteil, der noch **fehlt**\n\n$$\\vartheta^+=\\frac{\\vartheta-\\vartheta_U}{\\vartheta_0-\\vartheta_U}$$\n\n**Beispiel:** Start 5 °C, Umgebung 95 °C, Ziel 65 °C. Kurzzeit: 60/90 = 0,67. Langzeit: 30/90 = 0,33. Zusammen immer 1.\n\n**Auch $t^+$ ist verschieden:** Kurzzeit 3. Art mit $(\\lambda/\\alpha)^2$, Langzeit mit $R^2$ im Nenner.\n\n**Probe:** Liegt dein $\\vartheta^+$ nicht zwischen 0 und 1, hast du falsch herum eingesetzt.",
    "pflicht": [
@@ -180,7 +180,7 @@
   },
   {
    "id": "EK215",
-   "gruppe": "Kurzzeit (halbunendlich)",
+   "gruppe": "Kurzzeitlösung",
    "frage": "Wie liest du in der erfc-Tabelle rückwärts? Was machst du bei Werten über 1 oder unter 0?",
    "antwort": "1. Linke Seite ausrechnen, zum Beispiel erfc ξ = 0,53.\n2. In der Spalte **erfc** den nächsten Wert suchen: 0,52452.\n3. Dazu ξ ablesen: **0,45**.\n4. Nicht interpolieren, nächster Wert reicht. Das wird so gewertet.\n\n**Zum Einschätzen:** erfc(0) = 1, erfc(0,5) ≈ 0,48, erfc(1) ≈ 0,16, erfc(2) ≈ 0,005.\n\n**Wert über 1 oder negativ:** Zähler oder Nenner vertauscht, oder $\\vartheta_0$ und $\\vartheta_S$ verwechselt. Der Wert muss zwischen 0 und 1 liegen.\n\n**Abkühlen** geht mit derselben Formel. Zähler und Nenner sind dann beide negativ, der Bruch bleibt positiv.",
    "pflicht": [
@@ -190,7 +190,7 @@
   },
   {
    "id": "EK216",
-   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "gruppe": "Langzeitlösung",
    "frage": "Was ist $R$ in der Langzeitlösung: halbe oder ganze Dicke?",
    "antwort": "**$R$ ist der Weg von der Fläche mit Gradient null bis zur Oberfläche.**\n\n- Platte, **beidseitig** gekühlt oder erwärmt: **halbe** Dicke\n- Platte, **einseitig**, Rückseite isoliert oder dicht: **ganze** Dicke\n- Zylinder, Kugel: Radius\n\n**Dasselbe $R$ überall:** in $Bi=\\alpha R/\\lambda$, in $t^+=at/R^2$ und in $r^+=r/R$.\n\n**Beispiel:** Fladen 2 cm dick. In heißem Öl schwimmend: $R$ = 1 cm. Auf der isolierten Unterlage, nur von oben: $R$ = 2 cm, also **viermal** so lange (bei großem Bi).\n\n$r^+=0$ ist immer die Mitte bzw. die isolierte Seite, $r^+=1$ die Oberfläche.",
    "pflicht": [
@@ -203,7 +203,7 @@
   },
   {
    "id": "EK217",
-   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "gruppe": "Langzeitlösung",
    "frage": "Ab wann reicht das erste Glied der Reihe? Woran merkst du, dass es nicht reicht?",
    "antwort": "**Ab $t^+=\\dfrac{at}{R^2}>0{,}2$.** Dann ist der Fehler in der Mitte unter 2 %.\n\nDarunter wird er schnell groß. In der Mitte einer Kugel bei $t^+=0{,}05$ bis zu 30 %.\n\n**Warnzeichen:** Das erste Glied liefert $\\vartheta^+>1$ oder eine **negative** Zeit. Dann ist die Mitte noch fast unverändert und du brauchst die Kurzzeitlösung.\n\n**In der Klausur:**\n\n1. Zeit ausrechnen.\n2. $t^+$ dazu ausrechnen.\n3. Einen Satz: „$t^+=0{,}4>0{,}2$, das Abbrechen nach dem ersten Glied ist zulässig.“\n\nDie höheren Glieder verschwinden so schnell, weil $\\mu_2^2$ viel größer ist als $\\mu_1^2$.",
    "pflicht": [
@@ -214,7 +214,7 @@
   },
   {
    "id": "EK218",
-   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "gruppe": "Langzeitlösung",
    "frage": "Was passiert mit der Langzeitlösung bei sehr großem und bei sehr kleinem Bi?",
    "antwort": "**Bi → ∞** (Oberfläche sofort auf $\\vartheta_U$): letzte Tabellenzeile.\n\n| | $\\mu_1$ | $C_1$ |\n|---|---|---|\n| Platte | 1,571 = π/2 | 1,273 |\n| Zylinder | 2,405 | 1,602 |\n| Kugel | 3,142 = π | 2,000 |\n\nDie Zeit hängt dann nicht mehr von α ab. Stärker pusten bringt nichts.\n\n**Bi → 0** (innen überall gleich warm): $C_1\\to1$ und alles wird zur einfachen Abkühlung\n\n$$\\vartheta^+=e^{-t/\\tau}\\qquad\\tau=\\frac{\\varrho c}{\\alpha}\\cdot\\frac VA$$\n\nUnter $Bi\\approx0{,}1$ darfst du gleich ideal durchmischt rechnen. Das ist einfacher und kaum ungenau.",
    "pflicht": [
@@ -225,7 +225,7 @@
   },
   {
    "id": "EK219",
-   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "gruppe": "Langzeitlösung",
    "frage": "Kugelmitte: Warum ist $\\dfrac{\\sin(\\mu_1r^+)}{\\mu_1r^+}=1$? Und was setzt du an der Oberfläche ein?",
    "antwort": "**Mitte ($r^+=0$):** Der Bruch sieht nach 0/0 aus. Für kleine Winkel ist $\\sin z\\approx z$, also\n\n$$\\frac{\\sin z}{z}\\to1$$\n\nEinfach: In der Mitte steht bei **allen** drei Geometrien der Faktor 1.\n\n**Oberfläche ($r^+=1$):**\n\n- Platte $\\cos\\mu_1$\n- Zylinder $J_0(\\mu_1)$ aus Tabelle 3\n- Kugel $\\dfrac{\\sin\\mu_1}{\\mu_1}$\n\nRechner auf **Bogenmaß**. Beispiel $\\mu_1=1{,}5$: sin 1,5 = 0,997. Im Gradmaß käme 0,026 heraus, dann stimmt nichts mehr.\n\n**Probe:** Die Oberfläche ist immer näher an $\\vartheta_U$ als die Mitte.",
    "pflicht": [
@@ -239,7 +239,7 @@
   },
   {
    "id": "EK220",
-   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "gruppe": "Langzeitlösung",
    "frage": "„Wann ist es durch?“ und „Wann verbrennt es?“: An welcher Stelle rechnest du jeweils?",
    "antwort": "- **Durch, gar, überall trocken:** die Stelle, die **zuletzt** dran ist. Das ist die **Mitte** oder die isolierte Rückseite ($r^+=0$).\n- **Verbrannt, zu heiß, Material schon beschädigt:** die Stelle, die **zuerst** dran ist. Das ist die **Oberfläche** ($r^+=1$).\n\n**Typische Aufgabe:** Blech einseitig beheizt. Gefragt: Wann hat **alles** mindestens 60 °C? → Rückseite. Wann erreicht **irgendeine Stelle** 80 °C? → beheizte Oberfläche.\n\n**Strom am Rand:** Wenn du die Randtemperatur hast, ist $\\dot q=\\alpha(\\vartheta_R-\\vartheta_U)$ viel schneller als die Ableitung der Reihe. Für Stoff $\\dot m=\\beta(\\varrho_R-\\varrho_\\infty)$.",
    "pflicht": [
@@ -250,7 +250,7 @@
   },
   {
    "id": "EK221",
-   "gruppe": "Langzeit (Platte, Zylinder, Kugel)",
+   "gruppe": "Langzeitlösung",
    "frage": "Wie nennst du das passende Lösungsverfahren: Kurzzeitlösung, Langzeitlösung, Separationsansatz?",
    "antwort": "- **Frühe Zeiten**, Störung noch am Rand: **Kurzzeitlösung** (halbunendlicher Körper, Fehlerfunktion, hergeleitet mit Laplace)\n- **Späte Zeiten** in Platte, Zylinder, Kugel: **Langzeitlösung** = erstes Glied der Reihe\n- **Alle Zeiten** in einem endlichen Körper: **Separationsansatz** = vollständige Reihe\n\n**Begründung, die zählt:** „Die Wand ist endlich und es sind Profile für alle Zeiten gesucht, deshalb Separationsansatz.“ Oder: „Bis $t$ hat die Störung die Mitte nicht erreicht, deshalb halbunendlich.“\n\n**DGLs nur nach der Zeit oder nur nach dem Ort** (Kaffee, Rohr): Trennung der Variablen. Rippe, Biofilm: Ansatz $e^{\\lambda x}$, charakteristisches Polynom.",
    "pflicht": [

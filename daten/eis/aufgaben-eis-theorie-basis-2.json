@@ -1,13 +1,12 @@
 {
  "art": "aufgaben",
  "id": "eis-theorie-basis-2",
- "name": "Teil 1 Basis: Stoff und Bilanz",
+ "name": "Teil 1: Stoff und Bilanz",
  "reihenfolge": 2,
  "typen": [
   {
    "id": "ET06",
-   "titel": "Stoffdurchgang an der Phasengrenze",
-   "gruppe": "Stofftransport",
+   "titel": "Stoff durch die Phasengrenze",
    "info": "in 6 von 10 Klausuren · 4–9 P",
    "rezept": "EZ06",
    "varianten": [
@@ -497,7 +496,6 @@
   {
    "id": "ET07",
    "titel": "Einseitige Diffusion: Pfeile",
-   "gruppe": "Stofftransport",
    "info": "3 von 10, auch SoSe 25 · 4–6 P",
    "rezept": "EZ07",
    "varianten": [
@@ -883,7 +881,6 @@
   {
    "id": "ET08",
    "titel": "Einseitige Diffusion: Profile",
-   "gruppe": "Stofftransport",
    "info": "in 3 von 10 Klausuren · 3–4 P",
    "rezept": "EZ08",
    "varianten": [
@@ -1209,7 +1206,6 @@
   {
    "id": "ET09",
    "titel": "Integrale Bilanz, einfache Zahlen",
-   "gruppe": "Bilanzen",
    "info": "in 7 von 10 Klausuren · 3–5 P",
    "rezept": "EZ09",
    "varianten": [
@@ -1750,7 +1746,6 @@
   {
    "id": "ET10",
    "titel": "Grundlagen und Aussagen",
-   "gruppe": "Grundlagen",
    "info": "in 7 von 10 Klausuren · 3–8 P",
    "rezept": "EZ10",
    "varianten": [

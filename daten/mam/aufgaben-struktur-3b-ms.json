@@ -1,8 +1,8 @@
 {
  "art": "aufgaben",
  "id": "mam-struktur-3b-ms",
- "name": "Teil 2: MS Spektren & Mechanismen",
- "reihenfolge": 6,
+ "name": "Teil 2: MS Mechanismen",
+ "reihenfolge": 14,
  "typen": [
   {
    "id": "MSA26",
@@ -1695,7 +1695,7 @@
   },
   {
    "id": "MSA31",
-   "titel": "Reserve: RDA, McLafferty+1, Allyl",
+   "titel": "Reserve: RDA, Allyl und mehr",
    "gruppe": "Massenspektrometrie",
    "info": "nie in einer Klausur, nur Seminar",
    "rezept": "MSR27",

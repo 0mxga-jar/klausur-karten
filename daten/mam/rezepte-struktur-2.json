@@ -1,8 +1,8 @@
 {
  "art": "rezepte",
  "id": "mam-struktur-2-rezepte",
- "name": "Teil 2: Rezepte Strukturaufklärung",
- "reihenfolge": 3,
+ "name": "Teil 2: Strukturaufklärung",
+ "reihenfolge": 12,
  "rezepte": [
   {
    "id": "MSR10",

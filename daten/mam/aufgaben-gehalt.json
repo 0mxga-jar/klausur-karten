@@ -1,7 +1,7 @@
 {
  "art": "aufgaben",
  "id": "mam-gehalt-aufgaben",
- "name": "Teil 1: Rechnen und Skizzieren",
+ "name": "Teil 1: Rechnen, Skizzen",
  "reihenfolge": 1,
  "typen": [
   {
@@ -379,7 +379,7 @@
   },
   {
    "id": "MGA02",
-   "titel": "Coulometrische Titration (Faraday)",
+   "titel": "Coulometrische Titration",
    "gruppe": "Elektroanalytik",
    "info": "1× gefragt (SoSe 20) · 4 P",
    "rezept": "MGR02",
@@ -723,841 +723,6 @@
    ]
   },
   {
-   "id": "MGA03",
-   "titel": "Chromat/Dichromat: K aus E",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "info": "1× gefragt (SoSe 20) · 6 P",
-   "rezept": "MGR03",
-   "varianten": [
-    {
-     "stufe": 1,
-     "aufgabe": "In einer Lösung sind [CrO₄²⁻] = 2,0·10⁻⁴ mol/L und [Cr₂O₇²⁻] = 1,0·10⁻⁴ mol/L. Bei 400 nm ist ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm). Welche Extinktion misst man bei d = 1,0 cm?",
-     "ergebnis": "E ≈ 0,395",
-     "loesung": [
-      {
-       "titel": "Extinktionen addieren",
-       "text": "Jeder Stoff schwächt das Licht unabhängig, die Extinktionen addieren sich:\n\n$$E = (\\varepsilon_1 c_1 + \\varepsilon_2 c_2)\\cdot d$$"
-      },
-      {
-       "titel": "Einsetzen",
-       "text": "$$\\begin{aligned} \\frac{E}{d} &= 1880\\cdot 2{,}0\\cdot10^{-4} + 189\\cdot 1{,}0\\cdot10^{-4} \\\\ &= 0{,}376 + 0{,}0189 \\end{aligned}$$\n\n$$E = 0{,}395\\cdot 1{,}0 = \\underline{0{,}395}$$"
-      }
-     ],
-     "spielart": "Einstieg: nur E berechnen"
-    },
-    {
-     "stufe": 1,
-     "aufgabe": "In einer Lösung sind [CrO₄²⁻] = 3,0·10⁻⁴ mol/L und [Cr₂O₇²⁻] = 5,0·10⁻⁵ mol/L. Bei 400 nm ist ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm). Welche Extinktion misst man bei d = 2,0 cm?",
-     "ergebnis": "E ≈ 1,15",
-     "loesung": [
-      {
-       "titel": "Extinktionen addieren",
-       "text": "Jeder Stoff schwächt das Licht unabhängig, die Extinktionen addieren sich:\n\n$$E = (\\varepsilon_1 c_1 + \\varepsilon_2 c_2)\\cdot d$$"
-      },
-      {
-       "titel": "Einsetzen",
-       "text": "$$\\begin{aligned} \\frac{E}{d} &= 1880\\cdot 3{,}0\\cdot10^{-4} + 189\\cdot 5{,}0\\cdot10^{-5} \\\\ &= 0{,}564 + 0{,}00945 \\end{aligned}$$\n\n$$E = 0{,}573\\cdot 2{,}0 = \\underline{1{,}15}$$"
-      }
-     ],
-     "spielart": "Einstieg: nur E berechnen"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Eine Lösung von 3,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,6) hat in einer 1,5-cm-Küvette die Extinktion E = 0,768. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
-     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
-     "loesung": [
-      {
-       "titel": "Bezeichnungen und Cr-Bilanz",
-       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 3{,}0\\cdot10^{-4} = 6{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 6{,}00\\cdot10^{-4}$$"
-      },
-      {
-       "titel": "Extinktionen addieren sich",
-       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}768}{1{,}5} = 0{,}5120$$"
-      },
-      {
-       "titel": "Gleichungssystem lösen",
-       "text": "$x = 6{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 6{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}5120 \\end{aligned}$$\n\n$$y = \\frac{1{,}128 - 0{,}5120}{3571} = 1{,}725\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$x = 6{,}00\\cdot10^{-4} - 2y = 2{,}550\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "Massenwirkungsgesetz",
-       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}6} = 2{,}51\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}725\\cdot10^{-4}}{(2{,}550\\cdot10^{-4})^2\\cdot(2{,}51\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Eine Lösung von 2,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,4) hat in einer 1,0-cm-Küvette die Extinktion E = 0,287. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
-     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
-     "loesung": [
-      {
-       "titel": "Bezeichnungen und Cr-Bilanz",
-       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 2{,}0\\cdot10^{-4} = 4{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 4{,}00\\cdot10^{-4}$$"
-      },
-      {
-       "titel": "Extinktionen addieren sich",
-       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}287}{1{,}0} = 0{,}2870$$"
-      },
-      {
-       "titel": "Gleichungssystem lösen",
-       "text": "$x = 4{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 4{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}2870 \\end{aligned}$$\n\n$$\\begin{aligned} y &= \\frac{0{,}7520 - 0{,}2870}{3571} \\\\ &= 1{,}302\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 4{,}00\\cdot10^{-4} - 2y = 1{,}396\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "Massenwirkungsgesetz",
-       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}4} = 3{,}98\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}302\\cdot10^{-4}}{(1{,}396\\cdot10^{-4})^2\\cdot(3{,}98\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Eine Lösung von 4,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,8) hat in einer 1,0-cm-Küvette die Extinktion E = 0,831. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
-     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
-     "loesung": [
-      {
-       "titel": "Bezeichnungen und Cr-Bilanz",
-       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 4{,}0\\cdot10^{-4} = 8{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 8{,}00\\cdot10^{-4}$$"
-      },
-      {
-       "titel": "Extinktionen addieren sich",
-       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}831}{1{,}0} = 0{,}8310$$"
-      },
-      {
-       "titel": "Gleichungssystem lösen",
-       "text": "$x = 8{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 8{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}8310 \\end{aligned}$$\n\n$$y = \\frac{1{,}504 - 0{,}8310}{3571} = 1{,}885\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$x = 8{,}00\\cdot10^{-4} - 2y = 4{,}231\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "Massenwirkungsgesetz",
-       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}8} = 1{,}58\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}885\\cdot10^{-4}}{(4{,}231\\cdot10^{-4})^2\\cdot(1{,}58\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Eine Lösung von 2,5·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,5) hat in einer 2,0-cm-Küvette die Extinktion E = 0,779. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
-     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
-     "loesung": [
-      {
-       "titel": "Bezeichnungen und Cr-Bilanz",
-       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 2{,}5\\cdot10^{-4} = 5{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 5{,}00\\cdot10^{-4}$$"
-      },
-      {
-       "titel": "Extinktionen addieren sich",
-       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}779}{2{,}0} = 0{,}3895$$"
-      },
-      {
-       "titel": "Gleichungssystem lösen",
-       "text": "$x = 5{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 5{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}3895 \\end{aligned}$$\n\n$$\\begin{aligned} y &= \\frac{0{,}9400 - 0{,}3895}{3571} \\\\ &= 1{,}542\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 5{,}00\\cdot10^{-4} - 2y = 1{,}917\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "Massenwirkungsgesetz",
-       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}5} = 3{,}16\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}542\\cdot10^{-4}}{(1{,}917\\cdot10^{-4})^2\\cdot(3{,}16\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "3,0·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Wasser bei pH 5,6 (Puffer) gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelche Extinktion misst man in einer 1,0-cm-Küvette?",
-     "ergebnis": "E ≈ 0,512",
-     "loesung": [
-      {
-       "titel": "Zwei Gleichungen",
-       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$\n\nCr-Bilanz: $x + 2y = 6{,}00\\cdot10^{-4}$\n\nMassenwirkungsgesetz mit $[\\mathrm{H_3O^+}] = 2{,}51\\cdot10^{-6}$ mol/L:\n\n$$y = K\\,[\\mathrm{H_3O^+}]^2\\,x^2 = 2650\\,x^2$$"
-      },
-      {
-       "titel": "Quadratische Gleichung",
-       "text": "y in die Bilanz einsetzen:\n\n$$5300\\,x^2 + x - 6{,}00\\cdot10^{-4} = 0$$\n\nMitternachtsformel, nur die positive Lösung ist sinnvoll (Konzentration > 0):\n\n$$\\begin{aligned} x &= \\frac{-1 + \\sqrt{1 + 4\\cdot 5300\\cdot 6{,}00\\cdot10^{-4}}}{2\\cdot 5300} \\\\ &= 2{,}551\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$y = \\frac{6{,}00\\cdot10^{-4} - x}{2} = 1{,}725\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "Extinktion",
-       "text": "$$\\begin{aligned} &\\frac{E}{d} \\\\ &\\quad = 1880\\cdot 2{,}551\\cdot10^{-4} + 189\\cdot 1{,}725\\cdot10^{-4} \\\\ &\\quad = 0{,}5122 \\end{aligned}$$\n\n$$E = 0{,}5122\\cdot 1{,}0 = \\underline{0{,}512}$$\n\nDer Beitrag von Chromat überwiegt, weil sein ε zehnmal so groß ist."
-      }
-     ],
-     "spielart": "Umkehr: E gesucht, quadratische Gleichung"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "2,0·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Wasser bei pH 5,3 (Puffer) gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelche Extinktion misst man in einer 2,0-cm-Küvette?",
-     "ergebnis": "E ≈ 0,490",
-     "loesung": [
-      {
-       "titel": "Zwei Gleichungen",
-       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$\n\nCr-Bilanz: $x + 2y = 4{,}00\\cdot10^{-4}$\n\nMassenwirkungsgesetz mit $[\\mathrm{H_3O^+}] = 5{,}01\\cdot10^{-6}$ mol/L:\n\n$$y = K\\,[\\mathrm{H_3O^+}]^2\\,x^2 = 10\\,550\\,x^2$$"
-      },
-      {
-       "titel": "Quadratische Gleichung",
-       "text": "y in die Bilanz einsetzen:\n\n$$21\\,100\\,x^2 + x - 4{,}00\\cdot10^{-4} = 0$$\n\nMitternachtsformel, nur die positive Lösung ist sinnvoll (Konzentration > 0):\n\n$$\\begin{aligned} x &= \\frac{-1 + \\sqrt{1 + 4\\cdot 21\\,100\\cdot 4{,}00\\cdot10^{-4}}}{2\\cdot 21\\,100} \\\\ &= 1{,}160\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$y = \\frac{4{,}00\\cdot10^{-4} - x}{2} = 1{,}420\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "Extinktion",
-       "text": "$$\\begin{aligned} &\\frac{E}{d} \\\\ &\\quad = 1880\\cdot 1{,}160\\cdot10^{-4} + 189\\cdot 1{,}420\\cdot10^{-4} \\\\ &\\quad = 0{,}2449 \\end{aligned}$$\n\n$$E = 0{,}2449\\cdot 2{,}0 = \\underline{0{,}490}$$\n\nDer Beitrag von Chromat überwiegt, weil sein ε zehnmal so groß ist."
-      }
-     ],
-     "spielart": "Umkehr: E gesucht, quadratische Gleichung"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Eine Lösung von 3,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L gepuffertem Wasser hat in einer 1,5-cm-Küvette E = 0,888. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelchen pH-Wert hat die Lösung?",
-     "ergebnis": "pH ≈ 5,70",
-     "loesung": [
-      {
-       "titel": "Bezeichnungen und Cr-Bilanz",
-       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 3{,}0\\cdot10^{-4} = 6{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 6{,}00\\cdot10^{-4}$$"
-      },
-      {
-       "titel": "Extinktionen addieren sich",
-       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}888}{1{,}5} = 0{,}5920$$"
-      },
-      {
-       "titel": "Gleichungssystem lösen",
-       "text": "$x = 6{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 6{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}5920 \\end{aligned}$$\n\n$$y = \\frac{1{,}128 - 0{,}5920}{3571} = 1{,}501\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$x = 6{,}00\\cdot10^{-4} - 2y = 2{,}998\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "pH aus dem Massenwirkungsgesetz",
-       "text": "K ist gegeben, gesucht ist $[\\mathrm{H_3O^+}]$:\n\n$$\\begin{aligned} [\\mathrm{H_3O^+}] &= \\sqrt{\\frac{y}{K\\,x^2}} \\\\ &= \\sqrt{\\frac{1{,}501\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(2{,}998\\cdot10^{-4})^2}} \\\\ &= 1{,}99\\cdot10^{-6}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$\\mathrm{pH} = -\\lg[\\mathrm{H_3O^+}] = \\underline{5{,}70}$$"
-      }
-     ],
-     "spielart": "Umkehr: pH gesucht"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Eine Lösung von 2,5·10⁻⁴ mol K₂Cr₂O₇ in 1 L gepuffertem Wasser hat in einer 2,0-cm-Küvette E = 0,481. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelchen pH-Wert hat die Lösung?",
-     "ergebnis": "pH ≈ 5,20",
-     "loesung": [
-      {
-       "titel": "Bezeichnungen und Cr-Bilanz",
-       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 2{,}5\\cdot10^{-4} = 5{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 5{,}00\\cdot10^{-4}$$"
-      },
-      {
-       "titel": "Extinktionen addieren sich",
-       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}481}{2{,}0} = 0{,}2405$$"
-      },
-      {
-       "titel": "Gleichungssystem lösen",
-       "text": "$x = 5{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 5{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}2405 \\end{aligned}$$\n\n$$\\begin{aligned} y &= \\frac{0{,}9400 - 0{,}2405}{3571} \\\\ &= 1{,}959\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 5{,}00\\cdot10^{-4} - 2y = 1{,}082\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "pH aus dem Massenwirkungsgesetz",
-       "text": "K ist gegeben, gesucht ist $[\\mathrm{H_3O^+}]$:\n\n$$\\begin{aligned} [\\mathrm{H_3O^+}] &= \\sqrt{\\frac{y}{K\\,x^2}} \\\\ &= \\sqrt{\\frac{1{,}959\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(1{,}082\\cdot10^{-4})^2}} \\\\ &= 6{,}31\\cdot10^{-6}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$\\mathrm{pH} = -\\lg[\\mathrm{H_3O^+}] = \\underline{5{,}20}$$"
-      }
-     ],
-     "spielart": "Umkehr: pH gesucht"
-    },
-    {
-     "stufe": 3,
-     "spielart": "Transmission und Küvette in mm gegeben",
-     "aufgabe": "3,5·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Puffer (pH 5,6) gelöst. In einer **5,0-mm**-Küvette misst man bei 400 nm eine **Transmission** von 52,0 %. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne K.",
-     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
-     "loesung": [
-      {
-       "titel": "Transmission in Extinktion umrechnen",
-       "text": "$$E = -\\lg T = -\\lg 0{,}520 = 0{,}284$$\n\nNur Extinktionen darf man addieren, Transmissionen nicht."
-      },
-      {
-       "titel": "Schichtdicke in cm",
-       "text": "5,0 mm = 0,50 cm:\n\n$$\\frac{E}{d} = \\frac{0{,}284}{0{,}50\\,\\mathrm{cm}} = 0{,}5680\\,\\mathrm{cm^{-1}}$$"
-      },
-      {
-       "titel": "Zwei Gleichungen",
-       "text": "Cr-Bilanz: $x + 2y = 7{,}0\\cdot10^{-4}$\n\nLambert-Beer: $1880\\,x + 189\\,y = 0{,}5680$\n\nEingesetzt:\n\n$$\\begin{aligned} y &= \\frac{1880\\cdot7{,}0\\cdot10^{-4} - 0{,}5680}{3571} \\\\ &= 2{,}095\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 7{,}0\\cdot10^{-4} - 2y = 2{,}811\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "Massenwirkungsgesetz",
-       "text": "$[\\mathrm{H_3O^+}] = 10^{-5{,}6} = 2{,}51\\cdot10^{-6}$ mol/L\n\n$$K = \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} = \\underline{4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$"
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Einwaage in mg statt Konzentration",
-     "aufgabe": "29,4 mg K₂Cr₂O₇ (M = 294,2 g/mol) werden in einem **250-mL**-Kolben mit Puffer pH 5,5 gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelche Extinktion misst man in einer 1,0-cm-Küvette? Wie viel Prozent des Chroms liegt als Chromat vor?",
-     "ergebnis": "E ≈ 0,530, 32 % als Chromat",
-     "loesung": [
-      {
-       "titel": "Konzentration der Einwaage",
-       "text": "$$\\begin{aligned} c_0 &= \\frac{0{,}0294\\,\\mathrm{g}}{294{,}2\\,\\mathrm{g/mol}\\cdot0{,}250\\,\\mathrm{L}} \\\\ &= 4{,}00\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\nJedes Dichromat bringt zwei Cr: $x + 2y = 2c_0 = 7{,}99\\cdot10^{-4}$ mol/L"
-      },
-      {
-       "titel": "Massenwirkungsgesetz",
-       "text": "$[\\mathrm{H_3O^+}] = 10^{-5{,}5} = 3{,}16\\cdot10^{-6}$ mol/L\n\n$$y = K\\,[\\mathrm{H_3O^+}]^2\\,x^2 = 4200\\,x^2$$"
-      },
-      {
-       "titel": "Quadratische Gleichung",
-       "text": "$$8400\\,x^2 + x - 7{,}99\\cdot10^{-4} = 0$$\n\nPositive Lösung:\n\n$$x = 2{,}55\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$y = 2{,}72\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "Extinktion und Anteil",
-       "text": "$$E = 1880\\,x + 189\\,y = \\underline{0{,}530}$$\n\nAnteil Chromat am gesamten Chrom:\n\n$$\\frac{x}{x+2y} = \\frac{2{,}55\\cdot10^{-4}}{7{,}99\\cdot10^{-4}} = 32\\,\\%$$"
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Umkehr: pH für halbe Umwandlung",
-     "aufgabe": "3,0·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Wasser gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\na) Bei welchem pH-Wert liegt das Chrom **je zur Hälfte** als Chromat und als Dichromat vor?\n\nb) Welche Extinktion misst man dort (d = 1,0 cm)?",
-     "ergebnis": "pH ≈ 5,70, E ≈ 0,592",
-     "loesung": [
-      {
-       "titel": "a) Was heißt „zur Hälfte“?",
-       "text": "Insgesamt sind $6{,}0\\cdot10^{-4}$ mol/L Cr da. Je die Hälfte der **Cr-Atome**:\n\n- Chromat: $x = 3{,}0\\cdot10^{-4}$ mol/L\n- Dichromat: $2y = 3{,}0\\cdot10^{-4}$, also $y = 1{,}5\\cdot10^{-4}$ mol/L\n\nHälfte der Cr-Atome heißt **nicht** gleiche Konzentrationen."
-      },
-      {
-       "titel": "Nach [H₃O⁺] auflösen",
-       "text": "$$\\begin{aligned} [\\mathrm{H_3O^+}]^2 &= \\frac{y}{K\\,x^2} \\\\ &= \\frac{1{,}5\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(3{,}0\\cdot10^{-4})^2} \\end{aligned}$$\n\n$$[\\mathrm{H_3O^+}] = 1{,}99\\cdot10^{-6}\\,\\mathrm{mol/L}$$\n\n$$\\underline{\\mathrm{pH} = 5{,}70}$$"
-      },
-      {
-       "titel": "b) Extinktion",
-       "text": "$$\\begin{aligned} E &= 1880\\cdot3{,}0\\cdot10^{-4} + 189\\cdot1{,}5\\cdot10^{-4} \\\\ &= \\underline{0{,}592} \\end{aligned}$$\n\nFast alles kommt vom Chromat, obwohl nur die Hälfte des Chroms so vorliegt: Sein ε ist zehnmal so groß."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "MGA04",
-   "titel": "Lambert-Beer: E, T und c",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "info": "steckt in der Chromat-Aufgabe",
-   "rezept": "MGR04",
-   "varianten": [
-    {
-     "stufe": 1,
-     "aufgabe": "Ein Farbstoff hat ε = 3500 L/(mol·cm). Berechne Extinktion und Transmission einer Lösung mit c = 2,00·10⁻⁴ mol/L in einer 1,00-cm-Küvette.",
-     "ergebnis": "E ≈ 0,700, T ≈ 20,0 %",
-     "loesung": [
-      {
-       "titel": "Extinktion",
-       "text": "$$\\begin{aligned} E &= \\varepsilon\\cdot c\\cdot d \\\\ &= 3500\\cdot 2{,}00\\cdot10^{-4}\\cdot 1{,}00 \\\\ &= \\underline{0{,}700} \\end{aligned}$$\n\nDie Einheiten kürzen sich, E hat keine Einheit."
-      },
-      {
-       "titel": "Transmission",
-       "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-0{,}700} = 0{,}200$$\n\nEs kommen also **20,0 %** des Lichts durch."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 1,
-     "aufgabe": "Ein Farbstoff hat ε = 12 000 L/(mol·cm). Berechne Extinktion und Transmission einer Lösung mit c = 5,00·10⁻⁵ mol/L in einer 1,00-cm-Küvette.",
-     "ergebnis": "E ≈ 0,600, T ≈ 25,1 %",
-     "loesung": [
-      {
-       "titel": "Extinktion",
-       "text": "$$\\begin{aligned} E &= \\varepsilon\\cdot c\\cdot d \\\\ &= 12\\,000\\cdot 5{,}00\\cdot10^{-5}\\cdot 1{,}00 \\\\ &= \\underline{0{,}600} \\end{aligned}$$\n\nDie Einheiten kürzen sich, E hat keine Einheit."
-      },
-      {
-       "titel": "Transmission",
-       "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-0{,}600} = 0{,}251$$\n\nEs kommen also **25,1 %** des Lichts durch."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 1,
-     "aufgabe": "Ein Farbstoff hat ε = 7000 L/(mol·cm). Berechne Extinktion und Transmission einer Lösung mit c = 2,22·10⁻⁴ mol/L in einer 1,25-cm-Küvette.",
-     "ergebnis": "E ≈ 1,94, T ≈ 1,14 %",
-     "loesung": [
-      {
-       "titel": "Extinktion",
-       "text": "$$\\begin{aligned} E &= \\varepsilon\\cdot c\\cdot d \\\\ &= 7000\\cdot 2{,}22\\cdot10^{-4}\\cdot 1{,}25 \\\\ &= \\underline{1{,}94} \\end{aligned}$$\n\nDie Einheiten kürzen sich, E hat keine Einheit."
-      },
-      {
-       "titel": "Transmission",
-       "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-1{,}94} = 0{,}0114$$\n\nEs kommen also **1,14 %** des Lichts durch."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Ein Analyt hat ε = 2750 L/(mol·cm). Man misst in einer 2,0-cm-Küvette. Die Transmission soll zwischen 0,25 und 0,75 liegen, weil das Gerät dort am genauesten ist. In welchem Konzentrationsbereich (µmol/L) kann man messen?",
-     "ergebnis": "22,7 bis 109 µmol/L",
-     "loesung": [
-      {
-       "titel": "Transmission in Extinktion umrechnen",
-       "text": "Nur E ist proportional zu c, nicht T. Deshalb zuerst umrechnen mit $E = -\\lg T$:\n\n- $T = 0{,}75$: $E = 0{,}125$\n- $T = 0{,}25$: $E = 0{,}602$\n\nAchtung: große Transmission = kleine Konzentration."
-      },
-      {
-       "titel": "Lambert-Beer nach c umstellen",
-       "text": "$$c = \\frac{E}{\\varepsilon\\cdot d} = \\frac{E}{2750\\cdot 2{,}0}$$"
-      },
-      {
-       "titel": "Einsetzen",
-       "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}125}{5500} \\\\ &= 2{,}27\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 22{,}7\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{0{,}602}{5500} \\\\ &= 1{,}09\\cdot10^{-4}\\,\\mathrm{mol/L} \\\\ &= 109\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
-      }
-     ],
-     "spielart": "Messbereich aus Grenzen für T"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Ein Analyt hat ε = 8400 L/(mol·cm). Man misst in einer 1,0-cm-Küvette. Die Transmission soll zwischen 0,20 und 0,80 liegen, weil das Gerät dort am genauesten ist. In welchem Konzentrationsbereich (µmol/L) kann man messen?",
-     "ergebnis": "11,5 bis 83,2 µmol/L",
-     "loesung": [
-      {
-       "titel": "Transmission in Extinktion umrechnen",
-       "text": "Nur E ist proportional zu c, nicht T. Deshalb zuerst umrechnen mit $E = -\\lg T$:\n\n- $T = 0{,}80$: $E = 0{,}0969$\n- $T = 0{,}20$: $E = 0{,}699$\n\nAchtung: große Transmission = kleine Konzentration."
-      },
-      {
-       "titel": "Lambert-Beer nach c umstellen",
-       "text": "$$c = \\frac{E}{\\varepsilon\\cdot d} = \\frac{E}{8400\\cdot 1{,}0}$$"
-      },
-      {
-       "titel": "Einsetzen",
-       "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}0969}{8400} \\\\ &= 1{,}15\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 11{,}5\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{0{,}699}{8400} \\\\ &= 8{,}32\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 83{,}2\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
-      }
-     ],
-     "spielart": "Messbereich aus Grenzen für T"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Ein Analyt hat ε = 1560 L/(mol·cm). Man misst in einer 5,0-cm-Küvette. Die Transmission soll zwischen 0,10 und 0,60 liegen, weil das Gerät dort am genauesten ist. In welchem Konzentrationsbereich (µmol/L) kann man messen?",
-     "ergebnis": "28,4 bis 128 µmol/L",
-     "loesung": [
-      {
-       "titel": "Transmission in Extinktion umrechnen",
-       "text": "Nur E ist proportional zu c, nicht T. Deshalb zuerst umrechnen mit $E = -\\lg T$:\n\n- $T = 0{,}60$: $E = 0{,}222$\n- $T = 0{,}10$: $E = 1{,}00$\n\nAchtung: große Transmission = kleine Konzentration."
-      },
-      {
-       "titel": "Lambert-Beer nach c umstellen",
-       "text": "$$c = \\frac{E}{\\varepsilon\\cdot d} = \\frac{E}{1560\\cdot 5{,}0}$$"
-      },
-      {
-       "titel": "Einsetzen",
-       "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}222}{7800} \\\\ &= 2{,}84\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 28{,}4\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{1{,}00}{7800} \\\\ &= 1{,}28\\cdot10^{-4}\\,\\mathrm{mol/L} \\\\ &= 128\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
-      }
-     ],
-     "spielart": "Messbereich aus Grenzen für T"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Eine Lösung (c = 2,22·10⁻⁴ mol/L, ε = 7000 L/(mol·cm), d = 1,25 cm) wird gemessen.\n\na) Welche Extinktion hat sie?\n\nb) Welche Extinktion hat eine Lösung, die nur **halb so viel** Licht durchlässt, und welche Konzentration hat sie?",
-     "ergebnis": "a) E = 1,94, b) E = 2,24, c = 2,56·10⁻⁴ mol/L",
-     "loesung": [
-      {
-       "titel": "a) Extinktion",
-       "text": "$$E = 7000\\cdot 2{,}22\\cdot10^{-4}\\cdot 1{,}25 = \\underline{1{,}94}$$"
-      },
-      {
-       "titel": "b) Halbe Transmission",
-       "text": "Halbe Transmission heißt **nicht** doppelte Extinktion. Logarithmus ausrechnen:\n\n$$\\begin{aligned} E_2 &= -\\lg\\frac{T}{2} \\\\ &= -\\lg T + \\lg 2 \\\\ &= 1{,}94 + 0{,}301 \\\\ &= \\underline{2{,}24} \\end{aligned}$$"
-      },
-      {
-       "titel": "Konzentration",
-       "text": "$$c = \\frac{E_2}{\\varepsilon d} = \\frac{2{,}24}{8750} = \\underline{2{,}56\\cdot10^{-4}\\,\\mathrm{mol/L}}$$"
-      }
-     ],
-     "spielart": "Falle: halbe Transmission"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Eine Lösung (c = 1,50·10⁻⁴ mol/L, ε = 4200 L/(mol·cm), d = 1,00 cm) wird gemessen.\n\na) Welche Extinktion hat sie?\n\nb) Welche Extinktion hat eine Lösung, die nur **halb so viel** Licht durchlässt, und welche Konzentration hat sie?",
-     "ergebnis": "a) E = 0,630, b) E = 0,931, c = 2,22·10⁻⁴ mol/L",
-     "loesung": [
-      {
-       "titel": "a) Extinktion",
-       "text": "$$E = 4200\\cdot 1{,}50\\cdot10^{-4}\\cdot 1{,}00 = \\underline{0{,}630}$$"
-      },
-      {
-       "titel": "b) Halbe Transmission",
-       "text": "Halbe Transmission heißt **nicht** doppelte Extinktion. Logarithmus ausrechnen:\n\n$$\\begin{aligned} E_2 &= -\\lg\\frac{T}{2} \\\\ &= -\\lg T + \\lg 2 \\\\ &= 0{,}630 + 0{,}301 \\\\ &= \\underline{0{,}931} \\end{aligned}$$"
-      },
-      {
-       "titel": "Konzentration",
-       "text": "$$c = \\frac{E_2}{\\varepsilon d} = \\frac{0{,}931}{4200} = \\underline{2{,}22\\cdot10^{-4}\\,\\mathrm{mol/L}}$$"
-      }
-     ],
-     "spielart": "Falle: halbe Transmission"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Eine Lösung enthält zwei Farbstoffe A und B (d = 1 cm).\n\n| | ε(A) | ε(B) | E gemessen |\n|---|---|---|---|\n| λ₁ | 5200 | 800 | 0,344 |\n| λ₂ | 1100 | 6400 | 0,322 |\n\n(ε in L/(mol·cm)) Berechne c(A) und c(B).",
-     "ergebnis": "c(A) ≈ 6,00·10⁻⁵ mol/L, c(B) ≈ 4,00·10⁻⁵ mol/L",
-     "loesung": [
-      {
-       "titel": "Zwei Gleichungen aufstellen",
-       "text": "Bei jeder Wellenlänge addieren sich die Extinktionen. Zwei Unbekannte brauchen zwei Wellenlängen:\n\n$$5200\\,c_A + 800\\,c_B = 0{,}344$$\n\n$$1100\\,c_A + 6400\\,c_B = 0{,}322$$"
-      },
-      {
-       "titel": "Nach c(A) auflösen",
-       "text": "Erste Gleichung mal 6400, zweite mal 800, dann abziehen. c(B) fällt weg:\n\n$$\\begin{aligned} c_A &= \\frac{0{,}344\\cdot 6400 - 0{,}322\\cdot 800}{5200\\cdot 6400 - 800\\cdot 1100} \\\\ &= \\underline{6{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$"
-      },
-      {
-       "titel": "c(B) einsetzen",
-       "text": "$$\\begin{aligned} c_B &= \\frac{0{,}322 - 1100\\cdot 6{,}00\\cdot10^{-5}}{6400} \\\\ &= \\underline{4{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$\n\nProbe: $ 5200\\cdot 6{,}00\\cdot10^{-5} + 800\\cdot 4{,}00\\cdot10^{-5} = 0{,}344$, passt."
-      }
-     ],
-     "spielart": "Zwei Stoffe, zwei Wellenlängen"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Eine Lösung enthält zwei Farbstoffe A und B (d = 1 cm).\n\n| | ε(A) | ε(B) | E gemessen |\n|---|---|---|---|\n| λ₁ | 3000 | 1500 | 0,480 |\n| λ₂ | 600 | 4200 | 0,408 |\n\n(ε in L/(mol·cm)) Berechne c(A) und c(B).",
-     "ergebnis": "c(A) ≈ 1,20·10⁻⁴ mol/L, c(B) ≈ 8,00·10⁻⁵ mol/L",
-     "loesung": [
-      {
-       "titel": "Zwei Gleichungen aufstellen",
-       "text": "Bei jeder Wellenlänge addieren sich die Extinktionen. Zwei Unbekannte brauchen zwei Wellenlängen:\n\n$$3000\\,c_A + 1500\\,c_B = 0{,}480$$\n\n$$600\\,c_A + 4200\\,c_B = 0{,}408$$"
-      },
-      {
-       "titel": "Nach c(A) auflösen",
-       "text": "Erste Gleichung mal 4200, zweite mal 1500, dann abziehen. c(B) fällt weg:\n\n$$\\begin{aligned} c_A &= \\frac{0{,}480\\cdot 4200 - 0{,}408\\cdot 1500}{3000\\cdot 4200 - 1500\\cdot 600} \\\\ &= \\underline{1{,}20\\cdot10^{-4}\\,\\mathrm{mol/L}} \\end{aligned}$$"
-      },
-      {
-       "titel": "c(B) einsetzen",
-       "text": "$$\\begin{aligned} c_B &= \\frac{0{,}408 - 600\\cdot 1{,}20\\cdot10^{-4}}{4200} \\\\ &= \\underline{8{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$\n\nProbe: $ 3000\\cdot 1{,}20\\cdot10^{-4} + 1500\\cdot 8{,}00\\cdot10^{-5} = 0{,}480$, passt."
-      }
-     ],
-     "spielart": "Zwei Stoffe, zwei Wellenlängen"
-    },
-    {
-     "stufe": 2,
-     "spielart": "Umkehr: ε gesucht, Konzentration in mg/L",
-     "aufgabe": "Eine KMnO₄-Lösung mit 4,00 **mg/L** (M = 158,0 g/mol) hat bei 525 nm in einer 5,00-cm-Küvette die Extinktion 0,304.\n\na) Berechne den molaren Extinktionskoeffizienten.\n\nb) Eine andere Probe lässt in derselben Küvette 35,0 % des Lichts durch. Wie viel mg/L KMnO₄ enthält sie?",
-     "ergebnis": "ε ≈ 2400 L/(mol·cm), β ≈ 6,00 mg/L",
-     "loesung": [
-      {
-       "titel": "a) Konzentration umrechnen",
-       "text": "ε ist auf **mol** bezogen:\n\n$$c = \\frac{4{,}00\\cdot10^{-3}\\,\\mathrm{g/L}}{158{,}0\\,\\mathrm{g/mol}} = 2{,}53\\cdot10^{-5}\\,\\mathrm{mol/L}$$"
-      },
-      {
-       "titel": "Nach ε umstellen",
-       "text": "$$\\begin{aligned} \\varepsilon &= \\frac{E}{c\\cdot d} \\\\ &= \\frac{0{,}304}{2{,}53\\cdot10^{-5}\\cdot5{,}00} \\\\ &= \\underline{2400\\,\\mathrm{\\frac{L}{mol\\cdot cm}}} \\end{aligned}$$"
-      },
-      {
-       "titel": "b) Zweite Probe",
-       "text": "$$E = -\\lg 0{,}350 = 0{,}456$$\n\nGleiche Küvette, gleiches ε: E und β sind proportional.\n\n$$\\beta = 4{,}00\\,\\mathrm{mg/L}\\cdot\\frac{0{,}456}{0{,}304} = \\underline{6{,}00\\,\\mathrm{mg/L}}$$\n\nDafür braucht man ε gar nicht."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Falle: Falschlicht im Gerät",
-     "aufgabe": "In einem Photometer erreicht 1,0 % des Lichts den Detektor, ohne durch die Probe zu gehen (Falschlicht, bezogen auf I₀).\n\na) Eine Lösung hat wirklich E = 2,00. Was zeigt das Gerät?\n\nb) Und bei E = 0,50?\n\nc) Was folgt für die Wahl der Konzentration?",
-     "ergebnis": "a) 1,70, b) 0,491, c) bei kleiner Extinktion messen (etwa 0,1 bis 1)",
-     "loesung": [
-      {
-       "titel": "Ansatz",
-       "text": "Das Falschlicht $I_s = 0{,}010\\,I_0$ kommt bei Probe **und** Referenz dazu:\n\n$$E_\\mathrm{mess} = -\\lg\\frac{I + I_s}{I_0 + I_s} = -\\lg\\frac{10^{-E} + 0{,}010}{1{,}010}$$"
-      },
-      {
-       "titel": "a) E = 2,00",
-       "text": "$$E_\\mathrm{mess} = -\\lg\\frac{0{,}010+0{,}010}{1{,}010} = \\underline{1{,}70}$$\n\nDie Hälfte des Lichts am Detektor ist Falschlicht. Die Konzentration wird um 15 % zu klein."
-      },
-      {
-       "titel": "b) E = 0,50",
-       "text": "$$E_\\mathrm{mess} = -\\lg\\frac{0{,}316+0{,}010}{1{,}010} = \\underline{0{,}491}$$\n\nNur 1,8 % Fehler."
-      },
-      {
-       "titel": "c) Folgerung",
-       "text": "Je größer E, desto stärker stört das Falschlicht. Die Kalibriergerade **krümmt sich zur c-Achse**. Deshalb verdünnt man starke Lösungen auf E zwischen etwa 0,1 und 1. Es ist dieselbe Ursache wie bei einer zu breiten Linie in der AAS: Licht, das nicht absorbiert werden kann."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Zwei Küvetten hintereinander",
-     "aufgabe": "Zwei Küvetten mit verschiedenen Farbstofflösungen stehen hintereinander im Strahlengang. Allein lässt Küvette 1 50 % und Küvette 2 20 % des Lichts durch.\n\na) Wie viel Prozent kommen durch beide zusammen?\n\nb) Wie groß sind die Extinktionen einzeln und zusammen?\n\nc) Welche Regel steckt dahinter?",
-     "ergebnis": "T = 10 %, E = 0,301 + 0,699 = 1,000",
-     "loesung": [
-      {
-       "titel": "a) Transmissionen multiplizieren",
-       "text": "Durch Küvette 1 kommen 50 %. Davon lässt Küvette 2 noch 20 % durch:\n\n$$T = 0{,}50\\cdot0{,}20 = \\underline{0{,}10}$$"
-      },
-      {
-       "titel": "b) Extinktionen",
-       "text": "$E_1 = -\\lg 0{,}50 = 0{,}301$, $E_2 = -\\lg 0{,}20 = 0{,}699$\n\n$$E = -\\lg 0{,}10 = \\underline{1{,}000} = 0{,}301 + 0{,}699$$"
-      },
-      {
-       "titel": "c) Regel",
-       "text": "**Transmissionen multiplizieren sich, Extinktionen addieren sich.** Der Logarithmus macht aus dem Produkt eine Summe. Deshalb rechnet man bei Gemischen (z. B. Chromat und Dichromat) immer mit E."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "MGA05",
-   "titel": "Kalibrierung, Standardaddition",
-   "gruppe": "Allgemein",
-   "info": "noch nie gefragt · Übungsblatt",
-   "rezept": "MGR05",
-   "varianten": [
-    {
-     "stufe": 1,
-     "aufgabe": "Kalibriergerade: E = 0,0452·c + 0,0030 (c in mg/L). Die Probe ergibt E = 0,312. Wie groß ist die Konzentration in der Probe?",
-     "ergebnis": "c ≈ 6,84 mg/L",
-     "loesung": [
-      {
-       "titel": "Gerade nach c umstellen",
-       "text": "b ist der Achsenabschnitt (Blindwert), m die Steigung (Empfindlichkeit):\n\n$$\\begin{aligned} c &= \\frac{E - b}{m} \\\\ &= \\frac{0{,}312 - 0{,}0030}{0{,}0452} \\\\ &= 6{,}84\\,\\mathrm{mg/L} \\end{aligned}$$"
-      },
-      {
-       "titel": "Ergebnis",
-       "text": "Die Probe enthält **6,84 mg/L**. Prüfe immer, ob der Wert im Bereich der Standards liegt. Außerhalb darf man die Gerade nicht benutzen."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 1,
-     "aufgabe": "Kalibriergerade: E = 0,0187·c + 0,0050 (c in µg/L). Die Probe ergibt E = 0,274. Wie groß ist die Konzentration in der Probe?",
-     "ergebnis": "c ≈ 14,4 µg/L",
-     "loesung": [
-      {
-       "titel": "Gerade nach c umstellen",
-       "text": "b ist der Achsenabschnitt (Blindwert), m die Steigung (Empfindlichkeit):\n\n$$c = \\frac{E - b}{m} = \\frac{0{,}274 - 0{,}0050}{0{,}0187} = 14{,}4\\,\\mathrm{\\mu g/L}$$"
-      },
-      {
-       "titel": "Ergebnis",
-       "text": "Die Probe enthält **14,4 µg/L**. Prüfe immer, ob der Wert im Bereich der Standards liegt. Außerhalb darf man die Gerade nicht benutzen."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Kalibriergerade: E = 0,126·c + 0,011 (c in mg/L). Die Probe wurde 5-fach verdünnt und ergibt E = 0,498. Wie groß ist die Konzentration in der unverdünnten Probe?",
-     "ergebnis": "c ≈ 19,3 mg/L",
-     "loesung": [
-      {
-       "titel": "Gerade nach c umstellen",
-       "text": "b ist der Achsenabschnitt (Blindwert), m die Steigung (Empfindlichkeit):\n\n$$c = \\frac{E - b}{m} = \\frac{0{,}498 - 0{,}011}{0{,}126} = 3{,}87\\,\\mathrm{mg/L}$$"
-      },
-      {
-       "titel": "Verdünnung",
-       "text": "Gemessen wurde die verdünnte Lösung. Die Originalprobe ist 5-mal so konzentriert:\n\n$$c = 5\\cdot 3{,}87 = \\underline{19{,}3}\\ \\mathrm{mg/L}$$"
-      }
-     ],
-     "spielart": "Verdünnung zurückrechnen"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Standardaddition (Volumen bleibt gleich): Die Probe ergibt das Signal 0,186. Nach Zugabe von Analyt, der die Konzentration um 2,0 mg/L erhöht, ist das Signal 0,318. Wie groß ist die Konzentration in der Messlösung?",
-     "ergebnis": "c ≈ 2,82 mg/L",
-     "loesung": [
-      {
-       "titel": "Idee",
-       "text": "Das Signal ist proportional zur Konzentration: $S = m\\cdot c$. Die Steigung m gilt für **diese** Matrix, weil Probe und Zusatz in derselben Lösung gemessen werden."
-      },
-      {
-       "titel": "Steigung aus dem Zusatz",
-       "text": "$$m = \\frac{0{,}318 - 0{,}186}{2{,}0} = 0{,}0660$$\n\npro mg/L"
-      },
-      {
-       "titel": "Konzentration",
-       "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}186}{0{,}0660} = \\underline{2{,}82}\\ \\mathrm{mg/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
-      }
-     ],
-     "spielart": "Standardaddition mit einem Zusatz"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Standardaddition (Volumen bleibt gleich): Die Probe ergibt das Signal 0,242. Nach Zugabe von Analyt, der die Konzentration um 5,0 µg/L erhöht, ist das Signal 0,405. Wie groß ist die Konzentration in der Messlösung?",
-     "ergebnis": "c ≈ 7,42 µg/L",
-     "loesung": [
-      {
-       "titel": "Idee",
-       "text": "Das Signal ist proportional zur Konzentration: $S = m\\cdot c$. Die Steigung m gilt für **diese** Matrix, weil Probe und Zusatz in derselben Lösung gemessen werden."
-      },
-      {
-       "titel": "Steigung aus dem Zusatz",
-       "text": "$$m = \\frac{0{,}405 - 0{,}242}{5{,}0} = 0{,}0326$$\n\npro µg/L"
-      },
-      {
-       "titel": "Konzentration",
-       "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}242}{0{,}0326} = \\underline{7{,}42}\\ \\mathrm{\\mu g/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
-      }
-     ],
-     "spielart": "Standardaddition mit einem Zusatz"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Standardaddition (Volumen bleibt gleich): Die Probe ergibt das Signal 0,0950. Nach Zugabe von Analyt, der die Konzentration um 1,5 mg/L erhöht, ist das Signal 0,251. Wie groß ist die Konzentration in der Messlösung?",
-     "ergebnis": "c ≈ 0,913 mg/L",
-     "loesung": [
-      {
-       "titel": "Idee",
-       "text": "Das Signal ist proportional zur Konzentration: $S = m\\cdot c$. Die Steigung m gilt für **diese** Matrix, weil Probe und Zusatz in derselben Lösung gemessen werden."
-      },
-      {
-       "titel": "Steigung aus dem Zusatz",
-       "text": "$$m = \\frac{0{,}251 - 0{,}0950}{1{,}5} = 0{,}104$$\n\npro mg/L"
-      },
-      {
-       "titel": "Konzentration",
-       "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}0950}{0{,}104} = \\underline{0{,}913}\\ \\mathrm{mg/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
-      }
-     ],
-     "spielart": "Standardaddition mit einem Zusatz"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Standardaddition: In vier 50-mL-Kolben kommen je 10 mL Probe und 0, 2, 4, 6 mL Standard (20 mg/L). Dann wird auf 50 mL aufgefüllt. Signale: 0,152; 0,228; 0,304; 0,380.\n\nBerechne die Konzentration in der Originalprobe. Warum nimmt man hier keine normale Kalibriergerade?",
-     "ergebnis": "c ≈ 8,00 mg/L",
-     "loesung": [
-      {
-       "titel": "Zugesetzte Konzentration im Kolben",
-       "text": "Jeder Zusatz wird auf das Kolbenvolumen verdünnt: $c_\\mathrm{zu} = c_S\\cdot V_S/V_K$\n\n| V(Standard) in mL | c(zu) in mg/L | Signal |\n|---|---|---|\n| 0 | 0 | 0,152 |\n| 2 | 0,80 | 0,228 |\n| 4 | 1,6 | 0,304 |\n| 6 | 2,4 | 0,380 |"
-      },
-      {
-       "titel": "Steigung",
-       "text": "Die Punkte liegen auf einer Geraden, also genügen Anfang und Ende:\n\n$$m = \\frac{0{,}380 - 0{,}152}{2{,}4\\,\\mathrm{mg/L}} = 0{,}0950\\,\\mathrm{L/mg}$$"
-      },
-      {
-       "titel": "Konzentration im Kolben",
-       "text": "Bis zum Signal null verlängern:\n\n$$c_K = \\frac{0{,}152}{0{,}0950} = 1{,}60\\,\\mathrm{mg/L}$$"
-      },
-      {
-       "titel": "Zurück zur Originalprobe",
-       "text": "10 mL Probe wurden auf 50 mL verdünnt, Faktor 5,0:\n\n$$c = 5{,}0\\cdot 1{,}60 = \\underline{8{,}00\\,\\mathrm{mg/L}}$$"
-      },
-      {
-       "titel": "Warum Standardaddition?",
-       "text": "Wenn die **Matrix** das Signal verändert (Steigung anders als bei reinen Standards), gibt die externe Kalibrierung falsche Werte. Bei der Standardaddition steckt die gleiche Matrix in allen Lösungen."
-      }
-     ],
-     "spielart": "Standardaddition mit Kolbenreihe"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Standardaddition: In vier 25-mL-Kolben kommen je 5 mL Probe und 0, 1, 2, 3 mL Standard (10 mg/L). Dann wird auf 25 mL aufgefüllt. Signale: 0,210; 0,301; 0,392; 0,483.\n\nBerechne die Konzentration in der Originalprobe. Warum nimmt man hier keine normale Kalibriergerade?",
-     "ergebnis": "c ≈ 4,62 mg/L",
-     "loesung": [
-      {
-       "titel": "Zugesetzte Konzentration im Kolben",
-       "text": "Jeder Zusatz wird auf das Kolbenvolumen verdünnt: $c_\\mathrm{zu} = c_S\\cdot V_S/V_K$\n\n| V(Standard) in mL | c(zu) in mg/L | Signal |\n|---|---|---|\n| 0 | 0 | 0,210 |\n| 1 | 0,40 | 0,301 |\n| 2 | 0,80 | 0,392 |\n| 3 | 1,2 | 0,483 |"
-      },
-      {
-       "titel": "Steigung",
-       "text": "Die Punkte liegen auf einer Geraden, also genügen Anfang und Ende:\n\n$$m = \\frac{0{,}483 - 0{,}210}{1{,}2\\,\\mathrm{mg/L}} = 0{,}228\\,\\mathrm{L/mg}$$"
-      },
-      {
-       "titel": "Konzentration im Kolben",
-       "text": "Bis zum Signal null verlängern:\n\n$$c_K = \\frac{0{,}210}{0{,}228} = 0{,}923\\,\\mathrm{mg/L}$$"
-      },
-      {
-       "titel": "Zurück zur Originalprobe",
-       "text": "5 mL Probe wurden auf 25 mL verdünnt, Faktor 5,0:\n\n$$c = 5{,}0\\cdot 0{,}923 = \\underline{4{,}62\\,\\mathrm{mg/L}}$$"
-      },
-      {
-       "titel": "Warum Standardaddition?",
-       "text": "Wenn die **Matrix** das Signal verändert (Steigung anders als bei reinen Standards), gibt die externe Kalibrierung falsche Werte. Bei der Standardaddition steckt die gleiche Matrix in allen Lösungen."
-      }
-     ],
-     "spielart": "Standardaddition mit Kolbenreihe"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Kalibrierung mit internem Standard (IS). Kalibrierlösung: c(A) = 5,0 mg/L, S(A) = 1,20; c(IS) = 2,0 mg/L, S(IS) = 0,800.\n\nProbe, ebenfalls mit c(IS) = 2,0 mg/L: S(A) = 0,960, S(IS) = 0,640. Berechne c(A) in der Probe.",
-     "ergebnis": "c(A) ≈ 5,00 mg/L",
-     "loesung": [
-      {
-       "titel": "Responsefaktor aus der Kalibrierlösung",
-       "text": "Er vergleicht, wie stark beide Stoffe pro Konzentration antworten:\n\n$$R_f = \\frac{S_\\mathrm{IS}/c_\\mathrm{IS}}{S_A/c_A} = \\frac{0{,}800/2{,}0}{1{,}20/5{,}0} = 1{,}67$$"
-      },
-      {
-       "titel": "Probe auswerten",
-       "text": "$$\\begin{aligned} c_A &= R_f\\cdot c_\\mathrm{IS}\\cdot\\frac{S_A}{S_\\mathrm{IS}} \\\\ &= 1{,}67\\cdot 2{,}0\\cdot\\frac{0{,}960}{0{,}640} \\\\ &= \\underline{5{,}00\\,\\mathrm{mg/L}} \\end{aligned}$$"
-      },
-      {
-       "titel": "Was bringt das?",
-       "text": "Das Signal des Standards ist in der Probe auf 80,0 % gefallen (z. B. durch schlechteres Zerstäuben oder Verluste). Der Analyt ist im gleichen Maß betroffen. Im **Verhältnis** kürzt sich der Fehler heraus."
-      }
-     ],
-     "spielart": "Interner Standard"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Kalibrierung mit internem Standard (IS). Kalibrierlösung: c(A) = 10 mg/L, S(A) = 2,50; c(IS) = 4,0 mg/L, S(IS) = 1,60.\n\nProbe, ebenfalls mit c(IS) = 4,0 mg/L: S(A) = 1,75, S(IS) = 1,52. Berechne c(A) in der Probe.",
-     "ergebnis": "c(A) ≈ 7,37 mg/L",
-     "loesung": [
-      {
-       "titel": "Responsefaktor aus der Kalibrierlösung",
-       "text": "Er vergleicht, wie stark beide Stoffe pro Konzentration antworten:\n\n$$R_f = \\frac{S_\\mathrm{IS}/c_\\mathrm{IS}}{S_A/c_A} = \\frac{1{,}60/4{,}0}{2{,}50/10} = 1{,}60$$"
-      },
-      {
-       "titel": "Probe auswerten",
-       "text": "$$\\begin{aligned} c_A &= R_f\\cdot c_\\mathrm{IS}\\cdot\\frac{S_A}{S_\\mathrm{IS}} \\\\ &= 1{,}60\\cdot 4{,}0\\cdot\\frac{1{,}75}{1{,}52} \\\\ &= \\underline{7{,}37\\,\\mathrm{mg/L}} \\end{aligned}$$"
-      },
-      {
-       "titel": "Was bringt das?",
-       "text": "Das Signal des Standards ist in der Probe auf 95,0 % gefallen (z. B. durch schlechteres Zerstäuben oder Verluste). Der Analyt ist im gleichen Maß betroffen. Im **Verhältnis** kürzt sich der Fehler heraus."
-      }
-     ],
-     "spielart": "Interner Standard"
-    },
-    {
-     "stufe": 3,
-     "spielart": "Matrixeffekt: extern gegen Zusatz",
-     "aufgabe": "Eine Probe ergibt das Signal 0,240. Die externe Kalibrierung mit Standards in reinem Wasser hat die Steigung 0,100 L/mg. Bei der Standardaddition zur Probe steigt das Signal nur um 0,160, wenn man die Konzentration um 2,00 mg/L erhöht.\n\na) Berechne den Gehalt auf beiden Wegen.\n\nb) Welcher Wert ist richtig? Wie groß ist der Fehler des anderen?",
-     "ergebnis": "extern 2,40 mg/L, Standardaddition 3,00 mg/L (richtig), Fehler −20 %",
-     "loesung": [
-      {
-       "titel": "a) Externe Kalibrierung",
-       "text": "$$c = \\frac{0{,}240}{0{,}100} = 2{,}40\\,\\mathrm{mg/L}$$"
-      },
-      {
-       "titel": "Standardaddition",
-       "text": "Steigung **in der Probenmatrix**:\n\n$$m = \\frac{0{,}160}{2{,}00} = 0{,}0800\\,\\mathrm{L/mg}$$\n\n$$c = \\frac{0{,}240}{0{,}0800} = \\underline{3{,}00\\,\\mathrm{mg/L}}$$"
-      },
-      {
-       "titel": "b) Bewertung",
-       "text": "Die Matrix drückt das Signal auf 80 %. Die Steigung in Wasser gilt für die Probe nicht. Richtig ist die **Standardaddition**, weil Zusatz und Analyt in derselben Matrix gemessen werden.\n\nFehler der externen Kalibrierung:\n\n$$\\frac{2{,}40 - 3{,}00}{3{,}00} = -20\\,\\%$$\n\nein **Minderbefund**."
-      },
-      {
-       "titel": "Woran erkennt man das im Labor?",
-       "text": "Beide Geraden in ein Diagramm zeichnen: Sind sie **nicht parallel**, gibt es einen Matrixeffekt."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Messwert außerhalb der Kalibrierung",
-     "aufgabe": "Kalibriert wurde mit Standards von 0 bis 10 mg/L: E = 0,0452·c + 0,0030. Die Probe ergibt E = 0,842. Nach 5-facher Verdünnung ergibt sie E = 0,201.\n\nWelchen Gehalt gibst du an? Warum stimmen die beiden Rechnungen nicht überein?",
-     "ergebnis": "c ≈ 21,9 mg/L (aus der Verdünnung), nicht 18,6 mg/L",
-     "loesung": [
-      {
-       "titel": "Unverdünnt",
-       "text": "$$c = \\frac{0{,}842-0{,}003}{0{,}0452} = 18{,}6\\,\\mathrm{mg/L}$$\n\nDas liegt weit **über** dem höchsten Standard (10 mg/L). Dort ist die Gerade nicht geprüft, dieser Wert zählt nicht."
-      },
-      {
-       "titel": "Verdünnt",
-       "text": "$$c = \\frac{0{,}201-0{,}003}{0{,}0452} = 4{,}38\\,\\mathrm{mg/L}$$\n\nDas liegt im Kalibrierbereich. Mal 5:\n\n$$\\underline{c = 21{,}9\\,\\mathrm{mg/L}}$$"
-      },
-      {
-       "titel": "Warum der Unterschied?",
-       "text": "Bei hoher Konzentration **krümmt** sich die Kurve zur c-Achse (Falschlicht, Wechselwirkungen, Abweichung von Lambert-Beer). Das Signal ist kleiner, als die Gerade vorhersagt, die Rechnung liefert zu wenig. Regel: Immer im **linearen Bereich** messen, sonst verdünnen."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Standardaddition mit Volumenänderung",
-     "aufgabe": "20,0 mL Probe ergeben das Signal 0,200. Dann gibt man **1,00 mL** Standardlösung (50,0 mg/L) direkt dazu, ohne aufzufüllen. Das Signal steigt auf 0,300.\n\nBerechne die Konzentration der Probe. Wie falsch wäre das Ergebnis, wenn man die Verdünnung vergisst?",
-     "ergebnis": "c ≈ 4,35 mg/L",
-     "loesung": [
-      {
-       "titel": "Was ändert sich?",
-       "text": "Durch den Zusatz steigt die Menge Analyt, aber auch das Volumen: 21,0 mL. Die Probe wird also leicht **verdünnt**."
-      },
-      {
-       "titel": "Konzentration nach dem Zusatz",
-       "text": "$$c_1 = \\frac{20{,}0\\,c + 1{,}00\\cdot50{,}0}{21{,}0}$$"
-      },
-      {
-       "titel": "Signale ins Verhältnis setzen",
-       "text": "$$\\frac{S_1}{S_0} = \\frac{0{,}300}{0{,}200} = 1{,}50 = \\frac{c_1}{c}$$\n\n$$1{,}50\\cdot21{,}0\\,c = 20{,}0\\,c + 50{,}0$$\n\n$$11{,}5\\,c = 50{,}0$$\n\n$$\\underline{c = 4{,}35\\,\\mathrm{mg/L}}$$"
-      },
-      {
-       "titel": "Ohne Volumenkorrektur",
-       "text": "Mit „Zusatz 50,0/20,0 = 2,50 mg/L, Volumen unverändert“ käme $c = 2{,}50\\cdot\\frac{0{,}200}{0{,}100} = 5{,}00$ mg/L heraus, also 15 % zu viel. Deshalb füllt man alle Kolben auf dasselbe Volumen auf oder setzt sehr kleine Volumina zu."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "MGA06",
    "titel": "Leitfähigkeitstitration zeichnen",
    "gruppe": "Elektroanalytik",
@@ -1879,9 +1044,563 @@
    ]
   },
   {
+   "id": "MGA03",
+   "titel": "Chromat/Dichromat: K aus E",
+   "gruppe": "UV/Vis, Monochromator",
+   "info": "1× gefragt (SoSe 20) · 6 P",
+   "rezept": "MGR03",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "In einer Lösung sind [CrO₄²⁻] = 2,0·10⁻⁴ mol/L und [Cr₂O₇²⁻] = 1,0·10⁻⁴ mol/L. Bei 400 nm ist ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm). Welche Extinktion misst man bei d = 1,0 cm?",
+     "ergebnis": "E ≈ 0,395",
+     "loesung": [
+      {
+       "titel": "Extinktionen addieren",
+       "text": "Jeder Stoff schwächt das Licht unabhängig, die Extinktionen addieren sich:\n\n$$E = (\\varepsilon_1 c_1 + \\varepsilon_2 c_2)\\cdot d$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{E}{d} &= 1880\\cdot 2{,}0\\cdot10^{-4} + 189\\cdot 1{,}0\\cdot10^{-4} \\\\ &= 0{,}376 + 0{,}0189 \\end{aligned}$$\n\n$$E = 0{,}395\\cdot 1{,}0 = \\underline{0{,}395}$$"
+      }
+     ],
+     "spielart": "Einstieg: nur E berechnen"
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "In einer Lösung sind [CrO₄²⁻] = 3,0·10⁻⁴ mol/L und [Cr₂O₇²⁻] = 5,0·10⁻⁵ mol/L. Bei 400 nm ist ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm). Welche Extinktion misst man bei d = 2,0 cm?",
+     "ergebnis": "E ≈ 1,15",
+     "loesung": [
+      {
+       "titel": "Extinktionen addieren",
+       "text": "Jeder Stoff schwächt das Licht unabhängig, die Extinktionen addieren sich:\n\n$$E = (\\varepsilon_1 c_1 + \\varepsilon_2 c_2)\\cdot d$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} \\frac{E}{d} &= 1880\\cdot 3{,}0\\cdot10^{-4} + 189\\cdot 5{,}0\\cdot10^{-5} \\\\ &= 0{,}564 + 0{,}00945 \\end{aligned}$$\n\n$$E = 0{,}573\\cdot 2{,}0 = \\underline{1{,}15}$$"
+      }
+     ],
+     "spielart": "Einstieg: nur E berechnen"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung von 3,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,6) hat in einer 1,5-cm-Küvette die Extinktion E = 0,768. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 3{,}0\\cdot10^{-4} = 6{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 6{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}768}{1{,}5} = 0{,}5120$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 6{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 6{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}5120 \\end{aligned}$$\n\n$$y = \\frac{1{,}128 - 0{,}5120}{3571} = 1{,}725\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$x = 6{,}00\\cdot10^{-4} - 2y = 2{,}550\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}6} = 2{,}51\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}725\\cdot10^{-4}}{(2{,}550\\cdot10^{-4})^2\\cdot(2{,}51\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung von 2,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,4) hat in einer 1,0-cm-Küvette die Extinktion E = 0,287. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 2{,}0\\cdot10^{-4} = 4{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 4{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}287}{1{,}0} = 0{,}2870$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 4{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 4{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}2870 \\end{aligned}$$\n\n$$\\begin{aligned} y &= \\frac{0{,}7520 - 0{,}2870}{3571} \\\\ &= 1{,}302\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 4{,}00\\cdot10^{-4} - 2y = 1{,}396\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}4} = 3{,}98\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}302\\cdot10^{-4}}{(1{,}396\\cdot10^{-4})^2\\cdot(3{,}98\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung von 4,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,8) hat in einer 1,0-cm-Küvette die Extinktion E = 0,831. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 4{,}0\\cdot10^{-4} = 8{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 8{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}831}{1{,}0} = 0{,}8310$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 8{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 8{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}8310 \\end{aligned}$$\n\n$$y = \\frac{1{,}504 - 0{,}8310}{3571} = 1{,}885\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$x = 8{,}00\\cdot10^{-4} - 2y = 4{,}231\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}8} = 1{,}58\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}885\\cdot10^{-4}}{(4{,}231\\cdot10^{-4})^2\\cdot(1{,}58\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Eine Lösung von 2,5·10⁻⁴ mol K₂Cr₂O₇ in 1 L Wasser (Puffer, pH 5,5) hat in einer 2,0-cm-Küvette die Extinktion E = 0,779. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne die Gleichgewichtskonstante K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 2{,}5\\cdot10^{-4} = 5{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 5{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}779}{2{,}0} = 0{,}3895$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 5{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 5{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}3895 \\end{aligned}$$\n\n$$\\begin{aligned} y &= \\frac{0{,}9400 - 0{,}3895}{3571} \\\\ &= 1{,}542\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 5{,}00\\cdot10^{-4} - 2y = 1{,}917\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "Wasser ist das Lösungsmittel und steht nicht im Ausdruck. $[\\mathrm{H_3O^+}] = 10^{-5{,}5} = 3{,}16\\cdot10^{-6}$ mol/L:\n\n$$\\begin{aligned} K &= \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} \\\\ &= \\frac{1{,}542\\cdot10^{-4}}{(1{,}917\\cdot10^{-4})^2\\cdot(3{,}16\\cdot10^{-6})^2} \\end{aligned}$$\n\n$$\\underline{K \\approx 4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$\n\nEinheit: mol/L geteilt durch (mol/L)⁴ ergibt L³/mol³."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "3,0·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Wasser bei pH 5,6 (Puffer) gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelche Extinktion misst man in einer 1,0-cm-Küvette?",
+     "ergebnis": "E ≈ 0,512",
+     "loesung": [
+      {
+       "titel": "Zwei Gleichungen",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$\n\nCr-Bilanz: $x + 2y = 6{,}00\\cdot10^{-4}$\n\nMassenwirkungsgesetz mit $[\\mathrm{H_3O^+}] = 2{,}51\\cdot10^{-6}$ mol/L:\n\n$$y = K\\,[\\mathrm{H_3O^+}]^2\\,x^2 = 2650\\,x^2$$"
+      },
+      {
+       "titel": "Quadratische Gleichung",
+       "text": "y in die Bilanz einsetzen:\n\n$$5300\\,x^2 + x - 6{,}00\\cdot10^{-4} = 0$$\n\nMitternachtsformel, nur die positive Lösung ist sinnvoll (Konzentration > 0):\n\n$$\\begin{aligned} x &= \\frac{-1 + \\sqrt{1 + 4\\cdot 5300\\cdot 6{,}00\\cdot10^{-4}}}{2\\cdot 5300} \\\\ &= 2{,}551\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$y = \\frac{6{,}00\\cdot10^{-4} - x}{2} = 1{,}725\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} &\\frac{E}{d} \\\\ &\\quad = 1880\\cdot 2{,}551\\cdot10^{-4} + 189\\cdot 1{,}725\\cdot10^{-4} \\\\ &\\quad = 0{,}5122 \\end{aligned}$$\n\n$$E = 0{,}5122\\cdot 1{,}0 = \\underline{0{,}512}$$\n\nDer Beitrag von Chromat überwiegt, weil sein ε zehnmal so groß ist."
+      }
+     ],
+     "spielart": "Umkehr: E gesucht, quadratische Gleichung"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "2,0·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Wasser bei pH 5,3 (Puffer) gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelche Extinktion misst man in einer 2,0-cm-Küvette?",
+     "ergebnis": "E ≈ 0,490",
+     "loesung": [
+      {
+       "titel": "Zwei Gleichungen",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$\n\nCr-Bilanz: $x + 2y = 4{,}00\\cdot10^{-4}$\n\nMassenwirkungsgesetz mit $[\\mathrm{H_3O^+}] = 5{,}01\\cdot10^{-6}$ mol/L:\n\n$$y = K\\,[\\mathrm{H_3O^+}]^2\\,x^2 = 10\\,550\\,x^2$$"
+      },
+      {
+       "titel": "Quadratische Gleichung",
+       "text": "y in die Bilanz einsetzen:\n\n$$21\\,100\\,x^2 + x - 4{,}00\\cdot10^{-4} = 0$$\n\nMitternachtsformel, nur die positive Lösung ist sinnvoll (Konzentration > 0):\n\n$$\\begin{aligned} x &= \\frac{-1 + \\sqrt{1 + 4\\cdot 21\\,100\\cdot 4{,}00\\cdot10^{-4}}}{2\\cdot 21\\,100} \\\\ &= 1{,}160\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$y = \\frac{4{,}00\\cdot10^{-4} - x}{2} = 1{,}420\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} &\\frac{E}{d} \\\\ &\\quad = 1880\\cdot 1{,}160\\cdot10^{-4} + 189\\cdot 1{,}420\\cdot10^{-4} \\\\ &\\quad = 0{,}2449 \\end{aligned}$$\n\n$$E = 0{,}2449\\cdot 2{,}0 = \\underline{0{,}490}$$\n\nDer Beitrag von Chromat überwiegt, weil sein ε zehnmal so groß ist."
+      }
+     ],
+     "spielart": "Umkehr: E gesucht, quadratische Gleichung"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung von 3,0·10⁻⁴ mol K₂Cr₂O₇ in 1 L gepuffertem Wasser hat in einer 1,5-cm-Küvette E = 0,888. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelchen pH-Wert hat die Lösung?",
+     "ergebnis": "pH ≈ 5,70",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 3{,}0\\cdot10^{-4} = 6{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 6{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}888}{1{,}5} = 0{,}5920$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 6{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 6{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}5920 \\end{aligned}$$\n\n$$y = \\frac{1{,}128 - 0{,}5920}{3571} = 1{,}501\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$x = 6{,}00\\cdot10^{-4} - 2y = 2{,}998\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "pH aus dem Massenwirkungsgesetz",
+       "text": "K ist gegeben, gesucht ist $[\\mathrm{H_3O^+}]$:\n\n$$\\begin{aligned} [\\mathrm{H_3O^+}] &= \\sqrt{\\frac{y}{K\\,x^2}} \\\\ &= \\sqrt{\\frac{1{,}501\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(2{,}998\\cdot10^{-4})^2}} \\\\ &= 1{,}99\\cdot10^{-6}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$\\mathrm{pH} = -\\lg[\\mathrm{H_3O^+}] = \\underline{5{,}70}$$"
+      }
+     ],
+     "spielart": "Umkehr: pH gesucht"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung von 2,5·10⁻⁴ mol K₂Cr₂O₇ in 1 L gepuffertem Wasser hat in einer 2,0-cm-Küvette E = 0,481. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelchen pH-Wert hat die Lösung?",
+     "ergebnis": "pH ≈ 5,20",
+     "loesung": [
+      {
+       "titel": "Bezeichnungen und Cr-Bilanz",
+       "text": "$x = [\\mathrm{CrO_4^{2-}}]$, $y = [\\mathrm{Cr_2O_7^{2-}}]$. Jedes Dichromat enthält zwei Chrom, eingewogen sind also $2\\cdot 2{,}5\\cdot10^{-4} = 5{,}0\\cdot10^{-4}$ mol/L Cr:\n\n$$x + 2y = 5{,}00\\cdot10^{-4}$$"
+      },
+      {
+       "titel": "Extinktionen addieren sich",
+       "text": "Beide Stoffe absorbieren. Nach Lambert-Beer:\n\n$$\\frac{E}{d} = 1880\\,x + 189\\,y = \\frac{0{,}481}{2{,}0} = 0{,}2405$$"
+      },
+      {
+       "titel": "Gleichungssystem lösen",
+       "text": "$x = 5{,}00\\cdot10^{-4} - 2y$ einsetzen:\n\n$$\\begin{aligned} &1880\\cdot 5{,}00\\cdot10^{-4} - 3760\\,y + 189\\,y \\\\ &\\quad = 0{,}2405 \\end{aligned}$$\n\n$$\\begin{aligned} y &= \\frac{0{,}9400 - 0{,}2405}{3571} \\\\ &= 1{,}959\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 5{,}00\\cdot10^{-4} - 2y = 1{,}082\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "pH aus dem Massenwirkungsgesetz",
+       "text": "K ist gegeben, gesucht ist $[\\mathrm{H_3O^+}]$:\n\n$$\\begin{aligned} [\\mathrm{H_3O^+}] &= \\sqrt{\\frac{y}{K\\,x^2}} \\\\ &= \\sqrt{\\frac{1{,}959\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(1{,}082\\cdot10^{-4})^2}} \\\\ &= 6{,}31\\cdot10^{-6}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$\\mathrm{pH} = -\\lg[\\mathrm{H_3O^+}] = \\underline{5{,}20}$$"
+      }
+     ],
+     "spielart": "Umkehr: pH gesucht"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Transmission und Küvette in mm gegeben",
+     "aufgabe": "3,5·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Puffer (pH 5,6) gelöst. In einer **5,0-mm**-Küvette misst man bei 400 nm eine **Transmission** von 52,0 %. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nBerechne K.",
+     "ergebnis": "K ≈ 4,2·10¹⁴ L³/mol³",
+     "loesung": [
+      {
+       "titel": "Transmission in Extinktion umrechnen",
+       "text": "$$E = -\\lg T = -\\lg 0{,}520 = 0{,}284$$\n\nNur Extinktionen darf man addieren, Transmissionen nicht."
+      },
+      {
+       "titel": "Schichtdicke in cm",
+       "text": "5,0 mm = 0,50 cm:\n\n$$\\frac{E}{d} = \\frac{0{,}284}{0{,}50\\,\\mathrm{cm}} = 0{,}5680\\,\\mathrm{cm^{-1}}$$"
+      },
+      {
+       "titel": "Zwei Gleichungen",
+       "text": "Cr-Bilanz: $x + 2y = 7{,}0\\cdot10^{-4}$\n\nLambert-Beer: $1880\\,x + 189\\,y = 0{,}5680$\n\nEingesetzt:\n\n$$\\begin{aligned} y &= \\frac{1880\\cdot7{,}0\\cdot10^{-4} - 0{,}5680}{3571} \\\\ &= 2{,}095\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\n$$x = 7{,}0\\cdot10^{-4} - 2y = 2{,}811\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "$[\\mathrm{H_3O^+}] = 10^{-5{,}6} = 2{,}51\\cdot10^{-6}$ mol/L\n\n$$K = \\frac{y}{x^2\\,[\\mathrm{H_3O^+}]^2} = \\underline{4{,}2\\cdot10^{14}\\,\\mathrm{L^3/mol^3}}$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Einwaage in mg statt Konzentration",
+     "aufgabe": "29,4 mg K₂Cr₂O₇ (M = 294,2 g/mol) werden in einem **250-mL**-Kolben mit Puffer pH 5,5 gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\nWelche Extinktion misst man in einer 1,0-cm-Küvette? Wie viel Prozent des Chroms liegt als Chromat vor?",
+     "ergebnis": "E ≈ 0,530, 32 % als Chromat",
+     "loesung": [
+      {
+       "titel": "Konzentration der Einwaage",
+       "text": "$$\\begin{aligned} c_0 &= \\frac{0{,}0294\\,\\mathrm{g}}{294{,}2\\,\\mathrm{g/mol}\\cdot0{,}250\\,\\mathrm{L}} \\\\ &= 4{,}00\\cdot10^{-4}\\,\\mathrm{mol/L} \\end{aligned}$$\n\nJedes Dichromat bringt zwei Cr: $x + 2y = 2c_0 = 7{,}99\\cdot10^{-4}$ mol/L"
+      },
+      {
+       "titel": "Massenwirkungsgesetz",
+       "text": "$[\\mathrm{H_3O^+}] = 10^{-5{,}5} = 3{,}16\\cdot10^{-6}$ mol/L\n\n$$y = K\\,[\\mathrm{H_3O^+}]^2\\,x^2 = 4200\\,x^2$$"
+      },
+      {
+       "titel": "Quadratische Gleichung",
+       "text": "$$8400\\,x^2 + x - 7{,}99\\cdot10^{-4} = 0$$\n\nPositive Lösung:\n\n$$x = 2{,}55\\cdot10^{-4}\\,\\mathrm{mol/L}$$\n\n$$y = 2{,}72\\cdot10^{-4}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Extinktion und Anteil",
+       "text": "$$E = 1880\\,x + 189\\,y = \\underline{0{,}530}$$\n\nAnteil Chromat am gesamten Chrom:\n\n$$\\frac{x}{x+2y} = \\frac{2{,}55\\cdot10^{-4}}{7{,}99\\cdot10^{-4}} = 32\\,\\%$$"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: pH für halbe Umwandlung",
+     "aufgabe": "3,0·10⁻⁴ mol K₂Cr₂O₇ werden in 1 L Wasser gelöst. K = 4,2·10¹⁴ L³/mol³. ε(CrO₄²⁻) = 1,88·10³ und ε(Cr₂O₇²⁻) = 1,89·10² L/(mol·cm) bei 400 nm. Reaktion: 2 CrO₄²⁻ + 2 H₃O⁺ ⇌ Cr₂O₇²⁻ + 2 H₂O.\n\na) Bei welchem pH-Wert liegt das Chrom **je zur Hälfte** als Chromat und als Dichromat vor?\n\nb) Welche Extinktion misst man dort (d = 1,0 cm)?",
+     "ergebnis": "pH ≈ 5,70, E ≈ 0,592",
+     "loesung": [
+      {
+       "titel": "a) Was heißt „zur Hälfte“?",
+       "text": "Insgesamt sind $6{,}0\\cdot10^{-4}$ mol/L Cr da. Je die Hälfte der **Cr-Atome**:\n\n- Chromat: $x = 3{,}0\\cdot10^{-4}$ mol/L\n- Dichromat: $2y = 3{,}0\\cdot10^{-4}$, also $y = 1{,}5\\cdot10^{-4}$ mol/L\n\nHälfte der Cr-Atome heißt **nicht** gleiche Konzentrationen."
+      },
+      {
+       "titel": "Nach [H₃O⁺] auflösen",
+       "text": "$$\\begin{aligned} [\\mathrm{H_3O^+}]^2 &= \\frac{y}{K\\,x^2} \\\\ &= \\frac{1{,}5\\cdot10^{-4}}{4{,}2\\cdot10^{14}\\cdot(3{,}0\\cdot10^{-4})^2} \\end{aligned}$$\n\n$$[\\mathrm{H_3O^+}] = 1{,}99\\cdot10^{-6}\\,\\mathrm{mol/L}$$\n\n$$\\underline{\\mathrm{pH} = 5{,}70}$$"
+      },
+      {
+       "titel": "b) Extinktion",
+       "text": "$$\\begin{aligned} E &= 1880\\cdot3{,}0\\cdot10^{-4} + 189\\cdot1{,}5\\cdot10^{-4} \\\\ &= \\underline{0{,}592} \\end{aligned}$$\n\nFast alles kommt vom Chromat, obwohl nur die Hälfte des Chroms so vorliegt: Sein ε ist zehnmal so groß."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA04",
+   "titel": "Lambert-Beer: E, T und c",
+   "gruppe": "UV/Vis, Monochromator",
+   "info": "steckt in der Chromat-Aufgabe",
+   "rezept": "MGR04",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Farbstoff hat ε = 3500 L/(mol·cm). Berechne Extinktion und Transmission einer Lösung mit c = 2,00·10⁻⁴ mol/L in einer 1,00-cm-Küvette.",
+     "ergebnis": "E ≈ 0,700, T ≈ 20,0 %",
+     "loesung": [
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} E &= \\varepsilon\\cdot c\\cdot d \\\\ &= 3500\\cdot 2{,}00\\cdot10^{-4}\\cdot 1{,}00 \\\\ &= \\underline{0{,}700} \\end{aligned}$$\n\nDie Einheiten kürzen sich, E hat keine Einheit."
+      },
+      {
+       "titel": "Transmission",
+       "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-0{,}700} = 0{,}200$$\n\nEs kommen also **20,0 %** des Lichts durch."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Farbstoff hat ε = 12 000 L/(mol·cm). Berechne Extinktion und Transmission einer Lösung mit c = 5,00·10⁻⁵ mol/L in einer 1,00-cm-Küvette.",
+     "ergebnis": "E ≈ 0,600, T ≈ 25,1 %",
+     "loesung": [
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} E &= \\varepsilon\\cdot c\\cdot d \\\\ &= 12\\,000\\cdot 5{,}00\\cdot10^{-5}\\cdot 1{,}00 \\\\ &= \\underline{0{,}600} \\end{aligned}$$\n\nDie Einheiten kürzen sich, E hat keine Einheit."
+      },
+      {
+       "titel": "Transmission",
+       "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-0{,}600} = 0{,}251$$\n\nEs kommen also **25,1 %** des Lichts durch."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Farbstoff hat ε = 7000 L/(mol·cm). Berechne Extinktion und Transmission einer Lösung mit c = 2,22·10⁻⁴ mol/L in einer 1,25-cm-Küvette.",
+     "ergebnis": "E ≈ 1,94, T ≈ 1,14 %",
+     "loesung": [
+      {
+       "titel": "Extinktion",
+       "text": "$$\\begin{aligned} E &= \\varepsilon\\cdot c\\cdot d \\\\ &= 7000\\cdot 2{,}22\\cdot10^{-4}\\cdot 1{,}25 \\\\ &= \\underline{1{,}94} \\end{aligned}$$\n\nDie Einheiten kürzen sich, E hat keine Einheit."
+      },
+      {
+       "titel": "Transmission",
+       "text": "$$T = \\frac{I}{I_0} = 10^{-E} = 10^{-1{,}94} = 0{,}0114$$\n\nEs kommen also **1,14 %** des Lichts durch."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Ein Analyt hat ε = 2750 L/(mol·cm). Man misst in einer 2,0-cm-Küvette. Die Transmission soll zwischen 0,25 und 0,75 liegen, weil das Gerät dort am genauesten ist. In welchem Konzentrationsbereich (µmol/L) kann man messen?",
+     "ergebnis": "22,7 bis 109 µmol/L",
+     "loesung": [
+      {
+       "titel": "Transmission in Extinktion umrechnen",
+       "text": "Nur E ist proportional zu c, nicht T. Deshalb zuerst umrechnen mit $E = -\\lg T$:\n\n- $T = 0{,}75$: $E = 0{,}125$\n- $T = 0{,}25$: $E = 0{,}602$\n\nAchtung: große Transmission = kleine Konzentration."
+      },
+      {
+       "titel": "Lambert-Beer nach c umstellen",
+       "text": "$$c = \\frac{E}{\\varepsilon\\cdot d} = \\frac{E}{2750\\cdot 2{,}0}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}125}{5500} \\\\ &= 2{,}27\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 22{,}7\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{0{,}602}{5500} \\\\ &= 1{,}09\\cdot10^{-4}\\,\\mathrm{mol/L} \\\\ &= 109\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
+      }
+     ],
+     "spielart": "Messbereich aus Grenzen für T"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Ein Analyt hat ε = 8400 L/(mol·cm). Man misst in einer 1,0-cm-Küvette. Die Transmission soll zwischen 0,20 und 0,80 liegen, weil das Gerät dort am genauesten ist. In welchem Konzentrationsbereich (µmol/L) kann man messen?",
+     "ergebnis": "11,5 bis 83,2 µmol/L",
+     "loesung": [
+      {
+       "titel": "Transmission in Extinktion umrechnen",
+       "text": "Nur E ist proportional zu c, nicht T. Deshalb zuerst umrechnen mit $E = -\\lg T$:\n\n- $T = 0{,}80$: $E = 0{,}0969$\n- $T = 0{,}20$: $E = 0{,}699$\n\nAchtung: große Transmission = kleine Konzentration."
+      },
+      {
+       "titel": "Lambert-Beer nach c umstellen",
+       "text": "$$c = \\frac{E}{\\varepsilon\\cdot d} = \\frac{E}{8400\\cdot 1{,}0}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}0969}{8400} \\\\ &= 1{,}15\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 11{,}5\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{0{,}699}{8400} \\\\ &= 8{,}32\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 83{,}2\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
+      }
+     ],
+     "spielart": "Messbereich aus Grenzen für T"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Ein Analyt hat ε = 1560 L/(mol·cm). Man misst in einer 5,0-cm-Küvette. Die Transmission soll zwischen 0,10 und 0,60 liegen, weil das Gerät dort am genauesten ist. In welchem Konzentrationsbereich (µmol/L) kann man messen?",
+     "ergebnis": "28,4 bis 128 µmol/L",
+     "loesung": [
+      {
+       "titel": "Transmission in Extinktion umrechnen",
+       "text": "Nur E ist proportional zu c, nicht T. Deshalb zuerst umrechnen mit $E = -\\lg T$:\n\n- $T = 0{,}60$: $E = 0{,}222$\n- $T = 0{,}10$: $E = 1{,}00$\n\nAchtung: große Transmission = kleine Konzentration."
+      },
+      {
+       "titel": "Lambert-Beer nach c umstellen",
+       "text": "$$c = \\frac{E}{\\varepsilon\\cdot d} = \\frac{E}{1560\\cdot 5{,}0}$$"
+      },
+      {
+       "titel": "Einsetzen",
+       "text": "$$\\begin{aligned} c_\\mathrm{min} &= \\frac{0{,}222}{7800} \\\\ &= 2{,}84\\cdot10^{-5}\\,\\mathrm{mol/L} \\\\ &= 28{,}4\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\n$$\\begin{aligned} c_\\mathrm{max} &= \\frac{1{,}00}{7800} \\\\ &= 1{,}28\\cdot10^{-4}\\,\\mathrm{mol/L} \\\\ &= 128\\,\\mathrm{\\mu mol/L} \\end{aligned}$$\n\nBeide Werte liegen unter 10⁻² mol/L, Lambert-Beer ist also anwendbar."
+      }
+     ],
+     "spielart": "Messbereich aus Grenzen für T"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung (c = 2,22·10⁻⁴ mol/L, ε = 7000 L/(mol·cm), d = 1,25 cm) wird gemessen.\n\na) Welche Extinktion hat sie?\n\nb) Welche Extinktion hat eine Lösung, die nur **halb so viel** Licht durchlässt, und welche Konzentration hat sie?",
+     "ergebnis": "a) E = 1,94, b) E = 2,24, c = 2,56·10⁻⁴ mol/L",
+     "loesung": [
+      {
+       "titel": "a) Extinktion",
+       "text": "$$E = 7000\\cdot 2{,}22\\cdot10^{-4}\\cdot 1{,}25 = \\underline{1{,}94}$$"
+      },
+      {
+       "titel": "b) Halbe Transmission",
+       "text": "Halbe Transmission heißt **nicht** doppelte Extinktion. Logarithmus ausrechnen:\n\n$$\\begin{aligned} E_2 &= -\\lg\\frac{T}{2} \\\\ &= -\\lg T + \\lg 2 \\\\ &= 1{,}94 + 0{,}301 \\\\ &= \\underline{2{,}24} \\end{aligned}$$"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{E_2}{\\varepsilon d} = \\frac{2{,}24}{8750} = \\underline{2{,}56\\cdot10^{-4}\\,\\mathrm{mol/L}}$$"
+      }
+     ],
+     "spielart": "Falle: halbe Transmission"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung (c = 1,50·10⁻⁴ mol/L, ε = 4200 L/(mol·cm), d = 1,00 cm) wird gemessen.\n\na) Welche Extinktion hat sie?\n\nb) Welche Extinktion hat eine Lösung, die nur **halb so viel** Licht durchlässt, und welche Konzentration hat sie?",
+     "ergebnis": "a) E = 0,630, b) E = 0,931, c = 2,22·10⁻⁴ mol/L",
+     "loesung": [
+      {
+       "titel": "a) Extinktion",
+       "text": "$$E = 4200\\cdot 1{,}50\\cdot10^{-4}\\cdot 1{,}00 = \\underline{0{,}630}$$"
+      },
+      {
+       "titel": "b) Halbe Transmission",
+       "text": "Halbe Transmission heißt **nicht** doppelte Extinktion. Logarithmus ausrechnen:\n\n$$\\begin{aligned} E_2 &= -\\lg\\frac{T}{2} \\\\ &= -\\lg T + \\lg 2 \\\\ &= 0{,}630 + 0{,}301 \\\\ &= \\underline{0{,}931} \\end{aligned}$$"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{E_2}{\\varepsilon d} = \\frac{0{,}931}{4200} = \\underline{2{,}22\\cdot10^{-4}\\,\\mathrm{mol/L}}$$"
+      }
+     ],
+     "spielart": "Falle: halbe Transmission"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung enthält zwei Farbstoffe A und B (d = 1 cm).\n\n| | ε(A) | ε(B) | E gemessen |\n|---|---|---|---|\n| λ₁ | 5200 | 800 | 0,344 |\n| λ₂ | 1100 | 6400 | 0,322 |\n\n(ε in L/(mol·cm)) Berechne c(A) und c(B).",
+     "ergebnis": "c(A) ≈ 6,00·10⁻⁵ mol/L, c(B) ≈ 4,00·10⁻⁵ mol/L",
+     "loesung": [
+      {
+       "titel": "Zwei Gleichungen aufstellen",
+       "text": "Bei jeder Wellenlänge addieren sich die Extinktionen. Zwei Unbekannte brauchen zwei Wellenlängen:\n\n$$5200\\,c_A + 800\\,c_B = 0{,}344$$\n\n$$1100\\,c_A + 6400\\,c_B = 0{,}322$$"
+      },
+      {
+       "titel": "Nach c(A) auflösen",
+       "text": "Erste Gleichung mal 6400, zweite mal 800, dann abziehen. c(B) fällt weg:\n\n$$\\begin{aligned} c_A &= \\frac{0{,}344\\cdot 6400 - 0{,}322\\cdot 800}{5200\\cdot 6400 - 800\\cdot 1100} \\\\ &= \\underline{6{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$"
+      },
+      {
+       "titel": "c(B) einsetzen",
+       "text": "$$\\begin{aligned} c_B &= \\frac{0{,}322 - 1100\\cdot 6{,}00\\cdot10^{-5}}{6400} \\\\ &= \\underline{4{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$\n\nProbe: $ 5200\\cdot 6{,}00\\cdot10^{-5} + 800\\cdot 4{,}00\\cdot10^{-5} = 0{,}344$, passt."
+      }
+     ],
+     "spielart": "Zwei Stoffe, zwei Wellenlängen"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Eine Lösung enthält zwei Farbstoffe A und B (d = 1 cm).\n\n| | ε(A) | ε(B) | E gemessen |\n|---|---|---|---|\n| λ₁ | 3000 | 1500 | 0,480 |\n| λ₂ | 600 | 4200 | 0,408 |\n\n(ε in L/(mol·cm)) Berechne c(A) und c(B).",
+     "ergebnis": "c(A) ≈ 1,20·10⁻⁴ mol/L, c(B) ≈ 8,00·10⁻⁵ mol/L",
+     "loesung": [
+      {
+       "titel": "Zwei Gleichungen aufstellen",
+       "text": "Bei jeder Wellenlänge addieren sich die Extinktionen. Zwei Unbekannte brauchen zwei Wellenlängen:\n\n$$3000\\,c_A + 1500\\,c_B = 0{,}480$$\n\n$$600\\,c_A + 4200\\,c_B = 0{,}408$$"
+      },
+      {
+       "titel": "Nach c(A) auflösen",
+       "text": "Erste Gleichung mal 4200, zweite mal 1500, dann abziehen. c(B) fällt weg:\n\n$$\\begin{aligned} c_A &= \\frac{0{,}480\\cdot 4200 - 0{,}408\\cdot 1500}{3000\\cdot 4200 - 1500\\cdot 600} \\\\ &= \\underline{1{,}20\\cdot10^{-4}\\,\\mathrm{mol/L}} \\end{aligned}$$"
+      },
+      {
+       "titel": "c(B) einsetzen",
+       "text": "$$\\begin{aligned} c_B &= \\frac{0{,}408 - 600\\cdot 1{,}20\\cdot10^{-4}}{4200} \\\\ &= \\underline{8{,}00\\cdot10^{-5}\\,\\mathrm{mol/L}} \\end{aligned}$$\n\nProbe: $ 3000\\cdot 1{,}20\\cdot10^{-4} + 1500\\cdot 8{,}00\\cdot10^{-5} = 0{,}480$, passt."
+      }
+     ],
+     "spielart": "Zwei Stoffe, zwei Wellenlängen"
+    },
+    {
+     "stufe": 2,
+     "spielart": "Umkehr: ε gesucht, Konzentration in mg/L",
+     "aufgabe": "Eine KMnO₄-Lösung mit 4,00 **mg/L** (M = 158,0 g/mol) hat bei 525 nm in einer 5,00-cm-Küvette die Extinktion 0,304.\n\na) Berechne den molaren Extinktionskoeffizienten.\n\nb) Eine andere Probe lässt in derselben Küvette 35,0 % des Lichts durch. Wie viel mg/L KMnO₄ enthält sie?",
+     "ergebnis": "ε ≈ 2400 L/(mol·cm), β ≈ 6,00 mg/L",
+     "loesung": [
+      {
+       "titel": "a) Konzentration umrechnen",
+       "text": "ε ist auf **mol** bezogen:\n\n$$c = \\frac{4{,}00\\cdot10^{-3}\\,\\mathrm{g/L}}{158{,}0\\,\\mathrm{g/mol}} = 2{,}53\\cdot10^{-5}\\,\\mathrm{mol/L}$$"
+      },
+      {
+       "titel": "Nach ε umstellen",
+       "text": "$$\\begin{aligned} \\varepsilon &= \\frac{E}{c\\cdot d} \\\\ &= \\frac{0{,}304}{2{,}53\\cdot10^{-5}\\cdot5{,}00} \\\\ &= \\underline{2400\\,\\mathrm{\\frac{L}{mol\\cdot cm}}} \\end{aligned}$$"
+      },
+      {
+       "titel": "b) Zweite Probe",
+       "text": "$$E = -\\lg 0{,}350 = 0{,}456$$\n\nGleiche Küvette, gleiches ε: E und β sind proportional.\n\n$$\\beta = 4{,}00\\,\\mathrm{mg/L}\\cdot\\frac{0{,}456}{0{,}304} = \\underline{6{,}00\\,\\mathrm{mg/L}}$$\n\nDafür braucht man ε gar nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Falle: Falschlicht im Gerät",
+     "aufgabe": "In einem Photometer erreicht 1,0 % des Lichts den Detektor, ohne durch die Probe zu gehen (Falschlicht, bezogen auf I₀).\n\na) Eine Lösung hat wirklich E = 2,00. Was zeigt das Gerät?\n\nb) Und bei E = 0,50?\n\nc) Was folgt für die Wahl der Konzentration?",
+     "ergebnis": "a) 1,70, b) 0,491, c) bei kleiner Extinktion messen (etwa 0,1 bis 1)",
+     "loesung": [
+      {
+       "titel": "Ansatz",
+       "text": "Das Falschlicht $I_s = 0{,}010\\,I_0$ kommt bei Probe **und** Referenz dazu:\n\n$$E_\\mathrm{mess} = -\\lg\\frac{I + I_s}{I_0 + I_s} = -\\lg\\frac{10^{-E} + 0{,}010}{1{,}010}$$"
+      },
+      {
+       "titel": "a) E = 2,00",
+       "text": "$$E_\\mathrm{mess} = -\\lg\\frac{0{,}010+0{,}010}{1{,}010} = \\underline{1{,}70}$$\n\nDie Hälfte des Lichts am Detektor ist Falschlicht. Die Konzentration wird um 15 % zu klein."
+      },
+      {
+       "titel": "b) E = 0,50",
+       "text": "$$E_\\mathrm{mess} = -\\lg\\frac{0{,}316+0{,}010}{1{,}010} = \\underline{0{,}491}$$\n\nNur 1,8 % Fehler."
+      },
+      {
+       "titel": "c) Folgerung",
+       "text": "Je größer E, desto stärker stört das Falschlicht. Die Kalibriergerade **krümmt sich zur c-Achse**. Deshalb verdünnt man starke Lösungen auf E zwischen etwa 0,1 und 1. Es ist dieselbe Ursache wie bei einer zu breiten Linie in der AAS: Licht, das nicht absorbiert werden kann."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Küvetten hintereinander",
+     "aufgabe": "Zwei Küvetten mit verschiedenen Farbstofflösungen stehen hintereinander im Strahlengang. Allein lässt Küvette 1 50 % und Küvette 2 20 % des Lichts durch.\n\na) Wie viel Prozent kommen durch beide zusammen?\n\nb) Wie groß sind die Extinktionen einzeln und zusammen?\n\nc) Welche Regel steckt dahinter?",
+     "ergebnis": "T = 10 %, E = 0,301 + 0,699 = 1,000",
+     "loesung": [
+      {
+       "titel": "a) Transmissionen multiplizieren",
+       "text": "Durch Küvette 1 kommen 50 %. Davon lässt Küvette 2 noch 20 % durch:\n\n$$T = 0{,}50\\cdot0{,}20 = \\underline{0{,}10}$$"
+      },
+      {
+       "titel": "b) Extinktionen",
+       "text": "$E_1 = -\\lg 0{,}50 = 0{,}301$, $E_2 = -\\lg 0{,}20 = 0{,}699$\n\n$$E = -\\lg 0{,}10 = \\underline{1{,}000} = 0{,}301 + 0{,}699$$"
+      },
+      {
+       "titel": "c) Regel",
+       "text": "**Transmissionen multiplizieren sich, Extinktionen addieren sich.** Der Logarithmus macht aus dem Produkt eine Summe. Deshalb rechnet man bei Gemischen (z. B. Chromat und Dichromat) immer mit E."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "MGA07",
-   "titel": "Photometrische Titration zeichnen",
-   "gruppe": "UV-Vis und Monochromatoren",
+   "titel": "Photometrische Titration",
+   "gruppe": "UV/Vis, Monochromator",
    "info": "3× gefragt · andere Angaben · 4 P",
    "rezept": "MGR07",
    "varianten": [
@@ -2172,9 +1891,503 @@
    ]
   },
   {
+   "id": "MGA13",
+   "titel": "Auflösung von Gittern",
+   "gruppe": "UV/Vis, Monochromator",
+   "info": "1× gefragt (WiSe 25/26) · 8 P",
+   "rezept": "MGR12",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Echelette-Gitter hat 1200 Striche/mm und wird auf 50 mm Breite beleuchtet. Es arbeitet in 1. Ordnung. Berechne das Auflösungsvermögen und den kleinsten trennbaren Wellenlängenunterschied bei 300 nm.",
+     "ergebnis": "R = 60 000, Δλ ≈ 0,0050 nm",
+     "loesung": [
+      {
+       "titel": "Beleuchtete Striche",
+       "text": "$$N = 1200\\,\\mathrm{mm^{-1}}\\cdot 50\\,\\mathrm{mm} = 60\\,000$$"
+      },
+      {
+       "titel": "Auflösungsvermögen",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N = 1\\cdot 60\\,000 = \\underline{60\\,000}$$"
+      },
+      {
+       "titel": "Kleinster Abstand",
+       "text": "$$\\Delta\\lambda = \\frac{\\lambda}{R} = \\frac{300\\,\\mathrm{nm}}{60\\,000} = \\underline{0{,}0050\\,\\mathrm{nm}}$$\n\nZwei Linien, die enger liegen, sieht man als eine."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Ein Echelette-Gitter hat 600 Striche/mm und wird auf 40 mm Breite beleuchtet. Es arbeitet in 2. Ordnung. Berechne das Auflösungsvermögen und den kleinsten trennbaren Wellenlängenunterschied bei 300 nm.",
+     "ergebnis": "R = 48 000, Δλ ≈ 0,0063 nm",
+     "loesung": [
+      {
+       "titel": "Beleuchtete Striche",
+       "text": "$$N = 600\\,\\mathrm{mm^{-1}}\\cdot 40\\,\\mathrm{mm} = 24\\,000$$"
+      },
+      {
+       "titel": "Auflösungsvermögen",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N = 2\\cdot 24\\,000 = \\underline{48\\,000}$$"
+      },
+      {
+       "titel": "Kleinster Abstand",
+       "text": "$$\\Delta\\lambda = \\frac{\\lambda}{R} = \\frac{300\\,\\mathrm{nm}}{48\\,000} = \\underline{0{,}0063\\,\\mathrm{nm}}$$\n\nZwei Linien, die enger liegen, sieht man als eine."
+      }
+     ],
+     "spielart": "Höhere Beugungsordnung"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Getrennt werden sollen die beiden Natrium-D-Linien bei 589,00 nm und 589,59 nm.\n\na) Definiere „Auflösung“ in Worten.\n\nb) Welches Auflösungsvermögen ist nötig?\n\nc) Reicht ein Echelette-Gitter mit 1200 Strichen/mm, 10 mm beleuchtet, in 1. Ordnung?",
+     "ergebnis": "nötig R ≈ 999, vorhanden 12 000: reicht",
+     "loesung": [
+      {
+       "titel": "a) Definition",
+       "text": "Das Auflösungsvermögen gibt an, welcher kleinste Wellenlängenunterschied Δλ zweier benachbarter Linien noch als **zwei getrennte Linien** erkannt wird: $R = \\lambda/\\Delta\\lambda$."
+      },
+      {
+       "titel": "b) Nötige Auflösung",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{589{,}30}{0{,}59} = \\underline{999}$$"
+      },
+      {
+       "titel": "c) Vorhandene Auflösung",
+       "text": "$$R = n\\cdot N = 1\\cdot 1200\\cdot 10 = 12\\,000$$\n\n12 000 ist größer als 999. Das Gitter **reicht**."
+      }
+     ],
+     "spielart": "Reicht das Gitter für zwei Linien?"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Getrennt werden sollen eine Zn- und eine Cu-Linie bei 213,86 nm und 213,60 nm.\n\na) Definiere „Auflösung“ in Worten.\n\nb) Welches Auflösungsvermögen ist nötig?\n\nc) Reicht ein Echelette-Gitter mit 600 Strichen/mm, 50 mm beleuchtet, in 1. Ordnung?",
+     "ergebnis": "nötig R ≈ 822, vorhanden 30 000: reicht",
+     "loesung": [
+      {
+       "titel": "a) Definition",
+       "text": "Das Auflösungsvermögen gibt an, welcher kleinste Wellenlängenunterschied Δλ zweier benachbarter Linien noch als **zwei getrennte Linien** erkannt wird: $R = \\lambda/\\Delta\\lambda$."
+      },
+      {
+       "titel": "b) Nötige Auflösung",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{213{,}73}{0{,}26} = \\underline{822}$$"
+      },
+      {
+       "titel": "c) Vorhandene Auflösung",
+       "text": "$$R = n\\cdot N = 1\\cdot 600\\cdot 50 = 30\\,000$$\n\n30 000 ist größer als 822. Das Gitter **reicht**."
+      }
+     ],
+     "spielart": "Reicht das Gitter für zwei Linien?"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Getrennt werden sollen eine Cd- und eine As-Linie bei 228,80 nm und 228,81 nm.\n\na) Definiere „Auflösung“ in Worten.\n\nb) Welches Auflösungsvermögen ist nötig?\n\nc) Reicht ein Echelette-Gitter mit 1200 Strichen/mm, 52 mm beleuchtet, in 1. Ordnung?",
+     "ergebnis": "nötig R ≈ 22 900, vorhanden 62 400: reicht",
+     "loesung": [
+      {
+       "titel": "a) Definition",
+       "text": "Das Auflösungsvermögen gibt an, welcher kleinste Wellenlängenunterschied Δλ zweier benachbarter Linien noch als **zwei getrennte Linien** erkannt wird: $R = \\lambda/\\Delta\\lambda$."
+      },
+      {
+       "titel": "b) Nötige Auflösung",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{228{,}81}{0{,}0100} = \\underline{22\\,900}$$"
+      },
+      {
+       "titel": "c) Vorhandene Auflösung",
+       "text": "$$R = n\\cdot N = 1\\cdot 1200\\cdot 52 = 62\\,400$$\n\n62 400 ist größer als 22 900. Das Gitter **reicht**."
+      }
+     ],
+     "spielart": "Reicht das Gitter für zwei Linien?"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Vergleich bei 300 nm: Echelette mit 1200 Strichen/mm in 1. Ordnung, Echelle mit 79 Strichen/mm in 75. Ordnung. Beide sind auf 50 mm beleuchtet.\n\nBerechne beide Auflösungsvermögen. Warum ist das Echelle-Gitter trotz weniger Striche besser, und was braucht es zusätzlich?",
+     "ergebnis": "Echelette R = 60 000, Echelle R = 296 000, Faktor 4,9",
+     "loesung": [
+      {
+       "titel": "Beide Werte",
+       "text": "$$R_\\mathrm{Echelette} = 1\\cdot 1200\\cdot 50 = 60\\,000$$\n\n$$R_\\mathrm{Echelle} = 75\\cdot 79\\cdot 50 = 296\\,200$$"
+      },
+      {
+       "titel": "Warum?",
+       "text": "R ist das Produkt aus Ordnung n und Strichzahl N. Das Echelle-Gitter hat 15-mal weniger Striche, aber eine 75-mal höhere Ordnung. Die hohe Ordnung entsteht durch das große d und den großen Blazewinkel: Der Gangunterschied $2d\\sin\\alpha$ beträgt viele Wellenlängen."
+      },
+      {
+       "titel": "Was braucht es zusätzlich?",
+       "text": "In hohen Ordnungen **überlappen** die Spektren. Ein gekreuztes **Prisma** trennt die Ordnungen, dazu gehört ein zweidimensionaler Detektor (CCD)."
+      }
+     ],
+     "spielart": "Echelette gegen Echelle"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Ein Echelle-Gitter hat 79 Striche/mm und einen Blazewinkel von 63,43°. Es gilt i ≈ r ≈ α.\n\na) In welcher Ordnung erscheint Licht um 300 nm?\n\nb) Wie groß ist das Auflösungsvermögen bei 50 mm beleuchteter Breite?\n\nc) Welche Wellenlänge der nächsthöheren Ordnung fällt auf dieselbe Stelle wie 300 nm?",
+     "ergebnis": "n ≈ 75, R ≈ 296 000, 296,1 nm",
+     "loesung": [
+      {
+       "titel": "a) Ordnung",
+       "text": "Gitterkonstante: $d = 1/79{,}00\\,\\mathrm{mm} = 12\\,660$ nm\n\n$$\\begin{aligned} n\\lambda &= 2d\\sin\\alpha \\\\ &= 2\\cdot 12\\,660\\cdot\\sin(63{,}43°) \\\\ &= 22\\,640\\,\\mathrm{nm} \\end{aligned}$$\n\n$$n = \\frac{22\\,640}{300} = 75{,}5\\ \\Rightarrow\\ \\underline{n \\approx 75}$$\n\nDie Ordnung ist immer eine ganze Zahl."
+      },
+      {
+       "titel": "b) Auflösungsvermögen",
+       "text": "$$R = n\\cdot N = 75\\cdot 79{,}00\\cdot 50 = \\underline{296\\,000}$$\n\nDas entspricht $\\Delta\\lambda = 300/R \\approx 0{,}0010$ nm."
+      },
+      {
+       "titel": "c) Überlappung",
+       "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{75\\cdot 300}{76} = \\underline{296{,}1\\,\\mathrm{nm}}$$\n\nNur 3,9 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
+      }
+     ],
+     "spielart": "Ordnung berechnen, Überlappung"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Ein Echelle-Gitter hat 52,67 Striche/mm und einen Blazewinkel von 63,43°. Es gilt i ≈ r ≈ α.\n\na) In welcher Ordnung erscheint Licht um 400 nm?\n\nb) Wie groß ist das Auflösungsvermögen bei 60 mm beleuchteter Breite?\n\nc) Welche Wellenlänge der nächsthöheren Ordnung fällt auf dieselbe Stelle wie 400 nm?",
+     "ergebnis": "n ≈ 85, R ≈ 269 000, 395,3 nm",
+     "loesung": [
+      {
+       "titel": "a) Ordnung",
+       "text": "Gitterkonstante: $d = 1/52{,}67\\,\\mathrm{mm} = 18\\,990$ nm\n\n$$\\begin{aligned} n\\lambda &= 2d\\sin\\alpha \\\\ &= 2\\cdot 18\\,990\\cdot\\sin(63{,}43°) \\\\ &= 33\\,960\\,\\mathrm{nm} \\end{aligned}$$\n\n$$n = \\frac{33\\,960}{400} = 84{,}9\\ \\Rightarrow\\ \\underline{n \\approx 85}$$\n\nDie Ordnung ist immer eine ganze Zahl."
+      },
+      {
+       "titel": "b) Auflösungsvermögen",
+       "text": "$$R = n\\cdot N = 85\\cdot 52{,}67\\cdot 60 = \\underline{269\\,000}$$\n\nDas entspricht $\\Delta\\lambda = 400/R \\approx 0{,}0015$ nm."
+      },
+      {
+       "titel": "c) Überlappung",
+       "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{85\\cdot 400}{86} = \\underline{395{,}3\\,\\mathrm{nm}}$$\n\nNur 4,7 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
+      }
+     ],
+     "spielart": "Ordnung berechnen, Überlappung"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: nötige beleuchtete Breite",
+     "aufgabe": "Zwei Linien bei 310,00 nm und 310,02 nm sollen getrennt werden. Vorhanden sind\n\n- Echelette: 1200 Striche/mm, 1. Ordnung\n- Echelle: 79 Striche/mm, Ordnung 73\n\nWie breit muss jedes Gitter mindestens beleuchtet werden?",
+     "ergebnis": "Echelette ≥ 12,9 mm, Echelle ≥ 2,7 mm",
+     "loesung": [
+      {
+       "titel": "Nötige Auflösung",
+       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{310{,}00}{0{,}02} = 15\\,500$$"
+      },
+      {
+       "titel": "Nötige Strichzahl",
+       "text": "Aus $R = n\\cdot N$ folgt $N = R/n$:\n\n- Echelette: $N = 15\\,500$\n- Echelle: $N = \\frac{15\\,500}{73} = 212$"
+      },
+      {
+       "titel": "Breite",
+       "text": "Breite = N geteilt durch Striche pro mm:\n\n- Echelette: $\\frac{15\\,500}{1200} = \\underline{12{,}9\\,\\mathrm{mm}}$\n- Echelle: $\\frac{212}{79} = \\underline{2{,}7\\,\\mathrm{mm}}$"
+      },
+      {
+       "titel": "Bedeutung",
+       "text": "Entscheidend ist die Zahl der **beleuchteten** Striche. Wer den Strahl zu schmal macht, verliert Auflösung, egal wie gut das Gitter ist. In der Praxis begrenzen zusätzlich die Spalte."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Beugungswinkel berechnen",
+     "aufgabe": "Ein Echelette-Gitter hat 1200 Striche/mm. Das Licht fällt unter i = 10,0° ein. Es gilt $n\\lambda = d(\\sin i + \\sin r)$.\n\na) Unter welchem Winkel r erscheint Licht von 500 nm in 1. Ordnung?\n\nb) Welche andere Wellenlänge erscheint unter demselben Winkel in 2. Ordnung? Warum stört das?",
+     "ergebnis": "a) r ≈ 25,2°, b) 250 nm, Überlagerung der Ordnungen",
+     "loesung": [
+      {
+       "titel": "Strichabstand",
+       "text": "$$d = \\frac{1\\,\\mathrm{mm}}{1200} = 833{,}3\\,\\mathrm{nm}$$"
+      },
+      {
+       "titel": "a) Nach sin r auflösen",
+       "text": "$$\\begin{aligned} \\sin r &= \\frac{n\\lambda}{d} - \\sin i \\\\ &= \\frac{500}{833{,}3} - 0{,}1736 \\\\ &= 0{,}4264 \\end{aligned}$$\n\n$$\\underline{r = 25{,}2°}$$"
+      },
+      {
+       "titel": "b) Zweite Ordnung",
+       "text": "Gleicher Winkel heißt gleiches Produkt n·λ:\n\n$$1\\cdot500\\,\\mathrm{nm} = 2\\cdot\\lambda'\\ \\Rightarrow\\ \\underline{\\lambda' = 250\\,\\mathrm{nm}}$$\n\nLicht von 250 nm trifft dieselbe Stelle und verfälscht die Messung bei 500 nm. Abhilfe: ein **Filter**, der UV-Licht zurückhält. Beim Echelle-Gitter liegen die Ordnungen so dicht, dass ein Filter nicht reicht, dort nimmt man ein Prisma."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MGA05",
+   "titel": "Kalibrierung, Standardaddition",
+   "gruppe": "Allgemein",
+   "info": "noch nie gefragt · Übungsblatt",
+   "rezept": "MGR05",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Kalibriergerade: E = 0,0452·c + 0,0030 (c in mg/L). Die Probe ergibt E = 0,312. Wie groß ist die Konzentration in der Probe?",
+     "ergebnis": "c ≈ 6,84 mg/L",
+     "loesung": [
+      {
+       "titel": "Gerade nach c umstellen",
+       "text": "b ist der Achsenabschnitt (Blindwert), m die Steigung (Empfindlichkeit):\n\n$$\\begin{aligned} c &= \\frac{E - b}{m} \\\\ &= \\frac{0{,}312 - 0{,}0030}{0{,}0452} \\\\ &= 6{,}84\\,\\mathrm{mg/L} \\end{aligned}$$"
+      },
+      {
+       "titel": "Ergebnis",
+       "text": "Die Probe enthält **6,84 mg/L**. Prüfe immer, ob der Wert im Bereich der Standards liegt. Außerhalb darf man die Gerade nicht benutzen."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Kalibriergerade: E = 0,0187·c + 0,0050 (c in µg/L). Die Probe ergibt E = 0,274. Wie groß ist die Konzentration in der Probe?",
+     "ergebnis": "c ≈ 14,4 µg/L",
+     "loesung": [
+      {
+       "titel": "Gerade nach c umstellen",
+       "text": "b ist der Achsenabschnitt (Blindwert), m die Steigung (Empfindlichkeit):\n\n$$c = \\frac{E - b}{m} = \\frac{0{,}274 - 0{,}0050}{0{,}0187} = 14{,}4\\,\\mathrm{\\mu g/L}$$"
+      },
+      {
+       "titel": "Ergebnis",
+       "text": "Die Probe enthält **14,4 µg/L**. Prüfe immer, ob der Wert im Bereich der Standards liegt. Außerhalb darf man die Gerade nicht benutzen."
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Kalibriergerade: E = 0,126·c + 0,011 (c in mg/L). Die Probe wurde 5-fach verdünnt und ergibt E = 0,498. Wie groß ist die Konzentration in der unverdünnten Probe?",
+     "ergebnis": "c ≈ 19,3 mg/L",
+     "loesung": [
+      {
+       "titel": "Gerade nach c umstellen",
+       "text": "b ist der Achsenabschnitt (Blindwert), m die Steigung (Empfindlichkeit):\n\n$$c = \\frac{E - b}{m} = \\frac{0{,}498 - 0{,}011}{0{,}126} = 3{,}87\\,\\mathrm{mg/L}$$"
+      },
+      {
+       "titel": "Verdünnung",
+       "text": "Gemessen wurde die verdünnte Lösung. Die Originalprobe ist 5-mal so konzentriert:\n\n$$c = 5\\cdot 3{,}87 = \\underline{19{,}3}\\ \\mathrm{mg/L}$$"
+      }
+     ],
+     "spielart": "Verdünnung zurückrechnen"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Standardaddition (Volumen bleibt gleich): Die Probe ergibt das Signal 0,186. Nach Zugabe von Analyt, der die Konzentration um 2,0 mg/L erhöht, ist das Signal 0,318. Wie groß ist die Konzentration in der Messlösung?",
+     "ergebnis": "c ≈ 2,82 mg/L",
+     "loesung": [
+      {
+       "titel": "Idee",
+       "text": "Das Signal ist proportional zur Konzentration: $S = m\\cdot c$. Die Steigung m gilt für **diese** Matrix, weil Probe und Zusatz in derselben Lösung gemessen werden."
+      },
+      {
+       "titel": "Steigung aus dem Zusatz",
+       "text": "$$m = \\frac{0{,}318 - 0{,}186}{2{,}0} = 0{,}0660$$\n\npro mg/L"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}186}{0{,}0660} = \\underline{2{,}82}\\ \\mathrm{mg/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
+      }
+     ],
+     "spielart": "Standardaddition mit einem Zusatz"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Standardaddition (Volumen bleibt gleich): Die Probe ergibt das Signal 0,242. Nach Zugabe von Analyt, der die Konzentration um 5,0 µg/L erhöht, ist das Signal 0,405. Wie groß ist die Konzentration in der Messlösung?",
+     "ergebnis": "c ≈ 7,42 µg/L",
+     "loesung": [
+      {
+       "titel": "Idee",
+       "text": "Das Signal ist proportional zur Konzentration: $S = m\\cdot c$. Die Steigung m gilt für **diese** Matrix, weil Probe und Zusatz in derselben Lösung gemessen werden."
+      },
+      {
+       "titel": "Steigung aus dem Zusatz",
+       "text": "$$m = \\frac{0{,}405 - 0{,}242}{5{,}0} = 0{,}0326$$\n\npro µg/L"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}242}{0{,}0326} = \\underline{7{,}42}\\ \\mathrm{\\mu g/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
+      }
+     ],
+     "spielart": "Standardaddition mit einem Zusatz"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "Standardaddition (Volumen bleibt gleich): Die Probe ergibt das Signal 0,0950. Nach Zugabe von Analyt, der die Konzentration um 1,5 mg/L erhöht, ist das Signal 0,251. Wie groß ist die Konzentration in der Messlösung?",
+     "ergebnis": "c ≈ 0,913 mg/L",
+     "loesung": [
+      {
+       "titel": "Idee",
+       "text": "Das Signal ist proportional zur Konzentration: $S = m\\cdot c$. Die Steigung m gilt für **diese** Matrix, weil Probe und Zusatz in derselben Lösung gemessen werden."
+      },
+      {
+       "titel": "Steigung aus dem Zusatz",
+       "text": "$$m = \\frac{0{,}251 - 0{,}0950}{1{,}5} = 0{,}104$$\n\npro mg/L"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "$$c = \\frac{S_0}{m} = \\frac{0{,}0950}{0{,}104} = \\underline{0{,}913}\\ \\mathrm{mg/L}$$\n\nIm Diagramm ist das der Betrag des Schnittpunkts mit der x-Achse links von null."
+      }
+     ],
+     "spielart": "Standardaddition mit einem Zusatz"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Standardaddition: In vier 50-mL-Kolben kommen je 10 mL Probe und 0, 2, 4, 6 mL Standard (20 mg/L). Dann wird auf 50 mL aufgefüllt. Signale: 0,152; 0,228; 0,304; 0,380.\n\nBerechne die Konzentration in der Originalprobe. Warum nimmt man hier keine normale Kalibriergerade?",
+     "ergebnis": "c ≈ 8,00 mg/L",
+     "loesung": [
+      {
+       "titel": "Zugesetzte Konzentration im Kolben",
+       "text": "Jeder Zusatz wird auf das Kolbenvolumen verdünnt: $c_\\mathrm{zu} = c_S\\cdot V_S/V_K$\n\n| V(Standard) in mL | c(zu) in mg/L | Signal |\n|---|---|---|\n| 0 | 0 | 0,152 |\n| 2 | 0,80 | 0,228 |\n| 4 | 1,6 | 0,304 |\n| 6 | 2,4 | 0,380 |"
+      },
+      {
+       "titel": "Steigung",
+       "text": "Die Punkte liegen auf einer Geraden, also genügen Anfang und Ende:\n\n$$m = \\frac{0{,}380 - 0{,}152}{2{,}4\\,\\mathrm{mg/L}} = 0{,}0950\\,\\mathrm{L/mg}$$"
+      },
+      {
+       "titel": "Konzentration im Kolben",
+       "text": "Bis zum Signal null verlängern:\n\n$$c_K = \\frac{0{,}152}{0{,}0950} = 1{,}60\\,\\mathrm{mg/L}$$"
+      },
+      {
+       "titel": "Zurück zur Originalprobe",
+       "text": "10 mL Probe wurden auf 50 mL verdünnt, Faktor 5,0:\n\n$$c = 5{,}0\\cdot 1{,}60 = \\underline{8{,}00\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "Warum Standardaddition?",
+       "text": "Wenn die **Matrix** das Signal verändert (Steigung anders als bei reinen Standards), gibt die externe Kalibrierung falsche Werte. Bei der Standardaddition steckt die gleiche Matrix in allen Lösungen."
+      }
+     ],
+     "spielart": "Standardaddition mit Kolbenreihe"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Standardaddition: In vier 25-mL-Kolben kommen je 5 mL Probe und 0, 1, 2, 3 mL Standard (10 mg/L). Dann wird auf 25 mL aufgefüllt. Signale: 0,210; 0,301; 0,392; 0,483.\n\nBerechne die Konzentration in der Originalprobe. Warum nimmt man hier keine normale Kalibriergerade?",
+     "ergebnis": "c ≈ 4,62 mg/L",
+     "loesung": [
+      {
+       "titel": "Zugesetzte Konzentration im Kolben",
+       "text": "Jeder Zusatz wird auf das Kolbenvolumen verdünnt: $c_\\mathrm{zu} = c_S\\cdot V_S/V_K$\n\n| V(Standard) in mL | c(zu) in mg/L | Signal |\n|---|---|---|\n| 0 | 0 | 0,210 |\n| 1 | 0,40 | 0,301 |\n| 2 | 0,80 | 0,392 |\n| 3 | 1,2 | 0,483 |"
+      },
+      {
+       "titel": "Steigung",
+       "text": "Die Punkte liegen auf einer Geraden, also genügen Anfang und Ende:\n\n$$m = \\frac{0{,}483 - 0{,}210}{1{,}2\\,\\mathrm{mg/L}} = 0{,}228\\,\\mathrm{L/mg}$$"
+      },
+      {
+       "titel": "Konzentration im Kolben",
+       "text": "Bis zum Signal null verlängern:\n\n$$c_K = \\frac{0{,}210}{0{,}228} = 0{,}923\\,\\mathrm{mg/L}$$"
+      },
+      {
+       "titel": "Zurück zur Originalprobe",
+       "text": "5 mL Probe wurden auf 25 mL verdünnt, Faktor 5,0:\n\n$$c = 5{,}0\\cdot 0{,}923 = \\underline{4{,}62\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "Warum Standardaddition?",
+       "text": "Wenn die **Matrix** das Signal verändert (Steigung anders als bei reinen Standards), gibt die externe Kalibrierung falsche Werte. Bei der Standardaddition steckt die gleiche Matrix in allen Lösungen."
+      }
+     ],
+     "spielart": "Standardaddition mit Kolbenreihe"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Kalibrierung mit internem Standard (IS). Kalibrierlösung: c(A) = 5,0 mg/L, S(A) = 1,20; c(IS) = 2,0 mg/L, S(IS) = 0,800.\n\nProbe, ebenfalls mit c(IS) = 2,0 mg/L: S(A) = 0,960, S(IS) = 0,640. Berechne c(A) in der Probe.",
+     "ergebnis": "c(A) ≈ 5,00 mg/L",
+     "loesung": [
+      {
+       "titel": "Responsefaktor aus der Kalibrierlösung",
+       "text": "Er vergleicht, wie stark beide Stoffe pro Konzentration antworten:\n\n$$R_f = \\frac{S_\\mathrm{IS}/c_\\mathrm{IS}}{S_A/c_A} = \\frac{0{,}800/2{,}0}{1{,}20/5{,}0} = 1{,}67$$"
+      },
+      {
+       "titel": "Probe auswerten",
+       "text": "$$\\begin{aligned} c_A &= R_f\\cdot c_\\mathrm{IS}\\cdot\\frac{S_A}{S_\\mathrm{IS}} \\\\ &= 1{,}67\\cdot 2{,}0\\cdot\\frac{0{,}960}{0{,}640} \\\\ &= \\underline{5{,}00\\,\\mathrm{mg/L}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Was bringt das?",
+       "text": "Das Signal des Standards ist in der Probe auf 80,0 % gefallen (z. B. durch schlechteres Zerstäuben oder Verluste). Der Analyt ist im gleichen Maß betroffen. Im **Verhältnis** kürzt sich der Fehler heraus."
+      }
+     ],
+     "spielart": "Interner Standard"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Kalibrierung mit internem Standard (IS). Kalibrierlösung: c(A) = 10 mg/L, S(A) = 2,50; c(IS) = 4,0 mg/L, S(IS) = 1,60.\n\nProbe, ebenfalls mit c(IS) = 4,0 mg/L: S(A) = 1,75, S(IS) = 1,52. Berechne c(A) in der Probe.",
+     "ergebnis": "c(A) ≈ 7,37 mg/L",
+     "loesung": [
+      {
+       "titel": "Responsefaktor aus der Kalibrierlösung",
+       "text": "Er vergleicht, wie stark beide Stoffe pro Konzentration antworten:\n\n$$R_f = \\frac{S_\\mathrm{IS}/c_\\mathrm{IS}}{S_A/c_A} = \\frac{1{,}60/4{,}0}{2{,}50/10} = 1{,}60$$"
+      },
+      {
+       "titel": "Probe auswerten",
+       "text": "$$\\begin{aligned} c_A &= R_f\\cdot c_\\mathrm{IS}\\cdot\\frac{S_A}{S_\\mathrm{IS}} \\\\ &= 1{,}60\\cdot 4{,}0\\cdot\\frac{1{,}75}{1{,}52} \\\\ &= \\underline{7{,}37\\,\\mathrm{mg/L}} \\end{aligned}$$"
+      },
+      {
+       "titel": "Was bringt das?",
+       "text": "Das Signal des Standards ist in der Probe auf 95,0 % gefallen (z. B. durch schlechteres Zerstäuben oder Verluste). Der Analyt ist im gleichen Maß betroffen. Im **Verhältnis** kürzt sich der Fehler heraus."
+      }
+     ],
+     "spielart": "Interner Standard"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Matrixeffekt: extern gegen Zusatz",
+     "aufgabe": "Eine Probe ergibt das Signal 0,240. Die externe Kalibrierung mit Standards in reinem Wasser hat die Steigung 0,100 L/mg. Bei der Standardaddition zur Probe steigt das Signal nur um 0,160, wenn man die Konzentration um 2,00 mg/L erhöht.\n\na) Berechne den Gehalt auf beiden Wegen.\n\nb) Welcher Wert ist richtig? Wie groß ist der Fehler des anderen?",
+     "ergebnis": "extern 2,40 mg/L, Standardaddition 3,00 mg/L (richtig), Fehler −20 %",
+     "loesung": [
+      {
+       "titel": "a) Externe Kalibrierung",
+       "text": "$$c = \\frac{0{,}240}{0{,}100} = 2{,}40\\,\\mathrm{mg/L}$$"
+      },
+      {
+       "titel": "Standardaddition",
+       "text": "Steigung **in der Probenmatrix**:\n\n$$m = \\frac{0{,}160}{2{,}00} = 0{,}0800\\,\\mathrm{L/mg}$$\n\n$$c = \\frac{0{,}240}{0{,}0800} = \\underline{3{,}00\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "b) Bewertung",
+       "text": "Die Matrix drückt das Signal auf 80 %. Die Steigung in Wasser gilt für die Probe nicht. Richtig ist die **Standardaddition**, weil Zusatz und Analyt in derselben Matrix gemessen werden.\n\nFehler der externen Kalibrierung:\n\n$$\\frac{2{,}40 - 3{,}00}{3{,}00} = -20\\,\\%$$\n\nein **Minderbefund**."
+      },
+      {
+       "titel": "Woran erkennt man das im Labor?",
+       "text": "Beide Geraden in ein Diagramm zeichnen: Sind sie **nicht parallel**, gibt es einen Matrixeffekt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Messwert außerhalb der Kalibrierung",
+     "aufgabe": "Kalibriert wurde mit Standards von 0 bis 10 mg/L: E = 0,0452·c + 0,0030. Die Probe ergibt E = 0,842. Nach 5-facher Verdünnung ergibt sie E = 0,201.\n\nWelchen Gehalt gibst du an? Warum stimmen die beiden Rechnungen nicht überein?",
+     "ergebnis": "c ≈ 21,9 mg/L (aus der Verdünnung), nicht 18,6 mg/L",
+     "loesung": [
+      {
+       "titel": "Unverdünnt",
+       "text": "$$c = \\frac{0{,}842-0{,}003}{0{,}0452} = 18{,}6\\,\\mathrm{mg/L}$$\n\nDas liegt weit **über** dem höchsten Standard (10 mg/L). Dort ist die Gerade nicht geprüft, dieser Wert zählt nicht."
+      },
+      {
+       "titel": "Verdünnt",
+       "text": "$$c = \\frac{0{,}201-0{,}003}{0{,}0452} = 4{,}38\\,\\mathrm{mg/L}$$\n\nDas liegt im Kalibrierbereich. Mal 5:\n\n$$\\underline{c = 21{,}9\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "Warum der Unterschied?",
+       "text": "Bei hoher Konzentration **krümmt** sich die Kurve zur c-Achse (Falschlicht, Wechselwirkungen, Abweichung von Lambert-Beer). Das Signal ist kleiner, als die Gerade vorhersagt, die Rechnung liefert zu wenig. Regel: Immer im **linearen Bereich** messen, sonst verdünnen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Standardaddition mit Volumenänderung",
+     "aufgabe": "20,0 mL Probe ergeben das Signal 0,200. Dann gibt man **1,00 mL** Standardlösung (50,0 mg/L) direkt dazu, ohne aufzufüllen. Das Signal steigt auf 0,300.\n\nBerechne die Konzentration der Probe. Wie falsch wäre das Ergebnis, wenn man die Verdünnung vergisst?",
+     "ergebnis": "c ≈ 4,35 mg/L",
+     "loesung": [
+      {
+       "titel": "Was ändert sich?",
+       "text": "Durch den Zusatz steigt die Menge Analyt, aber auch das Volumen: 21,0 mL. Die Probe wird also leicht **verdünnt**."
+      },
+      {
+       "titel": "Konzentration nach dem Zusatz",
+       "text": "$$c_1 = \\frac{20{,}0\\,c + 1{,}00\\cdot50{,}0}{21{,}0}$$"
+      },
+      {
+       "titel": "Signale ins Verhältnis setzen",
+       "text": "$$\\frac{S_1}{S_0} = \\frac{0{,}300}{0{,}200} = 1{,}50 = \\frac{c_1}{c}$$\n\n$$1{,}50\\cdot21{,}0\\,c = 20{,}0\\,c + 50{,}0$$\n\n$$11{,}5\\,c = 50{,}0$$\n\n$$\\underline{c = 4{,}35\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "Ohne Volumenkorrektur",
+       "text": "Mit „Zusatz 50,0/20,0 = 2,50 mg/L, Volumen unverändert“ käme $c = 2{,}50\\cdot\\frac{0{,}200}{0{,}100} = 5{,}00$ mg/L heraus, also 15 % zu viel. Deshalb füllt man alle Kolben auf dasselbe Volumen auf oder setzt sehr kleine Volumina zu."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "MGA08",
-   "titel": "BET: Oberfläche aus der Isotherme",
-   "gruppe": "Chromatographie und Adsorption",
+   "titel": "BET: Oberfläche berechnen",
+   "gruppe": "Chromatographie, BET",
    "info": "3× in Klausuren · 5–6 P",
    "rezept": "MGR08",
    "varianten": [
@@ -2483,7 +2696,7 @@
   {
    "id": "MGA09",
    "titel": "Adsorbierte Menge aus Drücken",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "info": "1× gefragt (WiSe 21/22) · 6 P",
    "rezept": "MGR08",
    "varianten": [
@@ -2730,246 +2943,9 @@
    ]
   },
   {
-   "id": "MGA10",
-   "titel": "Nachweisgrenze berechnen",
-   "gruppe": "Atomspektrometrie",
-   "info": "Definition 3× gefragt · 1–2 P",
-   "rezept": "MGR09",
-   "varianten": [
-    {
-     "stufe": 1,
-     "aufgabe": "Der Blindwert einer Methode ist I₀ = 0,012 mit der Standardabweichung σ = 0,0015. Die Kalibriergerade hat die Steigung 0,0450 pro mg/L. Berechne das Signal und die Konzentration an der Nachweisgrenze.",
-     "ergebnis": "Signal 0,0165, c(NWG) ≈ 0,10 mg/L",
-     "loesung": [
-      {
-       "titel": "Signal an der Nachweisgrenze",
-       "text": "Das Signal muss sich mit $3\\sigma$ vom Untergrund abheben:\n\n$$\\begin{aligned} I_\\mathrm{NWG} &= I_0 + 3\\sigma \\\\ &= 0{,}012 + 3\\cdot 0{,}0015 \\\\ &= 0{,}0165 \\end{aligned}$$"
-      },
-      {
-       "titel": "In Konzentration umrechnen",
-       "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 0{,}0015}{0{,}0450} = \\underline{0{,}10}\\ \\mathrm{mg/L}$$"
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 1,
-     "aufgabe": "Der Blindwert einer Methode ist I₀ = 120 mit der Standardabweichung σ = 8,0. Die Kalibriergerade hat die Steigung 450 pro µg/L. Berechne das Signal und die Konzentration an der Nachweisgrenze.",
-     "ergebnis": "Signal 144, c(NWG) ≈ 0,053 µg/L",
-     "loesung": [
-      {
-       "titel": "Signal an der Nachweisgrenze",
-       "text": "Das Signal muss sich mit $3\\sigma$ vom Untergrund abheben:\n\n$$I_\\mathrm{NWG} = I_0 + 3\\sigma = 120 + 3\\cdot 8{,}0 = 144$$"
-      },
-      {
-       "titel": "In Konzentration umrechnen",
-       "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 8{,}0}{450} = \\underline{0{,}053}\\ \\mathrm{\\mu g/L}$$"
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 1,
-     "aufgabe": "Der Blindwert einer Methode ist I₀ = 0,0040 mit der Standardabweichung σ = 0,00060. Die Kalibriergerade hat die Steigung 0,0120 pro µg/L. Berechne das Signal und die Konzentration an der Nachweisgrenze.",
-     "ergebnis": "Signal 0,00580, c(NWG) ≈ 0,15 µg/L",
-     "loesung": [
-      {
-       "titel": "Signal an der Nachweisgrenze",
-       "text": "Das Signal muss sich mit $3\\sigma$ vom Untergrund abheben:\n\n$$\\begin{aligned} I_\\mathrm{NWG} &= I_0 + 3\\sigma \\\\ &= 0{,}0040 + 3\\cdot 0{,}00060 \\\\ &= 0{,}00580 \\end{aligned}$$"
-      },
-      {
-       "titel": "In Konzentration umrechnen",
-       "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 0{,}00060}{0{,}0120} = \\underline{0{,}15}\\ \\mathrm{\\mu g/L}$$"
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "5 Messungen der Blindprobe: 0,011; 0,014; 0,012; 0,01; 0,013. Steigung der Kalibriergeraden: 0,0385 pro µg/L.\n\nDefiniere die Nachweisgrenze und berechne sie.",
-     "ergebnis": "c(NWG) ≈ 0,12 µg/L",
-     "loesung": [
-      {
-       "titel": "Definition",
-       "text": "Kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet: $I_\\mathrm{NWG} = I_0 + 3\\sigma$."
-      },
-      {
-       "titel": "Mittelwert des Blindwerts",
-       "text": "$$I_0 = \\frac{1}{5}\\sum I_i = 0{,}01200$$"
-      },
-      {
-       "titel": "Standardabweichung",
-       "text": "$$\\sigma = \\sqrt{\\frac{\\sum (I_i - I_0)^2}{5-1}} = 0{,}00158$$\n\nAm Taschenrechner die Taste $s_x$ bzw. $\\sigma_{n-1}$ (Stichprobe, durch n – 1 geteilt)."
-      },
-      {
-       "titel": "Nachweisgrenze",
-       "text": "$$I_\\mathrm{NWG} = 0{,}01200 + 3\\cdot 0{,}00158 = 0{,}01674$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 0{,}00158}{0{,}0385} = \\underline{0{,}12}\\ \\mathrm{\\mu g/L}$$"
-      }
-     ],
-     "spielart": "σ erst aus Blindwerten berechnen"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "6 Messungen der Blindprobe: 102; 98; 105; 95; 100; 106. Steigung der Kalibriergeraden: 215 pro µg/L.\n\nDefiniere die Nachweisgrenze und berechne sie.",
-     "ergebnis": "c(NWG) ≈ 0,059 µg/L",
-     "loesung": [
-      {
-       "titel": "Definition",
-       "text": "Kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet: $I_\\mathrm{NWG} = I_0 + 3\\sigma$."
-      },
-      {
-       "titel": "Mittelwert des Blindwerts",
-       "text": "$$I_0 = \\frac{1}{6}\\sum I_i = 101{,}0$$"
-      },
-      {
-       "titel": "Standardabweichung",
-       "text": "$$\\sigma = \\sqrt{\\frac{\\sum (I_i - I_0)^2}{6-1}} = 4{,}20$$\n\nAm Taschenrechner die Taste $s_x$ bzw. $\\sigma_{n-1}$ (Stichprobe, durch n – 1 geteilt)."
-      },
-      {
-       "titel": "Nachweisgrenze",
-       "text": "$$I_\\mathrm{NWG} = 101{,}0 + 3\\cdot 4{,}20 = 113{,}6$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 4{,}20}{215} = \\underline{0{,}059}\\ \\mathrm{\\mu g/L}$$"
-      }
-     ],
-     "spielart": "σ erst aus Blindwerten berechnen"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "5 Messungen der Blindprobe: 0,0052; 0,0047; 0,0055; 0,0049; 0,0052. Steigung der Kalibriergeraden: 0,00920 pro ng/mL.\n\nDefiniere die Nachweisgrenze und berechne sie.",
-     "ergebnis": "c(NWG) ≈ 0,10 ng/mL",
-     "loesung": [
-      {
-       "titel": "Definition",
-       "text": "Kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet: $I_\\mathrm{NWG} = I_0 + 3\\sigma$."
-      },
-      {
-       "titel": "Mittelwert des Blindwerts",
-       "text": "$$I_0 = \\frac{1}{5}\\sum I_i = 0{,}005100$$"
-      },
-      {
-       "titel": "Standardabweichung",
-       "text": "$$\\sigma = \\sqrt{\\frac{\\sum (I_i - I_0)^2}{5-1}} = 0{,}000308$$\n\nAm Taschenrechner die Taste $s_x$ bzw. $\\sigma_{n-1}$ (Stichprobe, durch n – 1 geteilt)."
-      },
-      {
-       "titel": "Nachweisgrenze",
-       "text": "$$\\begin{aligned} I_\\mathrm{NWG} &= 0{,}005100 + 3\\cdot 0{,}000308 \\\\ &= 0{,}006025 \\end{aligned}$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 0{,}000308}{0{,}00920} = \\underline{0{,}10}\\ \\mathrm{ng/mL}$$"
-      }
-     ],
-     "spielart": "σ erst aus Blindwerten berechnen"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Ein Element soll in Trinkwasser bei etwa 0,04 µg/L nachgewiesen werden.\n\n| | σ(Blindwert) | Steigung je µg/L |\n|---|---|---|\n| Graphitrohr-AAS | 0,00080 | 0,0950 |\n| ICP-OES | 6,0 | 320 |\n\na) Berechne beide Nachweisgrenzen.\n\nb) Welche Methode ist geeignet?\n\nc) Nenne zwei Gründe für den Unterschied.",
-     "ergebnis": "G-AAS 0,025 µg/L, ICP-OES 0,056 µg/L; nur die G-AAS reicht",
-     "loesung": [
-      {
-       "titel": "a) Nachweisgrenzen",
-       "text": "Die Signale haben verschiedene Einheiten, σ allein darf man nicht vergleichen. Erst $3\\sigma/m$ ist vergleichbar:\n\n$$c_\\mathrm{G-AAS} = \\frac{3\\cdot 0{,}00080}{0{,}0950} = 0{,}025\\,\\mathrm{\\mu g/L}$$\n\n$$c_\\mathrm{ICP} = \\frac{3\\cdot 6{,}0}{320} = 0{,}056\\,\\mathrm{\\mu g/L}$$"
-      },
-      {
-       "titel": "b) Entscheidung",
-       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,04 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}084$ µg/L). Sie liegt hier über der erwarteten Konzentration: Nachweisen geht, sicher quantifizieren nicht."
-      },
-      {
-       "titel": "c) Gründe",
-       "text": "- **Rauschen:** ICP-OES regt thermisch an. Die Zahl angeregter Atome hängt exponentiell von T ab (Boltzmann), Temperaturschwankungen geben starkes Rauschen. Die G-AAS misst Grundzustandsatome.\n- **Signal:** Das Echelle-Gitter der ICP-OES löst gut auf, liefert aber wenig Intensität. Das Echelette-Gitter der AAS liefert mehr."
-      }
-     ],
-     "spielart": "Zwei Methoden vergleichen"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Ein Element soll in Trinkwasser bei etwa 0,05 µg/L nachgewiesen werden.\n\n| | σ(Blindwert) | Steigung je µg/L |\n|---|---|---|\n| Graphitrohr-AAS | 0,0012 | 0,210 |\n| ICP-OES | 15 | 600 |\n\na) Berechne beide Nachweisgrenzen.\n\nb) Welche Methode ist geeignet?\n\nc) Nenne zwei Gründe für den Unterschied.",
-     "ergebnis": "G-AAS 0,017 µg/L, ICP-OES 0,075 µg/L; nur die G-AAS reicht",
-     "loesung": [
-      {
-       "titel": "a) Nachweisgrenzen",
-       "text": "Die Signale haben verschiedene Einheiten, σ allein darf man nicht vergleichen. Erst $3\\sigma/m$ ist vergleichbar:\n\n$$c_\\mathrm{G-AAS} = \\frac{3\\cdot 0{,}0012}{0{,}210} = 0{,}017\\,\\mathrm{\\mu g/L}$$\n\n$$c_\\mathrm{ICP} = \\frac{3\\cdot 15}{600} = 0{,}075\\,\\mathrm{\\mu g/L}$$"
-      },
-      {
-       "titel": "b) Entscheidung",
-       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,05 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}057$ µg/L). Sie liegt hier über der erwarteten Konzentration: Nachweisen geht, sicher quantifizieren nicht."
-      },
-      {
-       "titel": "c) Gründe",
-       "text": "- **Rauschen:** ICP-OES regt thermisch an. Die Zahl angeregter Atome hängt exponentiell von T ab (Boltzmann), Temperaturschwankungen geben starkes Rauschen. Die G-AAS misst Grundzustandsatome.\n- **Signal:** Das Echelle-Gitter der ICP-OES löst gut auf, liefert aber wenig Intensität. Das Echelette-Gitter der AAS liefert mehr."
-      }
-     ],
-     "spielart": "Zwei Methoden vergleichen"
-    },
-    {
-     "stufe": 3,
-     "spielart": "Umkehr: wie ruhig muss das Gerät sein?",
-     "aufgabe": "Ein Grenzwert liegt bei 5,0 µg/L. Die Nachweisgrenze soll höchstens **ein Zehntel** davon betragen. Die Kalibriergerade hat die Steigung 0,0180 pro µg/L.\n\na) Wie groß darf die Standardabweichung des Blindwerts höchstens sein?\n\nb) Das Gerät hat σ = 0,0060. Um welchen Faktor muss man den Analyten anreichern, damit es doch reicht?",
-     "ergebnis": "a) σ ≤ 0,0030, b) Faktor 2",
-     "loesung": [
-      {
-       "titel": "a) Geforderte Nachweisgrenze",
-       "text": "Ein Zehntel von 5,0 µg/L: $c_\\mathrm{NWG} = 0{,}50$ µg/L.\n\n$c_\\mathrm{NWG} = \\frac{3\\sigma}{m}$ nach σ umstellen:\n\n$$\\sigma = \\frac{c_\\mathrm{NWG}\\cdot m}{3} = \\frac{0{,}50\\cdot0{,}0180}{3} = \\underline{0{,}0030}$$"
-      },
-      {
-       "titel": "b) Vorhandenes Gerät",
-       "text": "$$c_\\mathrm{NWG} = \\frac{3\\cdot0{,}0060}{0{,}0180} = 1{,}0\\,\\mathrm{\\mu g/L}$$\n\nDas ist doppelt so viel wie erlaubt. Reichert man die Probe um den Faktor **2** an (z. B. Volumen durch Eindampfen halbieren), sinkt die Nachweisgrenze bezogen auf die Originalprobe auf 0,50 µg/L."
-      },
-      {
-       "titel": "Andere Wege",
-       "text": "Signal vergrößern (größere Steigung, längerer Lichtweg) oder Rauschen senken (länger messen, mitteln)."
-      }
-     ]
-    },
-    {
-     "stufe": 3,
-     "spielart": "Nachweisgrenze in der Feststoffprobe",
-     "aufgabe": "Blei im Boden: 0,500 g Boden werden aufgeschlossen und auf 50,0 mL aufgefüllt. Die Lösung wird vor der Messung noch 1:10 verdünnt. Die Graphitrohr-AAS hat in der Messlösung σ = 0,0011 und eine Steigung von 0,0220 pro µg/L.\n\nWie groß ist die Nachweisgrenze im **Boden** in mg/kg?",
-     "ergebnis": "c(NWG) = 0,15 µg/L in der Messlösung, 0,15 mg/kg im Boden",
-     "loesung": [
-      {
-       "titel": "Nachweisgrenze in der Messlösung",
-       "text": "$$c_\\mathrm{NWG} = \\frac{3\\cdot0{,}0011}{0{,}0220} = 0{,}15\\,\\mathrm{\\mu g/L}$$"
-      },
-      {
-       "titel": "Verdünnung zurück",
-       "text": "In der Aufschlusslösung ist die Konzentration zehnmal so groß: 1,5 µg/L."
-      },
-      {
-       "titel": "Auf den Boden beziehen",
-       "text": "In 50,0 mL sind dann\n\n$$1{,}5\\,\\mathrm{\\mu g/L}\\cdot0{,}0500\\,\\mathrm{L} = 0{,}075\\,\\mathrm{\\mu g}$$\n\nDiese Menge stammt aus 0,500 g Boden:\n\n$$w = \\frac{0{,}075\\,\\mathrm{\\mu g}}{0{,}500\\,\\mathrm{g}} = 0{,}15\\,\\mathrm{\\mu g/g} = \\underline{0{,}15\\,\\mathrm{mg/kg}}$$"
-      },
-      {
-       "titel": "Merke",
-       "text": "Jede Verdünnung verschlechtert die Nachweisgrenze in der Originalprobe. Deshalb ist es ein Vorteil, wenn man feste Proben direkt messen kann."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Nachweisen oder schon bestimmen?",
-     "aufgabe": "Blindwert I₀ = 0,0080, σ = 0,0010, Steigung 0,0250 pro µg/L. Drei Proben ergeben die Signale\n\n- A: 0,0100\n- B: 0,0130\n- C: 0,0230\n\nEntscheide für jede Probe: nicht nachweisbar, nur nachweisbar oder bestimmbar? (Bestimmungsgrenze: I₀ + 10σ)",
-     "ergebnis": "A nicht nachweisbar, B nachweisbar (nicht genau bestimmbar), C bestimmbar (0,60 µg/L)",
-     "loesung": [
-      {
-       "titel": "Grenzen als Signal",
-       "text": "$$I_\\mathrm{NWG} = 0{,}0080 + 3\\cdot0{,}0010 = 0{,}0110$$\n\n$$I_\\mathrm{BG} = 0{,}0080 + 10\\cdot0{,}0010 = 0{,}0180$$"
-      },
-      {
-       "titel": "Proben einordnen",
-       "text": "- **A** (0,0100) liegt unter 0,0110: **nicht nachweisbar**. Man schreibt „kleiner als 0,12 µg/L“, nicht „null“.\n- **B** (0,0130) liegt dazwischen: **nachweisbar**, aber der Zahlenwert ist sehr unsicher.\n- **C** (0,0230) liegt über 0,0180: **bestimmbar**."
-      },
-      {
-       "titel": "Gehalt von C",
-       "text": "Blindwert abziehen:\n\n$$c = \\frac{0{,}0230-0{,}0080}{0{,}0250} = \\underline{0{,}60\\,\\mathrm{\\mu g/L}}$$"
-      },
-      {
-       "titel": "Grenzen als Konzentration",
-       "text": "NWG: $\\frac{0{,}0030}{0{,}0250} = 0{,}12$ µg/L, Bestimmungsgrenze: $\\frac{0{,}010}{0{,}0250} = 0{,}40$ µg/L."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "MGA11",
    "titel": "Van Deemter: v(opt) und Böden",
-   "gruppe": "Chromatographie und Adsorption",
+   "gruppe": "Chromatographie, BET",
    "info": "2× gefragt (Diagramm) · 5–6 P",
    "rezept": "MGR10",
    "varianten": [
@@ -3260,6 +3236,243 @@
    ]
   },
   {
+   "id": "MGA10",
+   "titel": "Nachweisgrenze berechnen",
+   "gruppe": "Atomspektrometrie",
+   "info": "Definition 3× gefragt · 1–2 P",
+   "rezept": "MGR09",
+   "varianten": [
+    {
+     "stufe": 1,
+     "aufgabe": "Der Blindwert einer Methode ist I₀ = 0,012 mit der Standardabweichung σ = 0,0015. Die Kalibriergerade hat die Steigung 0,0450 pro mg/L. Berechne das Signal und die Konzentration an der Nachweisgrenze.",
+     "ergebnis": "Signal 0,0165, c(NWG) ≈ 0,10 mg/L",
+     "loesung": [
+      {
+       "titel": "Signal an der Nachweisgrenze",
+       "text": "Das Signal muss sich mit $3\\sigma$ vom Untergrund abheben:\n\n$$\\begin{aligned} I_\\mathrm{NWG} &= I_0 + 3\\sigma \\\\ &= 0{,}012 + 3\\cdot 0{,}0015 \\\\ &= 0{,}0165 \\end{aligned}$$"
+      },
+      {
+       "titel": "In Konzentration umrechnen",
+       "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 0{,}0015}{0{,}0450} = \\underline{0{,}10}\\ \\mathrm{mg/L}$$"
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Der Blindwert einer Methode ist I₀ = 120 mit der Standardabweichung σ = 8,0. Die Kalibriergerade hat die Steigung 450 pro µg/L. Berechne das Signal und die Konzentration an der Nachweisgrenze.",
+     "ergebnis": "Signal 144, c(NWG) ≈ 0,053 µg/L",
+     "loesung": [
+      {
+       "titel": "Signal an der Nachweisgrenze",
+       "text": "Das Signal muss sich mit $3\\sigma$ vom Untergrund abheben:\n\n$$I_\\mathrm{NWG} = I_0 + 3\\sigma = 120 + 3\\cdot 8{,}0 = 144$$"
+      },
+      {
+       "titel": "In Konzentration umrechnen",
+       "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 8{,}0}{450} = \\underline{0{,}053}\\ \\mathrm{\\mu g/L}$$"
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 1,
+     "aufgabe": "Der Blindwert einer Methode ist I₀ = 0,0040 mit der Standardabweichung σ = 0,00060. Die Kalibriergerade hat die Steigung 0,0120 pro µg/L. Berechne das Signal und die Konzentration an der Nachweisgrenze.",
+     "ergebnis": "Signal 0,00580, c(NWG) ≈ 0,15 µg/L",
+     "loesung": [
+      {
+       "titel": "Signal an der Nachweisgrenze",
+       "text": "Das Signal muss sich mit $3\\sigma$ vom Untergrund abheben:\n\n$$\\begin{aligned} I_\\mathrm{NWG} &= I_0 + 3\\sigma \\\\ &= 0{,}0040 + 3\\cdot 0{,}00060 \\\\ &= 0{,}00580 \\end{aligned}$$"
+      },
+      {
+       "titel": "In Konzentration umrechnen",
+       "text": "Nur der Anteil **über** dem Blindwert kommt vom Analyten:\n\n$$c_\\mathrm{NWG} = \\frac{3\\sigma}{m} = \\frac{3\\cdot 0{,}00060}{0{,}0120} = \\underline{0{,}15}\\ \\mathrm{\\mu g/L}$$"
+      }
+     ],
+     "spielart": "Standard"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "5 Messungen der Blindprobe: 0,011; 0,014; 0,012; 0,01; 0,013. Steigung der Kalibriergeraden: 0,0385 pro µg/L.\n\nDefiniere die Nachweisgrenze und berechne sie.",
+     "ergebnis": "c(NWG) ≈ 0,12 µg/L",
+     "loesung": [
+      {
+       "titel": "Definition",
+       "text": "Kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet: $I_\\mathrm{NWG} = I_0 + 3\\sigma$."
+      },
+      {
+       "titel": "Mittelwert des Blindwerts",
+       "text": "$$I_0 = \\frac{1}{5}\\sum I_i = 0{,}01200$$"
+      },
+      {
+       "titel": "Standardabweichung",
+       "text": "$$\\sigma = \\sqrt{\\frac{\\sum (I_i - I_0)^2}{5-1}} = 0{,}00158$$\n\nAm Taschenrechner die Taste $s_x$ bzw. $\\sigma_{n-1}$ (Stichprobe, durch n – 1 geteilt)."
+      },
+      {
+       "titel": "Nachweisgrenze",
+       "text": "$$I_\\mathrm{NWG} = 0{,}01200 + 3\\cdot 0{,}00158 = 0{,}01674$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 0{,}00158}{0{,}0385} = \\underline{0{,}12}\\ \\mathrm{\\mu g/L}$$"
+      }
+     ],
+     "spielart": "σ erst aus Blindwerten berechnen"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "6 Messungen der Blindprobe: 102; 98; 105; 95; 100; 106. Steigung der Kalibriergeraden: 215 pro µg/L.\n\nDefiniere die Nachweisgrenze und berechne sie.",
+     "ergebnis": "c(NWG) ≈ 0,059 µg/L",
+     "loesung": [
+      {
+       "titel": "Definition",
+       "text": "Kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet: $I_\\mathrm{NWG} = I_0 + 3\\sigma$."
+      },
+      {
+       "titel": "Mittelwert des Blindwerts",
+       "text": "$$I_0 = \\frac{1}{6}\\sum I_i = 101{,}0$$"
+      },
+      {
+       "titel": "Standardabweichung",
+       "text": "$$\\sigma = \\sqrt{\\frac{\\sum (I_i - I_0)^2}{6-1}} = 4{,}20$$\n\nAm Taschenrechner die Taste $s_x$ bzw. $\\sigma_{n-1}$ (Stichprobe, durch n – 1 geteilt)."
+      },
+      {
+       "titel": "Nachweisgrenze",
+       "text": "$$I_\\mathrm{NWG} = 101{,}0 + 3\\cdot 4{,}20 = 113{,}6$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 4{,}20}{215} = \\underline{0{,}059}\\ \\mathrm{\\mu g/L}$$"
+      }
+     ],
+     "spielart": "σ erst aus Blindwerten berechnen"
+    },
+    {
+     "stufe": 2,
+     "aufgabe": "5 Messungen der Blindprobe: 0,0052; 0,0047; 0,0055; 0,0049; 0,0052. Steigung der Kalibriergeraden: 0,00920 pro ng/mL.\n\nDefiniere die Nachweisgrenze und berechne sie.",
+     "ergebnis": "c(NWG) ≈ 0,10 ng/mL",
+     "loesung": [
+      {
+       "titel": "Definition",
+       "text": "Kleinste Konzentration, deren Signal sich **statistisch signifikant** vom Untergrundrauschen unterscheidet: $I_\\mathrm{NWG} = I_0 + 3\\sigma$."
+      },
+      {
+       "titel": "Mittelwert des Blindwerts",
+       "text": "$$I_0 = \\frac{1}{5}\\sum I_i = 0{,}005100$$"
+      },
+      {
+       "titel": "Standardabweichung",
+       "text": "$$\\sigma = \\sqrt{\\frac{\\sum (I_i - I_0)^2}{5-1}} = 0{,}000308$$\n\nAm Taschenrechner die Taste $s_x$ bzw. $\\sigma_{n-1}$ (Stichprobe, durch n – 1 geteilt)."
+      },
+      {
+       "titel": "Nachweisgrenze",
+       "text": "$$\\begin{aligned} I_\\mathrm{NWG} &= 0{,}005100 + 3\\cdot 0{,}000308 \\\\ &= 0{,}006025 \\end{aligned}$$\n\n$$c_\\mathrm{NWG} = \\frac{3\\cdot 0{,}000308}{0{,}00920} = \\underline{0{,}10}\\ \\mathrm{ng/mL}$$"
+      }
+     ],
+     "spielart": "σ erst aus Blindwerten berechnen"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Ein Element soll in Trinkwasser bei etwa 0,04 µg/L nachgewiesen werden.\n\n| | σ(Blindwert) | Steigung je µg/L |\n|---|---|---|\n| Graphitrohr-AAS | 0,00080 | 0,0950 |\n| ICP-OES | 6,0 | 320 |\n\na) Berechne beide Nachweisgrenzen.\n\nb) Welche Methode ist geeignet?\n\nc) Nenne zwei Gründe für den Unterschied.",
+     "ergebnis": "G-AAS 0,025 µg/L, ICP-OES 0,056 µg/L; nur die G-AAS reicht",
+     "loesung": [
+      {
+       "titel": "a) Nachweisgrenzen",
+       "text": "Die Signale haben verschiedene Einheiten, σ allein darf man nicht vergleichen. Erst $3\\sigma/m$ ist vergleichbar:\n\n$$c_\\mathrm{G-AAS} = \\frac{3\\cdot 0{,}00080}{0{,}0950} = 0{,}025\\,\\mathrm{\\mu g/L}$$\n\n$$c_\\mathrm{ICP} = \\frac{3\\cdot 6{,}0}{320} = 0{,}056\\,\\mathrm{\\mu g/L}$$"
+      },
+      {
+       "titel": "b) Entscheidung",
+       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,04 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}084$ µg/L). Sie liegt hier über der erwarteten Konzentration: Nachweisen geht, sicher quantifizieren nicht."
+      },
+      {
+       "titel": "c) Gründe",
+       "text": "- **Rauschen:** ICP-OES regt thermisch an. Die Zahl angeregter Atome hängt exponentiell von T ab (Boltzmann), Temperaturschwankungen geben starkes Rauschen. Die G-AAS misst Grundzustandsatome.\n- **Signal:** Das Echelle-Gitter der ICP-OES löst gut auf, liefert aber wenig Intensität. Das Echelette-Gitter der AAS liefert mehr."
+      }
+     ],
+     "spielart": "Zwei Methoden vergleichen"
+    },
+    {
+     "stufe": 3,
+     "aufgabe": "Ein Element soll in Trinkwasser bei etwa 0,05 µg/L nachgewiesen werden.\n\n| | σ(Blindwert) | Steigung je µg/L |\n|---|---|---|\n| Graphitrohr-AAS | 0,0012 | 0,210 |\n| ICP-OES | 15 | 600 |\n\na) Berechne beide Nachweisgrenzen.\n\nb) Welche Methode ist geeignet?\n\nc) Nenne zwei Gründe für den Unterschied.",
+     "ergebnis": "G-AAS 0,017 µg/L, ICP-OES 0,075 µg/L; nur die G-AAS reicht",
+     "loesung": [
+      {
+       "titel": "a) Nachweisgrenzen",
+       "text": "Die Signale haben verschiedene Einheiten, σ allein darf man nicht vergleichen. Erst $3\\sigma/m$ ist vergleichbar:\n\n$$c_\\mathrm{G-AAS} = \\frac{3\\cdot 0{,}0012}{0{,}210} = 0{,}017\\,\\mathrm{\\mu g/L}$$\n\n$$c_\\mathrm{ICP} = \\frac{3\\cdot 15}{600} = 0{,}075\\,\\mathrm{\\mu g/L}$$"
+      },
+      {
+       "titel": "b) Entscheidung",
+       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,05 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}057$ µg/L). Sie liegt hier über der erwarteten Konzentration: Nachweisen geht, sicher quantifizieren nicht."
+      },
+      {
+       "titel": "c) Gründe",
+       "text": "- **Rauschen:** ICP-OES regt thermisch an. Die Zahl angeregter Atome hängt exponentiell von T ab (Boltzmann), Temperaturschwankungen geben starkes Rauschen. Die G-AAS misst Grundzustandsatome.\n- **Signal:** Das Echelle-Gitter der ICP-OES löst gut auf, liefert aber wenig Intensität. Das Echelette-Gitter der AAS liefert mehr."
+      }
+     ],
+     "spielart": "Zwei Methoden vergleichen"
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: wie ruhig muss das Gerät sein?",
+     "aufgabe": "Ein Grenzwert liegt bei 5,0 µg/L. Die Nachweisgrenze soll höchstens **ein Zehntel** davon betragen. Die Kalibriergerade hat die Steigung 0,0180 pro µg/L.\n\na) Wie groß darf die Standardabweichung des Blindwerts höchstens sein?\n\nb) Das Gerät hat σ = 0,0060. Um welchen Faktor muss man den Analyten anreichern, damit es doch reicht?",
+     "ergebnis": "a) σ ≤ 0,0030, b) Faktor 2",
+     "loesung": [
+      {
+       "titel": "a) Geforderte Nachweisgrenze",
+       "text": "Ein Zehntel von 5,0 µg/L: $c_\\mathrm{NWG} = 0{,}50$ µg/L.\n\n$c_\\mathrm{NWG} = \\frac{3\\sigma}{m}$ nach σ umstellen:\n\n$$\\sigma = \\frac{c_\\mathrm{NWG}\\cdot m}{3} = \\frac{0{,}50\\cdot0{,}0180}{3} = \\underline{0{,}0030}$$"
+      },
+      {
+       "titel": "b) Vorhandenes Gerät",
+       "text": "$$c_\\mathrm{NWG} = \\frac{3\\cdot0{,}0060}{0{,}0180} = 1{,}0\\,\\mathrm{\\mu g/L}$$\n\nDas ist doppelt so viel wie erlaubt. Reichert man die Probe um den Faktor **2** an (z. B. Volumen durch Eindampfen halbieren), sinkt die Nachweisgrenze bezogen auf die Originalprobe auf 0,50 µg/L."
+      },
+      {
+       "titel": "Andere Wege",
+       "text": "Signal vergrößern (größere Steigung, längerer Lichtweg) oder Rauschen senken (länger messen, mitteln)."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Nachweisgrenze in der Feststoffprobe",
+     "aufgabe": "Blei im Boden: 0,500 g Boden werden aufgeschlossen und auf 50,0 mL aufgefüllt. Die Lösung wird vor der Messung noch 1:10 verdünnt. Die Graphitrohr-AAS hat in der Messlösung σ = 0,0011 und eine Steigung von 0,0220 pro µg/L.\n\nWie groß ist die Nachweisgrenze im **Boden** in mg/kg?",
+     "ergebnis": "c(NWG) = 0,15 µg/L in der Messlösung, 0,15 mg/kg im Boden",
+     "loesung": [
+      {
+       "titel": "Nachweisgrenze in der Messlösung",
+       "text": "$$c_\\mathrm{NWG} = \\frac{3\\cdot0{,}0011}{0{,}0220} = 0{,}15\\,\\mathrm{\\mu g/L}$$"
+      },
+      {
+       "titel": "Verdünnung zurück",
+       "text": "In der Aufschlusslösung ist die Konzentration zehnmal so groß: 1,5 µg/L."
+      },
+      {
+       "titel": "Auf den Boden beziehen",
+       "text": "In 50,0 mL sind dann\n\n$$1{,}5\\,\\mathrm{\\mu g/L}\\cdot0{,}0500\\,\\mathrm{L} = 0{,}075\\,\\mathrm{\\mu g}$$\n\nDiese Menge stammt aus 0,500 g Boden:\n\n$$w = \\frac{0{,}075\\,\\mathrm{\\mu g}}{0{,}500\\,\\mathrm{g}} = 0{,}15\\,\\mathrm{\\mu g/g} = \\underline{0{,}15\\,\\mathrm{mg/kg}}$$"
+      },
+      {
+       "titel": "Merke",
+       "text": "Jede Verdünnung verschlechtert die Nachweisgrenze in der Originalprobe. Deshalb ist es ein Vorteil, wenn man feste Proben direkt messen kann."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Nachweisen oder schon bestimmen?",
+     "aufgabe": "Blindwert I₀ = 0,0080, σ = 0,0010, Steigung 0,0250 pro µg/L. Drei Proben ergeben die Signale\n\n- A: 0,0100\n- B: 0,0130\n- C: 0,0230\n\nEntscheide für jede Probe: nicht nachweisbar, nur nachweisbar oder bestimmbar? (Bestimmungsgrenze: I₀ + 10σ)",
+     "ergebnis": "A nicht nachweisbar, B nachweisbar (nicht genau bestimmbar), C bestimmbar (0,60 µg/L)",
+     "loesung": [
+      {
+       "titel": "Grenzen als Signal",
+       "text": "$$I_\\mathrm{NWG} = 0{,}0080 + 3\\cdot0{,}0010 = 0{,}0110$$\n\n$$I_\\mathrm{BG} = 0{,}0080 + 10\\cdot0{,}0010 = 0{,}0180$$"
+      },
+      {
+       "titel": "Proben einordnen",
+       "text": "- **A** (0,0100) liegt unter 0,0110: **nicht nachweisbar**. Man schreibt „kleiner als 0,12 µg/L“, nicht „null“.\n- **B** (0,0130) liegt dazwischen: **nachweisbar**, aber der Zahlenwert ist sehr unsicher.\n- **C** (0,0230) liegt über 0,0180: **bestimmbar**."
+      },
+      {
+       "titel": "Gehalt von C",
+       "text": "Blindwert abziehen:\n\n$$c = \\frac{0{,}0230-0{,}0080}{0{,}0250} = \\underline{0{,}60\\,\\mathrm{\\mu g/L}}$$"
+      },
+      {
+       "titel": "Grenzen als Konzentration",
+       "text": "NWG: $\\frac{0{,}0030}{0{,}0250} = 0{,}12$ µg/L, Bestimmungsgrenze: $\\frac{0{,}010}{0{,}0250} = 0{,}40$ µg/L."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "MGA12",
    "titel": "Boltzmann: angeregte Atome",
    "gruppe": "Atomspektrometrie",
@@ -3539,219 +3752,6 @@
       {
        "titel": "Wellenlänge",
        "text": "Pro Teilchen: $\\Delta E = \\frac{283\\,000}{6{,}022\\cdot10^{23}} = 4{,}70\\cdot10^{-19}$ J\n\n$$\\begin{aligned} \\lambda &= \\frac{hc}{\\Delta E} \\\\ &= \\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{4{,}70\\cdot10^{-19}} \\\\ &= \\underline{423\\,\\mathrm{nm}} \\end{aligned}$$"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "MGA13",
-   "titel": "Auflösung von Gittern",
-   "gruppe": "UV-Vis und Monochromatoren",
-   "info": "1× gefragt (WiSe 25/26) · 8 P",
-   "rezept": "MGR12",
-   "varianten": [
-    {
-     "stufe": 1,
-     "aufgabe": "Ein Echelette-Gitter hat 1200 Striche/mm und wird auf 50 mm Breite beleuchtet. Es arbeitet in 1. Ordnung. Berechne das Auflösungsvermögen und den kleinsten trennbaren Wellenlängenunterschied bei 300 nm.",
-     "ergebnis": "R = 60 000, Δλ ≈ 0,0050 nm",
-     "loesung": [
-      {
-       "titel": "Beleuchtete Striche",
-       "text": "$$N = 1200\\,\\mathrm{mm^{-1}}\\cdot 50\\,\\mathrm{mm} = 60\\,000$$"
-      },
-      {
-       "titel": "Auflösungsvermögen",
-       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N = 1\\cdot 60\\,000 = \\underline{60\\,000}$$"
-      },
-      {
-       "titel": "Kleinster Abstand",
-       "text": "$$\\Delta\\lambda = \\frac{\\lambda}{R} = \\frac{300\\,\\mathrm{nm}}{60\\,000} = \\underline{0{,}0050\\,\\mathrm{nm}}$$\n\nZwei Linien, die enger liegen, sieht man als eine."
-      }
-     ],
-     "spielart": "Standard"
-    },
-    {
-     "stufe": 1,
-     "aufgabe": "Ein Echelette-Gitter hat 600 Striche/mm und wird auf 40 mm Breite beleuchtet. Es arbeitet in 2. Ordnung. Berechne das Auflösungsvermögen und den kleinsten trennbaren Wellenlängenunterschied bei 300 nm.",
-     "ergebnis": "R = 48 000, Δλ ≈ 0,0063 nm",
-     "loesung": [
-      {
-       "titel": "Beleuchtete Striche",
-       "text": "$$N = 600\\,\\mathrm{mm^{-1}}\\cdot 40\\,\\mathrm{mm} = 24\\,000$$"
-      },
-      {
-       "titel": "Auflösungsvermögen",
-       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N = 2\\cdot 24\\,000 = \\underline{48\\,000}$$"
-      },
-      {
-       "titel": "Kleinster Abstand",
-       "text": "$$\\Delta\\lambda = \\frac{\\lambda}{R} = \\frac{300\\,\\mathrm{nm}}{48\\,000} = \\underline{0{,}0063\\,\\mathrm{nm}}$$\n\nZwei Linien, die enger liegen, sieht man als eine."
-      }
-     ],
-     "spielart": "Höhere Beugungsordnung"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Getrennt werden sollen die beiden Natrium-D-Linien bei 589,00 nm und 589,59 nm.\n\na) Definiere „Auflösung“ in Worten.\n\nb) Welches Auflösungsvermögen ist nötig?\n\nc) Reicht ein Echelette-Gitter mit 1200 Strichen/mm, 10 mm beleuchtet, in 1. Ordnung?",
-     "ergebnis": "nötig R ≈ 999, vorhanden 12 000: reicht",
-     "loesung": [
-      {
-       "titel": "a) Definition",
-       "text": "Das Auflösungsvermögen gibt an, welcher kleinste Wellenlängenunterschied Δλ zweier benachbarter Linien noch als **zwei getrennte Linien** erkannt wird: $R = \\lambda/\\Delta\\lambda$."
-      },
-      {
-       "titel": "b) Nötige Auflösung",
-       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{589{,}30}{0{,}59} = \\underline{999}$$"
-      },
-      {
-       "titel": "c) Vorhandene Auflösung",
-       "text": "$$R = n\\cdot N = 1\\cdot 1200\\cdot 10 = 12\\,000$$\n\n12 000 ist größer als 999. Das Gitter **reicht**."
-      }
-     ],
-     "spielart": "Reicht das Gitter für zwei Linien?"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Getrennt werden sollen eine Zn- und eine Cu-Linie bei 213,86 nm und 213,60 nm.\n\na) Definiere „Auflösung“ in Worten.\n\nb) Welches Auflösungsvermögen ist nötig?\n\nc) Reicht ein Echelette-Gitter mit 600 Strichen/mm, 50 mm beleuchtet, in 1. Ordnung?",
-     "ergebnis": "nötig R ≈ 822, vorhanden 30 000: reicht",
-     "loesung": [
-      {
-       "titel": "a) Definition",
-       "text": "Das Auflösungsvermögen gibt an, welcher kleinste Wellenlängenunterschied Δλ zweier benachbarter Linien noch als **zwei getrennte Linien** erkannt wird: $R = \\lambda/\\Delta\\lambda$."
-      },
-      {
-       "titel": "b) Nötige Auflösung",
-       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{213{,}73}{0{,}26} = \\underline{822}$$"
-      },
-      {
-       "titel": "c) Vorhandene Auflösung",
-       "text": "$$R = n\\cdot N = 1\\cdot 600\\cdot 50 = 30\\,000$$\n\n30 000 ist größer als 822. Das Gitter **reicht**."
-      }
-     ],
-     "spielart": "Reicht das Gitter für zwei Linien?"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Getrennt werden sollen eine Cd- und eine As-Linie bei 228,80 nm und 228,81 nm.\n\na) Definiere „Auflösung“ in Worten.\n\nb) Welches Auflösungsvermögen ist nötig?\n\nc) Reicht ein Echelette-Gitter mit 1200 Strichen/mm, 52 mm beleuchtet, in 1. Ordnung?",
-     "ergebnis": "nötig R ≈ 22 900, vorhanden 62 400: reicht",
-     "loesung": [
-      {
-       "titel": "a) Definition",
-       "text": "Das Auflösungsvermögen gibt an, welcher kleinste Wellenlängenunterschied Δλ zweier benachbarter Linien noch als **zwei getrennte Linien** erkannt wird: $R = \\lambda/\\Delta\\lambda$."
-      },
-      {
-       "titel": "b) Nötige Auflösung",
-       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{228{,}81}{0{,}0100} = \\underline{22\\,900}$$"
-      },
-      {
-       "titel": "c) Vorhandene Auflösung",
-       "text": "$$R = n\\cdot N = 1\\cdot 1200\\cdot 52 = 62\\,400$$\n\n62 400 ist größer als 22 900. Das Gitter **reicht**."
-      }
-     ],
-     "spielart": "Reicht das Gitter für zwei Linien?"
-    },
-    {
-     "stufe": 2,
-     "aufgabe": "Vergleich bei 300 nm: Echelette mit 1200 Strichen/mm in 1. Ordnung, Echelle mit 79 Strichen/mm in 75. Ordnung. Beide sind auf 50 mm beleuchtet.\n\nBerechne beide Auflösungsvermögen. Warum ist das Echelle-Gitter trotz weniger Striche besser, und was braucht es zusätzlich?",
-     "ergebnis": "Echelette R = 60 000, Echelle R = 296 000, Faktor 4,9",
-     "loesung": [
-      {
-       "titel": "Beide Werte",
-       "text": "$$R_\\mathrm{Echelette} = 1\\cdot 1200\\cdot 50 = 60\\,000$$\n\n$$R_\\mathrm{Echelle} = 75\\cdot 79\\cdot 50 = 296\\,200$$"
-      },
-      {
-       "titel": "Warum?",
-       "text": "R ist das Produkt aus Ordnung n und Strichzahl N. Das Echelle-Gitter hat 15-mal weniger Striche, aber eine 75-mal höhere Ordnung. Die hohe Ordnung entsteht durch das große d und den großen Blazewinkel: Der Gangunterschied $2d\\sin\\alpha$ beträgt viele Wellenlängen."
-      },
-      {
-       "titel": "Was braucht es zusätzlich?",
-       "text": "In hohen Ordnungen **überlappen** die Spektren. Ein gekreuztes **Prisma** trennt die Ordnungen, dazu gehört ein zweidimensionaler Detektor (CCD)."
-      }
-     ],
-     "spielart": "Echelette gegen Echelle"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Ein Echelle-Gitter hat 79 Striche/mm und einen Blazewinkel von 63,43°. Es gilt i ≈ r ≈ α.\n\na) In welcher Ordnung erscheint Licht um 300 nm?\n\nb) Wie groß ist das Auflösungsvermögen bei 50 mm beleuchteter Breite?\n\nc) Welche Wellenlänge der nächsthöheren Ordnung fällt auf dieselbe Stelle wie 300 nm?",
-     "ergebnis": "n ≈ 75, R ≈ 296 000, 296,1 nm",
-     "loesung": [
-      {
-       "titel": "a) Ordnung",
-       "text": "Gitterkonstante: $d = 1/79{,}00\\,\\mathrm{mm} = 12\\,660$ nm\n\n$$\\begin{aligned} n\\lambda &= 2d\\sin\\alpha \\\\ &= 2\\cdot 12\\,660\\cdot\\sin(63{,}43°) \\\\ &= 22\\,640\\,\\mathrm{nm} \\end{aligned}$$\n\n$$n = \\frac{22\\,640}{300} = 75{,}5\\ \\Rightarrow\\ \\underline{n \\approx 75}$$\n\nDie Ordnung ist immer eine ganze Zahl."
-      },
-      {
-       "titel": "b) Auflösungsvermögen",
-       "text": "$$R = n\\cdot N = 75\\cdot 79{,}00\\cdot 50 = \\underline{296\\,000}$$\n\nDas entspricht $\\Delta\\lambda = 300/R \\approx 0{,}0010$ nm."
-      },
-      {
-       "titel": "c) Überlappung",
-       "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{75\\cdot 300}{76} = \\underline{296{,}1\\,\\mathrm{nm}}$$\n\nNur 3,9 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
-      }
-     ],
-     "spielart": "Ordnung berechnen, Überlappung"
-    },
-    {
-     "stufe": 3,
-     "aufgabe": "Ein Echelle-Gitter hat 52,67 Striche/mm und einen Blazewinkel von 63,43°. Es gilt i ≈ r ≈ α.\n\na) In welcher Ordnung erscheint Licht um 400 nm?\n\nb) Wie groß ist das Auflösungsvermögen bei 60 mm beleuchteter Breite?\n\nc) Welche Wellenlänge der nächsthöheren Ordnung fällt auf dieselbe Stelle wie 400 nm?",
-     "ergebnis": "n ≈ 85, R ≈ 269 000, 395,3 nm",
-     "loesung": [
-      {
-       "titel": "a) Ordnung",
-       "text": "Gitterkonstante: $d = 1/52{,}67\\,\\mathrm{mm} = 18\\,990$ nm\n\n$$\\begin{aligned} n\\lambda &= 2d\\sin\\alpha \\\\ &= 2\\cdot 18\\,990\\cdot\\sin(63{,}43°) \\\\ &= 33\\,960\\,\\mathrm{nm} \\end{aligned}$$\n\n$$n = \\frac{33\\,960}{400} = 84{,}9\\ \\Rightarrow\\ \\underline{n \\approx 85}$$\n\nDie Ordnung ist immer eine ganze Zahl."
-      },
-      {
-       "titel": "b) Auflösungsvermögen",
-       "text": "$$R = n\\cdot N = 85\\cdot 52{,}67\\cdot 60 = \\underline{269\\,000}$$\n\nDas entspricht $\\Delta\\lambda = 400/R \\approx 0{,}0015$ nm."
-      },
-      {
-       "titel": "c) Überlappung",
-       "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{85\\cdot 400}{86} = \\underline{395{,}3\\,\\mathrm{nm}}$$\n\nNur 4,7 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
-      }
-     ],
-     "spielart": "Ordnung berechnen, Überlappung"
-    },
-    {
-     "stufe": 3,
-     "spielart": "Umkehr: nötige beleuchtete Breite",
-     "aufgabe": "Zwei Linien bei 310,00 nm und 310,02 nm sollen getrennt werden. Vorhanden sind\n\n- Echelette: 1200 Striche/mm, 1. Ordnung\n- Echelle: 79 Striche/mm, Ordnung 73\n\nWie breit muss jedes Gitter mindestens beleuchtet werden?",
-     "ergebnis": "Echelette ≥ 12,9 mm, Echelle ≥ 2,7 mm",
-     "loesung": [
-      {
-       "titel": "Nötige Auflösung",
-       "text": "$$R = \\frac{\\lambda}{\\Delta\\lambda} = \\frac{310{,}00}{0{,}02} = 15\\,500$$"
-      },
-      {
-       "titel": "Nötige Strichzahl",
-       "text": "Aus $R = n\\cdot N$ folgt $N = R/n$:\n\n- Echelette: $N = 15\\,500$\n- Echelle: $N = \\frac{15\\,500}{73} = 212$"
-      },
-      {
-       "titel": "Breite",
-       "text": "Breite = N geteilt durch Striche pro mm:\n\n- Echelette: $\\frac{15\\,500}{1200} = \\underline{12{,}9\\,\\mathrm{mm}}$\n- Echelle: $\\frac{212}{79} = \\underline{2{,}7\\,\\mathrm{mm}}$"
-      },
-      {
-       "titel": "Bedeutung",
-       "text": "Entscheidend ist die Zahl der **beleuchteten** Striche. Wer den Strahl zu schmal macht, verliert Auflösung, egal wie gut das Gitter ist. In der Praxis begrenzen zusätzlich die Spalte."
-      }
-     ]
-    },
-    {
-     "stufe": 2,
-     "spielart": "Beugungswinkel berechnen",
-     "aufgabe": "Ein Echelette-Gitter hat 1200 Striche/mm. Das Licht fällt unter i = 10,0° ein. Es gilt $n\\lambda = d(\\sin i + \\sin r)$.\n\na) Unter welchem Winkel r erscheint Licht von 500 nm in 1. Ordnung?\n\nb) Welche andere Wellenlänge erscheint unter demselben Winkel in 2. Ordnung? Warum stört das?",
-     "ergebnis": "a) r ≈ 25,2°, b) 250 nm, Überlagerung der Ordnungen",
-     "loesung": [
-      {
-       "titel": "Strichabstand",
-       "text": "$$d = \\frac{1\\,\\mathrm{mm}}{1200} = 833{,}3\\,\\mathrm{nm}$$"
-      },
-      {
-       "titel": "a) Nach sin r auflösen",
-       "text": "$$\\begin{aligned} \\sin r &= \\frac{n\\lambda}{d} - \\sin i \\\\ &= \\frac{500}{833{,}3} - 0{,}1736 \\\\ &= 0{,}4264 \\end{aligned}$$\n\n$$\\underline{r = 25{,}2°}$$"
-      },
-      {
-       "titel": "b) Zweite Ordnung",
-       "text": "Gleicher Winkel heißt gleiches Produkt n·λ:\n\n$$1\\cdot500\\,\\mathrm{nm} = 2\\cdot\\lambda'\\ \\Rightarrow\\ \\underline{\\lambda' = 250\\,\\mathrm{nm}}$$\n\nLicht von 250 nm trifft dieselbe Stelle und verfälscht die Messung bei 500 nm. Abhilfe: ein **Filter**, der UV-Licht zurückhält. Beim Echelle-Gitter liegen die Ordnungen so dicht, dass ein Filter nicht reicht, dort nimmt man ein Prisma."
       }
      ]
     }

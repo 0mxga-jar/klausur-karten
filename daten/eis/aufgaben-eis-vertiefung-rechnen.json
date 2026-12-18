@@ -1,13 +1,12 @@
 {
  "art": "aufgaben",
  "id": "eis-vertiefung-rechnen",
- "name": "Teil 2: Vertiefung rechnen",
- "reihenfolge": 7,
+ "name": "Teil 2: Vertiefung",
+ "reihenfolge": 12,
  "typen": [
   {
    "id": "ER21",
    "titel": "Kurzzeitlösung (erfc, ierfc)",
-   "gruppe": "Teil 2: Vertiefung",
    "info": "in 5 von 10 Klausuren · 12–22 P",
    "rezept": "EZ47",
    "varianten": [
@@ -70,7 +69,7 @@
     {
      "stufe": 1,
      "spielart": "Konzentration nach gegebener Zeit",
-     "aufgabe": "Aus einem Tank tropft Toluol auf feuchten, dicken Tonboden. Am Boden bildet sich sofort eine Lache, die Oberfläche des Bodens ist ab $t=0$ gesättigt. Vorher war der Boden sauber.\n\na) Welche Toluolkonzentration herrscht nach **5 Tagen** in **3 cm** Tiefe? (4 P)\n\nb) Ab 100 g/m³ muss der Boden entsorgt werden. Ist das in dieser Tiefe schon der Fall? (1 P)\n\n| Größe | Wert |\n|---|---|\n| Sättigung im Boden | c_A,sat = 12,0 mol/m³ |\n| Diffusionskoeffizient | D = 8,0·10⁻¹⁰ m²/s |\n| Molmasse Toluol | M̃ = 92,1 g/mol |\n| Porosität des Bodens | 0,42 (schon in D enthalten) |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,75 | 0,28884 |\n| 0,80 | 0,25790 |\n| 0,85 | 0,22933 |",
+     "aufgabe": "Aus einem Tank tropft Toluol auf feuchten, dicken Tonboden. Am Boden bildet sich sofort eine Lache, die Oberfläche des Bodens ist ab $t=0$ gesättigt. Vorher war der Boden sauber.\n\na) Welche Toluolkonzentration herrscht nach **5 Tagen** in **3 cm** Tiefe? (4 P)\n\nb) Ab 100 g/m³ muss der Boden entsorgt werden. Ist das in dieser Tiefe schon der Fall? (1 P)\n\n| Größe | Wert |\n|---|---|\n| Sättigung im Boden | $c_{\\mathrm{A{,}sat}}$ = 12,0 mol/m³ |\n| Diffusionskoeffizient | D = 8,0·10⁻¹⁰ m²/s |\n| Molmasse Toluol | M̃ = 92,1 g/mol |\n| Porosität des Bodens | 0,42 (schon in D enthalten) |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,75 | 0,28884 |\n| 0,80 | 0,25790 |\n| 0,85 | 0,22933 |",
      "ergebnis": "a) $c_A\\approx3{,}09\\,\\mathrm{mol/m^3}$; b) 285 g/m³, ja",
      "loesung": [
       {
@@ -98,7 +97,7 @@
     {
      "stufe": 2,
      "spielart": "Klausurformat: Kugel, Rand heiß, Kern kalt",
-     "aufgabe": "Eine Käsekugel wird vor dem Wachsen kurz in ein Heißwasserbad getaucht, damit Schimmelsporen in der Randschicht absterben. In der Tiefe $\\delta_{krit}$ muss dafür die Temperatur $\\vartheta_{krit}$ erreicht werden. Der Kern soll kalt bleiben.\n\nAnnahmen: konstante Stoffwerte, Wärmeübergangswiderstand zum Wasser vernachlässigbar ($\\alpha\\to\\infty$), nächster Tabellenwert genügt.\n\na) Gib die Differentialgleichung, die Anfangsbedingung und die Randbedingungen an. Benenne die Art der Randbedingungen. (3 P)\n\nb) Skizziere die Temperaturverläufe in der Kugel für $t_0=0$, $t_1>t_0$ und $t_{krit}$. (3 P)\n\nc) Welchen Lösungsansatz wählst du? Begründe. (1 P)\n\nd) Berechne $t_{krit}$. (3 P)\n\nZwischeneinstieg: Rechne ab hier mit $t_{krit}=90$ s weiter.\n\ne) Prüfe, ob sich die Temperatur im Kern bis dahin merklich geändert hat, und kommentiere. (2 P)\n\n| Größe | Wert |\n|---|---|\n| Durchmesser | D = 12 cm |\n| kritische Tiefe | δ_krit = 2 mm |\n| Anfangstemperatur | ϑ₀ = 8 °C |\n| Wassertemperatur | ϑ_U = 95 °C |\n| kritische Temperatur | ϑ_krit = 63 °C |\n| Wärmeleitfähigkeit | λ = 0,35 W/(m K) |\n| Dichte | ρ = 1080 kg/m³ |\n| Wärmekapazität | c = 2700 J/(kg K) |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,30 | 0,67137 |\n| 0,35 | 0,62062 |\n| 0,40 | 0,57161 |\n| 2,8 | 0,00008 |\n| 2,9 | 0,00004 |",
+     "aufgabe": "Eine Käsekugel wird vor dem Wachsen kurz in ein Heißwasserbad getaucht, damit Schimmelsporen in der Randschicht absterben. In der Tiefe $\\delta_{krit}$ muss dafür die Temperatur $\\vartheta_{krit}$ erreicht werden. Der Kern soll kalt bleiben.\n\nAnnahmen: konstante Stoffwerte, Wärmeübergangswiderstand zum Wasser vernachlässigbar ($\\alpha\\to\\infty$), nächster Tabellenwert genügt.\n\na) Gib die Differentialgleichung, die Anfangsbedingung und die Randbedingungen an. Benenne die Art der Randbedingungen. (3 P)\n\nb) Skizziere die Temperaturverläufe in der Kugel für $t_0=0$, $t_1>t_0$ und $t_{krit}$. (3 P)\n\nc) Welchen Lösungsansatz wählst du? Begründe. (1 P)\n\nd) Berechne $t_{krit}$. (3 P)\n\nZwischeneinstieg: Rechne ab hier mit $t_{krit}=90$ s weiter.\n\ne) Prüfe, ob sich die Temperatur im Kern bis dahin merklich geändert hat, und kommentiere. (2 P)\n\n| Größe | Wert |\n|---|---|\n| Durchmesser | D = 12 cm |\n| kritische Tiefe | $\\delta_{\\mathrm{krit}}$ = 2 mm |\n| Anfangstemperatur | ϑ₀ = 8 °C |\n| Wassertemperatur | $\\vartheta_U$ = 95 °C |\n| kritische Temperatur | $\\vartheta_{\\mathrm{krit}}$ = 63 °C |\n| Wärmeleitfähigkeit | λ = 0,35 W/(m K) |\n| Dichte | ρ = 1080 kg/m³ |\n| Wärmekapazität | c = 2700 J/(kg K) |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,30 | 0,67137 |\n| 0,35 | 0,62062 |\n| 0,40 | 0,57161 |\n| 2,8 | 0,00008 |\n| 2,9 | 0,00004 |",
      "ergebnis": "d) $t_{krit}\\approx68$ s; e) $\\xi=9{,}1$, also erfc ≈ 0: Kern unverändert bei 8 °C",
      "loesung": [
       {
@@ -130,7 +129,7 @@
     {
      "stufe": 2,
      "spielart": "Gesucht ist die Tiefe",
-     "aufgabe": "Streusalz setzt Stahlbetonbrücken zu: Chlorid diffundiert vom Rand in den Beton. Erreicht die Chlorid-Partialdichte am Bewehrungsstahl den Wert $\\rho_{krit}$, beginnt der Stahl zu rosten. Die Brücke ist 25 Jahre alt, die Bauteile sind sehr dick, der Beton war anfangs chloridfrei.\n\na) Welche Art von Randbedingung liegt an der Oberfläche vor? Welche Lösung des Klausuranhangs passt? (2 P)\n\nb) Wie tief ist die kritische Partialdichte heute vorgedrungen? (4 P)\n\nc) Der Stahl liegt 4 cm unter der Oberfläche. Seit wie vielen Jahren rostet er schon? (3 P)\n\nd) Wie dick müsste die Betondeckung mindestens sein, damit sie 50 Jahre hält? (1 P)\n\n| Größe | Wert |\n|---|---|\n| Partialdichte an der Oberfläche | ρ_A,S = 12 kg/m³ (konstant) |\n| kritische Partialdichte | ρ_krit = 2,0 kg/m³ |\n| Diffusionskoeffizient | D = 1,2·10⁻¹² m²/s |\n| Dichte des Betons | 2400 kg/m³ |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,90 | 0,20309 |\n| 0,95 | 0,17911 |\n| 1,00 | 0,15730 |\n| 1,05 | 0,13756 |\n| 1,10 | 0,11980 |",
+     "aufgabe": "Streusalz setzt Stahlbetonbrücken zu: Chlorid diffundiert vom Rand in den Beton. Erreicht die Chlorid-Partialdichte am Bewehrungsstahl den Wert $\\rho_{krit}$, beginnt der Stahl zu rosten. Die Brücke ist 25 Jahre alt, die Bauteile sind sehr dick, der Beton war anfangs chloridfrei.\n\na) Welche Art von Randbedingung liegt an der Oberfläche vor? Welche Lösung des Klausuranhangs passt? (2 P)\n\nb) Wie tief ist die kritische Partialdichte heute vorgedrungen? (4 P)\n\nc) Der Stahl liegt 4 cm unter der Oberfläche. Seit wie vielen Jahren rostet er schon? (3 P)\n\nd) Wie dick müsste die Betondeckung mindestens sein, damit sie 50 Jahre hält? (1 P)\n\n| Größe | Wert |\n|---|---|\n| Partialdichte an der Oberfläche | $\\rho_{\\mathrm{A{,}S}}$ = 12 kg/m³ (konstant) |\n| kritische Partialdichte | $\\rho_{\\mathrm{krit}}$ = 2,0 kg/m³ |\n| Diffusionskoeffizient | D = 1,2·10⁻¹² m²/s |\n| Dichte des Betons | 2400 kg/m³ |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,90 | 0,20309 |\n| 0,95 | 0,17911 |\n| 1,00 | 0,15730 |\n| 1,05 | 0,13756 |\n| 1,10 | 0,11980 |",
      "ergebnis": "b) 6,2 cm; c) seit rund 14 Jahren (ab Jahr 10,6); d) 8,7 cm",
      "loesung": [
       {
@@ -158,7 +157,7 @@
     {
      "stufe": 2,
      "spielart": "RB 3. Art: Temperatur am Rand",
-     "aufgabe": "Bei einem Waldbrand streicht heißes Gas an einem dicken Baumstamm vorbei. Ab etwa 300 °C an der Oberfläche fängt das Holz von selbst an zu brennen. Vereinfachend wird nur der konvektive Übergang betrachtet.\n\na) Welche Art von Randbedingung gilt an der Stammoberfläche? Schreibe sie hin, $x$ zeigt ins Holz hinein. (2 P)\n\nb) Berechne die Oberflächentemperatur nach 5 min. Fängt das Holz schon Feuer? (5 P)\n\nc) Wie warm ist es zur selben Zeit in 1,5 cm Tiefe? (4 P)\n\nd) Darf der Stamm als halbunendlich gelten? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Gastemperatur | ϑ_U = 500 °C |\n| Anfangstemperatur | ϑ₀ = 20 °C |\n| Wärmeübergang | α = 21,6 W/(m² K) |\n| Holz | λ = 0,18 W/(m K), ρ = 600 kg/m³, c = 1600 J/(kg K) |\n| Stammdurchmesser | D = 50 cm |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,85 | 0,22933 |\n| 0,90 | 0,20309 |\n| 0,95 | 0,17911 |\n| 1,00 | 0,15730 |\n| 1,05 | 0,13756 |\n| 1,8 | 0,01091 |\n| 1,9 | 0,00721 |\n| 2,0 | 0,00468 |",
+     "aufgabe": "Bei einem Waldbrand streicht heißes Gas an einem dicken Baumstamm vorbei. Ab etwa 300 °C an der Oberfläche fängt das Holz von selbst an zu brennen. Vereinfachend wird nur der konvektive Übergang betrachtet.\n\na) Welche Art von Randbedingung gilt an der Stammoberfläche? Schreibe sie hin, $x$ zeigt ins Holz hinein. (2 P)\n\nb) Berechne die Oberflächentemperatur nach 5 min. Fängt das Holz schon Feuer? (5 P)\n\nc) Wie warm ist es zur selben Zeit in 1,5 cm Tiefe? (4 P)\n\nd) Darf der Stamm als halbunendlich gelten? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Gastemperatur | $\\vartheta_U$ = 500 °C |\n| Anfangstemperatur | ϑ₀ = 20 °C |\n| Wärmeübergang | α = 21,6 W/(m² K) |\n| Holz | λ = 0,18 W/(m K), ρ = 600 kg/m³, c = 1600 J/(kg K) |\n| Stammdurchmesser | D = 50 cm |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,85 | 0,22933 |\n| 0,90 | 0,20309 |\n| 0,95 | 0,17911 |\n| 1,00 | 0,15730 |\n| 1,05 | 0,13756 |\n| 1,8 | 0,01091 |\n| 1,9 | 0,00721 |\n| 2,0 | 0,00468 |",
      "ergebnis": "b) $\\vartheta_R\\approx281$ °C, noch nicht; c) ≈ 48 °C; d) ja, $\\xi=17$",
      "loesung": [
       {
@@ -194,7 +193,7 @@
     {
      "stufe": 2,
      "spielart": "Eingedrungene Menge ∝ √t",
-     "aufgabe": "Holzbohlen werden gegen Pilze geschützt, indem man sie in Borsäurelösung legt. Die Oberflächenkonzentration im Holz stellt sich sofort auf $c_{A,S}$ ein, anfangs ist das Holz frei von Borsäure. Die Lösung dringt von beiden großen Flächen ein, die schmalen Kanten werden vernachlässigt.\n\na) Leite aus der Kurzzeitlösung die Stoffstromdichte $\\dot{n}_A(t)$ an der Oberfläche her. (3 P)\n\nb) Berechne die je m² eingedrungene Stoffmenge nach 12 h. (4 P)\n\nc) Wie viel kg Borsäure nimmt eine Bohle insgesamt auf? (2 P)\n\nd) Es soll doppelt so viel eindringen. Wie lange dauert das, und gilt die Rechnung dann noch? (3 P)\n\n| Größe | Wert |\n|---|---|\n| Bohlendicke | d = 10 cm |\n| Fläche einer großen Seite | A = 2,5 m² |\n| Oberflächenkonzentration | c_A,S = 900 mol/m³ |\n| Diffusionskoeffizient | D = 4·10⁻¹⁰ m²/s |\n| Molmasse Borsäure | M̃ = 61,8 g/mol |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 2,7 | 0,00013 |\n| 2,8 | 0,00008 |\n| 2,9 | 0,00004 |",
+     "aufgabe": "Holzbohlen werden gegen Pilze geschützt, indem man sie in Borsäurelösung legt. Die Oberflächenkonzentration im Holz stellt sich sofort auf $c_{A,S}$ ein, anfangs ist das Holz frei von Borsäure. Die Lösung dringt von beiden großen Flächen ein, die schmalen Kanten werden vernachlässigt.\n\na) Leite aus der Kurzzeitlösung die Stoffstromdichte $\\dot{n}_A(t)$ an der Oberfläche her. (3 P)\n\nb) Berechne die je m² eingedrungene Stoffmenge nach 12 h. (4 P)\n\nc) Wie viel kg Borsäure nimmt eine Bohle insgesamt auf? (2 P)\n\nd) Es soll doppelt so viel eindringen. Wie lange dauert das, und gilt die Rechnung dann noch? (3 P)\n\n| Größe | Wert |\n|---|---|\n| Bohlendicke | d = 10 cm |\n| Fläche einer großen Seite | A = 2,5 m² |\n| Oberflächenkonzentration | $c_{\\mathrm{A{,}S}}$ = 900 mol/m³ |\n| Diffusionskoeffizient | D = 4·10⁻¹⁰ m²/s |\n| Molmasse Borsäure | M̃ = 61,8 g/mol |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 2,7 | 0,00013 |\n| 2,8 | 0,00008 |\n| 2,9 | 0,00004 |",
      "ergebnis": "a) $\\dot{n}_A=c_{A,S}\\sqrt{D/(\\pi t)}$; b) 4,22 mol/m²; c) 1,30 kg; d) 48 h, ja ($\\xi=3{,}0$)",
      "loesung": [
       {
@@ -350,7 +349,7 @@
     {
      "stufe": 2,
      "spielart": "Wärmestromdichte zur Zeit t",
-     "aufgabe": "Flüssiges Aluminium wird in eine dicke Sandform gegossen. Solange es erstarrt, hält es die Sandoberfläche auf der Schmelztemperatur 660 °C. Der Sand hatte vorher 25 °C. Das Aluminium hat überall Schmelztemperatur und gibt nur seine Schmelzwärme ab.\n\na) Leite mit dem Klausuranhang eine Formel für die Wärmestromdichte $\\dot{q} (t)$ her, die in den Sand geht. (3 P)\n\nb) Berechne $\\dot{q}$ nach 60 s. (2 P)\n\nc) Nach welcher Zeit ist $\\dot{q}$ auf 10 kW/m² gefallen? (2 P)\n\nd) Wie viel Wärme je m² hat der Sand bis dahin aufgenommen? Welche Dicke Aluminium ist dabei erstarrt? (4 P)\n\n| Größe | Wert |\n|---|---|\n| Sand | λ = 0,6 W/(m K), ρ = 1500 kg/m³, c = 1100 J/(kg K) |\n| Dichte Aluminium | ρ_Al = 2400 kg/m³ |\n| Schmelzwärme Aluminium | Δh_s = 390 kJ/kg |\n| Wärmeleitfähigkeit Aluminium | λ_Al = 238 W/(m K) |",
+     "aufgabe": "Flüssiges Aluminium wird in eine dicke Sandform gegossen. Solange es erstarrt, hält es die Sandoberfläche auf der Schmelztemperatur 660 °C. Der Sand hatte vorher 25 °C. Das Aluminium hat überall Schmelztemperatur und gibt nur seine Schmelzwärme ab.\n\na) Leite mit dem Klausuranhang eine Formel für die Wärmestromdichte $\\dot{q} (t)$ her, die in den Sand geht. (3 P)\n\nb) Berechne $\\dot{q}$ nach 60 s. (2 P)\n\nc) Nach welcher Zeit ist $\\dot{q}$ auf 10 kW/m² gefallen? (2 P)\n\nd) Wie viel Wärme je m² hat der Sand bis dahin aufgenommen? Welche Dicke Aluminium ist dabei erstarrt? (4 P)\n\n| Größe | Wert |\n|---|---|\n| Sand | λ = 0,6 W/(m K), ρ = 1500 kg/m³, c = 1100 J/(kg K) |\n| Dichte Aluminium | $\\rho_{\\mathrm{Al}}$ = 2400 kg/m³ |\n| Schmelzwärme Aluminium | $\\Delta h_s$ = 390 kJ/kg |\n| Wärmeleitfähigkeit Aluminium | $\\lambda_{\\mathrm{Al}}$ = 238 W/(m K) |",
      "ergebnis": "a) $\\dot{q} =b(\\vartheta_S-\\vartheta_0)/\\sqrt{\\pi t}$; b) 46,0 kW/m²; c) 1270 s ≈ 21 min; d) 25,4 MJ/m², 2,7 cm",
      "loesung": [
       {
@@ -382,7 +381,7 @@
     {
      "stufe": 3,
      "spielart": "Dämmmatte: k ersetzt α",
-     "aufgabe": "Ein frisch gegossenes Betonfundament (1,2 m dick, überall 12 °C) steht plötzlich in Winterluft von −10 °C. Frischer Beton darf an der Oberfläche in den ersten 24 Stunden nicht unter 0 °C fallen. Zum Schutz kann eine Dämmmatte aufgelegt werden, deren Wärmekapazität vernachlässigbar ist.\n\na) Berechne die Oberflächentemperatur des Betons nach 24 h **ohne** Matte. (5 P)\n\nb) Wie ändert sich die Randbedingung durch die Matte? Berechne die Oberflächentemperatur **mit** Matte. (5 P)\n\nc) Welche Temperatur herrscht mit Matte zur selben Zeit in 10 cm Tiefe? (4 P)\n\nd) Ist die verwendete Lösung nach 24 h noch zulässig? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Wärmeübergang Luft | α = 14 W/(m² K) |\n| Matte | s = 20 mm, λ_D = 0,038 W/(m K) |\n| Beton | λ = 1,6 W/(m K), ρ = 2400 kg/m³, c = 1000 J/(kg K) |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,20 | 0,77730 |\n| 0,25 | 0,72367 |\n| 0,45 | 0,52452 |\n| 2,1 | 0,00298 |\n| 2,5 | 0,00041 |",
+     "aufgabe": "Ein frisch gegossenes Betonfundament (1,2 m dick, überall 12 °C) steht plötzlich in Winterluft von −10 °C. Frischer Beton darf an der Oberfläche in den ersten 24 Stunden nicht unter 0 °C fallen. Zum Schutz kann eine Dämmmatte aufgelegt werden, deren Wärmekapazität vernachlässigbar ist.\n\na) Berechne die Oberflächentemperatur des Betons nach 24 h **ohne** Matte. (5 P)\n\nb) Wie ändert sich die Randbedingung durch die Matte? Berechne die Oberflächentemperatur **mit** Matte. (5 P)\n\nc) Welche Temperatur herrscht mit Matte zur selben Zeit in 10 cm Tiefe? (4 P)\n\nd) Ist die verwendete Lösung nach 24 h noch zulässig? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Wärmeübergang Luft | α = 14 W/(m² K) |\n| Matte | s = 20 mm, $\\lambda_D$ = 0,038 W/(m K) |\n| Beton | λ = 1,6 W/(m K), ρ = 2400 kg/m³, c = 1000 J/(kg K) |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,20 | 0,77730 |\n| 0,25 | 0,72367 |\n| 0,45 | 0,52452 |\n| 2,1 | 0,00298 |\n| 2,5 | 0,00041 |",
      "ergebnis": "a) −4,6 °C; b) $k=1{,}67\\,\\mathrm{W/(m^2K)}$, 7,0 °C; c) 8,5 °C; d) ja, $\\xi=2{,}5$ an der Unterseite",
      "loesung": [
       {
@@ -536,7 +535,6 @@
   {
    "id": "ER22",
    "titel": "Langzeitlösung: Platte bis Kugel",
-   "gruppe": "Teil 2: Vertiefung",
    "info": "in 6 von 10 Klausuren · 18–22 P",
    "rezept": "EZ48",
    "varianten": [
@@ -723,7 +721,7 @@
     {
      "stufe": 2,
      "spielart": "Stoffstromdichte am Rand",
-     "aufgabe": "Ein kugelförmiges Düngerkorn gibt seinen Wirkstoff A langsam an vorbeiströmendes Bodenwasser ab. Im Korn wird A durch Diffusion transportiert, das Wasser enthält praktisch keinen Wirkstoff ($c_{A\\infty}=0$).\n\na) Gib beide Randbedingungen mit ihrer Art an. (2 P)\n\nb) Nach welcher Zeit ist die Konzentration im Kern auf 30 % gefallen? (5 P)\n\nc) Welche Stoffstromdichte verlässt das Korn in diesem Moment? (4 P)\n\nd) Vergleiche mit der Stromdichte ganz am Anfang. (2 P)\n\ne) Zeige mit der Ableitung des Profils, dass dieselbe Stromdichte herauskommt. (3 P)\n\n| Größe | Wert |\n|---|---|\n| Radius | R = 4 mm |\n| Anfangskonzentration | c_A0 = 500 mol/m³ |\n| Diffusionskoeffizient | D = 2·10⁻¹⁰ m²/s |\n| Stoffübergang | β = 1,5·10⁻⁷ m/s |\n\n**Auszug aus dem Klausuranhang, Tabelle 2, Block Kugel**\n\n| Bi | μ₁ | C₁ | D₁ |\n|---|---|---|---|\n| 2,80 | 2,24633 | 1,5982 | 0,9243 |\n| 3,00 | 2,28893 | 1,6227 | 0,9171 |\n| 3,50 | 2,38064 | 1,6761 | 0,8995 |",
+     "aufgabe": "Ein kugelförmiges Düngerkorn gibt seinen Wirkstoff A langsam an vorbeiströmendes Bodenwasser ab. Im Korn wird A durch Diffusion transportiert, das Wasser enthält praktisch keinen Wirkstoff ($c_{A\\infty}=0$).\n\na) Gib beide Randbedingungen mit ihrer Art an. (2 P)\n\nb) Nach welcher Zeit ist die Konzentration im Kern auf 30 % gefallen? (5 P)\n\nc) Welche Stoffstromdichte verlässt das Korn in diesem Moment? (4 P)\n\nd) Vergleiche mit der Stromdichte ganz am Anfang. (2 P)\n\ne) Zeige mit der Ableitung des Profils, dass dieselbe Stromdichte herauskommt. (3 P)\n\n| Größe | Wert |\n|---|---|\n| Radius | R = 4 mm |\n| Anfangskonzentration | $c_{\\mathrm{A0}}$ = 500 mol/m³ |\n| Diffusionskoeffizient | D = 2·10⁻¹⁰ m²/s |\n| Stoffübergang | β = 1,5·10⁻⁷ m/s |\n\n**Auszug aus dem Klausuranhang, Tabelle 2, Block Kugel**\n\n| Bi | μ₁ | C₁ | D₁ |\n|---|---|---|---|\n| 2,80 | 2,24633 | 1,5982 | 0,9243 |\n| 3,00 | 2,28893 | 1,6227 | 0,9171 |\n| 3,50 | 2,38064 | 1,6761 | 0,8995 |",
      "ergebnis": "b) 25 800 s ≈ 7,2 h; c) $7{,}40\\cdot10^{-6}\\,\\mathrm{mol/(m^2s)}$; d) nur noch 9,9 %",
      "loesung": [
       {
@@ -755,7 +753,7 @@
     {
      "stufe": 2,
      "spielart": "Bi mit k statt α (Becherwand)",
-     "aufgabe": "Heißer Honig (60 °C) wird in hohe Kunststoffbecher gefüllt und kühlt in Luft von 20 °C ab. Etikettiert wird erst, wenn die Mitte 30 °C hat. Honig ist so zäh, dass er praktisch nicht strömt. Boden und Deckel werden vernachlässigt, die Wandkrümmung ebenfalls.\n\na) Warum steht in der Randbedingung an der Honigoberfläche nicht α, sondern ein anderer Koeffizient? Berechne ihn. (3 P)\n\nb) Wie lange muss der Honig stehen? (6 P)\n\nc) Wie viel kürzer wäre die Zeit in einem sehr dünnen Metallbecher? (3 P)\n\nd) Wie warm fühlt sich der Kunststoffbecher außen an, wenn die Zeit aus b) um ist? (3 P)\n\n| Größe | Wert |\n|---|---|\n| Innenradius | R = 4 cm |\n| Wand | s = 2 mm, λ_W = 0,2 W/(m K) |\n| Wärmeübergang Luft | α = 20 W/(m² K) |\n| Honig | λ = 0,35 W/(m K), ρ = 1400 kg/m³, c = 2500 J/(kg K) |\n\n**Auszug aus dem Klausuranhang, Tabelle 2, Block Zylinder**\n\n| Bi | μ₁ | C₁ | D₁ |\n|---|---|---|---|\n| 1,80 | 1,54769 | 1,3170 | 0,9601 |\n| 1,90 | 1,57434 | 1,3279 | 0,9569 |\n| 2,00 | 1,59945 | 1,3384 | 0,9537 |\n| 2,20 | 1,64557 | 1,3578 | 0,9472 |\n| 2,40 | 1,68691 | 1,3754 | 0,9408 |\n\n**Auszug aus dem Klausuranhang, Tabelle 3**\n\n| z | J₀(z) |\n|---|---|\n| 1,5 | 0,51183 |\n| 1,6 | 0,45540 |\n| 1,7 | 0,39798 |",
+     "aufgabe": "Heißer Honig (60 °C) wird in hohe Kunststoffbecher gefüllt und kühlt in Luft von 20 °C ab. Etikettiert wird erst, wenn die Mitte 30 °C hat. Honig ist so zäh, dass er praktisch nicht strömt. Boden und Deckel werden vernachlässigt, die Wandkrümmung ebenfalls.\n\na) Warum steht in der Randbedingung an der Honigoberfläche nicht α, sondern ein anderer Koeffizient? Berechne ihn. (3 P)\n\nb) Wie lange muss der Honig stehen? (6 P)\n\nc) Wie viel kürzer wäre die Zeit in einem sehr dünnen Metallbecher? (3 P)\n\nd) Wie warm fühlt sich der Kunststoffbecher außen an, wenn die Zeit aus b) um ist? (3 P)\n\n| Größe | Wert |\n|---|---|\n| Innenradius | R = 4 cm |\n| Wand | s = 2 mm, $\\lambda_W$ = 0,2 W/(m K) |\n| Wärmeübergang Luft | α = 20 W/(m² K) |\n| Honig | λ = 0,35 W/(m K), ρ = 1400 kg/m³, c = 2500 J/(kg K) |\n\n**Auszug aus dem Klausuranhang, Tabelle 2, Block Zylinder**\n\n| Bi | μ₁ | C₁ | D₁ |\n|---|---|---|---|\n| 1,80 | 1,54769 | 1,3170 | 0,9601 |\n| 1,90 | 1,57434 | 1,3279 | 0,9569 |\n| 2,00 | 1,59945 | 1,3384 | 0,9537 |\n| 2,20 | 1,64557 | 1,3578 | 0,9472 |\n| 2,40 | 1,68691 | 1,3754 | 0,9408 |\n\n**Auszug aus dem Klausuranhang, Tabelle 3**\n\n| z | J₀(z) |\n|---|---|\n| 1,5 | 0,51183 |\n| 1,6 | 0,45540 |\n| 1,7 | 0,39798 |",
      "ergebnis": "a) $k=16{,}7\\,\\mathrm{W/(m^2K)}$; b) 10 800 s ≈ 3,0 h; c) rund 13 min kürzer (7 %); d) 23,8 °C",
      "loesung": [
       {
@@ -819,7 +817,7 @@
     {
      "stufe": 2,
      "spielart": "Partialdichte und Mittelwert mit D₁",
-     "aufgabe": "Eine feuchte Tonplatte trocknet von beiden Seiten an der Luft. Gerechnet wird mit der Partialdichte des Wassers im Ton. Im Gleichgewicht mit der Raumluft bleibt die Restfeuchte $\\rho_{A\\infty}$ im Ton. β ist auf die Partialdichten im Ton bezogen.\n\na) Wann ist die Partialdichte in der Plattenmitte auf 100 kg/m³ gefallen? (6 P)\n\nb) Wie groß ist dann die **mittlere** Partialdichte, und wie viel Wasser hat jeder m² Platte verloren? (4 P)\n\nc) Welche Stoffstromdichte verlässt die Platte am Anfang und zu diesem Zeitpunkt? (3 P)\n\nd) Nach welcher Zeit sind 90 % des entfernbaren Wassers weg? (3 P)\n\n| Größe | Wert |\n|---|---|\n| Plattendicke | d = 2 cm |\n| Anfangswert | ρ_A0 = 320 kg/m³ |\n| Gleichgewicht | ρ_A∞ = 40 kg/m³ |\n| Diffusionskoeffizient | D = 3·10⁻⁹ m²/s |\n| Stoffübergang | β = 1,2·10⁻⁶ m/s |\n| Dichte des trockenen Tons | 1800 kg/m³ |\n\n**Auszug aus dem Klausuranhang, Tabelle 2, Block Platte**\n\n| Bi | μ₁ | C₁ | D₁ |\n|---|---|---|---|\n| 3,50 | 1,23227 | 1,2206 | 0,9343 |\n| 4,00 | 1,26459 | 1,2287 | 0,9264 |\n| 4,50 | 1,29134 | 1,2351 | 0,9193 |",
+     "aufgabe": "Eine feuchte Tonplatte trocknet von beiden Seiten an der Luft. Gerechnet wird mit der Partialdichte des Wassers im Ton. Im Gleichgewicht mit der Raumluft bleibt die Restfeuchte $\\rho_{A\\infty}$ im Ton. β ist auf die Partialdichten im Ton bezogen.\n\na) Wann ist die Partialdichte in der Plattenmitte auf 100 kg/m³ gefallen? (6 P)\n\nb) Wie groß ist dann die **mittlere** Partialdichte, und wie viel Wasser hat jeder m² Platte verloren? (4 P)\n\nc) Welche Stoffstromdichte verlässt die Platte am Anfang und zu diesem Zeitpunkt? (3 P)\n\nd) Nach welcher Zeit sind 90 % des entfernbaren Wassers weg? (3 P)\n\n| Größe | Wert |\n|---|---|\n| Plattendicke | d = 2 cm |\n| Anfangswert | $\\rho_{\\mathrm{A0}}$ = 320 kg/m³ |\n| Gleichgewicht | $\\rho_{{A\\infty}}$ = 40 kg/m³ |\n| Diffusionskoeffizient | D = 3·10⁻⁹ m²/s |\n| Stoffübergang | β = 1,2·10⁻⁶ m/s |\n| Dichte des trockenen Tons | 1800 kg/m³ |\n\n**Auszug aus dem Klausuranhang, Tabelle 2, Block Platte**\n\n| Bi | μ₁ | C₁ | D₁ |\n|---|---|---|---|\n| 3,50 | 1,23227 | 1,2206 | 0,9343 |\n| 4,00 | 1,26459 | 1,2287 | 0,9264 |\n| 4,50 | 1,29134 | 1,2351 | 0,9193 |",
      "ergebnis": "a) 36 400 s ≈ 10 h; b) 85 kg/m³, 4,70 kg/m²; c) $3{,}36\\cdot10^{-4}$ und $2{,}2\\cdot10^{-5}\\,\\mathrm{kg/(m^2s)}$; d) 13 h",
      "loesung": [
       {
@@ -879,7 +877,7 @@
     {
      "stufe": 2,
      "spielart": "Kleines Bi: ideal durchmischt genügt",
-     "aufgabe": "Stahlkugeln für Wälzlager ($R=1$ cm, 850 °C) werden abgeschreckt. Der Kern soll 150 °C erreichen. Verglichen werden zwei Modelle: (A) die Langzeitlösung und (B) die „Kalter-Kaffee“-Bilanz, bei der die Kugel überall dieselbe Temperatur hat.\n\na) Kühlung in Öl: Berechne die Zeit mit beiden Modellen. (8 P)\n\nb) Erkläre mit der Biot-Zahl, warum beide fast gleich sind. (2 P)\n\nc) Kühlung in Wasser: Wie groß ist die Abweichung jetzt? (4 P)\n\n| Größe | Wert |\n|---|---|\n| Badtemperatur | ϑ_U = 60 °C (beide Bäder) |\n| Öl | α = 450 W/(m² K) |\n| Wasser | α = 9000 W/(m² K) |\n| Stahl | λ = 45 W/(m K), ρ = 7800 kg/m³, c = 480 J/(kg K) |\n\n**Auszug aus dem Klausuranhang, Tabelle 2, Block Kugel**\n\n| Bi | μ₁ | C₁ | D₁ |\n|---|---|---|---|\n| 0,09 | 0,51497 | 1,0268 | 0,9999 |\n| 0,10 | 0,54228 | 1,0298 | 0,9998 |\n| 0,15 | 0,66086 | 1,0445 | 0,9996 |\n| 1,90 | 1,99465 | 1,4618 | 0,9570 |\n| 2,00 | 2,02876 | 1,4793 | 0,9534 |\n| 2,20 | 2,09166 | 1,5125 | 0,9462 |",
+     "aufgabe": "Stahlkugeln für Wälzlager ($R=1$ cm, 850 °C) werden abgeschreckt. Der Kern soll 150 °C erreichen. Verglichen werden zwei Modelle: (A) die Langzeitlösung und (B) die „Kalter-Kaffee“-Bilanz, bei der die Kugel überall dieselbe Temperatur hat.\n\na) Kühlung in Öl: Berechne die Zeit mit beiden Modellen. (8 P)\n\nb) Erkläre mit der Biot-Zahl, warum beide fast gleich sind. (2 P)\n\nc) Kühlung in Wasser: Wie groß ist die Abweichung jetzt? (4 P)\n\n| Größe | Wert |\n|---|---|\n| Badtemperatur | $\\vartheta_U$ = 60 °C (beide Bäder) |\n| Öl | α = 450 W/(m² K) |\n| Wasser | α = 9000 W/(m² K) |\n| Stahl | λ = 45 W/(m K), ρ = 7800 kg/m³, c = 480 J/(kg K) |\n\n**Auszug aus dem Klausuranhang, Tabelle 2, Block Kugel**\n\n| Bi | μ₁ | C₁ | D₁ |\n|---|---|---|---|\n| 0,09 | 0,51497 | 1,0268 | 0,9999 |\n| 0,10 | 0,54228 | 1,0298 | 0,9998 |\n| 0,15 | 0,66086 | 1,0445 | 0,9996 |\n| 1,90 | 1,99465 | 1,4618 | 0,9570 |\n| 2,00 | 2,02876 | 1,4793 | 0,9534 |\n| 2,20 | 2,09166 | 1,5125 | 0,9462 |",
      "ergebnis": "a) (A) 62,3 s, (B) 60,2 s; c) (A) 5,18 s, (B) 3,01 s, also 42 % zu kurz",
      "loesung": [
       {
@@ -1129,7 +1127,6 @@
   {
    "id": "ER23",
    "titel": "Differentielle Bilanz herleiten",
-   "gruppe": "Teil 2: Vertiefung",
    "info": "SoSe 25: 10 P · davor bis 19 P",
    "rezept": "EZ49",
    "varianten": [
@@ -1164,7 +1161,7 @@
     {
      "stufe": 2,
      "spielart": "Klausurformat: Stab mit quadratischem Profil",
-     "aufgabe": "Ein poröser Dosierstift mit **quadratischem** Querschnitt (Kantenlänge $a$) steht senkrecht in einem Lösungsmittel. Das Lösungsmittel (Stoff A) wandert im Stift durch Diffusion nach oben und verdunstet über die vier Seitenflächen in die Raumluft, die kein A enthält. Am Fuß ($z=0$) ist der Stift mit A gesättigt. Die Konzentration hängt nur von $z$ ab, der Zustand ist stationär, der Übergangskoeffizient β bezieht sich auf die Konzentration an der Stiftoberfläche.\n\na) Welche Konzentration herrscht bei $z=0$? Begründe mit einem Fachbegriff. (1 P)\n\nb) Warum darf der Stoffstrom über die obere Stirnfläche vernachlässigt werden? Belege es mit Zahlen. (1 P)\n\nc) Skizziere einen Bilanzraum mit allen Strömen. (3 P)\n\nd) Leite die Differentialgleichung für $c_A(z)$ her und vereinfache sie so weit wie möglich. Löse sie nicht. (5 P)\n\n| Größe | Wert |\n|---|---|\n| Kantenlänge | a = 4 mm |\n| Stiftlänge | L = 12 cm |\n| Diffusionskoeffizient im Stift (effektiv) | D = 5·10⁻⁴ m²/s |\n| Stoffübergang | β = 0,006 m/s |\n| Sättigung | c_A,sat = 0,2 mol/m³ |\n| Füllhöhe im Behälter | 3 cm |",
+     "aufgabe": "Ein poröser Dosierstift mit **quadratischem** Querschnitt (Kantenlänge $a$) steht senkrecht in einem Lösungsmittel. Das Lösungsmittel (Stoff A) wandert im Stift durch Diffusion nach oben und verdunstet über die vier Seitenflächen in die Raumluft, die kein A enthält. Am Fuß ($z=0$) ist der Stift mit A gesättigt. Die Konzentration hängt nur von $z$ ab, der Zustand ist stationär, der Übergangskoeffizient β bezieht sich auf die Konzentration an der Stiftoberfläche.\n\na) Welche Konzentration herrscht bei $z=0$? Begründe mit einem Fachbegriff. (1 P)\n\nb) Warum darf der Stoffstrom über die obere Stirnfläche vernachlässigt werden? Belege es mit Zahlen. (1 P)\n\nc) Skizziere einen Bilanzraum mit allen Strömen. (3 P)\n\nd) Leite die Differentialgleichung für $c_A(z)$ her und vereinfache sie so weit wie möglich. Löse sie nicht. (5 P)\n\n| Größe | Wert |\n|---|---|\n| Kantenlänge | a = 4 mm |\n| Stiftlänge | L = 12 cm |\n| Diffusionskoeffizient im Stift (effektiv) | D = 5·10⁻⁴ m²/s |\n| Stoffübergang | β = 0,006 m/s |\n| Sättigung | $c_{\\mathrm{A{,}sat}}$ = 0,2 mol/m³ |\n| Füllhöhe im Behälter | 3 cm |",
      "ergebnis": "a) $c_A(0)=c_{A,sat}$; d) $\\dfrac{\\mathrm{d}^2c_A}{\\mathrm{d} z^2}-\\dfrac{4\\beta}{a\\,D}\\,c_A=0$",
      "loesung": [
       {
@@ -1229,7 +1226,7 @@
       },
       {
        "titel": "Punkte und typische Fehler",
-       "text": "- $r^2$ vor die Ableitung gezogen: Dann fehlt der Term mit $2/r$. Das ist **der** Fehler bei dieser Aufgabe.\n- Im Klausuranhang stehen nur die **Lösungen**, nicht die Differentialgleichungen.\n- Statt α(ϑ_R − ϑ_U) die Differenz umgedreht, ohne das Vorzeichen links zu ändern."
+       "text": "- $r^2$ vor die Ableitung gezogen: Dann fehlt der Term mit $2/r$. Das ist **der** Fehler bei dieser Aufgabe.\n- Im Klausuranhang stehen nur die **Lösungen**, nicht die Differentialgleichungen.\n- Statt α($\\vartheta_R$ − $\\vartheta_U$) die Differenz umgedreht, ohne das Vorzeichen links zu ändern."
       }
      ]
     },
@@ -1332,7 +1329,7 @@
     {
      "stufe": 2,
      "spielart": "Rohrströmung mit Quelle und Verlust",
-     "aufgabe": "In einem Rohrreaktor strömt eine wässrige Lösung. Eine Reaktion setzt gleichmäßig Wärme frei ($\\dot{w}$ konstant). Das Rohr wird von außen mit Kühlwasser umspült (Temperatur $\\vartheta_U$, konstant, Koeffizient α). Stationär, Temperatur über den Querschnitt gleich, keine Leitung in $x$-Richtung.\n\na) Leite mit einem differentiellen Element die Differentialgleichung für $\\vartheta (x)$ her. (5 P)\n\nb) Welcher Temperatur nähert sich die Lösung in einem sehr langen Rohr? Berechne sie, ohne die Differentialgleichung zu lösen. (3 P)\n\nc) Löse die Differentialgleichung mit $\\vartheta (0)=\\vartheta_0$ und berechne die Austrittstemperatur für $L=10$ m. (5 P)\n\n| Größe | Wert |\n|---|---|\n| Massenstrom, Wärmekapazität | Ṁ = 0,1 kg/s, c = 4200 J/(kg K) |\n| Rohrdurchmesser | D = 4 cm |\n| Wärmeübergang | α = 200 W/(m² K) |\n| Quelldichte | ẇ = 200 000 W/m³ |\n| Temperaturen | ϑ_U = 20 °C, ϑ₀ = 70 °C |",
+     "aufgabe": "In einem Rohrreaktor strömt eine wässrige Lösung. Eine Reaktion setzt gleichmäßig Wärme frei ($\\dot{w}$ konstant). Das Rohr wird von außen mit Kühlwasser umspült (Temperatur $\\vartheta_U$, konstant, Koeffizient α). Stationär, Temperatur über den Querschnitt gleich, keine Leitung in $x$-Richtung.\n\na) Leite mit einem differentiellen Element die Differentialgleichung für $\\vartheta (x)$ her. (5 P)\n\nb) Welcher Temperatur nähert sich die Lösung in einem sehr langen Rohr? Berechne sie, ohne die Differentialgleichung zu lösen. (3 P)\n\nc) Löse die Differentialgleichung mit $\\vartheta (0)=\\vartheta_0$ und berechne die Austrittstemperatur für $L=10$ m. (5 P)\n\n| Größe | Wert |\n|---|---|\n| Massenstrom, Wärmekapazität | Ṁ = 0,1 kg/s, c = 4200 J/(kg K) |\n| Rohrdurchmesser | D = 4 cm |\n| Wärmeübergang | α = 200 W/(m² K) |\n| Quelldichte | ẇ = 200 000 W/m³ |\n| Temperaturen | $\\vartheta_U$ = 20 °C, ϑ₀ = 70 °C |",
      "ergebnis": "a) $\\dot{M} c\\,\\vartheta '=-\\alpha\\pi D(\\vartheta -\\vartheta_U)+\\dot{w} \\frac{\\pi D^2}4$; b) 30 °C; c) 52,0 °C",
      "loesung": [
       {
@@ -1360,7 +1357,7 @@
     {
      "stufe": 2,
      "spielart": "Stoffaufnahme entlang des Rohres",
-     "aufgabe": "Wasser für ein Fischzuchtbecken wird mit Sauerstoff beladen, ohne dass Blasen entstehen: Es fließt durch einen dünnen Silikonschlauch, außen steht reiner Sauerstoff. Durch die Schlauchwand tritt O₂ mit dem Koeffizienten β ein, bezogen auf $(c_S-c)$. Dabei ist $c_S$ die höchste Konzentration, die sich im Gleichgewicht einstellen kann. Das Wasser tritt sauerstofffrei ein. Stationär, $c$ über den Querschnitt gleich, keine Diffusion in Strömungsrichtung.\n\na) Leite die Differentialgleichung für $c(x)$ her. (5 P)\n\nb) Löse sie. (3 P)\n\nc) Wie lang muss der Schlauch sein, damit 95 % der Sättigung erreicht werden? (2 P)\n\nd) Wie viel O₂ nimmt ein Schlauch dann je Sekunde auf? (1 P)\n\n| Größe | Wert |\n|---|---|\n| Innendurchmesser | d = 3 mm |\n| Strömungsgeschwindigkeit | w = 5 cm/s |\n| Stoffübergang durch die Wand | β = 4·10⁻⁵ m/s |\n| Sättigungskonzentration | c_S = 1,3 mol/m³ |",
+     "aufgabe": "Wasser für ein Fischzuchtbecken wird mit Sauerstoff beladen, ohne dass Blasen entstehen: Es fließt durch einen dünnen Silikonschlauch, außen steht reiner Sauerstoff. Durch die Schlauchwand tritt O₂ mit dem Koeffizienten β ein, bezogen auf $(c_S-c)$. Dabei ist $c_S$ die höchste Konzentration, die sich im Gleichgewicht einstellen kann. Das Wasser tritt sauerstofffrei ein. Stationär, $c$ über den Querschnitt gleich, keine Diffusion in Strömungsrichtung.\n\na) Leite die Differentialgleichung für $c(x)$ her. (5 P)\n\nb) Löse sie. (3 P)\n\nc) Wie lang muss der Schlauch sein, damit 95 % der Sättigung erreicht werden? (2 P)\n\nd) Wie viel O₂ nimmt ein Schlauch dann je Sekunde auf? (1 P)\n\n| Größe | Wert |\n|---|---|\n| Innendurchmesser | d = 3 mm |\n| Strömungsgeschwindigkeit | w = 5 cm/s |\n| Stoffübergang durch die Wand | β = 4·10⁻⁵ m/s |\n| Sättigungskonzentration | $c_S$ = 1,3 mol/m³ |",
      "ergebnis": "a) $\\dfrac{\\mathrm{d} c}{\\mathrm{d} x}=\\dfrac{4\\beta}{w\\,d}(c_S-c)$; c) 2,8 m; d) $4{,}36\\cdot10^{-7}\\,\\mathrm{mol/s}$",
      "loesung": [
       {
@@ -1388,7 +1385,7 @@
     {
      "stufe": 2,
      "spielart": "Wandtemperatur konstant, Länge gesucht",
-     "aufgabe": "Wasser fließt durch ein Rohr, das außen von kondensierendem Dampf umgeben ist. Die Rohrwand hat dadurch überall die Temperatur $\\vartheta_D$. Das Wasser soll von 20 auf 90 °C erwärmt werden.\n\na) Warum darf die Wandtemperatur als konstant gelten? (1 P)\n\nb) Leite die Differentialgleichung für die Wassertemperatur $\\vartheta (x)$ her. (4 P)\n\nc) Löse sie und bestimme die nötige Rohrlänge. (4 P)\n\nd) Versehentlich wird nur die halbe Länge eingebaut. Welche Austrittstemperatur stellt sich ein? (2 P)\n\ne) Prüfe die Länge aus c) mit der mittleren logarithmischen Temperaturdifferenz. (2 P)\n\n| Größe | Wert |\n|---|---|\n| Wassermassenstrom | Ṁ = 0,25 kg/s |\n| Wärmekapazität | c = 4190 J/(kg K) |\n| Innendurchmesser | D = 25 mm |\n| Wärmeübergang innen | α = 3500 W/(m² K) |\n| Dampftemperatur | ϑ_D = 120 °C |\n| Verdampfungswärme | 2202 kJ/kg |",
+     "aufgabe": "Wasser fließt durch ein Rohr, das außen von kondensierendem Dampf umgeben ist. Die Rohrwand hat dadurch überall die Temperatur $\\vartheta_D$. Das Wasser soll von 20 auf 90 °C erwärmt werden.\n\na) Warum darf die Wandtemperatur als konstant gelten? (1 P)\n\nb) Leite die Differentialgleichung für die Wassertemperatur $\\vartheta (x)$ her. (4 P)\n\nc) Löse sie und bestimme die nötige Rohrlänge. (4 P)\n\nd) Versehentlich wird nur die halbe Länge eingebaut. Welche Austrittstemperatur stellt sich ein? (2 P)\n\ne) Prüfe die Länge aus c) mit der mittleren logarithmischen Temperaturdifferenz. (2 P)\n\n| Größe | Wert |\n|---|---|\n| Wassermassenstrom | Ṁ = 0,25 kg/s |\n| Wärmekapazität | c = 4190 J/(kg K) |\n| Innendurchmesser | D = 25 mm |\n| Wärmeübergang innen | α = 3500 W/(m² K) |\n| Dampftemperatur | $\\vartheta_D$ = 120 °C |\n| Verdampfungswärme | 2202 kJ/kg |",
      "ergebnis": "c) 4,59 m; d) 65,2 °C (nicht 55 °C); e) $\\dot{Q} =73{,}3$ kW auf beiden Wegen",
      "loesung": [
       {
@@ -1420,7 +1417,7 @@
     {
      "stufe": 2,
      "spielart": "Rechteckrippe: U und A allgemein",
-     "aufgabe": "Eine flache Kühlrippe (Breite $b$, Dicke δ, Länge $L$) sitzt an einem Gehäuse mit der Temperatur $\\vartheta_0$ und gibt Wärme an Luft mit $\\vartheta_U$ ab. Die Temperatur hängt nur von $x$ ab (vom Fuß zur Spitze), stationär.\n\na) Skizziere das Element und leite die Differentialgleichung für die Übertemperatur $\\theta=\\vartheta -\\vartheta_U$ her. Verwende Umfang $U$ und Querschnitt $A_q$. (5 P)\n\nb) Nenne die Randbedingungen. Begründe, warum die Spitze als adiabat gelten darf. (3 P)\n\nc) Bestimme die Lösung mit dem Ansatz $\\theta=C_1\\cosh(m(L-x))+C_2\\sinh(m(L-x))$. (3 P)\n\nd) Berechne die Spitzentemperatur. (3 P)\n\n| Größe | Wert |\n|---|---|\n| Breite, Dicke, Länge | b = 50 mm, δ = 3 mm, L = 40 mm |\n| Wärmeleitfähigkeit | λ = 160 W/(m K) |\n| Wärmeübergang | α = 50 W/(m² K) |\n| Temperaturen | ϑ₀ = 90 °C, ϑ_U = 25 °C |",
+     "aufgabe": "Eine flache Kühlrippe (Breite $b$, Dicke δ, Länge $L$) sitzt an einem Gehäuse mit der Temperatur $\\vartheta_0$ und gibt Wärme an Luft mit $\\vartheta_U$ ab. Die Temperatur hängt nur von $x$ ab (vom Fuß zur Spitze), stationär.\n\na) Skizziere das Element und leite die Differentialgleichung für die Übertemperatur $\\theta=\\vartheta -\\vartheta_U$ her. Verwende Umfang $U$ und Querschnitt $A_q$. (5 P)\n\nb) Nenne die Randbedingungen. Begründe, warum die Spitze als adiabat gelten darf. (3 P)\n\nc) Bestimme die Lösung mit dem Ansatz $\\theta=C_1\\cosh(m(L-x))+C_2\\sinh(m(L-x))$. (3 P)\n\nd) Berechne die Spitzentemperatur. (3 P)\n\n| Größe | Wert |\n|---|---|\n| Breite, Dicke, Länge | b = 50 mm, δ = 3 mm, L = 40 mm |\n| Wärmeleitfähigkeit | λ = 160 W/(m K) |\n| Wärmeübergang | α = 50 W/(m² K) |\n| Temperaturen | ϑ₀ = 90 °C, $\\vartheta_U$ = 25 °C |",
      "ergebnis": "a) $\\theta''=m^2\\theta$, $m^2=\\dfrac{\\alpha U}{\\lambda A_q}$; c) $\\theta=\\theta_0\\dfrac{\\cosh(m(L-x))}{\\cosh(mL)}$; d) 80,0 °C",
      "loesung": [
       {
@@ -1448,7 +1445,7 @@
     {
      "stufe": 3,
      "spielart": "Zwei Verlustterme, Gleichgewichtstemperatur",
-     "aufgabe": "Eine schwarze Absorbermatte (Breite $b$) auf dem Dach erwärmt Schwimmbadwasser. Sie nimmt die Sonnenstrahlung $\\dot{q}_S$ auf und verliert nach oben Wärme auf zwei Wegen: konvektiv an die Luft ($\\alpha$, $\\vartheta_L$) und durch Strahlung an den kalten Himmel ($\\alpha_{Str}$, $\\vartheta_H$). Die Unterseite ist gedämmt. Mattenoberfläche und Wasser haben an jeder Stelle dieselbe Temperatur $\\vartheta (x)$, der Zustand ist stationär.\n\na) Leite die Differentialgleichung für $\\vartheta (x)$ her. (5 P)\n\nb) Fasse beide Verluste und die Sonne zu **einer** Gleichgewichtstemperatur $\\vartheta^*$ zusammen und berechne sie. (4 P)\n\nc) Löse die Gleichung und berechne die Austrittstemperatur bei $L=5$ m. (4 P)\n\nd) Welcher Anteil der Sonnenstrahlung kommt im Wasser an? (2 P)\n\ne) Wie lang müsste die Matte für 40 °C sein? (2 P)\n\nf) Was passiert, wenn die Pumpe nachts weiterläuft? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Breite | b = 1,2 m |\n| absorbierte Sonnenstrahlung | q̇_S = 600 W/m² |\n| Luft | α = 8 W/(m² K), ϑ_L = 24 °C |\n| Himmel | α_Str = 5 W/(m² K), ϑ_H = 4 °C |\n| Wasser | Ṁ = 0,05 kg/s, c = 4190 J/(kg K), ϑ₀ = 22 °C |",
+     "aufgabe": "Eine schwarze Absorbermatte (Breite $b$) auf dem Dach erwärmt Schwimmbadwasser. Sie nimmt die Sonnenstrahlung $\\dot{q}_S$ auf und verliert nach oben Wärme auf zwei Wegen: konvektiv an die Luft ($\\alpha$, $\\vartheta_L$) und durch Strahlung an den kalten Himmel ($\\alpha_{Str}$, $\\vartheta_H$). Die Unterseite ist gedämmt. Mattenoberfläche und Wasser haben an jeder Stelle dieselbe Temperatur $\\vartheta (x)$, der Zustand ist stationär.\n\na) Leite die Differentialgleichung für $\\vartheta (x)$ her. (5 P)\n\nb) Fasse beide Verluste und die Sonne zu **einer** Gleichgewichtstemperatur $\\vartheta^*$ zusammen und berechne sie. (4 P)\n\nc) Löse die Gleichung und berechne die Austrittstemperatur bei $L=5$ m. (4 P)\n\nd) Welcher Anteil der Sonnenstrahlung kommt im Wasser an? (2 P)\n\ne) Wie lang müsste die Matte für 40 °C sein? (2 P)\n\nf) Was passiert, wenn die Pumpe nachts weiterläuft? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Breite | b = 1,2 m |\n| absorbierte Sonnenstrahlung | $\\dot{q}_S$ = 600 W/m² |\n| Luft | α = 8 W/(m² K), $\\vartheta_L$ = 24 °C |\n| Himmel | $\\alpha_{\\mathrm{Str}}$ = 5 W/(m² K), $\\vartheta_H$ = 4 °C |\n| Wasser | Ṁ = 0,05 kg/s, c = 4190 J/(kg K), ϑ₀ = 22 °C |",
      "ergebnis": "b) 62,5 °C; c) 34,6 °C; d) 73 %; e) 7,9 m; f) Wasser kühlt ab, Richtung 16,3 °C",
      "loesung": [
       {
@@ -1564,7 +1561,7 @@
     {
      "stufe": 3,
      "spielart": "Zwei Senken: Reaktion und Wandverlust",
-     "aufgabe": "In einem Rohrreaktor wird ein giftiger Stoff A mit einer Reaktion 1. Ordnung abgebaut ($\\dot{\\gamma}_A=-k_1c_A$). Die Rohrwand ist aus Kunststoff, ein Teil von A geht durch sie verloren (Koeffizient β, bezogen auf $c_A$, außen ist $c_A=0$). Kolbenströmung mit der Geschwindigkeit $w$, stationär, keine Diffusion in $x$-Richtung.\n\na) Stelle die Stoffbilanz an einem Längenelement auf und leite die Differentialgleichung für $c_A(x)$ her. (6 P)\n\nb) Löse sie. (2 P)\n\nc) Nach welcher Länge sind 90 % von A verschwunden? (2 P)\n\nd) Wie viel davon wurde wirklich abgebaut, wie viel ist durch die Wand entwichen? (4 P)\n\ne) Das Rohr aus c) wird durch ein dichtes Stahlrohr gleicher Länge ersetzt. Wie viel Prozent A verlassen den Reaktor? (2 P)\n\nf) Wie lang müsste das Stahlrohr für 90 % Abbau sein? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Geschwindigkeit | w = 0,4 m/s |\n| Innendurchmesser | D = 4 cm |\n| Geschwindigkeitskonstante | k₁ = 0,015 1/s |\n| Wandkoeffizient | β = 8·10⁻⁵ m/s |\n| Eintrittskonzentration | c_A0 = 20 mol/m³ |",
+     "aufgabe": "In einem Rohrreaktor wird ein giftiger Stoff A mit einer Reaktion 1. Ordnung abgebaut ($\\dot{\\gamma}_A=-k_1c_A$). Die Rohrwand ist aus Kunststoff, ein Teil von A geht durch sie verloren (Koeffizient β, bezogen auf $c_A$, außen ist $c_A=0$). Kolbenströmung mit der Geschwindigkeit $w$, stationär, keine Diffusion in $x$-Richtung.\n\na) Stelle die Stoffbilanz an einem Längenelement auf und leite die Differentialgleichung für $c_A(x)$ her. (6 P)\n\nb) Löse sie. (2 P)\n\nc) Nach welcher Länge sind 90 % von A verschwunden? (2 P)\n\nd) Wie viel davon wurde wirklich abgebaut, wie viel ist durch die Wand entwichen? (4 P)\n\ne) Das Rohr aus c) wird durch ein dichtes Stahlrohr gleicher Länge ersetzt. Wie viel Prozent A verlassen den Reaktor? (2 P)\n\nf) Wie lang müsste das Stahlrohr für 90 % Abbau sein? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Geschwindigkeit | w = 0,4 m/s |\n| Innendurchmesser | D = 4 cm |\n| Geschwindigkeitskonstante | k₁ = 0,015 1/s |\n| Wandkoeffizient | β = 8·10⁻⁵ m/s |\n| Eintrittskonzentration | $c_{\\mathrm{A0}}$ = 20 mol/m³ |",
      "ergebnis": "a) $w\\,c_A'=-\\left(k_1+\\frac{4\\beta}D\\right)c_A$; c) 40,0 m; d) 65 % abgebaut, 35 % entwichen (vom Umsatz); e) 22 %; f) 61,4 m",
      "loesung": [
       {
@@ -1606,7 +1603,6 @@
   {
    "id": "ER24",
    "titel": "Rippe mit Zahlen",
-   "gruppe": "Teil 2: Vertiefung",
    "info": "nur Tutorium 11, 13 und Übung 7",
    "rezept": "EZ50",
    "varianten": [
@@ -1670,7 +1666,7 @@
      "stufe": 2,
      "spielart": "Werkstoffwechsel: Wärmebrücke",
      "aufgabe": "Ein Balkongeländer ist mit Bolzen in der Hauswand verankert. Jeder Bolzen ragt 15 cm in die Winterluft (−5 °C), an der Wand hat er 15 °C. Er wirkt wie eine unerwünschte Kühlrippe. Der Baustahl soll durch Edelstahl ersetzt werden.\n\na) Berechne für beide Werkstoffe $mL$ und die Spitzentemperatur. (4 P)\n\nb) Berechne für beide den Wärmeverlust je Bolzen. (4 P)\n\nc) λ sinkt auf 30 %. Warum sinkt der Verlust nicht genauso stark? (2 P)\n\nd) Wie ändert sich der Rippenwirkungsgrad? Ist das hier gut oder schlecht? (2 P)\n\n| Größe | Wert |\n|---|---|\n| Bolzen | d = 12 mm, L = 15 cm |\n| Baustahl | λ = 50 W/(m K) |\n| Edelstahl | λ = 15 W/(m K) |\n| Wärmeübergang | α = 20 W/(m² K) |",
-     "ergebnis": "a) $mL=1{,}73$ und 3,16, Spitze 1,9 und −3,3 °C; b) 1,23 W und 0,713 W; d) η_R sinkt von 0,54 auf 0,32",
+     "ergebnis": "a) $mL=1{,}73$ und 3,16, Spitze 1,9 und −3,3 °C; b) 1,23 W und 0,713 W; d) $\\eta_R$ sinkt von 0,54 auf 0,32",
      "loesung": [
       {
        "titel": "a) mL und Spitze",
@@ -1729,7 +1725,7 @@
     {
      "stufe": 3,
      "spielart": "Umkehr: α aus Fuß und Spitze",
-     "aufgabe": "Im Labor wird ein Messingstab am Fuß elektrisch beheizt und mit einem Lüfter angeblasen. Gemessen werden die Temperaturen an Fuß und Spitze. Die Spitze gilt als adiabat.\n\na) Bestimme den Wärmeübergangskoeffizienten α. (6 P)\n\nb) Welche elektrische Leistung braucht die Heizung, wenn der Fuß sonst perfekt gedämmt ist? (3 P)\n\nc) Bestimme Rippenwirkungsgrad und mittlere Stabtemperatur. Prüfe b) damit über den Mantel. (4 P)\n\nd) Der Lüfter wird hochgedreht, bis α doppelt so groß ist. Die Fußtemperatur wird gleich gehalten. Wie ändern sich Spitzentemperatur und Leistung? (4 P)\n\n| Größe | Wert |\n|---|---|\n| Stab | d = 10 mm, L = 25 cm |\n| Messing | λ = 110 W/(m K), ρ = 8500 kg/m³ |\n| Luft | ϑ_U = 22 °C |\n| Fuß, Spitze | ϑ₀ = 68,0 °C, ϑ_L = 34,5 °C |",
+     "aufgabe": "Im Labor wird ein Messingstab am Fuß elektrisch beheizt und mit einem Lüfter angeblasen. Gemessen werden die Temperaturen an Fuß und Spitze. Die Spitze gilt als adiabat.\n\na) Bestimme den Wärmeübergangskoeffizienten α. (6 P)\n\nb) Welche elektrische Leistung braucht die Heizung, wenn der Fuß sonst perfekt gedämmt ist? (3 P)\n\nc) Bestimme Rippenwirkungsgrad und mittlere Stabtemperatur. Prüfe b) damit über den Mantel. (4 P)\n\nd) Der Lüfter wird hochgedreht, bis α doppelt so groß ist. Die Fußtemperatur wird gleich gehalten. Wie ändern sich Spitzentemperatur und Leistung? (4 P)\n\n| Größe | Wert |\n|---|---|\n| Stab | d = 10 mm, L = 25 cm |\n| Messing | λ = 110 W/(m K), ρ = 8500 kg/m³ |\n| Luft | $\\vartheta_U$ = 22 °C |\n| Fuß, Spitze | ϑ₀ = 68,0 °C, $\\vartheta_L$ = 34,5 °C |",
      "ergebnis": "a) $\\alpha=17{,}2\\,\\mathrm{W/(m^2K)}$; b) 3,02 W; c) $\\eta_R=0{,}487$, 44,4 °C; d) Spitze 27,6 °C, Leistung 4,41 W (×1,46)",
      "loesung": [
       {
@@ -1825,7 +1821,7 @@
     {
      "stufe": 3,
      "spielart": "Duftstäbchen zu Ende gerechnet",
-     "aufgabe": "In einem Fläschchen Duftöl stecken 3 runde Holzstäbchen. Das Öl (A) wandert im Stäbchen nach oben, beschrieben durch einen effektiven Diffusionskoeffizienten, und verdunstet über den Mantel. Raumluft ist ölfrei, am Fuß ($z=0$, Öloberfläche) herrscht Sättigung, die Stirnfläche wird vernachlässigt, stationär. Die Bilanz an der Scheibe $\\mathrm{d} z$ liefert\n\n$$\\frac{\\mathrm{d}^2c_A}{\\mathrm{d} z^2}-\\frac{4\\beta}{d\\,D}\\,c_A=0$$\n\na) Löse die Gleichung. Nenne beide Randbedingungen. (6 P)\n\nb) Wie hoch im Stäbchen ist die Konzentration auf 5 % gefallen? (3 P)\n\nc) Welcher Stoffstrom verdunstet aus allen Stäbchen zusammen? (4 P)\n\nd) Nach wie vielen Tagen ist das Öl verbraucht? (3 P)\n\ne) Was bringt mehr Duft: doppelt so lange, doppelt so dicke oder doppelt so viele Stäbchen? (3 P)\n\n| Größe | Wert |\n|---|---|\n| Stäbchen | d = 4 mm, L = 15 cm über dem Öl |\n| Diffusionskoeffizient (effektiv) | D = 4·10⁻⁴ m²/s |\n| Stoffübergang | β = 0,008 m/s |\n| Sättigung | c_sat = 0,2 mol/m³ |\n| Ölvorrat | 100 ml, ρ = 880 kg/m³, M̃ = 150 g/mol |",
+     "aufgabe": "In einem Fläschchen Duftöl stecken 3 runde Holzstäbchen. Das Öl (A) wandert im Stäbchen nach oben, beschrieben durch einen effektiven Diffusionskoeffizienten, und verdunstet über den Mantel. Raumluft ist ölfrei, am Fuß ($z=0$, Öloberfläche) herrscht Sättigung, die Stirnfläche wird vernachlässigt, stationär. Die Bilanz an der Scheibe $\\mathrm{d} z$ liefert\n\n$$\\frac{\\mathrm{d}^2c_A}{\\mathrm{d} z^2}-\\frac{4\\beta}{d\\,D}\\,c_A=0$$\n\na) Löse die Gleichung. Nenne beide Randbedingungen. (6 P)\n\nb) Wie hoch im Stäbchen ist die Konzentration auf 5 % gefallen? (3 P)\n\nc) Welcher Stoffstrom verdunstet aus allen Stäbchen zusammen? (4 P)\n\nd) Nach wie vielen Tagen ist das Öl verbraucht? (3 P)\n\ne) Was bringt mehr Duft: doppelt so lange, doppelt so dicke oder doppelt so viele Stäbchen? (3 P)\n\n| Größe | Wert |\n|---|---|\n| Stäbchen | d = 4 mm, L = 15 cm über dem Öl |\n| Diffusionskoeffizient (effektiv) | D = 4·10⁻⁴ m²/s |\n| Stoffübergang | β = 0,008 m/s |\n| Sättigung | $c_{\\mathrm{sat}}$ = 0,2 mol/m³ |\n| Ölvorrat | 100 ml, ρ = 880 kg/m³, M̃ = 150 g/mol |",
      "ergebnis": "a) $c_A=c_{sat}\\dfrac{\\cosh(m(L-z))}{\\cosh(mL)}\\approx c_{sat}e^{-mz}$, $m=141$ 1/m; b) 2,1 cm; c) $4{,}27\\cdot10^{-7}\\,\\mathrm{mol/s}$; d) 16 Tage; e) dick ×2,83, viele ×2, lang ×1",
      "loesung": [
       {
@@ -1867,7 +1863,6 @@
   {
    "id": "ER25",
    "titel": "Diffusion mit Reaktion: Zahlen",
-   "gruppe": "Teil 2: Vertiefung",
    "info": "nur Tutorium 12, dort komplett",
    "rezept": "EZ51",
    "varianten": [
@@ -1934,7 +1929,7 @@
     {
      "stufe": 2,
      "spielart": "Nutzbare Filmdicke, Fläche aus der Bilanz",
-     "aufgabe": "In einem Abwasserreaktor wächst ein Biofilm auf Kunststoffträgern. Er baut einen Schadstoff A mit 1. Ordnung ab. Das Wasser im Reaktor ist ideal durchmischt, der Übergangswiderstand im Wasser wird vernachlässigt.\n\na) Berechne Ha für den 1 mm dicken Film. Wie groß ist $\\tanh{\\mathit{Ha}}$, und was folgt daraus? (3 P)\n\nb) Wie dick muss ein Film sein, der schon 99 % dieser Leistung bringt? Wie dick für 90 %? (4 P)\n\nc) Welche Konzentration herrscht an der Filmoberfläche? Berechne die nötige Filmfläche. (5 P)\n\nd) Die Träger bieten 240 m² je m³. Wie groß wird das Trägervolumen? (1 P)\n\n| Größe | Wert |\n|---|---|\n| Diffusionskoeffizient im Film | D = 8·10⁻¹⁰ m²/s |\n| Geschwindigkeitskonstante | k₁ = 0,02 1/s |\n| Abwasserstrom | V̇ = 1,5 m³/h |\n| Zulauf, Ablauf | c_ein = 4,0, c_aus = 0,4 mol/m³ |",
+     "aufgabe": "In einem Abwasserreaktor wächst ein Biofilm auf Kunststoffträgern. Er baut einen Schadstoff A mit 1. Ordnung ab. Das Wasser im Reaktor ist ideal durchmischt, der Übergangswiderstand im Wasser wird vernachlässigt.\n\na) Berechne Ha für den 1 mm dicken Film. Wie groß ist $\\tanh{\\mathit{Ha}}$, und was folgt daraus? (3 P)\n\nb) Wie dick muss ein Film sein, der schon 99 % dieser Leistung bringt? Wie dick für 90 %? (4 P)\n\nc) Welche Konzentration herrscht an der Filmoberfläche? Berechne die nötige Filmfläche. (5 P)\n\nd) Die Träger bieten 240 m² je m³. Wie groß wird das Trägervolumen? (1 P)\n\n| Größe | Wert |\n|---|---|\n| Diffusionskoeffizient im Film | D = 8·10⁻¹⁰ m²/s |\n| Geschwindigkeitskonstante | k₁ = 0,02 1/s |\n| Abwasserstrom | V̇ = 1,5 m³/h |\n| Zulauf, Ablauf | $c_{\\mathrm{ein}}$ = 4,0, $c_{\\mathrm{aus}}$ = 0,4 mol/m³ |",
      "ergebnis": "a) ${\\mathit{Ha}} =5{,}0$, tanh ≈ 1; b) 0,53 mm und 0,29 mm; c) $c_0=c_{aus}$, 938 m²; d) 3,9 m³",
      "loesung": [
       {

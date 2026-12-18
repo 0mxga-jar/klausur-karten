@@ -1,13 +1,12 @@
 {
  "art": "aufgaben",
  "id": "eis-theorie-basis-1",
- "name": "Teil 1 Basis: Wärme",
+ "name": "Teil 1: Wärme",
  "reihenfolge": 1,
  "typen": [
   {
    "id": "ET01",
-   "titel": "Wärmeübertrager: Profile zeichnen",
-   "gruppe": "Wärmeübertrager",
+   "titel": "Wärmeübertrager zeichnen",
    "info": "Thema in 9 von 10 · je 5–11 P",
    "rezept": "EZ01",
    "varianten": [
@@ -579,8 +578,7 @@
   },
   {
    "id": "ET02",
-   "titel": "Wärmeübertrager: lesen, beurteilen",
-   "gruppe": "Wärmeübertrager",
+   "titel": "Wärmeübertrager lesen",
    "info": "in 6 von 10 Klausuren · 5–11 P",
    "rezept": "EZ02",
    "varianten": [
@@ -901,8 +899,7 @@
   },
   {
    "id": "ET03",
-   "titel": "Wärmedurchgang: Temperaturprofil",
-   "gruppe": "Wärmedurchgang",
+   "titel": "Temperaturprofil zeichnen",
    "info": "5 von 10, auch SoSe 25 · 4–8 P",
    "rezept": "EZ03",
    "varianten": [
@@ -1403,7 +1400,6 @@
   {
    "id": "ET04",
    "titel": "Ersatzschaltbild, kA, Maßnahmen",
-   "gruppe": "Wärmedurchgang",
    "info": "in 5 von 10 Klausuren · 2–7 P",
    "rezept": "EZ04",
    "varianten": [
@@ -1724,7 +1720,6 @@
   {
    "id": "ET05",
    "titel": "Grafisch: α, β, Nu und Bi ablesen",
-   "gruppe": "Wärme- und Stoffübergang",
    "info": "3 von 10 Klausuren · 5–8 P",
    "rezept": "EZ05",
    "varianten": [

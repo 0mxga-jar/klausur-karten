@@ -1,8 +1,8 @@
 {
  "art": "tests",
  "id": "dgl-tests-klausur",
- "name": "Probeklausuren",
- "reihenfolge": 28,
+ "name": "Klausur",
+ "reihenfolge": 2,
  "tests": [
   {
    "id": "DT10",
@@ -82,11 +82,12 @@
       2
      ]
     }
-   ]
+   ],
+   "gruppe": "Klausur"
   },
   {
    "id": "DT11",
-   "titel": "Stil WS17/18 und SS18",
+   "titel": "Stil 2018",
    "minuten": 90,
    "hinweis": "Hilfsmittel: 1 handschriftliches Blatt A4 (beidseitig), kein Taschenrechner. Bestanden ab 30 von 60 P (so war es in den Altklausuren). Stehen im Lösungsweg andere Punktzahlen, werte anteilig. Enthält den Ansatz der rechten Seite und Aussagen zu partiellen DGL. Beides kam in VL 1–10 noch nicht, der Test lohnt sich also erst danach.",
    "slots": [
@@ -145,7 +146,8 @@
       2
      ]
     }
-   ]
+   ],
+   "gruppe": "Klausur"
   },
   {
    "id": "DT12",
@@ -233,7 +235,8 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Klausur"
   }
  ]
 }

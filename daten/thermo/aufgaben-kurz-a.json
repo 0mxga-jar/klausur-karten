@@ -2,12 +2,11 @@
  "art": "aufgaben",
  "id": "thermo-kurz-a",
  "name": "Kurzfragen: Grundlagen",
- "reihenfolge": 11,
+ "reihenfolge": 20,
  "typen": [
   {
    "id": "TQ01",
    "titel": "System, Größen, Einheiten",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 1, Tutorium 1",
    "varianten": [
     {
@@ -380,8 +379,7 @@
   },
   {
    "id": "TQ02",
-   "titel": "Ideales Gas und Zustandsänderungen",
-   "gruppe": "Kurzfragen",
+   "titel": "Ideales Gas",
    "info": "je 1 P · VL 1 und 2, Tutorium 3–4",
    "rezept": "TR02",
    "varianten": [
@@ -849,7 +847,6 @@
   {
    "id": "TQ03",
    "titel": "Erster Hauptsatz",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 2, Tutorium 3",
    "rezept": "TR01",
    "varianten": [
@@ -1209,7 +1206,6 @@
   {
    "id": "TQ04",
    "titel": "Zweiter Hauptsatz und Entropie",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 3, Tutorium 5",
    "rezept": "TR09",
    "varianten": [
@@ -1573,7 +1569,6 @@
   {
    "id": "TQ05",
    "titel": "Exergie und Wirkungsgrade",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 3",
    "rezept": "TR08",
    "varianten": [

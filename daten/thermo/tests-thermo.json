@@ -6,7 +6,7 @@
  "tests": [
   {
    "id": "TT1",
-   "titel": "Probeklausur wie SoSe 2024",
+   "titel": "Wie SoSe 2024",
    "minuten": 165,
    "hinweis": "Gas im Kolben, Tank, Wärmepumpe. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
    "slots": [
@@ -264,11 +264,12 @@
       2
      ]
     }
-   ]
+   ],
+   "gruppe": "Ganze Klausur"
   },
   {
    "id": "TT2",
-   "titel": "Probeklausur wie TUB 2019/20",
+   "titel": "Wie TUB 2019/20",
    "minuten": 165,
    "hinweis": "Motor oder Verdichter, Tank mit Entnahme, Wärmepumpe. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
    "slots": [
@@ -526,11 +527,12 @@
       2
      ]
     }
-   ]
+   ],
+   "gruppe": "Ganze Klausur"
   },
   {
    "id": "TT3",
-   "titel": "Probeklausur mit Dampfkraft",
+   "titel": "Mit Dampfkraft",
    "minuten": 165,
    "hinweis": "Wie die älteren Klausuren: Kreisprozess ist ein Kraftwerk. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
    "slots": [
@@ -790,11 +792,12 @@
       2
      ]
     }
-   ]
+   ],
+   "gruppe": "Ganze Klausur"
   },
   {
    "id": "TT4",
-   "titel": "Probeklausur, schwerer als echt",
+   "titel": "Schwerer als echt",
    "minuten": 165,
    "hinweis": "Alles auf Stufe 3. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
    "slots": [
@@ -1060,7 +1063,8 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Ganze Klausur"
   },
   {
    "id": "TT5",
@@ -1294,7 +1298,8 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Einzelne Teile"
   },
   {
    "id": "TT6",
@@ -1316,7 +1321,8 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Einzelne Teile"
   },
   {
    "id": "TT7",
@@ -1336,7 +1342,8 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Einzelne Teile"
   },
   {
    "id": "TT8",
@@ -1358,7 +1365,8 @@
       3
      ]
     }
-   ]
+   ],
+   "gruppe": "Einzelne Teile"
   }
  ]
 }

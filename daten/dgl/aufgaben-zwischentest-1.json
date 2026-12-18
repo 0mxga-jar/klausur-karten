@@ -1,7 +1,7 @@
 {
  "art": "aufgaben",
  "id": "dgl-zwischentest-1",
- "name": "Zwischentest: Probefragen",
+ "name": "Zwischentest 1: Probe",
  "reihenfolge": 1,
  "typen": [
   {
@@ -1975,7 +1975,7 @@
   {
    "id": "DZ06",
    "titel": "Als System 1. Ordnung schreiben",
-   "gruppe": "Systeme und höhere Ordnung",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Probefrage 6 · 2 P · VL 3",
    "rezept": "DR05",
    "varianten": [
@@ -2324,7 +2324,7 @@
   {
    "id": "DZ07",
    "titel": "Wronski-Determinante",
-   "gruppe": "Systeme und höhere Ordnung",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Probefrage 7 · 1 P · VL 4",
    "rezept": "DR06",
    "varianten": [
@@ -2704,7 +2704,7 @@
   {
    "id": "DZ08",
    "titel": "Lösung aus Eigenwerten",
-   "gruppe": "Systeme und höhere Ordnung",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Probefrage 8 · 2 P · VL 4",
    "rezept": "DR06",
    "varianten": [
@@ -3062,7 +3062,7 @@
   {
    "id": "DZ09",
    "titel": "Allgemeine Lösung inhomogen",
-   "gruppe": "Systeme und höhere Ordnung",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Probefrage 9 · 2 P · VL 5",
    "rezept": "DR09",
    "varianten": [
@@ -3428,7 +3428,7 @@
   {
    "id": "DZ10",
    "titel": "Hauptvektor bestimmen",
-   "gruppe": "Systeme und höhere Ordnung",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Probefrage 10 · 1 P · VL 5",
    "rezept": "DR08",
    "varianten": [
@@ -3839,7 +3839,7 @@
   {
    "id": "DZ11",
    "titel": "Konstante partikuläre Lösung",
-   "gruppe": "Systeme und höhere Ordnung",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Probefrage 11 · 1 P · VL 5",
    "rezept": "DR09",
    "varianten": [
@@ -4154,7 +4154,7 @@
   {
    "id": "DZ12",
    "titel": "Reelle Lösung, komplexer EW",
-   "gruppe": "Systeme und höhere Ordnung",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Probefrage 12 · 1 P · VL 5",
    "rezept": "DR07",
    "varianten": [
@@ -4612,7 +4612,7 @@
   {
    "id": "DZ13",
    "titel": "Fundamentalsystem ankreuzen",
-   "gruppe": "Systeme und höhere Ordnung",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Probefrage 13 · 1 P · VL 6",
    "rezept": "DR05",
    "varianten": [
@@ -5180,7 +5180,7 @@
   {
    "id": "DZ14",
    "titel": "GGP und Erhaltungsgröße",
-   "gruppe": "Systeme und höhere Ordnung",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Probefrage 14 · 3 P · VL 7",
    "rezept": "DR10",
    "varianten": [

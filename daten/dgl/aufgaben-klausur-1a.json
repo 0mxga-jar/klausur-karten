@@ -1,13 +1,13 @@
 {
  "art": "aufgaben",
  "id": "dgl-klausur-1a",
- "name": "Klausur: Lösen I",
+ "name": "Klausur 1: Lösen",
  "reihenfolge": 10,
  "typen": [
   {
    "id": "DK01",
    "titel": "System, konstante Koeffizienten",
-   "gruppe": "Höhere Ordnung und Systeme",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "in 12 von 13 Klausuren · 10 P",
    "rezept": "DR20",
    "varianten": [
@@ -736,7 +736,7 @@
   {
    "id": "DK02",
    "titel": "Lineare DGL n-ter Ordnung",
-   "gruppe": "Höhere Ordnung und Systeme",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Ansatz: in VL 1–10 noch nicht",
    "rezept": "DR21",
    "varianten": [
@@ -1477,7 +1477,7 @@
   {
    "id": "DK03",
    "titel": "Nur den Ansatz angeben",
-   "gruppe": "Höhere Ordnung und Systeme",
+   "gruppe": "Systeme, höhere Ordnung",
    "info": "Ansatz: in VL 1–10 noch nicht",
    "rezept": "DR22",
    "varianten": [
@@ -1954,7 +1954,7 @@
   {
    "id": "DK04",
    "titel": "Separables AWP mit Intervall",
-   "gruppe": "Verständnis und 1. Ordnung",
+   "gruppe": "DGL 1. Ordnung",
    "info": "in 8 von 13 Klausuren · 5 P",
    "rezept": "DR23",
    "varianten": [

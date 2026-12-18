@@ -2,12 +2,11 @@
  "art": "aufgaben",
  "id": "thermo-kurz-c",
  "name": "Kurzfragen: Kreisprozesse",
- "reihenfolge": 13,
+ "reihenfolge": 22,
  "typen": [
   {
    "id": "TQ09",
    "titel": "Rechtsläufige Kreisprozesse",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 5, Übung 12–13",
    "rezept": "TR20",
    "varianten": [
@@ -319,8 +318,7 @@
   },
   {
    "id": "TQ10",
-   "titel": "Wärmepumpe, Kälte, Leistungszahl",
-   "gruppe": "Kurzfragen",
+   "titel": "Wärmepumpe und Kälte",
    "info": "je 1 P · VL 6, Übung 15–16",
    "rezept": "TR17",
    "varianten": [
@@ -656,7 +654,6 @@
   {
    "id": "TQ11",
    "titel": "Anlagen verbessern, Störungen",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 5 und 6",
    "rezept": "TR18",
    "varianten": [
@@ -981,7 +978,6 @@
   {
    "id": "TQ12",
    "titel": "Motoren, Stirling, Gasturbine",
-   "gruppe": "Kurzfragen",
    "info": "je 1 P · VL 5, Übung 12 und 14",
    "rezept": "TR04",
    "varianten": [
