@@ -1,0 +1,667 @@
+{
+ "art": "aufgaben",
+ "id": "thermo-diagramme",
+ "name": "Diagramme",
+ "reihenfolge": 4,
+ "typen": [
+  {
+   "id": "TK20",
+   "titel": "Zustände ins Diagramm zeichnen",
+   "gruppe": "Klausurtechnik",
+   "info": "in 12 von 12 TUB-Aufgaben · 2–5 P",
+   "rezept": "TR15",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Isochore im T,s-Diagramm",
+     "aufgabe": "Ein dichter, starrer Behälter enthält Isobutan mit der Gesamtdichte $\\rho = 60\\,\\mathrm{kg/m^3}$. Er wird von $T_1 = 10\\,{}^{\\circ}\\mathrm{C}$ (Zustand 1) auf $T_2 = 40\\,{}^{\\circ}\\mathrm{C}$ (Zustand 2) erwärmt. Im Diagramm sind Siedelinie (SL) und Taulinie (TL) schon eingezeichnet.\n\n![Leeres T,s-Diagramm mit Siede- und Taulinie](img/TK20-01a.svg)\n\n*Gesamt: 6 P*\n\n**a)** Berechne die Dampfgehalte x₁ und x₂. (2,5 P)\n\n**b)** Berechne die spezifischen Entropien s₁ und s₂. (1,5 P)\n\n**c)** Trage beide Zustände ein und verbinde sie mit Pfeil. Warum ist die Linie nicht senkrecht? (2 P)\n\n**Stoffdaten Isobutan**\n\n| T in °C | ρ′ in kg/m³ | ρ″ in kg/m³ | s′ in kJ/(kg K) | s″ in kJ/(kg K) |\n|---|---|---|---|---|\n| 0 | 580,6 | 4,257 | 1,000 | 2,297 |\n| 10 | 568,9 | 5,867 | 1,083 | 2,300 |\n| 20 | 556,9 | 7,913 | 1,165 | 2,305 |\n| 30 | 544,3 | 10,48 | 1,246 | 2,312 |\n| 40 | 531,2 | 13,67 | 1,326 | 2,321 |\n| 50 | 517,4 | 17,60 | 1,406 | 2,331 |",
+     "ergebnis": "a) $x_1 = 0{,}08838$, $x_2 = 0{,}2074$ · b) $s_1 = 1{,}191$, $s_2 = 1{,}532\\,\\mathrm{kJ/(kg\\,K)}$ · c) Linie schräg nach rechts oben",
+     "loesung": [
+      {
+       "titel": "a) Dampfgehalt aus der Dichte",
+       "text": "Der Behälter ist zu und starr. Masse und Volumen bleiben, also auch $\\rho$. Beide Zustände haben dieselbe Dichte, aber verschiedene Werte $\\rho'$ und $\\rho''$.\n\n$$x_1 = \\frac{1/\\rho - 1/\\rho'_1}{1/\\rho''_1 - 1/\\rho'_1}$$\n\n$$x_1 = \\frac{1/60 - 1/568{,}9}{1/5{,}867 - 1/568{,}9} = 0{,}08838$$\n\n$$x_2 = \\frac{1/\\rho - 1/\\rho'_2}{1/\\rho''_2 - 1/\\rho'_2}$$\n\n$$x_2 = \\frac{1/60 - 1/531{,}2}{1/13{,}67 - 1/531{,}2} = 0{,}2074$$\n\nBeim Erwärmen verdampft etwas, $x$ steigt."
+      },
+      {
+       "titel": "b) Entropie mischen",
+       "text": "$s$ ist ein Wert pro Kilogramm. Deshalb darfst du mit $x$ mischen:\n\n$$\\begin{aligned} s_1 &= s'_1 + x_1\\,(s''_1 - s'_1) \\\\ &= 1{,}083 + 0{,}08838\\cdot(2{,}300 - 1{,}083) \\\\ &= 1{,}191\\,\\mathrm{kJ/(kg\\,K)} \\end{aligned}$$\n\n$$\\begin{aligned} s_2 &= s'_2 + x_2\\,(s''_2 - s'_2) \\\\ &= 1{,}326 + 0{,}2074\\cdot(2{,}321 - 1{,}326) \\\\ &= 1{,}532\\,\\mathrm{kJ/(kg\\,K)} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Eintragen",
+       "text": "Punkt 1 bei $(1{,}191 \\mid 10\\,{}^{\\circ}\\mathrm{C})$, Punkt 2 bei $(1{,}532 \\mid 40\\,{}^{\\circ}\\mathrm{C})$. Beide liegen zwischen SL und TL, näher an der Siedelinie, denn $x$ ist klein.\n\n![Lösung: Isochore im T,s-Diagramm](img/TK20-01b.svg)\n\n**Warum schräg?** Es geht Wärme hinein, und Wärme bringt Entropie mit ($\\delta q = T\\,ds$). Also muss $s$ steigen. Senkrecht wäre isentrop, das hieße ohne Wärme.\n\n**Kurze Probe:** Der Abstand von der Siedelinie, geteilt durch die ganze Breite SL bis TL, ist genau $x$."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "Die Regel in c) (Wärme hinein, $s$ steigt, Linie nach rechts oben) kannst du immer hinschreiben. Auch die Lage zwischen SL und TL gibt schon Punkte."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "T,s: zwei Füllungen, zwei Enden",
+     "aufgabe": "Zwei baugleiche, starre Propantanks stehen bei $T_1 = 10\\,{}^{\\circ}\\mathrm{C}$ nebeneinander. Tank A ist fast voll, $\\rho_A = 435\\,\\mathrm{kg/m^3}$. Tank B ist fast leer, $\\rho_B = 60\\,\\mathrm{kg/m^3}$. Beide bleiben geschlossen und werden langsam erwärmt.\n\n*Gesamt: 10 P*\n\n**a)** Berechne für beide Tanks den Dampfgehalt und die spezifische Entropie im Zustand 1. (3,5 P)\n\n**b)** Auf welcher Linie verlässt jeder Tank das Nassdampfgebiet, und bei welcher Temperatur? (3 P)\n\n**c)** Wie groß ist s in diesen beiden Punkten? (1 P)\n\n**d)** Zeichne beide Erwärmungen in ein T,s-Diagramm mit Siede- und Taulinie, auch ein kleines Stück darüber hinaus. (2,5 P)\n\n**Stoffdaten Propan** (kritisch: $T_c = 96{,}7\\,{}^{\\circ}\\mathrm{C}$, $\\rho_c = 220{,}5\\,\\mathrm{kg/m^3}$)\n\n| T in °C | ρ′ in kg/m³ | ρ″ in kg/m³ | s′ in kJ/(kg K) | s″ in kJ/(kg K) |\n|---|---|---|---|---|\n| 10 | 514,7 | 13,78 | 1,0902 | 2,3626 |\n| 50 | 448,9 | 38,63 | 1,4502 | 2,3317 |\n| 55 | 438,8 | 43,71 | 1,4962 | 2,3268 |\n| 60 | 428,0 | 49,49 | 1,5429 | 2,3210 |\n| 65 | 416,3 | 56,15 | 1,5903 | 2,3139 |\n| 70 | 403,6 | 63,92 | 1,6389 | 2,3052 |",
+     "ergebnis": "a) $x_A = 0{,}005040$, $s_A = 1{,}097$; $x_B = 0{,}2085$, $s_B = 1{,}355\\,\\mathrm{kJ/(kg\\,K)}$ · b) A: Siedelinie bei $56{,}8\\,{}^{\\circ}\\mathrm{C}$, B: Taulinie bei $67{,}5\\,{}^{\\circ}\\mathrm{C}$ · c) $1{,}513$ und $2{,}310\\,\\mathrm{kJ/(kg\\,K)}$",
+     "loesung": [
+      {
+       "titel": "a) Startpunkte",
+       "text": "Beide Dichten liegen zwischen $\\rho'' = 13{,}78$ und $\\rho' = 514{,}7\\,\\mathrm{kg/m^3}$, also Nassdampf.\n\n$$x_A = \\frac{1/\\rho - 1/\\rho'_A}{1/\\rho''_A - 1/\\rho'_A}$$\n\n$$x_A = \\frac{1/435 - 1/514{,}7}{1/13{,}78 - 1/514{,}7} = 0{,}005040$$\n\n$$x_B = \\frac{1/\\rho - 1/\\rho'_B}{1/\\rho''_B - 1/\\rho'_B}$$\n\n$$x_B = \\frac{1/60 - 1/514{,}7}{1/13{,}78 - 1/514{,}7} = 0{,}2085$$\n\nJetzt $s = s' + x\\,(s'' - s')$, mit der Zeile 10 °C:\n\n$$\\begin{aligned} s_A &= 1{,}0902 + 0{,}005040\\cdot(2{,}3626 - 1{,}0902) \\\\ &= 1{,}097 \\end{aligned}$$\n\n$$\\begin{aligned} s_B &= 1{,}0902 + 0{,}2085\\cdot(2{,}3626 - 1{,}0902) \\\\ &= 1{,}355 \\end{aligned}$$\n\nbeides in $\\,\\mathrm{kJ/(kg\\,K)}$. Die Füllung ist ganz verschieden, $s$ nur wenig. Das liegt daran, dass auch im Tank B noch rund vier Fünftel der Masse flüssig sind."
+      },
+      {
+       "titel": "b) Welche Linie?",
+       "text": "Entscheidend ist der Vergleich mit der kritischen Dichte $\\rho_c = 220{,}5\\,\\mathrm{kg/m^3}$:\n\n- Tank A ist dichter. Beim Erwärmen dehnt sich die Flüssigkeit aus, bis sie den ganzen Tank füllt. Er endet auf der **Siedelinie**.\n- Tank B ist dünner. Die Flüssigkeit verdampft vollständig. Er endet auf der **Taulinie**."
+      },
+      {
+       "titel": "b) Temperaturen interpolieren",
+       "text": "Tank A: $\\rho'(T) = 435$ liegt zwischen 55 °C und 60 °C.\n\n$$\\alpha_A = \\frac{435 - 438{,}8}{428{,}0 - 438{,}8} = 0{,}3519$$\n\n$$T_{A2} = 55 + 0{,}3519\\cdot 5 = 56{,}8\\,{}^{\\circ}\\mathrm{C}$$\n\nTank B: $\\rho''(T) = 60$ liegt zwischen 65 °C und 70 °C.\n\n$$\\alpha_B = \\frac{60 - 56{,}15}{63{,}92 - 56{,}15} = 0{,}4955$$\n\n$$T_{B2} = 65 + 0{,}4955\\cdot 5 = 67{,}5\\,{}^{\\circ}\\mathrm{C}$$"
+      },
+      {
+       "titel": "c) Entropie dort",
+       "text": "Mit demselben $\\alpha$, aber in der richtigen Spalte: A auf der Siedelinie nimmt $s'$, B auf der Taulinie nimmt $s''$.\n\n$$\\begin{aligned} s_{A2} &= 1{,}4962 + 0{,}3519\\cdot(1{,}5429 - 1{,}4962) \\\\ &= 1{,}513 \\end{aligned}$$\n\n$$\\begin{aligned} s_{B2} &= 2{,}3139 + 0{,}4955\\cdot(2{,}3052 - 2{,}3139) \\\\ &= 2{,}310 \\end{aligned}$$"
+      },
+      {
+       "titel": "d) T,s-Diagramm",
+       "text": "![Zwei Isochoren im T,s-Diagramm](img/TK20-02.svg)\n\n- A1 und B1 liegen auf derselben Waagerechten (10 °C), beide in der linken Hälfte.\n- Beide Linien laufen nach rechts oben, weil Wärme zugeführt wird.\n- A trifft die Siedelinie, B die Taulinie. Danach geht es steiler weiter.\n\nWo es Punkte gibt: Achsen, Dom, vier Punkte, zwei Linien mit Pfeil."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "Der Vergleich mit $\\rho_c$ und die Aussage „Siedelinie“ oder „Taulinie“ brauchen keine Rechnung. Auch das Diagramm kannst du qualitativ zeichnen.\n\nTypischer Fehler: Tank A „verdampft“ beim Erwärmen. Er wird aber randvoll flüssig."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "log p,h: Isotherme und Isochore",
+     "aufgabe": "Die Nachfüllkartusche für ein Sturmfeuerzeug enthält n-Butan mit der Gesamtdichte $\\rho = 505\\,\\mathrm{kg/m^3}$ bei $T_1 = 20\\,{}^{\\circ}\\mathrm{C}$ (Zustand 1). Sie liegt auf dem Armaturenbrett eines Autos und wird heiß. Im Zustand 2 füllt gerade Flüssigkeit die ganze Kartusche. Im Zustand 3 sind $T_3 = 85\\,{}^{\\circ}\\mathrm{C}$ erreicht.\n\n*Gesamt: 10 P*\n\n**a)** Berechne Dampfgehalt und spezifische Enthalpie im Zustand 1. (2,5 P)\n\n**b)** Bestimme Temperatur, Druck und spezifische Enthalpie im Zustand 2. (2,5 P)\n\n**c)** Welcher Druck und welche spezifische Enthalpie liegen im Zustand 3 vor? (1,5 P)\n\n**d)** Zeichne ein log p,h-Diagramm mit Siede- und Taulinie, der Isotherme 20 °C durch alle drei Gebiete und der Zustandsänderung 1 → 2 → 3. (3,5 P)\n\n**Stoffdaten n-Butan** (kritisch: $T_c = 152{,}0\\,{}^{\\circ}\\mathrm{C}$, $p_c = 38{,}0\\,\\mathrm{bar}$, $\\rho_c = 228{,}0\\,\\mathrm{kg/m^3}$)\n\n| T in °C | p in bar | ρ′ in kg/m³ | ρ″ in kg/m³ |\n|---|---|---|---|\n| 20 | 2,076 | 578,6 | 5,313 |\n| 60 | 6,382 | 529,1 | 15,71 |\n| 70 | 8,091 | 515,2 | 19,95 |\n| 80 | 10,12 | 500,4 | 25,14 |\n| 90 | 12,49 | 484,5 | 31,49 |\n\n| T in °C | h′ in kJ/kg | h″ in kJ/kg |\n|---|---|---|\n| 20 | 247,30 | 613,80 |\n| 60 | 348,91 | 670,19 |\n| 70 | 376,06 | 683,77 |\n| 80 | 404,06 | 696,94 |\n| 90 | 433,00 | 709,53 |\n\nEinphasig bei 85 °C:\n\n| p in bar | ρ in kg/m³ | h in kJ/kg |\n|---|---|---|\n| 20 | 496,4 | 418,05 |\n| 30 | 500,3 | 417,79 |\n| 40 | 504,0 | 417,66 |\n| 50 | 507,5 | 417,62 |",
+     "ergebnis": "a) $x_1 = 0{,}001351$, $h_1 = 247{,}80\\,\\mathrm{kJ/kg}$ · b) $T_2 = 76{,}9\\,{}^{\\circ}\\mathrm{C}$, $p_2 = 9{,}49\\,\\mathrm{bar}$, $h_2 = 395{,}36\\,\\mathrm{kJ/kg}$ · c) $p_3 = 42{,}9\\,\\mathrm{bar}$, $h_3 = 417{,}65\\,\\mathrm{kJ/kg}$",
+     "loesung": [
+      {
+       "titel": "a) Zustand 1 im Nassdampf",
+       "text": "$\\rho$ liegt zwischen $\\rho'' = 5{,}313$ und $\\rho' = 578{,}6\\,\\mathrm{kg/m^3}$, es gibt also beide Phasen.\n\n$$x_1 = \\frac{1/\\rho - 1/\\rho'_1}{1/\\rho''_1 - 1/\\rho'_1}$$\n\n$$x_1 = \\frac{1/505 - 1/578{,}6}{1/5{,}313 - 1/578{,}6} = 0{,}001351$$\n\n$$\\begin{aligned} h_1 &= h'_1 + x_1\\,(h''_1 - h'_1) \\\\ &= 247{,}30 + 0{,}001351\\cdot(613{,}80 - 247{,}30) \\\\ &= 247{,}80\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\nNur rund 0,1 % der Masse ist Dampf. Im Diagramm liegt Punkt 1 praktisch auf der Siedelinie."
+      },
+      {
+       "titel": "b) Wann ist alles flüssig?",
+       "text": "Die Kartusche ist zu, $\\rho$ bleibt. Weil $\\rho > \\rho_c$ ist, endet das Nassdampfgebiet auf der Siedelinie, also dort, wo $\\rho'(T) = 505$ ist. Das liegt zwischen 70 °C und 80 °C:\n\n$$\\alpha = \\frac{505 - 515{,}2}{500{,}4 - 515{,}2} = 0{,}6892$$\n\nMit demselben $\\alpha$ alle drei Größen:\n\n$$T_2 = 70 + 0{,}6892\\cdot 10 = 76{,}9\\,{}^{\\circ}\\mathrm{C}$$\n\n$$\\begin{aligned} p_2 &= 8{,}091 + 0{,}6892\\cdot(10{,}12 - 8{,}091) \\\\ &= 9{,}49\\,\\mathrm{bar} \\end{aligned}$$\n\n$$\\begin{aligned} h_2 &= 376{,}06 + 0{,}6892\\cdot(404{,}06 - 376{,}06) \\\\ &= 395{,}36\\,\\mathrm{kJ/kg} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Einphasig: Tabelle bei 85 °C",
+       "text": "Im Zustand 3 gibt es keinen Dampf mehr. $p$ und $T$ sind jetzt unabhängig, der Dampfdruck zu 85 °C hilft nicht. Bestimmt wird der Zustand durch $T_3$ und das unveränderte $\\rho$.\n\n$$\\alpha = \\frac{505 - 504{,}0}{507{,}5 - 504{,}0} = 0{,}2857$$\n\n$$\\begin{aligned} p_3 &= 40 + 0{,}2857\\cdot(50 - 40) \\\\ &= 42{,}9\\,\\mathrm{bar} \\end{aligned}$$\n\n$h$ ändert sich in der Tabelle kaum: $h_3 = 417{,}65\\,\\mathrm{kJ/kg}$.\n\n**Auffällig:** Von 2 nach 3 sind es nur wenige Grad, aber der Druck steigt auf ein Vielfaches. Flüssigkeit lässt sich kaum zusammendrücken."
+      },
+      {
+       "titel": "d) log p,h-Diagramm",
+       "text": "![log p,h-Diagramm mit Isotherme und Isochore](img/TK20-03.svg)\n\n**Isotherme 20 °C,** drei Stücke:\n\n1. Flüssigkeit, links der Siedelinie: fast senkrecht nach oben. Der Druck ändert $h$ der Flüssigkeit kaum.\n2. Nassdampf: waagerecht bei $p = 2{,}076\\,\\mathrm{bar}$.\n3. Gas, rechts der Taulinie: fast senkrecht nach unten. Beim idealen Gas hängt $h$ nur von $T$ ab.\n\n**Isochore 1 → 2 → 3:** im Nassdampf schräg nach rechts oben dicht an der Siedelinie, in der Flüssigkeit fast senkrecht. Nicht senkrecht von Anfang an, das wäre eine Drossel.\n\nWo es Punkte gibt: Achsen mit „log p“, Dom, drei Stücke der Isotherme, drei Zustände, die Linie."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "Das Diagramm geht ohne jede Zahl. Auch „endet auf der Siedelinie, weil die Dichte größer als die kritische ist“ kannst du sofort hinschreiben.\n\nTypischer Fehler: im Zustand 3 den Dampfdruck zu 85 °C ablesen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Kolben mit Anschlag in p,v und T,s",
+     "aufgabe": "In einem Zylinder sind $m = 0{,}50\\,\\mathrm{kg}$ Wasser als Nassdampf eingeschlossen. Ein frei beweglicher Kolben hält den Druck bei 2 bar. Das Volumen beträgt $V_1 = 0{,}10\\,\\mathrm{m^3}$. Der Zylinder wird beheizt. Bei $V_2 = 0{,}20\\,\\mathrm{m^3}$ stößt der Kolben an einen Anschlag. Es wird weiter geheizt, bis gerade kein flüssiges Wasser mehr da ist (Zustand 3).\n\n*Gesamt: 10 P*\n\n**a)** Berechne die Dampfgehalte x₁ und x₂. (2 P)\n\n**b)** Welcher Druck und welche Temperatur liegen im Zustand 3 vor? (2 P)\n\n**c)** Bestimme s₁, s₂ und s₃. (1,5 P)\n\n**d)** Zeichne den Verlauf in ein p,v-Diagramm und schraffiere die Volumenänderungsarbeit. Wie groß ist sie? (2,5 P)\n\n**e)** Zeichne denselben Verlauf in ein T,s-Diagramm. (2 P)\n\n**Stoffdaten Wasser**\n\n| p in bar | T in °C | ρ′ in kg/m³ | ρ″ in kg/m³ |\n|---|---|---|---|\n| 2 | 120,21 | 942,9 | 1,129 |\n| 3 | 133,52 | 931,8 | 1,651 |\n| 4 | 143,61 | 922,9 | 2,163 |\n| 5 | 151,83 | 915,3 | 2,668 |\n| 6 | 158,83 | 908,6 | 3,169 |\n\n| p in bar | s′ in kJ/(kg K) | s″ in kJ/(kg K) |\n|---|---|---|\n| 2 | 1,5302 | 7,1269 |\n| 3 | 1,6717 | 6,9916 |\n| 4 | 1,7765 | 6,8955 |\n| 5 | 1,8604 | 6,8207 |\n| 6 | 1,9308 | 6,7592 |",
+     "ergebnis": "a) $x_1 = 0{,}2249$, $x_2 = 0{,}4510$ · b) $p_3 = 4{,}67\\,\\mathrm{bar}$, $T_3 = 149{,}1\\,{}^{\\circ}\\mathrm{C}$ · c) $s_1 = 2{,}789$, $s_2 = 4{,}054$, $s_3 = 6{,}846\\,\\mathrm{kJ/(kg\\,K)}$ · d) $W_{12} = -20\\,\\mathrm{kJ}$",
+     "loesung": [
+      {
+       "titel": "a) Dampfgehalte",
+       "text": "Bis zum Anschlag ist der Druck konstant, beide Zustände liegen also in derselben Tabellenzeile. Spezifische Volumina:\n\n$$v_1 = \\frac{V_1}{m} = \\frac{0{,}10}{0{,}50} = 0{,}20\\,\\mathrm{m^3/kg}$$\n\n$$v_2 = \\frac{0{,}20}{0{,}50} = 0{,}40\\,\\mathrm{m^3/kg}$$\n\n$$v' = \\frac{1}{942{,}9} = 0{,}001061$$\n\n$$v'' = \\frac{1}{1{,}129} = 0{,}8857\\,\\mathrm{m^3/kg}$$\n\n$$x_1 = \\frac{0{,}20 - 0{,}001061}{0{,}8857 - 0{,}001061} = 0{,}2249$$\n\n$$x_2 = \\frac{0{,}40 - 0{,}001061}{0{,}8857 - 0{,}001061} = 0{,}4510$$\n\n$x_2 < 1$: Der Kolben erreicht den Anschlag, bevor alles verdampft ist. Passt zur Aufgabe."
+      },
+      {
+       "titel": "b) Zustand 3 auf der Taulinie",
+       "text": "Ab dem Anschlag ist das Volumen fest: $v_3 = v_2 = 0{,}40\\,\\mathrm{m^3/kg}$, also $\\rho_3 = 2{,}500\\,\\mathrm{kg/m^3}$. „Gerade kein Wasser mehr“ heißt Sattdampf. Gesucht ist die Zeile mit $\\rho'' = 2{,}500$, sie liegt zwischen 4 und 5 bar:\n\n$$\\alpha = \\frac{2{,}500 - 2{,}163}{2{,}668 - 2{,}163} = 0{,}6673$$\n\n$$p_3 = 4 + 0{,}6673\\cdot 1 = 4{,}67\\,\\mathrm{bar}$$\n\n$$\\begin{aligned} T_3 &= 143{,}61 + 0{,}6673\\cdot(151{,}83 - 143{,}61) \\\\ &= 149{,}1\\,{}^{\\circ}\\mathrm{C} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Entropien",
+       "text": "$$\\begin{aligned} s_1 &= s'_1 + x_1\\,(s''_1 - s'_1) \\\\ &= 1{,}5302 + 0{,}2249\\cdot(7{,}1269 - 1{,}5302) \\\\ &= 2{,}789\\,\\mathrm{kJ/(kg\\,K)} \\end{aligned}$$\n\n$$\\begin{aligned} s_2 &= s'_2 + x_2\\,(s''_2 - s'_2) \\\\ &= 1{,}5302 + 0{,}4510\\cdot(7{,}1269 - 1{,}5302) \\\\ &= 4{,}054\\,\\mathrm{kJ/(kg\\,K)} \\end{aligned}$$\n\nZustand 3 ist Sattdampf, mit demselben $\\alpha$ wie in b): $s_3 = 6{,}846\\,\\mathrm{kJ/(kg\\,K)}$."
+      },
+      {
+       "titel": "d) p,v-Diagramm und Arbeit",
+       "text": "Oben p,v, unten T,s:\n\n![Isobar, dann isochor in p,v und T,s](img/TK20-04.svg)\n\nIm p,v: 1 → 2 waagerecht nach rechts, 2 → 3 senkrecht nach oben bis **auf** die Taulinie. Die gestrichelten Isothermen helfen: Im Nassdampf sind sie waagerecht.\n\nArbeit gibt es nur, solange sich der Kolben bewegt. Schraffiert wird die Fläche unter 1 → 2 bis zur v-Achse:\n\n$$\\begin{aligned} W_{12} &= -p\\,(V_2 - V_1) \\\\ &= -2\\cdot 100\\cdot(0{,}20 - 0{,}10)\\,\\mathrm{kJ} \\\\ &= -20\\,\\mathrm{kJ} \\end{aligned}$$\n\nAb 2 ist $W = 0$, dort steht keine Fläche unter der Linie. (Die Achsen im Bild sind gestaucht, deine dürfen gerade geteilt sein.)"
+      },
+      {
+       "titel": "e) T,s-Diagramm",
+       "text": "- 1 → 2: waagerecht. Druck konstant heißt im Nassdampf auch Temperatur konstant.\n- 2 → 3: schräg nach rechts oben bis zur Taulinie. Es geht Wärme hinein, also steigt $s$.\n\nDie Fläche unter beiden Stücken (bis 0 K) ist die zugeführte Wärme. Im p,v siehst du die Arbeit, im T,s die Wärme."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "Beide Diagramme, die Aussage „erst isobar, dann isochor“ und $W_{12}$ aus p und den gegebenen Volumina gehen ohne Vorergebnis.\n\nTypischer Fehler: 2 → 3 im T,s-Diagramm senkrecht zeichnen, weil es im p,v senkrecht ist."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "log p,h mit IHX und Isobaren",
+     "aufgabe": "Eine Großwärmepumpe mit R1234ze(E) und innerem Wärmeübertrager hat sechs Zustände:\n\n- 1 → 2: adiabate, reale Verdichtung\n- 2 → 3: isobare Wärmeabgabe, Kondensation bei 80 °C bis zur Siedelinie\n- 3 → 4: Abkühlung der Flüssigkeit im inneren Wärmeübertrager\n- 4 → 5: adiabate Drosselung\n- 5 → 6: Verdampfung bei 15 °C bis zur Taulinie\n- 6 → 1: Überhitzung im inneren Wärmeübertrager auf 30 °C\n\nBekannt sind $h_1 = 408{,}35\\,\\mathrm{kJ/kg}$ und $h_2 = 451{,}03\\,\\mathrm{kJ/kg}$.\n\n*Gesamt: 10 P*\n\n**a)** Bestimme $p_0$, $p_K$ sowie h₃, h₄, h₅, h₆ und den Dampfgehalt x₅. (4 P)\n\n**b)** Zeichne den Prozess mit allen sechs Zuständen und den wichtigen Isobaren in ein log p,h-Diagramm. Beschrifte die Siede- und die Taulinie. (4,5 P)\n\n**c)** Welche waagerechten Strecken sind gleich lang? Welche Strecke zeigt die Heizwärme, welche die Wärme aus der Quelle, welche die Verdichterarbeit? (1,5 P)\n\n**Stoffdaten R1234ze(E)** (kritisch: $T_c = 109{,}4\\,{}^{\\circ}\\mathrm{C}$, $p_c = 36{,}3\\,\\mathrm{bar}$)\n\n| T in °C | p in bar | h′ in kJ/kg | h″ in kJ/kg |\n|---|---|---|---|\n| 5 | 2,593 | 206,63 | 387,59 |\n| 10 | 3,084 | 213,32 | 390,96 |\n| 15 | 3,642 | 220,08 | 394,27 |\n| 20 | 4,273 | 226,90 | 397,53 |\n| 70 | 16,11 | 300,56 | 424,40 |\n| 75 | 18,01 | 308,74 | 426,07 |\n| 80 | 20,08 | 317,19 | 427,38 |\n| 85 | 22,32 | 325,95 | 428,25 |",
+     "ergebnis": "a) $p_0 = 3{,}642$, $p_K = 20{,}08\\,\\mathrm{bar}$; $h_3 = 317{,}19$, $h_4 = h_5 = 303{,}11$, $h_6 = 394{,}27\\,\\mathrm{kJ/kg}$, $x_5 = 0{,}477$ · c) 3 → 4 und 6 → 1 sind gleich lang",
+     "loesung": [
+      {
+       "titel": "a) Drücke und Tabellenwerte",
+       "text": "Verdampfen bei 15 °C und kondensieren bei 80 °C legen beide Drücke fest: $p_0 = 3{,}642\\,\\mathrm{bar}$, $p_K = 20{,}08\\,\\mathrm{bar}$.\n\n- Zustand 3 liegt auf der Siedelinie bei 80 °C: $h_3 = h' = 317{,}19\\,\\mathrm{kJ/kg}$\n- Zustand 6 liegt auf der Taulinie bei 15 °C: $h_6 = h'' = 394{,}27\\,\\mathrm{kJ/kg}$"
+      },
+      {
+       "titel": "a) Innerer Wärmeübertrager",
+       "text": "Außen adiabat, keine Arbeit, auf beiden Seiten derselbe Massenstrom. Was die Flüssigkeit abgibt, nimmt der Dampf auf:\n\n$$\\begin{aligned} h_3 - h_4 &= h_1 - h_6 \\\\ &= 408{,}35 - 394{,}27 \\\\ &= 14{,}08\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\n$$h_4 = 317{,}19 - 14{,}08 = 303{,}11\\,\\mathrm{kJ/kg}$$\n\nDie Drossel lässt $h$ gleich: $h_5 = h_4$. Jetzt die Zeile 15 °C:\n\n$$x_5 = \\frac{303{,}11 - 220{,}08}{394{,}27 - 220{,}08} = 0{,}477$$\n\nOhne inneren Übertrager wäre es $x = 0{,}557$. Es kommt also mehr Flüssigkeit im Verdampfer an."
+      },
+      {
+       "titel": "b) log p,h-Diagramm",
+       "text": "![log p,h-Diagramm mit innerem Wärmeübertrager](img/TK20-05.svg)\n\nSo kommst du sicher zu allen Punkten:\n\n1. Achsen: log p nach oben, h nach rechts.\n2. Glocke mit SL links und TL rechts.\n3. Zwei Isobaren, beide beschriftet.\n4. 3 genau **auf** die Siedelinie, 6 genau **auf** die Taulinie.\n5. 4 links von 3 (unterkühlt), 1 rechts von 6 (überhitzt).\n6. 4 → 5 senkrecht nach unten.\n7. 2 weit rechts auf der oberen Isobare, 1 → 2 schräg.\n8. Pfeile. Der Prozess läuft gegen den Uhrzeigersinn."
+      },
+      {
+       "titel": "c) Strecken lesen",
+       "text": "- **Gleich lang:** 3 → 4 und 6 → 1 (im Bild grau), jeweils $14{,}08\\,\\mathrm{kJ/kg}$. Das ist die Bilanz des inneren Übertragers als Bild.\n- **Heizwärme:** 2 → 3, $133{,}84\\,\\mathrm{kJ/kg}$\n- **Wärme aus der Quelle:** 5 → 6, $91{,}16\\,\\mathrm{kJ/kg}$. Nicht 5 → 1, denn 6 → 1 heizt der innere Übertrager.\n- **Verdichterarbeit:** der waagerechte Abstand von 1 nach 2, $42{,}68\\,\\mathrm{kJ/kg}$\n\nProbe: $91{,}16 + 42{,}68 = 133{,}84$."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "Das ganze Diagramm. In SoSe 2024 gab es dafür 4 von 25 Punkten, bevor irgendetwas gerechnet war.\n\nTypische Fehler: 3 → 4 und 6 → 1 verschieden lang, Isobaren nicht beschriftet, Punkt 1 auf der Taulinie."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Eine Kette, vier Diagramme",
+     "aufgabe": "Ein starrer Tank enthält flüssiges und dampfförmiges Propen. Die Gesamtdichte ist größer als die kritische Dichte. Es passiert nacheinander:\n\n**1 → 2:** Ventil zu, der Tank kühlt ab (beide Phasen bleiben da).\n\n**2 → 3:** Über ein Bodenventil wird langsam Flüssigkeit entnommen, $T$ bleibt konstant, bis gerade nur noch Sattdampf im Tank ist.\n\n**3 → 4:** Ventil zu, der Tank erwärmt sich wieder.\n\nEs geht nur um den Verlauf, du brauchst keine Zahlen.\n\n*Gesamt: 10 P*\n\n**a)** Beschreibe jeden der drei Schritte in den Diagrammen T,ρ, p,v, T,s und log p,h: senkrecht, waagerecht oder schräg, und in welche Richtung? Am besten als Tabelle mit 12 Feldern. (6 P)\n\n**b)** Zeichne den ganzen Verlauf in ein T,s- und in ein log p,h-Diagramm mit Siede- und Taulinie. (4 P)",
+     "ergebnis": "a) Isochore: in T,ρ und p,v senkrecht, in T,s und log p,h schräg. Entnahme: überall waagerecht, in T,ρ nach links, sonst nach rechts · b) Skizze siehe Lösungsweg",
+     "loesung": [
+      {
+       "titel": "a) Erst klären: Was bleibt gleich?",
+       "text": "- **1 → 2 und 3 → 4:** Ventil zu, Tank starr. $\\rho$ und $v$ bleiben. Das sind Isochoren.\n- **2 → 3:** $T$ bleibt. Beide Phasen sind bis zum Schluss da, also bleibt auch $p$. Die Masse im Tank sinkt, $\\rho$ fällt, $v$ steigt.\n\nDas Diagramm zeigt immer Werte **pro Kilogramm Tankinhalt**. Der Inhalt wird bei der Entnahme dampfiger, also steigen $x$, $v$, $h$ und $s$."
+      },
+      {
+       "titel": "a) Tabelle",
+       "text": "| Bild | 1 → 2 | 2 → 3 | 3 → 4 |\n|---|---|---|---|\n| T,ρ | senkrecht runter | waagerecht links | senkrecht hoch |\n| p,v | senkrecht runter | waagerecht rechts | senkrecht hoch |\n| T,s | schräg links runter | waagerecht rechts | steil rechts hoch |\n| log p,h | schräg links runter | waagerecht rechts | schräg rechts hoch |\n\n**Warum schräg in T,s?** Beim Abkühlen geht Wärme hinaus und nimmt Entropie mit, $s$ sinkt. Beim Erwärmen umgekehrt.\n\n**Warum in T,ρ nach links, sonst nach rechts?** Weniger Masse im selben Volumen heißt kleinere Dichte, aber größeres spezifisches Volumen.\n\n**Log p,h:** Senkrecht ist dort nur $h$ = konstant, also die Drossel. Eine Isochore ist das nicht."
+      },
+      {
+       "titel": "b) Alle vier Bilder zum Vergleich",
+       "text": "![Dieselbe Prozesskette in vier Diagrammen](img/TK20-06.svg)\n\nGefragt waren die unteren beiden. Achte auf drei Stellen:\n\n- Punkt 3 liegt **auf** der Taulinie, in T,ρ also auf der linken Linie.\n- 1 und 2 liegen nahe an der Siedelinie, denn der Tank ist ziemlich voll und $x$ klein.\n- 3 → 4 liegt ganz im Einphasengebiet: Der Sattdampf wird beim Erwärmen überhitzt. Er kondensiert nicht."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "Die ganze Aufgabe. So eine Skizze kostet zwei Minuten und bringt in der Klausur 4 P.\n\nTypische Fehler: T,s wie p,v zeichnen (senkrecht), in T,ρ Siede- und Taulinie vertauschen, Punkt 3 mitten im Nassdampfgebiet."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Rückwärts: Bild gegeben, η_sT gesucht",
+     "aufgabe": "Von einem Kraftwerk mit Wasser ist nur dieses T,s-Diagramm erhalten. Abgelesen wurden $T_3 = 450\\,{}^{\\circ}\\mathrm{C}$, $s_3 = 6{,}939$ und $s_4 = 7{,}51\\,\\mathrm{kJ/(kg\\,K)}$. Die Pumpe ist vernachlässigt, deshalb fallen 1 und 2 zusammen.\n\n![T,s-Diagramm eines Kreisprozesses mit Wasser](img/TK20-07a.svg)\n\n*Gesamt: 10 P*\n\n**a)** Welche Bauteile gehören zu den Linien 2 → 3, 3 → 4 und 4 → 1? In welche Richtung fließt dort jeweils Energie, und woran siehst du, dass die Turbine nicht reversibel arbeitet? (2,5 P)\n\n**b)** Bestimme den Dampfgehalt und die spezifische Enthalpie im Zustand 4. (2 P)\n\n**c)** Berechne den isentropen Wirkungsgrad der Turbine. (2,5 P)\n\n**d)** Berechne die Mitteltemperatur der Wärmezufuhr und zeichne sie so ein, dass ein flächengleiches Rechteck entsteht. (2 P)\n\n**e)** Jemand liest die Nutzarbeit als Fläche des Umlaufs 1-2-3-4-1 ab. Ist das hier erlaubt? (1 P)\n\n**Stoffdaten Wasser** bei 0,1 bar ($T_s = 45{,}8\\,{}^{\\circ}\\mathrm{C}$): $h' = 191{,}8$, $h'' = 2583{,}9\\,\\mathrm{kJ/kg}$, $s' = 0{,}649$, $s'' = 8{,}149\\,\\mathrm{kJ/(kg\\,K)}$\n\nBei 40 bar:\n\n| T in °C | h in kJ/kg | s in kJ/(kg K) |\n|---|---|---|\n| 400 | 3214,5 | 6,771 |\n| 425 | 3273,2 | 6,857 |\n| 450 | 3331,2 | 6,939 |\n| 475 | 3388,7 | 7,017 |",
+     "ergebnis": "a) Dampferzeuger, Turbine, Kondensator; $s_4 > s_3$ · b) $x_4 = 0{,}9148$, $h_4 = 2380{,}1\\,\\mathrm{kJ/kg}$ · c) $\\eta_{sT} = 0{,}839$ · d) $T_m = 499{,}1\\,\\mathrm{K}$ · e) Nein",
+     "loesung": [
+      {
+       "titel": "a) Linien benennen",
+       "text": "- **2 → 3 Dampferzeuger:** auf einer Isobaren (40 bar) vorwärmen, verdampfen, überhitzen. Die Linie läuft nach rechts, es geht Wärme **hinein**.\n- **3 → 4 Turbine:** von hohem zu niedrigem Druck, Arbeit geht **hinaus**.\n- **4 → 1 Kondensator:** waagerecht nach links bis zur Siedelinie, Wärme geht **hinaus**.\n\nEine ideale adiabate Turbine liefe senkrecht nach unten. Hier rückt 4 nach rechts, $s_4 > s_3$. Es fließt keine Wärme, also ist die Entropie in der Turbine entstanden: $s_{irr} = 7{,}51 - 6{,}939 = 0{,}571\\,\\mathrm{kJ/(kg\\,K)}$."
+      },
+      {
+       "titel": "b) Zustand 4 aus der Entropie",
+       "text": "4 liegt zwischen SL und TL bei 0,1 bar. $s_4$ ist abgelesen:\n\n$$x_4 = \\frac{7{,}51 - 0{,}649}{8{,}149 - 0{,}649} = 0{,}9148$$\n\n$$\\begin{aligned} h_4 &= 191{,}8 + 0{,}9148\\cdot(2583{,}9 - 191{,}8) \\\\ &= 2380{,}1\\,\\mathrm{kJ/kg} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Rückwärts zum Wirkungsgrad",
+       "text": "Vergleich mit der idealen Turbine bei gleichem Enddruck, $s_{4s} = s_3 = 6{,}939$:\n\n$$x_{4s} = \\frac{6{,}939 - 0{,}649}{8{,}149 - 0{,}649} = 0{,}8387$$\n\n$$\\begin{aligned} h_{4s} &= 191{,}8 + 0{,}8387\\cdot(2583{,}9 - 191{,}8) \\\\ &= 2198{,}1\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\nAus der Tabelle: $h_3 = 3331{,}2\\,\\mathrm{kJ/kg}$ (450 °C, 40 bar).\n\n$$\\eta_{sT} = \\frac{h_3 - h_4}{h_3 - h_{4s}} = \\frac{951{,}1}{1133{,}1} = 0{,}839$$\n\nProbe: kleiner als 1. Üblich sind 0,8 bis 0,9."
+      },
+      {
+       "titel": "d) Mitteltemperatur",
+       "text": "Zufuhr von 2 (= 1, siedendes Wasser bei 0,1 bar) bis 3 bei konstantem Druck:\n\n$$\\begin{aligned} T_m &= \\frac{h_3 - h_2}{s_3 - s_2} = \\frac{3331{,}2 - 191{,}8}{6{,}939 - 0{,}649} \\\\ &= 499{,}1\\,\\mathrm{K} \\end{aligned}$$\n\n![Lösung mit Mitteltemperatur und Punkt 4s](img/TK20-07b.svg)\n\nDas sind $226\\,{}^{\\circ}\\mathrm{C}$, weit unter den 450 °C des Frischdampfs. Das graue Rechteck (bis 0 K gedacht) ist so groß wie die Fläche unter der Kurve 2 → 3."
+      },
+      {
+       "titel": "e) Fläche und Arbeit",
+       "text": "Nein. Die Regel „Fläche im T,s-Diagramm ist Wärme“ gilt nur für **reversible** Linien. Unter der Turbinenlinie 3 → 4 liegt eine Fläche, obwohl keine Wärme fließt. Das ist Reibung.\n\nRichtig ist die Bilanz: $|w| = h_3 - h_4 = 951{,}1\\,\\mathrm{kJ/kg}$, also $\\eta_{th} = 951{,}1/3139{,}4 = 0{,}303$. Die eingeschlossene Fläche wäre größer als diese Arbeit."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "a) und e) sind reine Textpunkte. $T_m$ in d) braucht nur Zustand 1 und 3, nicht die Turbine.\n\nTypischer Fehler: $\\eta_{sT}$ aus den Entropien oder den $x$-Werten bilden statt aus $h$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "log p,log v: Isotherme als Gerade",
+     "aufgabe": "Ein Stahlfass ($V = 0{,}21\\,\\mathrm{m^3}$) wird offen mit Dampf gefüllt, bis es nur noch Sattdampf von 100 °C enthält. Dann wird es verschlossen (Zustand 1) und kühlt auf 20 °C ab (Zustand 2). Außen herrschen 1,013 bar.\n\n*Gesamt: 10 P*\n\n**a)** Berechne v₁ und den Dampfgehalt x₂. Wie viel Gramm Wasser sind kondensiert? (3 P)\n\n**b)** Welche Kraft drückt auf den Deckel (Durchmesser 0,60 m)? (1,5 P)\n\n**c)** Zeige: In einem Diagramm mit log p über log v ist die Isotherme eines idealen Gases eine Gerade mit der Steigung −1. Welche Steigung hat eine Isentrope? (2 P)\n\n**d)** Prüfe die Steigung mit zwei Messpunkten für Wasserdampf bei 20 °C: 0,01 bar mit $v = 135{,}2\\,\\mathrm{m^3/kg}$ und 0,02 bar mit $v = 67{,}6\\,\\mathrm{m^3/kg}$. (1 P)\n\n**e)** Skizziere ein log p,log v-Diagramm mit Siede- und Taulinie, der Isotherme 20 °C in allen drei Gebieten und der Zustandsänderung 1 → 2. (2,5 P)\n\n**Stoffdaten Wasser**\n\n| T in °C | p in bar | ρ′ in kg/m³ | ρ″ in kg/m³ |\n|---|---|---|---|\n| 10 | 0,01228 | 999,7 | 0,009407 |\n| 20 | 0,02339 | 998,2 | 0,01731 |\n| 30 | 0,04247 | 995,6 | 0,03042 |\n| 100 | 1,014 | 958,3 | 0,5982 |\n| 110 | 1,434 | 950,9 | 0,8269 |",
+     "ergebnis": "a) $v_1 = 1{,}672\\,\\mathrm{m^3/kg}$, $x_2 = 0{,}02893$, $122\\,\\mathrm{g}$ · b) $F = 28\\,\\mathrm{kN}$ · c) Isentrope: Steigung $-\\kappa$ · d) $-1{,}000$",
+     "loesung": [
+      {
+       "titel": "a) Isochor abkühlen",
+       "text": "Sattdampf bei 100 °C: $\\rho_1 = \\rho'' = 0{,}5982\\,\\mathrm{kg/m^3}$, also $v_1 = 1/\\rho_1 = 1{,}672\\,\\mathrm{m^3/kg}$. Das Fass ist zu, $v_2 = v_1$.\n\nBei 20 °C: $v'' = 1/0{,}01731 = 57{,}77$ und $v' = 0{,}001002\\,\\mathrm{m^3/kg}$.\n\n$$x_2 = \\frac{1{,}672 - 0{,}001002}{57{,}77 - 0{,}001002} = 0{,}02893$$\n\nMasse im Fass: $m = V\\rho_1 = 0{,}1256\\,\\mathrm{kg}$. Flüssig davon:\n\n$$\\begin{aligned} m'_2 &= (1 - 0{,}02893)\\cdot 0{,}1256\\,\\mathrm{kg} \\\\ &= 122\\,\\mathrm{g} \\end{aligned}$$\n\nFast alles ist kondensiert. Das Wasser nimmt kaum Platz weg, der Rest des Fasses ist fast ein Vakuum."
+      },
+      {
+       "titel": "b) Kraft auf den Deckel",
+       "text": "Innen herrscht nur noch der Dampfdruck bei 20 °C, $p_2 = 0{,}02339\\,\\mathrm{bar}$ (aus der Tabelle, nicht mit dem Gasgesetz).\n\n$$\\Delta p = 1{,}013 - 0{,}02339 = 0{,}99\\,\\mathrm{bar}$$\n\n$$\\begin{aligned} F &= \\Delta p\\,A \\\\ &= 0{,}99\\cdot 10^5\\,\\mathrm{Pa}\\cdot 0{,}2827\\,\\mathrm{m^2} \\\\ &= 28\\,\\mathrm{kN} \\end{aligned}$$\n\nDas ist das Gewicht von fast drei Tonnen. Deshalb implodieren solche Fässer."
+      },
+      {
+       "titel": "c) Steigung mit Logarithmen",
+       "text": "Isotherme, ideales Gas: $p\\,v = R\\,T = C$. Auf beiden Seiten logarithmieren, aus dem Produkt wird eine Summe:\n\n$$\\log p + \\log v = \\log C$$\n\n$$\\log p = \\log C - \\log v$$\n\nDas ist eine Geradengleichung $y = b - x$ mit $y = \\log p$ und $x = \\log v$, also Steigung $-1$.\n\nIsentrope: $p\\,v^{\\kappa} = C$. Der Exponent kommt als Faktor nach vorn:\n\n$$\\log p = \\log C - \\kappa\\,\\log v$$\n\nSteigung $-\\kappa$. Auch hier ist die Isentrope steiler als die Isotherme. Eine Polytrope hat die Steigung $-n$."
+      },
+      {
+       "titel": "d) Probe mit Zahlen",
+       "text": "$$\\frac{\\log(0{,}02/0{,}01)}{\\log(67{,}6/135{,}2)} = -1{,}000$$\n\nDoppelter Druck, halbes Volumen. Wasserdampf ist bei so kleinem Druck praktisch ein ideales Gas."
+      },
+      {
+       "titel": "e) log p,log v-Diagramm",
+       "text": "![log p,log v-Diagramm mit Isotherme und Isochore](img/TK20-08.svg)\n\nEs sieht aus wie das p,v-Diagramm, nur auseinandergezogen:\n\n- Siedelinie links, sehr steil. Taulinie rechts, schräg. Oben der kritische Punkt.\n- Isotherme: links in der Flüssigkeit fast senkrecht, im Nassdampf waagerecht, rechts im Gas eine Gerade mit Steigung −1.\n- 1 **auf** der Taulinie, 1 → 2 senkrecht nach unten, weil $v$ fest ist. 2 liegt auf dem waagerechten Stück der Isotherme 20 °C."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "c) ist reine Mathematik: logarithmieren, umstellen, Steigung ablesen. $p_2$ steht in der Tabelle, damit geht b) komplett.\n\nTypischer Fehler: $p_2$ mit $p_1 T_2/T_1$ rechnen. Dann bliebe es bei fast 0,8 bar, und kein Fass würde einknicken."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "CO₂ bis überkritisch in zwei Bildern",
+     "aufgabe": "Eine Kohlendioxidflasche wird bei $T_1 = 5\\,{}^{\\circ}\\mathrm{C}$ so gefüllt, dass die Gesamtdichte $\\rho = 750\\,\\mathrm{kg/m^3}$ beträgt (Zustand 1). Im Lieferwagen erwärmt sie sich. Im Zustand 2 verschwindet der letzte Rest Dampf, im Zustand 3 sind $T_3 = 50\\,{}^{\\circ}\\mathrm{C}$ erreicht.\n\n*Gesamt: 10 P*\n\n**a)** Bestimme p₁, x₁ und h₁. (2,5 P)\n\n**b)** Bei welcher Temperatur und welchem Druck liegt Zustand 2? (2 P)\n\n**c)** Bestimme den Druck und die spezifische Enthalpie im Zustand 3. (1,5 P)\n\n**d)** Ist das Kohlendioxid im Zustand 3 flüssig oder gasförmig? Begründe. (1 P)\n\n**e)** Zeichne 1 → 2 → 3 in ein T,ρ- und in ein log p,h-Diagramm, jeweils mit kritischem Punkt. (3 P)\n\n**Stoffdaten CO₂** (kritisch: $T_c = 31{,}0\\,{}^{\\circ}\\mathrm{C}$, $p_c = 73{,}8\\,\\mathrm{bar}$, $\\rho_c = 467{,}6\\,\\mathrm{kg/m^3}$)\n\n| T in °C | p in bar | ρ′ in kg/m³ | ρ″ in kg/m³ |\n|---|---|---|---|\n| 0 | 34,85 | 927,4 | 97,65 |\n| 5 | 39,69 | 896,0 | 114,6 |\n| 10 | 45,02 | 861,1 | 135,2 |\n| 15 | 50,87 | 821,2 | 160,7 |\n| 20 | 57,29 | 773,4 | 194,2 |\n| 25 | 64,34 | 710,5 | 242,7 |\n\n| T in °C | h′ in kJ/kg | h″ in kJ/kg |\n|---|---|---|\n| 0 | 200,00 | 430,89 |\n| 5 | 212,50 | 427,48 |\n| 10 | 225,73 | 422,88 |\n| 15 | 239,99 | 416,64 |\n| 20 | 255,87 | 407,87 |\n| 25 | 274,78 | 394,43 |\n\nEinphasig bei 50 °C:\n\n| p in bar | ρ in kg/m³ | h in kJ/kg |\n|---|---|---|\n| 140 | 672,2 | 319,07 |\n| 160 | 722,1 | 310,07 |\n| 180 | 757,1 | 304,27 |\n| 200 | 784,3 | 300,13 |",
+     "ergebnis": "a) $p_1 = 39{,}69\\,\\mathrm{bar}$, $x_1 = 0{,}02855$, $h_1 = 218{,}64\\,\\mathrm{kJ/kg}$ · b) $T_2 = 21{,}9\\,{}^{\\circ}\\mathrm{C}$, $p_2 = 59{,}9\\,\\mathrm{bar}$ · c) $p_3 = 176\\,\\mathrm{bar}$, $h_3 = 305{,}4\\,\\mathrm{kJ/kg}$ · d) weder noch, überkritisch",
+     "loesung": [
+      {
+       "titel": "a) Zustand 1",
+       "text": "Die Dichte liegt zwischen $114{,}6$ und $896{,}0\\,\\mathrm{kg/m^3}$, also Nassdampf und $p_1 = 39{,}69\\,\\mathrm{bar}$.\n\n$$x_1 = \\frac{1/\\rho - 1/\\rho'_1}{1/\\rho''_1 - 1/\\rho'_1}$$\n\n$$x_1 = \\frac{1/750 - 1/896{,}0}{1/114{,}6 - 1/896{,}0} = 0{,}02855$$\n\n$$\\begin{aligned} h_1 &= h'_1 + x_1\\,(h''_1 - h'_1) \\\\ &= 212{,}50 + 0{,}02855\\cdot(427{,}48 - 212{,}50) \\\\ &= 218{,}64\\,\\mathrm{kJ/kg} \\end{aligned}$$"
+      },
+      {
+       "titel": "b) Letzter Dampf weg",
+       "text": "$\\rho > \\rho_c$, also füllt am Ende die Flüssigkeit alles aus: Siedelinie, $\\rho'(T) = 750$. Zwischen 20 °C und 25 °C:\n\n$$\\alpha = \\frac{750 - 773{,}4}{710{,}5 - 773{,}4} = 0{,}3720$$\n\n$$T_2 = 20 + 0{,}3720\\cdot 5 = 21{,}9\\,{}^{\\circ}\\mathrm{C}$$\n\n$$\\begin{aligned} p_2 &= 57{,}29 + 0{,}3720\\cdot(64{,}34 - 57{,}29) \\\\ &= 59{,}9\\,\\mathrm{bar} \\end{aligned}$$\n\nSchon an einem warmen Frühlingstag ist die Flasche also randvoll flüssig."
+      },
+      {
+       "titel": "c) Zustand 3 aus T und ρ",
+       "text": "50 °C ist mehr als $T_c$. Eine Sättigungszeile gibt es dort nicht. Du kennst aber $T_3$ und $\\rho$ und suchst in der einphasigen Tabelle:\n\n$$\\alpha = \\frac{750 - 722{,}1}{757{,}1 - 722{,}1} = 0{,}7971$$\n\n$$p_3 = 160 + 0{,}7971\\cdot 20 = 176\\,\\mathrm{bar}$$\n\n$$\\begin{aligned} h_3 &= 310{,}07 + 0{,}7971\\cdot(304{,}27 - 310{,}07) \\\\ &= 305{,}4\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\nDer Druck hat sich gegenüber Zustand 1 mehr als vervierfacht."
+      },
+      {
+       "titel": "d) Flüssig oder gasförmig?",
+       "text": "Weder noch. $T_3 > T_c$ und $p_3 > p_c$, das Fluid ist **überkritisch**. Es gibt keine Oberfläche und keinen Unterschied zwischen Flüssigkeit und Gas mehr.\n\nBeim Erwärmen von 2 nach 3 passiert dabei nichts Sprunghaftes. Die Flüssigkeit geht stetig in das überkritische Fluid über."
+      },
+      {
+       "titel": "e) Beide Diagramme",
+       "text": "![Isochore über den kritischen Punkt hinaus in T,ρ und log p,h](img/TK20-09.svg)\n\n**T,ρ (oben):** eine Senkrechte rechts von $\\rho_c$. 2 liegt auf der Siedelinie (rechte Seite), 3 über der Glocke.\n\n**log p,h (unten):** im Nassdampf schräg, danach steil nach oben über den kritischen Druck hinaus. 3 liegt oberhalb der Glocke auf der Isotherme 50 °C. Überkritische Isothermen haben kein waagerechtes Stück mehr. Je näher an $T_c$, desto stärker ist noch der Knick."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "d) und beide Skizzen. Für b) reicht die Tabelle.\n\nTypischer Fehler: für 50 °C einen Dampfdruck suchen oder das Gasgesetz benutzen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Drossel, Turbine, Behälter: h, s, v",
+     "aufgabe": "Siedendes Propan bei 40 °C (Zustand 1) wird auf 5 °C gebracht. Dafür gibt es drei Wege:\n\n- **D:** Es strömt durch eine adiabate Drossel.\n- **T:** Es strömt durch eine reversible adiabate Turbine.\n- **B:** Es ist in einem starren, geschlossenen Behälter eingesperrt und wird gekühlt.\n\nIn allen drei Fällen ist das Propan danach Nassdampf von 5 °C.\n\n*Gesamt: 10 P*\n\n**a)** Welche Größe bleibt auf jedem Weg gleich? Berechne die Dampfgehalte am Ende. (4,5 P)\n\n**b)** Wie viel Arbeit je kg liefert die Turbine, wie viel Wärme je kg gibt der Behälter ab? (2 P)\n\n**c)** Zeichne alle drei Wege in ein T,s- und in ein log p,h-Diagramm. (3,5 P)\n\n**Stoffdaten Propan**\n\n| T in °C | p in bar | ρ′ in kg/m³ | ρ″ in kg/m³ |\n|---|---|---|---|\n| 0 | 4,745 | 528,6 | 10,35 |\n| 5 | 5,511 | 521,8 | 11,97 |\n| 10 | 6,366 | 514,7 | 13,78 |\n| 35 | 12,18 | 476,1 | 26,62 |\n| 40 | 13,69 | 467,5 | 30,16 |\n| 45 | 15,34 | 458,4 | 34,15 |\n\n| T in °C | h′ in kJ/kg | h″ in kJ/kg | s′ in kJ/(kg K) | s″ in kJ/(kg K) |\n|---|---|---|---|---|\n| 0 | 200,00 | 574,87 | 1,0000 | 2,3724 |\n| 5 | 212,60 | 580,33 | 1,0452 | 2,3672 |\n| 10 | 225,40 | 585,67 | 1,0902 | 2,3626 |\n| 35 | 292,84 | 610,01 | 1,3143 | 2,3436 |\n| 40 | 307,15 | 614,21 | 1,3594 | 2,3399 |\n| 45 | 321,79 | 618,12 | 1,4046 | 2,3360 |",
+     "ergebnis": "a) $x_D = 0{,}2571$, $x_T = 0{,}2377$, $x_B = 0{,}00273$ · b) $|w_t| = 7{,}1\\,\\mathrm{kJ/kg}$, $q = -91{,}8\\,\\mathrm{kJ/kg}$",
+     "loesung": [
+      {
+       "titel": "a) Was bleibt gleich?",
+       "text": "- Drossel: keine Wärme, keine Arbeit, also $h$ = konstant.\n- Reversible adiabate Turbine: $s$ = konstant.\n- Starrer, geschlossener Behälter: $v$ = konstant (und $\\rho$).\n\nIn allen drei Fällen startest du mit dem Wert auf der Siedelinie bei 40 °C und setzt ihn in die Zeile 5 °C ein:\n\n$$\\begin{aligned} x_D &= \\frac{h'_{40} - h'_5}{h''_5 - h'_5} = \\frac{307{,}15 - 212{,}60}{580{,}33 - 212{,}60} \\\\ &= 0{,}2571 \\end{aligned}$$\n\n$$\\begin{aligned} x_T &= \\frac{s'_{40} - s'_5}{s''_5 - s'_5} = \\frac{1{,}3594 - 1{,}0452}{2{,}3672 - 1{,}0452} \\\\ &= 0{,}2377 \\end{aligned}$$\n\nFür den Behälter mit $v = 1/\\rho$:\n\n$$x_B = \\frac{1/467{,}5 - 1/521{,}8}{1/11{,}97 - 1/521{,}8} = 0{,}00273$$\n\nDrossel und Turbine liegen dicht beieinander, der Behälter ganz woanders: Dort ist kein Platz, in den etwas verdampfen könnte."
+      },
+      {
+       "titel": "b) Arbeit der Turbine",
+       "text": "$$\\begin{aligned} h_T &= 212{,}60 + 0{,}2377\\cdot(580{,}33 - 212{,}60) \\\\ &= 300{,}01\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\n$$\\begin{aligned} |w_t| &= h_1 - h_T = 307{,}15 - 300{,}01 \\\\ &= 7{,}1\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\nDas ist wenig. Deshalb lohnt sich statt der Drossel in der Wärmepumpe meist keine Turbine."
+      },
+      {
+       "titel": "b) Wärme des Behälters",
+       "text": "Isochor, also $q = \\Delta u = \\Delta h - v\\,\\Delta p$:\n\n$$\\begin{aligned} h_B &= 212{,}60 + 0{,}00273\\cdot(580{,}33 - 212{,}60) \\\\ &= 213{,}60\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\n$$\\begin{aligned} \\Delta h &= 213{,}60 - 307{,}15 \\\\ &= -93{,}55\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\n$$\\begin{aligned} v\\,\\Delta p &= 0{,}0021390\\cdot(5{,}511 - 13{,}69)\\cdot 100 \\\\ &= -1{,}75\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\n$$\\begin{aligned} q &= -93{,}55 - (-1{,}75) \\\\ &= -91{,}8\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\nDer Faktor 100 macht aus $\\,\\mathrm{bar\\,m^3/kg}$ die Einheit $\\,\\mathrm{kJ/kg}$."
+      },
+      {
+       "titel": "c) Beide Diagramme",
+       "text": "![Drossel, Turbine und Behälter in T,s und log p,h](img/TK20-10.svg)\n\n| Weg | T,s | log p,h |\n|---|---|---|\n| D, h fest | nach rechts unten | **senkrecht** |\n| T, s fest | **senkrecht** | leicht nach links unten |\n| B, v fest | nach links unten | weit nach links unten |\n\nJede Linie ist dort senkrecht, wo ihre konstante Größe auf der waagerechten Achse steht. Alle enden auf derselben Waagerechten (5 °C und $5{,}511\\,\\mathrm{bar}$)."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "Die drei konstanten Größen und beide Skizzen. Die drei $x$ hängen nicht voneinander ab: Wenn eines klemmt, rechne die anderen.\n\nTypischer Fehler: beim Behälter $h$ oder $x$ konstant lassen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TK22",
+   "titel": "Tank komplett mit Diagramm",
+   "gruppe": "Klausurtechnik",
+   "info": "wie TUB 2020, Paderborn 2017/18",
+   "rezept": "TR11",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "T,s mit Zahlen, Heizwert, Portionen",
+     "aufgabe": "Ein Imbisswagen kocht mit Propan aus einer Großflasche. Die Flasche ist vereinfacht ein stehender Zylinder mit $V = 0{,}079\\,\\mathrm{m^3}$ und dem Innendurchmesser $d = 0{,}30\\,\\mathrm{m}$. Morgens enthält sie $m_1 = 33\\,\\mathrm{kg}$ Propan bei $T_1 = 10\\,{}^{\\circ}\\mathrm{C}$ (Zustand 1). Bis zum Mittag erwärmt sie sich bei geschlossenem Ventil auf $T_2 = 25\\,{}^{\\circ}\\mathrm{C}$ (Zustand 2). Danach wird bei 25 °C langsam **Dampf** entnommen, bis gerade kein flüssiges Propan mehr in der Flasche ist (Zustand 3).\n\n*Gesamt: 20 P*\n\n**a)** Zeige, dass im Zustand 1 Flüssigkeit und Dampf vorliegen. Wie groß ist der Druck? (2 P)\n\n**b)** Wie viele Zentimeter hoch steht die Flüssigkeit im Zustand 1? (3 P)\n\n**c)** Welcher Druck herrscht im Zustand 2, und welche Wärme nimmt das Propan von 1 nach 2 auf? (4 P)\n\n**d)** Wie viele Portionen kann der Wagen mit der Entnahme 2 → 3 braten? Nur 35 % der Brennerwärme (Heizwert $H_u = 46\\,400\\,\\mathrm{kJ/kg}$) kommen an der Gussplatte an. Die Platte ($22\\,\\mathrm{kg}$, $c = 0{,}50\\,\\mathrm{kJ/(kg\\,K)}$) muss einmal von 10 °C auf 240 °C erhitzt werden. Jede Portion braucht 360 kJ. (4,5 P)\n\n**e)** Berechne s₁, s₂ und s₃ und trage die drei Zustände und beide Zustandsänderungen in das T,s-Diagramm ein. (5 P)\n\n![Leeres T,s-Diagramm von Propan](img/TK22-01a.svg)\n\n**f)** Was wäre passiert, wenn die volle Flasche bei geschlossenem Ventil immer weiter erwärmt worden wäre? Begründe mit der Dichte. (1,5 P)\n\n**Stoffdaten Propan** (kritisch: $T_c = 96{,}7\\,{}^{\\circ}\\mathrm{C}$, $p_c = 42{,}5\\,\\mathrm{bar}$, $\\rho_c = 220{,}5\\,\\mathrm{kg/m^3}$)\n\n| T in °C | p in bar | ρ′ in kg/m³ | ρ″ in kg/m³ |\n|---|---|---|---|\n| 5 | 5,511 | 521,8 | 11,97 |\n| 10 | 6,366 | 514,7 | 13,78 |\n| 15 | 7,315 | 507,5 | 15,81 |\n| 20 | 8,365 | 500,1 | 18,08 |\n| 25 | 9,521 | 492,4 | 20,62 |\n| 30 | 10,79 | 484,4 | 23,45 |\n\n| T in °C | h′ in kJ/kg | h″ in kJ/kg | s′ in kJ/(kg K) | s″ in kJ/(kg K) |\n|---|---|---|---|---|\n| 5 | 212,60 | 580,33 | 1,0452 | 2,3672 |\n| 10 | 225,40 | 585,67 | 1,0902 | 2,3626 |\n| 15 | 238,40 | 590,89 | 1,1351 | 2,3583 |\n| 20 | 251,64 | 595,95 | 1,1799 | 2,3544 |\n| 25 | 265,11 | 600,84 | 1,2247 | 2,3507 |\n| 30 | 278,83 | 605,54 | 1,2695 | 2,3471 |\n\n**Ersatzwert:** Falls d) die entnommene Masse fehlt, rechne mit $31{,}0\\,\\mathrm{kg}$ weiter.",
+     "ergebnis": "a) $p_1 = 6{,}366\\,\\mathrm{bar}$ · b) $90{,}1\\,\\mathrm{cm}$ · c) $p_2 = 9{,}521\\,\\mathrm{bar}$, $Q_{12} = 1295{,}9\\,\\mathrm{kJ}$ · d) 1408 Portionen · e) $s_1 = 1{,}098$, $s_2 = 1{,}233$, $s_3 = 2{,}351\\,\\mathrm{kJ/(kg\\,K)}$ · f) randvoll flüssig, Berstgefahr",
+     "loesung": [
+      {
+       "titel": "a) Nassdampf prüfen",
+       "text": "$$\\rho_1 = \\frac{m_1}{V} = \\frac{33}{0{,}079} = 417{,}72\\,\\mathrm{kg/m^3}$$\n\nDas liegt zwischen $\\rho'' = 13{,}78$ und $\\rho' = 514{,}7\\,\\mathrm{kg/m^3}$ bei 10 °C. Also sind beide Phasen da, und der Druck ist der Dampfdruck: $p_1 = 6{,}366\\,\\mathrm{bar}$ aus der Tabelle."
+      },
+      {
+       "titel": "b) Füllhöhe",
+       "text": "$$x_1 = \\frac{1/\\rho_1 - 1/\\rho'_1}{1/\\rho''_1 - 1/\\rho'_1}$$\n\n$$\\begin{aligned} x_1 &= \\frac{1/417{,}72 - 1/514{,}7}{1/13{,}78 - 1/514{,}7} \\\\ &= 0{,}006387 \\end{aligned}$$\n\n$$m'_1 = (1 - x_1)\\,m_1 = 32{,}789\\,\\mathrm{kg}$$\n\n$$V'_1 = \\frac{m'_1}{\\rho'_1} = \\frac{32{,}789}{514{,}7} = 0{,}06371\\,\\mathrm{m^3}$$\n\n$$A = \\frac{\\pi}{4}d^2 = 0{,}07069\\,\\mathrm{m^2}$$\n\n$$h = \\frac{V'_1}{A} = \\frac{0{,}06371}{0{,}07069}\\,\\mathrm{m} = 90{,}1\\,\\mathrm{cm}$$\n\nProbe: Die Flasche wäre $V/A = 1{,}118\\,\\mathrm{m}$ hoch, passt."
+      },
+      {
+       "titel": "c) Zustand 2",
+       "text": "Das Ventil ist zu, $\\rho_2 = \\rho_1$. Bei 25 °C liegt $\\rho$ immer noch zwischen 20,62 und 492,4, also wieder Dampfdruck: $p_2 = 9{,}521\\,\\mathrm{bar}$.\n\n$$x_2 = \\frac{1/\\rho_2 - 1/\\rho'_2}{1/\\rho''_2 - 1/\\rho'_2}$$\n\n$$\\begin{aligned} x_2 &= \\frac{1/417{,}72 - 1/492{,}4}{1/20{,}62 - 1/492{,}4} \\\\ &= 0{,}007814 \\end{aligned}$$\n\n$$\\begin{aligned} h_1 &= h'_1 + x_1\\,(h''_1 - h'_1) \\\\ &= 225{,}40 + 0{,}006387\\cdot(585{,}67 - 225{,}40) \\\\ &= 227{,}70\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\n$$\\begin{aligned} h_2 &= h'_2 + x_2\\,(h''_2 - h'_2) \\\\ &= 265{,}11 + 0{,}007814\\cdot(600{,}84 - 265{,}11) \\\\ &= 267{,}73\\,\\mathrm{kJ/kg} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Wärme isochor",
+       "text": "Starr und geschlossen: $W = 0$, $Q_{12} = m\\,(u_2 - u_1)$ mit $u = h - p/\\rho$.\n\n$$\\begin{aligned} h_2 - h_1 &= 267{,}73 - 227{,}70 \\\\ &= 40{,}03\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\n$$\\begin{aligned} \\frac{p_2 - p_1}{\\rho} &= \\frac{(9{,}521 - 6{,}366)\\cdot 100}{417{,}72} \\\\ &= 0{,}76\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\nDer Faktor 100 rechnet um: $1\\,\\mathrm{bar\\,m^3} = 100\\,\\mathrm{kJ}$.\n\n$$\\begin{aligned} Q_{12} &= m\\,\\big[(h_2 - h_1) - (p_2 - p_1)/\\rho\\big] \\\\ &= 33\\cdot(40{,}03 - 0{,}76) \\\\ &= 1295{,}9\\,\\mathrm{kJ} \\end{aligned}$$"
+      },
+      {
+       "titel": "d) Gas → Wärme → Portionen",
+       "text": "Am Ende ist die Flasche voll Sattdampf von 25 °C. Dieser Rest ist nicht nutzbar:\n\n$$\\begin{aligned} m_3 &= V\\,\\rho'' = 0{,}079\\cdot 20{,}62 \\\\ &= 1{,}629\\,\\mathrm{kg} \\end{aligned}$$\n\n$$\\Delta m = 33 - 1{,}629 = 31{,}37\\,\\mathrm{kg}$$\n\nWärme, die an der Platte ankommt:\n\n$$\\begin{aligned} Q_N &= 0{,}35\\cdot 31{,}37\\cdot 46\\,400\\,\\mathrm{kJ} \\\\ &= 509\\,450\\,\\mathrm{kJ} \\end{aligned}$$\n\nEinmal für die Platte, und zwar aus dem, was ankommt:\n\n$$\\begin{aligned} Q_P &= 22\\cdot 0{,}50\\cdot(240 - 10)\\,\\mathrm{kJ} \\\\ &= 2530\\,\\mathrm{kJ} \\end{aligned}$$\n\n$$N = \\frac{509\\,450 - 2530}{360} = 1408{,}1$$\n\nAbrunden: **1408 Portionen**. (Mit dem Ersatzwert 31,0 kg wären es 1391.)\n\nDie Platte macht nur rund ein halbes Prozent aus. Trotzdem gibt es für das Abziehen Punkte."
+      },
+      {
+       "titel": "e) Entropien",
+       "text": "Im Nassdampf mischt sich $s$ wie $h$:\n\n$$\\begin{aligned} s_1 &= s'_1 + x_1\\,(s''_1 - s'_1) \\\\ &= 1{,}0902 + 0{,}006387\\cdot(2{,}3626 - 1{,}0902) \\\\ &= 1{,}098\\,\\mathrm{kJ/(kg\\,K)} \\end{aligned}$$\n\n$$\\begin{aligned} s_2 &= s'_2 + x_2\\,(s''_2 - s'_2) \\\\ &= 1{,}2247 + 0{,}007814\\cdot(2{,}3507 - 1{,}2247) \\\\ &= 1{,}233\\,\\mathrm{kJ/(kg\\,K)} \\end{aligned}$$\n\nZustand 3 ist Sattdampf bei 25 °C: $s_3 = s'' = 2{,}351\\,\\mathrm{kJ/(kg\\,K)}$."
+      },
+      {
+       "titel": "e) T,s-Diagramm",
+       "text": "![Lösung im T,s-Diagramm](img/TK22-01b.svg)\n\n- **1 → 2:** nach rechts oben, ganz dicht an der Siedelinie, denn $x$ ist winzig. Nicht senkrecht: Es kommt Wärme hinein, $s$ steigt.\n- **2 → 3:** waagerecht bei 25 °C bis **auf** die Taulinie. $T$ und $p$ bleiben, der Inhalt wird pro Kilogramm immer dampfiger.\n\nDer Punkt beschreibt immer das, was **in der Flasche** ist. Das entnommene Gas liegt die ganze Zeit auf der Taulinie."
+      },
+      {
+       "titel": "f) Immer weiter erwärmen",
+       "text": "$\\rho = 417{,}72\\,\\mathrm{kg/m^3}$ ist größer als $\\rho_c = 220{,}5\\,\\mathrm{kg/m^3}$. Die Isochore trifft deshalb die **Siedelinie**: Die Flüssigkeit dehnt sich aus, bis sie die ganze Flasche füllt. Danach steigt der Druck schon bei wenigen Grad um viele bar, weil Flüssigkeit kaum nachgibt. Die Flasche kann platzen oder das Sicherheitsventil öffnet."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "a), beide Drücke, $m_3 = V\\rho''$, $Q_P$, $s_3$, die Form beider Linien in e) und f) hängen an nichts. Das sind rund 9 von 20 Punkten.\n\nHier kommen zusammen: Nassdampf, isochore Wärme, Entnahme, Verbrennungswärme und T,s-Diagramm."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "log p,h mit Berstdruck und Verbrauch",
+     "aufgabe": "Die Kartusche eines Lötbrenners enthält $m = 0{,}300\\,\\mathrm{kg}$ Isobutan. Bei 20 °C beträgt der Dampfgehalt $x_1 = 0{,}0012$ (Zustand 1). Die Kartusche verträgt einen Innendruck von $3{,}0\\,\\mathrm{N/mm^2}$.\n\n*Gesamt: 20 P*\n\n**a)** Welches Innenvolumen hat die Kartusche? Wie groß sind p₁ und h₁? (3,5 P)\n\n**b)** Die verschlossene Kartusche wird erwärmt. Bei welcher Temperatur und welchem Druck ist sie randvoll mit Flüssigkeit (Zustand 2)? (3,5 P)\n\n**c)** Bei welcher Temperatur wird der zulässige Druck erreicht (Zustand 3)? (3 P)\n\n**d)** Nun wird die Kartusche bei 20 °C ganz normal benutzt. Entnommen wird Dampf, bis nur noch Sattdampf darin ist (Zustand 4). Ein Lötvorgang dauert 90 s bei 1,2 kW Brennerleistung, der Heizwert beträgt 45 600 kJ/kg. Für wie viele Lötvorgänge reicht sie? (3,5 P)\n\n**e)** Zeichne ein log p,h-Diagramm mit Siede- und Taulinie, der Isotherme 20 °C, der Isobare des zulässigen Drucks und den Zustandsänderungen 1 → 2 → 3 sowie 1 → 4. (5 P)\n\n**f)** Warum zeigt ein Manometer an der Kartusche fast bis zum Schluss denselben Druck? (1,5 P)\n\n**Stoffdaten Isobutan** (kritisch: $T_c = 134{,}7\\,{}^{\\circ}\\mathrm{C}$, $p_c = 36{,}3\\,\\mathrm{bar}$, $\\rho_c = 225{,}5\\,\\mathrm{kg/m^3}$)\n\n| T in °C | p in bar | ρ′ in kg/m³ | ρ″ in kg/m³ |\n|---|---|---|---|\n| 10 | 2,206 | 568,9 | 5,867 |\n| 20 | 3,022 | 556,9 | 7,913 |\n| 30 | 4,047 | 544,3 | 10,48 |\n| 40 | 5,312 | 531,2 | 13,67 |\n| 50 | 6,849 | 517,4 | 17,60 |\n| 60 | 8,692 | 502,7 | 22,43 |\n\n| T in °C | h′ in kJ/kg | h″ in kJ/kg |\n|---|---|---|\n| 10 | 223,15 | 567,78 |\n| 20 | 246,88 | 581,21 |\n| 30 | 271,24 | 594,57 |\n| 40 | 296,28 | 607,80 |\n| 50 | 322,06 | 620,82 |\n| 60 | 348,66 | 633,53 |\n\nEinphasig bei 30 bar:\n\n| T in °C | ρ in kg/m³ | h in kJ/kg |\n|---|---|---|\n| 50 | 524,2 | 322,61 |\n| 55 | 517,3 | 335,54 |\n| 60 | 510,2 | 348,67 |\n| 65 | 502,9 | 362,01 |",
+     "ergebnis": "a) $V = 0{,}584\\,\\mathrm{L}$, $p_1 = 3{,}022\\,\\mathrm{bar}$, $h_1 = 247{,}28\\,\\mathrm{kJ/kg}$ · b) $T_2 = 52{,}2\\,{}^{\\circ}\\mathrm{C}$, $p_2 = 7{,}26\\,\\mathrm{bar}$ · c) $T_3 = 57{,}3\\,{}^{\\circ}\\mathrm{C}$ · d) 124 Lötvorgänge",
+     "loesung": [
+      {
+       "titel": "a) Volumen aus dem Dampfgehalt",
+       "text": "Hier läuft die Kette rückwärts: $x$ ist gegeben, $v$ gesucht. Mischen darfst du $v$, nicht $\\rho$:\n\n$$v_1 = \\frac{1}{\\rho'} + x_1\\left(\\frac{1}{\\rho''} - \\frac{1}{\\rho'}\\right)$$\n\n$$\\begin{aligned} v_1 &= \\frac{1}{556{,}9} + 0{,}0012\\left(\\frac{1}{7{,}913} - \\frac{1}{556{,}9}\\right) \\\\ &= 0{,}0019451\\,\\mathrm{m^3/kg} \\end{aligned}$$\n\n$$\\begin{aligned} V &= m\\,v_1 = 0{,}584\\cdot 10^{-3}\\,\\mathrm{m^3} \\\\ &= 0{,}584\\,\\mathrm{L} \\end{aligned}$$\n\nDruck aus der Tabelle: $p_1 = 3{,}022\\,\\mathrm{bar}$. Enthalpie:\n\n$$\\begin{aligned} h_1 &= h'_1 + x_1\\,(h''_1 - h'_1) \\\\ &= 246{,}88 + 0{,}0012\\cdot(581{,}21 - 246{,}88) \\\\ &= 247{,}28\\,\\mathrm{kJ/kg} \\end{aligned}$$"
+      },
+      {
+       "titel": "b) Randvoll mit Flüssigkeit",
+       "text": "Beim Erwärmen bleibt $\\rho = 1/v_1 = 514{,}1\\,\\mathrm{kg/m^3}$. Das ist größer als $\\rho_c$, also endet das Nassdampfgebiet auf der Siedelinie: $\\rho'(T) = 514{,}1$, zwischen 50 °C und 60 °C.\n\n$$\\alpha = \\frac{514{,}1 - 517{,}4}{502{,}7 - 517{,}4} = 0{,}2245$$\n\n$$T_2 = 50 + 0{,}2245\\cdot 10 = 52{,}2\\,{}^{\\circ}\\mathrm{C}$$\n\n$$\\begin{aligned} p_2 &= 6{,}849 + 0{,}2245\\cdot(8{,}692 - 6{,}849) \\\\ &= 7{,}26\\,\\mathrm{bar} \\end{aligned}$$\n\nFür die Zeichnung genauso $h_2 = h' = 328{,}0\\,\\mathrm{kJ/kg}$."
+      },
+      {
+       "titel": "c) Zulässiger Druck",
+       "text": "Zuerst die Einheit: $3{,}0\\,\\mathrm{N/mm^2} = 30\\,\\mathrm{bar}$.\n\nIm Zustand 3 gibt es nur noch Flüssigkeit. Gegeben sind $p_3 = 30\\,\\mathrm{bar}$ und das unveränderte $\\rho$. In der Tabelle für 30 bar suchst du die beiden Zeilen um 514,1:\n\n$$\\alpha = \\frac{514{,}1 - 517{,}3}{510{,}2 - 517{,}3} = 0{,}4507$$\n\n$$T_3 = 55 + 0{,}4507\\cdot 5 = 57{,}3\\,{}^{\\circ}\\mathrm{C}$$\n\nGenauso $h_3 = 341{,}5\\,\\mathrm{kJ/kg}$.\n\nVon 7,26 auf 30 bar sind es nur wenige Grad. Solange noch Dampf da war, stieg der Druck dagegen nur um gut 0,1 bar je Grad. Deshalb steht auf jeder Dose: nicht über 50 °C."
+      },
+      {
+       "titel": "d) Anzahl der Lötvorgänge",
+       "text": "Am Ende bleibt Sattdampf zurück:\n\n$$\\begin{aligned} m_4 &= V\\,\\rho'' = 0{,}584\\cdot 10^{-3}\\cdot 7{,}913\\,\\mathrm{kg} \\\\ &= 4{,}62\\,\\mathrm{g} \\end{aligned}$$\n\nNutzbar sind also $0{,}2954\\,\\mathrm{kg}$. Ein Lötvorgang braucht\n\n$$m_L = \\frac{P\\,t}{H_u} = \\frac{1{,}2\\cdot 90}{45\\,600}\\,\\mathrm{kg} = 2{,}368\\,\\mathrm{g}$$\n\n$$\\begin{aligned} N &= \\frac{295{,}4}{2{,}368} = 124{,}7\\; \\\\ &\\Rightarrow\\;\\text{124 Lötvorgänge} \\end{aligned}$$\n\nBrennerleistung ist schon die frei werdende Wärme. Ein Wirkungsgrad wäre nur nötig, wenn nach der Wärme am Werkstück gefragt wäre."
+      },
+      {
+       "titel": "e) log p,h-Diagramm",
+       "text": "![log p,h-Diagramm mit Isotherme, Isochore und Berstdruck](img/TK22-02.svg)\n\n- **Isotherme 20 °C:** links fast senkrecht, im Nassdampf waagerecht bei $3{,}022\\,\\mathrm{bar}$, rechts fast senkrecht nach unten.\n- **1 → 2 → 3 (Ventil zu):** schräg an der Siedelinie entlang, ab 2 steil nach oben bis zur Isobare 30 bar.\n- **1 → 4 (Entnahme bei 20 °C):** waagerecht nach rechts, auf der Isotherme, bis auf die Taulinie.\n\nPunkte gibt es für: 2 Achsen, SL, TL, Isotherme in drei Teilen, Isobare, 4 Zustände, 3 Linien."
+      },
+      {
+       "titel": "f) Konstanter Druck",
+       "text": "Solange noch ein Tropfen Flüssigkeit da ist, gehört zu 20 °C genau ein Druck, $3{,}022\\,\\mathrm{bar}$. Entnommener Dampf wird durch Verdampfen ersetzt. Erst wenn alles verdampft ist, fällt der Druck. Den Füllstand erkennst du deshalb am Gewicht, nicht am Manometer. (Bei schneller Entnahme kühlt die Kartusche ab, dann sinkt auch der Druck.)"
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "$p_1$, die Umrechnung N/mm², $m_L$, f) und das ganze Diagramm gehen ohne Vorergebnis, zusammen rund 8 P.\n\nHier kommen zusammen: Dampfgehalt rückwärts, Isochore bis ins Flüssige, Interpolation in zwei Tabellen, Heizwert, log p,h-Diagramm."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "log p,log v: entleeren, dann Implosion",
+     "aufgabe": "Ein starrer Dampfbehälter ($V = 0{,}80\\,\\mathrm{m^3}$) versorgt eine Reinigungsanlage. Am Anfang enthält er Wasser bei 4 bar, der Dampf nimmt 55 % des Volumens ein (Zustand 1). Es werden konstant $\\dot V = 0{,}30\\,\\mathrm{m^3/min}$ **Sattdampf** entnommen. Eine Heizung hält Druck und Temperatur konstant.\n\n*Gesamt: 20 P*\n\n**a)** Berechne die Masse und den Dampfgehalt im Zustand 1. (3 P)\n\n**b)** Welche Heizleistung ist nötig? Beachte, dass mehr verdampfen muss, als entnommen wird. (4,5 P)\n\n**c)** Nach wie vielen Stunden ist gerade kein flüssiges Wasser mehr im Behälter (Zustand 2)? (3 P)\n\n**d)** Jetzt fällt die Heizung aus. Das Ventil wird geschlossen, der Behälter kühlt auf 20 °C ab (Zustand 3). Berechne Druck und Dampfgehalt. (2,5 P)\n\n**e)** Der Behälter hält innen höchstens 0,60 bar Unterdruck gegenüber den 1,013 bar außen aus. Bei welcher Innentemperatur knickt er ein? (2,5 P)\n\n**f)** Skizziere ein log p,log v-Diagramm mit Siede- und Taulinie, den Isothermen zu Zustand 1 und 3 und den beiden Zustandsänderungen. Welche Steigung haben die Isothermen im Gasgebiet? (4,5 P)\n\n**Stoffdaten Wasser**\n\n| p in bar | T in °C | ρ′ in kg/m³ | ρ″ in kg/m³ |\n|---|---|---|---|\n| 3 | 133,52 | 931,8 | 1,651 |\n| 4 | 143,61 | 922,9 | 2,163 |\n| 5 | 151,83 | 915,3 | 2,668 |\n\nBei 4 bar: $h' = 604{,}65$, $h'' = 2738{,}05\\,\\mathrm{kJ/kg}$\n\n| T in °C | p in bar | ρ′ in kg/m³ | ρ″ in kg/m³ |\n|---|---|---|---|\n| 20 | 0,02339 | 998,2 | 0,01731 |\n| 60 | 0,1995 | 983,2 | 0,1304 |\n| 70 | 0,3120 | 977,7 | 0,1984 |\n| 80 | 0,4741 | 971,8 | 0,2937 |\n| 90 | 0,7018 | 965,3 | 0,4239 |",
+     "ergebnis": "a) $m_1 = 333{,}19\\,\\mathrm{kg}$, $x_1 = 0{,}002856$ · b) $\\dot Q = 23{,}13\\,\\mathrm{kW}$ · c) $8{,}52\\,\\mathrm{h}$ · d) $p_3 = 0{,}02339\\,\\mathrm{bar}$, $x_3 = 0{,}007986$ · e) $76{,}2\\,{}^{\\circ}\\mathrm{C}$ · f) Steigung −1",
+     "loesung": [
+      {
+       "titel": "a) Masse über die Volumenanteile",
+       "text": "Gegeben ist ein **Volumen**anteil, $\\omega_1 = 0{,}55$. Also erst beide Massen einzeln aus ihrem Volumen:\n\n$$\\begin{aligned} m'_1 &= (1 - \\omega_1)\\,V\\rho' \\\\ &= 0{,}45\\cdot 0{,}80\\cdot 922{,}9 = 332{,}24\\,\\mathrm{kg} \\end{aligned}$$\n\n$$\\begin{aligned} m''_1 &= \\omega_1\\,V\\rho'' = 0{,}55\\cdot 0{,}80\\cdot 2{,}163 \\\\ &= 0{,}9517\\,\\mathrm{kg} \\end{aligned}$$\n\n$$m_1 = 333{,}19\\,\\mathrm{kg}$$\n\n$$x_1 = \\frac{m''_1}{m_1} = 0{,}002856$$\n\nMehr als die Hälfte des Volumens ist Dampf, aber nur gut 0,2 % der Masse."
+      },
+      {
+       "titel": "b) Entnommener und verdampfter Strom",
+       "text": "Entnommen wird Sattdampf mit der Dichte $\\rho''$:\n\n$$\\begin{aligned} \\dot m &= \\rho''\\,\\dot V = 2{,}163\\cdot\\frac{0{,}30}{60} \\\\ &= 0{,}01081\\,\\mathrm{kg/s} \\end{aligned}$$\n\nVerdampft wird etwas mehr: Die verschwundene Flüssigkeit hinterlässt Platz, den auch noch Dampf füllen muss. Der neue Dampf ersetzt also zwei Volumina, das entnommene und das der verschwundenen Flüssigkeit:\n\n$$\\frac{\\dot m_{verd}}{\\rho''} = \\frac{\\dot m}{\\rho''} + \\frac{\\dot m_{verd}}{\\rho'}$$\n\nNach $\\dot m_{verd}$ umgestellt:\n\n$$\\begin{aligned} \\dot m_{verd} &= \\dot m\\,\\frac{\\rho'}{\\rho' - \\rho''} \\\\ &= 0{,}01081\\cdot\\frac{922{,}9}{922{,}9 - 2{,}163} \\\\ &= 0{,}01084\\,\\mathrm{kg/s} \\end{aligned}$$\n\nBei 4 bar ist der Unterschied winzig, weil $\\rho''$ gegen $\\rho'$ fast null ist. Nahe am kritischen Punkt wäre er groß."
+      },
+      {
+       "titel": "b) Heizleistung",
+       "text": "$T$ und $p$ sind konstant, also kostet nur das Verdampfen Wärme:\n\n$$\\begin{aligned} \\dot Q &= \\dot m_{verd}\\,(h'' - h') \\\\ &= 0{,}01084\\cdot(2738{,}05 - 604{,}65)\\,\\mathrm{kW} \\\\ &= 23{,}13\\,\\mathrm{kW} \\end{aligned}$$"
+      },
+      {
+       "titel": "c) Dauer",
+       "text": "Im Zustand 2 ist der Behälter voll Sattdampf von 4 bar:\n\n$$m_2 = V\\rho'' = 0{,}80\\cdot 2{,}163 = 1{,}730\\,\\mathrm{kg}$$\n\n$$\\begin{aligned} t &= \\frac{m_1 - m_2}{\\dot m} = \\frac{331{,}46}{0{,}01081}\\,\\mathrm{s} \\\\ &= 30\\,662\\,\\mathrm{s} = 8{,}52\\,\\mathrm{h} \\end{aligned}$$\n\nHier gehört der **entnommene** Strom hinein, nicht der verdampfte: Die Masse im Behälter sinkt um das, was hinausgeht."
+      },
+      {
+       "titel": "d) Abkühlen mit geschlossenem Ventil",
+       "text": "$\\rho$ bleibt auf dem Wert von Zustand 2, $\\rho_3 = 2{,}163\\,\\mathrm{kg/m^3}$. Bei 20 °C liegt das zwischen 0,01731 und 998,2, also Nassdampf: $p_3 = 0{,}02339\\,\\mathrm{bar}$ aus der Tabelle.\n\n$$x_3 = \\frac{1/\\rho - 1/\\rho'_3}{1/\\rho''_3 - 1/\\rho'_3}$$\n\n$$\\begin{aligned} x_3 &= \\frac{1/2{,}163 - 1/998{,}2}{1/0{,}01731 - 1/998{,}2} \\\\ &= 0{,}007986 \\end{aligned}$$\n\nÜber 99 % des Dampfs sind kondensiert."
+      },
+      {
+       "titel": "e) Wann knickt er ein?",
+       "text": "Kritisch ist der Innendruck\n\n$$p_{krit} = 1{,}013 - 0{,}60 = 0{,}413\\,\\mathrm{bar}$$\n\nInnen ist Nassdampf, also gehört dazu genau eine Temperatur. Zwischen 70 °C und 80 °C:\n\n$$\\alpha = \\frac{0{,}413 - 0{,}3120}{0{,}4741 - 0{,}3120} = 0{,}6231$$\n\n$$T = 70 + 0{,}6231\\cdot 10 = 76{,}2\\,{}^{\\circ}\\mathrm{C}$$\n\nDer Behälter versagt also lange bevor er kalt ist. Abhilfe: ein Belüftungsventil."
+      },
+      {
+       "titel": "f) log p,log v-Diagramm",
+       "text": "![log p,log v-Diagramm mit zwei Isothermen](img/TK22-03.svg)\n\n- **1 → 2:** waagerecht nach rechts bis **auf** die Taulinie. Masse geht hinaus, $v = V/m$ wächst auf rund das 190-Fache. Auf einer gewöhnlichen Achse könntest du das gar nicht zeichnen, deshalb logarithmisch.\n- **2 → 3:** senkrecht nach unten auf die Isotherme 20 °C.\n- **Isothermen:** links fast senkrecht, im Nassdampf waagerecht, im Gas eine Gerade. Aus $p\\,v = RT$ wird $\\log p = \\log(RT) - \\log v$, also Steigung $-1$. Die heißere liegt höher."
+      },
+      {
+       "titel": "Punkte ohne Vorergebnis",
+       "text": "Das Diagramm, $p_3$, $\\dot m$, $m_2$ und der kritische Druck in e) hängen an keinem Vorergebnis, zusammen rund 10 P.\n\nHier kommen zusammen: Volumenanteil und Massenanteil, Entnahme als Strom, isochores Abkühlen, Dampfdruck rückwärts, Logarithmen im Diagramm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TK21",
+   "titel": "Diagramm: Finde den Fehler",
+   "gruppe": "Klausurtechnik",
+   "info": "Diagramme: 9–13 P je TUB-Klausur",
+   "rezept": "TR15",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "T,ρ: Tank wird erwärmt",
+     "aufgabe": "Ein geschlossener, starrer Propantank mit $\\rho_1 > \\rho_c$ wird erwärmt, bis **gerade alles flüssig** ist (1 → 2). Jemand hat dazu dieses Diagramm abgegeben.\n\n![Fehlerhaftes T,ρ-Diagramm](img/TK21-01a.svg)\n\n*Gesamt: 4 P*\n\n**a)** Finde die vier Fehler und schreib zu jedem dazu, wie es richtig ist. (4 P)",
+     "ergebnis": "a) Achse ohne T; SL und TL vertauscht; Isochore nicht senkrecht; 2 nicht auf der Siedelinie",
+     "loesung": [
+      {
+       "titel": "a) Die vier Fehler",
+       "text": "1. **Die senkrechte Achse ist nicht beschriftet.** Dort gehört $T$ hin. Das kostet sofort einen halben Punkt.\n2. **Siede- und Taulinie sind vertauscht.** Flüssigkeit ist dichter, also gehört die Siedelinie (SL) nach **rechts**, die Taulinie (TL) nach links.\n3. **Die Linie 1 → 2 ist schräg.** Masse und Volumen bleiben, also bleibt $\\rho$. Im T,ρ-Diagramm ist das eine **Senkrechte**.\n4. **Punkt 2 liegt im Nassdampfgebiet.** „Gerade alles flüssig“ heißt $x = 0$, also genau **auf** der Siedelinie."
+      },
+      {
+       "titel": "a) So ist es richtig",
+       "text": "![Richtiges T,ρ-Diagramm](img/TK21-01b.svg)\n\nWeil $\\rho_1$ größer als $\\rho_c$ ist, trifft die Senkrechte die rechte Seite der Glocke. Wäre $\\rho_1 < \\rho_c$, träfe sie die Taulinie, und am Ende wäre alles Dampf."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "Im T,ρ-Diagramm: Ventil zu = senkrecht, $T$ konstant = waagerecht, flüssig ist rechts."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "T,s einer Wärmepumpe",
+     "aufgabe": "Wärmepumpe mit Propan: Verdampfung bei −5 °C, Überhitzung um 5 K (Zustand 1), adiabate Verdichtung mit $\\eta_{sV} = 0{,}75$ (Zustand 2), isobare Wärmeabgabe bis zur Siedelinie bei 45 °C (Zustand 3), adiabate Drossel (Zustand 4). 2s ist das Ende der reversiblen Verdichtung.\n\n![Fehlerhaftes T,s-Diagramm einer Wärmepumpe](img/TK21-02.svg)\n\n*Gesamt: 5 P*\n\n**a)** Finde vier Fehler im Diagramm und nenne jeweils den Grund. (4 P)\n\n**b)** Welcher dieser Fehler führt in der Rechnung zu einem falschen Dampfgehalt x₄? (1 P)",
+     "ergebnis": "a) 1 im Nassdampf; 2s nicht über 1 und 2 links; Isobare 2 → 3 schräg; Drossel senkrecht · b) die senkrechte Drossel",
+     "loesung": [
+      {
+       "titel": "a) Die vier Fehler",
+       "text": "1. **Zustand 1 liegt im Nassdampfgebiet.** Überhitzt heißt: rechts von der Taulinie, 5 K über der Verdampfungstemperatur.\n2. **2s liegt nicht senkrecht über 1.** Reversibel und adiabat heißt $s$ = konstant. Und der reale Punkt 2 muss **rechts** von 2s liegen, weil in der realen Verdichtung Entropie entsteht.\n3. **2 → 3 ist eine schräge Gerade quer durch das Gebiet.** Die Isobare fällt erst im Gas bis zur Taulinie auf 45 °C (enthitzen) und läuft dann **waagerecht** zur Siedelinie (kondensieren).\n4. **Die Drossel 3 → 4 ist senkrecht.** Das wäre eine ideale Turbine. Bei der Drossel bleibt $h$, und $s$ steigt: Die Linie geht nach **rechts** unten."
+      },
+      {
+       "titel": "a) So ist es richtig",
+       "text": "![Richtiges T,s-Diagramm der Wärmepumpe](img/TZ-wp-ts.svg)"
+      },
+      {
+       "titel": "b) Folge für die Rechnung",
+       "text": "Fehler 4. Wer die Drossel isentrop sieht, rechnet $x_4$ mit $s_4 = s_3$ und bekommt $0{,}32$. Richtig ist $h_4 = h_3$ und damit $x_4 = 0{,}35$. Im Verdampfer ist also weniger Flüssigkeit, und die Kälteleistung wäre zu groß ausgerechnet."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "T,s-Diagramm: Verdichtung ideal senkrecht, real nach rechts. Drossel nie senkrecht. Kondensator hat immer zwei Teile."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "log p,h mit innerem Wärmeübertrager",
+     "aufgabe": "Wärmepumpe mit innerem Wärmeübertrager: 1 → 2 reale Verdichtung, 2 → 3 Wärmeabgabe bis zur **Siedelinie**, 3 → 4 Abkühlung im inneren Wärmeübertrager, 4 → 5 Drossel, 5 → 6 Verdampfung bis zur Taulinie, 6 → 1 Überhitzung im inneren Wärmeübertrager.\n\n![Fehlerhaftes log p,h-Diagramm mit innerem Wärmeübertrager](img/TK21-03.svg)\n\n*Gesamt: 5 P*\n\n**a)** Im Bild stecken fünf Fehler oder Auslassungen. Finde sie und erkläre, wie es richtig ist. (5 P)",
+     "ergebnis": "a) 3 nicht auf der Siedelinie; 3→4 und 6→1 ungleich lang; Drossel schräg; 2 links von 2s; Isobaren ohne Druck",
+     "loesung": [
+      {
+       "titel": "a) Die fünf Fehler",
+       "text": "1. **Zustand 3 liegt im Nassdampfgebiet.** „Bis zur Siedelinie“ heißt genau **auf** die linke Linie.\n2. **3 → 4 ist viel länger als 6 → 1.** Beide Strecken gehören zum selben Übertrager mit demselben Massenstrom, also $h_3 - h_4 = h_1 - h_6$. Sie sind **gleich lang**.\n3. **Die Drossel 4 → 5 ist schräg.** $h$ bleibt konstant, im log p,h-Diagramm also **senkrecht**.\n4. **2 liegt links von 2s.** Die reale Verdichtung braucht mehr Arbeit, $h_2 > h_{2s}$, also liegt 2 **rechts**.\n5. **Die beiden Isobaren sind nicht beschriftet.** Verdampfungs- und Kondensationsdruck gehören an die Achse oder an die Linie. In SoSe 2024 waren sie ausdrücklich verlangt."
+      },
+      {
+       "titel": "a) So ist es richtig",
+       "text": "![Richtiges log p,h-Diagramm](img/TZ-ihx.svg)\n\nDie grauen Strecken sind gleich lang. Mit Propan, −5 und 45 °C und 20 K Überhitzung wären es je rund $34\\,\\mathrm{kJ/kg}$."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "log p,h in 20 Sekunden prüfen: Drossel senkrecht? Übertrager waagerecht? 2 rechts von 2s? Zwei graue Stücke gleich lang? Drücke dran?"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "T,s: Tank mit Entnahme",
+     "aufgabe": "Ein Propantank mit $\\rho_1 = 400\\,\\mathrm{kg/m^3}$ kühlt bei geschlossenem Ventil von 30 °C auf −10 °C ab (1 → 2). Danach wird bei −10 °C Flüssigkeit entnommen, bis nur noch Sattdampf im Tank ist (2 → 3).\n\n![Fehlerhaftes T,s-Diagramm eines Tanks](img/TK21-04a.svg)\n\n*Gesamt: 5 P*\n\n**a)** Finde drei Fehler und nenne jeweils den Grund. (3 P)\n\n**b)** Zeichne das Diagramm richtig. Liegen 1 und 2 näher an der Siede- oder an der Taulinie? (2 P)",
+     "ergebnis": "a) Isochore nicht senkrecht, Entnahme nach rechts, 3 auf die Taulinie · b) nahe an der Siedelinie",
+     "loesung": [
+      {
+       "titel": "a) Die drei Fehler",
+       "text": "1. **1 → 2 ist senkrecht.** Das wäre isentrop. Der Tank ist aber isochor: $v$ und $\\rho$ bleiben, nicht $s$. Beim Abkühlen geht Wärme hinaus und nimmt Entropie mit, $s$ sinkt. Die Linie läuft nach **links unten**. Senkrecht ist die Isochore nur im T,ρ- und im p,v-Diagramm.\n2. **2 → 3 läuft nach links.** Im Diagramm steht der Zustand dessen, was **im Tank bleibt**, pro Kilogramm. Der Rest wird immer dampfiger, $x$ und $s$ steigen. Die Linie läuft nach **rechts**.\n3. **Punkt 3 liegt auf der Siedelinie.** „Nur noch Sattdampf“ heißt $x = 1$, also auf der **Taulinie**. Auf der Siedelinie liegt das, was entnommen wurde."
+      },
+      {
+       "titel": "b) So ist es richtig",
+       "text": "![Richtiges T,s-Diagramm des Tanks](img/TK21-04b.svg)\n\n1 und 2 liegen sehr nahe an der **Siedelinie**. Der Tank ist fast voll, der Dampfgehalt beträgt nur $x_1 = 1{,}1\\,\\%$ und $x_2 = 0{,}5\\,\\%$. Das sieht man schon an der Dichte: 400 ist viel näher an $\\rho'$ (rund 500) als an $\\rho''$ (unter 25)."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "Frag bei jeder Linie: Geht Wärme hinein oder hinaus? Hinein heißt im T,s-Diagramm nach rechts, hinaus nach links."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "log p,h: Tank und Isotherme",
+     "aufgabe": "Ein starrer Propantank mit $\\rho = 90\\,\\mathrm{kg/m^3}$ (kritische Dichte 220,5 kg/m³) wird von 20 °C an erwärmt, bis er **gerade einphasig** ist (1 → 2). Eingezeichnet ist auch die Isotherme 20 °C (gestrichelt).\n\n![Fehlerhaftes log p,h-Diagramm eines Tanks](img/TK21-05a.svg)\n\n*Gesamt: 5 P*\n\n**a)** Finde vier Fehler und nenne jeweils den Grund. (4 P)\n\n**b)** Zu welchem Prozess würde eine senkrechte Linie in diesem Diagramm gehören, und in welche Richtung liefe sie? (1 P)",
+     "ergebnis": "a) Isotherme im Gas und in der Flüssigkeit nicht waagerecht; Isochore schräg; 2 auf der Taulinie · b) Drossel, nach unten",
+     "loesung": [
+      {
+       "titel": "a) Die vier Fehler",
+       "text": "1. **Die Isotherme läuft rechts der Taulinie waagerecht weiter.** Im Gas hängt $h$ fast nur von $T$ ab. Gleiche Temperatur heißt dort fast gleiches $h$: Die Isotherme fällt **fast senkrecht nach unten**.\n2. **Sie läuft auch links der Siedelinie waagerecht weiter.** Bei Flüssigkeit ändert der Druck $h$ kaum. Dort geht die Isotherme **fast senkrecht nach oben**.\n3. **1 → 2 ist senkrecht.** Das hieße $h$ = konstant. Im geschlossenen Tank steigt $h$ aber beim Erwärmen. Die Isochore läuft **schräg nach rechts oben**.\n4. **Punkt 2 liegt auf der Siedelinie.** $\\rho = 90$ ist kleiner als $\\rho_c$. Beim Erwärmen verdampft alles, der Tank endet auf der **Taulinie**."
+      },
+      {
+       "titel": "a) So ist es richtig",
+       "text": "![Richtiges log p,h-Diagramm des Tanks](img/TK21-05b.svg)\n\nPunkt 2 liegt bei rund 82 °C, denn dort ist $\\rho'' = 90\\,\\mathrm{kg/m^3}$."
+      },
+      {
+       "titel": "b) Senkrechte Linie",
+       "text": "Die adiabate Drossel. Sie läuft nach **unten**, vom hohen zum niedrigen Druck, und $h$ bleibt gleich. Nach oben ginge es nie von allein."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "Isotherme im log p,h: links hoch, in der Mitte waagerecht, rechts runter. Wie eine Treppenstufe."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "T,s mit Zwischenüberhitzung",
+     "aufgabe": "Dampfkraftprozess mit Zwischenüberhitzung, Pumpe vernachlässigt: 1/2 siedendes Wasser, 2 → 3 Dampferzeuger (isobar), 3 → 4 Hochdruckturbine ($\\eta_{sT} = 0{,}85$), 4 → 5 Zwischenüberhitzung (isobar), 5 → 6 Niederdruckturbine ($\\eta_{sT} = 0{,}85$), 6 → 1 Kondensator.\n\n![Fehlerhaftes T,s-Diagramm mit Zwischenüberhitzung](img/TK21-06.svg)\n\n*Gesamt: 5 P*\n\n**a)** Finde vier Fehler und nenne jeweils den Grund. (4 P)\n\n**b)** Nenne die zwei Vorteile der Zwischenüberhitzung und zeige, wo man sie im richtigen Diagramm sieht. (1 P)",
+     "ergebnis": "a) 1 auf die Siedelinie; 4 rechts von 3; 4 → 5 als Isobare; 6 rechts von 5 · b) größeres x am Austritt, höheres $T_m$",
+     "loesung": [
+      {
+       "titel": "a) Die vier Fehler",
+       "text": "1. **Punkt 1 liegt mitten im Nassdampfgebiet.** Der Kondensator kondensiert vollständig. Siedendes Wasser liegt **auf** der Siedelinie.\n2. **3 → 4 läuft nach links.** Eine adiabate Turbine kann die Entropie nicht senken. Mit $\\eta_{sT} = 0{,}85$ muss 4 **rechts** von 3 liegen.\n3. **4 → 5 ist ein rechter Winkel.** Die Zwischenüberhitzung ist eine **Isobare**: Im überhitzten Dampf steigt sie von 4 aus gleichmäßig nach rechts oben, ohne waagerechtes Stück und ohne senkrechtes.\n4. **5 → 6 läuft ebenfalls nach links.** Wieder eine adiabate Turbine, wieder muss $s$ **steigen**."
+      },
+      {
+       "titel": "a) So ist es richtig",
+       "text": "![Richtiges T,s-Diagramm mit Zwischenüberhitzung](img/TZ-zue-ts.svg)"
+      },
+      {
+       "titel": "b) Vorteile",
+       "text": "1. **Trockenerer Dampf am Ende:** 6 liegt weiter rechts als der Austritt ohne Zwischenüberhitzung, $x$ ist größer. Das schont die Schaufeln.\n2. **Höherer Wirkungsgrad:** Die zusätzliche Wärme kommt bei hoher Temperatur hinein, das Stück 4 → 5 liegt weit oben. Die Mitteltemperatur der Zufuhr steigt."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "Adiabate Maschine: $s$ nie nach links. Das gilt für Turbine, Pumpe und Verdichter und ist die schnellste Probe für jedes T,s-Diagramm."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "p,v: ideales Gas im Kolben",
+     "aufgabe": "Luft (ideales Gas) ist im Zylinder eingeschlossen. 1 → 2: reversible adiabate Expansion. 2 → 3: isochore Erwärmung zurück auf $T_3 = T_1$. Grau soll die abgegebene Volumenänderungsarbeit von 1 → 2 sein, gestrichelt ist die Isotherme $T_1$.\n\n![Fehlerhaftes p,v-Diagramm](img/TK21-07a.svg)\n\n*Gesamt: 5 P*\n\n**a)** Finde vier Fehler und nenne jeweils den Grund. (4 P)\n\n**b)** Wie groß ist die Arbeit von 2 → 3, und woran siehst du das im Diagramm? (1 P)",
+     "ergebnis": "a) Isentrope zu flach; 2 → 3 nach oben; 3 auf die Isotherme; Fläche bis zur v-Achse · b) null",
+     "loesung": [
+      {
+       "titel": "a) Die vier Fehler",
+       "text": "1. **Die Isentrope ist flacher als die Isotherme.** Es ist umgekehrt. Beim adiabaten Ausdehnen kühlt sich das Gas ab, der Druck fällt doppelt: wegen des Volumens und wegen der Temperatur. Die Isentrope liegt **unter** der Isotherme durch 1.\n2. **2 → 3 geht nach unten.** Bei festem Volumen und Erwärmung steigt der Druck, $p \\sim T$. Die Linie läuft **nach oben**.\n3. **Punkt 3 liegt nicht auf der Isotherme.** $T_3 = T_1$, also muss 3 genau auf der gestrichelten Linie liegen.\n4. **Die graue Fläche reicht zur p-Achse.** Das wäre $\\int v\\,dp$, die technische Arbeit in einem offenen System. Die Volumenänderungsarbeit $-\\int p\\,dv$ ist die Fläche **bis zur v-Achse**."
+      },
+      {
+       "titel": "a) So ist es richtig",
+       "text": "![Richtiges p,v-Diagramm](img/TK21-07b.svg)"
+      },
+      {
+       "titel": "b) Arbeit von 2 nach 3",
+       "text": "Null. Die Linie ist senkrecht, darunter liegt keine Fläche. Der Kolben bewegt sich nicht."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "p,v-Diagramm: Isentrope steiler als Isotherme. Kolben: Fläche nach unten. Turbine: Fläche nach links."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "T,s eines Diesel-Prozesses",
+     "aufgabe": "Das Bild soll den idealen **Diesel-Prozess** zeigen: reversibel adiabat verdichten (1 → 2), Wärmezufuhr (2 → 3), reversibel adiabat entspannen (3 → 4), Wärmeabgabe (4 → 1).\n\n![Fehlerhaftes T,s-Diagramm eines Diesel-Prozesses](img/TK21-08a.svg)\n\n*Gesamt: 5 P*\n\n**a)** Finde drei Fehler und nenne jeweils den Grund. (3 P)\n\n**b)** Skizziere das Diagramm richtig. Welche Fläche ist die Nutzarbeit, welche die Abwärme? (2 P)",
+     "ergebnis": "a) 3 → 4 nicht senkrecht; isobar und isochor vertauscht; Umlauf falsch herum · b) innen Nutzarbeit, unter 4 → 1 Abwärme",
+     "loesung": [
+      {
+       "titel": "a) Die drei Fehler",
+       "text": "1. **3 → 4 ist nicht senkrecht.** Reversibel adiabat heißt isentrop, $s_4 = s_3$. Nach links könnte eine adiabate Expansion ohnehin nie laufen, denn dann müsste Entropie verschwinden.\n2. **Die Beschriftungen sind vertauscht.** Beim Diesel wird die Wärme **isobar** zugeführt (2 → 3) und **isochor** abgegeben (4 → 1). Das Bild beschreibt es umgekehrt.\n3. **Die Pfeile laufen gegen den Uhrzeigersinn.** Ein Motor gibt Arbeit ab und läuft **rechts herum**: bei hoher Temperatur Wärme hinein, bei niedriger hinaus. Links herum wäre es eine Wärmepumpe."
+      },
+      {
+       "titel": "b) So ist es richtig",
+       "text": "![Richtiges T,s-Diagramm des Diesel-Prozesses](img/TK21-08b.svg)\n\n- **Nutzarbeit:** die eingeschlossene graue Fläche.\n- **Abwärme:** die Fläche unter 4 → 1 bis zur s-Achse (bei 0 K).\n- **Zugeführte Wärme:** die Fläche unter 2 → 3, also beide zusammen.\n\nDas geht nur, weil alle vier Schritte reversibel sind. Beim Zeichnen hilft: Bei gleicher Temperatur ist die Isochore steiler als die Isobare, denn $\\frac{dT}{ds} = \\frac{T}{c}$ und $c_v < c_p$."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "Otto: zweimal isochor. Diesel: isobar hinein, isochor hinaus. Im T,s-Diagramm ist die Isochore steiler als die Isobare."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zustandstabelle gegen Diagramm",
+     "aufgabe": "Eine Wärmepumpe mit Propan (adiabate Teile, $\\eta_{sV} = 0{,}75$, 5 K überhitzt, Kondensation bis zur Siedelinie) ist durchgerechnet. Das Diagramm stimmt, in der Zustandstabelle stecken Fehler.\n\n![Richtiges log p,h-Diagramm der Wärmepumpe](img/TZ-wp-logph.svg)\n\n| Nr. | p in bar | T in °C | h in kJ/kg | s in kJ/(kg K) |\n|---|---|---|---|---|\n| 1 | 4,060 | 0 | 577,8 | 2,410 |\n| 2s | 15,34 | 55 | 641,9 | 2,410 |\n| 2 | 15,34 | 48 | 625,9 | 2,360 |\n| 3 | 15,34 | 45 | 321,8 | 1,405 |\n| 4 | 4,060 | −5 | 308,3 | 1,405 |\n\nDazu: $x_4 = 0$ und $\\varepsilon_{WP} = \\frac{h_1 - h_4}{h_2 - h_1} = 5{,}60$.\n\n*Gesamt: 5 P*\n\n**a)** Finde vier Fehler **ohne neu zu rechnen**, nur durch Vergleich mit dem Diagramm und mit Schnellproben. (2 P)\n\n**b)** Berechne h₂, h₄, x₄ und die Leistungszahl richtig. (3 P)\n\n**Stoffdaten Propan** bei −5 °C: $h' = 187{,}6$, $h'' = 569{,}3\\,\\mathrm{kJ/kg}$",
+     "ergebnis": "a) $h_2 < h_{2s}$; $h_4 \\ne h_3$; $x_4 = 0$; falscher Nutzen in $\\varepsilon_{WP}$ · b) $h_2 = 663{,}3$, $h_4 = 321{,}8\\,\\mathrm{kJ/kg}$, $x_4 = 0{,}352$, $\\varepsilon_{WP} = 3{,}99$",
+     "loesung": [
+      {
+       "titel": "a) Vier Widersprüche",
+       "text": "1. **$h_2 < h_{2s}$.** Im Diagramm liegt 2 rechts von 2s. Der reale Verdichter braucht **mehr** Arbeit. Hier wurde mit $\\eta$ malgenommen statt geteilt. Auch $s_2 < s_1$ verrät es: Adiabat kann $s$ nicht sinken.\n2. **$h_4 \\ne h_3$.** Die Drossel ist im Diagramm senkrecht, also $h_4 = h_3$. In der Tabelle steht stattdessen $s_4 = s_3$, das wäre eine ideale Turbine.\n3. **$x_4 = 0$.** Im Diagramm liegt 4 deutlich rechts der Siedelinie. Null kommt heraus, wenn man $h'$ bei 45 °C statt bei −5 °C nimmt.\n4. **$\\varepsilon_{WP}$ mit der Verdampferwärme.** Der Nutzen der Wärmepumpe ist die Heizwärme $h_2 - h_3$. Die benutzte Formel gehört zur Kältemaschine."
+      },
+      {
+       "titel": "b) Richtig gerechnet",
+       "text": "$$\\begin{aligned} h_2 &= h_1 + \\frac{h_{2s} - h_1}{\\eta_{sV}} \\\\ &= 577{,}8 + \\frac{641{,}9 - 577{,}8}{0{,}75} \\\\ &= 663{,}3\\,\\mathrm{kJ/kg} \\end{aligned}$$\n\n$$h_4 = h_3 = 321{,}8\\,\\mathrm{kJ/kg}$$\n\n$$x_4 = \\frac{321{,}8 - 187{,}6}{569{,}3 - 187{,}6} = 0{,}352$$\n\n$$\\varepsilon_{WP} = \\frac{h_2 - h_3}{h_2 - h_1} = \\frac{341{,}5}{85{,}5} = 3{,}99$$\n\nProbe: $\\varepsilon_K = \\frac{h_1 - h_4}{h_2 - h_1} = 2{,}99$, also genau 1 weniger."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "Eine Minute Kontrolle am Ende rettet Punkte: $h_2 > h_{2s}$? $s_2 \\ge s_1$? $h_4 = h_3$? $0 < x_4 < 1$? $\\varepsilon_{WP} = \\varepsilon_K + 1$?"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "T über Wärme: Pinch im Kondensator",
+     "aufgabe": "Im Kondensator einer Wärmepumpe wird das Kältemittel erst als Heißgas abgekühlt und kondensiert dann bei $T_K = 50\\,{}^{\\circ}\\mathrm{C}$ vollständig. Heizwasser läuft im Gegenstrom von 34 °C aus hinein. Die kleinste Temperaturdifferenz beträgt 4 K.\n\n![Fehlerhafter Temperaturverlauf im Kondensator](img/TK21-10.svg)\n\n*Gesamt: 5 P*\n\n**a)** Finde drei Fehler im Temperaturverlauf und nenne jeweils den Grund. (3 P)\n\n**b)** Wie warm ist das Heizwasser an der engsten Stelle wirklich? Welche Bilanz liefert danach die Vorlauftemperatur? (2 P)",
+     "ergebnis": "a) Kondensation waagerecht; keine Kreuzung; Pinch am Taupunkt · b) 46 °C, Bilanz über das Enthitzen",
+     "loesung": [
+      {
+       "titel": "a) Die drei Fehler",
+       "text": "1. **Die Kondensation verläuft schräg.** Druck konstant heißt beim Phasenwechsel auch Temperatur konstant. Das Stück ist **waagerecht** bei 50 °C.\n2. **Die Kurven kreuzen sich.** In der Mitte ist das Heizwasser wärmer als das Kältemittel. Dort müsste Wärme von kalt nach warm fließen. Die Kurve des Heizwassers muss überall **unter** der des Kältemittels liegen.\n3. **$\\Delta T_{min}$ sitzt am heißen Ende.** Die engste Stelle liegt dort, wo die Kondensation beginnt, also am **Taupunkt**, an der Ecke der Kältemittelkurve."
+      },
+      {
+       "titel": "a) So ist es richtig",
+       "text": "![Richtiger Temperaturverlauf mit Pinch am Taupunkt](img/TA-pinch-kondensator.svg)"
+      },
+      {
+       "titel": "b) Pinch und Bilanz",
+       "text": "An der engsten Stelle hat das Kältemittel $T_K = 50\\,{}^{\\circ}\\mathrm{C}$, das Wasser 4 K weniger:\n\n$$T_{W,P} = 50 - 4 = 46\\,{}^{\\circ}\\mathrm{C}$$\n\nDanach schneidest du den Kondensator an dieser Stelle. Im heißen Teil wird nur noch enthitzt:\n\n$$\\begin{aligned} \\dot m_{KM}\\,(h_2 - h'') &= \\dot m_W\\,c_W\\,(T_{VL} - T_{W,P}) \\end{aligned}$$\n\nDaraus $T_{VL}$. Der andere Teil, $\\dot m_{KM}\\,(h'' - h_3) = \\dot m_W\\,c_W\\,(T_{W,P} - 34\\,{}^{\\circ}\\mathrm{C})$, liefert vorher das Verhältnis der Massenströme."
+      },
+      {
+       "titel": "Merksatz",
+       "text": "Zeichne $T$ über der übertragenen Wärme, bevor du $\\Delta T_{min}$ einsetzt. Der Pinch sitzt an der Ecke, wo der Phasenwechsel beginnt."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

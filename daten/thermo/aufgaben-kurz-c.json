@@ -12,7 +12,7 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Rechtslauf: gibt Arbeit ab",
      "aufgabe": "Was gilt für einen **rechtsläufigen** Kreisprozess?",
      "auswahl": [
       "Er nimmt insgesamt mehr Wärme auf, als er abgibt.",
@@ -34,7 +34,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Flächen im T,s: Arbeit und Abwärme",
      "aufgabe": "Reversibler Kreisprozess im T,s-Diagramm: Wärmezufuhr bei T₀, Wärmeabgabe bei $T_a$.\n\n![T,s-Diagramm mit rechteckigem Kreisprozess, Fläche I innen, Fläche II darunter](img/TQ09-ringflaeche.svg)\n\nWas stimmt?",
      "auswahl": [
       "Senkt man T₀, dann steigt der Wirkungsgrad.",
@@ -59,7 +59,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Clausius-Rankine gegen Joule",
      "aufgabe": "Was unterscheidet den **Clausius-Rankine-Prozess** (Dampfkraft) vom **Joule-Prozess** (Gasturbine)?",
      "auswahl": [
       "In der Gasturbine geht ein viel größerer Teil der Turbinenarbeit in die Verdichtung.",
@@ -81,7 +81,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Pumpenarbeit: kleines v",
      "aufgabe": "Eine ideale Speisepumpe bringt Wasser (v = 0,001 m³/kg) von 0,05 bar auf 100 bar. Wie groß ist die technische Arbeit?",
      "auswahl": [
       "0,10 kJ/kg",
@@ -102,7 +102,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Wozu Zwischenüberhitzung",
      "aufgabe": "Wozu dient die **Zwischenüberhitzung** im Dampfkraftwerk?",
      "auswahl": [
       "Sie erhöht die mittlere Temperatur der Wärmezufuhr.",
@@ -124,7 +124,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Nässe am Turbinenaustritt",
      "aufgabe": "Warum entspannt man in einer Dampfturbine nicht beliebig weit ins **Nassdampfgebiet**?",
      "auswahl": [
       "Weil der 2. Hauptsatz das verbietet.",
@@ -145,7 +145,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Was den Wirkungsgrad erhöht",
      "aufgabe": "Welche Änderungen erhöhen den thermischen Wirkungsgrad eines einfachen Dampfkraftprozesses?",
      "auswahl": [
       "Stärkere Unterkühlung des Kondensats",
@@ -168,7 +168,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Wärmeres Kühlwasser im Sommer",
      "aufgabe": "Im Sommer ist das Kühlwasser eines Dampfkraftwerks wärmer. Kesseldruck und Frischdampftemperatur bleiben gleich. Was passiert?",
      "auswahl": [
       "Der Wirkungsgrad sinkt.",
@@ -191,7 +191,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "η_th aus Leistungen und Wärme",
      "aufgabe": "Ein Dampfkraftwerk: Turbine −400 MW, Pumpe +10 MW, Wärmezufuhr im Kessel 1000 MW. Wie groß ist $\\eta _{th}$?",
      "auswahl": [
       "0,39",
@@ -212,7 +212,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "η_ex aus η_th und Mitteltemperatur",
      "aufgabe": "Ein Dampfkraftprozess hat $\\eta _{th}$ = 0,38. Die Mitteltemperatur der Wärmezufuhr ist 550 K, die Umgebung hat 290 K. Wie groß ist der exergetische Wirkungsgrad des Prozesses?",
      "auswahl": [
       "0,18",
@@ -233,7 +233,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Summe aller Δh im Kreis ist null",
      "aufgabe": "Wahr oder falsch?\n\nIn einem Kreisprozess ist die Summe aller Enthalpieänderungen des Arbeitsmediums null, auch wenn Turbine und Pumpe irreversibel arbeiten.",
      "auswahl": [
       "Wahr",
@@ -252,7 +252,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Auch reibungsfrei bleibt Abwärme",
      "aufgabe": "Wahr oder falsch?\n\nOhne jede Reibung könnte ein Dampfkraftwerk die zugeführte Wärme vollständig in Arbeit umwandeln.",
      "auswahl": [
       "Wahr",
@@ -271,7 +271,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "η_ex: Prozess oder Anlage",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Beim exergetischen Wirkungsgrad des **Prozesses** rechnet man die zugeführte Exergie mit der Mitteltemperatur des Arbeitsmediums.\n\n**II.** Rechnet man mit der höheren Temperatur der Wärmequelle (**Anlage**), dann kommt ein größerer exergetischer Wirkungsgrad heraus.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -292,7 +292,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "T,s-Diagramm mit Zwischenüberhitzung",
      "aufgabe": "Dampfkraftprozess mit Zwischenüberhitzung im T,s-Diagramm.\n\n![T,s-Diagramm von Wasser mit den Zuständen 1 bis 6](img/TQ09-zue.svg)\n\nWas stimmt?",
      "auswahl": [
       "Dem Medium wird auf zwei Abschnitten Wärme zugeführt.",
@@ -313,6 +313,53 @@
        "text": "- **Richtig:** *Dem Medium wird auf zwei Abschnitten Wärme zugeführt.* 2 → 3 im Kessel und 4 → 5 in der Zwischenüberhitzung. Beide gehören in $Q_{zu}$.\n- **Richtig:** *Von 4 nach 5 läuft die Zwischenüberhitzung.* Isobar beim mittleren Druck, T steigt wieder auf den Ausgangswert.\n- **Falsch:** *Die Entspannung 3 → 4 ist reversibel.* Die Linie läuft leicht nach rechts unten, also wächst s. Isentrop wäre sie senkrecht.\n- **Richtig:** *Von 6 nach 1 wird im Kondensator Wärme abgegeben.* Isobar und im Nassdampfgebiet auch isotherm.\n- **Falsch:** *Zustand 6 ist überhitzter Dampf.* Er liegt links der Taulinie, also noch im Nassdampfgebiet, mit nur noch wenig Nässe."
       }
      ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Carnot: Schritte und Rechteck",
+     "aufgabe": "Was gilt für den **Carnot-Prozess** (rechtsläufig, reversibel)?",
+     "auswahl": [
+      "Mit einem besseren Arbeitsmittel steigt sein Wirkungsgrad.",
+      "Er besteht aus zwei Isobaren und zwei Isentropen.",
+      "Er besteht aus zwei Isothermen und zwei Isentropen.",
+      "Im T,s-Diagramm ist er ein Rechteck.",
+      "Sein Wirkungsgrad hängt nur von den beiden Temperaturen ab."
+     ],
+     "richtig": [
+      2,
+      3,
+      4
+     ],
+     "ergebnis": "Zwei Isothermen, zwei Isentropen, Rechteck im T,s-Diagramm, $\\eta = 1 - T_{min}/T_{max}$.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Mit einem besseren Arbeitsmittel steigt sein Wirkungsgrad.* Der Stoff kommt in der Formel nicht vor. Deshalb ist Carnot die Obergrenze für alle Maschinen.\n- **Falsch:** *Er besteht aus zwei Isobaren und zwei Isentropen.* Das ist der Joule-Prozess.\n- **Richtig:** *Er besteht aus zwei Isothermen und zwei Isentropen.* Wärme geht nur isotherm über die Grenze, dazwischen wird reversibel adiabat verdichtet und entspannt.\n- **Richtig:** *Im T,s-Diagramm ist er ein Rechteck.* Isothermen sind dort waagerecht, Isentropen senkrecht.\n- **Richtig:** *Sein Wirkungsgrad hängt nur von den beiden Temperaturen ab.* $\\eta = 1 - T_{min}/T_{max}$, egal mit welchem Stoff."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Carnot: warum ihn niemand baut",
+     "aufgabe": "Der Carnot-Prozess hat den besten Wirkungsgrad. Warum baut man trotzdem **keine** Kraftwerke, die ihn nachfahren?",
+     "auswahl": [
+      "Er verletzt den 2. Hauptsatz.",
+      "Ein Gas lässt sich kaum isotherm erwärmen, während es sich entspannt.",
+      "Im Nassdampfgebiet wäre die Höchsttemperatur durch den kritischen Punkt begrenzt.",
+      "Im Nassdampf müsste man ein Gemisch aus Wasser und Dampf verdichten."
+     ],
+     "richtig": [
+      1,
+      2,
+      3
+     ],
+     "ergebnis": "Isotherme Wärmeübertragung am Gas und Verdichtung von Nassdampf sind technisch unbrauchbar. Carnot bleibt der Maßstab.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Er verletzt den 2. Hauptsatz.* Er ist gerade der Grenzfall, den der 2. Hauptsatz noch erlaubt.\n- **Richtig:** *Ein Gas lässt sich kaum isotherm erwärmen, während es sich entspannt.* In einer schnell durchströmten Turbine bleibt dafür keine Zeit und keine Fläche.\n- **Richtig:** *Im Nassdampfgebiet wäre die Höchsttemperatur durch den kritischen Punkt begrenzt.* Bei Wasser sind das 374 °C. Reale Kraftwerke überhitzen auf über 600 °C.\n- **Richtig:** *Im Nassdampf müsste man ein Gemisch aus Wasser und Dampf verdichten.* Tropfen zerstören den Verdichter, und Dampf zu verdichten kostet viel Arbeit. Deshalb kondensiert man ganz und pumpt Flüssigkeit.\n\n**Merke:** Der Clausius-Rankine-Prozess ist die baubare Version: ganz kondensieren, Flüssigkeit pumpen, Dampf überhitzen."
+      }
+     ]
     }
    ]
   },
@@ -324,7 +371,7 @@
    "varianten": [
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Leistungszahlen definieren",
      "aufgabe": "Welche Definitionen stimmen?",
      "auswahl": [
       "Kältemaschine: $\\varepsilon_K = |\\dot Q_H|/P$",
@@ -346,7 +393,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "ε_WP = ε_K + 1 mit Zahlen",
      "aufgabe": "Eine Anlage nimmt im Verdampfer 6 kW auf. Der Verdichter braucht 2 kW. Keine Wärmeverluste. Was stimmt?",
      "auswahl": [
       "Als Kältemaschine hat sie die Leistungszahl 3.",
@@ -370,7 +417,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Was die Leistungszahl erhöht",
      "aufgabe": "Wodurch **steigt** die Leistungszahl einer Wärmepumpe?",
      "auswahl": [
       "Verdichter mit höherem isentropen Wirkungsgrad",
@@ -395,7 +442,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Gefrierschrank gegen Kühlschrank",
      "aufgabe": "Wahr oder falsch?\n\nEin Gefrierschrank hat unter gleichen Bedingungen eine kleinere Leistungszahl als ein Kühlschrank.",
      "auswahl": [
       "Wahr",
@@ -414,7 +461,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Obergrenze: reversible Leistungszahl",
      "aufgabe": "Eine Wärmepumpe soll Wärme bei 35 °C liefern. Die Umgebung hat 0 °C. Wie groß ist ihre Leistungszahl **höchstens**?",
      "auswahl": [
       "0,1",
@@ -435,7 +482,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "h₂ rückwärts aus der Leistungszahl",
      "aufgabe": "Bei einer Wärmepumpe sind h₁ = 580 kJ/kg (vor dem Verdichter), h₃ = 320 kJ/kg (nach dem Kondensator) und $\\varepsilon _{WP}$ = 4 bekannt. Wie groß ist h₂ in kJ/kg?",
      "auswahl": [
       "528,0",
@@ -455,7 +502,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Zwei Anlagen fair vergleichen (η_ex)",
      "aufgabe": "Anlage A kühlt auf 5 °C mit $\\varepsilon _K$ = 4,0. Anlage B kühlt auf −20 °C mit $\\varepsilon _K$ = 2,5. Beide geben Wärme bei 25 °C ab. Was stimmt?",
      "auswahl": [
       "B nutzt ihren Strom thermodynamisch besser aus.",
@@ -476,7 +523,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Kreislauf im log p,h-Diagramm lesen",
      "aufgabe": "Der Kreisprozess einer Kältemaschine im log p,h-Diagramm.\n\n![log p,h-Diagramm mit den Zuständen 1 bis 4](img/TQ10-logph.svg)\n\nWas stimmt?",
      "auswahl": [
       "Die Strecke 4 → 1 ist die Kälteleistung je kg.",
@@ -500,7 +547,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "ε direkt aus Enthalpien",
      "aufgabe": "Wärmepumpe mit h₁ = 400, h₂ = 440, h₃ = h₄ = 250 kJ/kg (1 vor dem Verdichter, 3 nach dem Kondensator). Wie groß ist $\\varepsilon _{WP}$?",
      "auswahl": [
       "1,27",
@@ -521,7 +568,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Kühlschrank mit offener Tür",
      "aufgabe": "In einem isolierten, geschlossenen Raum läuft ein Kühlschrank mit **offener Tür**. Was passiert mit dem Raum?",
      "auswahl": [
       "Er wird langsam kälter.",
@@ -542,7 +589,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Strom, Umweltwärme und Heizwärme",
      "aufgabe": "Eine Wärmepumpe mit $\\varepsilon _{WP}$ = 4 läuft mit 2 kWh Strom. Was stimmt?",
      "auswahl": [
       "Sie liefert 8 kWh Heizwärme.",
@@ -565,7 +612,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Linkslauf im T,s-Diagramm",
      "aufgabe": "Was gilt für einen **linksläufigen**, reversiblen Kreisprozess im T,s-Diagramm?",
      "auswahl": [
       "Die umschlossene Fläche ist die zugeführte Arbeit.",
@@ -588,7 +635,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Kältemaschine und Wärmepumpe: ein Prozess",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Kältemaschine und Wärmepumpe durchlaufen denselben Kreisprozess.\n\n**II.** Verschieden sind die Temperaturniveaus und was als Nutzen zählt.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -609,7 +656,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Leistungszahl kleiner als 1?",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Die Leistungszahl einer **Kältemaschine** kann kleiner als 1 sein.\n\n**II.** Die Leistungszahl einer **Wärmepumpe** ohne Wärmeverluste kann kleiner als 1 sein.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -630,7 +677,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Temperaturen mit ΔT festlegen",
      "aufgabe": "Eine Luft-Wasser-Wärmepumpe arbeitet bei 2 °C Außenluft und heizt Wasser auf 40 °C. Die kleinste Temperaturdifferenz in beiden Wärmeübertragern soll 5 K sein. Das Wasser erreicht die Vorlauftemperatur am Ende der Kondensation. Welche Temperaturen stellt man ein?",
      "auswahl": [
       "Verdampfen bei −3 °C, kondensieren bei 35 °C",
@@ -648,6 +695,51 @@
        "text": "- **Falsch:** *Verdampfen bei −3 °C, kondensieren bei 35 °C*: Der Verdampfer stimmt, aber mit 35 °C kann man kein Wasser auf 40 °C erwärmen.\n- **Richtig:** *Verdampfen bei −3 °C, kondensieren bei 45 °C*: Das Kältemittel muss kälter als die Luft sein, um Wärme aufzunehmen, und wärmer als das Wasser, um sie abzugeben.\n- **Falsch:** *Verdampfen bei 7 °C, kondensieren bei 45 °C*: Der Kondensator stimmt, aber 7 °C ist wärmer als die Außenluft.\n- **Falsch:** *Verdampfen bei 7 °C, kondensieren bei 35 °C*: Beide Differenzen sind verkehrt herum. So flösse die Wärme falsch.\n\n**Merke:** Das ist der erste Schritt jeder Wärmepumpenaufgabe."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "COP-Angabe A2/W35 deuten",
+     "aufgabe": "Auf dem Datenblatt einer Wärmepumpe steht „COP 4,6 bei A2/W35“ (COP ist die Leistungszahl). Was stimmt?",
+     "auswahl": [
+      "Die Luft hat 2 °C, der Vorlauf des Heizwassers 35 °C.",
+      "Bei A−7/W55 wäre die Leistungszahl kleiner.",
+      "Über das ganze Jahr gemittelt darfst du ebenfalls mit 4,6 rechnen.",
+      "W35 bedeutet eine Heizleistung von 35 kW.",
+      "Aus 1 kWh Strom werden hier 4,6 kWh Heizwärme."
+     ],
+     "richtig": [
+      0,
+      1,
+      4
+     ],
+     "ergebnis": "A2/W35 nennt die Temperaturen von Quelle und Vorlauf. Die Leistungszahl gilt nur für diesen Punkt.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Die Luft hat 2 °C, der Vorlauf des Heizwassers 35 °C.* A steht für air, W für water. Die Zahlen sind Temperaturen in °C.\n- **Richtig:** *Bei A−7/W55 wäre die Leistungszahl kleiner.* Kältere Quelle und wärmerer Vorlauf vergrößern den Temperaturhub, also das Druckverhältnis.\n- **Falsch:** *Über das ganze Jahr gemittelt darfst du ebenfalls mit 4,6 rechnen.* Der Wert gilt nur für diesen einen Betriebspunkt. Für das Jahr zählt die Jahresarbeitszahl, sie ist meist kleiner.\n- **Falsch:** *W35 bedeutet eine Heizleistung von 35 kW.* Es ist die Wassertemperatur.\n- **Richtig:** *Aus 1 kWh Strom werden hier 4,6 kWh Heizwärme.* 3,6 kWh davon kommen aus der Luft."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Jahresarbeitszahl: nicht mitteln",
+     "aufgabe": "Eine Wärmepumpe liefert im Herbst 4000 kWh Wärme mit der Leistungszahl 5 und im Winter noch einmal 4000 kWh mit der Leistungszahl 2,5. Wie groß ist die Jahresarbeitszahl (Wärme durch Strom)?",
+     "auswahl": [
+      "2,50",
+      "3,33",
+      "3,75",
+      "7,50"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Erst Strommengen ausrechnen und addieren, dann teilen. Der schlechte Betriebspunkt zählt stärker.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Strom im Herbst: 4000/5 = 800 kWh. Strom im Winter: 4000/2,5 = 1600 kWh.\n\n$$\\text{JAZ} = \\frac{4000 + 4000}{800 + 1600} = 3{,}33$$\n\n**Woher die falschen Werte kommen**\n\n- **2,50:** Nur der Winterwert.\n- **3,75:** Mittelwert der beiden Leistungszahlen. Addieren darf man aber nur Energien, keine Verhältnisse.\n- **7,50:** Die Summe der Leistungszahlen hat keine Bedeutung.\n\n**Merke:** Das ist wie bei der Durchschnittsgeschwindigkeit: Auf der langsamen Strecke ist man länger unterwegs."
+      }
+     ]
     }
    ]
   },
@@ -659,7 +751,7 @@
    "varianten": [
     {
      "stufe": 1,
-     "spielart": "Diagramm lesen",
+     "spielart": "Bauteile im Schema erkennen",
      "aufgabe": "Das Schema zeigt eine Wärmepumpe. Was stimmt?\n\n![Kreislauf aus vier Bauteilen A bis D mit Zustandsangaben](img/TQ11-schema.svg)",
      "auswahl": [
       "In B wird Wärme aus der Umgebung aufgenommen.",
@@ -683,7 +775,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Wozu Überhitzung",
      "aufgabe": "Warum **überhitzt** man das Kältemittel vor dem Verdichter um einige Kelvin?",
      "auswahl": [
       "Damit der Druck im Verdampfer steigt.",
@@ -704,7 +796,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Wozu Unterkühlung",
      "aufgabe": "Das Kältemittel wird nach der Kondensation zusätzlich **unterkühlt**. Drücke und Zustand vor dem Verdichter bleiben gleich. Was passiert?",
      "auswahl": [
       "Nach der Drossel ist weniger Dampf im Gemisch.",
@@ -727,7 +819,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Drossel statt Turbine",
      "aufgabe": "Warum benutzt man in Kälteanlagen eine **Drossel** und keine Turbine?",
      "auswahl": [
       "Die Arbeit, die man gewinnen könnte, ist klein.",
@@ -749,7 +841,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Leistungszahl im Bestand verbessern",
      "aufgabe": "Welche Maßnahmen verbessern die Leistungszahl einer bestehenden Wärmepumpe?",
      "auswahl": [
       "Vorlauftemperatur der Heizung erhöhen",
@@ -773,7 +865,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Vereister Verdampfer",
      "aufgabe": "Im Winter **vereist** der Verdampfer einer Luft-Wärmepumpe. Was passiert?",
      "auswahl": [
       "Die Wärme geht schlechter von der Luft auf das Kältemittel über.",
@@ -798,7 +890,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Innerer Wärmeübertrager",
      "aufgabe": "In einen Kältekreis wird ein **innerer Wärmeübertrager** eingebaut: Warme Flüssigkeit nach dem Kondensator erwärmt den Dampf vor dem Verdichter. Was stimmt?",
      "auswahl": [
       "Die Flüssigkeit wird unterkühlt, der Dampf überhitzt.",
@@ -821,7 +913,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Verdampferdruck sinkt",
      "aufgabe": "Der Druck im Verdampfer sinkt, der Kondensatordruck bleibt gleich. Was folgt?",
      "auswahl": [
       "Bei gleicher Drehzahl fördert er weniger Massenstrom.",
@@ -844,7 +936,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Pumpen oder Verdichten: ∫v dp",
      "aufgabe": "Einmal wird Wasser (v = 0,001 m³/kg), einmal Luft (20 °C, $c_p$ = 1,005, R = 0,287 kJ/(kg K)) reversibel adiabat von 1 auf 10 bar gebracht. Wie viel mal mehr Arbeit braucht **1 kg Luft** ungefähr?",
      "auswahl": [
       "gleich viel (Faktor 1)",
@@ -865,7 +957,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Heizkraftwerk: Nutzungsgrad, Exergie",
      "aufgabe": "Ein **Heizkraftwerk** gibt seine Abwärme als Fernwärme bei 90 °C ab. Was stimmt im Vergleich zu einem reinen Kraftwerk?",
      "auswahl": [
       "Der exergetische Wirkungsgrad ist dann ebenfalls über 85 %.",
@@ -887,7 +979,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Lüfter am Kondensator fällt aus",
      "aufgabe": "Der Lüfter am **Kondensator** einer Klimaanlage fällt aus. Was passiert zunächst?",
      "auswahl": [
       "Die Kälteleistung je kg sinkt.",
@@ -910,7 +1002,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Bester Zwischendruck: √(p₁·p₂)",
      "aufgabe": "Ein ideales Gas soll zweistufig von 2 bar auf 18 bar verdichtet werden, mit Rückkühlung auf die Anfangstemperatur. Welcher Zwischendruck braucht am wenigsten Arbeit?",
      "auswahl": [
       "6 bar",
@@ -931,7 +1023,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Besserer Verdichter: Ersparnis in Prozent",
      "aufgabe": "Der isentrope Wirkungsgrad eines adiabaten Verdichters steigt von 0,70 auf 0,80. Massenstrom, Eintrittszustand und Enddruck bleiben gleich. Um wie viel **sinkt** die Antriebsleistung?",
      "auswahl": [
       "10,0 %",
@@ -952,7 +1044,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "CO₂ überkritisch: Gaskühler",
      "aufgabe": "Eine Wärmepumpe mit **CO₂** arbeitet auf der Hochdruckseite mit 100 bar, also über dem kritischen Druck (74 bar). Was folgt?",
      "auswahl": [
       "Das CO₂ kondensiert dort nicht, es kühlt nur ab.",
@@ -972,6 +1064,98 @@
        "text": "- **Richtig:** *Das CO₂ kondensiert dort nicht, es kühlt nur ab.* Über dem kritischen Druck gibt es kein Nassdampfgebiet. Das Bauteil heißt deshalb Gaskühler.\n- **Richtig:** *Nach der Drossel liegt in der Regel Nassdampf vor.* Der Enddruck liegt weit unter dem kritischen Druck, h bleibt gleich.\n- **Richtig:** *Die Temperatur fällt über den ganzen Gaskühler.* Es gibt kein Stück mit konstanter Temperatur. Das passt gut zum Erwärmen von Brauchwasser.\n- **Falsch:** *Der Hochdruck folgt aus der Kondensationstemperatur.* Die gibt es hier nicht. Der Hochdruck ist frei wählbar und muss angegeben sein.\n\n**Merke:** Rechnen geht trotzdem wie immer mit Enthalpiedifferenzen."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Kältemittel auswählen",
+     "aufgabe": "Du sollst für eine Wärmepumpe (Verdampfen bei 0 °C, Kondensieren bei 60 °C) ein **Kältemittel** aussuchen. Welche Eigenschaften sind günstig?",
+     "auswahl": [
+      "Der Dampfdruck bei 60 °C ist möglichst hoch.",
+      "Der Dampfdruck bei 0 °C liegt über 1 bar.",
+      "Die Verdampfungsenthalpie ist groß.",
+      "Die kritische Temperatur liegt deutlich über 60 °C.",
+      "Das Treibhauspotenzial spielt für die Auswahl keine Rolle."
+     ],
+     "richtig": [
+      1,
+      2,
+      3
+     ],
+     "ergebnis": "Unten über 1 bar, oben weit unter dem kritischen Punkt, große Verdampfungsenthalpie, kleines Treibhauspotenzial.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Der Dampfdruck bei 60 °C ist möglichst hoch.* Hoher Druck braucht dicke Wände und einen teuren Verdichter.\n- **Richtig:** *Der Dampfdruck bei 0 °C liegt über 1 bar.* Sonst herrscht Unterdruck, und durch Undichtigkeiten wird Luft angesaugt.\n- **Richtig:** *Die Verdampfungsenthalpie ist groß.* Dann reicht ein kleiner Massenstrom für dieselbe Wärme.\n- **Richtig:** *Die kritische Temperatur liegt deutlich über 60 °C.* Nur dann kann das Kältemittel kondensieren, und der Drosselverlust bleibt klein.\n- **Falsch:** *Das Treibhauspotenzial spielt für die Auswahl keine Rolle.* Es ist der Grund, warum R134a und R410A ersetzt werden, zum Beispiel durch Propan."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Überhängende Taulinie",
+     "aufgabe": "Isobutan hat auf der Taulinie bei 20 °C die Entropie s″ = 2,305 und bei 75 °C s″ = 2,357 kJ/(kg K). Ein idealer Verdichter saugt **gesättigten** Dampf von 20 °C an und verdichtet bis zum Sättigungsdruck von 75 °C. Was folgt?",
+     "auswahl": [
+      "Der Endzustand ist stark überhitzt wie bei Ammoniak.",
+      "Der Endzustand liegt im Nassdampfgebiet.",
+      "Man sollte das Sauggas vorher überhitzen.",
+      "Die Entropie muss beim Verdichten auf s″ bei 75 °C steigen."
+     ],
+     "richtig": [
+      1,
+      2
+     ],
+     "ergebnis": "Überhängende Taulinie: s″ steigt mit der Temperatur, deshalb landet man ohne Überhitzung im Nassdampf.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Der Endzustand ist stark überhitzt wie bei Ammoniak.* Bei Ammoniak fällt s″ mit steigender Temperatur. Dort ist es umgekehrt.\n- **Richtig:** *Der Endzustand liegt im Nassdampfgebiet.* Bei gleicher Entropie ist s₂ₛ = 2,305 kleiner als s″ bei 75 °C. Der Dampfgehalt wäre 0,93.\n- **Richtig:** *Man sollte das Sauggas vorher überhitzen.* Dann startet man bei größerem s und bleibt im Überhitzten. Ein innerer Wärmeübertrager macht genau das.\n- **Falsch:** *Die Entropie muss beim Verdichten auf s″ bei 75 °C steigen.* Ideal verdichtet bleibt s gleich. s″ ist nur der Wert auf der Taulinie.\n\n**Merke:** Vor dem Interpolieren s₁ mit s″ beim hohen Druck vergleichen. Ist s₁ kleiner, gibt es keine Heißdampfzeile dafür."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Economizer mit Zwischeneinspritzung",
+     "aufgabe": "Eine Wärmepumpe bekommt einen **Economizer**: Ein Teil der Flüssigkeit hinter dem Kondensator wird auf einen Mitteldruck gedrosselt, verdampft, kühlt dabei den Hauptstrom und wird zwischen zwei Verdichterstufen eingespritzt. Was bringt das?",
+     "auswahl": [
+      "Das Gas wird vor der zweiten Stufe kühler.",
+      "Der Teilstrom muss nur vom Mitteldruck aus verdichtet werden.",
+      "Der Hauptstrom geht kälter in die Drossel und nimmt je kg mehr Wärme auf.",
+      "Die Drosseln werden überflüssig.",
+      "Durch beide Verdichterstufen fließt derselbe Massenstrom."
+     ],
+     "richtig": [
+      0,
+      1,
+      2
+     ],
+     "ergebnis": "Economizer: mehr Wärme je kg, weniger Verdichterarbeit, kühleres Heißgas. Eine typische Antwort auf „Wie verbessert man die Leistungszahl?“",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Das Gas wird vor der zweiten Stufe kühler.* Kalter Dampf mischt sich mit heißem Gas. Die Endtemperatur sinkt.\n- **Richtig:** *Der Teilstrom muss nur vom Mitteldruck aus verdichtet werden.* Das spart Arbeit gegenüber dem Weg vom Verdampferdruck.\n- **Richtig:** *Der Hauptstrom geht kälter in die Drossel und nimmt je kg mehr Wärme auf.* Unterkühlung heißt weniger Dampf nach der Drossel.\n- **Falsch:** *Die Drosseln werden überflüssig.* Es gibt sogar zwei davon.\n- **Falsch:** *Durch beide Verdichterstufen fließt derselbe Massenstrom.* Durch die zweite Stufe fließt der Hauptstrom plus der eingespritzte Teil."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Messwerte prüfen: s₂ kleiner als s₁",
+     "aufgabe": "An einem Verdichter werden s₁ = 1,75 kJ/(kg K) vor und s₂ = 1,72 kJ/(kg K) hinter der Maschine bestimmt. Was kann das bedeuten?",
+     "auswahl": [
+      "Der Verdichter gibt Wärme an die Umgebung oder an Kühlwasser ab.",
+      "Der Verdichter ist adiabat und besonders gut.",
+      "Der isentrope Wirkungsgrad ist dann größer als 1 und darf so angegeben werden.",
+      "Wenn der Verdichter wirklich adiabat ist, steckt ein Messfehler in den Werten."
+     ],
+     "richtig": [
+      0,
+      3
+     ],
+     "ergebnis": "Sinkende Entropie geht nur mit Wärmeabgabe. Bei einem adiabaten Verdichter ist sie ein Fehlerzeichen.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Der Verdichter gibt Wärme an die Umgebung oder an Kühlwasser ab.* Mit der Wärme verlässt Entropie das Gas. Dann darf s sinken.\n- **Falsch:** *Der Verdichter ist adiabat und besonders gut.* Der beste adiabate Verdichter hat s₂ = s₁. Besser geht es nicht.\n- **Falsch:** *Der isentrope Wirkungsgrad ist dann größer als 1 und darf so angegeben werden.* Für gekühlte Verdichter ist er gar nicht sinnvoll definiert, und über 1 ist immer ein Alarmzeichen.\n- **Richtig:** *Wenn der Verdichter wirklich adiabat ist, steckt ein Messfehler in den Werten.* Adiabat kann die Entropie eines Stoffstroms nur steigen oder gleich bleiben."
+      }
+     ]
     }
    ]
   },
@@ -983,7 +1167,7 @@
    "varianten": [
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Wärmezufuhr in vier Prozessen",
      "aufgabe": "Wie wird in den idealen Vergleichsprozessen die **Wärme zugeführt**?",
      "auswahl": [
       "Joule (Gasturbine): isochor",
@@ -1006,7 +1190,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Otto und Diesel im p,v-Diagramm",
      "aufgabe": "Zwei ideale Motorprozesse im p,v-Diagramm.\n\n![p,v-Diagramme zweier Kreisprozesse A und B mit den Zuständen 1 bis 4](img/TQ12-motoren.svg)\n\nWas stimmt?",
      "auswahl": [
       "Das Verdichtungsverhältnis ist v₁/v₂.",
@@ -1030,7 +1214,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Otto: mehr Wärme ändert η nicht",
      "aufgabe": "Wahr oder falsch?\n\nFührt man im idealen Otto-Prozess bei gleichem Verdichtungsverhältnis mehr Wärme zu, dann steigt der thermische Wirkungsgrad.",
      "auswahl": [
       "Wahr",
@@ -1049,7 +1233,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Otto: η aus dem Verdichtungsverhältnis",
      "aufgabe": "Ein idealer Otto-Prozess hat das Verdichtungsverhältnis ε = 10, κ = 1,4. Wie groß ist $\\eta _{th}$?",
      "auswahl": [
       "0,40",
@@ -1070,7 +1254,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Motor als geschlossenes System",
      "aufgabe": "Im Kolbenmotor rechnet man als **geschlossenes** System. Was folgt daraus?",
      "auswahl": [
       "Für einen vollen Umlauf ist Σw = $\\sum w_t$.",
@@ -1093,7 +1277,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Stirling und sein Regenerator",
      "aufgabe": "Was gilt für den idealen **Stirling-Prozess**?",
      "auswahl": [
       "Ohne Regenerator ist der Wirkungsgrad kleiner.",
@@ -1116,7 +1300,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Innere oder äußere Wärmezufuhr",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Der Ottomotor bekommt seine Wärme durch Verbrennung im Gas selbst.\n\n**II.** Der Stirlingmotor bekommt seine Wärme durch die Zylinderwand von außen.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -1137,7 +1321,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Warum reale Motoren schlechter sind",
      "aufgabe": "Warum ist der Wirkungsgrad eines **realen** Ottomotors kleiner als der des Vergleichsprozesses?",
      "auswahl": [
       "Im realen Motor gilt der 1. Hauptsatz nur näherungsweise.",
@@ -1162,7 +1346,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Leistung eines Viertaktmotors",
      "aufgabe": "Ein Viertaktmotor mit 4 Zylindern läuft mit 3000 Umdrehungen je Minute. Jedes Arbeitsspiel eines Zylinders liefert 0,5 kJ. Wie groß ist die Leistung?",
      "auswahl": [
       "12,5 kW",
@@ -1183,7 +1367,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Offene Gasturbine gegen Joule",
      "aufgabe": "Was gilt für eine **offene Gasturbine** im Vergleich zum geschlossenen Joule-Prozess?",
      "auswahl": [
       "Die Verbrennung liefert den Druck, ein Verdichter ist unnötig.",
@@ -1207,7 +1391,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Joule: η aus dem Druckverhältnis",
      "aufgabe": "Ein idealer Joule-Prozess (κ = 1,4) hat das **Druck**verhältnis 10. Wie groß ist $\\eta _{th}$?",
      "auswahl": [
       "0,48",
@@ -1228,7 +1412,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Anteil des Verdichters an der Turbine",
      "aufgabe": "Ideale Gasturbine: T₁ = 300 K, T₃ = 1400 K, Druckverhältnis 10. Damit wird T₂ = 579 K und T₄ = 725 K, $c_p$ = 1,005 kJ/(kg K). Was stimmt?",
      "auswahl": [
       "Die Verdichterarbeit ist vernachlässigbar.",
@@ -1250,7 +1434,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Kalte Ansaugluft spart Arbeit",
      "aufgabe": "Wahr oder falsch?\n\nAn einem kalten Wintertag braucht der Verdichter einer Gasturbine bei gleichem Druckverhältnis weniger Arbeit je kg Luft.",
      "auswahl": [
       "Wahr",
@@ -1269,7 +1453,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Otto gegen Diesel: was man festhält",
      "aufgabe": "Vergleiche die idealen Prozesse von **Otto- und Dieselmotor** (κ = 1,4). Was stimmt?",
      "auswahl": [
       "Beide Wirkungsgrade hängen nur vom Verdichtungsverhältnis ab.",
@@ -1292,7 +1476,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Gasturbine verbessern",
      "aufgabe": "Wie kann man den Wirkungsgrad einer **realen** Gasturbine verbessern?",
      "auswahl": [
       "Verdichter mit höherem isentropen Wirkungsgrad",
@@ -1312,6 +1496,54 @@
       {
        "titel": "Begründung",
        "text": "- **Richtig:** *Verdichter mit höherem isentropen Wirkungsgrad*: Er verbraucht einen großen Teil der Turbinenarbeit, deshalb wirkt das stark.\n- **Richtig:** *Höhere Eintrittstemperatur in die Turbine*: Mehr Turbinenarbeit bei gleicher Verdichterarbeit. Grenze sind die Schaufeln, deshalb werden sie gekühlt.\n- **Falsch:** *Höherer Druckverlust in der Brennkammer*: Er verkleinert das nutzbare Druckverhältnis der Turbine.\n- **Richtig:** *Abgaswärme zum Vorwärmen der verdichteten Luft nutzen*: Das geht, solange das Abgas heißer ist als die Luft nach dem Verdichter.\n- **Richtig:** *Abgas in einem nachgeschalteten Dampfprozess nutzen*: Gas- und Dampfkraftwerk: Die Abwärme der Gasturbine heizt den Dampfkessel."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Vier Prozesse im T,s-Diagramm zuordnen",
+     "aufgabe": "Vier ideale Kreisprozesse mit Gas im T,s-Diagramm. A und B haben dieselbe Verdichtung 1 → 2 und dieselbe Höchsttemperatur.\n\n![T,s-Diagramme der Prozesse A, B, C und D](img/TQ12-ts-vier.svg)\n\nWelche Aussagen stimmen?",
+     "auswahl": [
+      "In allen vier Prozessen wird isentrop verdichtet.",
+      "D ist der Diesel-Prozess.",
+      "A ist der Otto-Prozess.",
+      "B ist der Joule-Prozess.",
+      "C ist der Stirling-Prozess."
+     ],
+     "richtig": [
+      2,
+      3,
+      4
+     ],
+     "ergebnis": "Senkrecht: isentrop. Waagerecht: isotherm. Steile Kurve: isochor. Flachere Kurve: isobar.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *In allen vier Prozessen wird isentrop verdichtet.* In C läuft die Verdichtung isotherm von rechts nach links.\n- **Falsch:** *D ist der Diesel-Prozess.* Ein Rechteck aus Isothermen und Isentropen ist der Carnot-Prozess.\n- **Richtig:** *A ist der Otto-Prozess.* Zwei Isentropen und zwei Isochoren. Die Isochore ist im T,s-Diagramm steiler als die Isobare, weil $c_v$ kleiner ist als $c_p$.\n- **Richtig:** *B ist der Joule-Prozess.* Zwei Isentropen und zwei Isobaren, flacher als die Linien von A.\n- **Richtig:** *C ist der Stirling-Prozess.* Zwei Isothermen (waagerecht) und zwei Isochoren.\n\n**Merke:** Steigung im T,s-Diagramm: $T/c_v$ für die Isochore, $T/c_p$ für die Isobare."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Joule im T,s: ideal und real",
+     "aufgabe": "Gasturbine als geschlossener Joule-Prozess im T,s-Diagramm. Durchgezogen: idealer Prozess 1–2s–3–4s. Gestrichelt: reale Verdichtung 1 → 2 und reale Entspannung 3 → 4.\n\n![T,s-Diagramm des Joule-Prozesses mit idealen und realen Zuständen](img/TQ12-joule.svg)\n\nWas stimmt?",
+     "auswahl": [
+      "Wärme wird auf der oberen Isobaren bis 3 zugeführt.",
+      "2 liegt rechts von 2s, weil im Verdichter Entropie erzeugt wird.",
+      "Die Strecke 2s → 3 ist eine Isotherme.",
+      "Die Fläche 1–2s–3–4s ist die Nutzarbeit je kg des idealen Prozesses.",
+      "Die reale Turbine liefert mehr Arbeit, weil 4 höher liegt als 4s."
+     ],
+     "richtig": [
+      0,
+      1,
+      3
+     ],
+     "ergebnis": "Oben Wärme hinein, unten heraus, Fläche = Nutzarbeit. Reale Linien lehnen sich nach rechts.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Wärme wird auf der oberen Isobaren bis 3 zugeführt.* Dort steigen T und s. Auf der unteren Isobaren von 4 nach 1 wird Wärme abgegeben.\n- **Richtig:** *2 liegt rechts von 2s, weil im Verdichter Entropie erzeugt wird.* Adiabat kann s nur steigen. Die Endtemperatur ist dadurch höher als ideal.\n- **Falsch:** *Die Strecke 2s → 3 ist eine Isotherme.* Die Temperatur steigt dort stark. Es ist eine Isobare.\n- **Richtig:** *Die Fläche 1–2s–3–4s ist die Nutzarbeit je kg des idealen Prozesses.* Zugeführte minus abgegebene Wärme. Das gilt nur für reversible Linien.\n- **Falsch:** *Die reale Turbine liefert mehr Arbeit, weil 4 höher liegt als 4s.* Höheres T₄ heißt höheres h₄, also ein **kleineres** Gefälle h₃ − h₄."
       }
      ]
     }

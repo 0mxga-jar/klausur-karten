@@ -7,6 +7,260 @@
  "fehlerTitel": "Typische Denkfehler",
  "karten": [
   {
+   "id": "TV08",
+   "gruppe": "Ideales Gas",
+   "frage": "Warum hängt $u$ beim idealen Gas nur von $T$ ab, beim echten Stoff nicht?",
+   "antwort": "**Weil im idealen Gas die Teilchen nichts voneinander merken. Dann ist es egal, wie weit sie auseinander sind.**\n\nInnere Energie besteht aus zwei Teilen: Bewegung (Temperatur) und Anziehung zwischen den Teilchen (Abstand). Das ideale Gas hat nur den ersten.\n\n**Beim echten Stoff** kostet Auseinanderziehen Energie, wie bei zwei Magneten. Deshalb hängt $u$ auch vom Volumen ab. Das Extrembeispiel ist das **Verdampfen**: Temperatur gleich, $u$ steigt riesig, weil alle Teilchen getrennt werden.\n\n**Daran hängt viel:**\n\n- Ideales Gas in der Drossel: $T$ bleibt. Echter Stoff: wird meist kälter, weil das Auseinanderziehen Bewegungsenergie kostet (Joule-Thomson).\n- Für Gas reicht $c_v$ und $c_p$, für Kältemittel brauchst du eine Tabelle.\n- $\\Delta u=c_v\\Delta T$ gilt beim idealen Gas bei **jedem** Schritt.\n\n**Faustregel:** Gibt es eine Tabelle, dann nimm sie. Gibt es nur $R$ und $\\kappa$, ist das Gas ideal gemeint.",
+   "info": "ideales Gas · Verdampfen · Drossel"
+  },
+  {
+   "id": "TV09",
+   "gruppe": "Ideales Gas",
+   "frage": "Warum ist $c_p$ größer als $c_v$, und warum genau um $R$?",
+   "antwort": "**Bei festem Druck dehnt sich das Gas beim Heizen aus und schiebt den Kolben hoch. Diese Arbeit musst du mitbezahlen.**\n\n![Heizen bei festem Volumen und bei festem Druck](img/TV-cp-cv.svg)\n\n**Links** ist der Kolben festgeklemmt. Alle Wärme macht das Gas warm: $q=c_v\\,\\Delta T$.\n\n**Rechts** darf er steigen. Das Gas wird genauso warm, hebt aber zusätzlich: $q=c_v\\,\\Delta T+p\\,\\Delta v$.\n\n**Warum genau $R$?** Aus $pv=RT$ folgt bei festem Druck $p\\,\\Delta v=R\\,\\Delta T$. Pro Kelvin ist die Hubarbeit also immer $R$, egal bei welchem Druck und bei welchem Gas.\n\n**Für Luft:** $0{,}718+0{,}287=1{,}005$ kJ/(kg K). Rund 29 % der Wärme gehen ins Heben.\n\n**Bei Flüssigkeiten** ist $c_p\\approx c_v$, sie dehnen sich fast nicht aus. Deshalb steht bei Wasser nur ein $c$.\n\n**Gehört zusammen mit:** $Q=\\Delta U$ (isochor), $Q=\\Delta H$ (isobar), $\\kappa$, Otto gegen Diesel.",
+   "fehler": [
+    "„$c_p$ ist größer, weil bei festem Druck mehr Wärme in die Temperatur geht.“ Die Temperatur steigt gleich stark, die Wärme ist mehr."
+   ],
+   "info": "1. Hauptsatz · isochor und isobar"
+  },
+  {
+   "id": "TV10",
+   "gruppe": "Ideales Gas",
+   "frage": "Warum wird Luft beim schnellen Verdichten heiß, obwohl niemand heizt?",
+   "antwort": "**Der Kolben schlägt die Moleküle an. Sie prallen schneller ab, als sie gekommen sind, und schneller heißt heißer.**\n\nWie ein Tennisball, der auf einen Schläger trifft, der ihm entgegenkommt.\n\n**In der Bilanz:** $\\Delta U=Q+W$ mit $Q=0$. Die ganze Arbeit landet in der inneren Energie.\n\n**Schnell** heißt praktisch adiabat, die Wärme hat keine Zeit zu entkommen. **Langsam** heißt eher isotherm, die Wärme fließt während des Drückens ab.\n\n**Beispiel Dieselmotor:** Auf ein Zwanzigstel verdichtet wird aus 300 K rund $300\\cdot20^{0{,}4}=994$ K. Der Kraftstoff zündet von allein.\n\n**Daraus folgt auch,** warum die Isentrope im $p,v$-Diagramm steiler ist als die Isotherme: Beim Zusammendrücken steigt der Druck doppelt, durch weniger Platz **und** durch die höhere Temperatur. Beim Ausdehnen fällt er doppelt.",
+   "nachfragen": [
+    {
+     "f": "Warum kühlt eine Spraydose ab?",
+     "a": "Derselbe Vorgang rückwärts, dazu verdampft das Treibgas und holt sich die Wärme aus der Dose."
+    }
+   ],
+   "info": "Kolben · Isentrope · Dieselmotor"
+  },
+  {
+   "id": "TV12",
+   "gruppe": "Ideales Gas",
+   "frage": "Warum wird ein leerer Behälter heiß, wenn man ihn mit Umgebungsluft volllaufen lässt?",
+   "antwort": "**Weil die Luft draußen von hinten nachschiebt. Diese Arbeit steckt am Ende als Wärme in der Luft drinnen.**\n\n![Behälter füllt sich aus der Umgebung](img/TV-fuellen.svg)\n\nJedes Kilogramm draußen hat $u_a$. Beim Hineinschieben bekommt es von der Atmosphäre noch $p_av_a$ dazu. Macht zusammen $h_a$. Drinnen kommt es zur Ruhe und hat nur noch $u$, also muss $u_2=h_a$ sein.\n\n$$c_v\\,T_2=c_p\\,T_a\\;\\Rightarrow\\;T_2=\\kappa\\,T_a$$\n\nAus 20 °C werden theoretisch 137 °C. In echt kühlt die Wand schnell.\n\n**Die allgemeine Regel daraus:** Was über die Grenze **fließt**, zählt mit $h$. Was **drin ist**, zählt mit $u$.\n\nDamit kannst du jede Füll- und Entnahmeaufgabe aufstellen, auch mit Kessel und Kältemittel:\n\n$$U_2=U_1+m_{ein}h_{ein}-m_{aus}h_{aus}+Q$$",
+   "nachfragen": [
+    {
+     "f": "Und beim Ausströmen: Was passiert mit dem Rest im Tank?",
+     "a": "Er wird kalt. Er hat das ausströmende Gas hinausgeschoben und dafür Arbeit geleistet."
+    }
+   ],
+   "info": "Behälter füllen · u gegen h"
+  },
+  {
+   "id": "TV33",
+   "gruppe": "Ideales Gas",
+   "frage": "Warum steht in Thermo an so vielen Stellen ein $\\ln$?",
+   "antwort": "**Weil oft nicht die Änderung zählt, sondern die Änderung im Verhältnis zu dem, was schon da ist.** Addierst du lauter solche Anteile auf, kommt der $\\ln$ heraus:\n\n$$\\int_1^2\\frac{dv}v=\\ln\\frac{v_2}{v_1}$$\n\n**Dieselbe Idee überall:**\n\n- isotherme Arbeit: $p=\\frac{RT}v$, also $w=-RT\\ln\\frac{v_2}{v_1}$\n- Entropie: $ds=\\frac{c\\,dT}T$, also $c\\ln\\frac{T_2}{T_1}$\n- Mitteltemperatur: $\\frac{T_2-T_1}{\\ln(T_2/T_1)}$\n\n**Anschaulich:** Ein Kilogramm Luft isotherm von 1 auf 2 bar zu verdichten kostet genauso viel wie von 10 auf 20 bar. Nur das Verhältnis zählt.\n\n**Was du zum Umstellen brauchst:**\n\n- $\\ln\\frac ab=\\ln a-\\ln b=-\\ln\\frac ba$\n- $\\ln a^n=n\\ln a$, so kommst du an den Exponenten $n$ oder $\\kappa$\n- $\\ln\\frac{p_2}{p_1}=z$ heißt $p_2=p_1\\,e^z$\n\n**Regel:** Im $\\ln$ steht immer ein Verhältnis ohne Einheit, Temperaturen in Kelvin.",
+   "fehler": [
+    "$\\frac{\\ln T_2}{\\ln T_1}$ statt $\\ln\\frac{T_2}{T_1}$ tippen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Beispiel: $p_1v_1^n=p_2v_2^n$ nach $n$ auflösen?",
+     "a": "$\\frac{p_1}{p_2}=\\left(\\frac{v_2}{v_1}\\right)^n$, logarithmieren: $\\ln\\frac{p_1}{p_2}=n\\ln\\frac{v_2}{v_1}$, teilen: $n=\\frac{\\ln(p_1/p_2)}{\\ln(v_2/v_1)}$."
+    }
+   ],
+   "info": "Logarithmus · Arbeit · Entropie · n"
+  },
+  {
+   "id": "TV11",
+   "gruppe": "Offene Systeme",
+   "frage": "Warum ist es im Kolben $-\\int p\\,dv$, bei der Turbine aber $\\int v\\,dp$?",
+   "antwort": "**Weil die Turbine ihr Gas auch hinein- und hinausschieben muss. Dieses Schieben verändert die Arbeit, die an der Welle ankommt.**\n\n![Einschieben, Entspannen, Ausschieben](img/TV-wt-herkunft.svg)\n\nVerfolge ein Kilogramm durch die Turbine:\n\n1. Es wird von hinten hineingeschoben: bringt $p_1v_1$ mit.\n2. Es dehnt sich aus: gibt $\\int p\\,dv$ ab.\n3. Es muss gegen $p_2$ hinaus: kostet $p_2v_2$.\n\nZusammengezählt ist das die Fläche links von der Kurve, zur $p$-Achse: $\\int v\\,dp$.\n\n**Deshalb auch $h$ statt $u$:** Die Schiebearbeit $pv$ ist in $h=u+pv$ schon eingebaut. Geschlossen rechnest du mit $u$, offen mit $h$, und der Rest stimmt von selbst.\n\n**Test zum Merken:** Wärmeübertrager, Druck konstant. $\\int v\\,dp=0$, keine Wellenarbeit. Stimmt, da dreht sich ja nichts. Mit $\\int p\\,dv$ käme Unsinn heraus.",
+   "info": "offen gegen geschlossen · Enthalpie"
+  },
+  {
+   "id": "TV13",
+   "gruppe": "Offene Systeme",
+   "frage": "Warum ist Verdichten mit Kühlung billiger?",
+   "antwort": "**Kaltes Gas ist klein. Und je kleiner das Volumen, desto weniger kostet es, den Druck zu erhöhen.**\n\n$w_t=\\int v\\,dp$: Der Preis pro bar ist das aktuelle Volumen. Ohne Kühlung wird das Gas heiß, dehnt sich aus und macht dir die Arbeit selbst schwer.\n\n![Einstufig, zweistufig mit Zwischenkühlung, isotherm](img/TV-verdichtung.svg)\n\n**Luft, 1 auf 8 bar, 20 °C:**\n\n- isentrop: 239 kJ/kg\n- zwei Stufen, dazwischen abgekühlt: 204 kJ/kg\n- isotherm (ideal): 175 kJ/kg\n\n**Warum nicht gleich isotherm?** So schnell bekommst du die Wärme im laufenden Verdichter nicht heraus. Zwei Stufen mit Kühler dazwischen sind der machbare Kompromiss.\n\n**Dieselbe Idee** steckt in der zweistufigen Wärmepumpe und im Einspritzen von kaltem Sattdampf zwischen den Stufen. Bei der Turbine ist es umgekehrt: Dort will man **heißes** Gas mit großem Volumen, also zwischendurch heizen.",
+   "fehler": [
+    "Mit „kaltes Gas hat weniger Druck“ begründen. Der Enddruck ist vorgegeben, es geht ums Volumen."
+   ],
+   "info": "Verdichter · Zwischenkühlung"
+  },
+  {
+   "id": "TV14",
+   "gruppe": "Offene Systeme",
+   "frage": "Warum ist bei der Drossel ausgerechnet $h$ konstant?",
+   "antwort": "**Weil nichts hinein- oder hinausgeht außer dem Stoff selbst. Und die Energie eines strömenden Stoffs ist $h$.**\n\n![Drossel mit Ein- und Ausschieben](img/TV-drossel.svg)\n\nVerfolge ein Kilogramm: Von hinten wird es hineingeschoben ($+p_1v_1$), vorne schiebt es seine Vorgänger weg ($-p_2v_2$). Keine Wärme, keine Welle:\n\n$$\\begin{aligned}u_2-u_1&=p_1v_1-p_2v_2\\\\ u_1+p_1v_1&=u_2+p_2v_2\\end{aligned}$$\n\nDas ist $h_1=h_2$.\n\n**Warum nicht $s$?** Der Druck hätte eine Turbine antreiben können. Stattdessen verwirbelt er. Diese vertane Arbeit ist erzeugte Entropie, $s$ steigt.\n\n**Warum nicht $T$?** Nur beim idealen Gas, denn da hängt $h$ nur von $T$ ab. Verdampft unterwegs ein Teil, holt er sich die Energie aus dem Rest, und es wird kalt.\n\n**Merke:** $h_1=h_2$ vergleicht Anfang und Ende. Dazwischen, in der engsten Stelle, ist der Stoff schnell und $h$ kurz kleiner.",
+   "nachfragen": [
+    {
+     "f": "Wozu ist die Drossel in der Wärmepumpe gut?",
+     "a": "Sie trennt hohen und niedrigen Druck. Damit legt sie fest, bei welcher Temperatur verdampft wird."
+    }
+   ],
+   "info": "Drossel · Enthalpie · Entropie"
+  },
+  {
+   "id": "TV24",
+   "gruppe": "Offene Systeme",
+   "frage": "Warum kostet Wasser auf 100 bar zu pumpen fast nichts, Luft dagegen enorm viel?",
+   "antwort": "**Weil $w_t=\\int v\\,dp$ am Volumen hängt. Ein Kilogramm Wasser hat 1 Liter, ein Kilogramm Luft 840 Liter.**\n\n![Arbeit als Fläche bei Flüssigkeit und Gas](img/TV-pumpe-verdichter.svg)\n\n**Zahlen, 1 auf 100 bar, ideal:**\n\n- Wasser: rund 10 kJ/kg\n- Luft: 803 kJ/kg\n\n**Dieser eine Gedanke erklärt:**\n\n- **Dampfkraftwerk:** Erst pumpen, dann verdampfen. Aus kleinem Volumen wird großes, das die Turbine antreibt. Die Pumpe frisst unter 1 % der Turbinenarbeit.\n- **Gasturbine:** Hier muss Gas verdichtet werden, das kostet die Hälfte bis zwei Drittel der Turbinenarbeit. Deshalb sind gute Wirkungsgrade dort so wichtig.\n- **Drossel statt Turbine** in der Wärmepumpe: Aus Flüssigkeit ist kaum Arbeit zu holen.\n- **Zwischenkühlung:** Kühles Gas hat weniger Volumen.\n\n**In Aufgaben** darfst du die Pumpe deshalb oft vernachlässigen. Schreib es dazu: $h_2\\approx h_1$.",
+   "info": "Pumpe · Gasturbine · Drossel"
+  },
+  {
+   "id": "TV36",
+   "gruppe": "Offene Systeme",
+   "frage": "Ein schlechter Verdichter: In welchen Zahlen der Wärmepumpen-Aufgabe siehst du ihn wieder?",
+   "antwort": "**In fast allen. Eine Ursache, viele Folgen.**\n\nPropan, −5/45 °C, je Kilogramm:\n\n| | $\\eta_{sV}=1$ | $\\eta_{sV}=0{,}75$ |\n|---|---|---|\n| $w_t$ in kJ/kg | 64,1 | 85,4 |\n| $T_2$ in °C | 55 | 65 |\n| $s_2-s_1$ in kJ/(kg K) | 0 | 0,064 |\n| $\\varepsilon_{WP}$ | 4,99 | 4,00 |\n| $e_V$ in kJ/kg ($T_a=0$ °C) | 0 | 17,5 |\n\n**So hängt es zusammen:**\n\n1. Reibung braucht mehr Arbeit: $h_2$ steigt.\n2. Diese Arbeit bleibt im Gas: $T_2$ steigt.\n3. Es entsteht Entropie: $s_2>s_1$.\n4. Daraus der Exergieverlust $T_a\\,(s_2-s_1)$.\n5. $\\varepsilon$ sinkt, $\\eta_{ex}$ auch.\n\n**Der Trost:** Die Mehrarbeit kommt als Heizwärme oben an. Deshalb fällt $\\varepsilon_{WP}$ nicht ganz auf drei Viertel. Beim Kühlschrank ist es reiner Verlust, $\\varepsilon_K$ sinkt genau im Verhältnis $\\eta_{sV}$.",
+   "fehler": [
+    "Glauben, dass $\\eta_{sV}$ den Enddruck ändert. Der kommt allein von $T_K$."
+   ],
+   "info": "Verdichter · Entropie · Exergie · ε"
+  },
+  {
+   "id": "TV15",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Dieselbe Drosselung macht Propan eiskalt, Luft aber kaum. Warum?",
+   "antwort": "**Beim Propan verdampft ein Teil, bei der Luft nicht. Verdampfen frisst Energie, und die kommt aus der Temperatur.**\n\n- **Luft,** 10 auf 1 bar, 20 °C: nur rund 2 K kälter. Die Moleküle ziehen sich nur wenig an.\n- **Flüssiges Propan,** 45 °C, 15,3 auf 4,06 bar: 50 K kälter. Etwa ein Drittel der Flüssigkeit verdampft.\n\n**Beide Male ist $h$ gleich.** Beim Propan wird nur innerhalb des Stoffs umverteilt: Fühlbare Wärme wird zu Verdampfungswärme.\n\n**Warum genau −5 °C?** Weil im Nassdampf zu 4,06 bar nur diese Temperatur passt. Es verdampft so lange etwas, bis die Temperatur zum Druck passt.\n\n**Daher kommt auch** $x_4$: Der Dampfgehalt nach der Drossel ist genau der Anteil, der für das Abkühlen „geopfert“ wurde. Er kann im Verdampfer nichts mehr aufnehmen. Deshalb hilft Unterkühlen: weniger Abkühlung nötig, kleineres $x_4$.",
+   "info": "Drossel · Verdampfen · x nach der Drossel"
+  },
+  {
+   "id": "TV17",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Warum kann man im Nassdampfgebiet Druck und Temperatur nicht frei wählen?",
+   "antwort": "**Weil Flüssigkeit und Dampf ständig Moleküle austauschen. Nur bei einem bestimmten Druck gehen gleich viele hinüber wie zurück.**\n\n![Dampfdruckkurve von Propan](img/TV-dampfdruck.svg)\n\n**Heizt du einen geschlossenen Tank,** haben mehr Moleküle genug Schwung, um aus der Flüssigkeit zu entkommen. Der Dampf wird dichter, bis wieder Gleichgewicht ist. Zu jeder Temperatur gehört so genau ein Druck.\n\n**Drückst du mehr,** kondensiert alles. Nimmst du Druck weg, verdampft alles. Beides zugleich gibt es nur auf der Kurve.\n\n**Das nutzt du überall:**\n\n- Manometer an der Gasflasche zeigt $T$, nicht die Füllmenge.\n- Wärmepumpe: Mit dem Druck stellst du die Verdampfungstemperatur ein.\n- Kondensator im Kraftwerk: Kaltes Kühlwasser macht von selbst Unterdruck.\n- Implosion: Abgekühlter Dampf hat nur noch den kleinen Dampfdruck.\n- Schnellkochtopf: höherer Druck, also heißeres Wasser.\n\n**Für die Rechnung:** $p$ und $T$ sind eine Angabe. Du brauchst noch $x$, $v$, $h$ oder $s$.",
+   "nachfragen": [
+    {
+     "f": "Was sagt die Phasenregel dazu?",
+     "a": "$F=1+2-2=1$. Genau eine Größe ist frei wählbar."
+    }
+   ],
+   "info": "Dampfdruck · Tank · Wärmepumpe"
+  },
+  {
+   "id": "TV18",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Warum wird die Verdampfungswärme mit steigendem Druck kleiner und am kritischen Punkt null?",
+   "antwort": "**Weil sich Flüssigkeit und Dampf immer ähnlicher werden. Am Ende gibt es nichts mehr zu trennen.**\n\n![Enthalpie von Wasser und Dampf](img/TV-verdampfung.svg)\n\nVerdampfungswärme bezahlt zwei Dinge: die Moleküle aus der Flüssigkeit lösen und ihnen Platz schaffen. Mit steigender Temperatur wird die Flüssigkeit lockerer und der Dampf dichter gepackt. Beide Posten schrumpfen.\n\n**Am kritischen Punkt** haben beide dieselbe Dichte. Es gibt keine Oberfläche mehr zwischen ihnen.\n\n**Was folgt daraus für Aufgaben?**\n\n- CO₂-Flasche im Sommer ($T_c=31$ °C): Steht sie wärmer, gibt es gar keinen Flüssigkeitsspiegel mehr.\n- Hoher Kesseldruck im Kraftwerk: weniger Wärme beim Verdampfen, mehr beim Vorwärmen und Überhitzen.\n- CO₂-Wärmepumpe: oben kein Kondensieren, sondern gleitendes Abkühlen.\n\n**Oberhalb** kannst du vom „Wasser“ zum „Dampf“ kommen, ohne dass es je siedet: außen um den kritischen Punkt herum.",
+   "info": "kritischer Punkt · CO₂ · Kesseldruck"
+  },
+  {
+   "id": "TV19",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Im geschlossenen Tank steigt beim Erwärmen der Flüssigkeitsspiegel. Es kommt aber nichts dazu. Wie geht das?",
+   "antwort": "**Die Flüssigkeit dehnt sich aus, und in einem vollen Tank ist das stärker als das Verdampfen.**\n\n![Füllstände bei 0 und 65 °C](img/TV-spiegel.svg)\n\nZwei Vorgänge laufen gegeneinander:\n\n- Etwas Flüssigkeit verdampft → Spiegel sinkt.\n- Die restliche wird leichter (Propan: 529 kg/m³ bei 0 °C, 416 bei 65 °C) → Spiegel steigt.\n\n**Wer gewinnt?** Im vollen Tank ist über der Flüssigkeit kaum Platz. Der Dampf dort wird schnell dicht genug, es muss kaum etwas verdampfen. Die Ausdehnung gewinnt, am Ende ist er randvoll flüssig. Im fast leeren Tank ist viel Platz, alles verdampft.\n\n**Die Grenze** dazwischen ist die kritische Dichte $\\rho_c$. Dort werden Flüssigkeit und Dampf gleichzeitig gleich.\n\n**So begründest du es in der Klausur:** „Die Dichte im Tank ist konstant und größer als $\\rho_c$. Beim Erwärmen trifft die senkrechte Linie im $T,\\rho$-Diagramm die Siedelinie.“ Das gibt den Punkt.",
+   "fehler": [
+    "„Beim Erwärmen verdampft Flüssigkeit, also sinkt der Spiegel.“ Das ist nur die halbe Wahrheit."
+   ],
+   "info": "Tank · Dichte · kritischer Punkt"
+  },
+  {
+   "id": "TV20",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Warum vereist eine Gasflasche, wenn man viel Gas zieht, und warum sinkt dann der Druck?",
+   "antwort": "**Das entnommene Gas muss in der Flasche erst verdampfen. Die Wärme dafür kommt zuerst aus der Flüssigkeit selbst.**\n\n1. Du entnimmst Dampf, der Druck fällt ein wenig.\n2. Flüssigkeit verdampft nach und braucht $\\Delta h_v$ (Propan: rund 350 kJ/kg).\n3. Kommt von außen nicht schnell genug Wärme, kühlt die Flüssigkeit ab.\n4. Kältere Flüssigkeit heißt kleinerer Dampfdruck.\n\n**Langsam entnommen** reicht die Wärme durch die Wand: $T$ und $p$ bleiben konstant. Das ist der Klausurfall, dort ist nach genau dieser Wärme gefragt:\n\n$$Q=m_{verdampft}\\cdot\\Delta h_v$$\n\n**Entnimmst du unten Flüssigkeit,** muss fast nichts verdampfen. Nur der frei gewordene Platz füllt sich mit Dampf. Deshalb bleibt eine Flasche mit Steigrohr viel wärmer.\n\n**Gehört zusammen mit:** Dampfdruckkurve, Entnahmebilanz, Kühlmittel in der Drossel. Überall gilt: Verdampfen kühlt.",
+   "fehler": [
+    "„Das Gas wird beim Ausströmen kalt und kühlt die Flasche.“ Die Kälte entsteht beim Verdampfen **in** der Flasche."
+   ],
+   "info": "Entnahme · Verdampfungswärme · Druck"
+  },
+  {
+   "id": "TV21",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Warum darf ein Flüssiggastank nie randvoll gefüllt werden?",
+   "antwort": "**Dampf ist ein weiches Polster, Flüssigkeit fast nicht zusammendrückbar. Ist kein Dampf mehr da, steigt der Druck bei jedem Grad dramatisch.**\n\n**Beispiel Propan** mit 470 kg/m³:\n\n- 20 °C: 8 bar, noch Platz im Tank\n- 38,6 °C: randvoll, 13 bar\n- 48,6 °C: 57 bar\n\nVorher stieg der Druck um etwa 0,3 bar je Kelvin, danach um mehr als 4.\n\n**Warum der Knick?** Solange beide Phasen da sind, bestimmt die Dampfdruckkurve den Druck. Danach gibt es nur noch Ausdehnung gegen feste Wände:\n\n$$\\Delta p=\\frac{\\alpha}{\\gamma}\\,\\Delta T$$\n\nDas kleine $\\gamma$ (kaum zusammendrückbar) steht im Nenner, also wird $\\Delta p$ groß.\n\n**Deshalb** gibt es eine Füllgrenze (etwa 80 bis 85 %) und ein Sicherheitsventil. In Aufgaben heißt die Frage „Berstdruck“ oder „Ab welcher Temperatur …“.",
+   "info": "Tank · Berstdruck"
+  },
+  {
+   "id": "TV31",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Bei der Entnahme verschwindet Masse aus dem Tank. Warum wandert der Punkt im $T,s$-Diagramm nach rechts, also zu größerem $s$?",
+   "antwort": "**Weil das Diagramm Werte pro Kilogramm zeigt, und zwar für das, was noch drin ist.**\n\nDrinnen bleibt immer mehr Dampf und immer weniger Flüssigkeit. Der Rest wird im Mittel dampfiger, also steigen $x$, $v$, $h$ und $s$.\n\n**Propan, 20 °C, Tank 1 m³, erst 200 kg, am Ende nur Sattdampf:**\n\n- $s$ steigt von 1,25 auf 2,35 kJ/(kg K)\n- $S=m\\,s$ fällt von 249 auf 43 kJ/K\n\nBeides ist wahr. Die Entropie im Tank sinkt, weil mit der Masse auch Entropie hinausfließt.\n\n**Im Diagramm:** waagerecht ($T$ fest) bis zur Taulinie. Im $T,\\rho$-Bild geht es nach links, denn $\\rho$ sinkt.\n\n**Und das entnommene Propan?** Das ist ein eigener Punkt: Wird Flüssigkeit entnommen, liegt er auf der Siedelinie, bei Dampf auf der Taulinie. Er gehört nicht zur Linie des Tanks.",
+   "fehler": [
+    "Bei Flüssigentnahme den Punkt zur Siedelinie wandern lassen. Dort landet das Entnommene, nicht der Rest."
+   ],
+   "info": "Entnahme · T,s-Diagramm · Entropie"
+  },
+  {
+   "id": "TV32",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Siedendes Propan (40 °C) kommt auf 5 °C: durch eine Drossel, durch eine ideale Turbine oder im geschlossenen, gekühlten Tank. Warum ist $x$ jedes Mal anders?",
+   "antwort": "**Weil jedes Mal etwas anderes festgehalten wird: $h$, $s$ oder $v$.** Die Temperatur danach ist dieselbe, der Punkt auf der Waagerechten nicht.\n\n| Weg | fest | $x$ |\n|---|---|---|\n| Drossel | $h$ | 0,257 |\n| Turbine | $s$ | 0,238 |\n| Tank | $v$ | 0,0027 |\n\n**Immer dieselbe Formel,** nur mit einem anderen Buchstaben:\n\n$$x=\\frac{y-y'}{y''-y'}\\qquad y=h,\\ s,\\ v$$\n\n**Die Reihenfolge verstehen:** Die Drossel behält alle Energie, also verdampft am meisten. Die Turbine nimmt Arbeit heraus, es bleibt etwas weniger zum Verdampfen. Der Tank gibt seine Energie als Wärme ab und hat gar keinen Platz für Dampf. Dort verdampft fast nichts.\n\n**In jeder Aufgabe** ist das der Schritt von einem Zustand zum nächsten. Frag: Was bleibt gleich? Dann ablesen, einsetzen, fertig.",
+   "fehler": [
+    "$x$ des Startzustands mitnehmen. $x$ selbst bleibt bei keinem der drei Wege gleich."
+   ],
+   "info": "Drossel · Turbine · Tank"
+  },
+  {
+   "id": "TV35",
+   "gruppe": "Nassdampf und Behälter",
+   "frage": "Bei der Entnahme rechnest du $Q=m\\cdot\\Delta h_v$, beim Abkühlen des Tanks nicht einfach $m\\,\\Delta h$. Warum der Unterschied?",
+   "antwort": "**Weil bei der Entnahme der Druck gleich bleibt, beim Abkühlen nicht.**\n\nImmer richtig ist die Bilanz mit $U$:\n\n$$Q=U_2-U_1+m_{ab}\\,h_{ab}$$\n\nUnd $U=H-pV$, also $\\Delta U=\\Delta H-V\\,\\Delta p$, denn der Tank ist starr.\n\n- **Entnahme,** $T$ fest: Im Nassdampf ist dann auch $p$ fest, $V\\,\\Delta p=0$. Übrig bleibt nur die Verdampfungswärme für das, was verdampft.\n- **Abkühlen,** $T$ fällt: $p$ fällt mit. Der Term $-V\\,\\Delta p$ bleibt stehen.\n\n**Wie groß ist er?** Propan, 20 auf 0 °C, 2 m³: $-V\\,\\Delta p=724$ kJ.\n\n**Was daraus folgt:** $H$ ist keine verbotene Größe im Tank. Sie ist nur eine Abkürzung, die festen Druck braucht.\n\n**Reihenfolge in der Klausur:** Bilanz mit $U$ hinschreiben, dann prüfen, ob $p$ konstant ist, dann kürzen. Für die Begründung gibt es einen Punkt.",
+   "fehler": [
+    "Die Abkürzung auch dann benutzen, wenn sich die Temperatur während der Entnahme ändert."
+   ],
+   "info": "Tank · U gegen H · Entnahme"
+  },
+  {
+   "id": "TV22",
+   "gruppe": "Kreisprozesse",
+   "frage": "Was erzählt dir die Fläche im $T,s$-Diagramm?",
+   "antwort": "**Unter einer reversiblen Kurve liegt die Wärme. Eingeschlossen im Kreis liegt die Arbeit.**\n\n![Flächen bei Kraftmaschine und Wärmepumpe](img/TV-flaeche-ts.svg)\n\nAus $\\delta q=T\\,ds$ folgt: kleine Schritte $ds$ mal Höhe $T$, also Fläche.\n\n**So liest du ein Diagramm in Sekunden:**\n\n- Kurve läuft nach **rechts**: Wärme geht hinein. Nach **links**: hinaus.\n- **Senkrecht:** keine Wärme, isentrop.\n- Schmale, hohe Fläche: wenig Entropie, viel Arbeit möglich.\n\n**Vergleich mit $p,v$:** Dort ist die Fläche unter der Kurve Arbeit. Die eingeschlossene Fläche ist in beiden Bildern gleich groß, weil im Kreis $\\sum w=-\\sum q$ gilt.\n\n**Grenze der Regel:** Bei Reibung und in der Drossel ist die Fläche **nicht** die Wärme. Eine adiabate, reale Verdichtung läuft nach rechts, obwohl keine Wärme fließt. Die Fläche darunter ist dort Reibungsarbeit.\n\n**Verbesserung sehen:** Alles, was den Kreis nach oben oder unten vergrößert, ohne ihn zu verbreitern, hebt $\\eta_{th}$.",
+   "fehler": [
+    "Flächen bis zur gezeichneten Achse nehmen, die bei 0 °C statt 0 K beginnt."
+   ],
+   "info": "T,s-Diagramm · Wärme · Arbeit"
+  },
+  {
+   "id": "TV23",
+   "gruppe": "Kreisprozesse",
+   "frage": "Wie erklärt eine einzige Zahl, $T_m$, fast alle Kraftwerksverbesserungen?",
+   "antwort": "**$T_m$ macht aus jedem Prozess einen gedachten Carnot-Prozess. Dann siehst du sofort, ob eine Maßnahme hilft.**\n\n![Dampfkraftprozess mit Mitteltemperatur](img/TV-tm.svg)\n\n$$\\eta_{th}=1-\\frac{T_{m,ab}}{T_{m,zu}}$$\n\n(für einen reversiblen Prozess; bei realen kommen die Verluste dazu)\n\n**Jetzt durchprobieren:**\n\n- Frischdampf heißer → $T_{m,zu}$ steigt → besser\n- Kesseldruck höher → es siedet heißer → $T_{m,zu}$ steigt → besser\n- Zwischenüberhitzen → zusätzliche Wärme oben → besser\n- Speisewasser vorwärmen → kältestes Stück fällt weg → besser\n- Kondensator kälter → $T_{m,ab}$ sinkt → besser\n\n**Ernüchternd:** Trotz 500 °C heißem Dampf liegt $T_m$ hier nur bei 254 °C, denn der größte Teil der Wärme geht bei 311 °C ins Verdampfen und darunter ins Vorwärmen.\n\n**Umgekehrt bei der Wärmepumpe:** Dort soll $T_m$ oben möglichst klein sein.",
+   "nachfragen": [
+    {
+     "f": "Warum hilft beim Ottomotor eine hohe Verdichtung?",
+     "a": "Sie hebt die Temperatur, bei der die Wärme hineinkommt. Dieselbe Idee wie der höhere Kesseldruck."
+    },
+    {
+     "f": "Warum nicht einfach den Mittelwert der Temperaturen nehmen?",
+     "a": "Weil zählt, wie viel Wärme bei welcher Temperatur kommt. Beim Sieden kommt sehr viel bei einer einzigen."
+    }
+   ],
+   "info": "Mitteltemperatur · Dampfkraft · Otto"
+  },
+  {
+   "id": "TV25",
+   "gruppe": "Kreisprozesse",
+   "frage": "Wie kann eine Wärmepumpe aus 1 kW Strom 4 kW Wärme machen?",
+   "antwort": "**Sie macht keine Wärme. Sie holt 3 kW von draußen und hebt sie auf eine höhere Temperatur.**\n\n![Energie und Exergie der Wärmepumpe](img/TV-wp-energie.svg)\n\n**Der 1. Hauptsatz stimmt:** 1 kW Strom + 3 kW Umgebung = 4 kW Heizwärme.\n\n**Der 2. Hauptsatz auch:** Strom ist reine Exergie. Die 3 kW aus der Luft haben 0 Exergie. Bei 40 °C Heizung und 0 °C draußen stecken in den 4 kW nur $4\\left(1-\\frac{273}{313}\\right)=0{,}5$ kW Exergie. Aus 1 kW wurde also die Hälfte.\n\n**Damit ist $\\eta_{ex}\\approx0{,}5$ und $\\varepsilon=4$ gleichzeitig wahr:**\n\n$$\\eta_{ex}=\\varepsilon\\left(1-\\frac{T_a}{T_H}\\right)$$\n\n**Warum der Heizstab so schlecht ist:** Er macht aus 1 kW Exergie 1 kW Wärme, davon sind 0,13 kW Exergie.\n\n**Kühlschrank und Wärmepumpe sind dieselbe Maschine.** Nur die Seite, die dich interessiert, ist eine andere. Der Kühlschrank heizt die Küche.",
+   "nachfragen": [
+    {
+     "f": "Wird die Umgebung dabei nicht immer kälter?",
+     "a": "Örtlich ja, deshalb vereist der Verdampfer. Insgesamt kommt die Wärme durch die Hauswand wieder hinaus."
+    }
+   ],
+   "info": "Wärmepumpe · Exergie · Heizstab"
+  },
+  {
+   "id": "TV26",
+   "gruppe": "Kreisprozesse",
+   "frage": "Wie hängen Leistungszahl und Druckverhältnis zusammen?",
+   "antwort": "**Über die Temperaturen. Mehr Temperaturhub heißt größeres Druckverhältnis, und das heißt mehr Arbeit pro Kilogramm.**\n\nDie Kette läuft so:\n\nVorlauf heißer → Kondensator heißer → $p_K$ höher → größeres Druckverhältnis → längerer Weg für den Verdichter → $P$ steigt → $\\varepsilon$ sinkt.\n\n![Leistungszahl über dem Temperaturhub](img/TV-hub.svg)\n\n**Zahlen (Propan, Verdampfung 0 °C):** Bei 36 K Hub $\\varepsilon\\approx5{,}6$, bei 56 K nur noch 3,5.\n\n**Warum nicht linear?** Dampfdruck steigt mit der Temperatur immer steiler. Und die Drosselung wird zusätzlich schlechter: mehr Dampf nach der Drossel, weniger Aufnahme im Verdampfer.\n\n**Damit beantwortest du jede Verbesserungsfrage:** Macht die Maßnahme den Temperaturhub kleiner oder den Verdichter besser? Dann steigt $\\varepsilon$.\n\n- Fußbodenheizung statt Heizkörper: ja\n- größere Wärmeübertrager: ja\n- Erdsonde statt Winterluft: ja\n- mehr Kältemittel umpumpen: nein",
+   "info": "Leistungszahl · Dampfdruck · Temperaturhub"
+  },
+  {
+   "id": "TV27",
+   "gruppe": "Kreisprozesse",
+   "frage": "Ein Heizkraftwerk hat 90 % Nutzungsgrad, ein reines Stromkraftwerk 50 %. Ist es fast doppelt so gut?",
+   "antwort": "**Nein. In die 90 % zählt Heizwärme genauso viel wie Strom. Sie ist aber viel weniger wert.**\n\n**Vergleich mit 1 kWh Brennstoff:**\n\n- **Heizkraftwerk:** 0,35 kWh Strom und 0,55 kWh Wärme\n- **Getrennt:** Das reine Kraftwerk macht 0,50 kWh Strom. Davon gehen 0,15 in eine Wärmepumpe mit $\\varepsilon=4$, das gibt 0,60 kWh Wärme. Übrig bleiben 0,35 kWh Strom.\n\nBeide Wege liefern fast dasselbe, obwohl 0,90 gegen 0,50 ganz anders klingt.\n\n**Der faire Maßstab ist die Exergie:** Strom zählt 100 %, Fernwärme bei 90 °C rund 22 %, Heizwärme bei 40 °C noch weniger.\n\n**Trotzdem ist Kraft-Wärme-Kopplung sinnvoll,** weil sie Wärme nutzt, die sonst im Kühlturm landet. Sie kostet nur etwas Strom, weil der Dampf früher aus der Turbine geholt wird.\n\n**Textantwort für die Klausur:** Der Nutzungsgrad bewertet die Menge, $\\eta_{ex}$ die Qualität der Energie.",
+   "info": "Heizkraftwerk · Exergie · Wärmepumpe"
+  },
+  {
+   "id": "TV29",
+   "gruppe": "Kreisprozesse",
+   "frage": "Warum hängt bei der Wärmepumpe fast alles an $h_2$? Und was geht auch ohne?",
+   "antwort": "**Weil $h_2$ in drei Formeln zugleich steckt: Verdichterleistung, Heizwärme und Leistungszahl.**\n\nDie Kette davor ist lang:\n\n$T_0,T_K$ → Drücke → $h_1,s_1$ → $h_{2s}$ (interpolieren) → $\\eta_{sV}$ → $h_2$ → $\\dot m$ → $P$ → $\\varepsilon$\n\nReißt sie an einer Stelle, fehlt alles dahinter.\n\n**Ohne $h_2$ bekommst du trotzdem:**\n\n- Diagramm mit allen Punkten\n- $p_0$, $p_K$, $h_1$, $h_3$, $h_4=h_3$, $x_4$\n- Heizleistung aus dem Wasserstrom\n- Kälteleistung je Kilogramm, $h_1-h_4$\n- alle Formeln und Definitionen\n\n**Wenn es klemmt:** Schreib „Annahme: $h_2=\\dots$“ und rechne weiter. Ein guter Ersatzwert: $h$ bei $p_K$ und einer Temperatur rund 20 K über $T_K$. Für Propan −5/45 °C wären das 664 kJ/kg, gerechnet 663.",
+   "fehler": [
+    "Nach einem falschen $h_2$ aufhören. Folgefehler kosten meist nur einmal Punkte, wenn der Weg dasteht."
+   ],
+   "info": "Wärmepumpe · lange Kette · Ersatzwert"
+  },
+  {
    "id": "TV01",
    "gruppe": "Entropie und Exergie",
    "frage": "Energie bleibt erhalten. Warum die Entropie nicht?",
@@ -102,196 +356,28 @@
    "info": "Vakuum · Mischung · Entropie"
   },
   {
-   "id": "TV08",
-   "gruppe": "Gas, Arbeit, Enthalpie",
-   "frage": "Warum hängt $u$ beim idealen Gas nur von $T$ ab, beim echten Stoff nicht?",
-   "antwort": "**Weil im idealen Gas die Teilchen nichts voneinander merken. Dann ist es egal, wie weit sie auseinander sind.**\n\nInnere Energie besteht aus zwei Teilen: Bewegung (Temperatur) und Anziehung zwischen den Teilchen (Abstand). Das ideale Gas hat nur den ersten.\n\n**Beim echten Stoff** kostet Auseinanderziehen Energie, wie bei zwei Magneten. Deshalb hängt $u$ auch vom Volumen ab. Das Extrembeispiel ist das **Verdampfen**: Temperatur gleich, $u$ steigt riesig, weil alle Teilchen getrennt werden.\n\n**Daran hängt viel:**\n\n- Ideales Gas in der Drossel: $T$ bleibt. Echter Stoff: wird meist kälter, weil das Auseinanderziehen Bewegungsenergie kostet (Joule-Thomson).\n- Für Gas reicht $c_v$ und $c_p$, für Kältemittel brauchst du eine Tabelle.\n- $\\Delta u=c_v\\Delta T$ gilt beim idealen Gas bei **jedem** Schritt.\n\n**Faustregel:** Gibt es eine Tabelle, dann nimm sie. Gibt es nur $R$ und $\\kappa$, ist das Gas ideal gemeint.",
-   "info": "ideales Gas · Verdampfen · Drossel"
-  },
-  {
-   "id": "TV09",
-   "gruppe": "Gas, Arbeit, Enthalpie",
-   "frage": "Warum ist $c_p$ größer als $c_v$, und warum genau um $R$?",
-   "antwort": "**Bei festem Druck dehnt sich das Gas beim Heizen aus und schiebt den Kolben hoch. Diese Arbeit musst du mitbezahlen.**\n\n![Heizen bei festem Volumen und bei festem Druck](img/TV-cp-cv.svg)\n\n**Links** ist der Kolben festgeklemmt. Alle Wärme macht das Gas warm: $q=c_v\\,\\Delta T$.\n\n**Rechts** darf er steigen. Das Gas wird genauso warm, hebt aber zusätzlich: $q=c_v\\,\\Delta T+p\\,\\Delta v$.\n\n**Warum genau $R$?** Aus $pv=RT$ folgt bei festem Druck $p\\,\\Delta v=R\\,\\Delta T$. Pro Kelvin ist die Hubarbeit also immer $R$, egal bei welchem Druck und bei welchem Gas.\n\n**Für Luft:** $0{,}718+0{,}287=1{,}005$ kJ/(kg K). Rund 29 % der Wärme gehen ins Heben.\n\n**Bei Flüssigkeiten** ist $c_p\\approx c_v$, sie dehnen sich fast nicht aus. Deshalb steht bei Wasser nur ein $c$.\n\n**Gehört zusammen mit:** $Q=\\Delta U$ (isochor), $Q=\\Delta H$ (isobar), $\\kappa$, Otto gegen Diesel.",
+   "id": "TV30",
+   "gruppe": "Entropie und Exergie",
+   "frage": "Warum läuft die Isochore im $T,s$-Diagramm beim Heizen nach rechts oben, und warum steiler als die Isobare?",
+   "antwort": "**Nach rechts, weil Wärme Entropie mitbringt. Steiler, weil bei festem Volumen weniger Wärme für dasselbe Grad reicht.**\n\nReversibel gilt $\\delta q=T\\,ds$, und beim Heizen ist $\\delta q=c\\,dT$. Gleichgesetzt:\n\n$$\\frac{dT}{ds}=\\frac Tc$$\n\n- isochor: $\\frac{T}{c_v}$\n- isobar: $\\frac{T}{c_p}$\n\nWeil $c_v<c_p$, ist die Isochore steiler. Für dieselbe Erwärmung muss isobar mehr Wärme hinein, also kommt auch mehr Entropie.\n\n**Im Nassdampf** ist der Unterschied am größten: Die Isobare liegt waagerecht, alle Wärme verdampft nur. Im geschlossenen Tank steigt beim Verdampfen der Druck, und mit ihm die Temperatur.\n\n![Isochoren in vier Diagrammen](img/TF-isochore.svg)\n\n**Wo du das brauchst:**\n\n- Tank im $T,s$-Diagramm: schräg, nie senkrecht\n- Otto gegen Diesel: Heizen beim Otto steiler\n- Wärme als Fläche: Bei gleicher Erwärmung liegt unter der flacheren Kurve mehr",
    "fehler": [
-    "„$c_p$ ist größer, weil bei festem Druck mehr Wärme in die Temperatur geht.“ Die Temperatur steigt gleich stark, die Wärme ist mehr."
+    "„Isochor heißt senkrecht.“ Nur dort, wo $v$ oder $\\rho$ auf der Achse steht."
    ],
-   "info": "1. Hauptsatz · isochor und isobar"
+   "info": "Isochore · Isobare · T,s-Diagramm"
   },
   {
-   "id": "TV10",
-   "gruppe": "Gas, Arbeit, Enthalpie",
-   "frage": "Warum wird Luft beim schnellen Verdichten heiß, obwohl niemand heizt?",
-   "antwort": "**Der Kolben schlägt die Moleküle an. Sie prallen schneller ab, als sie gekommen sind, und schneller heißt heißer.**\n\nWie ein Tennisball, der auf einen Schläger trifft, der ihm entgegenkommt.\n\n**In der Bilanz:** $\\Delta U=Q+W$ mit $Q=0$. Die ganze Arbeit landet in der inneren Energie.\n\n**Schnell** heißt praktisch adiabat, die Wärme hat keine Zeit zu entkommen. **Langsam** heißt eher isotherm, die Wärme fließt während des Drückens ab.\n\n**Beispiel Dieselmotor:** Auf ein Zwanzigstel verdichtet wird aus 300 K rund $300\\cdot20^{0{,}4}=994$ K. Der Kraftstoff zündet von allein.\n\n**Daraus folgt auch,** warum die Isentrope im $p,v$-Diagramm steiler ist als die Isotherme: Beim Zusammendrücken steigt der Druck doppelt, durch weniger Platz **und** durch die höhere Temperatur. Beim Ausdehnen fällt er doppelt.",
-   "nachfragen": [
-    {
-     "f": "Warum kühlt eine Spraydose ab?",
-     "a": "Derselbe Vorgang rückwärts, dazu verdampft das Treibgas und holt sich die Wärme aus der Dose."
-    }
-   ],
-   "info": "Kolben · Isentrope · Dieselmotor"
-  },
-  {
-   "id": "TV11",
-   "gruppe": "Gas, Arbeit, Enthalpie",
-   "frage": "Warum ist es im Kolben $-\\int p\\,dv$, bei der Turbine aber $\\int v\\,dp$?",
-   "antwort": "**Weil die Turbine ihr Gas auch hinein- und hinausschieben muss. Dieses Schieben verändert die Arbeit, die an der Welle ankommt.**\n\n![Einschieben, Entspannen, Ausschieben](img/TV-wt-herkunft.svg)\n\nVerfolge ein Kilogramm durch die Turbine:\n\n1. Es wird von hinten hineingeschoben: bringt $p_1v_1$ mit.\n2. Es dehnt sich aus: gibt $\\int p\\,dv$ ab.\n3. Es muss gegen $p_2$ hinaus: kostet $p_2v_2$.\n\nZusammengezählt ist das die Fläche links von der Kurve, zur $p$-Achse: $\\int v\\,dp$.\n\n**Deshalb auch $h$ statt $u$:** Die Schiebearbeit $pv$ ist in $h=u+pv$ schon eingebaut. Geschlossen rechnest du mit $u$, offen mit $h$, und der Rest stimmt von selbst.\n\n**Test zum Merken:** Wärmeübertrager, Druck konstant. $\\int v\\,dp=0$, keine Wellenarbeit. Stimmt, da dreht sich ja nichts. Mit $\\int p\\,dv$ käme Unsinn heraus.",
-   "info": "offen gegen geschlossen · Enthalpie"
-  },
-  {
-   "id": "TV12",
-   "gruppe": "Gas, Arbeit, Enthalpie",
-   "frage": "Warum wird ein leerer Behälter heiß, wenn man ihn mit Umgebungsluft volllaufen lässt?",
-   "antwort": "**Weil die Luft draußen von hinten nachschiebt. Diese Arbeit steckt am Ende als Wärme in der Luft drinnen.**\n\n![Behälter füllt sich aus der Umgebung](img/TV-fuellen.svg)\n\nJedes Kilogramm draußen hat $u_a$. Beim Hineinschieben bekommt es von der Atmosphäre noch $p_av_a$ dazu. Macht zusammen $h_a$. Drinnen kommt es zur Ruhe und hat nur noch $u$, also muss $u_2=h_a$ sein.\n\n$$c_v\\,T_2=c_p\\,T_a\\;\\Rightarrow\\;T_2=\\kappa\\,T_a$$\n\nAus 20 °C werden theoretisch 137 °C. In echt kühlt die Wand schnell.\n\n**Die allgemeine Regel daraus:** Was über die Grenze **fließt**, zählt mit $h$. Was **drin ist**, zählt mit $u$.\n\nDamit kannst du jede Füll- und Entnahmeaufgabe aufstellen, auch mit Kessel und Kältemittel:\n\n$$U_2=U_1+m_{ein}h_{ein}-m_{aus}h_{aus}+Q$$",
-   "nachfragen": [
-    {
-     "f": "Und beim Ausströmen: Was passiert mit dem Rest im Tank?",
-     "a": "Er wird kalt. Er hat das ausströmende Gas hinausgeschoben und dafür Arbeit geleistet."
-    }
-   ],
-   "info": "Behälter füllen · u gegen h"
-  },
-  {
-   "id": "TV13",
-   "gruppe": "Gas, Arbeit, Enthalpie",
-   "frage": "Warum ist Verdichten mit Kühlung billiger?",
-   "antwort": "**Kaltes Gas ist klein. Und je kleiner das Volumen, desto weniger kostet es, den Druck zu erhöhen.**\n\n$w_t=\\int v\\,dp$: Der Preis pro bar ist das aktuelle Volumen. Ohne Kühlung wird das Gas heiß, dehnt sich aus und macht dir die Arbeit selbst schwer.\n\n![Einstufig, zweistufig mit Zwischenkühlung, isotherm](img/TV-verdichtung.svg)\n\n**Luft, 1 auf 8 bar, 20 °C:**\n\n- isentrop: 239 kJ/kg\n- zwei Stufen, dazwischen abgekühlt: 204 kJ/kg\n- isotherm (ideal): 175 kJ/kg\n\n**Warum nicht gleich isotherm?** So schnell bekommst du die Wärme im laufenden Verdichter nicht heraus. Zwei Stufen mit Kühler dazwischen sind der machbare Kompromiss.\n\n**Dieselbe Idee** steckt in der zweistufigen Wärmepumpe und im Einspritzen von kaltem Sattdampf zwischen den Stufen. Bei der Turbine ist es umgekehrt: Dort will man **heißes** Gas mit großem Volumen, also zwischendurch heizen.",
+   "id": "TV37",
+   "gruppe": "Entropie und Exergie",
+   "frage": "Der Pinch liegt einmal am Siedebeginn und einmal am Taupunkt. Woher weißt du, wo?",
+   "antwort": "**Er sitzt am Anfang des waagerechten Stücks, dort wo der Phasenwechsel beginnt.**\n\n![Pinch im Verdampfer und im Kondensator](img/TV-zwei-pinch.svg)\n\n**Warum gerade dort?** Solange ein Stoff die Phase wechselt, steht seine Temperatur still. Der andere Strom läuft im Gegenstrom schräg daran vorbei. Am nächsten kommen sie sich an einer Ecke der Kurve.\n\n- **Verdampfer** (Abgas heizt Wasser): Das Wasser kommt kalt, erwärmt sich, dann beginnt das Sieden. Ecke = **Siedebeginn**.\n- **Kondensator** (Heißgas heizt Wasser): Das Kältemittel kommt heiß, kühlt ab, dann beginnt das Kondensieren. Ecke = **Taupunkt**.\n\n**Rechnen** geht in beiden Fällen gleich: am Pinch schneiden und für jede Seite eine eigene Bilanz schreiben.\n\n**Wechselt kein Strom die Phase,** liegt die engste Stelle an einem der beiden Enden.\n\n**Gehört zusammen mit:** Exergieverlust im Wärmeübertrager, $\\Delta T_{min}$, Wahl von $T_0$ und $T_K$.",
    "fehler": [
-    "Mit „kaltes Gas hat weniger Druck“ begründen. Der Enddruck ist vorgegeben, es geht ums Volumen."
+    "$\\Delta T_{min}$ ohne Skizze an das Ende des Übertragers setzen. Zeichne immer erst $T$ über der Wärme."
    ],
-   "info": "Verdichter · Zwischenkühlung"
-  },
-  {
-   "id": "TV14",
-   "gruppe": "Gas, Arbeit, Enthalpie",
-   "frage": "Warum ist bei der Drossel ausgerechnet $h$ konstant?",
-   "antwort": "**Weil nichts hinein- oder hinausgeht außer dem Stoff selbst. Und die Energie eines strömenden Stoffs ist $h$.**\n\n![Drossel mit Ein- und Ausschieben](img/TV-drossel.svg)\n\nVerfolge ein Kilogramm: Von hinten wird es hineingeschoben ($+p_1v_1$), vorne schiebt es seine Vorgänger weg ($-p_2v_2$). Keine Wärme, keine Welle:\n\n$$\\begin{aligned}u_2-u_1&=p_1v_1-p_2v_2\\\\ u_1+p_1v_1&=u_2+p_2v_2\\end{aligned}$$\n\nDas ist $h_1=h_2$.\n\n**Warum nicht $s$?** Der Druck hätte eine Turbine antreiben können. Stattdessen verwirbelt er. Diese vertane Arbeit ist erzeugte Entropie, $s$ steigt.\n\n**Warum nicht $T$?** Nur beim idealen Gas, denn da hängt $h$ nur von $T$ ab. Verdampft unterwegs ein Teil, holt er sich die Energie aus dem Rest, und es wird kalt.\n\n**Merke:** $h_1=h_2$ vergleicht Anfang und Ende. Dazwischen, in der engsten Stelle, ist der Stoff schnell und $h$ kurz kleiner.",
-   "nachfragen": [
-    {
-     "f": "Wozu ist die Drossel in der Wärmepumpe gut?",
-     "a": "Sie trennt hohen und niedrigen Druck. Damit legt sie fest, bei welcher Temperatur verdampft wird."
-    }
-   ],
-   "info": "Drossel · Enthalpie · Entropie"
-  },
-  {
-   "id": "TV15",
-   "gruppe": "Flüssigkeit und Dampf",
-   "frage": "Dieselbe Drosselung macht Propan eiskalt, Luft aber kaum. Warum?",
-   "antwort": "**Beim Propan verdampft ein Teil, bei der Luft nicht. Verdampfen frisst Energie, und die kommt aus der Temperatur.**\n\n- **Luft,** 10 auf 1 bar, 20 °C: nur rund 2 K kälter. Die Moleküle ziehen sich nur wenig an.\n- **Flüssiges Propan,** 45 °C, 15,3 auf 4,06 bar: 50 K kälter. Etwa ein Drittel der Flüssigkeit verdampft.\n\n**Beide Male ist $h$ gleich.** Beim Propan wird nur innerhalb des Stoffs umverteilt: Fühlbare Wärme wird zu Verdampfungswärme.\n\n**Warum genau −5 °C?** Weil im Nassdampf zu 4,06 bar nur diese Temperatur passt. Es verdampft so lange etwas, bis die Temperatur zum Druck passt.\n\n**Daher kommt auch** $x_4$: Der Dampfgehalt nach der Drossel ist genau der Anteil, der für das Abkühlen „geopfert“ wurde. Er kann im Verdampfer nichts mehr aufnehmen. Deshalb hilft Unterkühlen: weniger Abkühlung nötig, kleineres $x_4$.",
-   "info": "Drossel · Verdampfen · x nach der Drossel"
-  },
-  {
-   "id": "TV17",
-   "gruppe": "Flüssigkeit und Dampf",
-   "frage": "Warum kann man im Nassdampfgebiet Druck und Temperatur nicht frei wählen?",
-   "antwort": "**Weil Flüssigkeit und Dampf ständig Moleküle austauschen. Nur bei einem bestimmten Druck gehen gleich viele hinüber wie zurück.**\n\n![Dampfdruckkurve von Propan](img/TV-dampfdruck.svg)\n\n**Heizt du einen geschlossenen Tank,** haben mehr Moleküle genug Schwung, um aus der Flüssigkeit zu entkommen. Der Dampf wird dichter, bis wieder Gleichgewicht ist. Zu jeder Temperatur gehört so genau ein Druck.\n\n**Drückst du mehr,** kondensiert alles. Nimmst du Druck weg, verdampft alles. Beides zugleich gibt es nur auf der Kurve.\n\n**Das nutzt du überall:**\n\n- Manometer an der Gasflasche zeigt $T$, nicht die Füllmenge.\n- Wärmepumpe: Mit dem Druck stellst du die Verdampfungstemperatur ein.\n- Kondensator im Kraftwerk: Kaltes Kühlwasser macht von selbst Unterdruck.\n- Implosion: Abgekühlter Dampf hat nur noch den kleinen Dampfdruck.\n- Schnellkochtopf: höherer Druck, also heißeres Wasser.\n\n**Für die Rechnung:** $p$ und $T$ sind eine Angabe. Du brauchst noch $x$, $v$, $h$ oder $s$.",
-   "nachfragen": [
-    {
-     "f": "Was sagt die Phasenregel dazu?",
-     "a": "$F=1+2-2=1$. Genau eine Größe ist frei wählbar."
-    }
-   ],
-   "info": "Dampfdruck · Tank · Wärmepumpe"
-  },
-  {
-   "id": "TV18",
-   "gruppe": "Flüssigkeit und Dampf",
-   "frage": "Warum wird die Verdampfungswärme mit steigendem Druck kleiner und am kritischen Punkt null?",
-   "antwort": "**Weil sich Flüssigkeit und Dampf immer ähnlicher werden. Am Ende gibt es nichts mehr zu trennen.**\n\n![Enthalpie von Wasser und Dampf](img/TV-verdampfung.svg)\n\nVerdampfungswärme bezahlt zwei Dinge: die Moleküle aus der Flüssigkeit lösen und ihnen Platz schaffen. Mit steigender Temperatur wird die Flüssigkeit lockerer und der Dampf dichter gepackt. Beide Posten schrumpfen.\n\n**Am kritischen Punkt** haben beide dieselbe Dichte. Es gibt keine Oberfläche mehr zwischen ihnen.\n\n**Was folgt daraus für Aufgaben?**\n\n- CO₂-Flasche im Sommer ($T_c=31$ °C): Steht sie wärmer, gibt es gar keinen Flüssigkeitsspiegel mehr.\n- Hoher Kesseldruck im Kraftwerk: weniger Wärme beim Verdampfen, mehr beim Vorwärmen und Überhitzen.\n- CO₂-Wärmepumpe: oben kein Kondensieren, sondern gleitendes Abkühlen.\n\n**Oberhalb** kannst du vom „Wasser“ zum „Dampf“ kommen, ohne dass es je siedet: außen um den kritischen Punkt herum.",
-   "info": "kritischer Punkt · CO₂ · Kesseldruck"
-  },
-  {
-   "id": "TV19",
-   "gruppe": "Flüssigkeit und Dampf",
-   "frage": "Im geschlossenen Tank steigt beim Erwärmen der Flüssigkeitsspiegel. Es kommt aber nichts dazu. Wie geht das?",
-   "antwort": "**Die Flüssigkeit dehnt sich aus, und in einem vollen Tank ist das stärker als das Verdampfen.**\n\n![Füllstände bei 0 und 65 °C](img/TV-spiegel.svg)\n\nZwei Vorgänge laufen gegeneinander:\n\n- Etwas Flüssigkeit verdampft → Spiegel sinkt.\n- Die restliche wird leichter (Propan: 529 kg/m³ bei 0 °C, 416 bei 65 °C) → Spiegel steigt.\n\n**Wer gewinnt?** Im vollen Tank ist über der Flüssigkeit kaum Platz. Der Dampf dort wird schnell dicht genug, es muss kaum etwas verdampfen. Die Ausdehnung gewinnt, am Ende ist er randvoll flüssig. Im fast leeren Tank ist viel Platz, alles verdampft.\n\n**Die Grenze** dazwischen ist die kritische Dichte $\\rho_c$. Dort werden Flüssigkeit und Dampf gleichzeitig gleich.\n\n**So begründest du es in der Klausur:** „Die Dichte im Tank ist konstant und größer als $\\rho_c$. Beim Erwärmen trifft die senkrechte Linie im $T,\\rho$-Diagramm die Siedelinie.“ Das gibt den Punkt.",
-   "fehler": [
-    "„Beim Erwärmen verdampft Flüssigkeit, also sinkt der Spiegel.“ Das ist nur die halbe Wahrheit."
-   ],
-   "info": "Tank · Dichte · kritischer Punkt"
-  },
-  {
-   "id": "TV20",
-   "gruppe": "Flüssigkeit und Dampf",
-   "frage": "Warum vereist eine Gasflasche, wenn man viel Gas zieht, und warum sinkt dann der Druck?",
-   "antwort": "**Das entnommene Gas muss in der Flasche erst verdampfen. Die Wärme dafür kommt zuerst aus der Flüssigkeit selbst.**\n\n1. Du entnimmst Dampf, der Druck fällt ein wenig.\n2. Flüssigkeit verdampft nach und braucht $\\Delta h_v$ (Propan: rund 350 kJ/kg).\n3. Kommt von außen nicht schnell genug Wärme, kühlt die Flüssigkeit ab.\n4. Kältere Flüssigkeit heißt kleinerer Dampfdruck.\n\n**Langsam entnommen** reicht die Wärme durch die Wand: $T$ und $p$ bleiben konstant. Das ist der Klausurfall, dort ist nach genau dieser Wärme gefragt:\n\n$$Q=m_{verdampft}\\cdot\\Delta h_v$$\n\n**Entnimmst du unten Flüssigkeit,** muss fast nichts verdampfen. Nur der frei gewordene Platz füllt sich mit Dampf. Deshalb bleibt eine Flasche mit Steigrohr viel wärmer.\n\n**Gehört zusammen mit:** Dampfdruckkurve, Entnahmebilanz, Kühlmittel in der Drossel. Überall gilt: Verdampfen kühlt.",
-   "fehler": [
-    "„Das Gas wird beim Ausströmen kalt und kühlt die Flasche.“ Die Kälte entsteht beim Verdampfen **in** der Flasche."
-   ],
-   "info": "Entnahme · Verdampfungswärme · Druck"
-  },
-  {
-   "id": "TV21",
-   "gruppe": "Flüssigkeit und Dampf",
-   "frage": "Warum darf ein Flüssiggastank nie randvoll gefüllt werden?",
-   "antwort": "**Dampf ist ein weiches Polster, Flüssigkeit fast nicht zusammendrückbar. Ist kein Dampf mehr da, steigt der Druck bei jedem Grad dramatisch.**\n\n**Beispiel Propan** mit 470 kg/m³:\n\n- 20 °C: 8 bar, noch Platz im Tank\n- 38,6 °C: randvoll, 13 bar\n- 48,6 °C: 57 bar\n\nVorher stieg der Druck um etwa 0,3 bar je Kelvin, danach um mehr als 4.\n\n**Warum der Knick?** Solange beide Phasen da sind, bestimmt die Dampfdruckkurve den Druck. Danach gibt es nur noch Ausdehnung gegen feste Wände:\n\n$$\\Delta p=\\frac{\\alpha}{\\gamma}\\,\\Delta T$$\n\nDas kleine $\\gamma$ (kaum zusammendrückbar) steht im Nenner, also wird $\\Delta p$ groß.\n\n**Deshalb** gibt es eine Füllgrenze (etwa 80 bis 85 %) und ein Sicherheitsventil. In Aufgaben heißt die Frage „Berstdruck“ oder „Ab welcher Temperatur …“.",
-   "info": "Tank · Berstdruck"
-  },
-  {
-   "id": "TV22",
-   "gruppe": "Kreisprozesse",
-   "frage": "Was erzählt dir die Fläche im $T,s$-Diagramm?",
-   "antwort": "**Unter einer reversiblen Kurve liegt die Wärme. Eingeschlossen im Kreis liegt die Arbeit.**\n\n![Flächen bei Kraftmaschine und Wärmepumpe](img/TV-flaeche-ts.svg)\n\nAus $\\delta q=T\\,ds$ folgt: kleine Schritte $ds$ mal Höhe $T$, also Fläche.\n\n**So liest du ein Diagramm in Sekunden:**\n\n- Kurve läuft nach **rechts**: Wärme geht hinein. Nach **links**: hinaus.\n- **Senkrecht:** keine Wärme, isentrop.\n- Schmale, hohe Fläche: wenig Entropie, viel Arbeit möglich.\n\n**Vergleich mit $p,v$:** Dort ist die Fläche unter der Kurve Arbeit. Die eingeschlossene Fläche ist in beiden Bildern gleich groß, weil im Kreis $\\sum w=-\\sum q$ gilt.\n\n**Grenze der Regel:** Bei Reibung und in der Drossel ist die Fläche **nicht** die Wärme. Eine adiabate, reale Verdichtung läuft nach rechts, obwohl keine Wärme fließt. Die Fläche darunter ist dort Reibungsarbeit.\n\n**Verbesserung sehen:** Alles, was den Kreis nach oben oder unten vergrößert, ohne ihn zu verbreitern, hebt $\\eta_{th}$.",
-   "fehler": [
-    "Flächen bis zur gezeichneten Achse nehmen, die bei 0 °C statt 0 K beginnt."
-   ],
-   "info": "T,s-Diagramm · Wärme · Arbeit"
-  },
-  {
-   "id": "TV23",
-   "gruppe": "Kreisprozesse",
-   "frage": "Wie erklärt eine einzige Zahl, $T_m$, fast alle Kraftwerksverbesserungen?",
-   "antwort": "**$T_m$ macht aus jedem Prozess einen gedachten Carnot-Prozess. Dann siehst du sofort, ob eine Maßnahme hilft.**\n\n![Dampfkraftprozess mit Mitteltemperatur](img/TV-tm.svg)\n\n$$\\eta_{th}=1-\\frac{T_{m,ab}}{T_{m,zu}}$$\n\n(für einen reversiblen Prozess; bei realen kommen die Verluste dazu)\n\n**Jetzt durchprobieren:**\n\n- Frischdampf heißer → $T_{m,zu}$ steigt → besser\n- Kesseldruck höher → es siedet heißer → $T_{m,zu}$ steigt → besser\n- Zwischenüberhitzen → zusätzliche Wärme oben → besser\n- Speisewasser vorwärmen → kältestes Stück fällt weg → besser\n- Kondensator kälter → $T_{m,ab}$ sinkt → besser\n\n**Ernüchternd:** Trotz 500 °C heißem Dampf liegt $T_m$ hier nur bei 254 °C, denn der größte Teil der Wärme geht bei 311 °C ins Verdampfen und darunter ins Vorwärmen.\n\n**Umgekehrt bei der Wärmepumpe:** Dort soll $T_m$ oben möglichst klein sein.",
-   "nachfragen": [
-    {
-     "f": "Warum hilft beim Ottomotor eine hohe Verdichtung?",
-     "a": "Sie hebt die Temperatur, bei der die Wärme hineinkommt. Dieselbe Idee wie der höhere Kesseldruck."
-    },
-    {
-     "f": "Warum nicht einfach den Mittelwert der Temperaturen nehmen?",
-     "a": "Weil zählt, wie viel Wärme bei welcher Temperatur kommt. Beim Sieden kommt sehr viel bei einer einzigen."
-    }
-   ],
-   "info": "Mitteltemperatur · Dampfkraft · Otto"
-  },
-  {
-   "id": "TV24",
-   "gruppe": "Kreisprozesse",
-   "frage": "Warum kostet Wasser auf 100 bar zu pumpen fast nichts, Luft dagegen enorm viel?",
-   "antwort": "**Weil $w_t=\\int v\\,dp$ am Volumen hängt. Ein Kilogramm Wasser hat 1 Liter, ein Kilogramm Luft 840 Liter.**\n\n![Arbeit als Fläche bei Flüssigkeit und Gas](img/TV-pumpe-verdichter.svg)\n\n**Zahlen, 1 auf 100 bar, ideal:**\n\n- Wasser: rund 10 kJ/kg\n- Luft: 803 kJ/kg\n\n**Dieser eine Gedanke erklärt:**\n\n- **Dampfkraftwerk:** Erst pumpen, dann verdampfen. Aus kleinem Volumen wird großes, das die Turbine antreibt. Die Pumpe frisst unter 1 % der Turbinenarbeit.\n- **Gasturbine:** Hier muss Gas verdichtet werden, das kostet die Hälfte bis zwei Drittel der Turbinenarbeit. Deshalb sind gute Wirkungsgrade dort so wichtig.\n- **Drossel statt Turbine** in der Wärmepumpe: Aus Flüssigkeit ist kaum Arbeit zu holen.\n- **Zwischenkühlung:** Kühles Gas hat weniger Volumen.\n\n**In Aufgaben** darfst du die Pumpe deshalb oft vernachlässigen. Schreib es dazu: $h_2\\approx h_1$.",
-   "info": "Pumpe · Gasturbine · Drossel"
-  },
-  {
-   "id": "TV25",
-   "gruppe": "Kreisprozesse",
-   "frage": "Wie kann eine Wärmepumpe aus 1 kW Strom 4 kW Wärme machen?",
-   "antwort": "**Sie macht keine Wärme. Sie holt 3 kW von draußen und hebt sie auf eine höhere Temperatur.**\n\n![Energie und Exergie der Wärmepumpe](img/TV-wp-energie.svg)\n\n**Der 1. Hauptsatz stimmt:** 1 kW Strom + 3 kW Umgebung = 4 kW Heizwärme.\n\n**Der 2. Hauptsatz auch:** Strom ist reine Exergie. Die 3 kW aus der Luft haben 0 Exergie. Bei 40 °C Heizung und 0 °C draußen stecken in den 4 kW nur $4\\left(1-\\frac{273}{313}\\right)=0{,}5$ kW Exergie. Aus 1 kW wurde also die Hälfte.\n\n**Damit ist $\\eta_{ex}\\approx0{,}5$ und $\\varepsilon=4$ gleichzeitig wahr:**\n\n$$\\eta_{ex}=\\varepsilon\\left(1-\\frac{T_a}{T_H}\\right)$$\n\n**Warum der Heizstab so schlecht ist:** Er macht aus 1 kW Exergie 1 kW Wärme, davon sind 0,13 kW Exergie.\n\n**Kühlschrank und Wärmepumpe sind dieselbe Maschine.** Nur die Seite, die dich interessiert, ist eine andere. Der Kühlschrank heizt die Küche.",
-   "nachfragen": [
-    {
-     "f": "Wird die Umgebung dabei nicht immer kälter?",
-     "a": "Örtlich ja, deshalb vereist der Verdampfer. Insgesamt kommt die Wärme durch die Hauswand wieder hinaus."
-    }
-   ],
-   "info": "Wärmepumpe · Exergie · Heizstab"
-  },
-  {
-   "id": "TV26",
-   "gruppe": "Kreisprozesse",
-   "frage": "Wie hängen Leistungszahl und Druckverhältnis zusammen?",
-   "antwort": "**Über die Temperaturen. Mehr Temperaturhub heißt größeres Druckverhältnis, und das heißt mehr Arbeit pro Kilogramm.**\n\nDie Kette läuft so:\n\nVorlauf heißer → Kondensator heißer → $p_K$ höher → größeres Druckverhältnis → längerer Weg für den Verdichter → $P$ steigt → $\\varepsilon$ sinkt.\n\n![Leistungszahl über dem Temperaturhub](img/TV-hub.svg)\n\n**Zahlen (Propan, Verdampfung 0 °C):** Bei 36 K Hub $\\varepsilon\\approx5{,}6$, bei 56 K nur noch 3,5.\n\n**Warum nicht linear?** Dampfdruck steigt mit der Temperatur immer steiler. Und die Drosselung wird zusätzlich schlechter: mehr Dampf nach der Drossel, weniger Aufnahme im Verdampfer.\n\n**Damit beantwortest du jede Verbesserungsfrage:** Macht die Maßnahme den Temperaturhub kleiner oder den Verdichter besser? Dann steigt $\\varepsilon$.\n\n- Fußbodenheizung statt Heizkörper: ja\n- größere Wärmeübertrager: ja\n- Erdsonde statt Winterluft: ja\n- mehr Kältemittel umpumpen: nein",
-   "info": "Leistungszahl · Dampfdruck · Temperaturhub"
-  },
-  {
-   "id": "TV27",
-   "gruppe": "Kreisprozesse",
-   "frage": "Ein Heizkraftwerk hat 90 % Nutzungsgrad, ein reines Stromkraftwerk 50 %. Ist es fast doppelt so gut?",
-   "antwort": "**Nein. In die 90 % zählt Heizwärme genauso viel wie Strom. Sie ist aber viel weniger wert.**\n\n**Vergleich mit 1 kWh Brennstoff:**\n\n- **Heizkraftwerk:** 0,35 kWh Strom und 0,55 kWh Wärme\n- **Getrennt:** Das reine Kraftwerk macht 0,50 kWh Strom. Davon gehen 0,15 in eine Wärmepumpe mit $\\varepsilon=4$, das gibt 0,60 kWh Wärme. Übrig bleiben 0,35 kWh Strom.\n\nBeide Wege liefern fast dasselbe, obwohl 0,90 gegen 0,50 ganz anders klingt.\n\n**Der faire Maßstab ist die Exergie:** Strom zählt 100 %, Fernwärme bei 90 °C rund 22 %, Heizwärme bei 40 °C noch weniger.\n\n**Trotzdem ist Kraft-Wärme-Kopplung sinnvoll,** weil sie Wärme nutzt, die sonst im Kühlturm landet. Sie kostet nur etwas Strom, weil der Dampf früher aus der Turbine geholt wird.\n\n**Textantwort für die Klausur:** Der Nutzungsgrad bewertet die Menge, $\\eta_{ex}$ die Qualität der Energie.",
-   "info": "Heizkraftwerk · Exergie · Wärmepumpe"
+   "info": "Pinch · Verdampfer · Kondensator"
   },
   {
    "id": "TV28",
-   "gruppe": "Kreisprozesse",
+   "gruppe": "Klausurtechnik",
    "frage": "Gibt es einen roten Faden, der alle Klausuraufgaben verbindet?",
    "antwort": "**Ja. Jede Aufgabe ist dieselbe Abfolge, nur der Stoff wechselt.**\n\n![Fünf Schritte für jede Aufgabe](img/TV-landkarte.svg)\n\n1. **System:** Tank, Kolben (geschlossen) oder Strom (offen)? Entscheidet $u$ oder $h$.\n2. **Zustände:** Zu jedem Punkt brauchst du zwei Angaben. Gas: Gasgesetz. Alles andere: Tabelle. Zwischen den Punkten hilft, was konstant bleibt: $v$ im Tank, $p$ im Wärmeübertrager, $h$ in der Drossel, $s$ in der idealen Maschine.\n3. **Energie:** rein = raus, plus Änderung. Liefert $Q$, $P$ oder $\\dot m$.\n4. **Entropie:** Ist es möglich, wo entstehen Verluste?\n5. **Bewerten:** Nutzen durch Aufwand.\n\n**Was in jedem Bauteil konstant bleibt,** ist der eigentliche Schlüssel. Kannst du diese vier Sätze, kannst du jede Zustandstabelle füllen.\n\n**Ideales Gas, Behälter, Kreisprozess** sehen verschieden aus. Aber ein Kreisprozess ist nur viermal hintereinander „ein Strom, ein Bauteil“, und ein Behälter ist ein Kolben, der sich nicht bewegt.",
    "nachfragen": [
@@ -301,6 +387,16 @@
     }
    ],
    "info": "alle Themen auf einen Blick"
+  },
+  {
+   "id": "TV34",
+   "gruppe": "Klausurtechnik",
+   "frage": "Warum kommt der Massenstrom fast immer erst in der Mitte der Aufgabe?",
+   "antwort": "**Weil alle Tabellenwerte pro Kilogramm gelten, Leistungen aber für die ganze Anlage. $\\dot m$ ist der Umrechnungsfaktor, und er braucht genau eine bekannte Leistung.**\n\n**Vorher, ohne $\\dot m$:** alle Zustände, $x$, $\\eta_s$, $\\varepsilon$, $\\eta_{th}$, $T_m$. Verhältnisse brauchen keinen Massenstrom, er kürzt sich.\n\n**Dann eine Brücke suchen:**\n\n| bekannt | liefert |\n|---|---|\n| Heizleistung | $\\dot m=\\frac{\\lvert\\dot Q_H\\rvert}{h_2-h_3}$ |\n| Kälteleistung | $\\dot m=\\frac{\\dot Q_0}{h_1-h_4}$ |\n| Wasserstrom | erst $\\dot Q$, dann $\\dot m$ |\n| Drehzahl, Hub | $\\dot m=\\rho_1V_{Hub}\\,n$ |\n\n**Danach** jede Leistung: $\\dot m$ mal $\\Delta h$ des Bauteils.\n\n**Beim Tank** spielt $m$ dieselbe Rolle: erst $x$, $h$, $u$ pro Kilogramm, am Ende mal Masse.\n\n**Wichtig für Umbauten:** Ändert sich ein $h$ in der Brücke, ändert sich $\\dot m$, und damit alle Leistungen.",
+   "fehler": [
+    "Nach $\\dot m$ suchen, obwohl nur $\\varepsilon$ oder $\\eta$ gefragt ist."
+   ],
+   "info": "Massenstrom · Leistung · Umbau"
   }
  ]
 }

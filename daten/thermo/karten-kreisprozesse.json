@@ -7,7 +7,7 @@
  "karten": [
   {
    "id": "TZ01",
-   "gruppe": "Grundlagen",
+   "gruppe": "Wärmepumpe und Kälte",
    "frage": "Rechtsläufig oder linksläufig: Woran erkennst du es, und was bedeutet es?",
    "antwort": "![Zwei Kreisprozesse im p,v-Diagramm](img/TZ-umlauf.svg)\n\n- **Rechts herum** (Uhrzeigersinn): gibt Arbeit ab. Motor, Dampfkraftwerk, Gasturbine.\n- **Links herum:** nimmt Arbeit auf. Wärmepumpe, Kühlschrank.\n\n**Warum?** Rechtsläufig wird bei hohem Druck ausgedehnt und bei niedrigem verdichtet. Es kommt mehr Arbeit heraus, als hineingeht. Die eingeschlossene Fläche ist die Nettoarbeit.\n\n**Das gilt in $p,v$ und $T,s$ genauso.** Im $T,s$ heißt rechts herum: heiß hinein, kalt hinaus.\n\n**Immer:** $\\sum w=-\\sum q$, weil nach einer Runde alles beim Alten ist.",
    "fehler": [
@@ -294,7 +294,7 @@
    "id": "TZ27",
    "gruppe": "Dampfkraft",
    "frage": "Was ist der Pinch, und wie findest du Dampfstrom und Abgastemperatur?",
-   "antwort": "![Temperaturverlauf im Gegenstrom](img/TZ-pinch.svg)\n\n**Der Pinch ist die engste Stelle zwischen Abgas und Arbeitsmittel.** Beim Verdampfen liegt sie am **Siedebeginn**.\n\n**Vorgehen:**\n\n1. $T_{G,P}=T_s+\\Delta T_{min}$\n2. Bilanz 1, rechts vom Pinch (verdampfen und überhitzen):\n\n$$\\dot m_G\\,c_G\\,(T_{G,ein}-T_{G,P})=\\dot m_D\\,(h_3-h')$$\n\n3. Bilanz 2 über alles, liefert $T_{G,aus}$:\n\n$$\\dot m_G\\,c_G\\,(T_{G,ein}-T_{G,aus})=\\dot m_D\\,(h_3-h_2)$$\n\n**Probe:** Auch am Ein- und Austritt muss das Abgas heißer sein als das Arbeitsmittel.\n\n**Warum nicht einfach $\\Delta T$ kleiner machen?** Dann wächst die Fläche, und irgendwann zahlt man mehr für den Apparat als man spart.",
+   "antwort": "![Temperaturverlauf im Gegenstrom](img/TZ-pinch.svg)\n\n**Der Pinch ist die engste Stelle zwischen Abgas und Arbeitsmittel.** Beim Verdampfen liegt sie am **Siedebeginn**.\n\n**Vorgehen:**\n\n1. $T_{G,P}=T_s+\\Delta T_{min}$\n2. Bilanz 1, rechts vom Pinch (verdampfen und überhitzen):\n\n$$\\dot m_G\\,c_G\\,(T_{G,ein}-T_{G,P})=\\dot m_D\\,(h_3-h')$$\n\n3. Bilanz 2, links vom Pinch (vorwärmen), liefert $T_{G,aus}$:\n\n$$\\dot m_G\\,c_G\\,(T_{G,P}-T_{G,aus})=\\dot m_D\\,(h'-h_2)$$\n\nGleichwertig ist die Bilanz über den ganzen Übertrager mit $h_3-h_2$ und $T_{G,ein}-T_{G,aus}$.\n\n**Probe:** Auch am Ein- und Austritt muss das Abgas heißer sein als das Arbeitsmittel.\n\n**Warum nicht einfach $\\Delta T$ kleiner machen?** Dann wächst die Fläche, und irgendwann zahlt man mehr für den Apparat als man spart.",
    "fehler": [
     "Die Bilanz 1 bis zum kalten Ende ziehen. Dort stehen zwei Unbekannte drin."
    ],
@@ -312,9 +312,9 @@
   },
   {
    "id": "TZ29",
-   "gruppe": "Gas-Kreisprozesse",
+   "gruppe": "Gasprozesse und Motoren",
    "frage": "Gasturbinenprozess (Joule): Bilder und Unterschied zum Dampfkraftprozess?",
-   "antwort": "![Joule-Prozess in p,v und T,s](img/TZ-joule.svg)\n\n**Verdichten, heizen, entspannen, kühlen. Zwei Isobaren, zwei Isentropen,** alles im Gasgebiet.\n\n$$\\eta_{th,rev}=1-\\left(\\frac{p_1}{p_2}\\right)^{\\frac{\\kappa-1}\\kappa}$$\n\n**Beispiel Luft, Druckverhältnis 12:** $0{,}51$.\n\n**Der große Unterschied:** Hier wird **Gas** verdichtet, nicht Wasser. Der Verdichter frisst die Hälfte bis zwei Drittel der Turbinenleistung. Beim Dampfkraftwerk ist es unter 1 %.\n\n**Deshalb** hängt bei der Gasturbine alles an $\\eta_{sV}$ und $\\eta_{sT}$. Beispiel 1200 K, Druckverhältnis 12: Mit beiden auf 0,8 bleiben nur 36 % der idealen Nutzarbeit.\n\n**Vorteile der Gasturbine:** hohe Temperatur möglich, startet schnell, kompakt.",
+   "antwort": "![Joule-Prozess in p,v und T,s](img/TZ-joule.svg)\n\n**Verdichten, heizen, entspannen, kühlen. Zwei Isobaren, zwei Isentropen,** alles im Gasgebiet.\n\n$$\\eta_{th,rev}=1-\\left(\\frac{p_1}{p_2}\\right)^{\\frac{\\kappa-1}\\kappa}$$\n\n**Beispiel Luft, Druckverhältnis 12:** $0{,}51$.\n\n**Der große Unterschied:** Hier wird **Gas** verdichtet, nicht Wasser. Der Verdichter frisst die Hälfte bis zwei Drittel der Turbinenleistung. Beim Dampfkraftwerk ist es unter 1 %.\n\n**Deshalb** hängt bei der Gasturbine alles an $\\eta_{sV}$ und $\\eta_{sT}$. Beispiel Ansaugen bei 293 K, 1200 K vor der Turbine, Druckverhältnis 12: Mit beiden auf 0,8 bleiben nur 36 % der idealen Nutzarbeit.\n\n**Vorteile der Gasturbine:** hohe Temperatur möglich, startet schnell, kompakt.",
    "fehler": [
     "Druckverlust in der Brennkammer als Arbeit rechnen. Dort ist $w_t=0$."
    ],
@@ -322,7 +322,7 @@
   },
   {
    "id": "TZ30",
-   "gruppe": "Gas-Kreisprozesse",
+   "gruppe": "Gasprozesse und Motoren",
    "frage": "Otto, Diesel, Seiliger, Stirling: Schritte und Merkmale?",
    "antwort": "![Otto- und Dieselprozess](img/TZ-motoren.svg)\n\n- **Otto:** isentrop, **isochor** heizen, isentrop, isochor kühlen\n- **Diesel:** isentrop, **isobar** heizen, isentrop, isochor kühlen\n- **Seiliger:** erst isochor, dann isobar heizen\n- **Stirling:** isotherm, isochor, isotherm, isochor, mit Regenerator\n\n**$\\eta_{Otto}=1-\\varepsilon^{1-\\kappa}$** hängt nur von $\\varepsilon$ und $\\kappa$ ab. Wie stark geheizt wird, ist egal.\n\n**Bei gleichem $\\varepsilon$** ist Otto besser. In der Praxis verdichtet der Diesel aber höher, weil er nur Luft verdichtet und nicht klopft.\n\n**Verluste in echt:** Reibung, Wärme an die Wand, Ladungswechsel, unvollständige Verbrennung, Verdichtung nicht reversibel.",
    "fehler": [
@@ -330,6 +330,28 @@
     "Im $T,s$-Bild Isochore flacher als Isobare zeichnen. Es ist umgekehrt."
    ],
    "info": "Kurzfrage, 4 Rechenaufgaben"
+  },
+  {
+   "id": "TZ31",
+   "gruppe": "Gasprozesse und Motoren",
+   "frage": "Warum erreicht ein echter Motor den Wirkungsgrad des Vergleichsprozesses nicht? Nenne vier Gründe.",
+   "antwort": "1. **Reibung** an Kolben und Lagern.\n2. **Wärme an die Zylinderwand:** Verdichten und Ausdehnen sind nicht adiabat.\n3. **Ladungswechsel:** Ansaugen und Ausschieben kosten Arbeit, im Vergleichsprozess gibt es das nicht.\n4. **Verbrennung:** Sie braucht Zeit und ist nicht ganz vollständig. Im Modell kommt die Wärme schlagartig.\n5. **Verwirbelung:** Die Schritte sind nicht reversibel, $s$ steigt.\n6. **$\\kappa$ sinkt** bei hoher Temperatur, gerechnet wird mit einem festen Wert.\n\n**Vier davon reichen.** Schreib je einen halben Satz dazu, nicht nur das Wort.\n\n**Größenordnung:** Otto mit $\\varepsilon=10$ hat im Modell $60\\,\\%$, ein echter Motor etwa 35 bis 40 %.\n\n**Was der Vergleichsprozess trotzdem gut zeigt:** Höheres $\\varepsilon$ hilft, und wo Wärme hinein- und hinausgeht.",
+   "pflicht": [
+    "Reibung",
+    "Wärmeverlust an die Wand",
+    "Ladungswechsel",
+    "unvollständige oder langsame Verbrennung"
+   ],
+   "fehler": [
+    "„Es geht Wärme im Abgas verloren.“ Diese Abwärme hat auch der ideale Prozess."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie rechnest du mit einer irreversiblen Verdichtung im Kolben?",
+     "a": "Mit $\\eta_s$ bei gleichem Endvolumen und $c_v$: $T_2=T_1+\\frac{T_{2s}-T_1}{\\eta_s}$. Danach $p_2$ aus dem Gasgesetz."
+    }
+   ],
+   "info": "Kurzfragen-Thema · 1 P"
   }
  ]
 }

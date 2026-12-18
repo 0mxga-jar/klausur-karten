@@ -63,6 +63,23 @@
    ]
   },
   {
+   "id": "MA114",
+   "gruppe": "Kurven verstehen",
+   "frage": "Wie zeigst du, dass ein Ausdruck immer negativ ist, ohne ihn auszurechnen? (Abschätzen)",
+   "antwort": "**Jeden Teil durch seinen größtmöglichen Wert ersetzen. Ist die Summe dann noch negativ, ist sie es immer.**\n\n**Die Schranken, die du fast immer brauchst:**\n\n- $-1\\le\\sin(\\dots)\\le1$ und $-1\\le\\cos(\\dots)\\le1$, egal was darin steht\n- $e^{t}\\ge1$ für $t\\ge0$, und $0<e^{-t}\\le1$ für $t\\ge0$\n- $x^2\\ge0$, also $x^2+1\\ge1$ und $0<\\frac1{1+x^2}\\le1$\n\n**Beispiel:** $3\\sin(t^2)-4e^{t}$ für $t\\ge0$:\n\n$$3\\sin(t^2)-4e^{t}\\le3\\cdot1-4\\cdot1=-1<0$$\n\nBeim zweiten Teil dreht das Minus die Richtung um: Aus $e^t\\ge1$ wird $-4e^t\\le-4$.\n\n**Was bringt das bei einer DGL?** Ist $x'(t)\\le-1$ für alle $t\\ge0$, dann fällt $x$ mindestens so schnell wie eine Gerade:\n\n$$x(t)\\le x(0)-t$$\n\n(Beide Seiten von $0$ bis $t$ integrieren.)\n\n**Grenzwert durch Einklemmen:** $|e^{-t}\\sin5t|\\le e^{-t}\\to0$. Der Sinus zappelt, kommt aber gegen den Faktor nicht an.\n\n**Brauchst du bei:** „Zeigen Sie, dass die Lösung monoton fällt“.",
+   "fehler": [
+    "Mit einer negativen Zahl malnehmen und das Zeichen nicht umdrehen.",
+    "$\\sin(t^2)\\le t^2$ benutzen, weil es auch stimmt. Es hilft hier nicht, $1$ ist die bessere Schranke.",
+    "Nur einen Punkt ausrechnen, etwa $t=0$. Die Aussage ist für **alle** $t$ verlangt."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was folgt aus $0<x'\\le1$?",
+     "a": "$x$ wächst streng, aber höchstens wie $t$. In endlicher Zeit kann $x$ also nicht gegen unendlich laufen."
+    }
+   ]
+  },
+  {
    "id": "MA051",
    "gruppe": "Grenzwerte",
    "frage": "Welche Ausdrücke sind unbestimmt, und welche kannst du sofort hinschreiben?",

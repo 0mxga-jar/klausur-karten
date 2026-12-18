@@ -1798,11 +1798,11 @@
       },
       {
        "titel": "d) Kälteres Wasser",
-       "text": "Das Wasser liefert nur noch $250\\cdot2 = 500\\,\\mathrm{W/m^2}$. Die 10 K auf der kalten Seite bleiben, der Widerstand muss doppelt so groß werden:\n\n$$\\delta_E = 2{,}2\\cdot(0{,}0200 - 0{,}00054) = 42{,}8\\cdot10^{-3}\\,\\mathrm{m}$$\n\nDas Eis wird **dicker**. Halbe Grädigkeit im Wasser gibt gut die doppelte Dicke."
+       "text": "Das Wasser liefert nur noch $250\\cdot2 = 500\\,\\mathrm{W/m^2}$. Die 10 K auf der kalten Seite bleiben, der Widerstand muss doppelt so groß werden:\n\n$$\\begin{aligned} \\delta_E &= 2{,}2\\cdot(0{,}0200 - 0{,}00054) \\\\ &= 42{,}8\\cdot10^{-3}\\,\\mathrm{m} \\end{aligned}$$\n\nDas Eis wird **dicker**. Halbe Grädigkeit im Wasser gibt gut die doppelte Dicke."
       },
       {
        "titel": "e) Abtauen",
-       "text": "Das Eis nimmt jetzt nur noch Wärme vom Wasser auf, weiter $1000\\,\\mathrm{W/m^2}$, weil die Oberfläche 0 °C behält:\n\n$$t = \\frac{\\rho_E\\,\\delta_E\\,\\Delta h_s}{\\dot{q}} = \\frac{917\\cdot0{,}021\\cdot334\\,000}{1000} = 6432\\,\\mathrm{s}$$\n\nDas sind 1,8 h."
+       "text": "Das Eis nimmt jetzt nur noch Wärme vom Wasser auf, weiter $1000\\,\\mathrm{W/m^2}$, weil die Oberfläche 0 °C behält:\n\n$$\\begin{aligned} t &= \\frac{\\rho_E\\,\\delta_E\\,\\Delta h_s}{\\dot{q}} \\\\ &= \\frac{917\\cdot0{,}021\\cdot334\\,000}{1000} = 6432\\,\\mathrm{s} \\end{aligned}$$\n\nDas sind 1,8 h."
       },
       {
        "titel": "Punkte und Fehler",

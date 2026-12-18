@@ -329,7 +329,7 @@
    "id": "MG420",
    "gruppe": "Elektroanalytik",
    "frage": "Definiere: Äquivalentleitfähigkeit Λ",
-   "antwort": "Die Äquivalentleitfähigkeit ist die **spezifische Leitfähigkeit κ, bezogen auf die Konzentration und die Ladung** der Ionen.\n\n$$\\Lambda = \\frac{\\kappa}{c\\cdot z}$$\n\nEinheit: S·cm²/mol. Mit κ in S/cm und c in mol/L kommt der Faktor 1000 cm³/L dazu.",
+   "antwort": "Die Äquivalentleitfähigkeit ist die **spezifische Leitfähigkeit κ, bezogen auf die Konzentration und die Ladung** der Ionen.\n\n$$\\Lambda = \\frac{\\kappa}{c\\cdot z}$$\n\nEinheit: S·cm²/mol. Mit κ in S/cm und c in mol/L kommt der Faktor 1000 cm³/L dazu.\n\nAusführlich auf Folie (12): $\\Lambda^* = \\frac{1000\\cdot\\kappa}{c\\cdot z\\cdot n}$ mit z = Ladung der Ionen und n = Zahl der Ionen im Elektrolyten. z·n ist die Zahl der positiven Ladungen je Formeleinheit (NaCl 1, Na₂SO₄ 2). Bei 1:1-Elektrolyten ist n = 1, dann bleibt die Formel oben.\n\nTeilt man **nur** durch c, heißt die Größe **molare Leitfähigkeit**: $\\Lambda = 1000\\cdot\\kappa/c$.",
    "pflicht": [
     "spezifische Leitfähigkeit κ",
     "geteilt durch c und z",

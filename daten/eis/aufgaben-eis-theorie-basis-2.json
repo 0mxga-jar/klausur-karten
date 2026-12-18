@@ -1177,7 +1177,7 @@
       },
       {
        "titel": "a) Zeichnen",
-       "text": "![Musterskizze](img/et2-08-10-l.svg)\n\n**Muss erkennbar sein**\n\n- beide Kurven beginnen am Rand bei 0 und enden an **ihrer** Oberfläche bei $c/2$ (1 P)\n- beide werden zum Rand hin immer steiler, kein Nullgradient (1 P)\n- Fall 2 hat in jeder Höhe die größere Konzentration und das kleinere Gefälle (1 P)\n\nAchsen beachten: $c_A$ nach rechts, also ist das Profil „steil“, wo die Kurve flach liegt."
+       "text": "![Musterskizze](img/et2-08-10-l.svg)\n\n**Muss erkennbar sein**\n\n- beide Kurven beginnen am Rand bei 0 und enden an **ihrer** Oberfläche bei $c/2$ (1 P)\n- beide werden zum Rand hin immer steiler, kein Nullgradient (1 P)\n- Fall 2 hat in jeder Tiefe $z$ die kleinere Konzentration und das kleinere Gefälle (1 P)\n\nAchsen beachten: $c_A$ nach rechts, also ist das Profil „steil“, wo die Kurve flach liegt."
       },
       {
        "titel": "b) Stromdichte",

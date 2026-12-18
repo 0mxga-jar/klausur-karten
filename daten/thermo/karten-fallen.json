@@ -52,27 +52,27 @@
   },
   {
    "id": "TX03",
-   "gruppe": "Wirkungsgrad, Drossel, Düse",
+   "gruppe": "Offene Systeme",
    "frage": "Eine Turbine hat $\\eta_{sT}=0{,}85$. Jemand schreibt: „Sie leistet weniger als ideal, also ist das Gas am Austritt kälter als im Idealfall.“\n\n**Wo steckt der Fehler?**",
    "antwort": "**Genau andersherum: Es ist wärmer.**\n\nDie Energie, die nicht an die Welle geht, bleibt im Gas. Weniger Arbeit heraus heißt mehr Enthalpie übrig.\n\n**Zahlen:** Luft 1200 K, 10 bar auf 1 bar. Ideal $T_{4s}=622$ K, real $T_4=1200-0{,}85\\cdot(1200-622)=709$ K.\n\n**Merksatz für Verdichter und Turbine:** Reibung macht warm. Zustand 2 liegt im $T,s$- und $h,s$-Diagramm immer **rechts** und (außerhalb des Nassdampfs) **über** 2s.\n\n**Im Nassdampf** bleibt $T$ gleich, dafür ist $x$ größer."
   },
   {
    "id": "TX04",
-   "gruppe": "Wirkungsgrad, Drossel, Düse",
+   "gruppe": "Offene Systeme",
    "frage": "Verdichter, $h_1=578$, $h_{2s}=642$ kJ/kg, $\\eta_{sV}=0{,}75$. Rechnung: $h_2=578+0{,}75\\cdot(642-578)=626$ kJ/kg.\n\n**Wo steckt der Fehler?**",
    "antwort": "**Malgenommen statt geteilt.** Damit wäre der reale Verdichter sparsamer als der ideale.\n\n$$h_2=578+\\frac{642-578}{0{,}75}=663{,}3\\ \\mathrm{kJ/kg}$$\n\n**Kontrolle in einer Sekunde:** Liegt $h_2$ über $h_{2s}$? Wenn nicht, ist der Bruch verdreht.\n\n**Merke:** Verdichter real **teurer** (teilen), Turbine real **schwächer** (malnehmen). In beiden Fällen gilt $h_2>h_{2s}$.",
    "info": "Wirkungsgrad in 35 von 83 Aufgaben"
   },
   {
    "id": "TX11",
-   "gruppe": "Wirkungsgrad, Drossel, Düse",
+   "gruppe": "Offene Systeme",
    "frage": "Siedendes Propan (45 °C) wird auf 4,06 bar gedrosselt. Jemand rechnet isentrop, ein anderer isotherm.\n\n**Wo steckt der Fehler?**",
    "antwort": "**Beides falsch. Eine Drossel ist isenthalp: $h_4=h_3$.**\n\n- **Isentrop** wäre eine ideale Turbine. Bei der Drossel holt niemand Arbeit heraus, $s$ steigt.\n- **Isotherm** gilt nur beim idealen Gas. Hier landet man im Nassdampf, dort gehört zu 4,06 bar die Temperatur −5 °C.\n\n**Richtig:** $h_4=h_3=321{,}8$ kJ/kg und daraus\n\n$$x_4=\\frac{321{,}8-187{,}6}{569{,}3-187{,}6}=0{,}352$$\n\n**$T$ fällt um 50 K,** obwohl keine Wärme abfließt: Ein Drittel der Flüssigkeit verdampft und holt sich die Wärme aus dem Rest.",
    "info": "Drossel in 25 von 83 Aufgaben"
   },
   {
    "id": "TX27",
-   "gruppe": "Wirkungsgrad, Drossel, Düse",
+   "gruppe": "Offene Systeme",
    "frage": "Sattdampf (100 °C, 1 kg) wird mit Wasser (20 °C, 9 kg) gemischt. Rechnung: $T_M=\\frac{1\\cdot100+9\\cdot20}{10}=28$ °C.\n\n**Wo steckt der Fehler?**",
    "antwort": "**Die Verdampfungswärme fehlt.** Temperaturen mitteln geht nur, wenn alles dasselbe $c_p$ hat und nichts die Phase wechselt.\n\n**Über Enthalpien:**\n\n$$h_M=\\frac{1\\cdot2676+9\\cdot84}{10}=343\\ \\mathrm{kJ/kg}$$\n\nDas gehört zu Wasser von **82 °C**.\n\n**Warum so viel mehr?** Ein Kilogramm Dampf bringt beim Kondensieren rund 2257 kJ mit. Das reicht, um 9 kg Wasser um 60 K zu erwärmen. Deshalb verbrennt Dampf schlimmer als kochendes Wasser."
   },
@@ -151,25 +151,6 @@
    "antwort": "**Im Rohr steht nur Flüssigkeit.** Also gehört $\\rho'$ in die Formel.\n\nDie mittlere Dichte ist eine Rechengröße für den ganzen Tank, so dicht ist an keiner Stelle etwas.\n\n**Propan, 20 °C:** $\\Delta p=500\\cdot9{,}81\\cdot1{,}5=7358$ Pa $=0{,}074$ bar.\n\n**Vorzeichen:** Im Dampfraum ist der Druck $p_s$. Unten am Boden ist er größer, $p_s+\\rho'gh$. Die Säule im Rohr zieht beim Hochsteigen wieder $\\rho'g\\,\\Delta z$ ab.\n\n**Klein, aber wichtig:** Die Flüssigkeit im Rohr kann dadurch zu sieden anfangen."
   },
   {
-   "id": "TX12",
-   "gruppe": "Entropie und Exergie",
-   "frage": "Wasser wird bei 1 bar von 20 °C erhitzt und vollständig verdampft. Rechnung: $T_m=\\frac{20+100}2=60$ °C.\n\n**Wo steckt der Fehler?**",
-   "antwort": "**Die Mitteltemperatur ist kein arithmetisches Mittel,** sondern $T_m=\\frac{\\Delta h}{\\Delta s}$.\n\n$$T_m=\\frac{2675-84}{7{,}359-0{,}296}=367\\ \\mathrm K=94\\,°\\mathrm C$$\n\n**Warum so nah an 100 °C?** Der größte Teil der Wärme geht bei 100 °C ins Verdampfen. $T_m$ ist danach gewichtet, wie viel Wärme bei welcher Temperatur kommt.\n\n**Nur** bei kleinen Temperaturänderungen ohne Phasenwechsel ist das arithmetische Mittel eine gute Näherung (Heizwasser 35/45 °C). In der Klausur trotzdem die Formel hinschreiben.",
-   "info": "T_m in 27 von 83 Aufgaben"
-  },
-  {
-   "id": "TX13",
-   "gruppe": "Entropie und Exergie",
-   "frage": "Wärme bei 60 °C, Umgebung 10 °C. Rechnung: Exergieanteil $1-\\frac{10}{60}=83\\,\\%$.\n\n**Wo steckt der Fehler?**",
-   "antwort": "**Celsius in einem Temperaturverhältnis.**\n\n$$1-\\frac{283{,}15}{333{,}15}=0{,}150$$\n\nAlso nur 15 %.\n\n**Plausibilität:** Heizwärme ist nur knapp über Umgebungstemperatur und damit fast wertlos. 83 % hätte man erst bei Wärme um 1650 K.\n\n**Gleiche Falle bei** Carnot, $T_a\\,\\Delta s$, $\\ln\\frac{T_2}{T_1}$ und beim Ablesen von $T_m=\\frac{\\Delta h}{\\Delta s}$: Dort kommt Kelvin **heraus**. Nicht noch einmal 273 addieren."
-  },
-  {
-   "id": "TX29",
-   "gruppe": "Entropie und Exergie",
-   "frage": "Gas wird isotherm verdichtet. Rechnung: $\\Delta s=-0{,}4$ kJ/(kg K). Jemand folgert: „Entropie kann nicht sinken, also Rechenfehler.“\n\n**Wo steckt der Fehler?**",
-   "antwort": "**Der Schluss ist falsch. Die Entropie eines Systems darf sinken, wenn Wärme hinausgeht.**\n\nWas nie negativ wird, ist die **erzeugte** Entropie:\n\n$$s_{irr}=\\Delta s-\\frac qT$$\n\n**Hier:** Beim isothermen Verdichten ist $q=T\\,\\Delta s$ negativ (reversibel), also $s_{irr}=0$. Alles in Ordnung.\n\n**Prüfregel:**\n\n- adiabates Bauteil: $s_2\\ge s_1$, sonst Fehler\n- mit Wärmeabgabe: $\\Delta s<0$ ist normal\n- beide Ströme im Wärmeübertrager zusammen: Summe $\\ge0$"
-  },
-  {
    "id": "TX15",
    "gruppe": "Kreisprozesse",
    "frage": "Luft-Wasser-Wärmepumpe, Außenluft 2 °C, Vorlauf 45 °C. Jemand liest $p_1$ bei 2 °C und $p_2$ bei 45 °C ab.\n\n**Wo steckt der Fehler?**",
@@ -207,6 +188,32 @@
     }
    ],
    "info": "Umbaufragen 2× an der TUB"
+  },
+  {
+   "id": "TX12",
+   "gruppe": "Entropie und Exergie",
+   "frage": "Wasser wird bei 1 bar von 20 °C erhitzt und vollständig verdampft. Rechnung: $T_m=\\frac{20+100}2=60$ °C.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Die Mitteltemperatur ist kein arithmetisches Mittel,** sondern $T_m=\\frac{\\Delta h}{\\Delta s}$.\n\n$$T_m=\\frac{2675-84}{7{,}359-0{,}296}=367\\ \\mathrm K=94\\,°\\mathrm C$$\n\n**Warum so nah an 100 °C?** Der größte Teil der Wärme geht bei 100 °C ins Verdampfen. $T_m$ ist danach gewichtet, wie viel Wärme bei welcher Temperatur kommt.\n\n**Nur** bei kleinen Temperaturänderungen ohne Phasenwechsel ist das arithmetische Mittel eine gute Näherung (Heizwasser 35/45 °C). In der Klausur trotzdem die Formel hinschreiben.",
+   "info": "T_m in 27 von 83 Aufgaben"
+  },
+  {
+   "id": "TX13",
+   "gruppe": "Entropie und Exergie",
+   "frage": "Wärme bei 60 °C, Umgebung 10 °C. Rechnung: Exergieanteil $1-\\frac{10}{60}=83\\,\\%$.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Celsius in einem Temperaturverhältnis.**\n\n$$1-\\frac{283{,}15}{333{,}15}=0{,}150$$\n\nAlso nur 15 %.\n\n**Plausibilität:** Heizwärme ist nur knapp über Umgebungstemperatur und damit fast wertlos. 83 % hätte man erst bei Wärme um 1650 K.\n\n**Gleiche Falle bei** Carnot, $T_a\\,\\Delta s$, $\\ln\\frac{T_2}{T_1}$ und beim Ablesen von $T_m=\\frac{\\Delta h}{\\Delta s}$: Dort kommt Kelvin **heraus**. Nicht noch einmal 273 addieren."
+  },
+  {
+   "id": "TX29",
+   "gruppe": "Entropie und Exergie",
+   "frage": "Gas wird isotherm verdichtet. Rechnung: $\\Delta s=-0{,}4$ kJ/(kg K). Jemand folgert: „Entropie kann nicht sinken, also Rechenfehler.“\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Der Schluss ist falsch. Die Entropie eines Systems darf sinken, wenn Wärme hinausgeht.**\n\nWas nie negativ wird, ist die **erzeugte** Entropie:\n\n$$s_{irr}=\\Delta s-\\frac qT$$\n\n**Hier:** Beim isothermen Verdichten ist $q=T\\,\\Delta s$ negativ (reversibel), also $s_{irr}=0$. Alles in Ordnung.\n\n**Prüfregel:**\n\n- adiabates Bauteil: $s_2\\ge s_1$, sonst Fehler\n- mit Wärmeabgabe: $\\Delta s<0$ ist normal\n- beide Ströme im Wärmeübertrager zusammen: Summe $\\ge0$"
+  },
+  {
+   "id": "TX31",
+   "gruppe": "Entropie und Exergie",
+   "frage": "Ein Kühlschrank-Kondensator gibt Wärme an die Küche ab (20 °C). Rechnung je kg Propan: $e_V=T_a\\,(s_3-s_2)=293\\cdot(1{,}405-2{,}474)=-313$ kJ/kg.\n\n**Wo steckt der Fehler?**",
+   "antwort": "**Ein Exergieverlust kann nicht negativ sein.** Die Formel $T_a\\,\\Delta s$ gilt nur für **adiabate** Bauteile. Hier fließt Wärme, und die nimmt Entropie mit.\n\n**Entropiebilanz vollständig,** $q_{23}=h_3-h_2=-341$ kJ/kg geht bei $T_a$ hinaus:\n\n$$\\begin{aligned}s_{irr}&=s_3-s_2-\\frac{q_{23}}{T_a}\\\\&=-1{,}069+1{,}165=0{,}096\\end{aligned}$$\n\nin kJ/(kg K). Und damit\n\n$$e_V=T_a\\,s_{irr}=28\\ \\mathrm{kJ/kg}$$\n\n**Dieselbe Zahl** kommt aus $(h_2-h_3)-T_a\\,(s_2-s_3)$.\n\n**Regel:** Vor der Formel fragen, ob Wärme fließt.\n\n- adiabat (Drossel, Verdichter, Turbine): $T_a\\,\\Delta s$\n- mit Wärme: immer $-\\frac{q}{T}$ dazu",
+   "info": "Exergie in 16 von 83 Aufgaben"
   }
  ]
 }

@@ -51,6 +51,26 @@
    ]
   },
   {
+   "id": "MA111",
+   "gruppe": "Matrizen und Determinanten",
+   "frage": "Wie berechnest du eine $3\\times3$-Determinante am schnellsten?",
+   "antwort": "**Nach der Zeile oder Spalte mit den meisten Nullen entwickeln. Jede Null spart eine ganze Teilrechnung.**\n\nJeder Eintrag wird mit der $2\\times2$-Determinante malgenommen, die übrig bleibt, wenn du seine Zeile und Spalte streichst. Vorzeichen nach diesem Muster:\n\n$$\\begin{pmatrix}+&-&+\\\\-&+&-\\\\+&-&+\\end{pmatrix}$$\n\n**Beispiel** (Eigenwerte gesucht):\n\n$$\\det\\begin{pmatrix}2-\\lambda&0&1\\\\3&-1-\\lambda&5\\\\4&0&2-\\lambda\\end{pmatrix}$$\n\nIn Spalte 2 steht nur ein Eintrag, in der Mitte, Vorzeichen $+$:\n\n$$\\begin{aligned}&(-1-\\lambda)\\left[(2-\\lambda)^2-4\\right]\\\\&=(-1-\\lambda)\\cdot\\lambda\\,(\\lambda-4)\\end{aligned}$$\n\nEigenwerte $-1$, $0$, $4$. **Kontrolle:** Summe $3$ = Spur $2-1+2$.\n\n**Geschenkt:** Bei einer Dreiecksmatrix ist die Determinante das Produkt der Diagonale.\n\n**Brauchst du bei:** Eigenwerten jeder vollen $3\\times3$-Matrix, Wronski-Determinante mit drei Funktionen.",
+   "fehler": [
+    "Das Vorzeichenmuster vergessen. Beim Eintrag in Zeile 1, Spalte 2 steht ein Minus davor.",
+    "Alles sofort ausmultiplizieren. Lass den ausgeklammerten Faktor stehen, er **ist** schon ein Eigenwert."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und wenn es keine Nullen gibt?",
+     "a": "Nullen machen: Ein Vielfaches einer Zeile zu einer anderen addieren ändert die Determinante nicht. Oder nach Zeile 1 entwickeln: $$\\begin{aligned}a(ei-fh)&-b(di-fg)\\\\&+c(dh-eg)\\end{aligned}$$ für die Zeilen $(a,b,c)$, $(d,e,f)$, $(g,h,i)$."
+    },
+    {
+     "f": "Was ist mit der Regel von Sarrus?",
+     "a": "Funktioniert auch, aber nur bei $3\\times3$. Mit $\\lambda$ in der Matrix wird sie lang, weil du danach noch faktorisieren musst."
+    }
+   ]
+  },
+  {
    "id": "MA072",
    "gruppe": "Gleichungssysteme",
    "frage": "Was macht der Gauß-Algorithmus eigentlich, und was ist der Rang?",
@@ -174,6 +194,30 @@
    "antwort": "**Alle Eigenwerte sind reell, die Eigenvektoren stehen senkrecht aufeinander, und man kann immer diagonalisieren.**\n\n**Warum?** Eine symmetrische Matrix dreht nicht. Sie streckt nur, und zwar entlang von Achsen, die senkrecht zueinander liegen. Aus einem Kreis wird eine Ellipse, die Eigenvektoren sind ihre Achsen.\n\n**Beispiel:** $\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$: $\\lambda=3$ mit $\\binom11$, $\\lambda=1$ mit $\\binom1{-1}$. Skalarprodukt $1-1=0$, also senkrecht.\n\n**Definit heißt:**\n\n- alle $\\lambda>0$: positiv definit, „Schüssel“\n- alle $\\lambda<0$: negativ definit, „Hügel“\n- gemischt: indefinit, „Sattel“\n\n**Schnell bei $2\\times2$:** $\\det<0$ heißt Sattel. $\\det>0$ und Eintrag oben links positiv heißt Schüssel.\n\n**Brauchst du bei:** Extrema mit zwei Variablen. Die Hesse-Matrix ist immer symmetrisch, weil man die Ableitungsreihenfolge vertauschen darf.",
    "fehler": [
     "Positiv definit mit „alle Einträge positiv“ verwechseln. $\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$ hat $\\lambda=3$ und $\\lambda=-1$: Sattel."
+   ]
+  },
+  {
+   "id": "MA112",
+   "gruppe": "Eigenwerte",
+   "frage": "Wie löst du eine Gleichung dritten Grades wie $\\lambda^3-4\\lambda^2+\\lambda+6=0$ ohne Taschenrechner?",
+   "antwort": "**Eine Nullstelle raten, abspalten, den Rest mit der pq-Formel lösen.**\n\n**1. Raten:** Kandidaten sind die Teiler der letzten Zahl, hier $\\pm1,\\pm2,\\pm3,\\pm6$.\n\n$\\lambda=1$: $1-4+1+6=4$, nein. $\\lambda=-1$: $-1-4-1+6=0$, ja.\n\n**Warum nur Teiler?** Umstellen gibt $\\lambda(\\lambda^2-4\\lambda+1)=-6$. Bei ganzem $\\lambda$ muss $\\lambda$ also in $6$ aufgehen.\n\n**2. Abspalten** (Horner-Schema mit $-1$): erste Zahl herunterholen, mal $-1$, zur nächsten addieren, und so weiter.\n\n| | $1$ | $-4$ | $1$ | $6$ |\n|---|---|---|---|---|\n| mal $-1$ | | $-1$ | $5$ | $-6$ |\n| Summe | $1$ | $-5$ | $6$ | $0$ |\n\nDie letzte Zeile sind die neuen Koeffizienten:\n\n$$(\\lambda+1)(\\lambda^2-5\\lambda+6)=0$$\n\n**3. Rest:** $\\lambda=2$ und $\\lambda=3$.\n\n**Kontrolle:** Summe $-1+2+3=4$. Das ist die Spur und steht mit Minus vor $\\lambda^2$.\n\n**Brauchst du bei:** Eigenwerten von $3\\times3$-Matrizen und DGL dritter Ordnung.",
+   "fehler": [
+    "Zur Nullstelle $-1$ den Faktor $(\\lambda-1)$ schreiben. Richtig ist $\\lambda-(-1)=\\lambda+1$.",
+    "Beim Abspalten einen fehlenden Term vergessen. Bei $\\lambda^3-3\\lambda+2$ steht im Schema eine $0$ für $\\lambda^2$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was, wenn die letzte Zahl fehlt, z. B. $\\lambda^3+2\\lambda^2+2\\lambda=0$?",
+     "a": "Dann $\\lambda$ ausklammern: $\\lambda=0$ ist eine Nullstelle, der Rest ist quadratisch. Hier $\\lambda=-1\\pm i$."
+    },
+    {
+     "f": "Wie merkst du eine doppelte Nullstelle?",
+     "a": "Nach dem Abspalten kommt dieselbe Zahl noch einmal heraus. $\\lambda^3-3\\lambda+2=(\\lambda-1)(\\lambda^2+\\lambda-2)=(\\lambda-1)^2(\\lambda+2)$."
+    },
+    {
+     "f": "Kein Teiler passt. Und nun?",
+     "a": "In einer Klausur ist das fast immer ein Rechenfehler in der Determinante. Erst die Spur kontrollieren."
+    }
    ]
   }
  ]

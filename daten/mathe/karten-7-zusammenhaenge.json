@@ -78,6 +78,26 @@
    ]
   },
   {
+   "id": "MA113",
+   "gruppe": "Warum ist das so?",
+   "frage": "Koeffizientenvergleich: Warum darfst du die Zahlen vor $t^2$, $t$, $1$ oder vor $\\cos$ und $\\sin$ **einzeln** gleichsetzen?",
+   "antwort": "**Weil diese Funktionen linear unabhängig sind. Keine lässt sich aus den anderen mischen, also muss jede für sich stimmen.**\n\n**Beispiel Polynom:** Für $x''+4x=8t^2$ mit $x=At^2+Bt+C$:\n\n$$2A+4At^2+4Bt+4C=8t^2+0\\cdot t+0$$\n\nErst nach Sorten sortieren, dann vergleichen:\n\n- vor $t^2$: $4A=8$, also $A=2$\n- vor $t$: $4B=0$, also $B=0$\n- ohne $t$: $2A+4C=0$, also $C=-1$\n\n**Beispiel Schwingung:** Für $x''+2x'=5\\cos t$ mit $x=A\\cos t+B\\sin t$:\n\n$$(-A+2B)\\cos t+(-B-2A)\\sin t=5\\cos t$$\n\nAlso $-A+2B=5$ und $-B-2A=0$. Das gibt $A=-1$, $B=2$.\n\n**Warum stimmt das wirklich?** Setz $t=0$ ein: $\\sin$ verschwindet, übrig bleibt der Vergleich vor $\\cos$. Bei $t=\\frac\\pi2$ genauso für $\\sin$.\n\n**Merke:** So viele Sorten, so viele Gleichungen. Was rechts fehlt, hat dort den Faktor $0$.\n\n**Brauchst du bei:** Ansatz der rechten Seite, Partialbruchzerlegung.",
+   "fehler": [
+    "Die $0$ vergessen: Steht rechts kein $t$, muss der Faktor vor $t$ links null sein. Das ist eine eigene Gleichung.",
+    "Sorten vergleichen, die nicht unabhängig sind. $\\cos2t$ und $\\cos^2t-\\sin^2t$ sind dasselbe. Erst mit Formeln umschreiben."
+   ],
+   "nachfragen": [
+    {
+     "f": "Sind $e^{t}$ und $e^{2t}$ verschiedene Sorten?",
+     "a": "Ja. $e^{2t}=(e^t)^2$ ist kein Vielfaches von $e^t$. $e^{t+1}$ und $e^t$ dagegen schon: $e^{t+1}=e\\cdot e^t$, dieselbe Sorte."
+    },
+    {
+     "f": "Ich habe mehr Gleichungen als Unbekannte und einen Widerspruch. Was heißt das?",
+     "a": "Der Ansatz war zu klein oder falsch. Typisch: Polynom nicht voll, nur Kosinus statt Kosinus und Sinus, oder Resonanz übersehen."
+    }
+   ]
+  },
+  {
    "id": "MA102",
    "gruppe": "Prüfen und Fallen",
    "frage": "Wie helfen dir Einheiten, Fehler in Formeln mit $e$, $\\ln$ und $\\sin$ zu finden?",

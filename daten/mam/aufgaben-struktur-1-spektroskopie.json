@@ -1692,6 +1692,52 @@
        "text": "In der Klausur gab es 0,5 P je Tabellenfeld. Neun Felder, zusammen 4,5 P. Der teuerste Fehler in 25/26: 3368/3282 als „nicht rein“ und 1608 als Valenz eingetragen. Das kostete 1,5 P. **Oben strecken, unten biegen.**"
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "IR und ¹³C/DEPT zusammen",
+     "aufgabe": "Fünf Isomere C₈H₈O₂. Von **einem** davon hast du ein IR-Spektrum und die ¹³C-Daten.\n\n![Strukturformeln der fünf Isomere: A Benzoesäuremethylester, B Phenylessigsäure, C 4-Methoxybenzaldehyd, D Essigsäurephenylester, E 1-(4-Hydroxyphenyl)ethanon](img/struktur-1-ir16-mol.svg)\n\n![Modelliertes IR-Spektrum mit schwacher Bande bei 3065, starken Banden bei 1766 und 1195](img/struktur-1-ir16.svg)\n\n| δ(¹³C) in ppm | DEPT |\n|---|---|\n| 169,4 | fehlt |\n| 150,7 | fehlt |\n| 129,4 (2 C) | nach oben |\n| 125,8 | nach oben |\n| 121,6 (2 C) | nach oben |\n| 21,1 | nach oben |\n\na) Welche Isomere schließt das IR aus? Nenne je die Bande, die da sein oder fehlen müsste.\n\nb) Welches Isomer ist es? Entscheide mit den ¹³C-Daten.\n\nc) Gib für a, b und c Bindung und Schwingungsart an.\n\n*Spektrum modelliert, Werte gerundet.*",
+     "auswahl": [
+      "A: Benzoesäuremethylester",
+      "B: Phenylessigsäure",
+      "C: 4-Methoxybenzaldehyd",
+      "D: Essigsäurephenylester",
+      "E: 1-(4-Hydroxyphenyl)ethanon"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "D, Essigsäurephenylester. IR schließt B und E (kein O–H) und C (keine CHO-Doppelbande) aus; ¹³C trennt A und D: CH₃ bei 21 statt 52 ppm, Ring-C–O bei 151",
+     "loesung": [
+      {
+       "titel": "a) Was verbindet die fünf?",
+       "text": "Alle haben dieselbe Formel, DBÄ 5: Benzolring (4) und C=O (1). Das C=O hilft also nicht beim Aussortieren. Du suchst, was **nicht** da ist."
+      },
+      {
+       "titel": "a) Ausschließen mit dem IR",
+       "text": "- **B (Säure):** müsste eine sehr breite O–H-Bande von 3300 bis 2500 haben. Fehlt.\n- **E (Phenol):** breite O–H-Bande um 3300, C=O tief bei etwa 1660. Fehlt.\n- **C (Aldehyd):** Doppelbande 2820/2720 (C–H der CHO-Gruppe), C=O bei etwa 1690. Fehlt.\n\nÜbrig bleiben die zwei **Ester A und D**: C=O **und** eine sehr starke C–O-Bande um 1200, kein O–H."
+      },
+      {
+       "titel": "a) Kann das IR auch A und D trennen?",
+       "text": "Ja, mit Erfahrung. Beim Benzoesäureester ist C=O mit dem Ring konjugiert, die Bande liegt tief (etwa 1724). Beim Phenylester zieht der Ring am O, die Bande liegt hoch (1766). Verlassen solltest du dich aber auf das ¹³C."
+      },
+      {
+       "titel": "b) CH₃ ansehen",
+       "text": "Beide haben ein CH₃ ohne Nachbar-H. Das DEPT zeigt es bei **21,1 ppm** nach oben.\n\n- A: O–CH₃, läge bei etwa **52 ppm**\n- D: CH₃ an C=O, bei etwa **21 ppm**\n\nAlso **D**."
+      },
+      {
+       "titel": "b) Zweiter Beleg am Ring",
+       "text": "| Ring-C | A erwartet | D erwartet | gefunden |\n|---|---|---|---|\n| ohne H | 130 | 151 (C–O) | 150,7 |\n| *ortho* | 130 | 121 | 121,6 |\n| *para* | 133 | 126 | 125,8 |\n\nDas O am Ring zieht sein eigenes C nach links und schiebt Elektronen nach *ortho* und *para* (+M). Beim Ester-C=O (A) wäre es umgekehrt."
+      },
+      {
+       "titel": "c) Banden",
+       "text": "| Bande | Bindung | Schwingung |\n|---|---|---|\n| a 3065 | =C–H am Aromaten | Valenz |\n| b 1766 | C=O (Ester) | Valenz |\n| c 1195 | C–O (Ester) | Valenz |"
+      },
+      {
+       "titel": "Welche Themen hier zusammenkommen",
+       "text": "Aufgabe 2 (IR-Banden und was fehlt) und Aufgabe 4 (¹³C-Bereiche, DEPT, +M-Effekt). Das IR sagt dir die **funktionelle Gruppe**, das NMR, **wie herum** sie eingebaut ist. Typischer Fehler: nach dem ersten passenden Isomer aufhören. Es waren zwei Ester."
+      }
+     ]
     }
    ]
   },

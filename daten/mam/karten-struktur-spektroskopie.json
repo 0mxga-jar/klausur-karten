@@ -76,6 +76,12 @@
    "antwort": "**Er ist gelb.** Man sieht, was **übrig bleibt**: die Komplementärfarbe.\n\n| absorbiert in nm | Farbe davon | du siehst |\n|---|---|---|\n| 400–435 | violett | gelbgrün |\n| 435–480 | blau | **gelb** |\n| 480–490 | grünblau | orange |\n| 490–500 | blaugrün | **rot** |\n| 500–560 | grün | purpur |\n| 580–595 | gelb | blau |\n| 605–750 | rot | blaugrün |\n\n**Merkhilfe:** Je weiter λmax von 400 nach 500 nm wandert, desto mehr geht die Farbe von gelb über orange nach rot. Genau das passiert bei längeren Polyenen und größeren Azofarbstoffen.",
    "fehler": [
     "„Absorbiert blau, also blau“. Das Gegenteil ist richtig: Blau fehlt, also sieht man Gelb."
+   ],
+   "nachfragen": [
+    {
+     "f": "Vier Farbstoffe, λmax 476, 493, 507 und 520 nm. Nach der Tabelle wäre der letzte purpur. Was schreibst du in der Klausur?",
+     "a": "Nach der **Reihenfolge** gehen, nicht nach dem Einzelwert: **gelb → orange → rot-orange → rot**. Die Banden sind breit, deshalb passt der Tabellenwert für λmax allein nicht. Genau diese Zeile wurde in WiSe 23/24 gewertet."
+    }
    ]
   },
   {

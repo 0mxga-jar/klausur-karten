@@ -2,7 +2,7 @@
  "art": "weglassen",
  "id": "thermo-weglassen",
  "name": "Kannst du weglassen",
- "reihenfolge": 1,
+ "reihenfolge": 90,
  "punkte": [
   {
    "was": "Feuchte Luft und h₁₊ₓ,x-Diagramm",
@@ -39,6 +39,14 @@
   {
    "was": "Mindesttrennarbeit berechnen",
    "warum": "Nie gefragt. Die Mischungsentropie als Kurzfrage reicht."
+  },
+  {
+   "was": "Kammern mit Membran und Stellkolben",
+   "warum": "Zuletzt 2017 in Paderborn, an der TUB nie. Es reicht, das Füllen eines Behälters zu können: Was einströmt, zählt mit $h$, was drin ist, mit $u$."
+  },
+  {
+   "was": "log $p$,log $v$-Diagramm",
+   "warum": "Kam ein einziges Mal (2017). Es sieht aus wie das $p,v$-Diagramm, nur ist die Isotherme im Gas eine Gerade."
   },
   {
    "was": "Höhenformel, Ballon, Auftrieb",

@@ -1,0 +1,449 @@
+{
+ "art": "tests",
+ "id": "thermo-tests-generalprobe",
+ "name": "Generalprobe",
+ "reihenfolge": 90,
+ "tests": [
+  {
+   "id": "TYT1",
+   "titel": "Klausur A: wie 2024",
+   "gruppe": "Generalprobe",
+   "minuten": 165,
+   "hinweis": "Aufbau und Niveau wie die Klausur vom SoSe 2024. Schreib sie zuerst.\n\n**Erlaubt: 2 beidseitig handbeschriebene A4-Blätter, nicht programmierbarer Taschenrechner, Stift, Lineal.**\n\n- Aufgabe 1–20: Kurzfragen zu je 1 P, nur ganz richtige Antworten zählen (25–30 min)\n- Aufgabe 21: ideales Gas, 15 P (30 min)\n- Aufgabe 22: Behälter, 20 P (40 min)\n- Aufgabe 23: Kreisprozess, 25 P (50 min)\n\nDer Rest ist Reserve zum Prüfen. Zahlen ohne Rechenweg geben keine Punkte. Fehlt dir ein Wert, rechne mit dem Ersatzwert weiter.",
+   "slots": [
+    {
+     "typen": [
+      "TY01"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY02"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY03"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY04"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY05"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY06"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY07"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY08"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY09"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY10"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY11"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY12"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY13"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY14"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY15"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY16"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY17"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY18"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY19"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY20"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY21"
+     ],
+     "punkte": 15
+    },
+    {
+     "typen": [
+      "TY22"
+     ],
+     "punkte": 20
+    },
+    {
+     "typen": [
+      "TY23"
+     ],
+     "punkte": 25
+    }
+   ]
+  },
+  {
+   "id": "TYT2",
+   "titel": "Klausur B: schwer",
+   "gruppe": "Generalprobe",
+   "minuten": 165,
+   "hinweis": "Spürbar schwerer als die Klausur vom SoSe 2024: ungewohnte Verpackung, mehr Verknüpfung. Schreib sie zuletzt. Hier übst du, auch dann Punkte zu holen, wenn du eine Aufgabe so noch nie gesehen hast.\n\n**Erlaubt: 2 beidseitig handbeschriebene A4-Blätter, nicht programmierbarer Taschenrechner, Stift, Lineal.**\n\n- Aufgabe 1–20: Kurzfragen zu je 1 P, nur ganz richtige Antworten zählen (25–30 min)\n- Aufgabe 21: ideales Gas, 15 P (30 min)\n- Aufgabe 22: Behälter, 20 P (40 min)\n- Aufgabe 23: Kreisprozess, 25 P (50 min)\n\nDer Rest ist Reserve zum Prüfen. Zahlen ohne Rechenweg geben keine Punkte. Fehlt dir ein Wert, rechne mit dem Ersatzwert weiter.",
+   "slots": [
+    {
+     "typen": [
+      "TY31"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY32"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY33"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY34"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY35"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY36"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY37"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY38"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY39"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY40"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY41"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY42"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY43"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY44"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY45"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY46"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY47"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY48"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY49"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY50"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY51"
+     ],
+     "punkte": 15
+    },
+    {
+     "typen": [
+      "TY52"
+     ],
+     "punkte": 20
+    },
+    {
+     "typen": [
+      "TY53"
+     ],
+     "punkte": 25
+    }
+   ]
+  },
+  {
+   "id": "TYT3",
+   "titel": "Klausur C: gemischt",
+   "gruppe": "Generalprobe",
+   "minuten": 165,
+   "hinweis": "Zwischen A und B, andere Themen, mehr Exergie. Schreib sie nach A und vor B.\n\n**Erlaubt: 2 beidseitig handbeschriebene A4-Blätter, nicht programmierbarer Taschenrechner, Stift, Lineal.**\n\n- Aufgabe 1–20: Kurzfragen zu je 1 P, nur ganz richtige Antworten zählen (25–30 min)\n- Aufgabe 21: ideales Gas, 15 P (30 min)\n- Aufgabe 22: Behälter, 20 P (40 min)\n- Aufgabe 23: Kreisprozess, 25 P (50 min)\n\nDer Rest ist Reserve zum Prüfen. Zahlen ohne Rechenweg geben keine Punkte. Fehlt dir ein Wert, rechne mit dem Ersatzwert weiter.",
+   "slots": [
+    {
+     "typen": [
+      "TY61"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY62"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY63"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY64"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY65"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY66"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY67"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY68"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY69"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY70"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY71"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY72"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY73"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY74"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY75"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY76"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY77"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY78"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY79"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY80"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "TY81"
+     ],
+     "punkte": 15
+    },
+    {
+     "typen": [
+      "TY82"
+     ],
+     "punkte": 20
+    },
+    {
+     "typen": [
+      "TY83"
+     ],
+     "punkte": 25
+    }
+   ]
+  }
+ ]
+}

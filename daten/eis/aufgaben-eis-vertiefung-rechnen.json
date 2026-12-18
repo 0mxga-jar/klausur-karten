@@ -1278,7 +1278,7 @@
       },
       {
        "titel": "d) Mittelwert und Wärme",
-       "text": "Dafür ist die Spalte $D_1$ da. Im Anhang steht die Formel **nicht**:\n\n$$\\begin{aligned}\\bar\\vartheta^+&=D_1e^{-\\mu_1^2t^+}=D_1\\frac{\\vartheta_M^+}{C_1}=\\frac{0{,}7542\\cdot0{,}2727}{1{,}5919}\\\\&=0{,}1292\\end{aligned}$$\n\n$$\\bar\\vartheta =15+0{,}1292\\cdot165=\\underline{36{,}3\\,\\mathrm{°C}}$$\n\nWärme je Meter, mit dem **Mittelwert**, nicht mit der Achse:\n\n$$\\begin{aligned}\\frac QL&=\\rho c\\,\\pi R^2(\\vartheta_0-\\bar\\vartheta )\\\\&=950\\cdot2200\\cdot7{,}07\\cdot10^{-4}\\cdot143{,}7=\\underline{212\\,\\mathrm{kJ/m}}\\end{aligned}$$"
+       "text": "Dafür ist die Spalte $D_1$ da. Im Anhang steht die Formel **nicht**:\n\n$$\\begin{aligned}\\bar\\vartheta^+&=D_1e^{-\\mu_1^2t^+}=D_1\\frac{\\vartheta_M^+}{C_1}=\\frac{0{,}7542\\cdot0{,}2727}{1{,}5919}\\\\&=0{,}1292\\end{aligned}$$\n\n$$\\bar\\vartheta =15+0{,}1292\\cdot165=\\underline{36{,}3\\,\\mathrm{°C}}$$\n\nWärme je Meter, mit dem **Mittelwert**, nicht mit der Achse:\n\n$$\\begin{aligned}\\frac QL&=\\rho c\\,\\pi R^2(\\vartheta_0-\\bar\\vartheta )\\\\&=950\\cdot2200\\cdot7{,}07\\cdot10^{-4}\\cdot143{,}7\\,\\mathrm{J/m}\\\\&=\\underline{212\\,\\mathrm{kJ/m}}\\end{aligned}$$"
       },
       {
        "titel": "e) Ausgleich in der Folie",

@@ -11,7 +11,7 @@
    "varianten": [
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Geschlossen: was über die Grenze darf",
      "aufgabe": "Was kann bei einem **geschlossenen** System über die Systemgrenze gehen?",
      "auswahl": [
       "Elektrische Arbeit über einen Heizdraht",
@@ -36,7 +36,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Systemgrenze ist gedacht und beweglich",
      "aufgabe": "Was gilt für eine thermodynamische Systemgrenze?",
      "auswahl": [
       "Sie muss immer das gleiche Volumen einschließen.",
@@ -60,7 +60,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Geschlossen ist nicht abgeschlossen",
      "aufgabe": "Wahr oder falsch?\n\nEin System, über dessen Grenze keine Masse tritt, heißt **abgeschlossen**.",
      "auswahl": [
       "Wahr",
@@ -79,7 +79,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Abgeschlossene Systeme erkennen",
      "aufgabe": "Welche dieser Systeme sind **abgeschlossen**? Die Systemgrenze liegt jeweils um den Inhalt.",
      "auswahl": [
       "Gasflasche mit zugedrehtem Ventil in der Sonne",
@@ -102,7 +102,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Extensiv oder intensiv",
      "aufgabe": "Welche Größen sind **extensiv**?",
      "auswahl": [
       "Entropie S",
@@ -127,7 +127,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Zustands- oder Prozessgröße",
      "aufgabe": "Welche Größen sind **Prozessgrößen**?",
      "auswahl": [
       "Enthalpie H des Dampfs",
@@ -151,7 +151,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Wegunabhängig: nur Zustandsgrößen",
      "aufgabe": "Ein Gas geht auf zwei **verschiedenen Wegen** von Zustand 1 nach Zustand 2. Geschlossenes, ruhendes System. Was ist auf beiden Wegen gleich groß?",
      "auswahl": [
       "W₁₂",
@@ -175,7 +175,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Ringintegral über einen Umlauf",
      "aufgabe": "Ein Arbeitsmedium durchläuft einmal einen vollständigen **Kreisprozess** mit Nutzarbeit. Welche Summen über den ganzen Umlauf sind null?",
      "auswahl": [
       "Summe aller Änderungen der inneren Energie",
@@ -197,7 +197,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Vollständiges Differential (Schwarz)",
      "aufgabe": "Eine Größe z(x, y) ist genau dann eine Zustandsgröße, wenn dz ein vollständiges Differential ist. Für welche Ausdrücke trifft das zu?",
      "auswahl": [
       "$y\\,dx - x\\,dy$",
@@ -219,7 +219,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Erhaltungsgrößen: nur Masse und Energie",
      "aufgabe": "Für welche Größen gilt ein **Erhaltungssatz**? Sie werden also weder erzeugt noch vernichtet (ohne Kernreaktionen).",
      "auswahl": [
       "Energie",
@@ -242,7 +242,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Massenbilanz: stationär oder nicht",
      "aufgabe": "In einen Mischer fließen 1,5 kg/s und 2,5 kg/s. Heraus fließen 3,2 kg/s. Alle drei Ströme sind zeitlich konstant. Was stimmt?",
      "auswahl": [
       "Die Massenbilanz ist verletzt.",
@@ -266,7 +266,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Was stationär bedeutet",
      "aufgabe": "Durch einen Apparat läuft ein **stationärer** Fließprozess. Was folgt daraus?",
      "auswahl": [
       "Das Fluid tritt im gleichen Zustand aus, wie es eintritt.",
@@ -288,7 +288,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Quasistatisch ist nicht reversibel",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Bei einer quasistatischen Zustandsänderung durchläuft das System eine Folge von Gleichgewichtszuständen.\n\n**II.** Jede quasistatische Zustandsänderung ist auch reversibel.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -309,7 +309,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Thermisches, mechanisches Gleichgewicht",
      "aufgabe": "Zwei verschiedene Gase in zwei Kammern stehen im **thermischen und mechanischen Gleichgewicht**. Was ist in beiden Kammern gleich?",
      "auswahl": [
       "Die spezifische innere Energie",
@@ -331,7 +331,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Druck- und Energieeinheiten",
      "aufgabe": "Welche Umrechnungen stimmen?",
      "auswahl": [
       "1 kWh = 3600 J",
@@ -356,7 +356,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Isochor erwärmen: Kelvin statt °C",
      "aufgabe": "In einem starren, dichten Behälter ist ideales Gas mit 5,0 bar und 20 °C. Es wird auf 40 °C erwärmt. Wie groß ist der Druck danach?",
      "auswahl": [
       "4,68 bar",
@@ -374,6 +374,51 @@
        "text": "V und m sind konstant, also gilt $p/T = \\text{const}$, mit T in Kelvin.\n\n$$p_2 = p_1\\,\\frac{T_2}{T_1} = 5{,}0\\cdot\\frac{313{,}15}{293{,}15} = 5{,}34\\ \\text{bar}$$\n\n**Woher die falschen Werte kommen**\n\n- **4,68 bar:** Das Temperaturverhältnis ist umgedreht. Beim Erwärmen muss der Druck steigen.\n- **5,00 bar:** Starr heißt nur, dass V konstant ist. Der Druck ändert sich mit T.\n- **10,00 bar:** Hier wurde mit 40 °C/20 °C = 2 gerechnet. Verhältnisse gehen nur mit Kelvin.\n\n**Merke:** Temperaturdifferenzen gehen in °C oder K, Quotienten und Logarithmen nur in K."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Liter pro Stunde in kg/s",
+     "aufgabe": "Durch den Kondensator einer Wärmepumpe fließen 54 000 Liter Wasser pro Stunde (ρ = 1000 kg/m³). Wie groß ist der Massenstrom?",
+     "auswahl": [
+      "0,015 kg/s",
+      "15 kg/s",
+      "54 kg/s",
+      "900 kg/s"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "L/h durch 3600 gibt bei Wasser direkt kg/s.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Ein Liter Wasser wiegt 1 kg, eine Stunde hat 3600 s:\n\n$$\\dot m = \\frac{54000\\ \\text{kg}}{3600\\ \\text{s}} = 15\\ \\text{kg/s}$$\n\nGedankenprobe: 15 Liter je Sekunde sind eineinhalb Eimer. Für eine Großwärmepumpe passt das.\n\n**Woher die falschen Werte kommen**\n\n- **0,015 kg/s:** Einmal zu oft durch 1000 geteilt: Liter in m³ umgerechnet, aber die Dichte vergessen.\n- **54 kg/s:** Nur durch 1000 geteilt. Das sind Tonnen (oder m³) je Stunde.\n- **900 kg/s:** Durch 60 statt durch 3600 geteilt. Das wären kg je Minute."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "N/mm², bar·m³ und kWh umrechnen",
+     "aufgabe": "Welche Umrechnungen stimmen?",
+     "auswahl": [
+      "10 kJ/kg Enthalpie entsprechen 10 m/s Geschwindigkeit",
+      "1 bar·dm³/kg = 0,1 kJ/kg",
+      "1 bar·m³ = 100 kJ",
+      "1 N/mm² = 1 MPa = 10 bar",
+      "1 kWh = 1000 kJ"
+     ],
+     "richtig": [
+      1,
+      2,
+      3
+     ],
+     "ergebnis": "Drei Anker: 1 N/mm² = 10 bar, 1 bar·m³ = 100 kJ, 1 kWh = 3600 kJ.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *10 kJ/kg Enthalpie entsprechen 10 m/s Geschwindigkeit*: ½c² = 10000 J/kg gibt c = 141 m/s. Beim Einsetzen von c in m/s kommen J/kg heraus, keine kJ/kg.\n- **Richtig:** *1 bar·dm³/kg = 0,1 kJ/kg*: Ein Liter ist ein Tausendstel Kubikmeter, also 100 J/kg. Das brauchst du für die Pumpenarbeit v·Δp.\n- **Richtig:** *1 bar·m³ = 100 kJ*: 10⁵ N/m² mal 1 m³ sind 10⁵ J. Das brauchst du beim starren Tank für V·Δp.\n- **Richtig:** *1 N/mm² = 1 MPa = 10 bar*: 1 mm² ist 10⁻⁶ m², also 10⁶ N/m². So stehen Festigkeiten von Behälterwänden in Aufgaben.\n- **Falsch:** *1 kWh = 1000 kJ*: 1 kW mal 3600 s sind 3600 kJ.\n\n**Merke:** In jeder Rechnung mit p·V oder v·Δp zuerst den Druck in kPa umrechnen: kPa mal m³ gibt kJ."
+      }
+     ]
     }
    ]
   },
@@ -385,7 +430,7 @@
    "varianten": [
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Annahmen des idealen Gases",
      "aufgabe": "Welche Annahmen stecken im Modell des idealen Gases?",
      "auswahl": [
       "Jedes Teilchen besteht aus nur einem Atom.",
@@ -409,7 +454,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Wann pv = RT gut passt",
      "aufgabe": "In welchen Fällen ist $pv = RT$ eine **gute** Näherung (Fehler unter 2 %)?",
      "auswahl": [
       "Helium bei 10 bar und 20 °C",
@@ -433,7 +478,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Molekülgeschwindigkeit und Molmasse",
      "aufgabe": "Wahr oder falsch?\n\nBei gleicher Temperatur sind Helium-Atome im Mittel schneller als Argon-Atome.",
      "auswahl": [
       "Wahr",
@@ -452,7 +497,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Wärmekapazität: molar oder je kg",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** 1 mol Helium und 1 mol Argon brauchen für 1 K Erwärmung bei konstantem Volumen gleich viel Wärme.\n\n**II.** 1 kg Helium und 1 kg Argon brauchen für 1 K Erwärmung bei konstantem Volumen gleich viel Wärme.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -473,7 +518,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Isotherm: s ändert sich trotzdem",
      "aufgabe": "Bei einem **idealen** Gas wird der Druck bei konstanter Temperatur verdoppelt. Welche Größen **ändern** sich?",
      "auswahl": [
       "Spezifische Enthalpie h",
@@ -496,7 +541,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "ΔU = m·c_v·ΔT gilt immer",
      "aufgabe": "Wahr oder falsch?\n\nBeim idealen Gas darf man $\\Delta U = m\\,c_v\\,\\Delta T$ nur benutzen, wenn das Volumen konstant bleibt.",
      "auswahl": [
       "Wahr",
@@ -515,7 +560,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Warum c_p größer ist als c_v",
      "aufgabe": "Luft wird um 10 K erwärmt, einmal im starren Behälter, einmal unter einem frei beweglichen Kolben. Warum braucht der Fall mit dem Kolben **mehr** Wärme?",
      "auswahl": [
       "Das Gas schiebt den Kolben und gibt dabei Arbeit ab.",
@@ -537,7 +582,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "c_v aus Freiheitsgraden",
      "aufgabe": "Schwingungen sind nicht angeregt. Welche Angaben für die **molare** Wärmekapazität stimmen?",
      "auswahl": [
       "Wasserdampf: $c_{v,m} = 3 R_m$",
@@ -562,7 +607,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "κ und Freiheitsgrade",
      "aufgabe": "Wahr oder falsch?\n\nJe mehr Freiheitsgrade ein Gasmolekül hat, desto näher liegt sein Isentropenexponent κ an 1.",
      "auswahl": [
       "Wahr",
@@ -581,7 +626,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "c_p aus R und κ",
      "aufgabe": "Für Stickstoff sind R = 0,2968 kJ/(kg K) und κ = 1,4 gegeben. Wie groß ist $c_p$ in kJ/(kg K)?",
      "auswahl": [
       "0,416",
@@ -602,7 +647,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Isochoren im p,T-Diagramm",
      "aufgabe": "Die drei Geraden sind **Isochoren** eines idealen Gases.\n\n![p,T-Diagramm mit drei Isochoren A, B, C durch den Ursprung](img/TQ02-isochoren.svg)\n\nWas liest du ab?",
      "auswahl": [
       "Entlang A ist die Dichte am größten.",
@@ -625,7 +670,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Polytropen im p,v-Diagramm zuordnen",
      "aufgabe": "Vier reversible Zustandsänderungen eines idealen Gases starten in Zustand 1.\n\n![p,v-Diagramm mit vier Linien A bis D ab Zustand 1](img/TQ02-polytropen.svg)\n\nWelche Zuordnung zum Polytropenexponenten n stimmt?",
      "auswahl": [
       "D: n = 0",
@@ -648,7 +693,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Adiabat ist nicht gleich isentrop",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Jede adiabate Zustandsänderung ist isentrop.\n\n**II.** Jede **reversibel** adiabate Zustandsänderung ist isentrop.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -669,7 +714,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Isentrop trotz Reibung",
      "aufgabe": "Wahr oder falsch?\n\nEin Vorgang kann isentrop sein, obwohl dabei Reibung auftritt.",
      "auswahl": [
       "Wahr",
@@ -688,7 +733,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Arbeit und Wärme auf drei Wegen",
      "aufgabe": "Ein ideales Gas dehnt sich auf drei reversiblen Wegen von V₁ auf V₂ aus: isobar, isotherm und isentrop.\n\n![p,V-Diagramm mit den Wegen a, b und c von V1 nach V2](img/TQ02-expansion.svg)\n\nWas stimmt?",
      "auswahl": [
       "Auf Weg b bleibt U gleich.",
@@ -712,7 +757,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Isotherm oder isentrop verdichten",
      "aufgabe": "Ein Gas (ideal) wird von p₁ auf p₂ verdichtet, einmal reversibel **isotherm**, einmal reversibel **adiabat**. Gleicher Startzustand, stationärer Fließprozess. Was stimmt?",
      "auswahl": [
       "Isotherm braucht die kleinere technische Arbeit.",
@@ -735,7 +780,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Überströmen ins Vakuum",
      "aufgabe": "Ein ideales Gas strömt in einem isolierten, starren Behälter durch ein geöffnetes Ventil in eine **evakuierte** Kammer. Das System ist der gesamte Inhalt. Was passiert?",
      "auswahl": [
       "Die Temperatur ist am Ende wieder wie am Anfang.",
@@ -758,7 +803,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Wärme ohne Temperaturänderung",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Wird einem Stoff Wärme zugeführt, dann steigt seine Temperatur.\n\n**II.** Wird keine Wärme zu- oder abgeführt, dann bleibt die Temperatur gleich.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -779,7 +824,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Irreversibel adiabat: nur ein Teil der Arbeit",
      "aufgabe": "Ein ideales Gas (κ = 1,4) dehnt sich **irreversibel adiabat** von 400 K auf das doppelte Volumen aus. Es gibt nur 60 % der Arbeit ab, die bei reversibel adiabater Führung möglich wäre. Wie groß ist T₂?",
      "auswahl": [
       "239 K",
@@ -800,7 +845,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Polytrop zwischen isotherm und isentrop",
      "aufgabe": "Ein ideales Gas mit κ = 1,4 dehnt sich reversibel **polytrop mit n = 1,2** aus. Was stimmt?",
      "auswahl": [
       "Die Temperatur sinkt.",
@@ -823,7 +868,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Masse aus dem Gasgesetz",
      "aufgabe": "In einer 50-Liter-Flasche ist Luft (ideales Gas, R = 287 J/(kg K)) bei 8 bar und 20 °C. Wie viel Luft ist das?",
      "auswahl": [
       "0,0475 kg",
@@ -852,7 +897,7 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Sonderfälle des 1. Hauptsatzes",
      "aufgabe": "Ideales Gas im Zylinder, geschlossen, ruhend, alle Schritte reversibel. Welche Sonderfälle des 1. Hauptsatzes stimmen?",
      "auswahl": [
       "Isobar: Q = ΔH",
@@ -876,7 +921,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Turbine: Vorzeichen der Leistung",
      "aufgabe": "Eine **adiabate Turbine** läuft stationär. Kinetische und potentielle Energie sind vernachlässigbar, zugeführt zählt positiv. Was stimmt?",
      "auswahl": [
       "P ist negativ, weil die Turbine Leistung abgibt.",
@@ -899,7 +944,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Was die Enthalpie enthält",
      "aufgabe": "Welche Aussagen zur **Enthalpie** stimmen?",
      "auswahl": [
       "Man darf sie nur in offenen Systemen verwenden.",
@@ -923,7 +968,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "h ist immer größer als u",
      "aufgabe": "Wahr oder falsch?\n\nDie spezifische Enthalpie eines Fluids ist größer als seine spezifische innere Energie, egal ob es flüssig oder gasförmig ist.",
      "auswahl": [
       "Wahr",
@@ -942,7 +987,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Turbine mit Wärmeverlust",
      "aufgabe": "Eine Turbine gibt 250 kW Leistung und zusätzlich 10 kW Wärme ab. Sie läuft stationär, Geschwindigkeiten sind vernachlässigbar. Wie ändert sich der Enthalpiestrom des Dampfs?",
      "auswahl": [
       "−260 kW",
@@ -963,7 +1008,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Flächen: −∫p dv und ∫v dp",
      "aufgabe": "Ein ideales Gas wird reversibel adiabat von 1 nach 2 verdichtet. Grau sind zwei verschiedene Flächen.\n\n![Zwei p,v-Diagramme mit den Flächen A zur v-Achse und B zur p-Achse](img/TQ03-flaechen.svg)\n\nWas stimmt?",
      "auswahl": [
       "B ist die technische Arbeit im Verdichter.",
@@ -985,7 +1030,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Isobar durchströmt: w_t = 0",
      "aufgabe": "Wahr oder falsch?\n\nWird Wasser in einem Durchlauferhitzer reversibel isobar erwärmt, dann ist die technische Arbeit null.",
      "auswahl": [
       "Wahr",
@@ -1004,7 +1049,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Formen der Arbeit",
      "aufgabe": "Welche Formen von **Arbeit** können einem **geschlossenen** System zugeführt werden?",
      "auswahl": [
       "Elektrische Arbeit über einen Heizdraht",
@@ -1028,7 +1073,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "u hat keinen messbaren Absolutwert",
      "aufgabe": "Wahr oder falsch?\n\nMit einem genauen Messgerät lässt sich der Absolutwert der inneren Energie von 1 kg Wasser bestimmen.",
      "auswahl": [
       "Wahr",
@@ -1047,7 +1092,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "1. Hauptsatz kennt keine Richtung",
      "aufgabe": "Wahr oder falsch?\n\nDer 1. Hauptsatz allein würde erlauben, dass eine Tasse Kaffee von selbst heißer wird und dabei den Raum abkühlt.",
      "auswahl": [
       "Wahr",
@@ -1066,7 +1111,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mini-Rechnung",
+     "spielart": "ΔU aus Q und W mit Vorzeichen",
      "aufgabe": "Einem Gas im Zylinder werden 120 kJ Wärme zugeführt. Dabei gibt es 45 kJ Arbeit an den Kolben ab. Wie groß ist ΔU?",
      "auswahl": [
       "−165 kJ",
@@ -1087,7 +1132,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Isobar im Zylinder: Q, W und ΔU",
      "aufgabe": "2 kg Luft (ideales Gas, $c_p$ = 1,005 kJ/(kg K), R = 0,287 kJ/(kg K)) werden im Zylinder reversibel **isobar** um 50 K erwärmt. Was stimmt?",
      "auswahl": [
       "ΔU = 100,5 kJ",
@@ -1110,7 +1155,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Reibung im isolierten Rohr",
      "aufgabe": "Ein ideales Gas strömt stationär durch ein waagerechtes, **isoliertes** Rohr. Wegen der Reibung sinkt der Druck. Geschwindigkeitsänderungen sind vernachlässigbar. Was stimmt?",
      "auswahl": [
       "Das Gas gibt die Arbeit $\\int v\\,dp$ nach außen ab.",
@@ -1134,7 +1179,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Rührer im isolierten Behälter",
      "aufgabe": "In einem starren, isolierten Behälter wird Gas mit einem Rührer bewegt. Der Motor führt 5 kJ zu. Was passiert?",
      "auswahl": [
       "Die innere Energie steigt um 5 kJ.",
@@ -1157,7 +1202,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Wovon h abhängt",
      "aufgabe": "Wovon hängt die spezifische **Enthalpie** h ab?",
      "auswahl": [
       "Inkompressible Flüssigkeit: von T und p",
@@ -1182,7 +1227,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Düse: Enthalpie wird Geschwindigkeit",
      "aufgabe": "Gas strömt aus einem großen Behälter durch eine adiabate Düse. Seine Enthalpie sinkt dabei um 20 kJ/kg. Die Anfangsgeschwindigkeit ist null. Wie schnell ist der Strahl?",
      "auswahl": [
       "6,3 m/s",
@@ -1211,7 +1256,7 @@
    "varianten": [
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Einheiten der Entropie",
      "aufgabe": "Welche Aussagen zu Einheiten und Größen der **Entropie** stimmen?",
      "auswahl": [
       "s hat dieselbe Einheit wie $c_p$.",
@@ -1236,7 +1281,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Entropie im adiabaten System",
      "aufgabe": "Ein Gas befindet sich in einem **adiabaten, geschlossenen** System. Was kann mit seiner Entropie passieren?",
      "auswahl": [
       "Sie bleibt gleich, wenn der Vorgang reversibel ist.",
@@ -1258,7 +1303,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Wie Entropie abnehmen kann",
      "aufgabe": "Wodurch kann die Entropie **in einem System** abnehmen?",
      "auswahl": [
       "Durch Abgabe von Arbeit",
@@ -1280,7 +1325,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Erzeugte Entropie ist nie negativ",
      "aufgabe": "Wahr oder falsch?\n\nWird bei einem Vorgang genug Wärme abgeführt, dann kann die **erzeugte** Entropie negativ werden.",
      "auswahl": [
       "Wahr",
@@ -1299,7 +1344,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Wo Entropie erzeugt wird",
      "aufgabe": "Bei welchen Vorgängen wird Entropie **erzeugt**?",
      "auswahl": [
       "Dampf strömt durch eine adiabate Drossel.",
@@ -1323,7 +1368,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Gleichgewicht: Entropie am größten",
      "aufgabe": "Ein **abgeschlossenes** System geht von selbst ins Gleichgewicht über. Was stimmt?",
      "auswahl": [
       "Seine Entropie bleibt die ganze Zeit konstant.",
@@ -1346,7 +1391,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Reversibel heißt: auch außen spurlos",
      "aufgabe": "Wahr oder falsch?\n\nEin Prozess ist reversibel, sobald das System wieder in seinem Anfangszustand ist.",
      "auswahl": [
       "Wahr",
@@ -1365,7 +1410,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Δs isobar mit Logarithmus",
      "aufgabe": "Luft ($c_p$ = 1,005 kJ/(kg K), $c_v$ = 0,718 kJ/(kg K)) wird **isobar** von 300 K auf 600 K erwärmt. Wie groß ist Δs in kJ/(kg K)?",
      "auswahl": [
       "0,498",
@@ -1386,7 +1431,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "dS mit Wärme und Reibung",
      "aufgabe": "Für ein geschlossenes System gilt $dS = \\frac{\\delta Q}{T} + \\frac{\\delta W_{diss}}{T}$. Was folgt daraus?",
      "auswahl": [
       "Adiabat mit Reibung: S steigt.",
@@ -1411,7 +1456,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Wärme zwischen zwei Temperaturen",
      "aufgabe": "100 kW Wärme fließen stationär von einem Körper mit 500 K zu einem Körper mit 300 K. Wie viel Entropie wird dabei erzeugt?",
      "auswahl": [
       "−0,133 kW/K",
@@ -1432,7 +1477,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Reversibler Wärmeübergang: ΔT gegen 0",
      "aufgabe": "Wahr oder falsch?\n\nMacht man die Temperaturdifferenz in einem Wärmeübertrager immer kleiner, dann nähert sich die Wärmeübertragung dem reversiblen Fall.",
      "auswahl": [
       "Wahr",
@@ -1451,7 +1496,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Maschine möglich oder unmöglich?",
      "aufgabe": "Eine Maschine soll 800 kW Wärme bei 900 K aufnehmen, 250 kW Wärme bei 350 K abgeben und den Rest als Leistung liefern. Was stimmt?",
      "auswahl": [
       "Sie verletzt den 2. Hauptsatz.",
@@ -1475,7 +1520,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Endzustände eines Verdichters im T,s",
      "aufgabe": "Ein **adiabater** Verdichter saugt Gas im Zustand 1 an und verdichtet auf p₂.\n\n![T,s-Diagramm mit Isobaren p1 und p2, Zustand 1 und drei möglichen Endzuständen A, B, C](img/TQ04-verdichter.svg)\n\nWas stimmt?",
      "auswahl": [
       "Bei C ist das Gas kälter als bei B.",
@@ -1499,7 +1544,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Diagramm lesen",
+     "spielart": "Isobare und Isochore im T,s",
      "aufgabe": "Ein ideales Gas wird von Zustand 1 aus einmal isobar und einmal isochor erwärmt.\n\n![T,s-Diagramm mit zwei steigenden Kurven A (steiler) und B (flacher) ab Zustand 1](img/TQ04-kurven.svg)\n\nWas stimmt?",
      "auswahl": [
       "Die Steigung von B ist $T/c_p$.",
@@ -1522,7 +1567,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Isotherm verdichten: s sinkt",
      "aufgabe": "Ein ideales Gas wird reversibel **isotherm** verdichtet und dabei von der gleich warmen Umgebung gekühlt. Was stimmt?",
      "auswahl": [
       "Die Entropie des Gases bleibt gleich.",
@@ -1543,7 +1588,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Heißes und kaltes Wasser mischen",
      "aufgabe": "1 kg Wasser mit 20 °C und 1 kg Wasser mit 80 °C werden in einem isolierten Gefäß gemischt. c = 4,18 kJ/(kg K). Was stimmt?",
      "auswahl": [
       "Insgesamt werden etwa 36 J/K Entropie erzeugt.",
@@ -1563,6 +1608,27 @@
        "text": "- **Richtig:** *Insgesamt werden etwa 36 J/K Entropie erzeugt.* Der kalte Anteil gewinnt $4{,}18\\cdot\\ln\\frac{323{,}15}{293{,}15} = 0{,}407$ kJ/K. Das ist mehr, als der heiße verliert. Die Differenz ist erzeugt.\n- **Richtig:** *Die Entropie des heißen Anteils sinkt.* Er kühlt ab: $4{,}18\\cdot\\ln\\frac{323{,}15}{353{,}15} = -0{,}371$ kJ/K.\n- **Richtig:** *Die Mischtemperatur ist 50 °C.* Gleiche Massen, gleiches c: Mittelwert aus der Energiebilanz.\n- **Falsch:** *Die Gesamtentropie bleibt in dem isolierten Gefäß gleich.* Nach außen geht zwar nichts, aber im Inneren fließt Wärme bei endlicher Temperaturdifferenz. Das erzeugt Entropie."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wärmeübertrager: beide Ströme bilanzieren",
+     "aufgabe": "In einem außen isolierten Wärmeübertrager kühlt sich ein Wasserstrom von 2 kg/s von 80 auf 50 °C ab. Der andere (3 kg/s) wird dabei von 20 auf 40 °C warm. c = 4,18 kJ/(kg K). Wie groß ist die erzeugte Entropie?",
+     "auswahl": [
+      "−0,742 kW/K",
+      "0,085 kW/K",
+      "0,828 kW/K",
+      "4,76 kW/K"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Beide Ströme bilanzieren, Kelvin in den Logarithmus, Ergebnis muss positiv sein.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Außen adiabat, stationär: Erzeugt wird die Summe der Entropieänderungen **beider** Ströme, mit Kelvin im Logarithmus:\n\n$$\\dot S_{irr} = \\sum \\dot m\\,c\\,\\ln\\frac{T_{aus}}{T_{ein}}$$\n\n$$2\\cdot 4{,}18\\cdot\\ln\\tfrac{323{,}15}{353{,}15} = -0{,}742\\ \\text{kW/K}$$\n\n$$3\\cdot 4{,}18\\cdot\\ln\\tfrac{313{,}15}{293{,}15} = 0{,}828\\ \\text{kW/K}$$\n\nSumme: 0,085 kW/K. Positiv, wie es sein muss.\n\n**Woher die falschen Werte kommen**\n\n- **−0,742 kW/K:** Nur der heiße Strom. Seine Entropie sinkt, weil er Wärme abgibt. Das ist erlaubt, aber nicht die erzeugte Entropie.\n- **0,828 kW/K:** Nur der kalte Strom.\n- **4,76 kW/K:** Mit °C im Logarithmus gerechnet. Der Wert ist rund 50-mal zu groß.\n\n**Merke:** Zwei große Zahlen mit verschiedenem Vorzeichen heben sich fast auf. Deshalb nicht zu früh runden."
+      }
+     ]
     }
    ]
   },
@@ -1574,7 +1640,7 @@
    "varianten": [
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Was reine Exergie ist",
      "aufgabe": "Welche Energien bestehen **vollständig** aus Exergie?",
      "auswahl": [
       "Innere Energie von kochendem Wasser",
@@ -1598,7 +1664,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Exergie eines Wärmestroms",
      "aufgabe": "Ein Wärmestrom von 40 kW wird bei 527 °C (800 K) übertragen. Die Umgebung hat 17 °C (290 K). Wie groß ist sein Exergiestrom?",
      "auswahl": [
       "14,5 kW",
@@ -1619,7 +1685,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Exergie bleibt nicht erhalten",
      "aufgabe": "Wahr oder falsch?\n\nExergie ist genau wie Energie eine Erhaltungsgröße.",
      "auswahl": [
       "Wahr",
@@ -1638,7 +1704,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Exergieverlust = Tₐ mal erzeugte Entropie",
      "aufgabe": "Welche Aussagen zum **Exergieverlust** stimmen?",
      "auswahl": [
       "Er tritt auch in einer adiabaten Drossel auf.",
@@ -1661,7 +1727,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Elektroheizung exergetisch schlecht",
      "aufgabe": "Ein Raum wird mit einem elektrischen Heizlüfter auf 20 °C gehalten. Warum gilt das als **exergetisch** schlecht?",
      "auswahl": [
       "Strom ist reine Exergie, Wärme bei 20 °C enthält davon kaum etwas.",
@@ -1683,7 +1749,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Fußbodenheizung braucht weniger Exergie",
      "aufgabe": "Wahr oder falsch?\n\nFür denselben Heizwärmestrom braucht eine Fußbodenheizung weniger Exergie als ein alter Heizkörper mit hoher Vorlauftemperatur.",
      "auswahl": [
       "Wahr",
@@ -1702,7 +1768,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "η_th gegen η_ex",
      "aufgabe": "Vergleiche bei einer **Wärmekraftmaschine** den thermischen mit dem exergetischen Wirkungsgrad. Was stimmt?",
      "auswahl": [
       "Eine reversible Maschine hat $\\eta _{th}$ = 1.",
@@ -1725,7 +1791,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Höchste Leistung aus Wärme (Carnot)",
      "aufgabe": "Eine Wärmekraftmaschine bekommt 200 kW Wärme bei 800 K. Die Umgebung hat 300 K. Welche Leistung kann sie **höchstens** abgeben?",
      "auswahl": [
       "75 kW",
@@ -1746,7 +1812,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Arbeit braucht zwei Temperaturen",
      "aufgabe": "Wahr oder falsch?\n\nWeil das Meer riesige Mengen innerer Energie enthält, könnte ein Schiff seinen Antrieb allein aus der Wärme des überall gleich warmen Wassers gewinnen.",
      "auswahl": [
       "Wahr",
@@ -1765,7 +1831,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Isentroper Wirkungsgrad richtig herum",
      "aufgabe": "Welche Aussagen zum **isentropen Wirkungsgrad** adiabater Maschinen stimmen?",
      "auswahl": [
       "Verglichen wird mit dem isentropen Prozess bei gleichem Enddruck.",
@@ -1787,7 +1853,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Reale Maschinen: h am Austritt größer",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Eine reale adiabate **Turbine** hat am Austritt eine höhere Enthalpie als die ideale beim gleichen Enddruck.\n\n**II.** Ein realer adiabater **Verdichter** hat am Austritt eine höhere Enthalpie als der ideale beim gleichen Enddruck.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -1808,7 +1874,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Verdichter: T₂ aus dem Wirkungsgrad",
      "aufgabe": "Ein adiabater Verdichter saugt Luft (ideales Gas, $c_p$ konstant) mit 300 K an. Isentrop käme sie mit 400 K heraus. Der isentrope Wirkungsgrad ist 0,8. Wie groß ist T₂?",
      "auswahl": [
       "380 K",
@@ -1829,7 +1895,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Turbine: h₂ aus dem Wirkungsgrad",
      "aufgabe": "Dampf tritt mit h₁ = 3400 kJ/kg in eine adiabate Turbine. Isentrop käme er mit h₂ₛ = 2400 kJ/kg heraus, der isentrope Wirkungsgrad ist 0,85. Wie groß ist h₂ in kJ/kg?",
      "auswahl": [
       "2040",
@@ -1850,7 +1916,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Turbine im h,s-Diagramm",
      "aufgabe": "Eine adiabate Turbine entspannt Dampf von p₁ auf p₂.\n\n![h,s-Diagramm mit Isobaren p1 und p2, Zustand 1 und den Endzuständen A und B](img/TQ05-turbine.svg)\n\nWas stimmt?",
      "auswahl": [
       "Der isentrope Wirkungsgrad ist das Gefälle 1–A geteilt durch 1–B.",
@@ -1873,7 +1939,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Exergie der Kälte: negatives Vorzeichen",
      "aufgabe": "Einem Kühlraum mit 250 K werden 10 kW Wärme entzogen. Die Umgebung hat 300 K. Was stimmt?",
      "auswahl": [
       "Bei 220 K wäre die Kälte exergetisch wertvoller.",
@@ -1896,7 +1962,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Brennstoffzelle: keine Carnot-Grenze",
      "aufgabe": "Wahr oder falsch?\n\nFür eine Brennstoffzelle ist der Carnot-Wirkungsgrad keine Obergrenze.",
      "auswahl": [
       "Wahr",
@@ -1915,7 +1981,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Mitteltemperatur mit Logarithmus",
      "aufgabe": "Ein Stoffstrom mit konstantem $c_p$ wird isobar von 300 K auf 600 K erwärmt. Wie groß ist die **thermodynamische Mitteltemperatur** der Wärmezufuhr?",
      "auswahl": [
       "300 K",
@@ -1931,6 +1997,49 @@
       {
        "titel": "Rechnung und Denkfehler",
        "text": "Definition: $T_m = \\Delta h/\\Delta s$. Bei konstantem $c_p$ kürzt es sich heraus:\n\n$$T_m = \\frac{T_2 - T_1}{\\ln(T_2/T_1)} = \\frac{300}{\\ln 2} = 433\\ \\text{K}$$\n\n**Woher die falschen Werte kommen**\n\n- **300 K:** Das ist ΔT. Das Teilen durch ln 2 fehlt.\n- **424 K:** Das ist das geometrische Mittel √(T₁·T₂).\n- **450 K:** Das arithmetische Mittel. Es liegt immer etwas zu hoch, weil bei tiefer Temperatur mehr Entropie je kJ anfällt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Abwärme an die Umgebung: alles verloren",
+     "aufgabe": "Der Kondensator eines Kraftwerks gibt 100 MW Wärme bei 35 °C an den Fluss ab. Fluss und Umgebung haben 15 °C. Wie groß ist der Exergieverlust dieser Abwärme?",
+     "auswahl": [
+      "0 MW",
+      "6,5 MW",
+      "57 MW",
+      "100 MW"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Wärme an die Umgebung: Die ganze Exergie der Wärme ist Verlust, bei 35 °C sind das aber nur wenige Prozent.",
+     "loesung": [
+      {
+       "titel": "Rechnung und Denkfehler",
+       "text": "Die Wärme landet in der Umgebung, dort ist sie nichts mehr wert. Verloren ist also ihre **ganze** Exergie:\n\n$$\\dot E_V = \\left(1 - \\frac{T_a}{T}\\right)\\dot Q = \\left(1 - \\frac{288{,}15}{308{,}15}\\right)\\cdot 100 = 6{,}5\\ \\text{MW}$$\n\nDer Kondensator ist der größte Energieverlust im Kraftwerk, aber ein kleiner Exergieverlust.\n\n**Woher die falschen Werte kommen**\n\n- **0 MW:** Nur wenn die Wärme schon bei Umgebungstemperatur abgegeben würde.\n- **57 MW:** 1 − 15/35 mit °C gerechnet.\n- **100 MW:** Das ist der Energiestrom. Wärme bei 35 °C besteht nur zu einem kleinen Teil aus Exergie."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Wann ṁ·Tₐ·Δs erlaubt ist",
+     "aufgabe": "Für welche Bauteile darf man den Exergieverlust mit $\\dot E_V = \\dot m\\,T_a\\,(s_{aus} - s_{ein})$ des **einen** Stoffstroms ausrechnen?",
+     "auswahl": [
+      "Wassergekühlter Verdichter",
+      "Kondensator, der an die Außenluft abgibt",
+      "Adiabate Turbine mit Reibung",
+      "Adiabate Drossel"
+     ],
+     "richtig": [
+      2,
+      3
+     ],
+     "ergebnis": "Nur für adiabate Bauteile mit einem Strom. Sonst gehört $\\dot Q/T$ oder der zweite Strom in die Bilanz.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *Wassergekühlter Verdichter*: Mit der Kühlwärme verlässt Entropie das Gas. Der Term $-\\dot Q/T$ fehlt, das Ergebnis wäre zu klein oder sogar negativ.\n- **Falsch:** *Kondensator, der an die Außenluft abgibt*: Dort sinkt die Entropie des Kältemittels. Die Formel gäbe einen negativen Verlust.\n- **Richtig:** *Adiabate Turbine mit Reibung*: Ebenfalls adiabat, ein Strom.\n- **Richtig:** *Adiabate Drossel*: Kein Wärmestrom, also ist die ganze Entropiezunahme erzeugt.\n\n**Merke:** Kommt ein negativer Exergieverlust heraus, fehlt in der Entropiebilanz ein Term."
       }
      ]
     }

@@ -12,7 +12,7 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "p,T-Diagramm: Linien und Punkte",
      "aufgabe": "Das Bild zeigt das p,T-Diagramm eines Reinstoffs.\n\n![p,T-Diagramm mit drei Kurven, den Gebieten 1, 2, 3 und den Punkten P und K](img/TQ06-pT.svg)\n\nWas stimmt?",
      "auswahl": [
       "Die Kurve von P nach K ist die Dampfdruckkurve.",
@@ -36,7 +36,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "p,v- und p,T-Diagramm verbinden",
      "aufgabe": "Wie hängen p,v- und p,T-Diagramm eines Reinstoffs zusammen?",
      "auswahl": [
       "Aus dem Tripelpunkt im p,T-Diagramm wird im p,v-Diagramm eine Linie.",
@@ -58,7 +58,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Phasenübergänge benennen",
      "aufgabe": "Welche Phasenübergänge sind richtig benannt?",
      "auswahl": [
       "Fest → flüssig: Verdampfen",
@@ -83,7 +83,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Nassdampf: p und T sind gekoppelt",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Steht Nassdampf in einem Behälter, dann kann man Druck und Temperatur unabhängig voneinander einstellen.\n\n**II.** Kennt man p und T von Nassdampf, dann lässt sich daraus sein spezifisches Volumen berechnen.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -104,7 +104,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Dampfgehalt ist ein Massenanteil",
      "aufgabe": "Was beschreibt der **Dampfgehalt** x?",
      "auswahl": [
       "Er ist die Masse des Dampfs geteilt durch die gesamte Masse.",
@@ -126,7 +126,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Massen- gegen Volumenanteil",
      "aufgabe": "Nassdampf aus Wasser bei 1 bar hat x = 0,1. Es ist v′ = 0,00104 m³/kg und v″ = 1,694 m³/kg. Wie groß ist etwa der Anteil des Dampfs am **Volumen**?",
      "auswahl": [
       "10 %",
@@ -147,7 +147,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "ρ mitteln: ω statt x",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Im Nassdampfgebiet gilt $\\rho = \\rho' + x\\,(\\rho'' - \\rho')$ mit dem Dampfgehalt x.\n\n**II.** Im Nassdampfgebiet gilt $\\rho = \\rho' + \\omega\\,(\\rho'' - \\rho')$ mit dem Dampfvolumenanteil ω.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -168,7 +168,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Isobare von Wasser im T,s-Diagramm",
      "aufgabe": "Wasser wird bei konstantem Druck von A bis D erwärmt.\n\n![T,s-Diagramm von Wasser mit einer Isobaren und den Punkten A, B, C, D](img/TQ06-Ts.svg)\n\nWas stimmt?",
      "auswahl": [
       "Bei C ist mehr Masse verdampft als bei B.",
@@ -191,7 +191,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Verdampfungsenthalpie",
      "aufgabe": "Was gilt für die **Verdampfungsenthalpie** $\\Delta h_v$ eines Reinstoffs?",
      "auswahl": [
       "Es gilt $\\Delta h_v$ = $T_s$·(s″ − s′).",
@@ -216,7 +216,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Kritischer Punkt",
      "aufgabe": "Was gilt am **kritischen Punkt** eines Reinstoffs?",
      "auswahl": [
       "Dampf und Flüssigkeit haben dieselbe Dichte.",
@@ -240,7 +240,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Verflüssigen nur unterhalb von T_c",
      "aufgabe": "Wahr oder falsch?\n\nStickstoff lässt sich bei Raumtemperatur durch reines Zusammendrücken verflüssigen, Propan dagegen nicht.",
      "auswahl": [
       "Wahr",
@@ -259,7 +259,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Unterkühlt oder überhitzt bei festem p",
      "aufgabe": "Bei 10 bar siedet Wasser bei 179,9 °C. Welche Einordnungen stimmen?",
      "auswahl": [
       "10 bar und 120 °C: unterkühlte Flüssigkeit",
@@ -281,7 +281,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Dampfgehalt aus h",
      "aufgabe": "Nassdampf bei 10 bar hat h = 1500 kJ/kg. Gegeben sind h′ = 762,5 und h″ = 2777,1 kJ/kg. Wie groß ist der Dampfgehalt?",
      "auswahl": [
       "0,366",
@@ -302,7 +302,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Wärme im Nassdampf: T bleibt gleich",
      "aufgabe": "Nassdampf im Zylinder bekommt bei konstantem Druck Wärme zugeführt und bleibt dabei Nassdampf. Was passiert?",
      "auswahl": [
       "Die innere Energie bleibt gleich.",
@@ -324,7 +324,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Diagramm lesen",
+     "spielart": "Isotherme, Drossel, Isentrope im log p,h",
      "aufgabe": "In das log p,h-Diagramm eines Kältemittels sind drei Linien eingezeichnet.\n\n![log p,h-Diagramm mit Nassdampfgebiet und den Linien A, B und C](img/TQ06-logph.svg)\n\nWas stimmt?",
      "auswahl": [
       "Bei niedrigem Druck verläuft A fast senkrecht.",
@@ -349,7 +349,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Dampfdruckkurve im Alltag",
      "aufgabe": "Was folgt aus der Dampfdruckkurve von Wasser?",
      "auswahl": [
       "Bei 20 °C kann Wasser nicht sieden.",
@@ -371,7 +371,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Linien gleichen Dampfgehalts im p,v",
      "aufgabe": "Im p,v-Diagramm sind Linien mit x = const eingezeichnet (Isovaporen). Was stimmt?",
      "auswahl": [
       "Ein starrer Behälter folgt beim Erwärmen einer Isovapore.",
@@ -390,6 +390,29 @@
        "text": "- **Falsch:** *Ein starrer Behälter folgt beim Erwärmen einer Isovapore.* Der Zustand läuft entlang v = const senkrecht nach oben und kreuzt dabei die Isovaporen. x ändert sich.\n- **Falsch:** *Auf einer Isovapore sind Druck und Temperatur konstant.* Konstant ist nur x. p und T steigen entlang der Linie gemeinsam bis zum kritischen Punkt.\n- **Richtig:** *Alle laufen im kritischen Punkt zusammen.* Dort sind v′ und v″ gleich, also liegt jedes x auf demselben Punkt.\n- **Richtig:** *Siede- und Taulinie sind selbst Isovaporen, mit x = 0 und x = 1.* Auf der Siedelinie ist noch kein Dampf da, auf der Taulinie keine Flüssigkeit mehr."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Tabelle: flüssige Zeilen erkennen",
+     "aufgabe": "In der Tabelle „homogener Zustand“ eines Kältemittels stehen bei 11,54 bar diese Zeilen:\n\n| T / °C | h / kJ/kg |\n|---:|---:|\n| 35 | 247,7 |\n| 40 | 255,0 |\n| 45 | 390,0 |\n| 50 | 395,9 |\n| 55 | 401,7 |\n\nWas liest du daraus ab?",
+     "auswahl": [
+      "Der Sprung in h ist ungefähr die Verdampfungsenthalpie.",
+      "Zwischen 45 und 55 °C darf man linear interpolieren.",
+      "Bei 42,5 °C ist h etwa 323 kJ/kg.",
+      "Bei 35 und 40 °C ist der Stoff flüssig."
+     ],
+     "richtig": [
+      0,
+      1,
+      3
+     ],
+     "ergebnis": "Ein großer Sprung in h heißt Phasenwechsel. Davor flüssig, danach Dampf, dazwischen nie interpolieren.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Richtig:** *Der Sprung in h ist ungefähr die Verdampfungsenthalpie.* Zwischen den beiden Zeilen liegt das ganze Nassdampfgebiet.\n- **Richtig:** *Zwischen 45 und 55 °C darf man linear interpolieren.* Dort ist alles Dampf, h ändert sich gleichmäßig.\n- **Falsch:** *Bei 42,5 °C ist h etwa 323 kJ/kg.* Zwischen Flüssigkeit und Dampf darf man **nicht** interpolieren. Bei 42,5 °C ist der Stoff noch flüssig (rund 259 kJ/kg).\n- **Richtig:** *Bei 35 und 40 °C ist der Stoff flüssig.* Vor dem großen Sprung stehen die Flüssigkeitswerte, danach die Dampfwerte.\n\n**Merke:** Für den Verdichter brauchst du immer die Dampfzeilen, für unterkühltes Kältemittel die flüssigen."
+      }
+     ]
     }
    ]
   },
@@ -401,7 +424,7 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "Tank erwärmen: ρ gegen kritische Dichte",
      "aufgabe": "Drei starre, dichte Tanks A, B und C enthalten CO₂ bei −12 °C und werden erwärmt.\n\n![T,ρ-Diagramm mit Nassdampfgebiet und drei senkrechten Pfeilen A, B, C](img/TQ07-T-rho.svg)\n\nWas passiert, wenn man weiter erwärmt?",
      "auswahl": [
       "In allen drei Tanks bleibt nur Dampf übrig.",
@@ -425,7 +448,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Starrer Tank: x ändert sich, ρ nicht",
      "aufgabe": "Wahr oder falsch?\n\nWird ein starrer, dichter Tank mit Nassdampf erwärmt, dann bleibt sein Dampfgehalt gleich, solange beide Phasen da sind.",
      "auswahl": [
       "Wahr",
@@ -444,7 +467,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Warum die Gasflasche kalt wird",
      "aufgabe": "Aus einer Propanflasche wird schnell viel Dampf entnommen. Die Flasche wird kalt. Warum?",
      "auswahl": [
       "Der Druck bleibt konstant, deshalb muss die Temperatur fallen.",
@@ -466,7 +489,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Randvoll: Druck steigt sehr steil",
      "aufgabe": "Warum darf man eine Flüssiggasflasche nicht **randvoll** mit Flüssigkeit füllen?",
      "auswahl": [
       "Das Propan würde sich sonst beim Füllen zersetzen.",
@@ -488,7 +511,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Q = m·Δh − V·Δp im starren Tank",
      "aufgabe": "Ein starrer Tank (0,5 m³) mit Nassdampf wird erwärmt. Aus der Tabelle folgt m·(h₂ − h₁) = 2000 kJ. Der Druck steigt um 4 bar. Wie viel Wärme wurde zugeführt?",
      "auswahl": [
       "1800 kJ",
@@ -509,7 +532,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Entnahme: Dampf oder Flüssigkeit",
      "aufgabe": "Aus einem Tank mit Nassdampf wird langsam entnommen, die Temperatur bleibt durch Wärme von außen **konstant**. Beide Phasen bleiben vorhanden. Was stimmt?",
      "auswahl": [
       "Die nötige Wärme ist die **verdampfte** Masse mal $\\Delta h_v$.",
@@ -533,7 +556,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Flaschendruck zeigt den Inhalt nicht",
      "aufgabe": "Wahr oder falsch?\n\nEine Propanflasche mit 2 kg Restinhalt (noch flüssig und gasförmig) hat bei 20 °C denselben Druck wie eine mit 10 kg Inhalt.",
      "auswahl": [
       "Wahr",
@@ -552,7 +575,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Drossel: was gleich bleibt",
      "aufgabe": "Ein Fluid strömt durch eine **adiabate Drossel**, Geschwindigkeiten sind vernachlässigbar. Was gilt?",
      "auswahl": [
       "Nassdampf kühlt sich ab.",
@@ -577,7 +600,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Dampf beim Drosseln von Flüssigkeit",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Drosselt man siedende Flüssigkeit, dann entsteht dabei Dampf.\n\n**II.** Die Energie für diesen Dampf nimmt das Fluid beim Drosseln aus der Umgebung auf.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -598,7 +621,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Joule-Thomson-Effekt",
      "aufgabe": "Welche Aussagen zum **Joule-Thomson-Effekt** stimmen?",
      "auswahl": [
       "Ein ideales Gas hat µ = 0.",
@@ -621,7 +644,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Dampfgehalt nach der Drossel",
      "aufgabe": "Siedendes R134a von 40 °C (h = 256,4 kJ/kg) wird auf −10 °C gedrosselt. Dort ist h′ = 186,7 und h″ = 392,7 kJ/kg. Wie groß ist der Dampfgehalt danach?",
      "auswahl": [
       "0,00",
@@ -642,7 +665,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Restmasse: nur noch Sattdampf",
      "aufgabe": "Eine 100-Liter-Flasche enthält 40 kg Propan bei 20 °C (ρ′ = 500,1 kg/m³, ρ″ = 18,08 kg/m³). Es wird isotherm entnommen, bis **gerade keine Flüssigkeit** mehr da ist. Wie viel bleibt in der Flasche?",
      "auswahl": [
       "0 kg",
@@ -663,7 +686,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Tank in der Sonne, ρ über ρ_c",
      "aufgabe": "Ein starrer, dichter Tank mit Flüssiggas hat eine mittlere Dichte **über** der kritischen Dichte. Er steht in der Sonne. Was passiert?",
      "auswahl": [
       "Der Spiegel steigt, weil durch die Wärme Masse dazukommt.",
@@ -687,7 +710,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Füllen eines leeren Behälters: T steigt",
      "aufgabe": "Ein **evakuierter**, isolierter Behälter wird geöffnet. Umgebungsluft (293 K, κ = 1,4, ideales Gas) strömt ein, bis der Druck ausgeglichen ist. Wie warm ist die Luft im Behälter dann?",
      "auswahl": [
       "209 K",
@@ -708,7 +731,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Was passiert, wenn …",
+     "spielart": "Sattdampf kühlt ab: Unterdruck",
      "aufgabe": "Ein Stahlfass ist mit Sattdampf von 100 °C gefüllt (etwa 1 bar), wird dicht verschlossen und kühlt auf 20 °C ab. Was passiert?",
      "auswahl": [
       "Der größte Teil des Dampfs kondensiert.",
@@ -731,7 +754,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Füllhöhe aus den Dichten",
      "aufgabe": "Ein stehender Zylinder enthält CO₂ bei 20 °C mit einer mittleren Dichte von 500 kg/m³. Es ist ρ′ = 773,4 und ρ″ = 194,2 kg/m³. Wie hoch steht die Flüssigkeit, bezogen auf die Zylinderhöhe?",
      "auswahl": [
       "18 %",
@@ -752,7 +775,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Füllen: innen u, einströmend h",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Strömt ein Stoff in einen Tank, dann bringt er in der Energiebilanz seine Enthalpie h mit.\n\n**II.** Der Inhalt des Tanks zählt in der Energiebilanz mit seiner Enthalpie.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -780,7 +803,7 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Van der Waals: a und b deuten",
      "aufgabe": "Was beschreibt die **Van-der-Waals-Gleichung** $p = \\frac{RT}{v - b} - \\frac{a}{v^2}$?",
      "auswahl": [
       "a berücksichtigt die Anziehung zwischen den Molekülen.",
@@ -804,7 +827,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Korrespondenzprinzip",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Nach dem Korrespondenzprinzip verhalten sich verschiedene Stoffe ähnlich, wenn man p, T und v auf die kritischen Werte bezieht.\n\n**II.** Das einfache Korrespondenzprinzip ist genau genug, um damit Anlagen auszulegen.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -825,7 +848,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Realgasfaktor und Virialgleichung",
      "aufgabe": "Was gilt für den **Realgasfaktor** $z = \\frac{pv}{RT}$ und die Virialgleichung $z = 1 + B\\rho + C\\rho^2 + \\dots$?",
      "auswahl": [
       "z ist bei jedem realen Gas größer als 1.",
@@ -850,7 +873,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Diagramm lesen",
+     "spielart": "z-Diagramm lesen",
      "aufgabe": "Realgasfaktor z bei 400 K für Stickstoff (A) und CO₂ (B).\n\n![z über p mit den Kurven A knapp über 1 und B deutlich unter 1](img/TQ08-z.svg)\n\nWas liest du ab?",
      "auswahl": [
       "CO₂ weicht stärker ab, weil es näher an seiner kritischen Temperatur ist.",
@@ -873,7 +896,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Fundamentalgleichungen",
      "aufgabe": "Welche Funktionen sind **Fundamentalgleichungen**, aus denen man alle Zustandsgrößen durch Ableiten bekommt?",
      "auswahl": [
       "h(s, p)",
@@ -898,7 +921,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Ableitungen aus dem Guggenheim-Schema",
      "aufgabe": "Welche Ableitungen stimmen? (Guggenheim-Schema)",
      "auswahl": [
       "$\\left(\\frac{\\partial u}{\\partial s}\\right)_v = T$",
@@ -920,7 +943,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Isobare im h,s-Diagramm: Steigung T",
      "aufgabe": "Wahr oder falsch?\n\nIm h,s-Diagramm ist die Steigung einer Isobaren gleich der absoluten Temperatur.",
      "auswahl": [
       "Wahr",
@@ -939,7 +962,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Clausius-Clapeyron rechnen",
      "aufgabe": "Wasser siedet bei 100 °C und 1,013 bar. Schätze mit Clausius-Clapeyron $\\ln\\frac{p}{p_0} = \\frac{\\Delta h_v}{R}\\left(\\frac1{T_0} - \\frac1T\\right)$ den Dampfdruck bei 90 °C. $\\Delta h_v$ = 2257 kJ/kg, R = 0,4615 kJ/(kg K).",
      "auswahl": [
       "0,706 bar",
@@ -960,7 +983,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Gleichgewicht: g in beiden Phasen gleich",
      "aufgabe": "Siedende Flüssigkeit und Sattdampf eines Reinstoffs stehen im **Gleichgewicht**. Welche Größen sind in beiden Phasen gleich?",
      "auswahl": [
       "Spezifische Enthalpie h",
@@ -984,7 +1007,7 @@
     },
     {
      "stufe": 1,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Partialdruck aus dem Molanteil",
      "aufgabe": "Druckluft bei 5 bar besteht zu 21 Mol-% aus Sauerstoff. Wie groß ist der Partialdruck des Sauerstoffs?",
      "auswahl": [
       "0,21 bar",
@@ -1005,7 +1028,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Mischen: T gleich, S steigt",
      "aufgabe": "Zwei verschiedene ideale Gase mit gleichem T und p werden isoliert miteinander gemischt. p bleibt gleich. Was stimmt?",
      "auswahl": [
       "Die Temperatur bleibt gleich.",
@@ -1027,7 +1050,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Zwei Aussagen vergleichen",
+     "spielart": "Gleiche oder verschiedene Gase mischen",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Mischt man zwei Portionen **desselben** Gases mit gleichem T und p, dann nimmt die Entropie zu.\n\n**II.** Mischt man **Stickstoff und Sauerstoff** mit gleichem T und p, dann nimmt die Entropie zu.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -1048,7 +1071,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Phasenregel anwenden",
      "aufgabe": "Die Phasenregel lautet F = N + 2 − P (N Komponenten, P Phasen). Was folgt daraus?",
      "auswahl": [
       "Ein siedender Reinstoff hat zwei Freiheitsgrade.",
@@ -1070,7 +1093,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
+     "spielart": "Gemisch siedet in einem Bereich",
      "aufgabe": "Wahr oder falsch?\n\nEin Ethanol-Wasser-Gemisch beliebiger Zusammensetzung verdampft bei 1 bar vollständig bei einer einzigen festen Temperatur.",
      "auswahl": [
       "Wahr",
@@ -1089,7 +1112,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Mini-Rechnung",
+     "spielart": "Massenanteil in Molanteil",
      "aufgabe": "Ein Gasgemisch besteht **je zur Hälfte der Masse** aus Helium (M = 4 g/mol) und Stickstoff (M = 28 g/mol). Wie groß ist der Molanteil von Helium?",
      "auswahl": [
       "12,5 %",
@@ -1110,7 +1133,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Diagramm lesen",
+     "spielart": "Siedelinse lesen",
      "aufgabe": "Siedediagramm eines Zweistoffgemischs bei konstantem Druck.\n\n![T über Molanteil von B mit Siede- und Taulinie, Gebiete I und II, Punkte F und D](img/TQ08-siedelinse.svg)\n\nWas stimmt?",
      "auswahl": [
       "B ist die leichter siedende Komponente.",
@@ -1134,7 +1157,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
+     "spielart": "Exzessgröße",
      "aufgabe": "Was sagt eine **Exzessgröße** über ein Gemisch aus?",
      "auswahl": [
       "Sie ist bei sehr ähnlichen Molekülen besonders groß.",
@@ -1151,6 +1174,27 @@
       {
        "titel": "Begründung",
        "text": "- **Falsch:** *Sie ist bei sehr ähnlichen Molekülen besonders groß.* Klein ist sie dann, etwa bei Stickstoff und Sauerstoff. Groß wird sie bei ungleichen Molekülen wie Öl und Kältemittel.\n- **Richtig:** *Sie ist die Abweichung vom Verhalten einer idealen Mischung.* Reale Mischung = Summe der Reinstoffe + ideale Mischungsgröße + Exzessgröße.\n- **Falsch:** *Sie ist dasselbe wie die Mischungsentropie.* Die ideale Mischungsentropie gehört schon zur idealen Mischung. Exzess ist erst, was darüber hinausgeht.\n- **Richtig:** *Sie ist bei Mischungen idealer Gase null.* Ohne Wechselwirkungen gibt es keine Abweichung."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Maxwell-Beziehung: Vorzeichen",
+     "aufgabe": "Für die Gibbs-Energie gilt $\\mathrm{d}g = -s\\,\\mathrm{d}T + v\\,\\mathrm{d}p$. Welche Beziehung folgt daraus?",
+     "auswahl": [
+      "$\\left(\\frac{\\partial s}{\\partial T}\\right)_p = -\\left(\\frac{\\partial v}{\\partial p}\\right)_T$",
+      "$\\left(\\frac{\\partial s}{\\partial p}\\right)_T = \\left(\\frac{\\partial v}{\\partial T}\\right)_p$",
+      "$\\left(\\frac{\\partial s}{\\partial p}\\right)_T = -\\left(\\frac{\\partial v}{\\partial T}\\right)_p$",
+      "$\\left(\\frac{\\partial s}{\\partial v}\\right)_T = \\left(\\frac{\\partial p}{\\partial T}\\right)_p$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "Maxwell-Beziehung: über Kreuz ableiten, Vorzeichen mitnehmen. Das Minus steht bei s.",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "- **Falsch:** *$\\left(\\frac{\\partial s}{\\partial T}\\right)_p = -\\left(\\frac{\\partial v}{\\partial p}\\right)_T$*: Hier sind die Variablen vertauscht. $s$ gehört zu $\\mathrm{d}T$ und muss nach der **anderen** Variablen $p$ abgeleitet werden.\n- **Falsch:** *$\\left(\\frac{\\partial s}{\\partial p}\\right)_T = \\left(\\frac{\\partial v}{\\partial T}\\right)_p$*: Das Minus vor $s$ im Ausdruck für $\\mathrm{d}g$ ging verloren. Probe mit dem idealen Gas: Höherer Druck bei gleichem T senkt s, aber v wächst mit T.\n- **Richtig:** *$\\left(\\frac{\\partial s}{\\partial p}\\right)_T = -\\left(\\frac{\\partial v}{\\partial T}\\right)_p$*: g ist eine Zustandsgröße, also sind die gemischten zweiten Ableitungen gleich: $-s$ nach $p$ abgeleitet ist $v$ nach $T$ abgeleitet.\n- **Falsch:** *$\\left(\\frac{\\partial s}{\\partial v}\\right)_T = \\left(\\frac{\\partial p}{\\partial T}\\right)_p$*: Rechts wäre p bei konstantem p abgeleitet, das ist null. Die richtige Beziehung mit v folgt aus der freien Energie f(T, v).\n\n**Merke:** Probe mit dem idealen Gas: $v = RT/p$ gibt $(\\partial s/\\partial p)_T = -R/p$, und genau das steckt in $\\Delta s = -R\\ln(p_2/p_1)$."
       }
      ]
     }

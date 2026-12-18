@@ -235,6 +235,30 @@
    "antwort": "![Das H sieht die C zwei Ecken weiter](img/struktur-k-nmr-hmbc-ring.svg)\n\n**Weil bei der Kopplung nicht nur die Zahl der Bindungen zählt, sondern auch die Geometrie.**\n\nBei drei Bindungen liegen H und C im Ring **genau gegenüber** auf einer Zickzacklinie (Winkel 180°). In dieser Lage überlappen die Bindungsorbitale am besten, die Kopplung ist groß (7–8 Hz). Bei zwei Bindungen ist sie fast null (ca. 1 Hz).\n\nDas HMBC ist auf etwa 8 Hz eingestellt. Was 1 Hz hat, sieht es kaum.\n\n**Dieselbe Geometrie kennst du schon:** An der Doppelbindung ist *trans* (16 Hz) größer als *cis* (10 Hz). Auch dort liegen die H bei *trans* genau gegenüber. Im Cyclohexan ist axial–axial am größten.\n\n**Für die Klausur:** Im *para*-Ring zeigt jedes H auf das quartäre C auf der **anderen** Seite. Über Kreuz zuordnen."
   },
   {
+   "id": "MV31",
+   "gruppe": "Teil 2: NMR",
+   "frage": "Warum schiebt ein O das C direkt daneben nach links, das übernächste C aber nach rechts?",
+   "antwort": "**Weil O zwei Dinge gleichzeitig tut: Es zieht und es schiebt.**\n\n**1. Es zieht** an der Bindung (elektronegativ, −I). Das Nachbar-C verliert Elektronen. Wenig Elektronen = wenig Abschirmung = **links** (tiefes Feld).\n\n**2. Es schiebt** mit seinem freien Elektronenpaar in das π-System (+M). Die Elektronen landen aber nicht nebenan, sondern **ein Atom weiter**: am anderen Ende der C=C, im Ring an *ortho* und *para*. Dort sitzen nun mehr Elektronen: **rechts** (hohes Feld).\n\n| | direkt am O | übernächstes C |\n|---|---|---|\n| Phenol, Phenolether | 155–160 | *ortho* 115 |\n| Vinylester | 141 | 97 |\n| zum Vergleich: ohne O | 128 | 128 |\n\n**Akzeptoren (C=O, NO₂) machen es umgekehrt:** Sie holen Elektronen aus *ortho* und *para*. Das *para*-C rückt nach links, deshalb liegt ein C–O gegenüber von CHO bei 152 bis 163 ppm.\n\n**Dieselbe Ursache wie im UV:** Ein Auxochrom ist nichts anderes als so ein Schieber. Und im IR: Beim Amid schiebt das N in die C=O, sie wird schwächer (1680 statt 1715).",
+   "nachfragen": [
+    {
+     "f": "Wozu brauchst du das in Aufgabe 4?",
+     "a": "Es verrät Nachbarn ohne HMBC: Ring-CH bei 115 ppm und 6,8 ppm → daneben sitzt O oder N. =CH₂ bei 97 ppm → die C=C hängt am O."
+    }
+   ]
+  },
+  {
+   "id": "MV32",
+   "gruppe": "Teil 2: NMR",
+   "frage": "Warum ist ein OH im NMR mal scharf, mal breit und mal ganz verschwunden?",
+   "antwort": "**Weil das H am O nicht festsitzt. Es kommt darauf an, wie schnell es den Platz wechselt.**\n\nDas NMR ist eine langsame Kamera. Wechselt das H während der Aufnahme den Ort, siehst du einen verwischten **Mittelwert**.\n\n| Tempo | Beispiel | was du siehst |\n|---|---|---|\n| langsam | trockenes DMSO (hält das H fest) | scharf, koppelt mit dem Nachbar-CH₂ (t) |\n| mittel | Phenol-OH, NH₃⁺ in DMSO | **breit**, Integral ungenau |\n| schnell | viel Wasser in der Probe | ein gemeinsames Signal mit H₂O, das OH „fehlt“ |\n| schnell | CDCl₃ mit Säurespuren | breites Singulett ohne Kopplung |\n\n**Alle vier Fälle kamen dran oder sind naheliegend:** scharfes t in SoSe 22, OH unter Wasser in 22/23, breites 4,2-H-Signal von OH und NH₃⁺ in 25/26.\n\n**Was du daraus machst:** Kein HSQC-Punkt heißt H an O oder N. Das Integral solcher Signale ist nur ein Richtwert. Fehlt ein H ganz, steckt es im Wasser.",
+   "nachfragen": [
+    {
+     "f": "Warum sieht man die Kopplung nur bei langsamem Wechsel?",
+     "a": "Die Aufspaltung zeigt, wie der Kern des Nachbarn steht. Kommt ständig ein neues H mit zufälliger Stellung, mittelt sich das zu null. Es bleibt eine Linie."
+    }
+   ]
+  },
+  {
    "id": "MV25",
    "gruppe": "Teil 2: Massenspektrometrie",
    "frage": "Warum brechen Ionen im Massenspektrometer genau dort, wo sie brechen?",

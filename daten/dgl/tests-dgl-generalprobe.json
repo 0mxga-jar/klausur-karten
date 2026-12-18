@@ -6,10 +6,10 @@
  "tests": [
   {
    "id": "DYT1",
-   "titel": "Zwischentest A",
+   "titel": "Zwischentest A: Probe",
    "gruppe": "Generalprobe",
    "minuten": 30,
-   "hinweis": "14 Fragen, 20 P, 30 min. Hilfsmittel: 1 Blatt A4, beidseitig handschriftlich, kein Taschenrechner. Es zählt nur das Endergebnis, also schreib es so auf, wie du es eintippen würdest. Halt dich an gut 2 min je Frage und spring weiter, wenn es hakt. Aufbau und Niveau wie der Probetest, Stoff VL 1 bis 7.",
+   "hinweis": "Hilfsmittel: 1 Blatt A4, beidseitig handschriftlich, kein Ausdruck. Es zählt nur das Endergebnis, also schreib es so auf, wie du es eintippen würdest. Halt dich an gut 2 min je Frage und spring weiter, wenn es hakt. Aufbau und Niveau wie der Probetest, Stoff VL 1 bis 7.",
    "slots": [
     {
      "typen": [
@@ -98,104 +98,11 @@
    ]
   },
   {
-   "id": "DYT3",
-   "titel": "Zwischentest C",
-   "gruppe": "Generalprobe",
-   "minuten": 30,
-   "hinweis": "14 Fragen, 20 P, 30 min. Hilfsmittel: 1 Blatt A4, beidseitig handschriftlich, kein Taschenrechner. Es zählt nur das Endergebnis, also schreib es so auf, wie du es eintippen würdest. Halt dich an gut 2 min je Frage und spring weiter, wenn es hakt. Etwas schwerer als der Probetest, andere Themenmischung, VL 1 bis 10 mit Stabilität und Laplace.",
-   "slots": [
-    {
-     "typen": [
-      "DY29"
-     ],
-     "punkte": 1
-    },
-    {
-     "typen": [
-      "DY30"
-     ],
-     "punkte": 2
-    },
-    {
-     "typen": [
-      "DY31"
-     ],
-     "punkte": 1
-    },
-    {
-     "typen": [
-      "DY32"
-     ],
-     "punkte": 1
-    },
-    {
-     "typen": [
-      "DY33"
-     ],
-     "punkte": 1
-    },
-    {
-     "typen": [
-      "DY34"
-     ],
-     "punkte": 1
-    },
-    {
-     "typen": [
-      "DY35"
-     ],
-     "punkte": 1
-    },
-    {
-     "typen": [
-      "DY36"
-     ],
-     "punkte": 2
-    },
-    {
-     "typen": [
-      "DY37"
-     ],
-     "punkte": 2
-    },
-    {
-     "typen": [
-      "DY38"
-     ],
-     "punkte": 1
-    },
-    {
-     "typen": [
-      "DY39"
-     ],
-     "punkte": 1
-    },
-    {
-     "typen": [
-      "DY40"
-     ],
-     "punkte": 2
-    },
-    {
-     "typen": [
-      "DY41"
-     ],
-     "punkte": 1
-    },
-    {
-     "typen": [
-      "DY42"
-     ],
-     "punkte": 3
-    }
-   ]
-  },
-  {
    "id": "DYT2",
-   "titel": "Zwischentest B: schwerer",
+   "titel": "Zwischentest B: schwer",
    "gruppe": "Generalprobe",
    "minuten": 30,
-   "hinweis": "14 Fragen, 20 P, 30 min. Hilfsmittel: 1 Blatt A4, beidseitig handschriftlich, kein Taschenrechner. Es zählt nur das Endergebnis, also schreib es so auf, wie du es eintippen würdest. Halt dich an gut 2 min je Frage und spring weiter, wenn es hakt. Deutlich schwerer als der Probetest, VL 1 bis 10. Ab etwa 12 P bist du gut vorbereitet.",
+   "hinweis": "Hilfsmittel: 1 Blatt A4, beidseitig handschriftlich, kein Ausdruck. Es zählt nur das Endergebnis, also schreib es so auf, wie du es eintippen würdest. Halt dich an gut 2 min je Frage und spring weiter, wenn es hakt. Deutlich schwerer als der Probetest, VL 1 bis 10. Ab etwa 12 P bist du gut vorbereitet.",
    "slots": [
     {
      "typen": [
@@ -284,6 +191,99 @@
    ]
   },
   {
+   "id": "DYT3",
+   "titel": "Zwischentest C: gemischt",
+   "gruppe": "Generalprobe",
+   "minuten": 30,
+   "hinweis": "Hilfsmittel: 1 Blatt A4, beidseitig handschriftlich, kein Ausdruck. Es zählt nur das Endergebnis, also schreib es so auf, wie du es eintippen würdest. Halt dich an gut 2 min je Frage und spring weiter, wenn es hakt. Etwas schwerer als der Probetest, andere Themenmischung, VL 1 bis 10 mit Stabilität und Laplace.",
+   "slots": [
+    {
+     "typen": [
+      "DY29"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "DY30"
+     ],
+     "punkte": 2
+    },
+    {
+     "typen": [
+      "DY31"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "DY32"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "DY33"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "DY34"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "DY35"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "DY36"
+     ],
+     "punkte": 2
+    },
+    {
+     "typen": [
+      "DY37"
+     ],
+     "punkte": 2
+    },
+    {
+     "typen": [
+      "DY38"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "DY39"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "DY40"
+     ],
+     "punkte": 2
+    },
+    {
+     "typen": [
+      "DY41"
+     ],
+     "punkte": 1
+    },
+    {
+     "typen": [
+      "DY42"
+     ],
+     "punkte": 3
+    }
+   ]
+  },
+  {
    "id": "DYT4",
    "titel": "Klausur A: wie 2022",
    "gruppe": "Generalprobe",
@@ -330,7 +330,7 @@
   },
   {
    "id": "DYT5",
-   "titel": "Klausur B: schwerer",
+   "titel": "Klausur B: schwer",
    "gruppe": "Generalprobe",
    "minuten": 90,
    "hinweis": "Hilfsmittel: 1 Blatt A4, beidseitig handschriftlich, kein Taschenrechner, kein Handy. Früher lag eine Laplacetabelle bei, für 2027 ist keine angekündigt: Nimm nur dein eigenes Blatt. Begründe alle Antworten und schreib den Rechenweg auf. Bestanden ab 30 von 60 P (so war es in den Altklausuren). Schwerer als die echten Klausuren, mit vielen verschachtelten e-Funktionen. Ab 30 P kannst du beruhigt sein. **Ansatz der rechten Seite** (Aufgabe 3 d, 4 P) und **partielle DGL** (Aufgabe 6, 10 P) kamen in VL 1 bis 10 noch nicht vor, sie kommen voraussichtlich noch in der Vorlesung. Vorher lass Aufgabe 6 weg: Dann sind es 50 P in 75 min. Für 3 d gibt es auch einen Weg ohne Ansatz.",

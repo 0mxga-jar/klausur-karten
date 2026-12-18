@@ -15,24 +15,24 @@
     {
      "stufe": 2,
      "spielart": "Startwert nicht bei t = 0",
-     "aufgabe": "Bestimmen Sie die eindeutige Lösung des Anfangswertproblems\n\n$$x'(t)=-\\tfrac15\\,x(t)\\quad\\text{mit}\\quad x(5)=2.$$\n\n$x(t)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Bestimmen Sie die eindeutige Lösung des Anfangswertproblems\n\n$$x'(t)=-\\tfrac15\\,x(t)\\quad\\text{mit}\\quad x(5)=2.$$\n\n${x(t)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x(t)=2e^{1-t/5}$\n\nEingabe: `2*exp(1-t/5)`, auch `2*e^(-(t-5)/5)`",
      "loesung": [
       {
        "titel": "Typ erkennen",
-       "text": "$x'=a\\,x$ mit der festen Zahl $a=-\\frac15$. Alle Lösungen haben die Form\n\n$$x(t)=C\\,e^{-t/5}.$$"
+       "text": "${x'=a\\,x}$ mit der festen Zahl ${a=-\\frac15}$. Alle Lösungen haben die Form\n\n$$x(t)=C\\,e^{-t/5}.$$"
       },
       {
        "titel": "Startwert einsetzen, und zwar bei t = 5",
-       "text": "$$2=C\\,e^{-5/5}=C\\,e^{-1}\\quad\\Rightarrow\\quad C=2e$$\n\nDamit ist $x(t)=2e\\cdot e^{-t/5}=2e^{1-t/5}$.\n\n**Schneller Weg:** Die Formel $x(t)=x_0\\,e^{a(t-t_0)}$ gibt sofort $2e^{-(t-5)/5}$. Das ist dasselbe, denn $-\\frac{t-5}5=1-\\frac t5$."
+       "text": "$$2=C\\,e^{-5/5}=C\\,e^{-1}\\quad\\Rightarrow\\quad C=2e$$\n\nDamit ist $x(t)=2e\\cdot e^{-t/5}=2e^{1-t/5}$.\n\n**Schneller Weg:** Die Formel ${x(t)=x_0\\,e^{a(t-t_0)}}$ gibt sofort ${2e^{-(t-5)/5}}$. Das ist dasselbe, denn ${-\\frac{t-5}5=1-\\frac t5}$."
       },
       {
        "titel": "Probe",
-       "text": "$x(5)=2e^{0}=2$ stimmt, und beim Ableiten kommt der Faktor $-\\frac15$ nach vorn. Passt."
+       "text": "${x(5)=2e^{0}=2}$ stimmt, und beim Ableiten kommt der Faktor ${-\\frac15}$ nach vorn. Passt."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die vollständige Formel, in jeder gleichwertigen Schreibweise. Kein Punkt für $2e^{-t/5}$: Dort wurde $x(0)=2$ benutzt. Im echten Test zählt nur das Feld, es gibt also keine Teilpunkte.\n\nZeit: etwa 1 min."
+       "text": "**1 P** für die vollständige Formel, in jeder gleichwertigen Schreibweise. Kein Punkt für ${2e^{-t/5}}$: Dort wurde ${x(0)=2}$ benutzt. Im echten Test zählt nur das Feld, es gibt also keine Teilpunkte.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -53,24 +53,24 @@
     {
      "stufe": 2,
      "spielart": "Betrag im ln: C darf negativ sein",
-     "aufgabe": "Betrachten Sie die separable Differentialgleichung\n\n$$3\\,y(x)^2\\,y'(x)=\\cos(x)\\,\\bigl(5+y(x)^3\\bigr).$$\n\nBei der Trennung der Veränderlichen wurden die Integrale bereits berechnet:\n\n$$\\int\\frac{3y^2}{5+y^3}\\,dy=\\ln\\left|5+y^3\\right|$$\n\n$$\\int\\cos x\\,dx=\\sin x$$\n\na) Die allgemeine Lösung erfüllt $y(x)^3=\\tilde C\\cdot$ ■ $-\\,5$. Geben Sie den fehlenden Faktor ■ an. (1 P)\n\nb) Die Formel soll **alle** Lösungen erfassen, auch die konstante. Aus welcher Menge stammt dann $\\tilde C$: $(0,\\infty)$, $\\mathbb R$, $\\mathbb R\\setminus\\{0\\}$ oder $\\mathbb Z$? (1 P)",
+     "aufgabe": "Betrachten Sie die separable Differentialgleichung\n\n$$3\\,y(x)^2\\,y'(x)=\\cos(x)\\,\\bigl(5+y(x)^3\\bigr).$$\n\nBei der Trennung der Veränderlichen wurden die Integrale bereits berechnet:\n\n$$\\int\\frac{3y^2}{5+y^3}\\,dy=\\ln\\left|5+y^3\\right|$$\n\n$$\\int\\cos x\\,dx=\\sin x$$\n\na) Die allgemeine Lösung hat die folgende Form. Geben Sie den fehlenden Faktor ■ an. (1 P)\n\n$$y(x)^3=\\tilde C\\cdot\\blacksquare-5$$\n\nb) Die Formel soll **alle** Lösungen erfassen, auch die konstante. Aus welcher Menge stammt dann $\\tilde C$: $(0,\\infty)$, $\\mathbb R$, $\\mathbb R\\setminus\\{0\\}$ oder $\\mathbb Z$? (1 P)",
      "ergebnis": "a) ■ $=e^{\\sin x}$, Eingabe: `exp(sin(x))`, auch `e^(sin(x))`\n\nb) $\\tilde C\\in\\mathbb R$",
      "loesung": [
       {
        "titel": "a) Zusammensetzen und auflösen",
-       "text": "Beide Seiten mit einer Konstanten gleichsetzen:\n\n$$\\ln\\left|5+y^3\\right|=\\sin x+c$$\n\nJetzt $e$ hoch beide Seiten. Die Summe im Exponenten wird ein Produkt:\n\n$$\\left|5+y^3\\right|=e^{c}\\cdot e^{\\sin x}$$\n\nAlso $y^3=\\tilde C\\,e^{\\sin x}-5$, der Faktor ist $e^{\\sin x}$."
+       "text": "Beide Seiten mit einer Konstanten gleichsetzen:\n\n$$\\ln\\left|5+y^3\\right|=\\sin x+c$$\n\nJetzt $e$ hoch beide Seiten. Die Summe im Exponenten wird ein Produkt:\n\n$$\\left|5+y^3\\right|=e^{c}\\cdot e^{\\sin x}$$\n\nAlso ${y^3=\\tilde C\\,e^{\\sin x}-5}$, der Faktor ist $e^{\\sin x}$."
       },
       {
        "titel": "b) Welche Werte kann die Konstante haben?",
-       "text": "In drei Schritten:\n\n1. $e^{c}$ ist immer positiv.\n2. Fällt der Betrag weg, kommt ein $\\pm$ dazu: $\\tilde C=\\pm e^{c}$, also alles außer null.\n3. Beim Teilen durch $5+y^3$ ging die konstante Lösung $y^3=-5$ verloren. Sie gehört zu $\\tilde C=0$.\n\nZusammen: $\\tilde C\\in\\mathbb R$."
+       "text": "In drei Schritten:\n\n1. $e^{c}$ ist immer positiv.\n2. Fällt der Betrag weg, kommt ein ${\\pm}$ dazu: ${\\tilde C=\\pm e^{c}}$, also alles außer null.\n3. Beim Teilen durch ${5+y^3}$ ging die konstante Lösung ${y^3=-5}$ verloren. Sie gehört zu ${\\tilde C=0}$.\n\nZusammen: ${\\tilde C\\in\\mathbb R}$."
       },
       {
        "titel": "b) Unterschied zur Probe",
-       "text": "In der Probe stand $2+y^2$ im Logarithmus. Das ist immer positiv, darum gab es dort keinen Betrag und nur $(0,\\infty)$. Hier kann $5+y^3$ negativ sein. Schau also immer zuerst, **ob der Ausdruck im Logarithmus sein Vorzeichen wechseln kann**."
+       "text": "In der Probe stand ${2+y^2}$ im Logarithmus. Das ist immer positiv, darum gab es dort keinen Betrag und nur $(0,\\infty)$. Hier kann ${5+y^3}$ negativ sein. Schau also immer zuerst, **ob der Ausdruck im Logarithmus sein Vorzeichen wechseln kann**."
       },
       {
        "titel": "Bewertung",
-       "text": "a) **1 P** für $e^{\\sin x}$. b) **1 P** für $\\mathbb R$, auch wenn a) falsch ist. $\\mathbb R\\setminus\\{0\\}$ zählt nicht, weil die konstante Lösung ausdrücklich verlangt ist.\n\nZeit: etwa 2 min."
+       "text": "a) **1 P** für $e^{\\sin x}$. b) **1 P** für $\\mathbb R$, auch wenn a) falsch ist. $\\mathbb R\\setminus\\{0\\}$ zählt nicht, weil die konstante Lösung ausdrücklich verlangt ist.\n\nZeit: etwa 2 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -91,24 +91,24 @@
     {
      "stufe": 2,
      "spielart": "Logistik mit Kapazität im Nenner",
-     "aufgabe": "Gegeben sei die logistische Differentialgleichung\n\n$$y'(t)=\\tfrac12\\,y(t)\\left(1-\\frac{y(t)}6\\right).$$\n\nDann sind die konstanten Lösungen gegeben durch $y_1(t)=0$ und\n\n$y_2(t)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Gegeben sei die logistische Differentialgleichung\n\n$$y'(t)=\\tfrac12\\,y(t)\\left(1-\\frac{y(t)}6\\right).$$\n\nDann sind die konstanten Lösungen gegeben durch ${y_1(t)=0}$ und\n\n${y_2(t)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$y_2(t)=6$\n\nEingabe: `6`",
      "loesung": [
       {
        "titel": "Was heißt konstant?",
-       "text": "Eine konstante Lösung ändert sich nicht, also ist $y'=0$. Du brauchst die Nullstellen der rechten Seite:\n\n$$\\tfrac12\\,y\\left(1-\\frac y6\\right)=0$$"
+       "text": "Eine konstante Lösung ändert sich nicht, also ist ${y'=0}$. Du brauchst die Nullstellen der rechten Seite:\n\n$$\\tfrac12\\,y\\left(1-\\frac y6\\right)=0$$"
       },
       {
        "titel": "Faktoren einzeln null setzen",
-       "text": "$y=0$ ist die schon genannte Lösung. Die Klammer wird null für $\\frac y6=1$, also $y=6$.\n\nDer Vorfaktor $\\frac12$ spielt keine Rolle. Er sagt nur, wie schnell das Wachstum läuft."
+       "text": "${y=0}$ ist die schon genannte Lösung. Die Klammer wird null für ${\\frac y6=1}$, also ${y=6}$.\n\nDer Vorfaktor $\\frac12$ spielt keine Rolle. Er sagt nur, wie schnell das Wachstum läuft."
       },
       {
        "titel": "Einordnung",
-       "text": "In dieser Schreibweise steht die **Kapazität** direkt im Nenner: $y'=r\\,y\\left(1-\\frac yK\\right)$ mit $K=6$. Alle Lösungen mit $y(0)>0$ laufen für $t\\to\\infty$ gegen $6$."
+       "text": "In dieser Schreibweise steht die **Kapazität** direkt im Nenner: ${y'=r\\,y\\left(1-\\frac yK\\right)}$ mit ${K=6}$. Alle Lösungen mit ${y(0)>0}$ laufen für ${t\\to\\infty}$ gegen $6$."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für $6$. Typische falsche Antworten: $\\frac16$ (Bruch falsch herum) und $3$ (Vorfaktor eingerechnet).\n\nZeit: unter 1 min."
+       "text": "**1 P** für $6$. Typische falsche Antworten: $\\frac16$ (Bruch falsch herum) und $3$ (Vorfaktor eingerechnet).\n\nZeit: unter 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -129,24 +129,24 @@
     {
      "stufe": 2,
      "spielart": "Produkt t·x, Start bei t = 1",
-     "aufgabe": "Gegeben sei das Anfangswertproblem\n\n$$x'(t)=2-t\\cdot x(t),\\qquad x(1)=4.$$\n\nFühren Sie **einen** Schritt des Euler-Verfahrens mit Schrittweite $h=\\frac12$ durch. Geben Sie den Näherungswert $x_1$ bei $t_1=\\frac32$ an.\n\n$x_1=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Gegeben sei das Anfangswertproblem\n\n$$x'(t)=2-t\\cdot x(t),\\qquad x(1)=4.$$\n\nFühren Sie **einen** Schritt des Euler-Verfahrens mit Schrittweite ${h=\\frac12}$ durch. Geben Sie den Näherungswert $x_1$ bei ${t_1=\\frac32}$ an.\n\n${x_1=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x_1=3$\n\nEingabe: `3`",
      "loesung": [
       {
        "titel": "Formel",
-       "text": "Ein Euler-Schritt folgt der Tangente im Startpunkt:\n\n$$x_1=x_0+h\\cdot G(t_0,x_0)$$\n\nmit $G(t,x)=2-t\\,x$."
+       "text": "Ein Euler-Schritt folgt der Tangente im Startpunkt:\n\n$$x_1=x_0+h\\cdot G(t_0,x_0)$$\n\nmit ${G(t,x)=2-t\\,x}$."
       },
       {
        "titel": "Einsetzen",
-       "text": "Startpunkt ist $t_0=1$, $x_0=4$:\n\n$$G(1,4)=2-1\\cdot4=-2$$\n\n$$x_1=4+\\tfrac12\\cdot(-2)=3$$"
+       "text": "Startpunkt ist ${t_0=1}$, ${x_0=4}$:\n\n$$G(1,4)=2-1\\cdot4=-2$$\n\n$$x_1=4+\\tfrac12\\cdot(-2)=3$$"
       },
       {
        "titel": "Worauf achten?",
-       "text": "In $G$ gehört die **alte** Zeit $t_0=1$, nicht $t_1=\\frac32$. Mit $t_1$ käme $G=-4$ und $x_1=2$ heraus, das ist falsch."
+       "text": "In $G$ gehört die **alte** Zeit ${t_0=1}$, nicht ${t_1=\\frac32}$. Mit $t_1$ käme ${G=-4}$ und ${x_1=2}$ heraus, das ist falsch."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für $3$. Kein Punkt für $5$ (mit $t_0=0$ gerechnet) oder $2$ (mit $t_1$ gerechnet).\n\nZeit: etwa 1 min."
+       "text": "**1 P** für $3$. Kein Punkt für $5$ (mit ${t_0=0}$ gerechnet) oder $2$ (mit $t_1$ gerechnet).\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -167,7 +167,7 @@
     {
      "stufe": 2,
      "spielart": "Nicht differenzierbar bei x = 2",
-     "aufgabe": "Betrachten Sie das Anfangswertproblem\n\n$$x'(t)=5\\,\\bigl(x(t)-2\\bigr)^{4/5},\\qquad x(0)=2.$$\n\nSei $G(t,x)=5\\,(x-2)^{4/5}$. Was kann man über die Eindeutigkeit der Lösung sagen?",
+     "aufgabe": "Betrachten Sie das Anfangswertproblem\n\n$$x'(t)=5\\,\\bigl(x(t)-2\\bigr)^{4/5},\\qquad x(0)=2.$$\n\nSei ${G(t,x)=5\\,(x-2)^{4/5}}$. Was kann man über die Eindeutigkeit der Lösung sagen?",
      "auswahl": [
       "Das AWP hat genau eine Lösung, da $G$ stetig ist.",
       "Das AWP hat genau eine Lösung, da $G$ in $(0,2)$ stetig differenzierbar ist.",
@@ -181,7 +181,7 @@
      "loesung": [
       {
        "titel": "Voraussetzung prüfen",
-       "text": "Der Existenz- und Eindeutigkeitssatz verlangt, dass $G$ um den Startpunkt stetig differenzierbar ist. Ableitung nach $x$:\n\n$$G_x=4\\,(x-2)^{-1/5}=\\frac{4}{\\sqrt[5]{x-2}}$$\n\nBei $x=2$ steht null im Nenner. Genau dort liegt der Startpunkt $(0,2)$, die Voraussetzung ist also verletzt."
+       "text": "Der Existenz- und Eindeutigkeitssatz verlangt, dass $G$ um den Startpunkt stetig differenzierbar ist. Ableitung nach $x$:\n\n$$G_x=4\\,(x-2)^{-1/5}=\\frac{4}{\\sqrt[5]{x-2}}$$\n\nBei ${x=2}$ steht null im Nenner. Genau dort liegt der Startpunkt $(0,2)$, die Voraussetzung ist also verletzt."
       },
       {
        "titel": "Was folgt daraus?",
@@ -189,11 +189,11 @@
       },
       {
        "titel": "Was wirklich los ist",
-       "text": "Man findet hier zwei Lösungen: $x(t)=2$ und $x(t)=2+t^5$. Probe für die zweite: $x'=5t^4$ und $5\\,(t^5)^{4/5}=5t^4$. Das zeigt man aber durch Angeben, nicht mit dem Satz."
+       "text": "Man findet hier zwei Lösungen: ${x(t)=2}$ und ${x(t)=2+t^5}$. Probe für die zweite: ${x'=5t^4}$ und ${5\\,(t^5)^{4/5}=5t^4}$. Das zeigt man aber durch Angeben, nicht mit dem Satz."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1 min. Den Exponenten anschauen genügt: Ist er zwischen 0 und 1 und liegt der Startwert auf der Nullstelle der Klammer, dann ist die Ableitung dort nicht definiert."
+       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1 min. Den Exponenten anschauen genügt: Ist er zwischen 0 und 1 und liegt der Startwert auf der Nullstelle der Klammer, dann ist die Ableitung dort nicht definiert."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -213,17 +213,17 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Schwinger mit Masse vor x''",
-     "aufgabe": "Ein gedämpfter Schwinger erfüllt\n\n$$m\\,x''(t)+d\\,x'(t)+k\\,x(t)=0$$\n\nmit $m=2$, $d=1$ und $k=8$. Die Gleichung soll durch die Substitution $y_1(t):=x(t)$, $y_2(t):=x'(t)$ in ein System erster Ordnung $\\vec y\\,'(t)=A\\,\\vec y(t)$ umgeschrieben werden.\n\nGeben Sie die Matrix $A$ an.",
+     "spielart": "Schwinger mit Masse vor x″",
+     "aufgabe": "Ein gedämpfter Schwinger erfüllt\n\n$$m\\,x''(t)+d\\,x'(t)+k\\,x(t)=0$$\n\nmit ${m=2}$, ${d=1}$ und ${k=8}$. Die Gleichung soll durch die Substitution ${y_1:=x}$, ${y_2:=x'}$ in ein System erster Ordnung ${\\vec y\\,'=A\\,\\vec y}$ umgeschrieben werden.\n\nGeben Sie die Matrix $A$ an.",
      "ergebnis": "$A=\\begin{pmatrix}0&1\\\\-4&-\\frac12\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1`\n- Zeile 2: `-4` | `-1/2`",
      "loesung": [
       {
-       "titel": "Nach x'' auflösen",
+       "titel": "Nach x″ auflösen",
        "text": "Zahlen einsetzen und durch die Masse teilen, denn vor $x''$ muss eine 1 stehen:\n\n$$2x''+x'+8x=0\\;\\Rightarrow\\;x''=-4x-\\tfrac12x'$$"
       },
       {
        "titel": "Zeilen ablesen",
-       "text": "- $y_1'=x'=y_2$, das ist Zeile 1: $(0\\;\\;1)$\n- $y_2'=x''=-4y_1-\\frac12y_2$, das ist Zeile 2: $(-4\\;\\;-\\frac12)$\n\nIn Zeile 2 steht zuerst der Faktor von $x$, dann der von $x'$. In der DGL stehen sie andersherum."
+       "text": "- ${y_1'=x'=y_2}$, das ist Zeile 1: $(0\\;\\;1)$\n- ${y_2'=x''=-4y_1-\\frac12y_2}$, das ist Zeile 2: ${(-4\\;\\;-\\frac12)}$\n\nIn Zeile 2 steht zuerst der Faktor von $x$, dann der von $x'$. In der DGL stehen sie andersherum."
       },
       {
        "titel": "Probe mit Spur und Determinante",
@@ -231,7 +231,7 @@
       },
       {
        "titel": "Bewertung",
-       "text": "**2 P:** 1 P für Zeile 1, 1 P für Zeile 2. Wie ISIS die Felder einzeln wertet, steht nirgends, die Aufteilung ist eine Annahme.\n\nZeit: etwa 1,5 min. Häufigster Fehler: nicht durch $m=2$ teilen."
+       "text": "**2 P:** 1 P für Zeile 1, 1 P für Zeile 2. Wie ISIS die Felder einzeln wertet, steht nirgends, die Aufteilung ist eine Annahme.\n\nZeit: etwa 1,5 min. Häufigster Fehler: nicht durch ${m=2}$ teilen."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -252,7 +252,7 @@
     {
      "stufe": 2,
      "spielart": "Bruch im Exponenten",
-     "aufgabe": "Gegeben seien zwei skalare Lösungen einer homogenen linearen Differentialgleichung zweiter Ordnung:\n\n$$x_1(t)=e^{-t/2},\\qquad x_2(t)=e^{-3t}$$\n\nBerechnen Sie die Determinante der Wronski-Matrix an der Stelle $t=0$.\n\n$\\det W(0)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Gegeben seien zwei skalare Lösungen einer homogenen linearen Differentialgleichung zweiter Ordnung:\n\n$$x_1(t)=e^{-t/2},\\qquad x_2(t)=e^{-3t}$$\n\nBerechnen Sie die Determinante der Wronski-Matrix an der Stelle ${t=0}$.\n\n${\\det W(0)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$\\det W(0)=-\\frac52$\n\nEingabe: `-5/2`",
      "loesung": [
       {
@@ -261,11 +261,11 @@
       },
       {
        "titel": "Bei t = 0 auswerten",
-       "text": "Alle e-Funktionen werden 1:\n\n$$\\det W(0)=1\\cdot(-3)-1\\cdot\\left(-\\tfrac12\\right)=-\\tfrac52$$\n\n**Merkhilfe:** Für $e^{at}$ und $e^{bt}$ ist $\\det W(0)=b-a$, hier $-3-\\left(-\\frac12\\right)$."
+       "text": "Alle e-Funktionen werden 1:\n\n$$\\det W(0)=1\\cdot(-3)-1\\cdot\\left(-\\tfrac12\\right)=-\\tfrac52$$\n\n**Merkhilfe:** Für $e^{at}$ und $e^{bt}$ ist ${\\det W(0)=b-a}$, hier ${-3-\\left(-\\frac12\\right)}$."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für $-\\frac52$. Das Vorzeichen gehört dazu: $+\\frac52$ entsteht, wenn du die Spalten vertauschst.\n\nZeit: etwa 1 min."
+       "text": "**1 P** für ${-\\frac52}$. Das Vorzeichen gehört dazu: ${+\\frac52}$ entsteht, wenn du die Spalten vertauschst.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -286,7 +286,7 @@
     {
      "stufe": 2,
      "spielart": "Eigenvektoren gegeben, eintragen",
-     "aufgabe": "Finden Sie die allgemeine Lösung des homogenen Systems $\\vec x\\,'(t)=A\\,\\vec x(t)$, wobei $A$ die Eigenwerte $\\lambda_1=-3$ und $\\lambda_2=1$ mit den zugehörigen Eigenvektoren\n\n$$\\vec v_1=\\begin{pmatrix}2\\\\1\\end{pmatrix},\\qquad\\vec v_2=\\begin{pmatrix}0\\\\1\\end{pmatrix}$$\n\nhat. Geben Sie beide Komponenten an (freie Konstanten $c_1$, $c_2$):\n\n$x_1(t)=$ $\\boxed{\\phantom{xxx}}$\n\n$x_2(t)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Finden Sie die allgemeine Lösung des homogenen Systems ${\\vec x\\,'(t)=A\\,\\vec x(t)}$, wobei $A$ die Eigenwerte ${\\lambda_1=-3}$ und ${\\lambda_2=1}$ mit den zugehörigen Eigenvektoren\n\n$$\\vec v_1=\\begin{pmatrix}2\\\\1\\end{pmatrix},\\qquad\\vec v_2=\\begin{pmatrix}0\\\\1\\end{pmatrix}$$\n\nhat. Geben Sie beide Komponenten an (freie Konstanten $c_1$, $c_2$):\n\n${x_1(t)=}$ $\\boxed{\\phantom{xxx}}$\n\n${x_2(t)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x_1(t)=2c_1e^{-3t}$\n\n$x_2(t)=c_1e^{-3t}+c_2e^{t}$\n\nEingabe:\n\n- $x_1(t)$: `2*c1*exp(-3*t)`\n- $x_2(t)$: `c1*exp(-3*t)+c2*exp(t)`",
      "loesung": [
       {
@@ -295,15 +295,15 @@
       },
       {
        "titel": "Zeilenweise ablesen",
-       "text": "- Zeile 1: $2c_1e^{-3t}+0$\n- Zeile 2: $c_1e^{-3t}+c_2e^{t}$\n\nDie Null im zweiten Eigenvektor sorgt dafür, dass $c_2$ nur unten vorkommt."
+       "text": "- Zeile 1: ${2c_1e^{-3t}+0}$\n- Zeile 2: ${c_1e^{-3t}+c_2e^{t}}$\n\nDie Null im zweiten Eigenvektor sorgt dafür, dass $c_2$ nur unten vorkommt."
       },
       {
        "titel": "Schreibweisen",
-       "text": "Auch richtig ist jede Form, in der eine Konstante anders heißt, zum Beispiel $x_1=c_1e^{-3t}$ und $x_2=\\frac12c_1e^{-3t}+c_2e^{t}$. Am Rechner nimmst du besser genau die gegebenen Eigenvektoren."
+       "text": "Auch richtig ist jede Form, in der eine Konstante anders heißt, zum Beispiel ${x_1=c_1e^{-3t}}$ und ${x_2=\\frac12c_1e^{-3t}+c_2e^{t}}$. Am Rechner nimmst du besser genau die gegebenen Eigenvektoren."
       },
       {
        "titel": "Bewertung",
-       "text": "**2 P:** je 1 P für eine richtige Komponente. Vertauschte Eigenwerte (also $e^{t}$ beim ersten Vektor) kosten beide Punkte.\n\nZeit: etwa 1,5 min."
+       "text": "**2 P:** je 1 P für eine richtige Komponente. Vertauschte Eigenwerte (also $e^{t}$ beim ersten Vektor) kosten beide Punkte.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -323,9 +323,9 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Lückentext, x_p hängt von t ab",
-     "aufgabe": "Gegeben sei ein inhomogenes System $\\vec x\\,'(t)=A\\,\\vec x(t)+\\vec b(t)$. Ein Fundamentalsystem des zugehörigen homogenen Systems ist\n\n$$\\left\\{e^{3t}\\begin{pmatrix}1\\\\-1\\end{pmatrix},\\;e^{-t}\\begin{pmatrix}1\\\\0\\end{pmatrix}\\right\\}.$$\n\nEine partikuläre Lösung ist bekannt: $\\vec x_p(t)=\\begin{pmatrix}\\frac12\\\\2t\\end{pmatrix}$.\n\nWie lautet die **allgemeine Lösung** des inhomogenen Systems? Ergänzen Sie die Lücken ■₁, ■₂ und ■₃.\n\n$$\\begin{aligned}\\vec x(t)={}&c_1\\begin{pmatrix}e^{3t}\\\\\\blacksquare_1\\end{pmatrix}+c_2\\begin{pmatrix}\\blacksquare_2\\\\0\\end{pmatrix}\\\\&+\\begin{pmatrix}\\blacksquare_3\\\\2t\\end{pmatrix}\\end{aligned}$$",
-     "ergebnis": "■₁ $-e^{3t}$, ■₂ $e^{-t}$, ■₃ $\\frac12$\n\nEingabe: `-exp(3*t)`, `exp(-t)`, `1/2`",
+     "spielart": "Lückentext, t in der Partikulärlösung",
+     "aufgabe": "Gegeben sei ein inhomogenes System ${\\vec x\\,'=A\\,\\vec x+\\vec b(t)}$. Ein Fundamentalsystem des zugehörigen homogenen Systems ist\n\n$$\\left\\{e^{3t}\\begin{pmatrix}1\\\\-1\\end{pmatrix},\\;e^{-t}\\begin{pmatrix}1\\\\0\\end{pmatrix}\\right\\}.$$\n\nEine partikuläre Lösung ist bekannt:\n\n$$\\vec x_p(t)=\\begin{pmatrix}\\frac12\\\\2t\\end{pmatrix}$$\n\nWie lautet die **allgemeine Lösung** des inhomogenen Systems? Ergänzen Sie die Lücken ■₁, ■₂ und ■₃.\n\n$$\\begin{aligned}\\vec x(t)={}&c_1\\begin{pmatrix}e^{3t}\\\\\\blacksquare_1\\end{pmatrix}+c_2\\begin{pmatrix}\\blacksquare_2\\\\0\\end{pmatrix}\\\\&+\\begin{pmatrix}\\blacksquare_3\\\\2t\\end{pmatrix}\\end{aligned}$$",
+     "ergebnis": "■₁ $=-e^{3t}$, ■₂ $=e^{-t}$, ■₃ $=\\frac12$\n\nEingabe: `-exp(3*t)`, `exp(-t)`, `1/2`",
      "loesung": [
       {
        "titel": "Aufbau der Lösung",
@@ -333,7 +333,7 @@
       },
       {
        "titel": "Lücken füllen",
-       "text": "- ■₁ ist die zweite Komponente von $e^{3t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}$, also $-e^{3t}$.\n- ■₂ ist die erste Komponente von $e^{-t}\\begin{pmatrix}1\\\\0\\end{pmatrix}$, also $e^{-t}$.\n- ■₃ ist die erste Komponente von $\\vec x_p$, also $\\frac12$. Davor steht **keine** Konstante."
+       "text": "- ■₁ ist die zweite Komponente von ${e^{3t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}}$, also ${-e^{3t}}$.\n- ■₂ ist die erste Komponente von ${e^{-t}\\begin{pmatrix}1\\\\0\\end{pmatrix}}$, also ${e^{-t}}$.\n- ■₃ ist die erste Komponente von $\\vec x_p$, also $\\frac12$. Davor steht **keine** Konstante."
       },
       {
        "titel": "Lass dich nicht ablenken",
@@ -341,7 +341,7 @@
       },
       {
        "titel": "Bewertung",
-       "text": "**2 P:** 1 P für den homogenen Teil (■₁ und ■₂), 1 P für ■₃.\n\nZeit: etwa 1 min."
+       "text": "**2 P:** 1 P für den homogenen Teil (■₁ und ■₂), 1 P für ■₃.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -362,7 +362,7 @@
     {
      "stufe": 2,
      "spielart": "Form (1, w)",
-     "aufgabe": "Die Matrix\n\n$$A=\\begin{pmatrix}5&-1\\\\4&1\\end{pmatrix}$$\n\nhat den doppelten Eigenwert $\\lambda=3$ mit Eigenraum\n\n$$\\ker(A-3I)=\\mathrm{span}\\left\\{\\begin{pmatrix}3\\\\6\\end{pmatrix}\\right\\}.$$\n\nBestimmen Sie einen Hauptvektor $\\vec v_2$ mit $(A-3I)\\,\\vec v_2=\\begin{pmatrix}3\\\\6\\end{pmatrix}$ der Form $\\vec v_2=\\begin{pmatrix}1\\\\w\\end{pmatrix}$.\n\n$w=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Die Matrix\n\n$$A=\\begin{pmatrix}5&-1\\\\4&1\\end{pmatrix}$$\n\nhat den doppelten Eigenwert ${\\lambda=3}$ mit Eigenraum\n\n$$\\ker(A-3I)=\\mathrm{span}\\left\\{\\begin{pmatrix}3\\\\6\\end{pmatrix}\\right\\}.$$\n\nBestimmen Sie einen Hauptvektor $\\vec v_2$ mit\n\n$$(A-3I)\\,\\vec v_2=\\begin{pmatrix}3\\\\6\\end{pmatrix},\\quad\\vec v_2=\\begin{pmatrix}1\\\\w\\end{pmatrix}.$$\n\n${w=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$w=-1$\n\nEingabe: `-1`",
      "loesung": [
       {
@@ -371,15 +371,15 @@
       },
       {
        "titel": "Gleichung lösen",
-       "text": "$$\\begin{pmatrix}2&-1\\\\4&-2\\end{pmatrix}\\begin{pmatrix}1\\\\w\\end{pmatrix}=\\begin{pmatrix}3\\\\6\\end{pmatrix}$$\n\nZeile 1: $2-w=3$, also $w=-1$.\n\nZeile 2 als Kontrolle: $4-2w=4+2=6$. Passt."
+       "text": "$$\\begin{pmatrix}2&-1\\\\4&-2\\end{pmatrix}\\begin{pmatrix}1\\\\w\\end{pmatrix}=\\begin{pmatrix}3\\\\6\\end{pmatrix}$$\n\nZeile 1: ${2-w=3}$, also ${w=-1}$.\n\nZeile 2 als Kontrolle: ${4-2w=4+2=6}$. Passt."
       },
       {
        "titel": "Achtung, der Vektor rechts zählt",
-       "text": "Rechts steht $(3,6)$, nicht der gekürzte Vektor $(1,2)$. Mit $(1,2)$ käme $w=1$ heraus. Beides sind Hauptvektoren, aber nur einer passt zur Aufgabe."
+       "text": "Rechts steht $(3,6)$, nicht der gekürzte Vektor $(1,2)$. Mit $(1,2)$ käme ${w=1}$ heraus. Beides sind Hauptvektoren, aber nur einer passt zur Aufgabe."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für $-1$.\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für ${-1}$.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -400,24 +400,24 @@
     {
      "stufe": 2,
      "spielart": "Dreiecksmatrix mit konstantem b",
-     "aufgabe": "Gegeben sei das inhomogene System\n\n$$\\vec x\\,'(t)=\\begin{pmatrix}1&3\\\\0&-2\\end{pmatrix}\\vec x(t)+\\begin{pmatrix}-5\\\\6\\end{pmatrix}.$$\n\nBerechnen Sie eine partikuläre Lösung $\\vec x_p=\\begin{pmatrix}p_1\\\\3\\end{pmatrix}$.\n\n$p_1=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Gegeben sei das inhomogene System\n\n$$\\vec x\\,'(t)=\\begin{pmatrix}1&3\\\\0&-2\\end{pmatrix}\\vec x(t)+\\begin{pmatrix}-5\\\\6\\end{pmatrix}.$$\n\nBerechnen Sie eine partikuläre Lösung der Form\n\n$$\\vec x_p=\\begin{pmatrix}p_1\\\\3\\end{pmatrix}.$$\n\n${p_1=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$p_1=-4$\n\nEingabe: `-4`",
      "loesung": [
       {
        "titel": "Idee",
-       "text": "$\\vec x_p$ ist konstant, also ist $\\vec x_p'=\\vec0$. Damit muss die rechte Seite null werden:\n\n$$A\\,\\vec x_p+\\vec b=\\vec0$$"
+       "text": "$\\vec x_p$ ist konstant, also ist ${\\vec x_p'=\\vec0}$. Damit muss die rechte Seite null werden:\n\n$$A\\,\\vec x_p+\\vec b=\\vec0$$"
       },
       {
        "titel": "Erste Zeile",
-       "text": "$$1\\cdot p_1+3\\cdot3-5=0\\;\\Rightarrow\\;p_1=-4$$\n\nKontrolle mit Zeile 2: $-2\\cdot3+6=0$. Die vorgegebene 3 stimmt also."
+       "text": "$$1\\cdot p_1+3\\cdot3-5=0\\;\\Rightarrow\\;p_1=-4$$\n\nKontrolle mit Zeile 2: ${-2\\cdot3+6=0}$. Die vorgegebene 3 stimmt also."
       },
       {
        "titel": "Typischer Fehler",
-       "text": "$A\\,\\vec x_p=\\vec b$ statt $A\\,\\vec x_p=-\\vec b$ rechnen. Dann passt schon Zeile 2 nicht: $-6\\neq6$. Dieser Blick auf die bekannte Komponente dauert fünf Sekunden."
+       "text": "${A\\,\\vec x_p=\\vec b}$ statt ${A\\,\\vec x_p=-\\vec b}$ rechnen. Dann passt schon Zeile 2 nicht: ${-6\\neq6}$. Dieser Blick auf die bekannte Komponente dauert fünf Sekunden."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für $-4$.\n\nZeit: etwa 1 min."
+       "text": "**1 P** für ${-4}$.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -438,7 +438,7 @@
     {
      "stufe": 2,
      "spielart": "Eigenvektor (1, 2i)",
-     "aufgabe": "Die reelle Matrix $A$ hat den komplexen Eigenwert $\\lambda=-3+2i$ mit zugehörigem komplexen Eigenvektor $\\vec v=\\begin{pmatrix}1\\\\2i\\end{pmatrix}$. Welche der folgenden Formeln beschreibt eine reelle Lösung der Differentialgleichung $\\vec x\\,'(t)=A\\,\\vec x(t)$?",
+     "aufgabe": "Die reelle Matrix $A$ hat den komplexen Eigenwert $\\lambda$ mit zugehörigem komplexen Eigenvektor $\\vec v$:\n\n$$\\lambda=-3+2i,\\qquad\\vec v=\\begin{pmatrix}1\\\\2i\\end{pmatrix}$$\n\nWelche der folgenden Formeln beschreibt eine reelle Lösung der Differentialgleichung ${\\vec x\\,'=A\\,\\vec x}$?",
      "auswahl": [
       "$e^{2t}\\begin{pmatrix}\\cos3t\\\\-2\\sin3t\\end{pmatrix}$",
       "$e^{-3t}\\begin{pmatrix}\\cos2t\\\\-2\\sin2t\\end{pmatrix}$",
@@ -452,19 +452,19 @@
      "loesung": [
       {
        "titel": "Realteil und Imaginärteil sortieren",
-       "text": "- Realteil $-3$ kommt in die e-Funktion: $e^{-3t}$\n- Imaginärteil $2$ ist die Frequenz: $\\cos2t$, $\\sin2t$\n\nDamit scheiden zwei Antworten sofort aus."
+       "text": "- Realteil ${-3}$ kommt in die e-Funktion: ${e^{-3t}}$\n- Imaginärteil $2$ ist die Frequenz: $\\cos2t$, $\\sin2t$\n\nDamit scheiden zwei Antworten sofort aus."
       },
       {
        "titel": "Realteil der komplexen Lösung",
-       "text": "$$e^{2it}\\begin{pmatrix}1\\\\2i\\end{pmatrix}=(\\cos2t+i\\sin2t)\\begin{pmatrix}1\\\\2i\\end{pmatrix}$$\n\nZweite Komponente: $2i\\cos2t+2i^2\\sin2t$. Wegen $i^2=-1$ ist der Realteil $-2\\sin2t$. Also:\n\n$$e^{-3t}\\begin{pmatrix}\\cos2t\\\\-2\\sin2t\\end{pmatrix}$$"
+       "text": "$$e^{2it}\\begin{pmatrix}1\\\\2i\\end{pmatrix}=(\\cos2t+i\\sin2t)\\begin{pmatrix}1\\\\2i\\end{pmatrix}$$\n\nZweite Komponente: ${2i\\cos2t+2i^2\\sin2t}$. Wegen ${i^2=-1}$ ist der Realteil ${-2\\sin2t}$. Also:\n\n$$e^{-3t}\\begin{pmatrix}\\cos2t\\\\-2\\sin2t\\end{pmatrix}$$"
       },
       {
        "titel": "Warum nicht +2 sin 2t?",
-       "text": "Das Minus kommt aus $i\\cdot i=-1$. Diese Falschantwort steht fast immer dabei. Der Imaginärteil wäre $e^{-3t}(\\sin2t,\\,2\\cos2t)$, auch eine reelle Lösung, hier aber nicht angeboten."
+       "text": "Das Minus kommt aus ${i\\cdot i=-1}$. Diese Falschantwort steht fast immer dabei. Der Imaginärteil wäre ${e^{-3t}(\\sin2t,\\,2\\cos2t)}$, auch eine reelle Lösung, hier aber nicht angeboten."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -499,19 +499,19 @@
      "loesung": [
       {
        "titel": "Charakteristisches Polynom",
-       "text": "$$4\\lambda^2+4\\lambda+1=(2\\lambda+1)^2=0$$\n\nAlso $\\lambda=-\\frac12$, und zwar **doppelt**."
+       "text": "$$4\\lambda^2+4\\lambda+1=(2\\lambda+1)^2=0$$\n\nAlso ${\\lambda=-\\frac12}$, und zwar **doppelt**."
       },
       {
        "titel": "Doppelte Nullstelle: Faktor t",
-       "text": "Zur doppelten Nullstelle gehören $e^{-t/2}$ und $t\\,e^{-t/2}$. Es müssen zwei **unabhängige** Funktionen sein, weil die DGL Ordnung 2 hat."
+       "text": "Zur doppelten Nullstelle gehören ${e^{-t/2}}$ und ${t\\,e^{-t/2}}$. Es müssen zwei **unabhängige** Funktionen sein, weil die DGL Ordnung 2 hat."
       },
       {
        "titel": "Die anderen Antworten",
-       "text": "- $\\{e^{-t/2},\\,2e^{-t/2}\\}$: Das sind Vielfache, also abhängig.\n- $\\{e^{-t/2},\\,e^{t/2}\\}$: Das wären die Nullstellen $\\pm\\frac12$, also $4x''-x=0$.\n- $\\{e^{-2t},\\,t\\,e^{-2t}\\}$: Kehrwert statt Nullstelle."
+       "text": "- ${\\{e^{-t/2},\\,2e^{-t/2}\\}}$: Das sind Vielfache, also abhängig.\n- ${\\{e^{-t/2},\\,e^{t/2}\\}}$: Das wären die Nullstellen ${\\pm\\frac12}$, also ${4x''-x=0}$.\n- ${\\{e^{-2t},\\,t\\,e^{-2t}\\}}$: Kehrwert statt Nullstelle."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1 min."
+       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -532,24 +532,24 @@
     {
      "stufe": 2,
      "spielart": "Wie die letzte Probefrage",
-     "aufgabe": "a) Betrachten Sie das System\n\n$$\\vec x\\,'=\\begin{pmatrix}x_1^2\\cdot x_2\\\\x_1^2\\cdot(x_3+2)\\\\-3\\,x_2^2\\cdot(x_3+2)^4\\end{pmatrix},\\quad\\vec x=\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}.$$\n\nBestimmen Sie den Gleichgewichtspunkt mit erster Komponente $x_1=4$. (2 P)\n\nb) Gegeben sei die Funktion $E(x,y)=x^5-y^2$. Für welches autonome 2D-System ist $E$ eine **Erhaltungsgröße**? (1 P)\n\n- A: $x'=2y,\\;y'=-5x^4$\n- B: $x'=5x^4,\\;y'=-2y$\n- C: $x'=5x^4,\\;y'=2y$\n- D: $x'=2y,\\;y'=5x^4$",
+     "aufgabe": "a) Betrachten Sie das System\n\n$$\\vec x\\,'=\\begin{pmatrix}x_1^2\\cdot x_2\\\\[3pt]x_1^2\\cdot(x_3+2)\\\\[3pt]-3\\,x_2^2\\cdot(x_3+2)^4\\end{pmatrix},\\quad\\vec x=\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}.$$\n\nBestimmen Sie den Gleichgewichtspunkt mit erster Komponente ${x_1=4}$. (2 P)\n\nb) Gegeben sei die Funktion ${E(x,y)=x^5-y^2}$. Für welches autonome 2D-System ist $E$ eine **Erhaltungsgröße**? (1 P)\n\n- A: ${x'=2y,\\;y'=-5x^4}$\n- B: ${x'=5x^4,\\;y'=-2y}$\n- C: ${x'=5x^4,\\;y'=2y}$\n- D: ${x'=2y,\\;y'=5x^4}$",
      "ergebnis": "a) $(4,\\,0,\\,-2)$, Eingabe: `4`, `0`, `-2`\n\nb) D",
      "loesung": [
       {
        "titel": "a) Alle drei Zeilen null setzen",
-       "text": "Mit $x_1=4$ ist $x_1^2=16\\neq0$. Dieser Faktor kann also nicht null sein:\n\n- Zeile 1: $16\\,x_2=0$, also $x_2=0$.\n- Zeile 2: $16\\,(x_3+2)=0$, also $x_3=-2$.\n- Zeile 3: $-3\\cdot0^2\\cdot0^4=0$. Passt.\n\nGleichgewichtspunkt: $(4,0,-2)$."
+       "text": "Mit ${x_1=4}$ ist ${x_1^2=16\\neq0}$. Dieser Faktor kann also nicht null sein:\n\n- Zeile 1: ${16\\,x_2=0}$, also ${x_2=0}$.\n- Zeile 2: ${16\\,(x_3+2)=0}$, also ${x_3=-2}$.\n- Zeile 3: ${-3\\cdot0^2\\cdot0^4=0}$. Passt.\n\nGleichgewichtspunkt: ${(4,0,-2)}$."
       },
       {
        "titel": "b) Bedingung für eine Erhaltungsgröße",
-       "text": "$E$ ist entlang jeder Lösung konstant, wenn\n\n$$E_x\\cdot x'+E_y\\cdot y'=0.$$\n\nHier ist $E_x=5x^4$ und $E_y=-2y$."
+       "text": "$E$ ist entlang jeder Lösung konstant, wenn\n\n$$E_x\\cdot x'+E_y\\cdot y'=0.$$\n\nHier ist ${E_x=5x^4}$ und ${E_y=-2y}$."
       },
       {
        "titel": "b) Kandidaten prüfen",
-       "text": "- A: $5x^4\\cdot2y+(-2y)(-5x^4)=20x^4y\\neq0$\n- B: $5x^4\\cdot5x^4+(-2y)(-2y)$, eine Summe von Quadraten, $\\neq0$\n- C: $25x^8-4y^2\\neq0$\n- D: $5x^4\\cdot2y+(-2y)\\cdot5x^4=0$. **Passt.**\n\n**Schneller Weg:** $x'=E_y$, $y'=-E_x$ passt immer. Das gibt $x'=-2y$, $y'=-5x^4$. Beide Vorzeichen umdrehen ist erlaubt, das ist D."
+       "text": "- A: $5x^4\\cdot2y+(-2y)(-5x^4)=20x^4y\\neq0$\n- B: ${5x^4\\cdot5x^4+(-2y)(-2y)}$, eine Summe von Quadraten, $\\neq0$\n- C: ${25x^8-4y^2\\neq0}$\n- D: ${5x^4\\cdot2y+(-2y)\\cdot5x^4=0}$. **Passt.**\n\n**Schneller Weg:** ${x'=E_y}$, ${y'=-E_x}$ passt immer. Das gibt ${x'=-2y}$, ${y'=-5x^4}$. Beide Vorzeichen umdrehen ist erlaubt, das ist D."
       },
       {
        "titel": "Bewertung",
-       "text": "a) **2 P:** je 1 P für $x_2$ und $x_3$. b) **1 P** für D, unabhängig von a). Die Aufteilung ist eine Annahme, auf ISIS steht nur die Summe 3.\n\nZeit: etwa 3 min."
+       "text": "a) **2 P:** je 1 P für $x_2$ und $x_3$. b) **1 P** für D, unabhängig von a). Die Aufteilung ist eine Annahme, auf ISIS steht nur die Summe 3.\n\nZeit: etwa 3 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -570,24 +570,24 @@
     {
      "stufe": 3,
      "spielart": "Koeffizient −sin t, Start bei π",
-     "aufgabe": "Bestimmen Sie die eindeutige Lösung des Anfangswertproblems\n\n$$x'(t)=-\\sin(t)\\,x(t)\\quad\\text{mit}\\quad x(\\pi)=3.$$\n\n$x(t)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Bestimmen Sie die eindeutige Lösung des Anfangswertproblems\n\n$$x'(t)=-\\sin(t)\\,x(t)\\quad\\text{mit}\\quad x(\\pi)=3.$$\n\n${x(t)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x(t)=3e^{1+\\cos t}$\n\nEingabe: `3*exp(1+cos(t))`, auch `3*e^(cos(t)+1)`",
      "loesung": [
       {
        "titel": "Homogene lineare DGL",
-       "text": "Bei $x'=a(t)\\,x$ ist $x(t)=C\\,e^{A(t)}$ mit einer Stammfunktion $A$ von $a$. Hier ist $a(t)=-\\sin t$, also $A(t)=\\cos t$:\n\n$$x(t)=C\\,e^{\\cos t}$$"
+       "text": "Bei ${x'=a(t)\\,x}$ ist ${x(t)=C\\,e^{A(t)}}$ mit einer Stammfunktion $A$ von $a$. Hier ist ${a(t)=-\\sin t}$, also ${A(t)=\\cos t}$:\n\n$$x(t)=C\\,e^{\\cos t}$$"
       },
       {
        "titel": "Startwert bei π",
-       "text": "$\\cos\\pi=-1$, also\n\n$$3=C\\,e^{-1}\\quad\\Rightarrow\\quad C=3e.$$\n\nZusammenfassen: $3e\\cdot e^{\\cos t}=3e^{1+\\cos t}$."
+       "text": "${\\cos\\pi=-1}$, also\n\n$$3=C\\,e^{-1}\\quad\\Rightarrow\\quad C=3e.$$\n\nZusammenfassen: ${3e\\cdot e^{\\cos t}=3e^{1+\\cos t}}$."
       },
       {
        "titel": "Probe",
-       "text": "$x(\\pi)=3e^{1-1}=3$ stimmt. Ableiten gibt den Faktor $(1+\\cos t)'=-\\sin t$. Passt."
+       "text": "${x(\\pi)=3e^{1-1}=3}$ stimmt. Ableiten gibt den Faktor ${(1+\\cos t)'=-\\sin t}$. Passt."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die vollständige Formel. Kein Punkt für $3e^{\\cos t}$: Dort fehlt der Faktor $e$, weil $\\cos\\pi$ nicht null ist. Auch $-\\cos t$ im Exponenten (Stammfunktion mit falschem Vorzeichen) gibt nichts.\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für die vollständige Formel. Kein Punkt für $3e^{\\cos t}$: Dort fehlt der Faktor $e$, weil $\\cos\\pi$ nicht null ist. Auch ${-\\cos t}$ im Exponenten (Stammfunktion mit falschem Vorzeichen) gibt nichts.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -608,7 +608,7 @@
     {
      "stufe": 3,
      "spielart": "Zähler ist die Ableitung des Nenners",
-     "aufgabe": "Betrachten Sie die separable Differentialgleichung\n\n$$x'(t)=\\frac{e^{t}}{1+e^{t}}\\,\\bigl(x(t)+4\\bigr).$$\n\na) Die allgemeine Lösung hat die Form $x(t)=\\tilde C\\cdot$ ■ $-\\,4$ mit $\\tilde C\\in\\mathbb R$. Geben Sie den Faktor ■ so einfach wie möglich an. (1 P)\n\nb) Welchen Wert hat $\\tilde C$ für den Anfangswert $x(0)=-6$? (1 P)",
+     "aufgabe": "Betrachten Sie die separable Differentialgleichung\n\n$$x'(t)=\\frac{e^{t}}{1+e^{t}}\\,\\bigl(x(t)+4\\bigr).$$\n\na) Die allgemeine Lösung hat die folgende Form mit ${\\tilde C\\in\\mathbb R}$. Geben Sie den Faktor ■ so einfach wie möglich an. (1 P)\n\n$$x(t)=\\tilde C\\cdot\\blacksquare-4$$\n\nb) Welchen Wert hat $\\tilde C$ für den Anfangswert ${x(0)=-6}$? (1 P)",
      "ergebnis": "a) ■ $=1+e^{t}$, Eingabe: `1+exp(t)`, auch `1+e^t`\n\nb) $\\tilde C=-1$, Eingabe: `-1`",
      "loesung": [
       {
@@ -617,15 +617,15 @@
       },
       {
        "titel": "a) Auflösen: ln und e heben sich auf",
-       "text": "$$x+4=\\tilde C\\,e^{\\ln(1+e^{t})}=\\tilde C\\,(1+e^{t})$$\n\nWer hier $e^{e^t}$ stehen hat, hat $\\frac{e^t}{1+e^t}$ falsch integriert."
+       "text": "$$x+4=\\tilde C\\,e^{\\ln(1+e^{t})}=\\tilde C\\,(1+e^{t})$$\n\nWer hier $e^{e^t}$ stehen hat, hat ${\\frac{e^t}{1+e^t}}$ falsch integriert."
       },
       {
        "titel": "b) Anfangswert einsetzen",
-       "text": "Bei $t=0$ ist $1+e^{0}=2$, **nicht** 1:\n\n$$-6=2\\tilde C-4\\quad\\Rightarrow\\quad\\tilde C=-1$$\n\nDie Lösung ist $x(t)=-5-e^{t}$. Eine negative Konstante ist erlaubt, denn aus dem Betrag kommt ein $\\pm$."
+       "text": "Bei ${t=0}$ ist ${1+e^{0}=2}$, **nicht** 1:\n\n$$-6=2\\tilde C-4\\quad\\Rightarrow\\quad\\tilde C=-1$$\n\nDie Lösung ist ${x(t)=-5-e^{t}}$. Eine negative Konstante ist erlaubt, denn aus dem Betrag kommt ein ${\\pm}$."
       },
       {
        "titel": "Bewertung",
-       "text": "a) **1 P** für $1+e^{t}$, auch als $e^{\\ln(1+e^t)}$ richtig, aber „so einfach wie möglich“ war verlangt. b) **1 P** für $-1$.\n\nZeit: etwa 2,5 min."
+       "text": "a) **1 P** für ${1+e^{t}}$, auch als ${e^{\\ln(1+e^t)}}$ richtig, aber „so einfach wie möglich“ war verlangt. b) **1 P** für ${-1}$.\n\nZeit: etwa 2,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -646,24 +646,24 @@
     {
      "stufe": 3,
      "spielart": "ln und e im Produkt, nur x > 0 erlaubt",
-     "aufgabe": "Für $x(t)>0$ sei die Differentialgleichung\n\n$$x'(t)=t\\,e^{x(t)}\\,\\ln\\bigl(x(t)\\bigr)\\,\\bigl(x(t)^2-x(t)-6\\bigr)$$\n\ngegeben. Geben Sie **alle** konstanten Lösungen an.",
+     "aufgabe": "Für ${x(t)>0}$ sei die Differentialgleichung\n\n$$x'(t)=t\\,e^{x(t)}\\,\\ln\\bigl(x(t)\\bigr)\\,\\bigl(x(t)^2-x(t)-6\\bigr)$$\n\ngegeben. Geben Sie **alle** konstanten Lösungen an.",
      "ergebnis": "$x(t)=1$ und $x(t)=3$\n\nEingabe: `1` und `3`",
      "loesung": [
       {
        "titel": "Jeden Faktor einzeln prüfen",
-       "text": "Konstant heißt $x'=0$ für **alle** $t$. Welcher Faktor kann null werden?\n\n- $t$: nur im Moment $t=0$, das macht keine Lösung konstant.\n- $e^{x}$: nie null.\n- $\\ln x=0$: bei $x=1$.\n- $x^2-x-6=(x-3)(x+2)=0$: bei $x=3$ und $x=-2$."
+       "text": "Konstant heißt ${x'=0}$ für **alle** $t$. Welcher Faktor kann null werden?\n\n- $t$: nur im Moment ${t=0}$, das macht keine Lösung konstant.\n- $e^{x}$: nie null.\n- ${\\ln x=0}$: bei ${x=1}$.\n- ${x^2-x-6=(x-3)(x+2)=0}$: bei ${x=3}$ und ${x=-2}$."
       },
       {
        "titel": "Definitionsbereich",
-       "text": "Es muss $x>0$ sein, sonst ist $\\ln x$ nicht definiert. Also fällt $x=-2$ weg. Übrig bleiben $x=1$ und $x=3$."
+       "text": "Es muss ${x>0}$ sein, sonst ist $\\ln x$ nicht definiert. Also fällt ${x=-2}$ weg. Übrig bleiben ${x=1}$ und ${x=3}$."
       },
       {
        "titel": "Typische Fehler",
-       "text": "$x=0$ angeben (weil $\\ln$ mit 0 verbunden wird) oder $x=e$. Es ist $\\ln1=0$ und $\\ln e=1$."
+       "text": "${x=0}$ angeben (weil $\\ln$ mit 0 verbunden wird) oder ${x=e}$. Es ist ${\\ln1=0}$ und ${\\ln e=1}$."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** nur, wenn genau die beiden Werte dastehen. Mit $-2$ dabei oder mit nur einem Wert: 0 P.\n\nZeit: etwa 1 min."
+       "text": "**1 P** nur, wenn genau die beiden Werte dastehen. Mit ${-2}$ dabei oder mit nur einem Wert: 0 P.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -684,24 +684,24 @@
     {
      "stufe": 3,
      "spielart": "Zwei Schritte, der erste steht still",
-     "aufgabe": "Gegeben sei das Anfangswertproblem\n\n$$x'(t)=t\\cdot x(t),\\qquad x(0)=4.$$\n\nFühren Sie **zwei** Schritte des Euler-Verfahrens mit Schrittweite $h=\\frac12$ durch. Welche Näherung ergibt sich für $x(1)$?\n\n$x_2=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Gegeben sei das Anfangswertproblem\n\n$$x'(t)=t\\cdot x(t),\\qquad x(0)=4.$$\n\nFühren Sie **zwei** Schritte des Euler-Verfahrens mit Schrittweite ${h=\\frac12}$ durch. Welche Näherung ergibt sich für $x(1)$?\n\n${x_2=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x_2=5$\n\nEingabe: `5`",
      "loesung": [
       {
        "titel": "Erster Schritt",
-       "text": "$G(t,x)=t\\,x$, also $G(0,4)=0$:\n\n$$x_1=4+\\tfrac12\\cdot0=4$$\n\nDie Tangente ist am Anfang waagrecht, darum ändert sich nichts. Das ist kein Rechenfehler."
+       "text": "${G(t,x)=t\\,x}$, also ${G(0,4)=0}$:\n\n$$x_1=4+\\tfrac12\\cdot0=4$$\n\nDie Tangente ist am Anfang waagrecht, darum ändert sich nichts. Das ist kein Rechenfehler."
       },
       {
        "titel": "Zweiter Schritt",
-       "text": "Jetzt ist $t_1=\\frac12$ und $x_1=4$:\n\n$$x_2=4+\\tfrac12\\cdot\\left(\\tfrac12\\cdot4\\right)=4+1=5$$"
+       "text": "Jetzt ist ${t_1=\\frac12}$ und ${x_1=4}$:\n\n$$x_2=4+\\tfrac12\\cdot\\left(\\tfrac12\\cdot4\\right)=4+1=5$$"
       },
       {
        "titel": "Einordnung",
-       "text": "Der exakte Wert ist $x(1)=4e^{1/2}\\approx6{,}6$. Euler liegt zu tief, weil die Lösung nach oben gekrümmt ist und die Tangente darunter bleibt."
+       "text": "Der exakte Wert ist ${x(1)=4e^{1/2}\\approx6{,}6}$. Euler liegt zu tief, weil die Lösung nach oben gekrümmt ist und die Tangente darunter bleibt."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für $5$. Typische falsche Antwort: $4$ (nach dem ersten Schritt aufgehört).\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für $5$. Typische falsche Antwort: $4$ (nach dem ersten Schritt aufgehört).\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -722,7 +722,7 @@
     {
      "stufe": 3,
      "spielart": "Gesucht: alle guten Startwerte",
-     "aufgabe": "Betrachten Sie das Anfangswertproblem\n\n$$x'(t)=\\cos(t)\\,\\sqrt[3]{x(t)^2-1},\\qquad x(0)=x_0.$$\n\nFür welche $x_0\\in\\mathbb R$ garantiert der Existenz- und Eindeutigkeitssatz (in einer Umgebung von $t=0$) genau eine Lösung?",
+     "aufgabe": "Betrachten Sie das Anfangswertproblem\n\n$$x'(t)=\\cos(t)\\,\\sqrt[3]{x(t)^2-1},\\qquad x(0)=x_0.$$\n\nFür welche ${x_0\\in\\mathbb R}$ garantiert der Existenz- und Eindeutigkeitssatz (in einer Umgebung von ${t=0}$) genau eine Lösung?",
      "auswahl": [
       "für alle $x_0$ mit $|x_0|>1$",
       "für alle $x_0\\neq0$",
@@ -740,15 +740,15 @@
       },
       {
        "titel": "Wo ist die dritte Wurzel glatt?",
-       "text": "$\\sqrt[3]{z}$ ist für **jedes** $z$ definiert, auch für negatives. Die Ableitung $\\frac{1}{3\\sqrt[3]{z^2}}$ existiert aber nicht bei $z=0$.\n\nHier ist $z=x^2-1$, also null bei $x=1$ und $x=-1$. Überall sonst ist $G$ stetig differenzierbar."
+       "text": "$\\sqrt[3]{z}$ ist für **jedes** $z$ definiert, auch für negatives. Die Ableitung $\\frac{1}{3\\sqrt[3]{z^2}}$ existiert aber nicht bei ${z=0}$.\n\nHier ist ${z=x^2-1}$, also null bei ${x=1}$ und ${x=-1}$. Überall sonst ist $G$ stetig differenzierbar."
       },
       {
        "titel": "Antwort und Falle",
-       "text": "Der Satz garantiert Eindeutigkeit für alle $x_0\\neq\\pm1$, also auch zwischen $-1$ und $1$. Die Antwort „$|x_0|>1$“ verwechselt die dritte Wurzel mit der Quadratwurzel."
+       "text": "Der Satz garantiert Eindeutigkeit für alle ${x_0\\neq\\pm1}$, also auch zwischen ${-1}$ und $1$. Die Antwort „${|x_0|>1}$“ verwechselt die dritte Wurzel mit der Quadratwurzel."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -769,7 +769,7 @@
     {
      "stufe": 3,
      "spielart": "2. und 1. Ordnung gekoppelt",
-     "aufgabe": "Das gekoppelte System\n\n$$\\begin{aligned}x''(t)&=x(t)+x'(t)-2y(t)\\\\y'(t)&=3x'(t)-y(t)\\end{aligned}$$\n\nsoll mit $\\vec z=\\begin{pmatrix}x\\\\x'\\\\y\\end{pmatrix}$ in ein System erster Ordnung $\\vec z\\,'=A\\,\\vec z$ umgeschrieben werden.\n\nGeben Sie die Matrix $A$ an.",
+     "aufgabe": "Das gekoppelte System\n\n$$\\begin{aligned}x''(t)&=x(t)+x'(t)-2y(t)\\\\y'(t)&=3x'(t)-y(t)\\end{aligned}$$\n\nsoll mit ${\\vec z=\\begin{pmatrix}x\\\\x'\\\\y\\end{pmatrix}}$ in ein System erster Ordnung ${\\vec z\\,'=A\\,\\vec z}$ umgeschrieben werden.\n\nGeben Sie die Matrix $A$ an.",
      "ergebnis": "$A=\\begin{pmatrix}0&1&0\\\\1&1&-2\\\\0&3&-1\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1` | `0`\n- Zeile 2: `1` | `1` | `-2`\n- Zeile 3: `0` | `3` | `-1`",
      "loesung": [
       {
@@ -778,7 +778,7 @@
       },
       {
        "titel": "Zeile für Zeile",
-       "text": "Mit $z_1=x$, $z_2=x'$, $z_3=y$:\n\n- $z_1'=x'=z_2$\n- $z_2'=x''=z_1+z_2-2z_3$\n- $z_3'=y'=3z_2-z_3$\n\nDie Faktoren stehen direkt in den Zeilen von $A$, in der Reihenfolge $z_1,z_2,z_3$."
+       "text": "Mit ${z_1=x}$, ${z_2=x'}$, ${z_3=y}$:\n\n- ${z_1'=x'=z_2}$\n- ${z_2'=x''=z_1+z_2-2z_3}$\n- ${z_3'=y'=3z_2-z_3}$\n\nDie Faktoren stehen direkt in den Zeilen von $A$, in der Reihenfolge $z_1,z_2,z_3$."
       },
       {
        "titel": "Typischer Fehler",
@@ -786,7 +786,7 @@
       },
       {
        "titel": "Bewertung",
-       "text": "**2 P:** 1 P für Zeile 2, 1 P für Zeile 3. Ist Zeile 1 falsch, gibt es höchstens 1 P. Aufteilung angenommen.\n\nZeit: etwa 2 min."
+       "text": "**2 P:** 1 P für Zeile 2, 1 P für Zeile 3. Ist Zeile 1 falsch, gibt es höchstens 1 P. Aufteilung angenommen.\n\nZeit: etwa 2 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -807,24 +807,24 @@
     {
      "stufe": 3,
      "spielart": "AWP, Eigenvektoren selbst",
-     "aufgabe": "Lösen Sie das Anfangswertproblem\n\n$$\\vec x\\,'(t)=\\begin{pmatrix}0&2\\\\-1&3\\end{pmatrix}\\vec x(t),\\quad\\vec x(0)=\\begin{pmatrix}1\\\\0\\end{pmatrix}.$$\n\nDie Matrix hat die Eigenwerte $1$ und $2$.\n\n$x_1(t)=$ $\\boxed{\\phantom{xxx}}$\n\n$x_2(t)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Lösen Sie das Anfangswertproblem\n\n$$\\vec x\\,'(t)=\\begin{pmatrix}0&2\\\\-1&3\\end{pmatrix}\\vec x(t),\\quad\\vec x(0)=\\begin{pmatrix}1\\\\0\\end{pmatrix}.$$\n\nDie Matrix hat die Eigenwerte $1$ und $2$.\n\n${x_1(t)=}$ $\\boxed{\\phantom{xxx}}$\n\n${x_2(t)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x_1(t)=2e^{t}-e^{2t}$\n\n$x_2(t)=e^{t}-e^{2t}$\n\nEingabe:\n\n- $x_1(t)$: `2*exp(t)-exp(2*t)`\n- $x_2(t)$: `exp(t)-exp(2*t)`",
      "loesung": [
       {
        "titel": "Eigenvektoren",
-       "text": "Kurze Kontrolle der Eigenwerte: Summe $1+2=3$ ist die Spur, Produkt $2$ ist die Determinante $0\\cdot3-2\\cdot(-1)$.\n\nDann genügt je eine Zeile von $(A-\\lambda I)\\vec v=\\vec0$:\n\n- $\\lambda=1$: $-v_1+2v_2=0$, also $\\begin{pmatrix}2\\\\1\\end{pmatrix}$\n- $\\lambda=2$: $-2v_1+2v_2=0$, also $\\begin{pmatrix}1\\\\1\\end{pmatrix}$"
+       "text": "Kurze Kontrolle der Eigenwerte: Summe ${1+2=3}$ ist die Spur, Produkt $2$ ist die Determinante ${0\\cdot3-2\\cdot(-1)}$.\n\nDann genügt je eine Zeile von ${(A-\\lambda I)\\vec v=\\vec0}$:\n\n- ${\\lambda=1}$: ${-v_1+2v_2=0}$, also $\\begin{pmatrix}2\\\\1\\end{pmatrix}$\n- ${\\lambda=2}$: ${-2v_1+2v_2=0}$, also $\\begin{pmatrix}1\\\\1\\end{pmatrix}$"
       },
       {
        "titel": "Anfangswert",
-       "text": "$$c_1\\begin{pmatrix}2\\\\1\\end{pmatrix}+c_2\\begin{pmatrix}1\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\end{pmatrix}$$\n\nZeile 2: $c_2=-c_1$. Zeile 1: $2c_1-c_1=1$, also $c_1=1$, $c_2=-1$."
+       "text": "$$c_1\\begin{pmatrix}2\\\\1\\end{pmatrix}+c_2\\begin{pmatrix}1\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\end{pmatrix}$$\n\nZeile 2: ${c_2=-c_1}$. Zeile 1: ${2c_1-c_1=1}$, also ${c_1=1}$, ${c_2=-1}$."
       },
       {
        "titel": "Probe in 20 Sekunden",
-       "text": "$x_1(0)=2-1=1$ und $x_2(0)=0$ stimmen. Außerdem verlangt die erste Zeile $x_1'=2x_2$: $2e^{t}-2e^{2t}=2(e^{t}-e^{2t})$. Passt."
+       "text": "${x_1(0)=2-1=1}$ und ${x_2(0)=0}$ stimmen. Außerdem verlangt die erste Zeile ${x_1'=2x_2}$: ${2e^{t}-2e^{2t}=2(e^{t}-e^{2t})}$. Passt."
       },
       {
        "titel": "Bewertung",
-       "text": "**2 P:** je 1 P für eine richtige Komponente. Weil nur das Feld zählt, ist die Probe hier Pflicht: Ein Vorzeichenfehler im Eigenvektor kostet beide Punkte.\n\nZeit: etwa 3 min. Wenn es hakt, ans Ende schieben."
+       "text": "**2 P:** je 1 P für eine richtige Komponente. Weil nur das Feld zählt, ist die Probe hier Pflicht: Ein Vorzeichenfehler im Eigenvektor kostet beide Punkte.\n\nZeit: etwa 3 min. Wenn es hakt, ans Ende schieben."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -845,24 +845,24 @@
     {
      "stufe": 3,
      "spielart": "Ohne Eigenvektor: Startwert einsetzen",
-     "aufgabe": "Die Matrix\n\n$$A=\\begin{pmatrix}-1&1\\\\-1&-3\\end{pmatrix}$$\n\nhat den doppelten Eigenwert $\\lambda=-2$, aber nur einen Eigenvektor (bis auf Vielfache). Die Lösung von $\\vec x\\,'=A\\,\\vec x$ mit $\\vec x(0)=\\begin{pmatrix}1\\\\0\\end{pmatrix}$ hat die Form\n\n$$\\vec x(t)=e^{-2t}\\begin{pmatrix}1+a\\,t\\\\b\\,t\\end{pmatrix}.$$\n\nBestimmen Sie $a$ und $b$.",
+     "aufgabe": "Die Matrix\n\n$$A=\\begin{pmatrix}-1&1\\\\-1&-3\\end{pmatrix}$$\n\nhat den doppelten Eigenwert ${\\lambda=-2}$, aber nur einen Eigenvektor (bis auf Vielfache). Die Lösung von ${\\vec x\\,'=A\\,\\vec x}$ mit ${\\vec x(0)=\\begin{pmatrix}1\\\\0\\end{pmatrix}}$ hat die Form\n\n$$\\vec x(t)=e^{-2t}\\begin{pmatrix}1+a\\,t\\\\b\\,t\\end{pmatrix}.$$\n\nBestimmen Sie $a$ und $b$.",
      "ergebnis": "$a=1$, $b=-1$\n\nEingabe: `1` und `-1`",
      "loesung": [
       {
        "titel": "Der kurze Weg",
-       "text": "Bei doppeltem Eigenwert einer $2\\times2$-Matrix gilt\n\n$$\\vec x(t)=e^{\\lambda t}\\bigl(\\vec x_0+t\\,(A-\\lambda I)\\vec x_0\\bigr).$$\n\nDer Startvektor spielt die Rolle des Hauptvektors, $(A-\\lambda I)\\vec x_0$ ist dann automatisch der passende Eigenvektor."
+       "text": "Bei doppeltem Eigenwert einer $2\\times2$-Matrix gilt\n\n$$\\vec x(t)=e^{\\lambda t}\\bigl(\\vec x_0+t\\,(A-\\lambda I)\\vec x_0\\bigr).$$\n\nDer Startvektor spielt die Rolle des Hauptvektors, ${(A-\\lambda I)\\vec x_0}$ ist dann automatisch der passende Eigenvektor."
       },
       {
        "titel": "Rechnen",
-       "text": "$$(A+2I)\\begin{pmatrix}1\\\\0\\end{pmatrix}=\\begin{pmatrix}1&1\\\\-1&-1\\end{pmatrix}\\begin{pmatrix}1\\\\0\\end{pmatrix}=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$$\n\nAlso $a=1$ und $b=-1$."
+       "text": "$$(A+2I)\\begin{pmatrix}1\\\\0\\end{pmatrix}=\\begin{pmatrix}1&1\\\\-1&-1\\end{pmatrix}\\begin{pmatrix}1\\\\0\\end{pmatrix}=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$$\n\nAlso ${a=1}$ und ${b=-1}$."
       },
       {
        "titel": "Anderer Weg ohne Formel",
-       "text": "Leite die Form ab und setze $t=0$ ein: $\\vec x\\,'(0)=\\begin{pmatrix}-2+a\\\\b\\end{pmatrix}$. Das muss $A\\vec x(0)=\\begin{pmatrix}-1\\\\-1\\end{pmatrix}$ sein. Wieder $a=1$, $b=-1$."
+       "text": "Leite die Form ab und setze ${t=0}$ ein: ${\\vec x\\,'(0)=\\begin{pmatrix}-2+a\\\\b\\end{pmatrix}}$. Das muss ${A\\vec x(0)=\\begin{pmatrix}-1\\\\-1\\end{pmatrix}}$ sein. Wieder ${a=1}$, ${b=-1}$."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** nur für beide Werte zusammen.\n\nZeit: etwa 2 min."
+       "text": "**1 P** nur für beide Werte zusammen.\n\nZeit: etwa 2 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -883,7 +883,7 @@
     {
      "stufe": 3,
      "spielart": "Eigenvektor (1 + i, 2)",
-     "aufgabe": "Eine reelle $2\\times2$-Matrix $A$ hat den Eigenwert $\\lambda=-1+2i$ mit zugehörigem Eigenvektor $\\vec v=\\begin{pmatrix}1+i\\\\2\\end{pmatrix}$. Welche der folgenden Formeln beschreibt eine reelle Lösung von $\\vec x\\,'(t)=A\\,\\vec x(t)$?",
+     "aufgabe": "Eine reelle $2\\times2$-Matrix $A$ hat den Eigenwert $\\lambda$ mit zugehörigem Eigenvektor $\\vec v$:\n\n$$\\lambda=-1+2i,\\qquad\\vec v=\\begin{pmatrix}1+i\\\\2\\end{pmatrix}$$\n\nWelche der folgenden Formeln beschreibt eine reelle Lösung von ${\\vec x\\,'=A\\,\\vec x}$?",
      "auswahl": [
       "$e^{-t}\\begin{pmatrix}\\cos2t+\\sin2t\\\\2\\cos2t\\end{pmatrix}$",
       "$e^{2t}\\begin{pmatrix}\\cos t-\\sin t\\\\2\\cos t\\end{pmatrix}$",
@@ -897,19 +897,19 @@
      "loesung": [
       {
        "titel": "Erste Komponente ausmultiplizieren",
-       "text": "Hier hat die erste Komponente Real- **und** Imaginärteil, darum kommen dort beide Funktionen vor:\n\n$$\\begin{aligned}&(\\cos2t+i\\sin2t)(1+i)\\\\&=\\cos2t-\\sin2t\\\\&\\quad+i\\,(\\cos2t+\\sin2t)\\end{aligned}$$\n\nDas Minus entsteht aus $i\\cdot i=-1$."
+       "text": "Hier hat die erste Komponente Real- **und** Imaginärteil, darum kommen dort beide Funktionen vor:\n\n$$\\begin{aligned}&(\\cos2t+i\\sin2t)(1+i)\\\\&=\\cos2t-\\sin2t\\\\&\\quad+i\\,(\\cos2t+\\sin2t)\\end{aligned}$$\n\nDas Minus entsteht aus ${i\\cdot i=-1}$."
       },
       {
        "titel": "Realteil der ganzen Lösung",
-       "text": "Zweite Komponente: $2\\cos2t+2i\\sin2t$, Realteil $2\\cos2t$. Zusammen:\n\n$$e^{-t}\\begin{pmatrix}\\cos2t-\\sin2t\\\\2\\cos2t\\end{pmatrix}$$"
+       "text": "Zweite Komponente: ${2\\cos2t+2i\\sin2t}$, Realteil $2\\cos2t$. Zusammen:\n\n$$e^{-t}\\begin{pmatrix}\\cos2t-\\sin2t\\\\2\\cos2t\\end{pmatrix}$$"
       },
       {
        "titel": "Real- und Imaginärteil nicht mischen",
-       "text": "Der Imaginärteil ist $e^{-t}\\begin{pmatrix}\\cos2t+\\sin2t\\\\2\\sin2t\\end{pmatrix}$. Zwei der falschen Antworten nehmen eine Komponente aus dem Realteil und die andere aus dem Imaginärteil. So etwas ist keine Lösung. Beide Komponenten müssen aus **demselben** Teil kommen."
+       "text": "Der Imaginärteil ist ${e^{-t}\\begin{pmatrix}\\cos2t+\\sin2t\\\\2\\sin2t\\end{pmatrix}}$. Zwei der falschen Antworten nehmen eine Komponente aus dem Realteil und die andere aus dem Imaginärteil. So etwas ist keine Lösung. Beide Komponenten müssen aus **demselben** Teil kommen."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 2 min."
+       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 2 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -930,28 +930,28 @@
     {
      "stufe": 3,
      "spielart": "Koeffizient 1/(t+1), alles kürzt sich",
-     "aufgabe": "Bestimmen Sie für $t>-1$ die Lösung des Anfangswertproblems\n\n$$x'(t)=\\frac{x(t)}{t+1}+2(t+1)^2,\\qquad x(0)=3.$$\n\n$x(t)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Bestimmen Sie für ${t>-1}$ die Lösung des Anfangswertproblems\n\n$$x'(t)=\\frac{x(t)}{t+1}+2(t+1)^2,\\qquad x(0)=3.$$\n\n${x(t)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x(t)=(t+1)^3+2(t+1)$\n\nEingabe: `(t+1)^3+2*(t+1)`",
      "loesung": [
       {
        "titel": "Homogene Lösung",
-       "text": "$A(t)=\\int\\frac{dt}{t+1}=\\ln(t+1)$, und $e^{\\ln(t+1)}=t+1$. Also\n\n$$x_h(t)=C\\,(t+1).$$"
+       "text": "${A(t)=\\int\\frac{dt}{t+1}=\\ln(t+1)}$, und ${e^{\\ln(t+1)}=t+1}$. Also\n\n$$x_h(t)=C\\,(t+1).$$"
       },
       {
        "titel": "Variation der Konstanten",
-       "text": "Ansatz $x=C(t)\\,(t+1)$. Übrig bleibt $C'(t)\\,(t+1)=2(t+1)^2$, also\n\n$$C'(t)=2(t+1),\\qquad C(t)=(t+1)^2+K.$$\n\nDamit ist $x(t)=(t+1)^3+K(t+1)$."
+       "text": "Ansatz ${x=C(t)\\,(t+1)}$. Übrig bleibt ${C'(t)\\,(t+1)=2(t+1)^2}$, also\n\n$$C'(t)=2(t+1),\\qquad C(t)=(t+1)^2+K.$$\n\nDamit ist ${x(t)=(t+1)^3+K(t+1)}$."
       },
       {
        "titel": "Anfangswert",
-       "text": "$x(0)=1+K=3$, also $K=2$.\n\n**Probe:** $x'=3(t+1)^2+2$. Rechte Seite: $(t+1)^2+2+2(t+1)^2$. Beides gleich."
+       "text": "${x(0)=1+K=3}$, also ${K=2}$.\n\n**Probe:** ${x'=3(t+1)^2+2}$. Rechte Seite: ${(t+1)^2+2+2(t+1)^2}$. Beides gleich."
       },
       {
        "titel": "Warum nicht ausmultiplizieren?",
-       "text": "Wer $C(t)=t^2+2t+K$ nimmt, hat auch recht: Dann ist $K=3$ und $x=(t+1)(t^2+2t+3)$. Das ist dieselbe Funktion, nur mit anderer Konstante."
+       "text": "Wer ${C(t)=t^2+2t+K}$ nimmt, hat auch recht: Dann ist ${K=3}$ und ${x=(t+1)(t^2+2t+3)}$. Das ist dieselbe Funktion, nur mit anderer Konstante."
       },
       {
        "titel": "Bewertung",
-       "text": "**2 P** für die richtige Formel in jeder gleichwertigen Form. Stimmt nur die allgemeine Lösung, gäbe es in einem Papiertest 1 P, am Rechner nichts.\n\nZeit: etwa 3 min."
+       "text": "**2 P** für die richtige Formel in jeder gleichwertigen Form. Stimmt nur die allgemeine Lösung, gäbe es in einem Papiertest 1 P, am Rechner nichts.\n\nZeit: etwa 3 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -972,24 +972,24 @@
     {
      "stufe": 3,
      "spielart": "Zwei GGP, nur einer ist stabil",
-     "aufgabe": "Das System\n\n$$\\begin{aligned}x'&=(1+y^2)\\,(2y-x)\\\\y'&=9-x^2\\end{aligned}$$\n\nhat genau zwei Gleichgewichtspunkte. Genau einer davon ist asymptotisch stabil. Geben Sie ihn an.\n\n$(x,y)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Das System\n\n$$\\begin{aligned}x'&=(1+y^2)\\,(2y-x)\\\\y'&=9-x^2\\end{aligned}$$\n\nhat genau zwei Gleichgewichtspunkte. Genau einer davon ist asymptotisch stabil. Geben Sie ihn an.\n\n${(x,y)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$(x,y)=\\left(3,\\tfrac32\\right)$\n\nEingabe: `3` und `3/2`",
      "loesung": [
       {
        "titel": "Gleichgewichtspunkte",
-       "text": "Zweite Gleichung: $x^2=9$, also $x=\\pm3$. In der ersten ist $1+y^2$ nie null, also muss $x=2y$ sein:\n\n$$\\left(3,\\tfrac32\\right)\\quad\\text{und}\\quad\\left(-3,-\\tfrac32\\right)$$"
+       "text": "Zweite Gleichung: ${x^2=9}$, also ${x=\\pm3}$. In der ersten ist ${1+y^2}$ nie null, also muss ${x=2y}$ sein:\n\n$$\\left(3,\\tfrac32\\right)\\quad\\text{und}\\quad\\left(-3,-\\tfrac32\\right)$$"
       },
       {
        "titel": "Jacobi-Matrix in einem GGP",
-       "text": "Beim Ableiten von $(1+y^2)(2y-x)$ nach $y$ gibt die Produktregel zwei Teile. Der Teil mit $2y\\,(2y-x)$ ist im GGP null. Es bleibt\n\n$$J=\\begin{pmatrix}-(1+y^2)&2(1+y^2)\\\\-2x&0\\end{pmatrix}.$$"
+       "text": "Beim Ableiten von ${(1+y^2)(2y-x)}$ nach $y$ gibt die Produktregel zwei Teile. Der Teil mit ${2y\\,(2y-x)}$ ist im GGP null. Es bleibt\n\n$$J=\\begin{pmatrix}-(1+y^2)&2(1+y^2)\\\\-2x&0\\end{pmatrix}.$$"
       },
       {
        "titel": "Spur und Determinante statt Eigenwerte",
-       "text": "Spur: $-(1+y^2)<0$ in beiden Punkten. Determinante: $0-2(1+y^2)(-2x)=4x\\,(1+y^2)$.\n\n- $x=3$: Determinante positiv, Spur negativ, also **asymptotisch stabil**.\n- $x=-3$: Determinante negativ, also Sattel und instabil.\n\nDie Eigenwerte selbst brauchst du nicht."
+       "text": "Spur: ${-(1+y^2)<0}$ in beiden Punkten. Determinante: $0-2(1+y^2)(-2x)=4x\\,(1+y^2)$.\n\n- ${x=3}$: Determinante positiv, Spur negativ, also **asymptotisch stabil**.\n- ${x=-3}$: Determinante negativ, also Sattel und instabil.\n\nDie Eigenwerte selbst brauchst du nicht."
       },
       {
        "titel": "Bewertung",
-       "text": "**2 P** für den richtigen Punkt. Auf Papier gäbe es 1 P für beide GGP und 1 P für die Entscheidung. Wer in der Zeitnot nur die GGP findet, sollte einen eintragen: Die Chance ist 50 Prozent.\n\nZeit: etwa 3,5 min."
+       "text": "**2 P** für den richtigen Punkt. Auf Papier gäbe es 1 P für beide GGP und 1 P für die Entscheidung. Wer in der Zeitnot nur die GGP findet, sollte einen eintragen: Die Chance ist 50 Prozent.\n\nZeit: etwa 3,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1010,24 +1010,24 @@
     {
      "stufe": 3,
      "spielart": "Erst ausmultiplizieren, dann Tabelle",
-     "aufgabe": "Berechnen Sie die Laplace-Transformierte $F(s)=\\mathcal L[f(t)](s)$ für\n\n$$f(t)=\\left(e^{t}-1\\right)^2.$$\n\n$F(s)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Berechnen Sie die Laplace-Transformierte von\n\n$$f(t)=\\left(e^{t}-1\\right)^2.$$\n\n${F(s)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$F(s)=\\dfrac{1}{s-2}-\\dfrac{2}{s-1}+\\dfrac1s$\n\nEingabe: `1/(s-2)-2/(s-1)+1/s`",
      "loesung": [
       {
        "titel": "Quadrat auflösen",
-       "text": "Für ein Produkt gibt es **keine** Regel der Form $\\mathcal L[f\\cdot g]=F\\cdot G$. Also erst ausmultiplizieren:\n\n$$(e^{t}-1)^2=e^{2t}-2e^{t}+1$$\n\nDabei ist $(e^{t})^2=e^{2t}$, nicht $e^{t^2}$."
+       "text": "Für ein Produkt gibt es **keine** Regel der Form ${\\mathcal L[f\\cdot g]=F\\cdot G}$. Also erst ausmultiplizieren:\n\n$$(e^{t}-1)^2=e^{2t}-2e^{t}+1$$\n\nDabei ist ${(e^{t})^2=e^{2t}}$, nicht $e^{t^2}$."
       },
       {
        "titel": "Gliedweise transformieren",
-       "text": "$\\mathcal L[e^{at}]=\\frac1{s-a}$ und $\\mathcal L[1]=\\frac1s$:\n\n$$F(s)=\\frac1{s-2}-\\frac2{s-1}+\\frac1s$$"
+       "text": "${\\mathcal L[e^{at}]=\\frac1{s-a}}$ und ${\\mathcal L[1]=\\frac1s}$:\n\n$$F(s)=\\frac1{s-2}-\\frac2{s-1}+\\frac1s$$"
       },
       {
        "titel": "Typischer Fehler",
-       "text": "$\\left(\\frac1{s-1}-\\frac1s\\right)^2$ hinschreiben. Das ist die Transformierte der **Faltung** $f*f$ mit $f=e^{t}-1$, nicht des Quadrats."
+       "text": "${\\left(\\frac1{s-1}-\\frac1s\\right)^2}$ hinschreiben. Das ist die Transformierte der **Faltung** $f*f$ mit ${f=e^{t}-1}$, nicht des Quadrats."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für $F(s)$, auch auf einen Bruch gebracht: $\\frac{2}{s(s-1)(s-2)}$.\n\nZeit: etwa 1 min."
+       "text": "**1 P** für $F(s)$, auch auf einen Bruch gebracht: ${\\frac{2}{s(s-1)(s-2)}}$.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1048,24 +1048,24 @@
     {
      "stufe": 3,
      "spielart": "Entnahme so, dass nichts übrig bleibt",
-     "aufgabe": "Ein Bestand wächst und wird zur Zeit $t=1$ auf einen Schlag um die Menge $c$ verringert:\n\n$$x'(t)=2x(t)-c\\,\\delta_1(t),\\qquad x(0)=5.$$\n\nDabei ist $\\delta_1$ der Dirac-Impuls bei $t=1$.\n\na) Geben Sie $x(t)$ für $0\\le t<1$ an. (1 P)\n\nb) Für welches $c$ ist $x(t)=0$ für alle $t>1$? (1 P)",
+     "aufgabe": "Ein Bestand wächst und wird zur Zeit ${t=1}$ auf einen Schlag um die Menge $c$ verringert:\n\n$$x'(t)=2x(t)-c\\,\\delta_1(t),\\qquad x(0)=5.$$\n\nDabei ist $\\delta_1$ der Dirac-Impuls bei ${t=1}$.\n\na) Geben Sie $x(t)$ für ${0\\le t<1}$ an. (1 P)\n\nb) Für welches $c$ ist ${x(t)=0}$ für alle ${t>1}$? (1 P)",
      "ergebnis": "a) $x(t)=5e^{2t}$, Eingabe: `5*exp(2*t)`\n\nb) $c=5e^{2}$, Eingabe: `5*exp(2)`, auch `5*e^2`",
      "loesung": [
       {
        "titel": "a) Vor dem Stoß",
-       "text": "Für $t<1$ merkt die Lösung nichts vom Impuls. Es gilt einfach $x'=2x$ mit $x(0)=5$, also $x(t)=5e^{2t}$."
+       "text": "Für ${t<1}$ merkt die Lösung nichts vom Impuls. Es gilt einfach ${x'=2x}$ mit ${x(0)=5}$, also ${x(t)=5e^{2t}}$."
       },
       {
        "titel": "b) Was der Impuls macht",
-       "text": "Bei einer DGL 1. Ordnung lässt $-c\\,\\delta_1$ die Lösung bei $t=1$ um genau $c$ nach unten springen. Kurz vorher ist der Wert $5e^{2}$. Damit danach null herauskommt, muss $c=5e^{2}$ sein.\n\nStartet $x'=2x$ bei null, bleibt die Lösung null."
+       "text": "Bei einer DGL 1. Ordnung lässt ${-c\\,\\delta_1}$ die Lösung bei ${t=1}$ um genau $c$ nach unten springen. Kurz vorher ist der Wert $5e^{2}$. Damit danach null herauskommt, muss ${c=5e^{2}}$ sein.\n\nStartet ${x'=2x}$ bei null, bleibt die Lösung null."
       },
       {
        "titel": "b) Kontrolle mit Laplace",
-       "text": "$$sX-5=2X-c\\,e^{-s}\\;\\Rightarrow\\;X=\\frac{5-c\\,e^{-s}}{s-2}$$\n\nZurück: $x(t)=5e^{2t}-c\\,u_1(t)\\,e^{2(t-1)}$. Für $t\\ge1$ ist das $e^{2t}\\,(5-c\\,e^{-2})$, und die Klammer ist null für $c=5e^{2}$."
+       "text": "$$sX-5=2X-c\\,e^{-s}\\;\\Rightarrow\\;X=\\frac{5-c\\,e^{-s}}{s-2}$$\n\nZurück: $x(t)=5e^{2t}-c\\,u_1(t)\\,e^{2(t-1)}$. Für $t\\ge1$ ist das ${e^{2t}\\,(5-c\\,e^{-2})}$, und die Klammer ist null für ${c=5e^{2}}$."
       },
       {
        "titel": "Bewertung",
-       "text": "a) **1 P**. b) **1 P**. Kein Punkt in b) für $c=5$: Das wäre der Startwert, nicht der Wert bei $t=1$.\n\nZeit: etwa 2 min."
+       "text": "a) **1 P**. b) **1 P**. Kein Punkt in b) für ${c=5}$: Das wäre der Startwert, nicht der Wert bei ${t=1}$.\n\nZeit: etwa 2 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1086,7 +1086,7 @@
     {
      "stufe": 3,
      "spielart": "Falten mit einer Konstanten",
-     "aufgabe": "Es seien $f(t)=4$ (konstante Funktion) und $g(t)=e^{2t}$ für $t\\ge0$. Berechnen Sie die **Faltung** von $f$ und $g$.\n\n$(f*g)(t)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Es seien ${f(t)=4}$ (konstante Funktion) und ${g(t)=e^{2t}}$ für $t\\ge0$. Berechnen Sie die **Faltung** von $f$ und $g$.\n\n${(f*g)(t)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$(f*g)(t)=2e^{2t}-2$\n\nEingabe: `2*exp(2*t)-2`",
      "loesung": [
       {
@@ -1095,15 +1095,15 @@
       },
       {
        "titel": "Die Reihenfolge klug wählen",
-       "text": "Weil $f*g=g*f$ gilt, darf die Konstante die verschobene Funktion sein:\n\n$$\\int_0^te^{2\\tau}\\cdot4\\,d\\tau=4\\cdot\\frac{e^{2t}-1}2=2e^{2t}-2$$"
+       "text": "Weil ${f*g=g*f}$ gilt, darf die Konstante die verschobene Funktion sein:\n\n$$\\int_0^te^{2\\tau}\\cdot4\\,d\\tau=4\\cdot\\frac{e^{2t}-1}2=2e^{2t}-2$$"
       },
       {
        "titel": "Kontrolle",
-       "text": "Im Bildbereich: $\\frac4s\\cdot\\frac1{s-2}=\\frac2{s-2}-\\frac2s$, zurück $2e^{2t}-2$. Und jede Faltung stetiger Funktionen ist bei $t=0$ gleich null, hier $2-2=0$. Passt."
+       "text": "Im Bildbereich: ${\\frac4s\\cdot\\frac1{s-2}=\\frac2{s-2}-\\frac2s}$, zurück ${2e^{2t}-2}$. Und jede Faltung stetiger Funktionen ist bei ${t=0}$ gleich null, hier ${2-2=0}$. Passt."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die Formel. Typischer Verlust: die $-2$ vergessen (untere Grenze nicht eingesetzt).\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für die Formel. Typischer Verlust: die ${-2}$ vergessen (untere Grenze nicht eingesetzt).\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1124,24 +1124,24 @@
     {
      "stufe": 2,
      "spielart": "Wurzel im Exponenten",
-     "aufgabe": "Bestimmen Sie für $t>0$ die eindeutige Lösung des Anfangswertproblems\n\n$$x'(t)=\\frac{1}{2\\sqrt t}\\,x(t)\\quad\\text{mit}\\quad x(4)=3.$$\n\n$x(t)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Bestimmen Sie für ${t>0}$ die eindeutige Lösung des Anfangswertproblems\n\n$$x'(t)=\\frac{1}{2\\sqrt t}\\,x(t)\\quad\\text{mit}\\quad x(4)=3.$$\n\n${x(t)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x(t)=3e^{\\sqrt t-2}$\n\nEingabe: `3*exp(sqrt(t)-2)`, auch `3*e^(sqrt(t)-2)`",
      "loesung": [
       {
        "titel": "Stammfunktion des Koeffizienten",
-       "text": "$x'=a(t)\\,x$ hat die Lösungen $C\\,e^{A(t)}$. Die Ableitung von $\\sqrt t$ ist $\\frac1{2\\sqrt t}$, also ist $A(t)=\\sqrt t$:\n\n$$x(t)=C\\,e^{\\sqrt t}$$"
+       "text": "${x'=a(t)\\,x}$ hat die Lösungen $C\\,e^{A(t)}$. Die Ableitung von $\\sqrt t$ ist $\\frac1{2\\sqrt t}$, also ist ${A(t)=\\sqrt t}$:\n\n$$x(t)=C\\,e^{\\sqrt t}$$"
       },
       {
        "titel": "Startwert bei t = 4",
-       "text": "$$3=C\\,e^{\\sqrt4}=C\\,e^{2}\\quad\\Rightarrow\\quad C=3e^{-2}$$\n\nZusammen: $x(t)=3e^{-2}e^{\\sqrt t}=3e^{\\sqrt t-2}$."
+       "text": "$$3=C\\,e^{\\sqrt4}=C\\,e^{2}\\quad\\Rightarrow\\quad C=3e^{-2}$$\n\nZusammen: ${x(t)=3e^{-2}e^{\\sqrt t}=3e^{\\sqrt t-2}}$."
       },
       {
        "titel": "Probe",
-       "text": "$x(4)=3e^{0}=3$ stimmt, die innere Ableitung von $\\sqrt t-2$ ist $\\frac1{2\\sqrt t}$. Passt."
+       "text": "${x(4)=3e^{0}=3}$ stimmt, die innere Ableitung von ${\\sqrt t-2}$ ist $\\frac1{2\\sqrt t}$. Passt."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die vollständige Formel. Kein Punkt für $3e^{\\sqrt t}$.\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für die vollständige Formel. Kein Punkt für $3e^{\\sqrt t}$.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1162,24 +1162,24 @@
     {
      "stufe": 3,
      "spielart": "Welche Startwerte: Lösung auf ganz ℝ?",
-     "aufgabe": "Gegeben sei die Differentialgleichung\n\n$$x'(t)=\\frac{\\cos t}{2\\,x(t)},\\qquad x(0)=x_0>0.$$\n\na) Geben Sie die Lösung für $x_0=2$ an. (1 P)\n\nb) Für welche $x_0>0$ ist die Lösung auf ganz $\\mathbb R$ definiert? (1 P)",
+     "aufgabe": "Gegeben sei die Differentialgleichung\n\n$$x'(t)=\\frac{\\cos t}{2\\,x(t)},\\qquad x(0)=x_0>0.$$\n\na) Geben Sie die Lösung für ${x_0=2}$ an. (1 P)\n\nb) Für welche ${x_0>0}$ ist die Lösung auf ganz $\\mathbb R$ definiert? (1 P)",
      "ergebnis": "a) $x(t)=\\sqrt{4+\\sin t}$, Eingabe: `sqrt(4+sin(t))`\n\nb) für $x_0>1$, Eingabe: `x0>1`",
      "loesung": [
       {
        "titel": "a) Trennen und integrieren",
-       "text": "$$\\int2x\\,dx=\\int\\cos t\\,dt\\;\\Rightarrow\\;x^2=\\sin t+c$$\n\nMit $x(0)=2$ ist $c=4$. Der Startwert ist positiv, also gilt die positive Wurzel: $x(t)=\\sqrt{4+\\sin t}$."
+       "text": "$$\\int2x\\,dx=\\int\\cos t\\,dt\\;\\Rightarrow\\;x^2=\\sin t+c$$\n\nMit ${x(0)=2}$ ist ${c=4}$. Der Startwert ist positiv, also gilt die positive Wurzel: ${x(t)=\\sqrt{4+\\sin t}}$."
       },
       {
        "titel": "b) Allgemeiner Startwert",
-       "text": "Genauso ist $c=x_0^2$:\n\n$$x(t)=\\sqrt{x_0^2+\\sin t}$$\n\nDie Lösung existiert, solange der Radikand **positiv** ist. Null ist verboten, denn $x$ steht in der DGL im Nenner."
+       "text": "Genauso ist ${c=x_0^2}$:\n\n$$x(t)=\\sqrt{x_0^2+\\sin t}$$\n\nDie Lösung existiert, solange der Radikand **positiv** ist. Null ist verboten, denn $x$ steht in der DGL im Nenner."
       },
       {
        "titel": "b) Schlimmster Fall",
-       "text": "$\\sin t$ wird höchstens $-1$. Damit der Radikand nie null wird, muss $x_0^2-1>0$ sein, also $x_0>1$.\n\nFür $x_0=1$ wird der Radikand bei $t=-\\frac\\pi2$ null. Deshalb gehört die 1 nicht dazu."
+       "text": "$\\sin t$ wird höchstens ${-1}$. Damit der Radikand nie null wird, muss ${x_0^2-1>0}$ sein, also ${x_0>1}$.\n\nFür ${x_0=1}$ wird der Radikand bei ${t=-\\frac\\pi2}$ null. Deshalb gehört die 1 nicht dazu."
       },
       {
        "titel": "Bewertung",
-       "text": "a) **1 P** für die Formel mit Pluszeichen vor der Wurzel. b) **1 P** für $x_0>1$. $x_0\\ge1$ ist falsch.\n\nZeit: etwa 3 min."
+       "text": "a) **1 P** für die Formel mit Pluszeichen vor der Wurzel. b) **1 P** für ${x_0>1}$. $x_0\\ge1$ ist falsch.\n\nZeit: etwa 3 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1200,12 +1200,12 @@
     {
      "stufe": 3,
      "spielart": "Quadrat: das Vorzeichen wechselt nicht",
-     "aufgabe": "Gegeben sei die Differentialgleichung\n\n$$x'(t)=-\\bigl(x(t)-1\\bigr)\\bigl(x(t)-4\\bigr)^2.$$\n\nWelchem Wert nähert sich $x(t)$ für $t\\to\\infty$?\n\na) bei $x(0)=3$ (½ P)\n\nb) bei $x(0)=6$ (½ P)",
+     "aufgabe": "Gegeben sei die Differentialgleichung\n\n$$x'(t)=-\\bigl(x(t)-1\\bigr)\\bigl(x(t)-4\\bigr)^2.$$\n\nWelchem Wert nähert sich $x(t)$ für ${t\\to\\infty}$?\n\na) bei ${x(0)=3}$ (½ P)\n\nb) bei ${x(0)=6}$ (½ P)",
      "ergebnis": "a) $1$ \n\nb) $4$\n\nEingabe: `1` und `4`",
      "loesung": [
       {
-       "titel": "a) Vorzeichen von x'",
-       "text": "Konstante Lösungen sind $x=1$ und $x=4$. Dazwischen, zum Beispiel bei $x=3$:\n\n$$x'=-(3-1)(3-4)^2=-2<0$$\n\nDie Lösung **fällt**, obwohl sie nah an der 4 startet. Sie bleibt über der konstanten Lösung 1 und nähert sich ihr."
+       "titel": "a) Vorzeichen von x′",
+       "text": "Konstante Lösungen sind ${x=1}$ und ${x=4}$. Dazwischen, zum Beispiel bei ${x=3}$:\n\n$$x'=-(3-1)(3-4)^2=-2<0$$\n\nDie Lösung **fällt**, obwohl sie nah an der 4 startet. Sie bleibt über der konstanten Lösung 1 und nähert sich ihr."
       },
       {
        "titel": "b) Oberhalb von 4",
@@ -1213,11 +1213,11 @@
       },
       {
        "titel": "Was das Quadrat macht",
-       "text": "$(x-4)^2$ ist nie negativ. Bei $x=4$ wechselt $x'$ das Vorzeichen darum **nicht**: Von oben kommen die Lösungen heran, nach unten laufen sie weg. Die 4 ist deshalb instabil, obwohl Lösungen von oben gegen sie laufen."
+       "text": "${(x-4)^2}$ ist nie negativ. Bei ${x=4}$ wechselt $x'$ das Vorzeichen darum **nicht**: Von oben kommen die Lösungen heran, nach unten laufen sie weg. Die 4 ist deshalb instabil, obwohl Lösungen von oben gegen sie laufen."
       },
       {
        "titel": "Bewertung",
-       "text": "Je **½ P**. Wer bei a) 4 antwortet, hat nur auf den Abstand geschaut, nicht auf das Vorzeichen.\n\nZeit: etwa 1,5 min."
+       "text": "Je **½ P**. Wer bei a) 4 antwortet, hat nur auf den Abstand geschaut, nicht auf das Vorzeichen.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1238,7 +1238,7 @@
     {
      "stufe": 2,
      "spielart": "Zwei Schritte mit Quadrat",
-     "aufgabe": "Gegeben sei das Anfangswertproblem\n\n$$x'(t)=1+x(t)^2,\\qquad x(0)=0.$$\n\nFühren Sie **zwei** Schritte des Euler-Verfahrens mit Schrittweite $h=\\frac12$ durch. Welche Näherung ergibt sich für $x(1)$?\n\n$x_2=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Gegeben sei das Anfangswertproblem\n\n$$x'(t)=1+x(t)^2,\\qquad x(0)=0.$$\n\nFühren Sie **zwei** Schritte des Euler-Verfahrens mit Schrittweite ${h=\\frac12}$ durch. Welche Näherung ergibt sich für $x(1)$?\n\n${x_2=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x_2=\\frac98$\n\nEingabe: `9/8`",
      "loesung": [
       {
@@ -1251,11 +1251,11 @@
       },
       {
        "titel": "Einordnung",
-       "text": "Die exakte Lösung ist $x=\\tan t$ mit $\\tan1\\approx1{,}56$. Euler liegt deutlich zu tief, weil die Lösung immer steiler wird."
+       "text": "Die exakte Lösung ist ${x=\\tan t}$ mit $\\tan1\\approx1{,}56$. Euler liegt deutlich zu tief, weil die Lösung immer steiler wird."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für $\\frac98$, auch als $1{,}125$.\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für $\\frac98$, auch als $1{,}125$.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1276,7 +1276,7 @@
     {
      "stufe": 2,
      "spielart": "Bedingung mit dritter Potenz",
-     "aufgabe": "Wie viele (maximal fortgesetzte) Lösungen der Differentialgleichung\n\n$$x'(t)=e^{-x(t)^2}+t$$\n\nerfüllen die Bedingung $x(0)^3=4\\,x(0)$?",
+     "aufgabe": "Wie viele (maximal fortgesetzte) Lösungen der Differentialgleichung\n\n$$x'(t)=e^{-x(t)^2}+t$$\n\nerfüllen die Bedingung ${x(0)^3=4\\,x(0)}$?",
      "auswahl": [
       "keine",
       "genau zwei",
@@ -1290,11 +1290,11 @@
      "loesung": [
       {
        "titel": "Bedingung in Startwerte übersetzen",
-       "text": "Sei $a=x(0)$. Alles auf eine Seite und ausklammern:\n\n$$a^3-4a=a\\,(a-2)(a+2)=0$$\n\nAlso $a=0$, $a=2$ oder $a=-2$. **Nicht** durch $a$ teilen, sonst geht die 0 verloren."
+       "text": "Sei ${a=x(0)}$. Alles auf eine Seite und ausklammern:\n\n$$a^3-4a=a\\,(a-2)(a+2)=0$$\n\nAlso ${a=0}$, ${a=2}$ oder ${a=-2}$. **Nicht** durch $a$ teilen, sonst geht die 0 verloren."
       },
       {
        "titel": "Zu jedem Startwert genau eine Lösung",
-       "text": "$G(t,x)=e^{-x^2}+t$ ist überall stetig differenzierbar. Nach dem Existenz- und Eindeutigkeitssatz gibt es zu jedem der drei Startwerte genau eine Lösung. Verschiedene Startwerte geben verschiedene Lösungen, also genau **drei**."
+       "text": "${G(t,x)=e^{-x^2}+t}$ ist überall stetig differenzierbar. Nach dem Existenz- und Eindeutigkeitssatz gibt es zu jedem der drei Startwerte genau eine Lösung. Verschiedene Startwerte geben verschiedene Lösungen, also genau **drei**."
       },
       {
        "titel": "Was nicht stört",
@@ -1302,7 +1302,7 @@
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1 min."
+       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1328,11 +1328,11 @@
      "loesung": [
       {
        "titel": "Wo sind die Koeffizienten stetig?",
-       "text": "- $\\frac{1}{e^{t}-1}$: nicht definiert für $e^{t}=1$, also bei $t=0$.\n- $\\sqrt{4-t}$: nur definiert für $t\\le4$."
+       "text": "- ${\\frac{1}{e^{t}-1}}$: nicht definiert für ${e^{t}=1}$, also bei ${t=0}$.\n- ${\\sqrt{4-t}}$: nur definiert für $t\\le4$."
       },
       {
        "titel": "Das Stück mit dem Startpunkt",
-       "text": "Übrig bleiben $]{-}\\infty,0[$ und $]0,4[$. Der Startpunkt $t_0=1$ liegt im zweiten. Dort sind beide Koeffizienten stetig, also gibt es genau eine Lösung auf ganz $]0,4[$."
+       "text": "Übrig bleiben ${]{-}\\infty,0[}$ und $]0,4[$. Der Startpunkt ${t_0=1}$ liegt im zweiten. Dort sind beide Koeffizienten stetig, also gibt es genau eine Lösung auf ganz $]0,4[$."
       },
       {
        "titel": "Warum muss man nicht rechnen?",
@@ -1340,7 +1340,7 @@
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** nur für beide Grenzen.\n\nZeit: etwa 1 min."
+       "text": "**1 P** nur für beide Grenzen.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1361,16 +1361,16 @@
     {
      "stufe": 2,
      "spielart": "Parameter in den Vektoren",
-     "aufgabe": "Das System $\\vec x\\,'(t)=2\\,\\vec x(t)$ im $\\mathbb R^2$ hat für jedes $k\\in\\mathbb R$ die Lösungen\n\n$$\\vec x_1(t)=e^{2t}\\begin{pmatrix}1\\\\k\\end{pmatrix},\\quad\\vec x_2(t)=e^{2t}\\begin{pmatrix}k\\\\9\\end{pmatrix}.$$\n\nFür welche $k$ bilden sie **kein** Fundamentalsystem?",
+     "aufgabe": "Das System ${\\vec x\\,'(t)=2\\,\\vec x(t)}$ im $\\mathbb R^2$ hat für jedes ${k\\in\\mathbb R}$ die Lösungen\n\n$$\\vec x_1(t)=e^{2t}\\begin{pmatrix}1\\\\k\\end{pmatrix},\\quad\\vec x_2(t)=e^{2t}\\begin{pmatrix}k\\\\9\\end{pmatrix}.$$\n\nFür welche $k$ bilden sie **kein** Fundamentalsystem?",
      "ergebnis": "$k=3$ und $k=-3$\n\nEingabe: `3` und `-3`",
      "loesung": [
       {
        "titel": "Wronski-Determinante",
-       "text": "Beide Funktionen sind Lösungen, das steht schon da. Es kommt nur auf die Determinante an, und $t=0$ genügt:\n\n$$\\det W(0)=1\\cdot9-k\\cdot k=9-k^2$$"
+       "text": "Beide Funktionen sind Lösungen, das steht schon da. Es kommt nur auf die Determinante an, und ${t=0}$ genügt:\n\n$$\\det W(0)=1\\cdot9-k\\cdot k=9-k^2$$"
       },
       {
        "titel": "Null setzen",
-       "text": "$9-k^2=0$ gilt für $k=3$ und $k=-3$. Dann sind die Vektoren Vielfache voneinander, zum Beispiel $(3,9)=3\\cdot(1,3)$.\n\nFür alle anderen $k$ ist es ein Fundamentalsystem."
+       "text": "${9-k^2=0}$ gilt für ${k=3}$ und ${k=-3}$. Dann sind die Vektoren Vielfache voneinander, zum Beispiel ${(3,9)=3\\cdot(1,3)}$.\n\nFür alle anderen $k$ ist es ein Fundamentalsystem."
       },
       {
        "titel": "Kein Widerspruch zum gleichen Exponenten",
@@ -1378,7 +1378,7 @@
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** nur für beide Werte. Nur $k=3$ gibt nichts.\n\nZeit: etwa 1 min."
+       "text": "**1 P** nur für beide Werte. Nur ${k=3}$ gibt nichts.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1399,24 +1399,24 @@
     {
      "stufe": 3,
      "spielart": "Grenzwert statt zweitem Startwert",
-     "aufgabe": "Eine Lösung von\n\n$$x''(t)+2x'(t)=0$$\n\nerfüllt $x(0)=5$ und $\\lim\\limits_{t\\to\\infty}x(t)=2$.\n\na) $x(t)=$ $\\boxed{\\phantom{xxx}}$ (1 P)\n\nb) $x'(0)=$ $\\boxed{\\phantom{xxx}}$ (1 P)",
+     "aufgabe": "Eine Lösung von\n\n$$x''(t)+2x'(t)=0$$\n\nerfüllt ${x(0)=5}$ und ${\\lim\\limits_{t\\to\\infty}x(t)=2}$.\n\na) ${x(t)=}$ $\\boxed{\\phantom{xxx}}$ (1 P)\n\nb) ${x'(0)=}$ $\\boxed{\\phantom{xxx}}$ (1 P)",
      "ergebnis": "a) $x(t)=2+3e^{-2t}$, Eingabe: `2+3*exp(-2*t)`\n\nb) $x'(0)=-6$, Eingabe: `-6`",
      "loesung": [
       {
        "titel": "a) Allgemeine Lösung",
-       "text": "$\\lambda^2+2\\lambda=\\lambda\\,(\\lambda+2)=0$, also $\\lambda=0$ und $\\lambda=-2$:\n\n$$x(t)=c_1+c_2e^{-2t}$$\n\nZur Nullstelle 0 gehört die Konstante, denn $e^{0\\cdot t}=1$."
+       "text": "${\\lambda^2+2\\lambda=\\lambda\\,(\\lambda+2)=0}$, also ${\\lambda=0}$ und ${\\lambda=-2}$:\n\n$$x(t)=c_1+c_2e^{-2t}$$\n\nZur Nullstelle 0 gehört die Konstante, denn ${e^{0\\cdot t}=1}$."
       },
       {
        "titel": "a) Bedingungen einsetzen",
-       "text": "- Für $t\\to\\infty$ geht $e^{-2t}\\to0$, übrig bleibt $c_1=2$.\n- $x(0)=c_1+c_2=5$, also $c_2=3$."
+       "text": "- Für ${t\\to\\infty}$ geht ${e^{-2t}\\to0}$, übrig bleibt ${c_1=2}$.\n- ${x(0)=c_1+c_2=5}$, also ${c_2=3}$."
       },
       {
        "titel": "b) Ableiten",
-       "text": "$x'(t)=-6e^{-2t}$, also $x'(0)=-6$.\n\nDer Grenzwert hat hier die Rolle des zweiten Startwerts übernommen. Zwei Bedingungen, zwei Konstanten."
+       "text": "${x'(t)=-6e^{-2t}}$, also ${x'(0)=-6}$.\n\nDer Grenzwert hat hier die Rolle des zweiten Startwerts übernommen. Zwei Bedingungen, zwei Konstanten."
       },
       {
        "titel": "Bewertung",
-       "text": "a) **1 P**. b) **1 P**. Auf Papier bekämst du b) auch mit einer falschen, aber richtig abgeleiteten Funktion aus a). Am Rechner zählt nur $-6$.\n\nZeit: etwa 2 min."
+       "text": "a) **1 P**. b) **1 P**. Auf Papier bekämst du b) auch mit einer falschen, aber richtig abgeleiteten Funktion aus a). Am Rechner zählt nur ${-6}$.\n\nZeit: etwa 2 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1437,7 +1437,7 @@
     {
      "stufe": 3,
      "spielart": "Drei Lösungen bekannt, A nicht",
-     "aufgabe": "Ein lineares inhomogenes System $\\vec x\\,'(t)=A\\,\\vec x(t)+\\vec b$ im $\\mathbb R^2$ hat die drei Lösungen\n\n$$\\begin{pmatrix}1\\\\2\\end{pmatrix},\\quad\\begin{pmatrix}1+e^{t}\\\\2\\end{pmatrix},\\quad\\begin{pmatrix}1\\\\2-3e^{-2t}\\end{pmatrix}.$$\n\nGeben Sie die allgemeine Lösung des Systems an (freie Konstanten $c_1$, $c_2$).\n\n$x_1(t)=$ $\\boxed{\\phantom{xxx}}$\n\n$x_2(t)=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Ein lineares inhomogenes System ${\\vec x\\,'=A\\,\\vec x+\\vec b}$ im $\\mathbb R^2$ hat die drei Lösungen\n\n$$\\begin{pmatrix}1\\\\2\\end{pmatrix},\\quad\\begin{pmatrix}1+e^{t}\\\\2\\end{pmatrix},\\quad\\begin{pmatrix}1\\\\2-3e^{-2t}\\end{pmatrix}.$$\n\nGeben Sie die allgemeine Lösung des Systems an (freie Konstanten $c_1$, $c_2$).\n\n${x_1(t)=}$ $\\boxed{\\phantom{xxx}}$\n\n${x_2(t)=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$x_1(t)=1+c_1e^{t}$\n\n$x_2(t)=2+c_2e^{-2t}$\n\nEingabe: `1+c1*exp(t)` und `2+c2*exp(-2*t)`",
      "loesung": [
       {
@@ -1446,7 +1446,7 @@
       },
       {
        "titel": "Fundamentalsystem",
-       "text": "Die beiden sind unabhängig, und im $\\mathbb R^2$ braucht man genau zwei. Der Faktor $-3$ darf in die Konstante wandern."
+       "text": "Die beiden sind unabhängig, und im $\\mathbb R^2$ braucht man genau zwei. Der Faktor ${-3}$ darf in die Konstante wandern."
       },
       {
        "titel": "Zusammensetzen",
@@ -1454,7 +1454,7 @@
       },
       {
        "titel": "Bewertung",
-       "text": "**2 P:** je 1 P pro Komponente. $2-3c_2e^{-2t}$ ist genauso richtig.\n\nZeit: etwa 2 min."
+       "text": "**2 P:** je 1 P pro Komponente. ${2-3c_2e^{-2t}}$ ist genauso richtig.\n\nZeit: etwa 2 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1475,7 +1475,7 @@
     {
      "stufe": 3,
      "spielart": "Wann verschwindet der t-Anteil?",
-     "aufgabe": "Die Matrix\n\n$$A=\\begin{pmatrix}1&-4\\\\1&5\\end{pmatrix}$$\n\nhat den doppelten Eigenwert $\\lambda=3$ mit nur einem Eigenvektor (bis auf Vielfache). Für welches $k$ enthält die Lösung von $\\vec x\\,'=A\\,\\vec x$ mit $\\vec x(0)=\\begin{pmatrix}k\\\\3\\end{pmatrix}$ **keinen** Summanden mit $t\\,e^{3t}$?\n\n$k=$ $\\boxed{\\phantom{xxx}}$",
+     "aufgabe": "Die Matrix\n\n$$A=\\begin{pmatrix}1&-4\\\\1&5\\end{pmatrix}$$\n\nhat den doppelten Eigenwert ${\\lambda=3}$ mit nur einem Eigenvektor (bis auf Vielfache). Für welches $k$ enthält die Lösung von ${\\vec x\\,'=A\\,\\vec x}$ mit ${\\vec x(0)=\\begin{pmatrix}k\\\\3\\end{pmatrix}}$ **keinen** Summanden mit $t\\,e^{3t}$?\n\n${k=}$ $\\boxed{\\phantom{xxx}}$",
      "ergebnis": "$k=-6$\n\nEingabe: `-6`",
      "loesung": [
       {
@@ -1484,7 +1484,7 @@
       },
       {
        "titel": "Eigenvektor-Gleichung",
-       "text": "$$(A-3I)\\begin{pmatrix}k\\\\3\\end{pmatrix}=\\begin{pmatrix}-2&-4\\\\1&2\\end{pmatrix}\\begin{pmatrix}k\\\\3\\end{pmatrix}=\\vec0$$\n\nZeile 2: $k+6=0$, also $k=-6$. Zeile 1 zur Kontrolle: $12-12=0$."
+       "text": "$$(A-3I)\\begin{pmatrix}k\\\\3\\end{pmatrix}=\\begin{pmatrix}-2&-4\\\\1&2\\end{pmatrix}\\begin{pmatrix}k\\\\3\\end{pmatrix}=\\vec0$$\n\nZeile 2: ${k+6=0}$, also ${k=-6}$. Zeile 1 zur Kontrolle: ${12-12=0}$."
       },
       {
        "titel": "Allgemein",
@@ -1492,7 +1492,7 @@
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für $-6$.\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für ${-6}$.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1513,33 +1513,33 @@
     {
      "stufe": 2,
      "spielart": "Zum Verhalten die Matrix wählen",
-     "aufgabe": "Die Bahnen eines Systems $\\vec x\\,'=A\\,\\vec x$ sind Spiralen, die **gegen den Uhrzeigersinn** in den Ursprung **hinein** laufen. Welche Matrix passt?",
+     "aufgabe": "Die Bahnen eines Systems ${\\vec x\\,'=A\\,\\vec x}$ sind Spiralen, die **gegen den Uhrzeigersinn** in den Ursprung **hinein** laufen. Welche Matrix passt?",
      "auswahl": [
-      "$\\begin{pmatrix}-2&-5\\\\1&0\\end{pmatrix}$",
-      "$\\begin{pmatrix}-2&5\\\\-1&0\\end{pmatrix}$",
-      "$\\begin{pmatrix}2&-5\\\\1&0\\end{pmatrix}$",
-      "$\\begin{pmatrix}-2&5\\\\1&0\\end{pmatrix}$"
+      "$\\begin{pmatrix}-2&-10\\\\1&0\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2&10\\\\-1&0\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&-10\\\\1&0\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2&10\\\\1&0\\end{pmatrix}$"
      ],
      "richtig": [
       0
      ],
-     "ergebnis": "Richtig ist: $\\begin{pmatrix}-2&-5\\\\1&0\\end{pmatrix}$",
+     "ergebnis": "Richtig ist: $\\begin{pmatrix}-2&-10\\\\1&0\\end{pmatrix}$",
      "loesung": [
       {
        "titel": "Erst aussortieren mit der Determinante",
-       "text": "Spiralen brauchen komplexe Eigenwerte, also $\\det A>0$. Bei $\\begin{pmatrix}-2&5\\\\1&0\\end{pmatrix}$ ist $\\det=-5$: ein Sattel. Die anderen drei haben $\\det=5$."
+       "text": "Spiralen brauchen komplexe Eigenwerte, also ${\\det A>0}$. Bei ${\\begin{pmatrix}-2&10\\\\1&0\\end{pmatrix}}$ ist ${\\det=-10}$: ein Sattel. Die anderen drei haben ${\\det=10}$."
       },
       {
        "titel": "Hinein heißt Spur negativ",
-       "text": "Die Spur ist die Summe der Eigenwerte, bei $\\alpha\\pm i\\beta$ also $2\\alpha$. Für „hinein“ muss sie negativ sein. $\\begin{pmatrix}2&-5\\\\1&0\\end{pmatrix}$ hat Spur $2$ und fällt weg.\n\nÜbrig bleiben zwei Matrizen mit $\\lambda=-1\\pm2i$."
+       "text": "Die Spur ist die Summe der Eigenwerte, bei ${\\alpha\\pm i\\beta}$ also $2\\alpha$. Für „hinein“ muss sie negativ sein. ${\\begin{pmatrix}2&-10\\\\1&0\\end{pmatrix}}$ hat Spur $2$ und fällt weg.\n\nÜbrig bleiben zwei Matrizen mit ${\\lambda=-1\\pm3i}$."
       },
       {
        "titel": "Drehsinn im Punkt (1, 0)",
-       "text": "Dort zeigt der Pfeil in Richtung der **ersten Spalte** von $A$. Ist der untere Eintrag positiv, geht es nach oben, also gegen den Uhrzeigersinn:\n\n- $\\begin{pmatrix}-2&-5\\\\1&0\\end{pmatrix}$: unten $1>0$, gegen den Uhrzeigersinn. **Richtig.**\n- $\\begin{pmatrix}-2&5\\\\-1&0\\end{pmatrix}$: unten $-1<0$, im Uhrzeigersinn."
+       "text": "Dort zeigt der Pfeil in Richtung der **ersten Spalte** von $A$. Ist der untere Eintrag positiv, geht es nach oben, also gegen den Uhrzeigersinn:\n\n- ${\\begin{pmatrix}-2&-10\\\\1&0\\end{pmatrix}}$: unten ${1>0}$, gegen den Uhrzeigersinn. **Richtig.**\n- ${\\begin{pmatrix}-2&10\\\\-1&0\\end{pmatrix}}$: unten ${-1<0}$, im Uhrzeigersinn."
       },
       {
        "titel": "Bewertung",
-       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1,5 min."
+       "text": "**1 P** für die richtige Auswahl.\n\nZeit: etwa 1,5 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1560,24 +1560,24 @@
     {
      "stufe": 3,
      "spielart": "Doppelte Nullstelle trifft e-Störung",
-     "aufgabe": "Gegeben sei das Anfangswertproblem\n\n$$\\begin{aligned}x''(t)-4x'(t)+4x(t)&=3e^{2t}\\\\x(0)=0,\\quad x'(0)&=1\\end{aligned}$$\n\na) Geben Sie $X(s)=\\mathcal L[x(t)](s)$ an. (1 P)\n\nb) Geben Sie $x(t)$ an. (1 P)",
+     "aufgabe": "Gegeben sei das Anfangswertproblem\n\n$$\\begin{aligned}x''(t)-4x'(t)+4x(t)&=3e^{2t}\\\\x(0)=0,\\quad x'(0)&=1\\end{aligned}$$\n\na) Geben Sie ${X(s)=\\mathcal L[x(t)](s)}$ an. (1 P)\n\nb) Geben Sie $x(t)$ an. (1 P)",
      "ergebnis": "a) $X(s)=\\dfrac{1}{(s-2)^2}+\\dfrac{3}{(s-2)^3}$, Eingabe: `1/(s-2)^2+3/(s-2)^3`, auch `(s+1)/(s-2)^3`\n\nb) $x(t)=\\left(t+\\frac32t^2\\right)e^{2t}$, Eingabe: `(t+3/2*t^2)*exp(2*t)`",
      "loesung": [
       {
        "titel": "a) Transformieren",
-       "text": "$\\mathcal L[x'']=s^2X-s\\,x(0)-x'(0)=s^2X-1$ und $\\mathcal L[x']=sX$:\n\n$$(s^2-4s+4)\\,X-1=\\frac3{s-2}$$\n\nLinks steht $(s-2)^2X-1$. Auflösen:\n\n$$X=\\frac1{(s-2)^2}+\\frac3{(s-2)^3}$$"
+       "text": "$\\mathcal L[x'']=s^2X-s\\,x(0)-x'(0)=s^2X-1$ und ${\\mathcal L[x']=sX}$:\n\n$$(s^2-4s+4)\\,X-1=\\frac3{s-2}$$\n\nLinks steht ${(s-2)^2X-1}$. Auflösen:\n\n$$X=\\frac1{(s-2)^2}+\\frac3{(s-2)^3}$$"
       },
       {
        "titel": "b) Zurück ohne Partialbruchzerlegung",
-       "text": "Beide Terme stehen schon fertig in der Tabelle: $\\frac1{(s-a)^k}\\to\\frac{t^{k-1}}{(k-1)!}e^{at}$.\n\n- $\\frac1{(s-2)^2}\\to t\\,e^{2t}$\n- $\\frac3{(s-2)^3}\\to3\\cdot\\frac{t^2}2e^{2t}$"
+       "text": "Beide Terme stehen schon fertig in der Tabelle: $\\frac1{(s-a)^k}\\to\\frac{t^{k-1}}{(k-1)!}e^{at}$.\n\n- ${\\frac1{(s-2)^2}\\to t\\,e^{2t}}$\n- ${\\frac3{(s-2)^3}\\to3\\cdot\\frac{t^2}2e^{2t}}$"
       },
       {
        "titel": "b) Probe an den Startwerten",
-       "text": "$x(0)=0$ stimmt. $x'(t)=(1+3t)e^{2t}+2\\left(t+\\frac32t^2\\right)e^{2t}$, also $x'(0)=1$. Passt.\n\nDas $t^2$ kommt daher, dass die Störung $e^{2t}$ genau die doppelte Nullstelle trifft."
+       "text": "${x(0)=0}$ stimmt. $x'(t)=(1+3t)e^{2t}+2\\left(t+\\frac32t^2\\right)e^{2t}$, also ${x'(0)=1}$. Passt.\n\nDas $t^2$ kommt daher, dass die Störung $e^{2t}$ genau die doppelte Nullstelle trifft."
       },
       {
        "titel": "Bewertung",
-       "text": "a) **1 P**. b) **1 P**. Häufig: $\\frac3{(s-2)^3}\\to3t^2e^{2t}$, dabei fehlt die $2!$ im Nenner.\n\nZeit: etwa 3 min."
+       "text": "a) **1 P**. b) **1 P**. Häufig: ${\\frac3{(s-2)^3}\\to3t^2e^{2t}}$, dabei fehlt die $2!$ im Nenner.\n\nZeit: etwa 3 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1598,24 +1598,24 @@
     {
      "stufe": 2,
      "spielart": "Werte einer verschobenen Funktion",
-     "aufgabe": "Es sei $f(t)$ die Funktion mit der Laplace-Transformierten\n\n$$F(s)=\\frac{6\\,e^{-2s}}{s^3}.$$\n\nGeben Sie $f(1)$ und $f(4)$ an. (je ½ P)",
+     "aufgabe": "Es sei $f(t)$ die Funktion mit der Laplace-Transformierten\n\n$$F(s)=\\frac{6\\,e^{-2s}}{s^3}.$$\n\nGeben Sie $f(1)$ und $f(4)$ an. (je ½ P)",
      "ergebnis": "$f(1)=0$ und $f(4)=12$\n\nEingabe: `0` und `12`",
      "loesung": [
       {
        "titel": "Erst ohne den e-Faktor",
-       "text": "$\\mathcal L[t^2]=\\frac{2}{s^3}$, also gehört $\\frac6{s^3}$ zu $3t^2$."
+       "text": "${\\mathcal L[t^2]=\\frac{2}{s^3}}$, also gehört $\\frac6{s^3}$ zu $3t^2$."
       },
       {
        "titel": "Dann verschieben",
-       "text": "$e^{-2s}$ heißt: erst bei $t=2$ einschalten **und** jedes $t$ durch $t-2$ ersetzen:\n\n$$f(t)=3\\,u_2(t)\\,(t-2)^2$$"
+       "text": "${e^{-2s}}$ heißt: erst bei ${t=2}$ einschalten **und** jedes $t$ durch ${t-2}$ ersetzen:\n\n$$f(t)=3\\,u_2(t)\\,(t-2)^2$$"
       },
       {
        "titel": "Werte",
-       "text": "- $f(1)=0$, denn vor $t=2$ ist die Funktion ausgeschaltet.\n- $f(4)=3\\cdot(4-2)^2=12$"
+       "text": "- ${f(1)=0}$, denn vor ${t=2}$ ist die Funktion ausgeschaltet.\n- ${f(4)=3\\cdot(4-2)^2=12}$"
       },
       {
        "titel": "Bewertung",
-       "text": "Je **½ P**. Wer $f(4)=48$ hat, hat $t$ nicht durch $t-2$ ersetzt. Wer $f(1)=3$ hat, hat den Sprung vergessen.\n\nZeit: etwa 1 min."
+       "text": "Je **½ P**. Wer ${f(4)=48}$ hat, hat $t$ nicht durch ${t-2}$ ersetzt. Wer ${f(1)=3}$ hat, hat den Sprung vergessen.\n\nZeit: etwa 1 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1636,28 +1636,28 @@
     {
      "stufe": 3,
      "spielart": "Drei Werkzeuge an einem System",
-     "aufgabe": "Betrachten Sie das System\n\n$$x'=2y,\\qquad y'=1-e^{x}.$$\n\na) Geben Sie den Gleichgewichtspunkt an. (1 P)\n\nb) Welche Funktion ist eine Erhaltungsgröße? (1 P)\n\n- A: $E=e^{x}+y^2$\n- B: $E=e^{x}-x-y^2$\n- C: $E=e^{x}-x+y^2$\n- D: $E=x-e^{x}+2y$\n\nc) Was folgt aus der **Linearisierung** für die Stabilität des Gleichgewichtspunkts? (1 P)\n\n- A: asymptotisch stabil\n- B: stabil, aber nicht asymptotisch stabil\n- C: instabil\n- D: keine Aussage möglich",
+     "aufgabe": "Betrachten Sie das System\n\n$$x'=2y,\\qquad y'=1-e^{x}.$$\n\na) Geben Sie den Gleichgewichtspunkt an. (1 P)\n\nb) Welche Funktion ist eine Erhaltungsgröße? (1 P)\n\n- A: ${E=e^{x}+y^2}$\n- B: ${E=e^{x}-x-y^2}$\n- C: ${E=e^{x}-x+y^2}$\n- D: ${E=x-e^{x}+2y}$\n\nc) Was folgt aus der **Linearisierung** für die Stabilität des Gleichgewichtspunkts? (1 P)\n\n- A: asymptotisch stabil\n- B: stabil, aber nicht asymptotisch stabil\n- C: instabil\n- D: keine Aussage möglich",
      "ergebnis": "a) $(0,\\,0)$\n\nb) C\n\nc) D",
      "loesung": [
       {
        "titel": "a) Beide Gleichungen null",
-       "text": "$2y=0$ gibt $y=0$. $1-e^{x}=0$ gibt $e^{x}=1$, also $x=0$. Der einzige Gleichgewichtspunkt ist $(0,0)$."
+       "text": "${2y=0}$ gibt ${y=0}$. ${1-e^{x}=0}$ gibt ${e^{x}=1}$, also ${x=0}$. Der einzige Gleichgewichtspunkt ist $(0,0)$."
       },
       {
        "titel": "b) Erhaltungsgröße prüfen",
-       "text": "Bedingung: $E_x\\cdot2y+E_y\\cdot(1-e^{x})=0$. Für C ist $E_x=e^{x}-1$ und $E_y=2y$:\n\n$$(e^{x}-1)\\,2y+2y\\,(1-e^{x})=0$$\n\nPasst. A scheitert, weil beim Ableiten die $-1$ fehlt. Es bleibt $2y$ übrig."
+       "text": "Bedingung: ${E_x\\cdot2y+E_y\\cdot(1-e^{x})=0}$. Für C ist ${E_x=e^{x}-1}$ und ${E_y=2y}$:\n\n$$(e^{x}-1)\\,2y+2y\\,(1-e^{x})=0$$\n\nPasst. Die anderen scheitern:\n\n- A: ${2y\\,e^{x}+2y\\,(1-e^{x})=2y}$. In $E$ fehlt das ${-x}$.\n- B: Wegen ${-y^2}$ addieren sich die beiden Teile zu ${4y\\,(e^{x}-1)}$.\n- D: ${E_y=2}$ statt $2y$, es bleibt ${2\\,(1-e^{x})(y+1)}$."
       },
       {
        "titel": "c) Jacobi-Matrix im Ursprung",
-       "text": "$$J=\\begin{pmatrix}0&2\\\\-e^{x}&0\\end{pmatrix}\\Big|_{(0,0)}=\\begin{pmatrix}0&2\\\\-1&0\\end{pmatrix}$$\n\nSpur 0, Determinante 2, also $\\lambda=\\pm\\sqrt2\\,i$. Realteil 0 und das System ist nichtlinear: Der Satz macht **keine Aussage**."
+       "text": "$$J=\\begin{pmatrix}0&2\\\\-e^{x}&0\\end{pmatrix}\\Big|_{(0,0)}=\\begin{pmatrix}0&2\\\\-1&0\\end{pmatrix}$$\n\nSpur 0, Determinante 2, also ${\\lambda=\\pm\\sqrt2\\,i}$. Realteil 0 und das System ist nichtlinear: Der Satz macht **keine Aussage**."
       },
       {
-       "titel": "c) Und in Wirklichkeit?",
+       "titel": "c) Was wirklich passiert",
        "text": "B beschreibt tatsächlich, was passiert. Das folgt aber aus der Erhaltungsgröße: $E$ hat in $(0,0)$ ein Minimum, die Bahnen sind geschlossene Kurven darum herum. Gefragt war ausdrücklich nach der Linearisierung, also ist D richtig."
       },
       {
        "titel": "Bewertung",
-       "text": "Je Teil **1 P**. c) geht auch ohne b).\n\nZeit: etwa 3 min."
+       "text": "Je Teil **1 P**. c) geht auch ohne b).\n\nZeit: etwa 3 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1678,48 +1678,48 @@
     {
      "stufe": 2,
      "spielart": "Aufbau wie 2022, aber Ordnung 3",
-     "aufgabe": "Betrachten Sie die Gleichung\n\n$$x'''+2x''+10x'=b(t).$$\n\na) Geben Sie die zugehörige homogene Gleichung an und bestimmen Sie deren allgemeine reelle Lösung. (3 P)\n\nb) Formen Sie die homogene Gleichung in ein System erster Ordnung $\\vec y\\,'=A\\,\\vec y$ um. Geben Sie diejenige Lösung des Systems an, die zu $x(t)=3+e^{-t}\\sin(3t)$ gehört. (3 P)\n\nc) Ermitteln Sie die allgemeine reelle Lösung der Gleichung für $b(t)=20t-6$. (4 P)\n\nd) Geben Sie einen zielführenden Ansatz der rechten Seite zur Bestimmung einer partikulären Lösung für $b(t)=4e^{-t}+t\\sin(t)+7$ an. (3 P)\n\n*Hinweis zu d):* Die entsprechende Lösung muss **nicht** bestimmt werden.",
+     "aufgabe": "Betrachten Sie die Gleichung\n\n$$x'''+2x''+10x'=b(t).$$\n\na) Geben Sie die zugehörige homogene Gleichung an und bestimmen Sie deren allgemeine reelle Lösung. (3 P)\n\nb) Formen Sie die homogene Gleichung in ein System erster Ordnung ${\\vec y\\,'=A\\,\\vec y}$ um. Geben Sie diejenige Lösung des Systems an, die zu der folgenden Funktion gehört. (3 P)\n\n$$x(t)=3+e^{-t}\\sin(3t)$$\n\nc) Ermitteln Sie die allgemeine reelle Lösung der Gleichung für ${b(t)=20t-6}$. (4 P)\n\nd) Geben Sie einen zielführenden Ansatz der rechten Seite zur Bestimmung einer partikulären Lösung für ${b(t)=4e^{-t}+t\\sin(t)+7}$ an. (3 P)\n\n*Hinweis zu d):* Die entsprechende Lösung muss **nicht** bestimmt werden.",
      "ergebnis": "a) $x'''+2x''+10x'=0$ mit $x_h=c_1+e^{-t}\\left(c_2\\cos3t+c_3\\sin3t\\right)$\n\nb) $A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\0&-10&-2\\end{pmatrix}$ und\n\n$$\\vec y(t)=\\begin{pmatrix}3+e^{-t}\\sin3t\\\\e^{-t}(3\\cos3t-\\sin3t)\\\\e^{-t}(-6\\cos3t-8\\sin3t)\\end{pmatrix}$$\n\nc) $x(t)=c_1+e^{-t}\\left(c_2\\cos3t+c_3\\sin3t\\right)+t^2-t$\n\nd) $$\\begin{aligned}x_p={}&A\\,e^{-t}+(Bt+C)\\cos t\\\\&+(Dt+E)\\sin t+F\\,t\\end{aligned}$$",
      "loesung": [
       {
        "titel": "a) Homogene Gleichung und Nullstellen",
-       "text": "Rechte Seite null setzen: $x'''+2x''+10x'=0$. Der Ansatz $x=e^{\\lambda t}$ gibt\n\n$$\\lambda^3+2\\lambda^2+10\\lambda=\\lambda\\,(\\lambda^2+2\\lambda+10)=0.$$\n\nImmer zuerst $\\lambda$ ausklammern, nicht durch $\\lambda$ teilen. Sonst geht eine Lösung verloren.\n\n$$\\lambda_1=0,\\quad\\lambda_{2,3}=-1\\pm\\sqrt{1-10}=-1\\pm3i$$"
+       "text": "Rechte Seite null setzen: ${x'''+2x''+10x'=0}$. Der Ansatz ${x=e^{\\lambda t}}$ gibt\n\n$$\\lambda^3+2\\lambda^2+10\\lambda=\\lambda\\,(\\lambda^2+2\\lambda+10)=0.$$\n\nImmer zuerst $\\lambda$ ausklammern, nicht durch $\\lambda$ teilen. Sonst geht eine Lösung verloren.\n\n$$\\lambda_1=0,\\quad\\lambda_{2,3}=-1\\pm\\sqrt{1-10}=-1\\pm3i$$"
       },
       {
        "titel": "a) Allgemeine reelle Lösung",
-       "text": "- $\\lambda=0$ gibt $e^{0\\cdot t}=1$, also eine Konstante.\n- $-1\\pm3i$ gibt $e^{-t}\\cos3t$ und $e^{-t}\\sin3t$.\n\n$$x_h=c_1+e^{-t}\\left(c_2\\cos3t+c_3\\sin3t\\right)$$\n\nDrei Konstanten bei Ordnung 3, das passt."
+       "text": "- ${\\lambda=0}$ gibt ${e^{0\\cdot t}=1}$, also eine Konstante.\n- ${-1\\pm3i}$ gibt ${e^{-t}\\cos3t}$ und ${e^{-t}\\sin3t}$.\n\n$$x_h=c_1+e^{-t}\\left(c_2\\cos3t+c_3\\sin3t\\right)$$\n\nDrei Konstanten bei Ordnung 3, das passt."
       },
       {
        "titel": "b) Matrix",
-       "text": "Mit $y_1=x$, $y_2=x'$, $y_3=x''$ sind die ersten beiden Zeilen nur Umbenennungen. Die dritte kommt aus der DGL: $x'''=0\\cdot x-10x'-2x''$.\n\n$$A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\0&-10&-2\\end{pmatrix}$$\n\nDie 0 vorn in Zeile 3 steht da, weil $x$ in der DGL nicht vorkommt."
+       "text": "Mit ${y_1=x}$, ${y_2=x'}$, ${y_3=x''}$ sind die ersten beiden Zeilen nur Umbenennungen. Die dritte kommt aus der DGL: ${x'''=0\\cdot x-10x'-2x''}$.\n\n$$A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\0&-10&-2\\end{pmatrix}$$\n\nDie 0 vorn in Zeile 3 steht da, weil $x$ in der DGL nicht vorkommt."
       },
       {
        "titel": "b) Lösung des Systems: nur ableiten",
-       "text": "$\\vec y$ ist $(x,\\,x',\\,x'')$. Eigenvektoren brauchst du nicht. Produktregel für $e^{-t}\\sin3t$:\n\n$$x'=e^{-t}(3\\cos3t-\\sin3t)$$\n\nNoch einmal ableiten:\n\n$$\\begin{aligned}x''={}&-e^{-t}(3\\cos3t-\\sin3t)\\\\&+e^{-t}(-9\\sin3t-3\\cos3t)\\\\={}&e^{-t}(-6\\cos3t-8\\sin3t)\\end{aligned}$$\n\nDie 3 vorn fällt beim Ableiten weg, sie steht nur in der ersten Komponente."
+       "text": "$\\vec y$ ist $(x,\\,x',\\,x'')$. Eigenvektoren brauchst du nicht. Produktregel für ${e^{-t}\\sin3t}$:\n\n$$x'=e^{-t}(3\\cos3t-\\sin3t)$$\n\nNoch einmal ableiten:\n\n$$\\begin{aligned}x''={}&-e^{-t}(3\\cos3t-\\sin3t)\\\\&+e^{-t}(-9\\sin3t-3\\cos3t)\\\\={}&e^{-t}(-6\\cos3t-8\\sin3t)\\end{aligned}$$\n\nDie 3 vorn fällt beim Ableiten weg, sie steht nur in der ersten Komponente."
       },
       {
        "titel": "c) Resonanz erkennen",
-       "text": "$b(t)=20t-6$ ist ein Polynom vom Grad 1. Ein Polynom gehört zur Zahl $0$, denn $20t-6=(20t-6)\\,e^{0\\cdot t}$. Die $0$ ist einfache Nullstelle, also **Resonanz**: Ansatz mal $t$.\n\n$$x_p=t\\,(At+B)=At^2+Bt$$\n\nOhne das $t$ bliebe von $At+B$ links nur $10A$ übrig. Daraus kann nie $20t-6$ werden."
+       "text": "${b(t)=20t-6}$ ist ein Polynom vom Grad 1. Ein Polynom gehört zur Zahl $0$, denn ${20t-6=(20t-6)\\,e^{0\\cdot t}}$. Die $0$ ist einfache Nullstelle, also **Resonanz**: Ansatz mal $t$.\n\n$$x_p=t\\,(At+B)=At^2+Bt$$\n\nOhne das $t$ bliebe von ${At+B}$ links nur $10A$ übrig. Daraus kann nie ${20t-6}$ werden."
       },
       {
        "titel": "c) Einsetzen und vergleichen",
-       "text": "$x_p'=2At+B$, $\\;x_p''=2A$, $\\;x_p'''=0$:\n\n$$\\begin{aligned}2\\cdot2A+10\\,(2At+B)&=20t-6\\\\20A\\,t+(4A+10B)&=20t-6\\end{aligned}$$\n\nVor $t$: $A=1$. Konstanten: $4+10B=-6$, also $B=-1$.\n\n$$x=c_1+e^{-t}(c_2\\cos3t+c_3\\sin3t)+t^2-t$$"
+       "text": "${x_p'=2At+B}$, ${\\;x_p''=2A}$, ${\\;x_p'''=0}$:\n\n$$\\begin{aligned}2\\cdot2A+10\\,(2At+B)&=20t-6\\\\20A\\,t+(4A+10B)&=20t-6\\end{aligned}$$\n\nVor $t$: ${A=1}$. Konstanten: ${4+10B=-6}$, also ${B=-1}$.\n\n$$x=c_1+e^{-t}(c_2\\cos3t+c_3\\sin3t)+t^2-t$$"
       },
       {
        "titel": "c) Weg ohne Ansatz",
-       "text": "Falls der Ansatz noch nicht dran war: Setze $z=x'$. Dann ist $z''+2z'+10z=20t-6$. Mit $z=2t-1$ wird links $0+4+20t-10=20t-6$. Einmal integrieren gibt $x_p=t^2-t$."
+       "text": "Falls der Ansatz noch nicht dran war: Setze ${z=x'}$. Dann ist ${z''+2z'+10z=20t-6}$. Mit ${z=2t-1}$ wird links ${0+4+20t-10=20t-6}$. Einmal integrieren gibt ${x_p=t^2-t}$."
       },
       {
        "titel": "d) Jeden Term mit den Nullstellen vergleichen",
-       "text": "Nullstellen sind $0$ und $-1\\pm3i$.\n\n| Term | Zahl | Nullstelle? | Teilansatz |\n|---|---|---|---|\n| $4e^{-t}$ | $-1$ | nein | $Ae^{-t}$ |\n| $t\\sin t$ | $\\pm i$ | nein | $(Bt+C)\\cos t$ $+(Dt+E)\\sin t$ |\n| $7$ | $0$ | ja, einfach | $F\\,t$ |\n\nDrei Fallen: $-1$ ist nur der Realteil von $-1\\pm3i$, also keine Resonanz. Zu $t\\sin t$ gehören vier Konstanten. Und die harmlose 7 ist der einzige resonante Term."
+       "text": "Nullstellen sind $0$ und ${-1\\pm3i}$.\n\n| Term | Zahl | Nullstelle? | Teilansatz |\n|---|---|---|---|\n| ${4e^{-t}}$ | ${-1}$ | nein | ${Ae^{-t}}$ |\n| $t\\sin t$ | ${\\pm i}$ | nein | ${(Bt+C)\\cos t}$ ${+(Dt+E)\\sin t}$ |\n| $7$ | $0$ | ja, einfach | $F\\,t$ |\n\nDrei Fallen: ${-1}$ ist nur der Realteil von ${-1\\pm3i}$, also keine Resonanz. Zu $t\\sin t$ gehören vier Konstanten. Und die harmlose 7 ist der einzige resonante Term."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | homogene Gleichung | 1 |\n| | alle drei Nullstellen | 1 |\n| | reelle Lösung mit $c_1,c_2,c_3$ | 1 |\n| b) | Matrix | 1 |\n| | $x'$ und $x''$ richtig abgeleitet | 2 |\n| c) | Resonanz erkannt, Faktor $t$ | 1 |\n| | $A$ und $B$ berechnet | 2 |\n| | $x_h+x_p$ hingeschrieben | 1 |\n| d) | je Term der richtige Teilansatz | 3 |\n\n**Folgefehler:** Sind die Nullstellen in a) falsch, zählen c) und d) trotzdem, wenn du mit deinen Nullstellen richtig weiterrechnest. b) hängt gar nicht von a) ab. d) kannst du auch ohne c) lösen.\n\n**Zeit:** etwa 18 min. Der Rest der Klausur braucht 72 min, also hier nicht festbeißen."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | homogene Gleichung | 1 |\n| | alle drei Nullstellen | 1 |\n| | reelle Lösung mit $c_1,c_2,c_3$ | 1 |\n| b) | Matrix | 1 |\n| | $x'$ und $x''$ richtig abgeleitet | 2 |\n| c) | Resonanz erkannt, Faktor $t$ | 1 |\n| | $A$ und $B$ berechnet | 2 |\n| | ${x_h+x_p}$ hingeschrieben | 1 |\n| d) | je Term der richtige Teilansatz | 3 |\n\n**Folgefehler:** Sind die Nullstellen in a) falsch, zählen c) und d) trotzdem, wenn du mit deinen Nullstellen richtig weiterrechnest. b) hängt gar nicht von a) ab. d) kannst du auch ohne c) lösen.\n\n**Zeit:** etwa 18 min. Der Rest der Klausur braucht 72 min, also hier nicht festbeißen."
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- **Aufgaben:** „Lineare DGL n-ter Ordnung“ (DK02), „Nur den Ansatz angeben“ (DK03), „DGL bauen, als System schreiben“ (DK08)\n- **Rezept:** „Lineare DGL n-ter Ordnung“ (DR21), „Nur den Ansatz angeben“ (DR22), „DGL bauen, als System schreiben“ (DR29)\n- **Karten:** „Welcher Ansatz passt?“ DA17, DA24; „Typische Fallen“ DX20; „Zusammenhänge“ DV11"
+       "text": "- **Aufgaben:** „Lineare DGL n-ter Ordnung“ (DK02), „Nur den Ansatz angeben“ (DK03), „DGL bauen, als System schreiben“ (DK08)\n- **Rezept:** „Lineare DGL n-ter Ordnung“ (DR21), „Nur den Ansatz angeben“ (DR22), „DGL bauen, als System schreiben“ (DR29)\n- **Karten:** „Welcher Ansatz?“ DA17, DA24; „Typische Fallen“ DX20; „Zusammenhänge“ DV11"
       }
      ]
     }
@@ -1736,44 +1736,44 @@
     {
      "stufe": 2,
      "spielart": "Dreiecksmatrix, Hauptvektor mit Bruch",
-     "aufgabe": "a) Bestimmen Sie ein reelles Fundamentalsystem für das Differentialgleichungssystem\n\n$$\\vec x\\,'=\\begin{pmatrix}-2&0&0\\\\0&3&0\\\\4&1&-2\\end{pmatrix}\\vec x.$$\n\n*Hinweis:* Sie brauchen nicht nachzuweisen, dass die von Ihnen bestimmten Funktionen tatsächlich ein Fundamentalsystem bilden. (5 P)\n\nb) Lösen Sie das Anfangswertproblem mit $\\vec x(0)=\\begin{pmatrix}1\\\\5\\\\2\\end{pmatrix}$. (2 P)\n\nc) Ermitteln Sie eine homogene lineare Differentialgleichung dritter Ordnung mit konstanten reellen Koeffizienten, welche\n\n$$x(t)=2e^{-t}-3\\sin(2t)$$\n\nals Lösung besitzt. (3 P)",
+     "aufgabe": "a) Bestimmen Sie ein reelles Fundamentalsystem für das Differentialgleichungssystem\n\n$$\\vec x\\,'=\\begin{pmatrix}-2&0&0\\\\0&3&0\\\\4&1&-2\\end{pmatrix}\\vec x.$$\n\n*Hinweis:* Sie brauchen nicht nachzuweisen, dass die von Ihnen bestimmten Funktionen tatsächlich ein Fundamentalsystem bilden. (5 P)\n\nb) Lösen Sie das Anfangswertproblem mit dem folgenden Anfangswert. (2 P)\n\n$$\\vec x(0)=\\begin{pmatrix}1\\\\5\\\\2\\end{pmatrix}$$\n\nc) Ermitteln Sie eine homogene lineare Differentialgleichung dritter Ordnung mit konstanten reellen Koeffizienten, welche\n\n$$x(t)=2e^{-t}-3\\sin(2t)$$\n\nals Lösung besitzt. (3 P)",
      "ergebnis": "a) $$e^{-2t}\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix},\\;e^{-2t}\\begin{pmatrix}\\frac14\\\\0\\\\t\\end{pmatrix},\\;e^{3t}\\begin{pmatrix}0\\\\5\\\\1\\end{pmatrix}$$\n\nb) $$\\vec x(t)=\\begin{pmatrix}e^{-2t}\\\\5e^{3t}\\\\(1+4t)\\,e^{-2t}+e^{3t}\\end{pmatrix}$$\n\nc) $x'''+x''+4x'+4x=0$",
      "loesung": [
       {
        "titel": "a) Eigenwerte ablesen",
-       "text": "Die Matrix ist eine untere Dreiecksmatrix. Die Eigenwerte stehen auf der Diagonalen: $-2$ (doppelt) und $3$ (einfach). Diesen Satz hinschreiben, dann ist keine Determinante nötig."
+       "text": "Die Matrix ist eine untere Dreiecksmatrix. Die Eigenwerte stehen auf der Diagonalen: ${-2}$ (doppelt) und $3$ (einfach). Diesen Satz hinschreiben, dann ist keine Determinante nötig."
       },
       {
        "titel": "a) Eigenvektoren zu −2",
-       "text": "$$A+2I=\\begin{pmatrix}0&0&0\\\\0&5&0\\\\4&1&0\\end{pmatrix}$$\n\nZeile 2: $v_2=0$. Zeile 3: $4v_1+v_2=0$, also $v_1=0$. Nur $v_3$ ist frei:\n\n$$\\vec v=\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}$$\n\nEin Eigenvektor bei doppeltem Eigenwert, einer zu wenig. Also brauchst du einen Hauptvektor."
+       "text": "$$A+2I=\\begin{pmatrix}0&0&0\\\\0&5&0\\\\4&1&0\\end{pmatrix}$$\n\nZeile 2: ${v_2=0}$. Zeile 3: ${4v_1+v_2=0}$, also ${v_1=0}$. Nur $v_3$ ist frei:\n\n$$\\vec v=\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}$$\n\nEin Eigenvektor bei doppeltem Eigenwert, einer zu wenig. Also brauchst du einen Hauptvektor."
       },
       {
        "titel": "a) Hauptvektor",
-       "text": "$(A+2I)\\,\\vec h=\\vec v$: Zeile 2 gibt $h_2=0$, Zeile 3 gibt $4h_1=1$. $h_3$ ist frei, nimm 0:\n\n$$\\vec h=\\begin{pmatrix}\\frac14\\\\0\\\\0\\end{pmatrix}$$\n\nZweite Lösung: $e^{-2t}(\\vec h+t\\,\\vec v)=e^{-2t}\\begin{pmatrix}\\frac14\\\\0\\\\t\\end{pmatrix}$."
+       "text": "${(A+2I)\\,\\vec h=\\vec v}$: Zeile 2 gibt ${h_2=0}$, Zeile 3 gibt ${4h_1=1}$. $h_3$ ist frei, nimm 0:\n\n$$\\vec h=\\begin{pmatrix}\\frac14\\\\0\\\\0\\end{pmatrix}$$\n\nZweite Lösung: $e^{-2t}(\\vec h+t\\,\\vec v)=e^{-2t}\\begin{pmatrix}\\frac14\\\\0\\\\t\\end{pmatrix}$."
       },
       {
        "titel": "a) Eigenvektor zu 3",
-       "text": "$$A-3I=\\begin{pmatrix}-5&0&0\\\\0&0&0\\\\4&1&-5\\end{pmatrix}$$\n\n$v_1=0$ und $v_2=5v_3$, also $\\begin{pmatrix}0\\\\5\\\\1\\end{pmatrix}$. Das gibt die dritte Lösung mit $e^{3t}$."
+       "text": "$$A-3I=\\begin{pmatrix}-5&0&0\\\\0&0&0\\\\4&1&-5\\end{pmatrix}$$\n\n${v_1=0}$ und ${v_2=5v_3}$, also $\\begin{pmatrix}0\\\\5\\\\1\\end{pmatrix}$. Das gibt die dritte Lösung mit $e^{3t}$."
       },
       {
        "titel": "b) Anfangswert",
-       "text": "Bei $t=0$ muss gelten:\n\n$$c_1\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}+c_2\\begin{pmatrix}\\frac14\\\\0\\\\0\\end{pmatrix}+c_3\\begin{pmatrix}0\\\\5\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\5\\\\2\\end{pmatrix}$$\n\n- Zeile 1: $c_2=4$\n- Zeile 2: $c_3=1$\n- Zeile 3: $c_1+c_3=2$, also $c_1=1$\n\nDritte Komponente: $(c_1+c_2t)\\,e^{-2t}+c_3e^{3t}=(1+4t)\\,e^{-2t}+e^{3t}$."
+       "text": "Bei ${t=0}$ muss gelten:\n\n$$c_1\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}+c_2\\begin{pmatrix}\\frac14\\\\0\\\\0\\end{pmatrix}+c_3\\begin{pmatrix}0\\\\5\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\5\\\\2\\end{pmatrix}$$\n\n- Zeile 1: ${c_2=4}$\n- Zeile 2: ${c_3=1}$\n- Zeile 3: ${c_1+c_3=2}$, also ${c_1=1}$\n\nDritte Komponente: $(c_1+c_2t)\\,e^{-2t}+c_3e^{3t}=(1+4t)\\,e^{-2t}+e^{3t}$."
       },
       {
        "titel": "b) Probe",
-       "text": "Die dritte Zeile des Systems verlangt $x_3'=4x_1+x_2-2x_3$. Bei $t=0$: rechts $4+5-4=5$, links $x_3'(0)=4-2+3=5$. Passt."
+       "text": "Die dritte Zeile des Systems verlangt ${x_3'=4x_1+x_2-2x_3}$. Bei ${t=0}$: rechts ${4+5-4=5}$, links ${x_3'(0)=4-2+3=5}$. Passt."
       },
       {
        "titel": "c) Von der Lösung zu den Nullstellen",
-       "text": "- $e^{-t}$ gehört zu $\\lambda=-1$.\n- $\\sin2t$ gehört zu $\\lambda=\\pm2i$. Das Paar gehört zusammen, weil die Koeffizienten reell sein sollen.\n\nDie Zahlen 2 und $-3$ vor den Funktionen spielen keine Rolle. Drei Nullstellen, also Ordnung 3:\n\n$$(\\lambda+1)(\\lambda^2+4)=\\lambda^3+\\lambda^2+4\\lambda+4$$\n\nAus jeder Potenz wird eine Ableitung: $x'''+x''+4x'+4x=0$."
+       "text": "- ${e^{-t}}$ gehört zu ${\\lambda=-1}$.\n- $\\sin2t$ gehört zu ${\\lambda=\\pm2i}$. Das Paar gehört zusammen, weil die Koeffizienten reell sein sollen.\n\nDie Zahlen 2 und ${-3}$ vor den Funktionen spielen keine Rolle. Drei Nullstellen, also Ordnung 3:\n\n$$(\\lambda+1)(\\lambda^2+4)=\\lambda^3+\\lambda^2+4\\lambda+4$$\n\nAus jeder Potenz wird eine Ableitung: ${x'''+x''+4x'+4x=0}$."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | Eigenwerte mit Begründung | 1 |\n| | Eigenvektor zu $-2$ | 1 |\n| | Hauptvektor und Lösung mit $t$ | 2 |\n| | Eigenvektor zu $3$ | 1 |\n| b) | Gleichungssystem, Konstanten | 1 |\n| | fertige Lösung | 1 |\n| c) | Nullstellen $-1$, $\\pm2i$ | 1 |\n| | Polynom ausmultipliziert | 1 |\n| | DGL hingeschrieben | 1 |\n\n**Folgefehler:** Mit falschem Eigen- oder Hauptvektor gibt es b) trotzdem, wenn du richtig weiterrechnest. c) ist völlig unabhängig, also auch dann lösen, wenn a) nicht klappt: 3 Punkte in 3 Minuten.\n\n**Auch richtig:** jedes Vielfache der Eigenvektoren und jeder Hauptvektor $\\left(\\frac14,0,h_3\\right)$.\n\n**Zeit:** etwa 14 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | Eigenwerte mit Begründung | 1 |\n| | Eigenvektor zu ${-2}$ | 1 |\n| | Hauptvektor und Lösung mit $t$ | 2 |\n| | Eigenvektor zu $3$ | 1 |\n| b) | Gleichungssystem, Konstanten | 1 |\n| | fertige Lösung | 1 |\n| c) | Nullstellen ${-1}$, $\\pm2i$ | 1 |\n| | Polynom ausmultipliziert | 1 |\n| | DGL hingeschrieben | 1 |\n\n**Folgefehler:** Mit falschem Eigen- oder Hauptvektor gibt es b) trotzdem, wenn du richtig weiterrechnest. c) ist völlig unabhängig, also auch dann lösen, wenn a) nicht klappt: 3 Punkte in 3 Minuten.\n\n**Auch richtig:** jedes Vielfache der Eigenvektoren und jeder Hauptvektor $\\left(\\frac14,0,h_3\\right)$.\n\n**Zeit:** etwa 14 min."
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- **Aufgaben:** „System, konstante Koeffizienten“ (DK01), „DGL bauen, als System schreiben“ (DK08)\n- **Rezept:** „System, konstante Koeffizienten“ (DR20), „Hauptvektor“ (DR08), „DGL bauen, als System schreiben“ (DR29)\n- **Karten:** „Welcher Ansatz passt?“ DA30; „Grundlagen“ DG23; „Typische Fallen“ DX12"
+       "text": "- **Aufgaben:** „System, konstante Koeffizienten“ (DK01), „DGL bauen, als System schreiben“ (DK08)\n- **Rezept:** „System, konstante Koeffizienten“ (DR20), „Hauptvektor“ (DR08), „DGL bauen, als System schreiben“ (DR29)\n- **Karten:** „Welcher Ansatz?“ DA30; „Grundlagen“ DG23; „Typische Fallen“ DX12"
       }
      ]
     }
@@ -1790,28 +1790,28 @@
     {
      "stufe": 2,
      "spielart": "Anzahl der Lösungen, dann trennen",
-     "aufgabe": "a) Entscheiden Sie mit Begründung, wie viele Lösungen der Gleichung\n\n$$x'=x\\,\\cos(t^2+x)$$\n\ndie Bedingung $(x(1))^2=2\\,x(1)$ erfüllen. (3 P)\n\nb) Geben Sie eine der Lösungen aus a) explizit an. Begründen Sie, dass jede andere Lösung aus a) überall positiv ist, wo sie definiert ist. (2 P)\n\nc) Bestimmen Sie die Lösung des Anfangswertproblems\n\n$$x'=(1+\\cos t)\\,e^{-4x},\\qquad x(0)=0.$$\n\nBegründen Sie, dass sie für alle $t\\ge0$ definiert ist. (5 P)",
+     "aufgabe": "a) Entscheiden Sie mit Begründung, wie viele Lösungen der Gleichung\n\n$$x'=x\\,\\cos(t^2+x)$$\n\ndie Bedingung ${(x(1))^2=2\\,x(1)}$ erfüllen. (3 P)\n\nb) Geben Sie eine der Lösungen aus a) explizit an. Begründen Sie, dass jede andere Lösung aus a) überall positiv ist, wo sie definiert ist. (2 P)\n\nc) Bestimmen Sie die Lösung des Anfangswertproblems\n\n$$x'=(1+\\cos t)\\,e^{-4x},\\qquad x(0)=0.$$\n\nBegründen Sie, dass sie für alle $t\\ge0$ definiert ist. (5 P)",
      "ergebnis": "a) genau zwei, nämlich die mit $x(1)=0$ und die mit $x(1)=2$\n\nb) $x(t)=0$ für alle $t$. Die andere kann die Nulllösung nicht treffen und startet bei $2>0$.\n\nc) $x(t)=\\frac14\\ln(4t+4\\sin t+1)$",
      "loesung": [
       {
        "titel": "a) Bedingung in Anfangswerte übersetzen",
-       "text": "$$x(1)^2-2x(1)=x(1)\\,\\bigl(x(1)-2\\bigr)=0$$\n\nAlso $x(1)=0$ oder $x(1)=2$. Wer durch $x(1)$ teilt, verliert den ersten Fall."
+       "text": "$$x(1)^2-2x(1)=x(1)\\,\\bigl(x(1)-2\\bigr)=0$$\n\nAlso ${x(1)=0}$ oder ${x(1)=2}$. Wer durch $x(1)$ teilt, verliert den ersten Fall."
       },
       {
        "titel": "a) Eindeutigkeitssatz anwenden",
-       "text": "So hinschreiben: „$G(t,x)=x\\cos(t^2+x)$ ist auf ganz $\\mathbb R^2$ stetig differenzierbar, weil es aus glatten Funktionen zusammengesetzt ist. Also gibt es zu jedem Anfangswert genau eine maximal fortgesetzte Lösung.“\n\nZwei verschiedene Anfangswerte, also **genau zwei** Lösungen. Lösen kannst und sollst du die DGL nicht."
+       "text": "So hinschreiben: „${G(t,x)=x\\cos(t^2+x)}$ ist auf ganz $\\mathbb R^2$ stetig differenzierbar, weil es aus glatten Funktionen zusammengesetzt ist. Also gibt es zu jedem Anfangswert genau eine maximal fortgesetzte Lösung.“\n\nZwei verschiedene Anfangswerte, also **genau zwei** Lösungen. Lösen kannst und sollst du die DGL nicht."
       },
       {
        "titel": "b) Die Nulllösung",
-       "text": "Für $x(t)=0$ steht links $0$ und rechts $0\\cdot\\cos(t^2)=0$. Außerdem ist $x(1)=0$. Das ist also die erste Lösung."
+       "text": "Für ${x(t)=0}$ steht links $0$ und rechts ${0\\cdot\\cos(t^2)=0}$. Außerdem ist ${x(1)=0}$. Das ist also die erste Lösung."
       },
       {
        "titel": "b) Warum die andere positiv bleibt",
-       "text": "Angenommen, die Lösung mit $x(1)=2$ hätte an einer Stelle $t_1$ den Wert 0. Dann erfüllten sie **und** die Nulllösung denselben Anfangswert $x(t_1)=0$. Nach dem Eindeutigkeitssatz wären beide gleich. Das geht nicht, denn $x(1)=2\\neq0$.\n\nSie wird also nie null. Weil sie stetig ist und bei $t=1$ positiv, bleibt sie positiv."
+       "text": "Angenommen, die Lösung mit ${x(1)=2}$ hätte an einer Stelle $t_1$ den Wert 0. Dann erfüllten sie **und** die Nulllösung denselben Anfangswert ${x(t_1)=0}$. Nach dem Eindeutigkeitssatz wären beide gleich. Das geht nicht, denn ${x(1)=2\\neq0}$.\n\nSie wird also nie null. Weil sie stetig ist und bei ${t=1}$ positiv, bleibt sie positiv."
       },
       {
        "titel": "c) Trennen und integrieren",
-       "text": "Mit $e^{4x}$ malnehmen, dann steht $x$ nur links:\n\n$$\\int e^{4x}\\,dx=\\int(1+\\cos t)\\,dt$$\n\n$$\\tfrac14e^{4x}=t+\\sin t+c$$\n\nAnfangswert sofort einsetzen: $\\frac14e^{0}=0+0+c$, also $c=\\frac14$."
+       "text": "Mit $e^{4x}$ malnehmen, dann steht $x$ nur links:\n\n$$\\int e^{4x}\\,dx=\\int(1+\\cos t)\\,dt$$\n\n$$\\tfrac14e^{4x}=t+\\sin t+c$$\n\nAnfangswert sofort einsetzen: ${\\frac14e^{0}=0+0+c}$, also ${c=\\frac14}$."
       },
       {
        "titel": "c) Nach x auflösen",
@@ -1819,11 +1819,11 @@
       },
       {
        "titel": "c) Definiert für alle t ≥ 0",
-       "text": "Der Logarithmus braucht $4t+4\\sin t+1>0$. Bei $t=0$ steht dort 1. Die Ableitung $4+4\\cos t$ ist nie negativ, der Ausdruck wächst also oder bleibt stehen. Für $t\\ge0$ ist er damit mindestens 1."
+       "text": "Der Logarithmus braucht ${4t+4\\sin t+1>0}$. Bei ${t=0}$ steht dort 1. Die Ableitung ${4+4\\cos t}$ ist nie negativ, der Ausdruck wächst also oder bleibt stehen. Für $t\\ge0$ ist er damit mindestens 1."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | zwei Anfangswerte gefunden | 1 |\n| | EES mit Voraussetzung genannt | 1 |\n| | Schluss „genau zwei“ | 1 |\n| b) | Nulllösung angegeben | 1 |\n| | Positivität mit Eindeutigkeit begründet | 1 |\n| c) | getrennt | 1 |\n| | beide Integrale | 1 |\n| | Konstante aus $x(0)=0$ | 1 |\n| | nach $x$ aufgelöst | 1 |\n| | Argument positiv für $t\\ge0$ | 1 |\n\n**Ohne Begründung** gibt es für „genau zwei“ höchstens 1 Punkt. **Folgefehler:** Mit falscher Konstante in c) gibt es die letzten beiden Punkte noch, wenn die Begründung zu deinem Ausdruck passt.\n\n**Zeit:** etwa 13 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | zwei Anfangswerte gefunden | 1 |\n| | EES mit Voraussetzung genannt | 1 |\n| | Schluss „genau zwei“ | 1 |\n| b) | Nulllösung angegeben | 1 |\n| | Positivität mit Eindeutigkeit begründet | 1 |\n| c) | getrennt | 1 |\n| | beide Integrale | 1 |\n| | Konstante aus ${x(0)=0}$ | 1 |\n| | nach $x$ aufgelöst | 1 |\n| | Argument positiv für $t\\ge0$ | 1 |\n\n**Ohne Begründung** gibt es für „genau zwei“ höchstens 1 Punkt. **Folgefehler:** Mit falscher Konstante in c) gibt es die letzten beiden Punkte noch, wenn die Begründung zu deinem Ausdruck passt.\n\n**Zeit:** etwa 13 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1849,35 +1849,35 @@
      "loesung": [
       {
        "titel": "Gleichgewichtspunkte",
-       "text": "Beide rechten Seiten müssen null sein.\n\n- $y\\,e^{-x}=0$: Die e-Funktion ist nie null, also $y=0$.\n- $\\cos x-2\\cdot0=0$, also $\\cos x=0$.\n\nDer Kosinus ist null bei $x_k=\\frac\\pi2+k\\pi$ mit $k\\in\\mathbb Z$. Das sind alle."
+       "text": "Beide rechten Seiten müssen null sein.\n\n- ${y\\,e^{-x}=0}$: Die e-Funktion ist nie null, also ${y=0}$.\n- ${\\cos x-2\\cdot0=0}$, also ${\\cos x=0}$.\n\nDer Kosinus ist null bei ${x_k=\\frac\\pi2+k\\pi}$ mit ${k\\in\\mathbb Z}$. Das sind alle."
       },
       {
        "titel": "Jacobi-Matrix",
-       "text": "Zeile = Gleichung, Spalte = Variable:\n\n$$J=\\begin{pmatrix}-y\\,e^{-x}&e^{-x}\\\\-\\sin x&-2\\end{pmatrix}$$\n\nIm GGP ist $y=0$ und $\\sin x_k=(-1)^k$:\n\n$$J_k=\\begin{pmatrix}0&a_k\\\\-(-1)^k&-2\\end{pmatrix},\\quad a_k=e^{-x_k}>0$$"
+       "text": "Zeile = Gleichung, Spalte = Variable:\n\n$$J=\\begin{pmatrix}-y\\,e^{-x}&e^{-x}\\\\-\\sin x&-2\\end{pmatrix}$$\n\nIm GGP ist ${y=0}$ und ${\\sin x_k=(-1)^k}$:\n\n$$J_k=\\begin{pmatrix}0&a_k\\\\-(-1)^k&-2\\end{pmatrix},\\quad a_k=e^{-x_k}>0$$"
       },
       {
        "titel": "Warum ist sin x = (−1)ᵏ?",
-       "text": "$\\sin\\frac\\pi2=1$, $\\sin\\frac{3\\pi}2=-1$, und so weiter immer abwechselnd. Gerades $k$ gibt $+1$, ungerades $-1$. Deshalb gibt es zwei Fälle."
+       "text": "${\\sin\\frac\\pi2=1}$, ${\\sin\\frac{3\\pi}2=-1}$, und so weiter immer abwechselnd. Gerades $k$ gibt ${+1}$, ungerades ${-1}$. Deshalb gibt es zwei Fälle."
       },
       {
        "titel": "Eigenwerte",
-       "text": "Spur $-2$, Determinante $0\\cdot(-2)-a_k\\cdot\\bigl(-(-1)^k\\bigr)=(-1)^ka_k$. Damit\n\n$$\\lambda^2+2\\lambda+(-1)^ka_k=0$$\n\n$$\\lambda=-1\\pm\\sqrt{1-(-1)^ka_k}$$"
+       "text": "Spur ${-2}$, Determinante $0\\cdot(-2)-a_k\\cdot\\bigl(-(-1)^k\\bigr)=(-1)^ka_k$. Damit\n\n$$\\lambda^2+2\\lambda+(-1)^ka_k=0$$\n\n$$\\lambda=-1\\pm\\sqrt{1-(-1)^ka_k}$$"
       },
       {
        "titel": "k gerade",
-       "text": "Unter der Wurzel steht $1-a_k$, also weniger als 1.\n\n- Ist es positiv oder null, dann ist die Wurzel kleiner als 1 und beide Eigenwerte sind negativ.\n- Ist es negativ, dann sind die Eigenwerte komplex mit Realteil $-1$.\n\nIn jedem Fall sind beide Realteile negativ. Nach dem Satz über die Linearisierung: **asymptotisch stabil**."
+       "text": "Unter der Wurzel steht ${1-a_k}$, also weniger als 1.\n\n- Ist es positiv oder null, dann ist die Wurzel kleiner als 1 und beide Eigenwerte sind negativ.\n- Ist es negativ, dann sind die Eigenwerte komplex mit Realteil ${-1}$.\n\nIn jedem Fall sind beide Realteile negativ. Nach dem Satz über die Linearisierung: **asymptotisch stabil**."
       },
       {
        "titel": "k ungerade",
-       "text": "Unter der Wurzel steht $1+a_k>1$. Dann ist $-1+\\sqrt{1+a_k}>0$. Ein positiver Eigenwert genügt: **instabil** (Sattel)."
+       "text": "Unter der Wurzel steht ${1+a_k>1}$. Dann ist ${-1+\\sqrt{1+a_k}>0}$. Ein positiver Eigenwert genügt: **instabil** (Sattel)."
       },
       {
        "titel": "Kürzer mit Spur und Determinante",
-       "text": "$\\det<0$ heißt Sattel, also instabil. $\\det>0$ und Spur $<0$ heißt asymptotisch stabil. Das reicht als Begründung, wenn du den Schnelltest kurz nennst."
+       "text": "${\\det<0}$ heißt Sattel, also instabil. ${\\det>0}$ und Spur ${<0}$ heißt asymptotisch stabil. Das reicht als Begründung, wenn du den Schnelltest kurz nennst."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| GGP | $e^{-x}\\neq0$, also $y=0$ | 1 |\n| | $\\cos x=0$, **alle** Lösungen mit $k$ | 2 |\n| Matrix | Jacobi-Matrix allgemein | 1 |\n| | GGP eingesetzt, $(-1)^k$ erkannt | 1 |\n| Stabilität | Eigenwerte oder Spur/det | 2 |\n| | Urteil $k$ gerade mit Satz | 1 |\n| | Urteil $k$ ungerade mit Satz | 1 |\n\n**Folgefehler:** Wer nur $x=\\frac\\pi2$ und $x=-\\frac\\pi2$ findet, verliert 1 Punkt bei den GGP und kann den Rest noch holen. Wer die e-Funktion null setzt, verliert nur den ersten Punkt, wenn $y=0$ trotzdem dasteht.\n\n**Zeit:** etwa 12 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| GGP | ${e^{-x}\\neq0}$, also ${y=0}$ | 1 |\n| | ${\\cos x=0}$, **alle** Lösungen mit $k$ | 2 |\n| Matrix | Jacobi-Matrix allgemein | 1 |\n| | GGP eingesetzt, ${(-1)^k}$ erkannt | 1 |\n| Stabilität | Eigenwerte oder Spur/det | 2 |\n| | Urteil $k$ gerade mit Satz | 1 |\n| | Urteil $k$ ungerade mit Satz | 1 |\n\n**Folgefehler:** Wer nur ${x=\\frac\\pi2}$ und ${x=-\\frac\\pi2}$ findet, verliert 1 Punkt bei den GGP und kann den Rest noch holen. Wer die e-Funktion null setzt, verliert nur den ersten Punkt, wenn ${y=0}$ trotzdem dasteht.\n\n**Zeit:** etwa 12 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1898,36 +1898,36 @@
     {
      "stufe": 2,
      "spielart": "Dirac-Stoß plus 2t, Pol s² bei null",
-     "aufgabe": "a) Bestimmen Sie unter Verwendung der Laplacetransformation die Lösung des Anfangswertproblems\n\n$$x'+x=2t+3\\,\\delta_2(t),\\qquad x(0)=1.$$\n\nHierbei bezeichnet $\\delta_2$ die in $t=2$ zentrierte Diracsche $\\delta$-Distribution. (7 P)\n\nb) Geben Sie an, um wie viel $x$ an der Stelle $t=2$ springt, und erklären Sie kurz, wo man das in der Differentialgleichung sieht. (1 P)",
+     "aufgabe": "a) Bestimmen Sie unter Verwendung der Laplacetransformation die Lösung des Anfangswertproblems\n\n$$x'+x=2t+3\\,\\delta_2(t),\\qquad x(0)=1.$$\n\nHierbei bezeichnet $\\delta_2$ die in ${t=2}$ zentrierte Diracsche $\\delta$-Distribution. (7 P)\n\nb) Geben Sie an, um wie viel $x$ an der Stelle ${t=2}$ springt, und erklären Sie kurz, wo man das in der Differentialgleichung sieht. (1 P)",
      "ergebnis": "a) $$x(t)=2t-2+3e^{-t}+3\\,u_2(t)\\,e^{-(t-2)}$$\n\nb) um 3 nach oben, das ist der Faktor vor $\\delta_2$",
      "loesung": [
       {
        "titel": "a) Transformieren",
-       "text": "$\\mathcal L[x']=sX-x(0)=sX-1$, $\\;\\mathcal L[2t]=\\frac2{s^2}$, $\\;\\mathcal L[\\delta_2]=e^{-2s}$:\n\n$$sX-1+X=\\frac2{s^2}+3e^{-2s}$$"
+       "text": "${\\mathcal L[x']=sX-x(0)=sX-1}$, ${\\;\\mathcal L[2t]=\\frac2{s^2}}$, ${\\;\\mathcal L[\\delta_2]=e^{-2s}}$:\n\n$$sX-1+X=\\frac2{s^2}+3e^{-2s}$$"
       },
       {
        "titel": "a) Nach X auflösen",
-       "text": "$(s+1)X=1+\\frac2{s^2}+3e^{-2s}$, also\n\n$$X=\\frac1{s+1}+\\frac2{s^2(s+1)}+\\frac{3e^{-2s}}{s+1}$$\n\nNur der mittlere Term braucht eine Partialbruchzerlegung. Die Terme einzeln lassen."
+       "text": "${(s+1)X=1+\\frac2{s^2}+3e^{-2s}}$, also\n\n$$X=\\frac1{s+1}+\\frac2{s^2(s+1)}+\\frac{3e^{-2s}}{s+1}$$\n\nNur der mittlere Term braucht eine Partialbruchzerlegung. Die Terme einzeln lassen."
       },
       {
        "titel": "a) Partialbruchzerlegung",
-       "text": "Bei $s^2$ ist die Null ein **doppelter** Pol, also zwei Brüche:\n\n$$\\frac2{s^2(s+1)}=\\frac As+\\frac B{s^2}+\\frac C{s+1}$$\n\n$$2=A\\,s(s+1)+B(s+1)+C\\,s^2$$\n\n- $s=0$: $B=2$\n- $s=-1$: $C=2$\n- Faktor vor $s^2$: $A+C=0$, also $A=-2$"
+       "text": "Bei $s^2$ ist die Null ein **doppelter** Pol, also zwei Brüche:\n\n$$\\frac2{s^2(s+1)}=\\frac As+\\frac B{s^2}+\\frac C{s+1}$$\n\n$$2=A\\,s(s+1)+B(s+1)+C\\,s^2$$\n\n- ${s=0}$: ${B=2}$\n- ${s=-1}$: ${C=2}$\n- Faktor vor $s^2$: ${A+C=0}$, also ${A=-2}$"
       },
       {
        "titel": "a) Zurücktransformieren",
-       "text": "$$X=\\frac3{s+1}-\\frac2s+\\frac2{s^2}+\\frac{3e^{-2s}}{s+1}$$\n\nDie ersten drei Terme: $3e^{-t}-2+2t$.\n\nBeim letzten erst ohne $e^{-2s}$: $\\frac3{s+1}\\to3e^{-t}$. Dann bei $t=2$ einschalten **und** $t$ durch $t-2$ ersetzen: $3\\,u_2(t)\\,e^{-(t-2)}$."
+       "text": "$$X=\\frac3{s+1}-\\frac2s+\\frac2{s^2}+\\frac{3e^{-2s}}{s+1}$$\n\nDie ersten drei Terme: ${3e^{-t}-2+2t}$.\n\nBeim letzten erst ohne ${e^{-2s}}$: ${\\frac3{s+1}\\to3e^{-t}}$. Dann bei ${t=2}$ einschalten **und** $t$ durch ${t-2}$ ersetzen: ${3\\,u_2(t)\\,e^{-(t-2)}}$."
       },
       {
        "titel": "a) Probe",
-       "text": "$x(0)=-2+3=1$ stimmt. Für $t<2$: $x'+x=2-3e^{-t}+2t-2+3e^{-t}=2t$. Passt."
+       "text": "${x(0)=-2+3=1}$ stimmt. Für ${t<2}$: $x'+x=2-3e^{-t}+2t-2+3e^{-t}=2t$. Passt."
       },
       {
        "titel": "b) Sprung",
-       "text": "Bei $t=2$ schaltet $3\\,u_2(t)\\,e^{-(t-2)}$ ein, und $e^{0}=1$. Also springt $x$ um 3 nach oben. Das ist bei jeder DGL 1. Ordnung genau der Faktor vor $\\delta_\\tau$ (wenn vor $x'$ eine 1 steht)."
+       "text": "Bei ${t=2}$ schaltet ${3\\,u_2(t)\\,e^{-(t-2)}}$ ein, und ${e^{0}=1}$. Also springt $x$ um 3 nach oben. Das ist bei jeder DGL 1. Ordnung genau der Faktor vor $\\delta_\\tau$ (wenn vor $x'$ eine 1 steht)."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | Ableitungssatz mit $x(0)$ | 1 |\n| | $\\frac2{s^2}$ und $e^{-2s}$ | 1 |\n| | nach $X$ aufgelöst | 1 |\n| | Ansatz mit $\\frac As+\\frac B{s^2}$ | 1 |\n| | $A$, $B$, $C$ | 1 |\n| | Rücktransformation ohne Stoß | 1 |\n| | Stoßterm: $u_2(t)$ und $t-2$ | 1 |\n| b) | Sprung 3 mit Begründung | 1 |\n\n**Folgefehler:** Falsche $A,B,C$ kosten nur diesen Punkt, wenn du richtig zurücktransformierst. Der Stoßterm ist unabhängig von der Partialbruchzerlegung. b) geht auch ohne a).\n\n**Zeit:** etwa 10 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | Ableitungssatz mit $x(0)$ | 1 |\n| | $\\frac2{s^2}$ und ${e^{-2s}}$ | 1 |\n| | nach $X$ aufgelöst | 1 |\n| | Ansatz mit ${\\frac As+\\frac B{s^2}}$ | 1 |\n| | $A$, $B$, $C$ | 1 |\n| | Rücktransformation ohne Stoß | 1 |\n| | Stoßterm: $u_2(t)$ und ${t-2}$ | 1 |\n| b) | Sprung 3 mit Begründung | 1 |\n\n**Folgefehler:** Falsche $A,B,C$ kosten nur diesen Punkt, wenn du richtig zurücktransformierst. Der Stoßterm ist unabhängig von der Partialbruchzerlegung. b) geht auch ohne a).\n\n**Zeit:** etwa 10 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -1948,40 +1948,40 @@
     {
      "stufe": 2,
      "spielart": "cos t im Koeffizienten, dann ablesen",
-     "aufgabe": "a) Gegeben sei die partielle Differentialgleichung\n\n$$u_t(x,t)+u_x(x,t)-\\cos(t)\\,u(x,t)=0.$$\n\nBestimmen Sie alle Lösungen der Gleichung, welche die Gestalt $u(x,t)=X(x)\\,T(t)$ haben. (4 P)\n\nb) Bestimmen Sie mit a) eine Lösung, welche die Anfangsbedingung $u(x,0)=2e^{-x}+e^{3x}$ erfüllt. (2 P)\n\nc) Für die partielle Differentialgleichung\n\n$$v_t(x,t)=v_{xx}(x,t)-6\\,v(x,t)$$\n\nfindet man mit dem Produktansatz unter anderem die Lösungen\n\n$$\\begin{aligned}v=e^{(\\mu-6)t}\\big(&c_1\\cos(\\sqrt{-\\mu}\\,x)\\\\&+c_2\\sin(\\sqrt{-\\mu}\\,x)\\big)\\end{aligned}$$\n\nfür $\\mu<0$ und $c_1,c_2\\in\\mathbb R$. Dies darf ohne Nachweis verwendet werden. Bestimmen Sie eine Lösung, welche die Anfangsbedingung $v(x,0)=4\\cos(3x)+\\sin\\left(\\frac x2\\right)$ erfüllt. (4 P)",
+     "aufgabe": "a) Gegeben sei die partielle Differentialgleichung\n\n$$u_t(x,t)+u_x(x,t)-\\cos(t)\\,u(x,t)=0.$$\n\nBestimmen Sie alle Lösungen der Gleichung, welche die Gestalt ${u(x,t)=X(x)\\,T(t)}$ haben. (4 P)\n\nb) Bestimmen Sie mit a) eine Lösung, welche die Anfangsbedingung ${u(x,0)=2e^{-x}+e^{3x}}$ erfüllt. (2 P)\n\nc) Für die partielle Differentialgleichung\n\n$$v_t(x,t)=v_{xx}(x,t)-6\\,v(x,t)$$\n\nfindet man mit dem Produktansatz unter anderem die Lösungen\n\n$$\\begin{aligned}v=e^{(\\mu-6)t}\\big(&c_1\\cos(\\sqrt{-\\mu}\\,x)\\\\&+c_2\\sin(\\sqrt{-\\mu}\\,x)\\big)\\end{aligned}$$\n\nfür ${\\mu<0}$ und ${c_1,c_2\\in\\mathbb R}$. Dies darf ohne Nachweis verwendet werden. Bestimmen Sie eine Lösung, welche die folgende Anfangsbedingung erfüllt. (4 P)\n\n$$v(x,0)=4\\cos(3x)+\\sin\\left(\\tfrac x2\\right)$$",
      "ergebnis": "a) $u(x,t)=C\\,e^{\\lambda(t-x)+\\sin t}$ mit $\\lambda,C\\in\\mathbb R$\n\nb) $$u(x,t)=2e^{t-x+\\sin t}+e^{3x-3t+\\sin t}$$\n\nc) $$v(x,t)=4e^{-15t}\\cos(3x)+e^{-\\frac{25}4t}\\sin\\left(\\tfrac x2\\right)$$",
      "loesung": [
       {
        "titel": "a) Einsetzen und trennen",
-       "text": "$u_t=XT'$ und $u_x=X'T$. Einsetzen und durch $XT$ teilen (wo $XT\\neq0$):\n\n$$\\frac{T'}T+\\frac{X'}X-\\cos t=0\\;\\Rightarrow\\;\\frac{T'}T-\\cos t=-\\frac{X'}X$$\n\nDas $\\cos t$ gehört auf die Seite von $t$. Dieser Satz gibt Punkte: „Links steht nur $t$, rechts nur $x$, also sind beide Seiten gleich einer Konstanten $\\lambda$.“"
+       "text": "${u_t=XT'}$ und ${u_x=X'T}$. Einsetzen und durch $XT$ teilen (wo $XT\\neq0$):\n\n$$\\frac{T'}T+\\frac{X'}X-\\cos t=0\\;\\Rightarrow\\;\\frac{T'}T-\\cos t=-\\frac{X'}X$$\n\nDas $\\cos t$ gehört auf die Seite von $t$. Dieser Satz gibt Punkte: „Links steht nur $t$, rechts nur $x$, also sind beide Seiten gleich einer Konstanten $\\lambda$.“"
       },
       {
        "titel": "a) Zwei gewöhnliche DGL",
-       "text": "- $X'=-\\lambda X$, also $X=c\\,e^{-\\lambda x}$.\n- $T'=(\\lambda+\\cos t)\\,T$. Das ist homogen linear mit $t$ im Koeffizienten. Stammfunktion in den Exponenten: $T=c\\,e^{\\lambda t+\\sin t}$.\n\n$$u=C\\,e^{-\\lambda x+\\lambda t+\\sin t}=C\\,e^{\\lambda(t-x)+\\sin t}$$\n\n$C=0$ gibt die Nulllösung, sie gehört dazu. Über $\\lambda$ gibt es keine Einschränkung, weil weder Randwerte noch Periodizität verlangt sind."
+       "text": "- ${X'=-\\lambda X}$, also ${X=c\\,e^{-\\lambda x}}$.\n- ${T'=(\\lambda+\\cos t)\\,T}$. Das ist homogen linear mit $t$ im Koeffizienten. Stammfunktion in den Exponenten: ${T=c\\,e^{\\lambda t+\\sin t}}$.\n\n$$u=C\\,e^{-\\lambda x+\\lambda t+\\sin t}=C\\,e^{\\lambda(t-x)+\\sin t}$$\n\n${C=0}$ gibt die Nulllösung, sie gehört dazu. Über $\\lambda$ gibt es keine Einschränkung, weil weder Randwerte noch Periodizität verlangt sind."
       },
       {
        "titel": "b) λ und C ablesen",
-       "text": "Bei $t=0$ ist $\\sin0=0$, also $u(x,0)=C\\,e^{-\\lambda x}$.\n\n- $2e^{-x}$: $\\lambda=1$, $C=2$\n- $e^{3x}$: $\\lambda=-3$, $C=1$\n\nDie PDE ist linear und homogen, darum darf man die beiden Lösungen addieren (Superposition):\n\n$$u=2e^{t-x+\\sin t}+e^{3x-3t+\\sin t}$$"
+       "text": "Bei ${t=0}$ ist ${\\sin0=0}$, also ${u(x,0)=C\\,e^{-\\lambda x}}$.\n\n- ${2e^{-x}}$: ${\\lambda=1}$, ${C=2}$\n- $e^{3x}$: ${\\lambda=-3}$, ${C=1}$\n\nDie PDE ist linear und homogen, darum darf man die beiden Lösungen addieren (Superposition):\n\n$$u=2e^{t-x+\\sin t}+e^{3x-3t+\\sin t}$$"
       },
       {
        "titel": "b) Probe",
-       "text": "Für $w=e^{3x-3t+\\sin t}$: $w_t=(-3+\\cos t)\\,w$, $w_x=3w$. Summe minus $\\cos t\\,w$ ist 0. Passt."
+       "text": "Für ${w=e^{3x-3t+\\sin t}}$: ${w_t=(-3+\\cos t)\\,w}$, ${w_x=3w}$. Summe minus $\\cos t\\,w$ ist 0. Passt."
       },
       {
        "titel": "c) μ aus der Frequenz",
-       "text": "$\\sqrt{-\\mu}$ ist die Zahl vor dem $x$. Also $\\mu=-(\\text{Zahl})^2$:\n\n- $4\\cos3x$: $\\sqrt{-\\mu}=3$, $\\mu=-9$, $c_1=4$, $c_2=0$. Exponent: $\\mu-6=-15$.\n- $\\sin\\frac x2$: $\\sqrt{-\\mu}=\\frac12$, $\\mu=-\\frac14$, $c_1=0$, $c_2=1$. Exponent: $-\\frac14-6=-\\frac{25}4$."
+       "text": "${\\sqrt{-\\mu}}$ ist die Zahl vor dem $x$. Also ${\\mu=-(\\text{Zahl})^2}$:\n\n- $4\\cos3x$: ${\\sqrt{-\\mu}=3}$, ${\\mu=-9}$, ${c_1=4}$, ${c_2=0}$. Exponent: ${\\mu-6=-15}$.\n- $\\sin\\frac x2$: ${\\sqrt{-\\mu}=\\frac12}$, ${\\mu=-\\frac14}$, ${c_1=0}$, ${c_2=1}$. Exponent: ${-\\frac14-6=-\\frac{25}4}$."
       },
       {
        "titel": "c) Superposition",
-       "text": "Auch diese PDE ist linear und homogen. Also\n\n$$v=4e^{-15t}\\cos3x+e^{-\\frac{25}4t}\\sin\\tfrac x2.$$\n\nBei $t=0$ sind beide e-Funktionen 1, die Anfangsbedingung stimmt."
+       "text": "Auch diese PDE ist linear und homogen. Also\n\n$$v=4e^{-15t}\\cos3x+e^{-\\frac{25}4t}\\sin\\tfrac x2.$$\n\nBei ${t=0}$ sind beide e-Funktionen 1, die Anfangsbedingung stimmt."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | eingesetzt und getrennt | 1 |\n| | „beide Seiten konstant“ begründet | 1 |\n| | $X$ | 1 |\n| | $T$ mit $\\sin t$ im Exponenten | 1 |\n| b) | beide $\\lambda$ mit Vorfaktor | 1 |\n| | Summe mit Superposition | 1 |\n| c) | $\\mu=-9$ und $\\mu=-\\frac14$ | 2 |\n| | Exponenten $-15$ und $-\\frac{25}4$ | 1 |\n| | Summe | 1 |\n\n**Ohne Vorergebnis:** c) ist von a) und b) unabhängig. Alles Nötige steht in der Aufgabe, also zuerst c) machen, wenn die Zeit knapp ist. **Folgefehler:** Mit falschem $T$ in a) gibt es b) noch voll, wenn du deine Formel richtig anpasst.\n\n**Zeit:** etwa 13 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | eingesetzt und getrennt | 1 |\n| | „beide Seiten konstant“ begründet | 1 |\n| | $X$ | 1 |\n| | $T$ mit $\\sin t$ im Exponenten | 1 |\n| b) | beide $\\lambda$ mit Vorfaktor | 1 |\n| | Summe mit Superposition | 1 |\n| c) | ${\\mu=-9}$ und ${\\mu=-\\frac14}$ | 2 |\n| | Exponenten ${-15}$ und ${-\\frac{25}4}$ | 1 |\n| | Summe | 1 |\n\n**Ohne Vorergebnis:** c) ist von a) und b) unabhängig. Alles Nötige steht in der Aufgabe, also zuerst c) machen, wenn die Zeit knapp ist. **Folgefehler:** Mit falschem $T$ in a) gibt es b) noch voll, wenn du deine Formel richtig anpasst.\n\n**Zeit:** etwa 13 min."
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- **Aufgaben:** „Partielle DGL, Produktansatz“ (DK13), „Linear 1. Ordnung, Substitution“ (DK06)\n- **Rezept:** „Partielle DGL: Produktansatz“ (DR36), „Linear 1. Ordnung, Substitution“ (DR27)\n- **Karten:** „Welcher Ansatz passt?“ DA36; „Zusammenhänge“ DV26"
+       "text": "- **Aufgaben:** „Partielle DGL, Produktansatz“ (DK13), „Linear 1. Ordnung, Substitution“ (DK06)\n- **Rezept:** „Partielle DGL: Produktansatz“ (DR36), „Linear 1. Ordnung, Substitution“ (DR27)\n- **Karten:** „Welcher Ansatz?“ DA36; „Zusammenhänge“ DV26"
       }
      ]
     }
@@ -1998,44 +1998,44 @@
     {
      "stufe": 3,
      "spielart": "e-Funktion im Exponenten einer e-Funktion",
-     "aufgabe": "Gegeben sei die lineare Differentialgleichung\n\n$$x'(t)+\\left(1-e^{-t}\\right)x(t)=e^{-2t}.$$\n\na) Bestimmen Sie die allgemeine Lösung der zugehörigen homogenen Gleichung. (3 P)\n\nb) Bestimmen Sie die allgemeine Lösung der inhomogenen Gleichung mit Variation der Konstanten. (4 P)\n\nc) Geben Sie die Lösung mit $x(0)=0$ an und bestimmen Sie für diese Lösung $\\lim\\limits_{t\\to\\infty}e^{t}\\,x(t)$. (2 P)",
-     "ergebnis": "a) $x_h(t)=C\\,e^{-t-e^{-t}}$ mit $C\\in\\mathbb R$\n\nb) $x(t)=C\\,e^{-t-e^{-t}}-e^{-t}$\n\nc) $x(t)=e^{1-t-e^{-t}}-e^{-t}$, der Grenzwert ist $e-1$",
+     "aufgabe": "Gegeben sei die lineare Differentialgleichung\n\n$$x'(t)+\\left(1-e^{-t}\\right)x(t)=e^{-2t}.$$\n\na) Bestimmen Sie die allgemeine Lösung der zugehörigen homogenen Gleichung. (3 P)\n\nb) Bestimmen Sie die allgemeine Lösung der inhomogenen Gleichung mit Variation der Konstanten. (4 P)\n\nc) Geben Sie die Lösung mit ${x(0)=0}$ an und bestimmen Sie für diese Lösung ${\\lim\\limits_{t\\to\\infty}e^{t}\\,x(t)}$. (2 P)",
+     "ergebnis": "a) $x_h(t)=C\\,e^{-t-e^{-t}}$ mit $C\\in\\mathbb R$\n\nb) $x(t)=K\\,e^{-t-e^{-t}}-e^{-t}$ mit $K\\in\\mathbb R$\n\nc) $x(t)=e^{1-t-e^{-t}}-e^{-t}$, der Grenzwert ist $e-1$",
      "loesung": [
       {
        "titel": "Was hier zusammenkommt",
-       "text": "Eine gewöhnliche lineare DGL 1. Ordnung. Schwierig sieht sie nur aus, weil im Exponenten wieder eine e-Funktion steht. Du brauchst drei Regeln: $\\int e^{-t}dt=-e^{-t}$, $\\;e^{a+b}=e^ae^b$ und $e^{a}\\cdot e^{-a}=1$."
+       "text": "Eine gewöhnliche lineare DGL 1. Ordnung. Schwierig sieht sie nur aus, weil im Exponenten wieder eine e-Funktion steht. Du brauchst drei Regeln: ${\\int e^{-t}dt=-e^{-t}}$, ${\\;e^{a+b}=e^ae^b}$ und ${e^{a}\\cdot e^{-a}=1}$."
       },
       {
        "titel": "a) In die Normalform bringen",
-       "text": "Homogene Gleichung nach $x'$ auflösen, das Vorzeichen beachten:\n\n$$x'=a(t)\\,x\\quad\\text{mit}\\quad a(t)=-1+e^{-t}$$\n\nStammfunktion: $A(t)=-t-e^{-t}$. Kontrolle durch Ableiten: $-1+e^{-t}$. Passt."
+       "text": "Homogene Gleichung nach $x'$ auflösen, das Vorzeichen beachten:\n\n$$x'=a(t)\\,x\\quad\\text{mit}\\quad a(t)=-1+e^{-t}$$\n\nStammfunktion: ${A(t)=-t-e^{-t}}$. Kontrolle durch Ableiten: ${-1+e^{-t}}$. Passt."
       },
       {
        "titel": "a) Homogene Lösung",
-       "text": "$$x_h(t)=C\\,e^{A(t)}=C\\,e^{-t-e^{-t}},\\quad C\\in\\mathbb R$$\n\nMan darf das auch als $C\\,e^{-t}\\cdot e^{-e^{-t}}$ schreiben. Beides ist dasselbe."
+       "text": "$$x_h(t)=C\\,e^{A(t)}=C\\,e^{-t-e^{-t}},\\quad C\\in\\mathbb R$$\n\nMan darf das auch als ${C\\,e^{-t}\\cdot e^{-e^{-t}}}$ schreiben. Beides ist dasselbe."
       },
       {
        "titel": "b) Variation der Konstanten",
-       "text": "Ansatz $x=C(t)\\,e^{-t-e^{-t}}$. Beim Einsetzen fällt alles mit $C(t)$ weg, übrig bleibt\n\n$$C'(t)\\,e^{-t-e^{-t}}=e^{-2t}.$$\n\nAuflösen heißt mit $e^{+t+e^{-t}}$ malnehmen:\n\n$$C'(t)=e^{-2t}\\cdot e^{t}\\cdot e^{e^{-t}}=e^{-t}\\,e^{e^{-t}}$$"
+       "text": "Ansatz ${x=C(t)\\,e^{-t-e^{-t}}}$. Beim Einsetzen fällt alles mit $C(t)$ weg, übrig bleibt\n\n$$C'(t)\\,e^{-t-e^{-t}}=e^{-2t}.$$\n\nAuflösen heißt mit ${e^{+t+e^{-t}}}$ malnehmen:\n\n$$C'(t)=e^{-2t}\\cdot e^{t}\\cdot e^{e^{-t}}=e^{-t}\\,e^{e^{-t}}$$"
       },
       {
        "titel": "b) Integrieren",
-       "text": "Außen steht $e$ hoch etwas, und die Ableitung von „etwas“ steht bis auf das Vorzeichen als Faktor davor. Mit $s=e^{-t}$ ist $ds=-e^{-t}dt$:\n\n$$C(t)=-\\int e^{s}\\,ds=-e^{e^{-t}}+K$$"
+       "text": "Außen steht $e$ hoch etwas, und die Ableitung von „etwas“ steht bis auf das Vorzeichen als Faktor davor. Mit ${s=e^{-t}}$ ist ${ds=-e^{-t}dt}$:\n\n$$C(t)=-\\int e^{s}\\,ds=-e^{e^{-t}}+K$$"
       },
       {
        "titel": "b) Zusammensetzen und vereinfachen",
-       "text": "$$\\begin{aligned}x&=\\left(K-e^{e^{-t}}\\right)e^{-t}\\,e^{-e^{-t}}\\\\&=K\\,e^{-t-e^{-t}}-e^{-t}\\end{aligned}$$\n\nIm zweiten Teil heben sich $e^{e^{-t}}$ und $e^{-e^{-t}}$ weg. Die partikuläre Lösung ist also einfach $x_p=-e^{-t}$.\n\n**Probe:** $x_p'+(1-e^{-t})x_p=e^{-t}-e^{-t}+e^{-2t}=e^{-2t}$. Passt."
+       "text": "$$\\begin{aligned}x&=\\left(K-e^{e^{-t}}\\right)e^{-t}\\,e^{-e^{-t}}\\\\&=K\\,e^{-t-e^{-t}}-e^{-t}\\end{aligned}$$\n\nIm zweiten Teil heben sich ${e^{e^{-t}}}$ und ${e^{-e^{-t}}}$ weg. Die partikuläre Lösung ist also einfach ${x_p=-e^{-t}}$.\n\n**Probe:** $x_p'+(1-e^{-t})x_p=e^{-t}-e^{-t}+e^{-2t}=e^{-2t}$. Passt."
       },
       {
        "titel": "c) Anfangswert",
-       "text": "Bei $t=0$ ist $e^{-0-e^{0}}=e^{-1}$, **nicht** 1:\n\n$$0=K\\,e^{-1}-1\\quad\\Rightarrow\\quad K=e$$\n\n$$x(t)=e\\cdot e^{-t-e^{-t}}-e^{-t}=e^{1-t-e^{-t}}-e^{-t}$$"
+       "text": "Bei ${t=0}$ ist ${e^{-0-e^{0}}=e^{-1}}$, **nicht** 1:\n\n$$0=K\\,e^{-1}-1\\quad\\Rightarrow\\quad K=e$$\n\n$$x(t)=e\\cdot e^{-t-e^{-t}}-e^{-t}=e^{1-t-e^{-t}}-e^{-t}$$"
       },
       {
        "titel": "c) Grenzwert",
-       "text": "Mit $e^{t}$ malnehmen, dann fällt überall $e^{-t}$ heraus:\n\n$$e^{t}x(t)=e^{1-e^{-t}}-1$$\n\nFür $t\\to\\infty$ geht $e^{-t}\\to0$, also $e^{t}x(t)\\to e-1$. Das heißt: $x(t)$ selbst geht gegen 0, und zwar ungefähr wie $(e-1)\\,e^{-t}$."
+       "text": "Mit $e^{t}$ malnehmen, dann fällt überall ${e^{-t}}$ heraus:\n\n$$e^{t}x(t)=e^{1-e^{-t}}-1$$\n\nFür ${t\\to\\infty}$ geht ${e^{-t}\\to0}$, also ${e^{t}x(t)\\to e-1}$. Das heißt: $x(t)$ selbst geht gegen 0, und zwar ungefähr wie ${(e-1)\\,e^{-t}}$."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | $a(t)$ mit richtigem Vorzeichen | 1 |\n| | Stammfunktion $-t-e^{-t}$ | 1 |\n| | $x_h$ mit $C$ | 1 |\n| b) | Ansatz und Gleichung für $C'$ | 1 |\n| | $C'$ vereinfacht | 1 |\n| | Integral | 1 |\n| | allgemeine Lösung | 1 |\n| c) | $K=e$ | 1 |\n| | Grenzwert | 1 |\n\n**Folgefehler:** Ein Vorzeichenfehler in $A(t)$ kostet 1 Punkt. Das Integral in b) geht dann aber meist nicht mehr auf. Wenn es nicht aufgeht, such den Fehler in a). **Ohne b)** kannst du $x_p=-e^{-t}$ auch durch Probieren finden, der Rest zählt dann normal weiter.\n\n**Zeit:** etwa 12 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | $a(t)$ mit richtigem Vorzeichen | 1 |\n| | Stammfunktion ${-t-e^{-t}}$ | 1 |\n| | $x_h$ mit $C$ | 1 |\n| b) | Ansatz und Gleichung für $C'$ | 1 |\n| | $C'$ vereinfacht | 1 |\n| | Integral | 1 |\n| | allgemeine Lösung | 1 |\n| c) | ${K=e}$ | 1 |\n| | Grenzwert | 1 |\n\n**Folgefehler:** Ein Vorzeichenfehler in $A(t)$ kostet 1 Punkt. Das Integral in b) geht dann aber meist nicht mehr auf. Wenn es nicht aufgeht, such den Fehler in a). **Ohne b)** kannst du ${x_p=-e^{-t}}$ auch durch Probieren finden, der Rest zählt dann normal weiter.\n\n**Zeit:** etwa 12 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -2056,7 +2056,7 @@
     {
      "stufe": 3,
      "spielart": "e in e trennen, ln in ln auflösen",
-     "aufgabe": "Betrachten Sie die Differentialgleichung\n\n$$x'(t)=2t\\,e^{-x(t)-e^{x(t)}}.$$\n\na) Wie viele Lösungen erfüllen die Bedingung\n\n$$e^{2x(0)}-e^{x(0)}=2\\,?$$\n\nBegründen Sie. (3 P)\n\nb) Bestimmen Sie die Lösung mit $x(0)=\\ln2$ und ihr maximales Definitionsintervall. (6 P)\n\nc) An welcher Stelle nimmt die Lösung aus b) ihren kleinsten Wert an? Begründen Sie mit dem Vorzeichen von $x'$. (1 P)",
+     "aufgabe": "Betrachten Sie die Differentialgleichung\n\n$$x'(t)=2t\\,e^{-x(t)-e^{x(t)}}.$$\n\na) Wie viele Lösungen erfüllen die Bedingung\n\n$$e^{2x(0)}-e^{x(0)}=2\\,?$$\n\nBegründen Sie. (3 P)\n\nb) Bestimmen Sie die Lösung mit ${x(0)=\\ln2}$ und ihr maximales Definitionsintervall. (6 P)\n\nc) An welcher Stelle nimmt die Lösung aus b) ihren kleinsten Wert an? Begründen Sie mit dem Vorzeichen von $x'$. (1 P)",
      "ergebnis": "a) genau eine, nämlich die mit $x(0)=\\ln2$\n\nb) $x(t)=\\ln\\left(\\ln(t^2+e^2)\\right)$ auf ganz $\\mathbb R$\n\nc) bei $t=0$, der Wert ist $\\ln2$",
      "loesung": [
       {
@@ -2065,39 +2065,39 @@
       },
       {
        "titel": "a) Bedingung auflösen",
-       "text": "Setze $y=e^{x(0)}$. Dann ist $e^{2x(0)}=y^2$:\n\n$$y^2-y-2=(y-2)(y+1)=0$$\n\n$y=-1$ fällt weg, denn $e^{x(0)}$ ist **immer positiv**. Es bleibt $e^{x(0)}=2$, also $x(0)=\\ln2$. Das ist die Falle: Die quadratische Gleichung hat zwei Lösungen, aber nur eine zählt."
+       "text": "Setze ${y=e^{x(0)}}$. Dann ist ${e^{2x(0)}=y^2}$:\n\n$$y^2-y-2=(y-2)(y+1)=0$$\n\n${y=-1}$ fällt weg, denn $e^{x(0)}$ ist **immer positiv**. Es bleibt ${e^{x(0)}=2}$, also ${x(0)=\\ln2}$. Das ist die Falle: Die quadratische Gleichung hat zwei Lösungen, aber nur eine zählt."
       },
       {
        "titel": "a) Eindeutigkeitssatz",
-       "text": "$G(t,x)=2t\\,e^{-x-e^{x}}$ ist auf ganz $\\mathbb R^2$ stetig differenzierbar. Zu dem einen Anfangswert gibt es also genau eine Lösung. Insgesamt: **genau eine**."
+       "text": "${G(t,x)=2t\\,e^{-x-e^{x}}}$ ist auf ganz $\\mathbb R^2$ stetig differenzierbar. Zu dem einen Anfangswert gibt es also genau eine Lösung. Insgesamt: **genau eine**."
       },
       {
        "titel": "b) Trennen",
-       "text": "Mit $e^{x+e^{x}}$ malnehmen. Rechts bleibt nur $t$:\n\n$$\\int e^{x+e^{x}}\\,dx=\\int2t\\,dt$$"
+       "text": "Mit ${e^{x+e^{x}}}$ malnehmen. Rechts bleibt nur $t$:\n\n$$\\int e^{x+e^{x}}\\,dx=\\int2t\\,dt$$"
       },
       {
        "titel": "b) Das linke Integral",
-       "text": "Im Exponenten steht eine Summe, also ist es ein Produkt: $e^{x+e^{x}}=e^{x}\\cdot e^{e^{x}}$. Vor $e^{e^{x}}$ steht genau die innere Ableitung $e^{x}$. Mit $w=e^{x}$, $dw=e^{x}dx$:\n\n$$\\int e^{w}\\,dw=e^{w}=e^{e^{x}}$$\n\nAlso $e^{e^{x}}=t^2+c$."
+       "text": "Im Exponenten steht eine Summe, also ist es ein Produkt: ${e^{x+e^{x}}=e^{x}\\cdot e^{e^{x}}}$. Vor $e^{e^{x}}$ steht genau die innere Ableitung $e^{x}$. Mit ${w=e^{x}}$, ${dw=e^{x}dx}$:\n\n$$\\int e^{w}\\,dw=e^{w}=e^{e^{x}}$$\n\nAlso ${e^{e^{x}}=t^2+c}$."
       },
       {
        "titel": "b) Konstante bestimmen",
-       "text": "$x(0)=\\ln2$ einsetzen, von innen nach außen: $e^{\\ln2}=2$, dann $e^{2}$. Also\n\n$$e^{2}=0+c\\quad\\Rightarrow\\quad c=e^{2}.$$"
+       "text": "${x(0)=\\ln2}$ einsetzen, von innen nach außen: ${e^{\\ln2}=2}$, dann $e^{2}$. Also\n\n$$e^{2}=0+c\\quad\\Rightarrow\\quad c=e^{2}.$$"
       },
       {
        "titel": "b) Zweimal logarithmieren",
-       "text": "$$e^{e^{x}}=t^2+e^{2}$$\n\n$$e^{x}=\\ln(t^2+e^{2})$$\n\n$$x(t)=\\ln\\bigl(\\ln(t^2+e^{2})\\bigr)$$\n\nDie Summe $t^2+e^2$ darfst du **nicht** auseinanderziehen. $\\ln(t^2)+2$ wäre falsch."
+       "text": "$$e^{e^{x}}=t^2+e^{2}$$\n\n$$e^{x}=\\ln(t^2+e^{2})$$\n\n$$x(t)=\\ln\\bigl(\\ln(t^2+e^{2})\\bigr)$$\n\nDie Summe ${t^2+e^2}$ darfst du **nicht** auseinanderziehen. ${\\ln(t^2)+2}$ wäre falsch."
       },
       {
        "titel": "b) Definitionsintervall",
-       "text": "Zwei Bedingungen: Das innere Argument muss positiv sein, und $\\ln(t^2+e^2)$ auch.\n\nEs ist $t^2+e^{2}\\ge e^{2}$, also $\\ln(t^2+e^2)\\ge2>0$. Beides stimmt für jedes $t$. Das maximale Intervall ist $\\mathbb R$."
+       "text": "Zwei Bedingungen: Das innere Argument muss positiv sein, und ${\\ln(t^2+e^2)}$ auch.\n\nEs ist ${t^2+e^{2}\\ge e^{2}}$, also ${\\ln(t^2+e^2)\\ge2>0}$. Beides stimmt für jedes $t$. Das maximale Intervall ist $\\mathbb R$."
       },
       {
        "titel": "c) Kleinster Wert",
-       "text": "Die e-Funktion in der DGL ist immer positiv. Das Vorzeichen von $x'$ ist also das von $2t$: negativ für $t<0$, positiv für $t>0$. Die Lösung fällt bis $t=0$ und wächst danach. Kleinster Wert: $x(0)=\\ln2$."
+       "text": "Die e-Funktion in der DGL ist immer positiv. Das Vorzeichen von $x'$ ist also das von $2t$: negativ für ${t<0}$, positiv für ${t>0}$. Die Lösung fällt bis ${t=0}$ und wächst danach. Kleinster Wert: ${x(0)=\\ln2}$."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | quadratische Gleichung gelöst | 1 |\n| | $e^{x(0)}=-1$ ausgeschlossen | 1 |\n| | EES und Schluss | 1 |\n| b) | getrennt | 1 |\n| | linkes Integral $e^{e^{x}}$ | 2 |\n| | Konstante $e^{2}$ | 1 |\n| | aufgelöst | 1 |\n| | Intervall mit Begründung | 1 |\n| c) | Stelle mit Vorzeichen von $x'$ | 1 |\n\n**Ohne Vorergebnis:** c) geht ohne a) und b), denn das Vorzeichen steht direkt in der DGL. Wer das Integral in b) nicht schafft, bekommt den Punkt fürs Trennen und kann mit $\\int2t\\,dt=t^2+c$ weitermachen. **Folgefehler:** Mit falscher Konstante gibt es Auflösen und Intervall noch.\n\n**Zeit:** etwa 13 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | quadratische Gleichung gelöst | 1 |\n| | ${e^{x(0)}=-1}$ ausgeschlossen | 1 |\n| | EES und Schluss | 1 |\n| b) | getrennt | 1 |\n| | linkes Integral $e^{e^{x}}$ | 2 |\n| | Konstante $e^{2}$ | 1 |\n| | aufgelöst | 1 |\n| | Intervall mit Begründung | 1 |\n| c) | Stelle mit Vorzeichen von $x'$ | 1 |\n\n**Ohne Vorergebnis:** c) geht ohne a) und b), denn das Vorzeichen steht direkt in der DGL. Wer das Integral in b) nicht schafft, bekommt den Punkt fürs Trennen und kann mit ${\\int2t\\,dt=t^2+c}$ weitermachen. **Folgefehler:** Mit falscher Konstante gibt es Auflösen und Intervall noch.\n\n**Zeit:** etwa 13 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -2118,7 +2118,7 @@
     {
      "stufe": 3,
      "spielart": "Reaktionsfolge mit gleichen Konstanten",
-     "aufgabe": "In einem geschlossenen Behälter läuft die Reaktionsfolge $A\\to B\\to C$ ab. Beide Schritte haben die Geschwindigkeitskonstante 2. Für die Stoffmengen $x_1$ (von $A$), $x_2$ (von $B$) und $x_3$ (von $C$) gilt\n\n$$\\vec x\\,'=\\begin{pmatrix}-2&0&0\\\\2&-2&0\\\\0&2&0\\end{pmatrix}\\vec x.$$\n\na) Bestimmen Sie ein reelles Fundamentalsystem. (5 P)\n\nb) Bestimmen Sie die Lösung mit $\\vec x(0)=\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}$. (2 P)\n\nc) Wann ist die Menge von $B$ in b) am größten, und wie groß ist sie dann? (1 P)\n\nd) Bestimmen Sie die allgemeine Lösung der Gleichung\n\n$$x''+4x'+4x=\\left(e^{-t}+e^{-2t}\\right)^2.$$\n\n(4 P)",
+     "aufgabe": "In einem geschlossenen Behälter läuft die Reaktionsfolge ${A\\to B\\to C}$ ab. Beide Schritte haben die Geschwindigkeitskonstante 2. Für die Stoffmengen $x_1$ (von $A$), $x_2$ (von $B$) und $x_3$ (von $C$) gilt\n\n$$\\vec x\\,'=\\begin{pmatrix}-2&0&0\\\\2&-2&0\\\\0&2&0\\end{pmatrix}\\vec x.$$\n\na) Bestimmen Sie ein reelles Fundamentalsystem. (5 P)\n\nb) Bestimmen Sie die Lösung mit dem folgenden Anfangswert. (2 P)\n\n$$\\vec x(0)=\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}$$\n\nc) Wann ist die Menge von $B$ in b) am größten, und wie groß ist sie dann? (1 P)\n\nd) Bestimmen Sie die allgemeine Lösung der folgenden Gleichung. (4 P)\n\n$$x''+4x'+4x=\\left(e^{-t}+e^{-2t}\\right)^2$$",
      "ergebnis": "a) $$\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix},\\;e^{-2t}\\begin{pmatrix}0\\\\1\\\\-1\\end{pmatrix},\\;e^{-2t}\\begin{pmatrix}\\frac12\\\\t\\\\-\\frac12-t\\end{pmatrix}$$\n\nb) $$\\vec x(t)=\\begin{pmatrix}e^{-2t}\\\\2t\\,e^{-2t}\\\\1-(1+2t)\\,e^{-2t}\\end{pmatrix}$$\n\nc) bei $t=\\frac12$, die Menge ist $e^{-1}$\n\nd) $$\\begin{aligned}x(t)={}&(c_1+c_2t)\\,e^{-2t}+\\tfrac12t^2e^{-2t}\\\\&+2e^{-3t}+\\tfrac14e^{-4t}\\end{aligned}$$",
      "loesung": [
       {
@@ -2127,19 +2127,19 @@
       },
       {
        "titel": "a) Eigenwerte",
-       "text": "Untere Dreiecksmatrix, also stehen die Eigenwerte auf der Diagonalen: $-2$ (doppelt) und $0$.\n\n$\\lambda=0$ ist kein Fehler. Es gehört zum Endzustand: Wenn alles zu $C$ geworden ist, ändert sich nichts mehr."
+       "text": "Untere Dreiecksmatrix, also stehen die Eigenwerte auf der Diagonalen: ${-2}$ (doppelt) und $0$.\n\n${\\lambda=0}$ ist kein Fehler. Es gehört zum Endzustand: Wenn alles zu $C$ geworden ist, ändert sich nichts mehr."
       },
       {
        "titel": "a) Eigenvektor zu 0",
-       "text": "$A\\vec v=\\vec0$: Zeile 1 gibt $v_1=0$, Zeile 2 dann $v_2=0$, $v_3$ ist frei. Also\n\n$$\\vec v=\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix},$$\n\nund wegen $e^{0\\cdot t}=1$ ist das eine konstante Lösung."
+       "text": "${A\\vec v=\\vec0}$: Zeile 1 gibt ${v_1=0}$, Zeile 2 dann ${v_2=0}$, $v_3$ ist frei. Also\n\n$$\\vec v=\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix},$$\n\nund wegen ${e^{0\\cdot t}=1}$ ist das eine konstante Lösung."
       },
       {
        "titel": "a) Eigenvektor und Hauptvektor zu −2",
-       "text": "$$A+2I=\\begin{pmatrix}0&0&0\\\\2&0&0\\\\0&2&2\\end{pmatrix}$$\n\nEigenvektor: $v_1=0$, $v_3=-v_2$, also $\\vec v=\\begin{pmatrix}0\\\\1\\\\-1\\end{pmatrix}$. Nur einer, also Hauptvektor mit $(A+2I)\\vec h=\\vec v$:\n\n- Zeile 2: $2h_1=1$, also $h_1=\\frac12$\n- Zeile 3: $2h_2+2h_3=-1$. Nimm $h_2=0$, dann $h_3=-\\frac12$.\n\nDritte Lösung: $e^{-2t}(\\vec h+t\\,\\vec v)$."
+       "text": "$$A+2I=\\begin{pmatrix}0&0&0\\\\2&0&0\\\\0&2&2\\end{pmatrix}$$\n\nEigenvektor: ${v_1=0}$, ${v_3=-v_2}$, also ${\\vec v=\\begin{pmatrix}0\\\\1\\\\-1\\end{pmatrix}}$. Nur einer, also Hauptvektor mit ${(A+2I)\\vec h=\\vec v}$:\n\n- Zeile 2: ${2h_1=1}$, also ${h_1=\\frac12}$\n- Zeile 3: ${2h_2+2h_3=-1}$. Nimm ${h_2=0}$, dann ${h_3=-\\frac12}$.\n\nDritte Lösung: ${e^{-2t}(\\vec h+t\\,\\vec v)}$."
       },
       {
        "titel": "b) Anfangswert",
-       "text": "Mit $\\vec x=c_1(0,0,1)+c_2e^{-2t}\\vec v+c_3e^{-2t}(\\vec h+t\\vec v)$ bei $t=0$:\n\n- Zeile 1: $\\frac12c_3=1$, also $c_3=2$\n- Zeile 2: $c_2=0$\n- Zeile 3: $c_1-c_2-\\frac12c_3=0$, also $c_1=1$\n\n$$\\vec x(t)=\\begin{pmatrix}e^{-2t}\\\\2t\\,e^{-2t}\\\\1-(1+2t)\\,e^{-2t}\\end{pmatrix}$$"
+       "text": "Mit $\\vec x=c_1(0,0,1)+c_2e^{-2t}\\vec v+c_3e^{-2t}(\\vec h+t\\vec v)$ bei ${t=0}$:\n\n- Zeile 1: ${\\frac12c_3=1}$, also ${c_3=2}$\n- Zeile 2: ${c_2=0}$\n- Zeile 3: ${c_1-c_2-\\frac12c_3=0}$, also ${c_1=1}$\n\n$$\\vec x(t)=\\begin{pmatrix}e^{-2t}\\\\2t\\,e^{-2t}\\\\1-(1+2t)\\,e^{-2t}\\end{pmatrix}$$"
       },
       {
        "titel": "b) Plausibel?",
@@ -2147,31 +2147,31 @@
       },
       {
        "titel": "c) Maximum von B",
-       "text": "$x_2=2t\\,e^{-2t}$ ableiten (Produktregel):\n\n$$x_2'=2\\,(1-2t)\\,e^{-2t}=0\\;\\Rightarrow\\;t=\\tfrac12$$\n\nWert: $x_2\\left(\\frac12\\right)=2\\cdot\\frac12\\,e^{-1}=e^{-1}\\approx0{,}37$. Vorher ist $x_2'>0$, danach $x_2'<0$, also ein Maximum."
+       "text": "${x_2=2t\\,e^{-2t}}$ ableiten (Produktregel):\n\n$$x_2'=2\\,(1-2t)\\,e^{-2t}=0\\;\\Rightarrow\\;t=\\tfrac12$$\n\nWert: $x_2\\left(\\frac12\\right)=2\\cdot\\frac12\\,e^{-1}=e^{-1}\\approx0{,}37$. Vorher ist ${x_2'>0}$, danach ${x_2'<0}$, also ein Maximum."
       },
       {
        "titel": "d) Erst ausmultiplizieren",
-       "text": "Binomische Formel, und $e^{-t}\\cdot e^{-2t}=e^{-3t}$:\n\n$$\\left(e^{-t}+e^{-2t}\\right)^2=e^{-2t}+2e^{-3t}+e^{-4t}$$\n\nJetzt sind es drei normale Störterme."
+       "text": "Binomische Formel, und ${e^{-t}\\cdot e^{-2t}=e^{-3t}}$:\n\n$$\\left(e^{-t}+e^{-2t}\\right)^2=e^{-2t}+2e^{-3t}+e^{-4t}$$\n\nJetzt sind es drei normale Störterme."
       },
       {
        "titel": "d) Homogen und Resonanz",
-       "text": "$\\lambda^2+4\\lambda+4=(\\lambda+2)^2$, also $-2$ doppelt: $x_h=(c_1+c_2t)\\,e^{-2t}$.\n\n- $e^{-2t}$: $-2$ ist **doppelte** Nullstelle, Ansatz $a\\,t^2e^{-2t}$\n- $2e^{-3t}$: keine Nullstelle, Ansatz $b\\,e^{-3t}$\n- $e^{-4t}$: keine Nullstelle, Ansatz $c\\,e^{-4t}$"
+       "text": "${\\lambda^2+4\\lambda+4=(\\lambda+2)^2}$, also ${-2}$ doppelt: ${x_h=(c_1+c_2t)\\,e^{-2t}}$.\n\n- ${e^{-2t}}$: ${-2}$ ist **doppelte** Nullstelle, Ansatz ${a\\,t^2e^{-2t}}$\n- ${2e^{-3t}}$: keine Nullstelle, Ansatz ${b\\,e^{-3t}}$\n- ${e^{-4t}}$: keine Nullstelle, Ansatz ${c\\,e^{-4t}}$"
       },
       {
        "titel": "d) Konstanten",
-       "text": "Ohne Resonanz ist $b=\\frac{2}{P(-3)}$ und $c=\\frac{1}{P(-4)}$ mit $P(\\lambda)=(\\lambda+2)^2$:\n\n$$b=\\frac2{1}=2,\\qquad c=\\frac14$$\n\nMit doppelter Resonanz: Setze $x=w(t)\\,e^{-2t}$ ein, dann bleibt nur $w''=1$ übrig. Also $w=\\frac12t^2$ und $a=\\frac12$.\n\n$$\\begin{aligned}x={}&(c_1+c_2t)e^{-2t}+\\tfrac12t^2e^{-2t}\\\\&+2e^{-3t}+\\tfrac14e^{-4t}\\end{aligned}$$"
+       "text": "Ohne Resonanz ist ${b=\\frac{2}{P(-3)}}$ und ${c=\\frac{1}{P(-4)}}$ mit ${P(\\lambda)=(\\lambda+2)^2}$:\n\n$$b=\\frac2{1}=2,\\qquad c=\\frac14$$\n\nMit doppelter Resonanz: Setze ${x=w(t)\\,e^{-2t}}$ ein, dann bleibt nur ${w''=1}$ übrig. Also ${w=\\frac12t^2}$ und ${a=\\frac12}$.\n\n$$\\begin{aligned}x={}&(c_1+c_2t)e^{-2t}+\\tfrac12t^2e^{-2t}\\\\&+2e^{-3t}+\\tfrac14e^{-4t}\\end{aligned}$$"
       },
       {
        "titel": "d) Weg ohne Ansatz",
-       "text": "Nur mit Vorlesung 1 bis 10: $x=w\\,e^{-2t}$ in die ganze DGL einsetzen. Es bleibt $w''=e^{2t}\\,(e^{-t}+e^{-2t})^2=1+2e^{-t}+e^{-2t}$. Zweimal integrieren: $w=\\frac12t^2+2e^{-t}+\\frac14e^{-2t}+c_1+c_2t$. Mit $e^{-2t}$ malnehmen, fertig."
+       "text": "Nur mit Vorlesung 1 bis 10: ${x=w\\,e^{-2t}}$ in die ganze DGL einsetzen. Es bleibt $w''=e^{2t}\\,(e^{-t}+e^{-2t})^2=1+2e^{-t}+e^{-2t}$. Zweimal integrieren: $w=\\frac12t^2+2e^{-t}+\\frac14e^{-2t}+c_1+c_2t$. Mit ${e^{-2t}}$ malnehmen, fertig."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | Eigenwerte mit Begründung | 1 |\n| | Eigenvektor zu $0$ | 1 |\n| | Eigenvektor zu $-2$ | 1 |\n| | Hauptvektor | 1 |\n| | Lösung mit $\\vec h+t\\vec v$ | 1 |\n| b) | Konstanten, Lösung | 2 |\n| c) | Zeitpunkt und Wert | 1 |\n| d) | ausmultipliziert | 1 |\n| | $x_h$ | 1 |\n| | Term mit $t^2$ | 1 |\n| | beide anderen Terme | 1 |\n\n**Ohne Vorergebnis:** d) ist unabhängig vom System. b) geht auch ohne a), wenn du die Zeilen der Reihe nach löst: erst $x_1'=-2x_1$, dann $x_2'=2x_1-2x_2$ mit Variation der Konstanten, dann $x_3$ durch Integrieren. Auch das gibt volle Punkte.\n\n**Zeit:** etwa 18 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | Eigenwerte mit Begründung | 1 |\n| | Eigenvektor zu $0$ | 1 |\n| | Eigenvektor zu ${-2}$ | 1 |\n| | Hauptvektor | 1 |\n| | Lösung mit ${\\vec h+t\\vec v}$ | 1 |\n| b) | Konstanten, Lösung | 2 |\n| c) | Zeitpunkt und Wert | 1 |\n| d) | ausmultipliziert | 1 |\n| | $x_h$ | 1 |\n| | Term mit $t^2$ | 1 |\n| | beide anderen Terme | 1 |\n\n**Ohne Vorergebnis:** d) ist unabhängig vom System. b) geht auch ohne a), wenn du die Zeilen der Reihe nach löst: erst ${x_1'=-2x_1}$, dann ${x_2'=2x_1-2x_2}$ mit Variation der Konstanten, dann $x_3$ durch Integrieren. Auch das gibt volle Punkte.\n\n**Zeit:** etwa 18 min."
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- **Aufgaben:** „System, konstante Koeffizienten“ (DK01), „Lineare DGL n-ter Ordnung“ (DK02), „Verknüpfte Aufgaben“ (DK16)\n- **Rezept:** „System, konstante Koeffizienten“ (DR20), „Ein Prinzip: warum das t kommt“ (DR25), „Lineare DGL n-ter Ordnung“ (DR21)\n- **Karten:** „Zusammenhänge“ DV24, DV11; „Welcher Ansatz passt?“ DA15; „Typische Fallen“ DX18"
+       "text": "- **Aufgaben:** „System, konstante Koeffizienten“ (DK01), „Lineare DGL n-ter Ordnung“ (DK02), „Verknüpfte Aufgaben“ (DK16)\n- **Rezept:** „System, konstante Koeffizienten“ (DR20), „Ein Prinzip: warum das t kommt“ (DR25), „Lineare DGL n-ter Ordnung“ (DR21)\n- **Karten:** „Zusammenhänge“ DV24, DV11; „Welcher Ansatz?“ DA15; „Typische Fallen“ DX18"
       }
      ]
     }
@@ -2188,48 +2188,48 @@
     {
      "stufe": 3,
      "spielart": "Parameter mit drei Fällen und Grenzfall",
-     "aufgabe": "Für $\\alpha\\in\\mathbb R$ sei das System\n\n$$\\begin{aligned}x'&=1-e^{x+y}\\\\y'&=\\alpha x-y\\end{aligned}$$\n\ngegeben.\n\na) Bestimmen Sie alle Gleichgewichtspunkte in Abhängigkeit von $\\alpha$. (3 P)\n\nb) Untersuchen Sie für $\\alpha\\neq-1$ die Stabilität. Für welche $\\alpha$ laufen die Bahnen nahe dem Gleichgewichtspunkt als Strudel, und in welchem Drehsinn? (5 P)\n\nc) Was sagt die Linearisierung im Fall $\\alpha=-1$? Geben Sie für $\\alpha=-1$ die Lösung mit $x(0)=2$, $y(0)=-2$ an. (2 P)",
+     "aufgabe": "Für ${\\alpha\\in\\mathbb R}$ sei das System\n\n$$\\begin{aligned}x'&=1-e^{x+y}\\\\y'&=\\alpha x-y\\end{aligned}$$\n\ngegeben.\n\na) Bestimmen Sie alle Gleichgewichtspunkte in Abhängigkeit von $\\alpha$. (3 P)\n\nb) Untersuchen Sie für ${\\alpha\\neq-1}$ die Stabilität. Für welche $\\alpha$ laufen die Bahnen nahe dem Gleichgewichtspunkt als Strudel, und in welchem Drehsinn? (5 P)\n\nc) Was sagt die Linearisierung im Fall ${\\alpha=-1}$? Geben Sie für ${\\alpha=-1}$ die Lösung mit ${x(0)=2}$, ${y(0)=-2}$ an. (2 P)",
      "ergebnis": "a) $\\alpha\\neq-1$: nur $(0,0)$. $\\;\\alpha=-1$: alle Punkte $(c,-c)$ mit $c\\in\\mathbb R$\n\nb) $\\alpha>-1$ asymptotisch stabil, $\\alpha<-1$ instabil. Strudel für $\\alpha>0$, gegen den Uhrzeigersinn.\n\nc) Eigenwerte $0$ und $-2$: keine Aussage. Die Lösung ist konstant: $x(t)=2$, $y(t)=-2$.",
      "loesung": [
       {
        "titel": "Was hier zusammenkommt",
-       "text": "Eine e-Funktion, die nur für einen Exponenten den Wert 1 hat, ein Parameter und ein Grenzfall, in dem der Satz schweigt. Genau an $\\alpha=-1$ ändert sich alles auf einmal: die Zahl der Gleichgewichtspunkte und die Stabilität."
+       "text": "Eine e-Funktion, die nur für einen Exponenten den Wert 1 hat, ein Parameter und ein Grenzfall, in dem der Satz schweigt. Genau an ${\\alpha=-1}$ ändert sich alles auf einmal: die Zahl der Gleichgewichtspunkte und die Stabilität."
       },
       {
        "titel": "a) Erste Gleichung",
-       "text": "$1-e^{x+y}=0$ heißt $e^{x+y}=1$, also $x+y=0$ und damit $y=-x$. Nicht $x+y=1$: Es ist $e^{0}=1$."
+       "text": "${1-e^{x+y}=0}$ heißt ${e^{x+y}=1}$, also ${x+y=0}$ und damit ${y=-x}$. Nicht ${x+y=1}$: Es ist ${e^{0}=1}$."
       },
       {
        "titel": "a) Zweite Gleichung mit Fallunterscheidung",
-       "text": "$y=-x$ in $\\alpha x-y=0$ einsetzen:\n\n$$\\alpha x+x=(\\alpha+1)\\,x=0$$\n\n- $\\alpha\\neq-1$: Dann muss $x=0$ sein, also nur $(0,0)$.\n- $\\alpha=-1$: Die Gleichung stimmt für jedes $x$. Alle Punkte $(c,-c)$ sind Gleichgewichtspunkte, eine ganze Gerade.\n\nDurch $\\alpha+1$ zu teilen, ohne den Fall null zu prüfen, kostet hier einen Punkt."
+       "text": "${y=-x}$ in ${\\alpha x-y=0}$ einsetzen:\n\n$$\\alpha x+x=(\\alpha+1)\\,x=0$$\n\n- ${\\alpha\\neq-1}$: Dann muss ${x=0}$ sein, also nur $(0,0)$.\n- ${\\alpha=-1}$: Die Gleichung stimmt für jedes $x$. Alle Punkte ${(c,-c)}$ sind Gleichgewichtspunkte, eine ganze Gerade.\n\nDurch ${\\alpha+1}$ zu teilen, ohne den Fall null zu prüfen, kostet hier einen Punkt."
       },
       {
        "titel": "b) Jacobi-Matrix",
-       "text": "$$J=\\begin{pmatrix}-e^{x+y}&-e^{x+y}\\\\\\alpha&-1\\end{pmatrix}$$\n\nIn $(0,0)$ ist $e^{0}=1$:\n\n$$J=\\begin{pmatrix}-1&-1\\\\\\alpha&-1\\end{pmatrix}$$"
+       "text": "$$J=\\begin{pmatrix}-e^{x+y}&-e^{x+y}\\\\\\alpha&-1\\end{pmatrix}$$\n\nIn $(0,0)$ ist ${e^{0}=1}$:\n\n$$J=\\begin{pmatrix}-1&-1\\\\\\alpha&-1\\end{pmatrix}$$"
       },
       {
        "titel": "b) Eigenwerte",
-       "text": "Spur $-2$, Determinante $1+\\alpha$:\n\n$$\\lambda^2+2\\lambda+1+\\alpha=0$$\n\n$$\\lambda=-1\\pm\\sqrt{1-(1+\\alpha)}=-1\\pm\\sqrt{-\\alpha}$$"
+       "text": "Spur ${-2}$, Determinante ${1+\\alpha}$:\n\n$$\\lambda^2+2\\lambda+1+\\alpha=0$$\n\n$$\\lambda=-1\\pm\\sqrt{1-(1+\\alpha)}=-1\\pm\\sqrt{-\\alpha}$$"
       },
       {
        "titel": "b) Fälle",
-       "text": "- $\\alpha>0$: Wurzel aus einer negativen Zahl, $\\lambda=-1\\pm i\\sqrt\\alpha$. Realteil $-1$, asymptotisch stabil, **Strudel**.\n- $-1<\\alpha\\le0$: $\\sqrt{-\\alpha}<1$, beide Eigenwerte negativ, asymptotisch stabil, kein Strudel.\n- $\\alpha<-1$: $\\sqrt{-\\alpha}>1$, ein Eigenwert positiv, **instabil** (Sattel).\n\nFür $\\alpha>-1$ und $\\alpha<-1$ gilt der Satz über die Linearisierung, weil kein Realteil null ist."
+       "text": "- ${\\alpha>0}$: Wurzel aus einer negativen Zahl, ${\\lambda=-1\\pm i\\sqrt\\alpha}$. Realteil ${-1}$, asymptotisch stabil, **Strudel**.\n- ${-1<\\alpha\\le0}$: ${\\sqrt{-\\alpha}<1}$, beide Eigenwerte negativ, asymptotisch stabil, kein Strudel.\n- ${\\alpha<-1}$: ${\\sqrt{-\\alpha}>1}$, ein Eigenwert positiv, **instabil** (Sattel).\n\nFür ${\\alpha>-1}$ und ${\\alpha<-1}$ gilt der Satz über die Linearisierung, weil kein Realteil null ist."
       },
       {
        "titel": "b) Drehsinn",
-       "text": "Im Punkt $(1,0)$ zeigt der Pfeil des linearisierten Systems in Richtung der ersten Spalte $(-1,\\alpha)$. Für $\\alpha>0$ geht es nach oben, also **gegen den Uhrzeigersinn**."
+       "text": "Im Punkt $(1,0)$ zeigt der Pfeil des linearisierten Systems in Richtung der ersten Spalte ${(-1,\\alpha)}$. Für ${\\alpha>0}$ geht es nach oben, also **gegen den Uhrzeigersinn**."
       },
       {
        "titel": "c) Grenzfall",
-       "text": "Auf der Geraden ist $x+y=0$, also überall\n\n$$J=\\begin{pmatrix}-1&-1\\\\-1&-1\\end{pmatrix}$$\n\nmit Spur $-2$ und Determinante $0$, Eigenwerte $0$ und $-2$. Ein Realteil ist null und das System ist nichtlinear: **keine Aussage möglich**."
+       "text": "Auf der Geraden ist ${x+y=0}$, also überall\n\n$$J=\\begin{pmatrix}-1&-1\\\\-1&-1\\end{pmatrix}$$\n\nmit Spur ${-2}$ und Determinante $0$, Eigenwerte $0$ und ${-2}$. Ein Realteil ist null und das System ist nichtlinear: **keine Aussage möglich**."
       },
       {
        "titel": "c) Die gesuchte Lösung",
-       "text": "$(2,-2)$ liegt auf der Geraden $y=-x$, ist also ein Gleichgewichtspunkt. Dort steht alles still:\n\n$$x(t)=2,\\quad y(t)=-2\\quad\\text{für alle }t$$\n\nWeil die rechte Seite glatt ist, gibt es keine andere Lösung mit diesem Startwert."
+       "text": "${(2,-2)}$ liegt auf der Geraden ${y=-x}$, ist also ein Gleichgewichtspunkt. Dort steht alles still:\n\n$$x(t)=2,\\quad y(t)=-2\\quad\\text{für alle }t$$\n\nWeil die rechte Seite glatt ist, gibt es keine andere Lösung mit diesem Startwert."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | $x+y=0$ aus $e^{x+y}=1$ | 1 |\n| | Fall $\\alpha\\neq-1$ | 1 |\n| | Fall $\\alpha=-1$, ganze Gerade | 1 |\n| b) | Jacobi-Matrix in $(0,0)$ | 1 |\n| | Eigenwerte oder Spur/det | 1 |\n| | $\\alpha>-1$ und $\\alpha<-1$ mit Satz | 2 |\n| | Strudel für $\\alpha>0$, Drehsinn | 1 |\n| c) | Eigenwerte, „keine Aussage“ | 1 |\n| | konstante Lösung | 1 |\n\n**Folgefehler:** Wer in a) nur $(0,0)$ findet, kann b) voll lösen. Wer bei c) „stabil“ schreibt, weil ein Eigenwert negativ ist, verliert den Punkt: Beim nichtlinearen System entscheidet Realteil 0 nichts. **Ohne Vorergebnis:** Die Lösung in c) findest du auch, wenn du $(2,-2)$ einfach einsetzt: Beide rechten Seiten sind null.\n\n**Zeit:** etwa 14 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | ${x+y=0}$ aus ${e^{x+y}=1}$ | 1 |\n| | Fall ${\\alpha\\neq-1}$ | 1 |\n| | Fall ${\\alpha=-1}$, ganze Gerade | 1 |\n| b) | Jacobi-Matrix in $(0,0)$ | 1 |\n| | Eigenwerte oder Spur/det | 1 |\n| | ${\\alpha>-1}$ und ${\\alpha<-1}$ mit Satz | 2 |\n| | Strudel für ${\\alpha>0}$, Drehsinn | 1 |\n| c) | Eigenwerte, „keine Aussage“ | 1 |\n| | konstante Lösung | 1 |\n\n**Folgefehler:** Wer in a) nur $(0,0)$ findet, kann b) voll lösen. Wer bei c) „stabil“ schreibt, weil ein Eigenwert negativ ist, verliert den Punkt: Beim nichtlinearen System entscheidet Realteil 0 nichts. **Ohne Vorergebnis:** Die Lösung in c) findest du auch, wenn du ${(2,-2)}$ einfach einsetzt: Beide rechten Seiten sind null.\n\n**Zeit:** etwa 14 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -2250,7 +2250,7 @@
     {
      "stufe": 3,
      "spielart": "Integral in der DGL, Sprung mal e",
-     "aufgabe": "Gegeben sei für $t\\ge0$ die Gleichung\n\n$$x'(t)+2x(t)+\\int_0^tx(\\tau)\\,d\\tau=u_1(t)\\,e^{-t}$$\n\nmit $x(0)=1$. Dabei ist $u_1(t)=0$ für $t<1$ und $u_1(t)=1$ für $t\\ge1$.\n\na) Bestimmen Sie $X(s)=\\mathcal L[x(t)](s)$. (4 P)\n\nb) Bestimmen Sie $x(t)$. (5 P)",
+     "aufgabe": "Gegeben sei für $t\\ge0$ die Gleichung\n\n$$x'(t)+2x(t)+\\int_0^tx(\\tau)\\,d\\tau=u_1(t)\\,e^{-t}$$\n\nmit ${x(0)=1}$. Dabei ist ${u_1(t)=0}$ für ${t<1}$ und ${u_1(t)=1}$ für $t\\ge1$.\n\na) Bestimmen Sie ${X(s)=\\mathcal L[x(t)](s)}$. (4 P)\n\nb) Bestimmen Sie $x(t)$. (5 P)",
      "ergebnis": "a) $$X(s)=\\frac{s}{(s+1)^2}+e^{-1}\\,\\frac{s\\,e^{-s}}{(s+1)^3}$$\n\nb) $$\\begin{aligned}x(t)={}&(1-t)\\,e^{-t}\\\\&+u_1(t)\\left[(t-1)-\\tfrac12(t-1)^2\\right]e^{-t}\\end{aligned}$$",
      "loesung": [
       {
@@ -2263,31 +2263,31 @@
       },
       {
        "titel": "a) Die rechte Seite verschieben",
-       "text": "Der Verschiebungssatz braucht eine Funktion von $t-1$. Also umschreiben:\n\n$$e^{-t}=e^{-1}\\cdot e^{-(t-1)}$$\n\n$$\\mathcal L[u_1(t)\\,e^{-t}]=e^{-1}\\,\\frac{e^{-s}}{s+1}$$\n\nDer Faktor $e^{-1}$ ist nur eine Zahl. Ihn zu vergessen ist der häufigste Fehler."
+       "text": "Der Verschiebungssatz braucht eine Funktion von ${t-1}$. Also umschreiben:\n\n$$e^{-t}=e^{-1}\\cdot e^{-(t-1)}$$\n\n$$\\mathcal L[u_1(t)\\,e^{-t}]=e^{-1}\\,\\frac{e^{-s}}{s+1}$$\n\nDer Faktor ${e^{-1}}$ ist nur eine Zahl. Ihn zu vergessen ist der häufigste Fehler."
       },
       {
        "titel": "a) Auflösen",
-       "text": "$$sX-1+2X+\\frac Xs=e^{-1}\\frac{e^{-s}}{s+1}$$\n\nLinks ausklammern und auf einen Nenner bringen:\n\n$$X\\cdot\\frac{s^2+2s+1}s=1+e^{-1}\\frac{e^{-s}}{s+1}$$\n\nIm Zähler steht $(s+1)^2$. Mit $\\frac{s}{(s+1)^2}$ malnehmen:\n\n$$X=\\frac s{(s+1)^2}+e^{-1}\\frac{s\\,e^{-s}}{(s+1)^3}$$"
+       "text": "$$sX-1+2X+\\frac Xs=e^{-1}\\frac{e^{-s}}{s+1}$$\n\nLinks ausklammern und auf einen Nenner bringen:\n\n$$X\\cdot\\frac{s^2+2s+1}s=1+e^{-1}\\frac{e^{-s}}{s+1}$$\n\nIm Zähler steht ${(s+1)^2}$. Mit ${\\frac{s}{(s+1)^2}}$ malnehmen:\n\n$$X=\\frac s{(s+1)^2}+e^{-1}\\frac{s\\,e^{-s}}{(s+1)^3}$$"
       },
       {
        "titel": "b) Zähler auf (s+1) umschreiben",
-       "text": "Keine Partialbruchzerlegung nötig. Schreibe $s=(s+1)-1$:\n\n$$\\frac s{(s+1)^2}=\\frac1{s+1}-\\frac1{(s+1)^2}$$\n\n$$\\frac s{(s+1)^3}=\\frac1{(s+1)^2}-\\frac1{(s+1)^3}$$"
+       "text": "Keine Partialbruchzerlegung nötig. Schreibe ${s=(s+1)-1}$:\n\n$$\\frac s{(s+1)^2}=\\frac1{s+1}-\\frac1{(s+1)^2}$$\n\n$$\\frac s{(s+1)^3}=\\frac1{(s+1)^2}-\\frac1{(s+1)^3}$$"
       },
       {
        "titel": "b) Zurück ohne den e-Faktor",
-       "text": "Mit $\\frac1{(s+1)^k}\\to\\frac{t^{k-1}}{(k-1)!}e^{-t}$:\n\n- erster Term: $(1-t)\\,e^{-t}$\n- zweiter Term, noch ohne $e^{-s}$: $\\left(t-\\frac{t^2}2\\right)e^{-t}$"
+       "text": "Mit $\\frac1{(s+1)^k}\\to\\frac{t^{k-1}}{(k-1)!}e^{-t}$:\n\n- erster Term: ${(1-t)\\,e^{-t}}$\n- zweiter Term, noch ohne ${e^{-s}}$: ${\\left(t-\\frac{t^2}2\\right)e^{-t}}$"
       },
       {
        "titel": "b) Verschieben",
-       "text": "$e^{-s}$ heißt: bei $t=1$ einschalten und **jedes** $t$ durch $t-1$ ersetzen, auch das im Exponenten. Dazu kommt der Faktor $e^{-1}$:\n\n$$e^{-1}u_1(t)\\left[(t-1)-\\tfrac12(t-1)^2\\right]e^{-(t-1)}$$\n\nJetzt ist $e^{-1}\\cdot e^{-(t-1)}=e^{-t}$. Das vereinfacht zu\n\n$$u_1(t)\\left[(t-1)-\\tfrac12(t-1)^2\\right]e^{-t}.$$"
+       "text": "${e^{-s}}$ heißt: bei ${t=1}$ einschalten und **jedes** $t$ durch ${t-1}$ ersetzen, auch das im Exponenten. Dazu kommt der Faktor ${e^{-1}}$:\n\n$$e^{-1}u_1(t)\\left[(t-1)-\\tfrac12(t-1)^2\\right]e^{-(t-1)}$$\n\nJetzt ist ${e^{-1}\\cdot e^{-(t-1)}=e^{-t}}$. Das vereinfacht zu\n\n$$u_1(t)\\left[(t-1)-\\tfrac12(t-1)^2\\right]e^{-t}.$$"
       },
       {
        "titel": "b) Probe",
-       "text": "$x(0)=1$ stimmt. Für $t<1$ ist $x=(1-t)e^{-t}$, $\\;x'=(t-2)e^{-t}$ und $\\int_0^tx\\,d\\tau=t\\,e^{-t}$. Summe $x'+2x+\\int$:\n\n$$(t-2+2-2t+t)\\,e^{-t}=0$$\n\nPasst, denn vor $t=1$ ist die rechte Seite null."
+       "text": "${x(0)=1}$ stimmt. Für ${t<1}$ ist ${x=(1-t)e^{-t}}$, ${\\;x'=(t-2)e^{-t}}$ und ${\\int_0^tx\\,d\\tau=t\\,e^{-t}}$. Summe ${x'+2x+\\int}$:\n\n$$(t-2+2-2t+t)\\,e^{-t}=0$$\n\nPasst, denn vor ${t=1}$ ist die rechte Seite null."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | $sX-1$ und $\\frac Xs$ | 1 |\n| | $u_1(t)e^{-t}$ mit Faktor $e^{-1}$ | 1 |\n| | ausgeklammert, $(s+1)^2$ erkannt | 1 |\n| | $X(s)$ | 1 |\n| b) | Zähler zerlegt | 1 |\n| | erster Term | 1 |\n| | dreifacher Pol mit $\\frac{t^2}2$ | 1 |\n| | Verschiebung in jedem $t$ | 1 |\n| | Endergebnis | 1 |\n\n**Folgefehler:** Fehlt $e^{-1}$, kostet das 1 Punkt, der Rest zählt weiter. Dann steht am Ende $e^{-(t-1)}$ statt $e^{-t}$. Wer $\\frac Xs$ nicht kennt, kann die Gleichung einmal ableiten. Dabei entsteht rechts aber ein $\\delta_1$. Einfacher ist es, die Regel $1*f\\to\\frac Fs$ aufs Blatt zu schreiben.\n\n**Zeit:** etwa 13 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | ${sX-1}$ und $\\frac Xs$ | 1 |\n| | ${u_1(t)e^{-t}}$ mit Faktor ${e^{-1}}$ | 1 |\n| | ausgeklammert, ${(s+1)^2}$ erkannt | 1 |\n| | $X(s)$ | 1 |\n| b) | Zähler zerlegt | 1 |\n| | erster Term | 1 |\n| | dreifacher Pol mit $\\frac{t^2}2$ | 1 |\n| | Verschiebung in jedem $t$ | 1 |\n| | Endergebnis | 1 |\n\n**Folgefehler:** Fehlt ${e^{-1}}$, kostet das 1 Punkt, der Rest zählt weiter. Dann steht am Ende ${e^{-(t-1)}}$ statt ${e^{-t}}$. Wer $\\frac Xs$ nicht kennt, kann die Gleichung einmal ableiten. Dabei entsteht rechts aber ein $\\delta_1$. Einfacher ist es, die Regel ${1*f\\to\\frac Fs}$ aufs Blatt zu schreiben.\n\n**Zeit:** etwa 13 min."
       },
       {
        "titel": "Wenn das nicht ging",
@@ -2308,7 +2308,7 @@
     {
      "stufe": 3,
      "spielart": "Wärmeleitung, die langsam einschläft",
-     "aufgabe": "Gegeben sei für $0\\le x\\le\\pi$ und $t\\ge0$ die partielle Differentialgleichung\n\n$$u_t(x,t)=e^{-t}\\,u_{xx}(x,t)$$\n\nmit den Randbedingungen $u(0,t)=u(\\pi,t)=0$ für alle $t\\ge0$.\n\na) Bestimmen Sie alle nicht trivialen Lösungen der Gestalt $u(x,t)=X(x)\\,T(t)$, welche die Randbedingungen erfüllen. Sie dürfen verwenden, dass dafür $X''/X$ negativ sein muss. (6 P)\n\nb) Bestimmen Sie die Lösung mit $u(x,0)=3\\sin x+4\\sin x\\cos x$. (3 P)\n\nc) Wogegen strebt diese Lösung für $t\\to\\infty$? (1 P)",
+     "aufgabe": "Gegeben sei für ${0\\le x\\le\\pi}$ und $t\\ge0$ die partielle Differentialgleichung\n\n$$u_t(x,t)=e^{-t}\\,u_{xx}(x,t)$$\n\nmit den Randbedingungen ${u(0,t)=u(\\pi,t)=0}$ für alle $t\\ge0$.\n\na) Bestimmen Sie alle nicht trivialen Lösungen der Gestalt ${u(x,t)=X(x)\\,T(t)}$, welche die Randbedingungen erfüllen. Sie dürfen verwenden, dass dafür $X''/X$ negativ sein muss. (6 P)\n\nb) Bestimmen Sie die Lösung mit der folgenden Anfangsbedingung. (3 P)\n\n$$u(x,0)=3\\sin x+4\\sin x\\cos x$$\n\nc) Wogegen strebt diese Lösung für ${t\\to\\infty}$? (1 P)",
      "ergebnis": "a) $$u_n(x,t)=c_n\\,e^{n^2e^{-t}}\\sin(nx),\\quad n=1,2,3,\\dots$$\n\nmit $c_n\\neq0$\n\nb) $$\\begin{aligned}u(x,t)={}&3\\,e^{e^{-t}-1}\\sin x\\\\&+2\\,e^{4e^{-t}-4}\\sin2x\\end{aligned}$$\n\nc) gegen $3e^{-1}\\sin x+2e^{-4}\\sin2x$, also **nicht** gegen 0",
      "loesung": [
       {
@@ -2317,35 +2317,35 @@
       },
       {
        "titel": "a) Trennen",
-       "text": "$XT'=e^{-t}X''T$. Durch $e^{-t}XT$ teilen, damit $e^{-t}$ auf die $t$-Seite kommt:\n\n$$\\frac{T'(t)}{e^{-t}\\,T(t)}=\\frac{X''(x)}{X(x)}$$\n\n„Links steht nur $t$, rechts nur $x$, also sind beide Seiten konstant.“ Laut Aufgabe ist die Konstante negativ, nenne sie $-\\omega^2$ mit $\\omega>0$."
+       "text": "${XT'=e^{-t}X''T}$. Durch ${e^{-t}XT}$ teilen, damit ${e^{-t}}$ auf die $t$-Seite kommt:\n\n$$\\frac{T'(t)}{e^{-t}\\,T(t)}=\\frac{X''(x)}{X(x)}$$\n\n„Links steht nur $t$, rechts nur $x$, also sind beide Seiten konstant.“ Laut Aufgabe ist die Konstante negativ, nenne sie ${-\\omega^2}$ mit ${\\omega>0}$."
       },
       {
        "titel": "a) X mit Randbedingungen",
-       "text": "$X''=-\\omega^2X$ hat die Lösungen $X=a\\cos\\omega x+b\\sin\\omega x$.\n\n- $X(0)=0$: $a=0$\n- $X(\\pi)=0$: $b\\sin\\omega\\pi=0$. Für $b\\neq0$ muss $\\omega\\pi=n\\pi$ sein, also $\\omega=n$ mit $n=1,2,3,\\dots$\n\n$$X_n=\\sin(nx)$$"
+       "text": "${X''=-\\omega^2X}$ hat die Lösungen ${X=a\\cos\\omega x+b\\sin\\omega x}$.\n\n- ${X(0)=0}$: ${a=0}$\n- ${X(\\pi)=0}$: ${b\\sin\\omega\\pi=0}$. Für $b\\neq0$ muss ${\\omega\\pi=n\\pi}$ sein, also ${\\omega=n}$ mit ${n=1,2,3,\\dots}$\n\n$$X_n=\\sin(nx)$$"
       },
       {
        "titel": "a) T: e-Funktion im Exponenten",
-       "text": "$$T'=-n^2e^{-t}\\,T$$\n\nStammfunktion von $-n^2e^{-t}$ ist $+n^2e^{-t}$. Sie kommt in den Exponenten:\n\n$$T_n=c_n\\,e^{n^2e^{-t}}$$\n\nNicht $e^{-n^2t}$: Das wäre die Lösung ohne den Faktor $e^{-t}$."
+       "text": "$$T'=-n^2e^{-t}\\,T$$\n\nStammfunktion von ${-n^2e^{-t}}$ ist ${+n^2e^{-t}}$. Sie kommt in den Exponenten:\n\n$$T_n=c_n\\,e^{n^2e^{-t}}$$\n\nNicht ${e^{-n^2t}}$: Das wäre die Lösung ohne den Faktor ${e^{-t}}$."
       },
       {
        "titel": "b) Anfangsbedingung umformen",
-       "text": "$\\sin x\\cos x$ ist keine der Funktionen $\\sin nx$. Mit $2\\sin x\\cos x=\\sin2x$ wird\n\n$$u(x,0)=3\\sin x+2\\sin2x.$$\n\nEs kommen also nur $n=1$ und $n=2$ vor."
+       "text": "$\\sin x\\cos x$ ist keine der Funktionen $\\sin nx$. Mit ${2\\sin x\\cos x=\\sin2x}$ wird\n\n$$u(x,0)=3\\sin x+2\\sin2x.$$\n\nEs kommen also nur ${n=1}$ und ${n=2}$ vor."
       },
       {
        "titel": "b) Konstanten: T(0) ist nicht 1",
-       "text": "Bei $t=0$ ist $e^{n^2e^{0}}=e^{n^2}$. Deshalb:\n\n- $n=1$: $c_1\\,e^{1}=3$, also $c_1=3e^{-1}$\n- $n=2$: $c_2\\,e^{4}=2$, also $c_2=2e^{-4}$\n\nDie PDE ist linear und homogen, die Randwerte sind null. Also darf man addieren:\n\n$$u=3\\,e^{e^{-t}-1}\\sin x+2\\,e^{4e^{-t}-4}\\sin2x$$"
+       "text": "Bei ${t=0}$ ist ${e^{n^2e^{0}}=e^{n^2}}$. Deshalb:\n\n- ${n=1}$: ${c_1\\,e^{1}=3}$, also ${c_1=3e^{-1}}$\n- ${n=2}$: ${c_2\\,e^{4}=2}$, also ${c_2=2e^{-4}}$\n\nDie PDE ist linear und homogen, die Randwerte sind null. Also darf man addieren:\n\n$$u=3\\,e^{e^{-t}-1}\\sin x+2\\,e^{4e^{-t}-4}\\sin2x$$"
       },
       {
        "titel": "c) Grenzwert",
-       "text": "Für $t\\to\\infty$ geht $e^{-t}\\to0$. In den Exponenten bleiben $-1$ und $-4$:\n\n$$u\\to3e^{-1}\\sin x+2e^{-4}\\sin2x$$\n\nBei der normalen Wärmeleitung $u_t=u_{xx}$ ginge alles gegen 0. Hier wird der Ausgleich immer langsamer, weil der Faktor $e^{-t}$ verschwindet. Das Profil friert ein, bevor es null ist."
+       "text": "Für ${t\\to\\infty}$ geht ${e^{-t}\\to0}$. In den Exponenten bleiben ${-1}$ und ${-4}$:\n\n$$u\\to3e^{-1}\\sin x+2e^{-4}\\sin2x$$\n\nBei der normalen Wärmeleitung ${u_t=u_{xx}}$ ginge alles gegen 0. Hier wird der Ausgleich immer langsamer, weil der Faktor ${e^{-t}}$ verschwindet. Das Profil friert ein, bevor es null ist."
       },
       {
        "titel": "Bewertung",
-       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | eingesetzt und getrennt | 1 |\n| | „beide Seiten konstant“ | 1 |\n| | $X$ mit cos und sin | 1 |\n| | Randwerte, $\\omega=n$ | 1 |\n| | $T$ mit $n^2e^{-t}$ im Exponenten | 2 |\n| b) | $\\sin x\\cos x$ umgeformt | 1 |\n| | Faktoren $e^{-1}$ und $e^{-4}$ | 1 |\n| | Summe | 1 |\n| c) | Grenzwert mit Begründung | 1 |\n\n**Folgefehler:** Wer $T=e^{-n^2t}$ hat, verliert die 2 Punkte für $T$. In b) gibt es dann noch das Umformen und die Summe, der Punkt für $e^{-1}$ und $e^{-4}$ fällt weg. **Ohne a)** bekommst du in b) trotzdem 1 Punkt für das Umformen mit $\\sin2x$.\n\n**Zeit:** etwa 13 min."
+       "text": "| Teil | Punkte wofür | P |\n|---|---|---|\n| a) | eingesetzt und getrennt | 1 |\n| | „beide Seiten konstant“ | 1 |\n| | $X$ mit cos und sin | 1 |\n| | Randwerte, ${\\omega=n}$ | 1 |\n| | $T$ mit ${n^2e^{-t}}$ im Exponenten | 2 |\n| b) | $\\sin x\\cos x$ umgeformt | 1 |\n| | Faktoren ${e^{-1}}$ und ${e^{-4}}$ | 1 |\n| | Summe | 1 |\n| c) | Grenzwert mit Begründung | 1 |\n\n**Folgefehler:** Wer ${T=e^{-n^2t}}$ hat, verliert die 2 Punkte für $T$. In b) gibt es dann noch das Umformen und die Summe, der Punkt für ${e^{-1}}$ und ${e^{-4}}$ fällt weg. **Ohne a)** bekommst du in b) trotzdem 1 Punkt für das Umformen mit $\\sin2x$.\n\n**Zeit:** etwa 13 min."
       },
       {
        "titel": "Wenn das nicht ging",
-       "text": "- **Aufgaben:** „Partielle DGL, Produktansatz“ (DK13), „Verknüpfte Aufgaben“ (DK16), „Linear 1. Ordnung, Substitution“ (DK06)\n- **Rezept:** „Partielle DGL: Produktansatz“ (DR36), „e-Funktion: alle Rechenregeln“ (DR24), „Linear 1. Ordnung, Substitution“ (DR27)\n- **Karten:** „Zusammenhänge“ DV26; „Formeln“ DF02; „Welcher Ansatz passt?“ DA36"
+       "text": "- **Aufgaben:** „Partielle DGL, Produktansatz“ (DK13), „Verknüpfte Aufgaben“ (DK16), „Linear 1. Ordnung, Substitution“ (DK06)\n- **Rezept:** „Partielle DGL: Produktansatz“ (DR36), „e-Funktion: alle Rechenregeln“ (DR24), „Linear 1. Ordnung, Substitution“ (DR27)\n- **Karten:** „Zusammenhänge“ DV26; „Formeln“ DF02; „Welcher Ansatz?“ DA36"
       }
      ]
     }

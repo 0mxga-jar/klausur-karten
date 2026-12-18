@@ -2,11 +2,12 @@
  "art": "tests",
  "id": "thermo-tests",
  "name": "Probeklausuren",
- "reihenfolge": 1,
+ "reihenfolge": 60,
  "tests": [
   {
    "id": "TT1",
    "titel": "Wie SoSe 2024",
+   "gruppe": "Ganze Klausur",
    "minuten": 165,
    "hinweis": "Gas im Kolben, Tank, Wärmepumpe. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
    "slots": [
@@ -26,6 +27,7 @@
       "TG01",
       "TG02",
       "TG03",
+      "TG04",
       "TG05",
       "TG06",
       "TG07",
@@ -65,7 +67,13 @@
       "TG14",
       "TG15",
       "TG16",
-      "TG17"
+      "TG17",
+      "TG18",
+      "TG19",
+      "TG20",
+      "TG21",
+      "TG22",
+      "TG23"
      ],
      "punkte": 1
     },
@@ -83,17 +91,6 @@
     {
      "typen": [
       "TQ03"
-     ],
-     "punkte": 1,
-     "stufe": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "typen": [
-      "TQ04"
      ],
      "punkte": 1,
      "stufe": [
@@ -165,7 +162,10 @@
       "TG39",
       "TG40",
       "TG41",
-      "TG42"
+      "TG42",
+      "TG43",
+      "TG44",
+      "TG45"
      ],
      "punkte": 1
     },
@@ -237,6 +237,18 @@
      ]
     },
     {
+     "karten": [
+      "TV03",
+      "TV14",
+      "TV17",
+      "TV19",
+      "TV20",
+      "TV25",
+      "TX29"
+     ],
+     "punkte": 1
+    },
+    {
      "typen": [
       "TK01"
      ],
@@ -248,7 +260,8 @@
     {
      "typen": [
       "TK06",
-      "TK07"
+      "TK07",
+      "TK22"
      ],
      "punkte": 20,
      "stufe": [
@@ -264,14 +277,14 @@
       2
      ]
     }
-   ],
-   "gruppe": "Ganze Klausur"
+   ]
   },
   {
    "id": "TT2",
    "titel": "Wie TUB 2019/20",
+   "gruppe": "Ganze Klausur",
    "minuten": 165,
-   "hinweis": "Motor oder Verdichter, Tank mit Entnahme, Wärmepumpe. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
+   "hinweis": "Motor oder Verdichter, Tank mit Entnahme, Wärmepumpe mit Exergie oder Umbau. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
    "slots": [
     {
      "typen": [
@@ -289,6 +302,7 @@
       "TG01",
       "TG02",
       "TG03",
+      "TG04",
       "TG05",
       "TG06",
       "TG07",
@@ -328,7 +342,13 @@
       "TG14",
       "TG15",
       "TG16",
-      "TG17"
+      "TG17",
+      "TG18",
+      "TG19",
+      "TG20",
+      "TG21",
+      "TG22",
+      "TG23"
      ],
      "punkte": 1
     },
@@ -346,17 +366,6 @@
     {
      "typen": [
       "TQ03"
-     ],
-     "punkte": 1,
-     "stufe": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "typen": [
-      "TQ04"
      ],
      "punkte": 1,
      "stufe": [
@@ -428,7 +437,10 @@
       "TG39",
       "TG40",
       "TG41",
-      "TG42"
+      "TG42",
+      "TG43",
+      "TG44",
+      "TG45"
      ],
      "punkte": 1
     },
@@ -500,18 +512,33 @@
      ]
     },
     {
+     "karten": [
+      "TV03",
+      "TV14",
+      "TV17",
+      "TV19",
+      "TV20",
+      "TV25",
+      "TX29"
+     ],
+     "punkte": 1
+    },
+    {
      "typen": [
       "TK02",
       "TK03"
      ],
      "punkte": 15,
      "stufe": [
-      2
+      2,
+      3
      ]
     },
     {
      "typen": [
-      "TK07"
+      "TK07",
+      "TK07",
+      "TK22"
      ],
      "punkte": 20,
      "stufe": [
@@ -520,21 +547,25 @@
     },
     {
      "typen": [
-      "TK12"
+      "TK12",
+      "TK12",
+      "TK12",
+      "TK13"
      ],
      "punkte": 25,
      "stufe": [
-      2
+      2,
+      3
      ]
     }
-   ],
-   "gruppe": "Ganze Klausur"
+   ]
   },
   {
    "id": "TT3",
    "titel": "Mit Dampfkraft",
+   "gruppe": "Ganze Klausur",
    "minuten": 165,
-   "hinweis": "Wie die älteren Klausuren: Kreisprozess ist ein Kraftwerk. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
+   "hinweis": "Wie die älteren Klausuren: Der Kreisprozess ist ein Kraftwerk. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
    "slots": [
     {
      "typen": [
@@ -552,6 +583,7 @@
       "TG01",
       "TG02",
       "TG03",
+      "TG04",
       "TG05",
       "TG06",
       "TG07",
@@ -609,17 +641,6 @@
     {
      "typen": [
       "TQ03"
-     ],
-     "punkte": 1,
-     "stufe": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "typen": [
-      "TQ04"
      ],
      "punkte": 1,
      "stufe": [
@@ -692,7 +713,10 @@
       "TG39",
       "TG40",
       "TG41",
-      "TG42"
+      "TG42",
+      "TG43",
+      "TG44",
+      "TG45"
      ],
      "punkte": 1
     },
@@ -745,7 +769,8 @@
       "TZ01",
       "TZ23",
       "TZ24",
-      "TZ30"
+      "TZ30",
+      "TZ31"
      ],
      "punkte": 1
     },
@@ -759,6 +784,18 @@
       2,
       3
      ]
+    },
+    {
+     "karten": [
+      "TV03",
+      "TV14",
+      "TV17",
+      "TV19",
+      "TV20",
+      "TV25",
+      "TX29"
+     ],
+     "punkte": 1
     },
     {
      "typen": [
@@ -784,6 +821,7 @@
     {
      "typen": [
       "TK09",
+      "TK09",
       "TK10",
       "TK11"
      ],
@@ -792,12 +830,12 @@
       2
      ]
     }
-   ],
-   "gruppe": "Ganze Klausur"
+   ]
   },
   {
    "id": "TT4",
    "titel": "Schwerer als echt",
+   "gruppe": "Ganze Klausur",
    "minuten": 165,
    "hinweis": "Alles auf Stufe 3. 2 A4-Blätter handschriftlich, Taschenrechner. 80 Punkte, rund 2 min je Punkt.",
    "slots": [
@@ -817,6 +855,7 @@
       "TG01",
       "TG02",
       "TG03",
+      "TG04",
       "TG05",
       "TG06",
       "TG07",
@@ -856,7 +895,13 @@
       "TG14",
       "TG15",
       "TG16",
-      "TG17"
+      "TG17",
+      "TG18",
+      "TG19",
+      "TG20",
+      "TG21",
+      "TG22",
+      "TG23"
      ],
      "punkte": 1
     },
@@ -874,17 +919,6 @@
     {
      "typen": [
       "TQ03"
-     ],
-     "punkte": 1,
-     "stufe": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "typen": [
-      "TQ04"
      ],
      "punkte": 1,
      "stufe": [
@@ -956,7 +990,10 @@
       "TG39",
       "TG40",
       "TG41",
-      "TG42"
+      "TG42",
+      "TG43",
+      "TG44",
+      "TG45"
      ],
      "punkte": 1
     },
@@ -1026,6 +1063,18 @@
       2,
       3
      ]
+    },
+    {
+     "karten": [
+      "TV03",
+      "TV14",
+      "TV17",
+      "TV19",
+      "TV20",
+      "TV25",
+      "TX29"
+     ],
+     "punkte": 1
     },
     {
      "typen": [
@@ -1045,7 +1094,8 @@
      "typen": [
       "TK06",
       "TK07",
-      "TK08"
+      "TK08",
+      "TK22"
      ],
      "punkte": 20,
      "stufe": [
@@ -1054,21 +1104,24 @@
     },
     {
      "typen": [
-      "TK11",
       "TK12",
-      "TK13"
+      "TK12",
+      "TK12",
+      "TK13",
+      "TK13",
+      "TK11"
      ],
      "punkte": 25,
      "stufe": [
       3
      ]
     }
-   ],
-   "gruppe": "Ganze Klausur"
+   ]
   },
   {
    "id": "TT5",
    "titel": "Nur Kurzfragen",
+   "gruppe": "Einzelne Teile",
    "minuten": 25,
    "hinweis": "20 Fragen, je 1 Punkt. Nur vollständig richtige Antworten zählen.",
    "slots": [
@@ -1088,6 +1141,7 @@
       "TG01",
       "TG02",
       "TG03",
+      "TG04",
       "TG05",
       "TG06",
       "TG07",
@@ -1127,7 +1181,13 @@
       "TG14",
       "TG15",
       "TG16",
-      "TG17"
+      "TG17",
+      "TG18",
+      "TG19",
+      "TG20",
+      "TG21",
+      "TG22",
+      "TG23"
      ],
      "punkte": 1
     },
@@ -1145,17 +1205,6 @@
     {
      "typen": [
       "TQ03"
-     ],
-     "punkte": 1,
-     "stufe": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "typen": [
-      "TQ04"
      ],
      "punkte": 1,
      "stufe": [
@@ -1227,7 +1276,10 @@
       "TG39",
       "TG40",
       "TG41",
-      "TG42"
+      "TG42",
+      "TG43",
+      "TG44",
+      "TG45"
      ],
      "punkte": 1
     },
@@ -1297,20 +1349,35 @@
       2,
       3
      ]
+    },
+    {
+     "karten": [
+      "TV03",
+      "TV14",
+      "TV17",
+      "TV19",
+      "TV20",
+      "TV25",
+      "TX29"
+     ],
+     "punkte": 1
     }
-   ],
-   "gruppe": "Einzelne Teile"
+   ]
   },
   {
    "id": "TT6",
    "titel": "Nur ideales Gas",
+   "gruppe": "Einzelne Teile",
    "minuten": 30,
    "hinweis": "2 A4-Blätter handschriftlich, Taschenrechner",
    "slots": [
     {
      "typen": [
       "TK01",
+      "TK01",
       "TK02",
+      "TK02",
+      "TK03",
       "TK03",
       "TK04",
       "TK05"
@@ -1321,20 +1388,23 @@
       3
      ]
     }
-   ],
-   "gruppe": "Einzelne Teile"
+   ]
   },
   {
    "id": "TT7",
    "titel": "Nur Behälter",
+   "gruppe": "Einzelne Teile",
    "minuten": 40,
    "hinweis": "2 A4-Blätter handschriftlich, Taschenrechner",
    "slots": [
     {
      "typen": [
       "TK06",
+      "TK06",
       "TK07",
-      "TK08"
+      "TK07",
+      "TK08",
+      "TK22"
      ],
      "punkte": 20,
      "stufe": [
@@ -1342,22 +1412,25 @@
       3
      ]
     }
-   ],
-   "gruppe": "Einzelne Teile"
+   ]
   },
   {
    "id": "TT8",
    "titel": "Nur Kreisprozess",
+   "gruppe": "Einzelne Teile",
    "minuten": 50,
-   "hinweis": "2 A4-Blätter handschriftlich, Taschenrechner",
+   "hinweis": "Meist Wärmepumpe oder Kältemaschine. 2 A4-Blätter handschriftlich, Taschenrechner",
    "slots": [
     {
      "typen": [
-      "TK09",
-      "TK10",
-      "TK11",
       "TK12",
-      "TK13"
+      "TK12",
+      "TK12",
+      "TK12",
+      "TK13",
+      "TK13",
+      "TK09",
+      "TK10"
      ],
      "punkte": 25,
      "stufe": [
@@ -1365,8 +1438,68 @@
       3
      ]
     }
-   ],
-   "gruppe": "Einzelne Teile"
+   ]
+  },
+  {
+   "id": "TT9",
+   "titel": "Nur Dampfkraft",
+   "gruppe": "Einzelne Teile",
+   "minuten": 50,
+   "hinweis": "2 A4-Blätter handschriftlich, Taschenrechner",
+   "slots": [
+    {
+     "typen": [
+      "TK09",
+      "TK09",
+      "TK10",
+      "TK11"
+     ],
+     "punkte": 25,
+     "stufe": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TT10",
+   "titel": "Nur Diagramme",
+   "gruppe": "Einzelne Teile",
+   "minuten": 35,
+   "hinweis": "Einmal zeichnen, zweimal Fehler finden. Papier und Bleistift.",
+   "slots": [
+    {
+     "typen": [
+      "TK20"
+     ],
+     "punkte": 10,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TK21"
+     ],
+     "punkte": 5,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "TK21"
+     ],
+     "punkte": 5,
+     "stufe": [
+      2,
+      3
+     ]
+    }
+   ]
   }
  ]
 }

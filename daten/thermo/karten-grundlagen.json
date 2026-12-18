@@ -375,7 +375,7 @@
   },
   {
    "id": "TG29",
-   "gruppe": "Exergie und Wirkungsgrade",
+   "gruppe": "Exergie, Wirkungsgrade",
    "frage": "Was ist Exergie? Welche Energien sind reine Exergie?",
    "antwort": "**Exergie ist der Teil der Energie, der gegenüber der Umgebung noch Arbeit leisten kann. Der Rest heißt Anergie.**\n\n**Reine Exergie:** elektrische, mechanische, kinetische und potentielle Energie. Sie lassen sich im Prinzip ganz ineinander umwandeln.\n\n**Nur zum Teil Exergie:** Wärme, innere Energie, Enthalpie.\n\n**Null Exergie:** alles, was mit der Umgebung im Gleichgewicht ist. Luft bei 20 °C und 1 bar enthält viel Energie, aber man kann nichts damit anfangen.\n\n**Keine Erhaltungsgröße:** Exergie geht bei jedem echten Vorgang verloren und wird nie erzeugt.",
    "pflicht": [
@@ -389,7 +389,7 @@
   },
   {
    "id": "TG30",
-   "gruppe": "Exergie und Wirkungsgrade",
+   "gruppe": "Exergie, Wirkungsgrade",
    "frage": "Wie groß ist die Exergie von Wärme bei der Temperatur $T$?",
    "antwort": "$$\\dot E_Q=\\left(1-\\frac{T_a}{T}\\right)\\dot Q$$\n\nDer Faktor ist der Carnot-Wirkungsgrad zwischen $T$ und Umgebung, alles in Kelvin.\n\n**Beispiele mit $T_a=293$ K:**\n\n- Wärme bei 293 K: 0 %\n- Heizkörper 333 K: 12 %\n- Dampf 773 K: 62 %\n\n**Unter Umgebungstemperatur** wird der Faktor negativ. Das heißt: Wenn man bei $T<T_a$ Wärme **entzieht**, steckt man Exergie hinein. Deshalb steht bei Kälte der Betrag.\n\nÄndert sich die Temperatur unterwegs, nimmst du statt $T$ die Mitteltemperatur $T_m$.",
    "pflicht": [
@@ -403,7 +403,7 @@
   },
   {
    "id": "TG31",
-   "gruppe": "Exergie und Wirkungsgrade",
+   "gruppe": "Exergie, Wirkungsgrade",
    "frage": "Wie hängen Exergieverlust und Entropie zusammen?",
    "antwort": "$$\\dot E_V=T_a\\,\\dot S_{irr}$$\n\n**Jeder Exergieverlust ist erzeugte Entropie mal Umgebungstemperatur.** Mehr gibt es dazu nicht.\n\n**Adiabate Bauteile mit einem Strom** (Drossel, Verdichter, Turbine):\n\n$$\\dot E_V=\\dot m\\,T_a\\,(s_2-s_1)$$\n\n**Beispiel:** $\\dot m=0{,}05$ kg/s, $\\Delta s=0{,}03$ kJ/(kg K), $T_a=283$ K gibt 0,42 kW.\n\n**Energie geht dabei nicht verloren.** Sie ist nur weniger wert. Bei der Drossel bleibt $h$ gleich, und trotzdem ist Exergie weg.",
    "fehler": [
@@ -414,7 +414,7 @@
   },
   {
    "id": "TG32",
-   "gruppe": "Exergie und Wirkungsgrade",
+   "gruppe": "Exergie, Wirkungsgrade",
    "frage": "Warum ist eine Elektroheizung exergetisch schlecht, obwohl aus 1 kWh Strom 1 kWh Wärme wird?",
    "antwort": "**Weil reine Exergie zu Wärme nahe Umgebungstemperatur wird. Und die ist fast wertlos.**\n\n**Rechnung:** Raum 20 °C, draußen 0 °C. Aus 1 kWh Strom (100 % Exergie) wird Wärme mit\n\n$$1-\\frac{273}{293}=6{,}8\\,\\%$$\n\nExergie. Der Rest ist verloren.\n\n**Energetisch** ist der Wirkungsgrad 100 %, **exergetisch** rund 7 %.\n\n**Besser:** eine Wärmepumpe. Sie nimmt den Strom, um Umgebungswärme hochzuheben, und liefert aus 1 kWh Strom 3 bis 5 kWh Wärme.\n\n**Fußbodenheizung** braucht weniger Exergie als alte Heizkörper, weil die Wärme bei kleinerer Temperatur ankommt.",
    "fehler": [
@@ -424,7 +424,7 @@
   },
   {
    "id": "TG33",
-   "gruppe": "Exergie und Wirkungsgrade",
+   "gruppe": "Exergie, Wirkungsgrade",
    "frage": "Was ist der thermische Wirkungsgrad, und was ist die Obergrenze?",
    "antwort": "$$\\eta_{th}=\\frac{|P_{Nutz}|}{\\dot Q_{zu}}\\le1-\\frac{T_{min}}{T_{max}}$$\n\nNutzen durch Aufwand. Die Grenze ist der Carnot-Wirkungsgrad, für **jede** Wärmekraftmaschine, egal mit welchem Stoff.\n\n**Beispiel:** 10 kW Wärme bei 600 K, Abwärme bei 300 K. Höchstens $1-\\frac{300}{600}=50\\,\\%$, also 5 kW Leistung und **mindestens 5 kW Abwärme**.\n\n**Mehr Wirkungsgrad bekommst du** durch heißer zuführen oder kälter abgeben.\n\n**Warum nie 100 %?** Die Wärme bringt Entropie mit. Die muss wieder hinaus, und das geht nur mit Abwärme.",
    "pflicht": [
@@ -439,7 +439,7 @@
   },
   {
    "id": "TG34",
-   "gruppe": "Exergie und Wirkungsgrade",
+   "gruppe": "Exergie, Wirkungsgrade",
    "frage": "1000 kW kommen bei 1000 K hinein, 200 kW gehen bei 400 K hinaus. Ist diese Kraftmaschine möglich?",
    "antwort": "**Nein.**\n\n**Weg 1, Wirkungsgrad:** $\\eta=\\frac{1000-200}{1000}=0{,}8$. Erlaubt sind höchstens $1-\\frac{400}{1000}=0{,}6$.\n\n**Weg 2, Entropie:**\n\n$$\\dot S_{irr}=-\\frac{1000}{1000}+\\frac{200}{400}=-0{,}5\\ \\tfrac{\\mathrm{kW}}{\\mathrm K}<0$$\n\nNegativ, also unmöglich.\n\n**Mindestens nötige Abwärme:** Mit der Wärme kommt $1$ kW/K Entropie herein. Bei 400 K nimmt jedes Kilowatt Abwärme $\\frac1{400}$ kW/K mit. Es müssen also 400 kW hinaus.\n\nDer 1. Hauptsatz ist erfüllt: 800 kW Arbeit + 200 kW Wärme = 1000 kW. Er allein reicht als Prüfung nicht.",
    "fehler": [
@@ -449,7 +449,7 @@
   },
   {
    "id": "TG35",
-   "gruppe": "Exergie und Wirkungsgrade",
+   "gruppe": "Exergie, Wirkungsgrade",
    "frage": "Warum ist $\\eta_{ex}$ bei einem Kraftwerk größer als $\\eta_{th}$?",
    "antwort": "**Der Nutzen ist derselbe, aber der Aufwand wird fairer gezählt: nur die Exergie der Wärme statt der ganzen Wärme.**\n\n$$\\eta_{th}=\\frac{|P|}{\\dot Q_{zu}}\\qquad \\eta_{ex}=\\frac{|P|}{\\left(1-\\frac{T_a}{T_m}\\right)\\dot Q_{zu}}$$\n\nDer Nenner rechts ist kleiner, also ist $\\eta_{ex}$ größer.\n\n**Beispiel:** $\\eta_{th}=0{,}36$, $T_m=527$ K, $T_a=293$ K. Der Klammerfaktor ist 0,444, also $\\eta_{ex}=0{,}81$.\n\n**Bedeutung:** $\\eta_{th}$ fragt „Wie viel Wärme wurde zu Arbeit?“. $\\eta_{ex}$ fragt „Wie nah bin ich am Bestmöglichen?“. Nur $\\eta_{ex}$ könnte theoretisch 100 % sein.",
    "fehler": [
@@ -459,7 +459,7 @@
   },
   {
    "id": "TG36",
-   "gruppe": "Exergie und Wirkungsgrade",
+   "gruppe": "Exergie, Wirkungsgrade",
    "frage": "Definiere $\\eta_{sV}$ und $\\eta_{sT}$. Warum sind die Brüche verschieden herum?",
    "antwort": "$$\\eta_{sV}=\\frac{h_{2s}-h_1}{h_2-h_1}\\qquad \\eta_{sT}=\\frac{h_2-h_1}{h_{2s}-h_1}$$\n\n![Verdichter und Turbine im h,s-Diagramm](img/TG-eta-s.svg)\n\n**Warum verschieden?** Verglichen wird real mit ideal beim **gleichen Enddruck**, und der Wert soll unter 1 liegen.\n\n- Der Verdichter braucht real **mehr**: ideal oben, real unten.\n- Die Turbine liefert real **weniger**: real oben, ideal unten.\n\n**In beiden Fällen** liegt der echte Zustand 2 weiter rechts ($s$ größer) und höher ($h$ größer) als 2s. Reibung macht warm.",
    "pflicht": [
@@ -473,7 +473,7 @@
   },
   {
    "id": "TG37",
-   "gruppe": "Reale Stoffe",
+   "gruppe": "Nassdampf und Behälter",
    "frage": "Skizziere das $p,T$- und das $p,v$-Diagramm. Wo ist das Nassdampfgebiet?",
    "antwort": "![Phasendiagramme](img/TG-phasen.svg)\n\n**Im $p,T$-Diagramm ist das Nassdampfgebiet nur eine Linie** (die Dampfdruckkurve), im $p,v$-Diagramm eine Fläche. Beim Tripelpunkt ist es genauso: links ein Punkt, rechts eine Linie.\n\n**Warum?** Siedende Flüssigkeit und Sattdampf haben dasselbe $p$ und $T$, aber ganz verschiedene $v$.\n\n**Namen der Übergänge:** schmelzen/erstarren, verdampfen/kondensieren, sublimieren/desublimieren.\n\nIm $p,v$-Bild gilt: links Siedelinie ($x=0$), rechts Taulinie ($x=1$), oben treffen sie sich im kritischen Punkt.",
    "fehler": [
@@ -483,7 +483,7 @@
   },
   {
    "id": "TG38",
-   "gruppe": "Reale Stoffe",
+   "gruppe": "Nassdampf und Behälter",
    "frage": "Du kennst im Nassdampfgebiet $p$ und $T$. Kannst du $v$ ausrechnen?",
    "antwort": "**Nein. $p$ und $T$ sind dort gekoppelt und zählen nur als eine Angabe.**\n\nEs fehlt, wie viel schon verdampft ist, also der **Dampfgehalt**\n\n$$x=\\frac{m''}{m'+m''}$$\n\n$x=0$: siedende Flüssigkeit, $x=1$: Sattdampf.\n\n**Mit $x$ geht alles:** $v=v'+x\\,(v''-v')$, genauso für $u$, $h$ und $s$.\n\n**Andersherum:** Kennst du $T$ und **eine** weitere Größe ($v$, $h$, $s$ oder $u$), bekommst du $x$.\n\n**Typisch Klausur:** Tank mit $V$ und $m$ bei 20 °C. $p$ steht in der Tabelle, $v=V/m$, daraus $x$.",
    "pflicht": [
@@ -497,7 +497,7 @@
   },
   {
    "id": "TG39",
-   "gruppe": "Reale Stoffe",
+   "gruppe": "Nassdampf und Behälter",
    "frage": "Ist $x=0{,}1$ dasselbe wie „10 % des Tanks sind Dampf“?",
    "antwort": "**Nein. $x$ ist ein Massenanteil. Im Volumen ist der Dampf viel größer, weil er leicht ist.**\n\n$$x=\\frac{m''}m\\qquad \\omega=\\frac{V''}V$$\n\n**Beispiel Propan bei 20 °C:** $\\rho'=500$, $\\rho''=18{,}1$ kg/m³. Bei $x=0{,}1$ füllt der Dampf 75 % des Volumens.\n\n**Merke, welche Größe wohin gehört:**\n\n- $x$ mittelt alles „pro kg“: $v,\\ u,\\ h,\\ s$\n- $\\omega$ mittelt die Dichte: $\\rho=\\rho'+\\omega\\,(\\rho''-\\rho')$\n\nDie Füllhöhe im Tank kommt aus $\\omega$, nie aus $x$.",
    "fehler": [
@@ -508,7 +508,7 @@
   },
   {
    "id": "TG40",
-   "gruppe": "Reale Stoffe",
+   "gruppe": "Nassdampf und Behälter",
    "frage": "Was passiert mit der Verdampfungsenthalpie bei steigendem Druck? Was ist am kritischen Punkt?",
    "antwort": "**$\\Delta h_v=h''-h'$ wird kleiner und ist am kritischen Punkt null.**\n\n**Wasser:** bei 1 bar 2257 kJ/kg, bei 100 bar 1317, bei 220,6 bar 0.\n\n**Warum?** Mit steigendem Druck wird der Dampf dichter, die Flüssigkeit lockerer. Die beiden werden sich immer ähnlicher, es gibt weniger zu trennen.\n\n**Am kritischen Punkt** sind $\\rho'=\\rho''$, $h'=h''$, $s'=s''$. Die kritische Isotherme hat dort im $p,v$-Diagramm eine waagerechte Tangente.\n\n**Oberhalb** ($T>T_c$ und $p>p_c$, überkritisch) gibt es kein Sieden mehr, nur noch ein gleitendes Dichterwerden.",
    "fehler": [
@@ -518,7 +518,7 @@
   },
   {
    "id": "TG41",
-   "gruppe": "Reale Stoffe",
+   "gruppe": "Nassdampf und Behälter",
    "frage": "Ein starrer, zweiphasiger Tank wird erwärmt. Was bleibt gleich, und wo endet es?",
    "antwort": "**Gleich bleibt die mittlere Dichte $\\rho=\\frac mV$, sonst nichts.** Auch $x$ ändert sich.\n\n![Zwei Tanks im T,ρ-Diagramm](img/TG-behaelter.svg)\n\n**Wo es endet, entscheidet der Vergleich mit $\\rho_c$:**\n\n- $\\rho>\\rho_c$ (gut gefüllt): endet an der Siedelinie, **alles wird flüssig**\n- $\\rho<\\rho_c$ (fast leer): endet an der Taulinie, alles wird Dampf\n- $\\rho=\\rho_c$: kritischer Punkt\n\nDanach ist der Tank einphasig. Bei vollem Tank steigt der Druck ab da extrem steil.\n\n**Temperatur dafür:** In der Tabelle suchen, wo $\\rho'(T)=\\rho$ (oder $\\rho''(T)=\\rho$) ist.",
    "pflicht": [
@@ -532,7 +532,7 @@
   },
   {
    "id": "TG42",
-   "gruppe": "Reale Stoffe",
+   "gruppe": "Nassdampf und Behälter",
    "frage": "Drossel: Was bleibt gleich? Was sagt der Joule-Thomson-Koeffizient?",
    "antwort": "**Die Enthalpie bleibt gleich, $h_2=h_1$. Die Entropie steigt immer.**\n\n$$\\mu=\\left(\\frac{\\partial T}{\\partial p}\\right)_h$$\n\n- **Ideales Gas:** $\\mu=0$, $T$ bleibt gleich.\n- **$\\mu>0$:** kühlt beim Drosseln ab. Bei Raumtemperatur der Normalfall (Luft, CO₂, Kältemittel).\n- **$\\mu<0$:** wird wärmer. Bei Raumtemperatur sind das H₂, He und Ne.\n\n**Im Nassdampfgebiet** fällt $T$ zwangsläufig mit dem Druck, weil beide gekoppelt sind. Ein Teil der Flüssigkeit verdampft und kühlt den Rest. Genau das braucht die Wärmepumpe.",
    "pflicht": [
@@ -546,7 +546,7 @@
   },
   {
    "id": "TG43",
-   "gruppe": "Reale Stoffe",
+   "gruppe": "Nassdampf und Behälter",
    "frage": "Was bedeuten $a$ und $b$ bei van der Waals, und was $B$ und $C$ in der Virialgleichung?",
    "antwort": "**Van der Waals:**\n\n$$\\left(p+\\frac a{v^2}\\right)(v-b)=RT$$\n\n- $a$: Anziehung zwischen den Molekülen (senkt den Druck auf die Wand)\n- $b$: Eigenvolumen der Moleküle (weniger freier Platz)\n\n**Virialgleichung:** $z=\\frac{pv}{RT}=1+\\frac Bv+\\frac C{v^2}+\\dots$\n\n- $B$: Wechselwirkung zwischen zwei Teilchen\n- $C$: zwischen drei Teilchen\n\nMit $a=b=0$ oder $B=C=0$ bleibt das ideale Gas.\n\n**Korrespondenzprinzip:** Bezogen auf ihre kritischen Werte ($\\frac T{T_c}$, $\\frac p{p_c}$) verhalten sich viele Stoffe fast gleich.",
    "fehler": [
@@ -556,7 +556,7 @@
   },
   {
    "id": "TG44",
-   "gruppe": "Reale Stoffe",
+   "gruppe": "Nassdampf und Behälter",
    "frage": "Was ist eine Fundamentalgleichung? Und was ist an $\\ln p$ über $\\frac1T$ besonders?",
    "antwort": "**Eine Fundamentalgleichung enthält alles über den Stoff. Alle anderen Größen folgen durch Ableiten.**\n\n$$u(s,v)\\quad h(s,p)\\quad f(T,v)\\quad g(T,p)$$\n\n**Beispiele:** $\\left(\\frac{\\partial u}{\\partial s}\\right)_v=T$, $\\left(\\frac{\\partial h}{\\partial s}\\right)_p=T$, $\\left(\\frac{\\partial g}{\\partial p}\\right)_T=v$. Das Guggenheim-Schema ist nur eine Merkhilfe für diese Ableitungen.\n\nAus $\\left(\\frac{\\partial h}{\\partial s}\\right)_p=T$ folgt: Im $h,s$-Diagramm ist die Steigung der Isobare die Temperatur.\n\n**Dampfdruck (Clausius-Clapeyron):** $\\ln p$ über $\\frac1T$ ist fast eine Gerade mit Steigung $-\\frac{\\Delta h_v}{R}$. Aus zwei Punkten bekommst du also $\\Delta h_v$.",
    "fehler": [
@@ -566,7 +566,7 @@
   },
   {
    "id": "TG45",
-   "gruppe": "Reale Stoffe",
+   "gruppe": "Nassdampf und Behälter",
    "frage": "Mischungen und Phasenregel: Was musst du für die Kurzfragen wissen?",
    "antwort": "**Phasenregel:** $F=N+2-P$ ($N$ Stoffe, $P$ Phasen, $F$ frei wählbare Größen)\n\n- Reinstoff einphasig: 2, zweiphasig: 1, Tripelpunkt: 0\n- Zweistoffgemisch zweiphasig: 2, also siedet es bei festem Druck über einen **Temperaturbereich** (Ausnahme Azeotrop)\n\n**Mischung idealer Gase:**\n\n- Partialdruck $p_i=\\psi_i\\,p$ ($\\psi$ Molanteil, gleich dem Volumenanteil)\n- Bei gleichem $T$ und $p$ zusammengelassen: $U,\\ H,\\ V$ addieren sich einfach, $S$ steigt, $G$ und $F$ sinken\n\n$$\\Delta S=-n\\,R_m\\sum\\psi_i\\ln\\psi_i$$\n\n- Zwei gleiche Gase im gleichen Zustand: $\\Delta S=0$",
    "fehler": [
