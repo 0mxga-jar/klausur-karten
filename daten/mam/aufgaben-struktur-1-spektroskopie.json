@@ -4090,7 +4090,7 @@
      "stufe": 2,
      "spielart": "Cyclohexan-H: tt aus ax–ax und ax–eq",
      "aufgabe": "Bromcyclohexan bei tiefer Temperatur: Der Ring klappt nicht mehr um, das Br steht äquatorial, H-1 (am C–Br) also **axial**. Signal bei 3,97 ppm, Messfrequenz 400 MHz.\n\n![Sesselform von Bromcyclohexan mit axialem H-1, äquatorialem Br und den vier Nachbar-H](img/struktur-1-vh07-mol.svg)\n\nFaustwerte: J(ax–ax) = 11,5 Hz, J(ax–eq) = 4,0 Hz, J(eq–eq) = 3 Hz.\n\na) Multiplizität, J, I und Anzahl der Nachbarspins für H-1\n\nb) Lage und Höhe aller Linien in Hz\n\nc) Ein kleiner Teil der Moleküle hat das Br axial und H-1 **äquatorial** (4,79 ppm). Wie sieht dieses Signal aus, und woran unterscheidest du die beiden sofort?",
-     "ergebnis": "a) tt: 11,5 Hz (2 Nachbarn) und 4,0 Hz (2 Nachbarn), I = ½. b) 9 Linien von 1603,5 bis 1572,5 Hz, 1:2:1:2:4:2:1:2:1. c) schmales Signal, nur kleine J, 12 bis 14 Hz breit statt 31 Hz",
+     "ergebnis": "a) tt: 11,5 Hz (2 Nachbarn) und 4,0 Hz (2 Nachbarn), I = ½. b) 9 Linien von 1603,5 bis 1572,5 Hz, 1:2:1:2:4:2:1:2:1. c) schmales Signal, nur kleine J, etwa 14 Hz breit statt 31 Hz",
      "loesung": [
       {
        "titel": "a) Nachbarn sammeln",
@@ -4110,11 +4110,11 @@
       },
       {
        "titel": "c) Das äquatoriale H",
-       "text": "Steht H-1 äquatorial, gibt es kein H, das ihm mit 180° gegenübersteht. Alle vier Nachbarn haben einen Winkel um 60°: zwei eq–ax (4 Hz) und zwei eq–eq (3 Hz). Weil beide J fast gleich sind, sieht man ein schmales, quintettähnliches Signal. Gesamtbreite etwa 2 · 4 + 2 · 3 = 14 Hz.\n\nMit einem gemittelten J von 3,1 Hz:\n\n![Vorhergesagtes Signal des äquatorialen H: schmales Quintett](img/struktur-1-vh07e.svg)"
+       "text": "Steht H-1 äquatorial, gibt es kein H, das ihm mit 180° gegenübersteht. Alle vier Nachbarn haben einen Winkel um 60°: zwei eq–ax (4 Hz) und zwei eq–eq (3 Hz). Weil beide J fast gleich sind, sieht man ein schmales, quintettähnliches Signal. Gesamtbreite etwa 2 · 4 + 2 · 3 = 14 Hz.\n\nMit einem gemittelten J von 3,5 Hz:\n\n![Vorhergesagtes Signal des äquatorialen H: schmales Quintett](img/struktur-1-vh07e.svg)"
       },
       {
        "titel": "c) Woran erkennst du es?",
-       "text": "An der **Breite**. Axiales H: 2 · 11,5 + 2 · 4,0 = **31 Hz**. Äquatoriales H: rund **12 bis 14 Hz**. Merksatz: **Breit = axial, schmal = äquatorial.** Dafür musst du das Multiplett nicht einmal auflösen."
+       "text": "An der **Breite**. Axiales H: 2 · 11,5 + 2 · 4,0 = **31 Hz**. Äquatoriales H: rund **14 Hz**. Merksatz: **Breit = axial, schmal = äquatorial.** Dafür musst du das Multiplett nicht einmal auflösen."
       },
       {
        "titel": "Welche Themen hier zusammenkommen",

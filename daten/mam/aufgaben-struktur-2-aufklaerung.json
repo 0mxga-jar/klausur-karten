@@ -717,7 +717,7 @@
      "stufe": 2,
      "spielart": "HMBC mit Störpunkten (¹J-Rest)",
      "aufgabe": "HMBC einer Verbindung C₇H₁₂O₃ in CDCl₃. A und B sind zwei C=O (A ein Keton, B ein Ester). D und F sind CH₂, E ist ein CH₃, G das CH₃ einer Ethylgruppe.\n\n![H,C-HMBC, Konturplot](img/struktur-2-n08-ahmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-n08-ahmbcz.svg)\n\nDas HSQC gibt 1–C, 2–D, 3–F, 4–E, 5–G.\n\na) Lies alle Kreuzpeaks ab.\n\nb) Zwei Punkte sind Störungen. Welche, und woran erkennst du sie?\n\nc) Welcher einzelne Punkt zeigt, welches CH₂ neben dem Keton sitzt?\n\nRichtzeit 7 min. Werte gerundet, Spektrum modelliert.",
-     "ergebnis": "b) Die zwei Punkte links und rechts von Signal 4 in Zeile E (¹J-Rest). c) 4 → D: D sitzt neben dem Keton",
+     "ergebnis": "b) Die zwei Punkte links und rechts von Signal 4 in Zeile E (¹J-Rest). c) 4 → D (genauso gut 2 → E): D sitzt neben dem Keton",
      "loesung": [
       {
        "titel": "a) Reihenfolge beim Ablesen",
@@ -733,7 +733,7 @@
       },
       {
        "titel": "c) Der entscheidende Punkt",
-       "text": "4 (2,19) → A (206,7) und D (37,9): Das CH₃ hängt am Keton und sieht über drei Bindungen (H–C–C(=O)–**C**) das CH₂ auf der anderen Seite. Also sitzt D (37,9) neben dem Keton, F (28,0) neben dem Ester.\n\nDie Signale 2 und 3 helfen nicht: Beide sehen **beide** C=O."
+       "text": "4 (2,19) → A (206,7) und D (37,9): Das CH₃ hängt am Keton und sieht über drei Bindungen (H–C–C(=O)–**C**) das CH₂ auf der anderen Seite. Also sitzt D (37,9) neben dem Keton, F (28,0) neben dem Ester.\n\n**Genauso gut ist der Punkt 2 → E:** Signal 2 sitzt laut HSQC an D und sieht das CH₃ des Ketons (E), Signal 3 sieht es nicht. Auch diese Antwort ist richtig.\n\nDie Punkte zu A und B helfen dagegen nicht: Die Signale 2 und 3 sehen **beide** C=O."
       },
       {
        "titel": "Typischer Fehler",

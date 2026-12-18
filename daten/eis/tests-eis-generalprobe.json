@@ -66,7 +66,8 @@
    "titel": "Generalprobe A, Teil 2",
    "gruppe": "Generalprobe",
    "minuten": 90,
-   "hinweis": "So schwer wie SoSe 2025. 52 Punkte. Erlaubt: Taschenrechner, dein eigenes A4-Blatt (beidseitig) und der 4-seitige Klausuranhang. Etwa 1,7 min je Punkt. Fehlt dir ein Zwischenwert, nimm den Zwischeneinstieg.",
+   "anhang": "EZ54",
+   "hinweis": "So schwer wie SoSe 2025. 52 Punkte. Erlaubt: Taschenrechner, dein eigenes A4-Blatt (beidseitig) und der 4-seitige Klausuranhang (Formeln und Tabellen zur Kurzzeit- und Langzeitlösung). Etwa 1,7 min je Punkt. Fehlt dir ein Zwischenwert, nimm den Zwischeneinstieg.",
    "slots": [
     {
      "typen": [
@@ -156,7 +157,8 @@
    "titel": "Generalprobe B, Teil 2",
    "gruppe": "Generalprobe",
    "minuten": 90,
-   "hinweis": "Spürbar schwerer als SoSe 2025. Unter 50 % ist hier noch kein Grund zur Panik, schau dir an, woran es lag. 52 Punkte. Erlaubt: Taschenrechner, dein eigenes A4-Blatt (beidseitig) und der 4-seitige Klausuranhang. Etwa 1,7 min je Punkt. Fehlt dir ein Zwischenwert, nimm den Zwischeneinstieg.",
+   "anhang": "EZ54",
+   "hinweis": "Spürbar schwerer als SoSe 2025. Unter 50 % ist hier noch kein Grund zur Panik, schau dir an, woran es lag. 52 Punkte. Erlaubt: Taschenrechner, dein eigenes A4-Blatt (beidseitig) und der 4-seitige Klausuranhang (Formeln und Tabellen zur Kurzzeit- und Langzeitlösung). Etwa 1,7 min je Punkt. Fehlt dir ein Zwischenwert, nimm den Zwischeneinstieg.",
    "slots": [
     {
      "typen": [
@@ -246,7 +248,8 @@
    "titel": "Generalprobe C, Teil 2",
    "gruppe": "Generalprobe",
    "minuten": 90,
-   "hinweis": "Etwas schwerer als SoSe 2025, mit anderen Themen. 52 Punkte. Erlaubt: Taschenrechner, dein eigenes A4-Blatt (beidseitig) und der 4-seitige Klausuranhang. Etwa 1,7 min je Punkt. Fehlt dir ein Zwischenwert, nimm den Zwischeneinstieg.",
+   "anhang": "EZ54",
+   "hinweis": "Etwas schwerer als SoSe 2025, mit anderen Themen. 52 Punkte. Erlaubt: Taschenrechner, dein eigenes A4-Blatt (beidseitig) und der 4-seitige Klausuranhang (Formeln und Tabellen zur Kurzzeit- und Langzeitlösung). Etwa 1,7 min je Punkt. Fehlt dir ein Zwischenwert, nimm den Zwischeneinstieg.",
    "slots": [
     {
      "typen": [
