@@ -183,7 +183,7 @@
       },
       {
        "titel": "d) Halbunendlich?",
-       "text": "Geprüft wird an der Stammmitte, $x=D/2=0{,}25$ m:\n\n$$\\xi=\\frac{0{,}25}{2\\sqrt{1{,}87\\cdot10^{-7}\\cdot300}}=17$$\n\nGrößer als 1,8, also erfc ≈ 0: Die Mitte hat noch nichts gemerkt. Annahme erfüllt."
+       "text": "Geprüft wird an der Stammmitte, $x=D/2=0{,}25$ m:\n\n$$\\xi=\\frac{0{,}25}{2\\sqrt{1{,}87\\cdot10^{-7}\\cdot300}}=17$$\n\nWeit größer als nötig (ebene Wand: ξ > 1,8; runder Stamm: etwa ξ > 2,3, weil die Wärme von allen Seiten zur Mitte läuft). erfc ≈ 0: Die Mitte hat noch nichts gemerkt. Annahme erfüllt."
       },
       {
        "titel": "Punkte und typische Fehler",
@@ -996,7 +996,7 @@
       },
       {
        "titel": "Oberfläche nach 30 s",
-       "text": "Jetzt ist $t^+$ mit $\\lambda/\\alpha$ gebildet, Gl. (5):\n\n$$\\frac\\lambda\\alpha=0{,}00150\\,\\mathrm{m}$$\n\n$$t^+=\\frac{1{,}29\\cdot10^{-7}\\cdot30}{(0{,}00150)^2}=1{,}71$$\n\n$\\sqrt{t^+}=1{,}309$, Tabelle 1 (Seite 3), Zeile 1,30: erfc = 0,06599.\n\n$$\\vartheta^+=1-e^{1{,}71}\\cdot0{,}06599=0{,}634$$\n\n$$\\begin{aligned}\\vartheta_R&=\\vartheta_0+\\vartheta^+(\\vartheta_U-\\vartheta_0)=8+0{,}634\\cdot92\\\\&=\\underline{66\\,\\mathrm{°C}}\\end{aligned}$$\n\nÜber 62 °C: Die Klöße halten."
+       "text": "Jetzt ist $t^+$ mit $\\lambda/\\alpha$ gebildet, Gl. (5):\n\n$$\\frac\\lambda\\alpha=0{,}00150\\,\\mathrm{m}$$\n\n$$t^+=\\frac{1{,}29\\cdot10^{-7}\\cdot30}{(0{,}00150)^2}=1{,}71$$\n\n$\\sqrt{t^+}=1{,}309$, Tabelle 1 (Seite 3), Zeile 1,30: erfc = 0,06599.\n\n$$\\vartheta^+=1-e^{1{,}71}\\cdot0{,}06599=0{,}634$$\n\n$$\\begin{aligned}\\vartheta_R&=\\vartheta_0+\\vartheta^+(\\vartheta_U-\\vartheta_0)=8+0{,}634\\cdot92\\\\&=\\underline{66\\,\\mathrm{°C}}\\end{aligned}$$\n\nÜber 62 °C: Die Klöße halten. (Gl. (3) gilt für eine ebene Oberfläche. Die Krümmung der Kugel lässt den Rand etwas schneller warm werden, genau gerechnet sind es rund 69 °C. Die Aussage bleibt also richtig.)"
       },
       {
        "titel": "c) Garzeit: Langzeitlösung",

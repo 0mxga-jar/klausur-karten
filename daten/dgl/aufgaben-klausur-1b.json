@@ -422,6 +422,34 @@
        "text": "Hier spielen zusammen: quadratische Gleichung in $e^x$, EES, Trennung der Veränderlichen, Logarithmus.\n\n- $G$ ist überall glatt, trotzdem leben die Lösungen nur auf einem endlichen Intervall. Der EES verspricht Eindeutigkeit, aber keine Lösung für alle $t$.\n- $\\ln(1-t^2)$ nicht in $\\ln 1-\\ln t^2$ zerlegen.\n- Die Konstante **vor** dem Logarithmieren bestimmen, das ist viel kürzer."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Löst auch 3x₁ oder x₁ − x₂ die DGL?",
+     "aufgabe": "$f$ ist eine stetige Funktion auf $\\mathbb{R}$, mehr ist nicht bekannt. $x_1$ und $x_2$ sind zwei verschiedene Lösungen von\n\n$$x''+f(t)\\,x'+e^{-t}x=2\\cos t.$$\n\n$y$ ist eine Lösung der zugehörigen homogenen DGL.\n\na) Welche dieser Funktionen lösen die gegebene DGL? Begründe jeweils. (4 P)\n\ni) $3x_1$\n\nii) $x_1+y$\n\niii) $x_1-x_2$\n\niv) $\\frac12(x_1+x_2)$\n\nb) Für welche Zahlen $\\alpha$, $\\beta$ löst $\\alpha x_1+\\beta x_2$ die gegebene DGL? (1 P)\n\nc) Es gilt $x_1(0)=1$, $x_2(0)=3$ und $x_1'(0)=x_2'(0)=0$. Baue daraus die Lösung der gegebenen DGL mit $x(0)=0$, $x'(0)=0$. (2 P)",
+     "ergebnis": "a) i) nein (rechts steht dann $6\\cos t$) · ii) ja · iii) nein (löst die homogene DGL) · iv) ja\n\nb) genau für $\\alpha+\\beta=1$\n\nc) $x=\\frac32x_1-\\frac12x_2$",
+     "loesung": [
+      {
+       "titel": "a) Ein Werkzeug für alle vier Fälle",
+       "text": "$f$ ist unbekannt, ausrechnen kannst du $x_1$ und $x_2$ also nicht. Musst du auch nicht. Nenne die linke Seite\n\n$$L[x]=x''+f(t)\\,x'+e^{-t}x.$$\n\nSie ist **linear**: Summen darf man einzeln einsetzen, Zahlen darf man davor ziehen. $L[\\alpha x_1+\\beta x_2]=\\alpha L[x_1]+\\beta L[x_2]$.\n\nBekannt ist $L[x_1]=L[x_2]=2\\cos t$ und $L[y]=0$. Jetzt nur noch einsetzen und schauen, ob $2\\cos t$ herauskommt."
+      },
+      {
+       "titel": "a) Die vier Funktionen",
+       "text": "i) $L[3x_1]=3\\cdot2\\cos t=6\\cos t$. Verlangt ist $2\\cos t$: **nein**.\n\nii) $L[x_1+y]=2\\cos t+0$. **Ja.** Homogenes dazuzählen ändert die rechte Seite nicht.\n\niii) $L[x_1-x_2]=2\\cos t-2\\cos t=0$. **Nein**, aber $x_1-x_2$ löst die homogene DGL.\n\niv) $L\\left[\\frac12(x_1+x_2)\\right]=\\frac12(2\\cos t+2\\cos t)=2\\cos t$. **Ja**, obwohl $x_1+x_2$ allein nicht geht."
+      },
+      {
+       "titel": "b) Das Muster dahinter",
+       "text": "$$L[\\alpha x_1+\\beta x_2]=(\\alpha+\\beta)\\cdot2\\cos t$$\n\nDas ist genau dann gleich $2\\cos t$, wenn $\\alpha+\\beta=1$ ist (denn $\\cos t$ ist nicht überall null).\n\nKontrolle mit a): Bei iv) ist $\\frac12+\\frac12=1$, bei iii) $1-1=0$, bei i) ist die Summe $3$."
+      },
+      {
+       "titel": "c) Zwei Bedingungen, zwei Zahlen",
+       "text": "Ansatz $x=\\alpha x_1+\\beta x_2$. Damit $x$ die DGL löst, muss $\\alpha+\\beta=1$ sein. Aus $x(0)=0$ folgt\n\n$$\\alpha\\cdot1+\\beta\\cdot3=0.$$\n\nErste Gleichung von der zweiten abziehen: $2\\beta=-1$, also $\\beta=-\\frac12$ und $\\alpha=\\frac32$.\n\n$$x=\\tfrac32x_1-\\tfrac12x_2$$\n\n$x'(0)=\\frac32\\cdot0-\\frac12\\cdot0=0$ stimmt von selbst. Nach dem Existenz- und Eindeutigkeitssatz für lineare DGL ist das die **einzige** Lösung mit diesen Anfangswerten."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Die Frage „Löst ein Vielfaches auch?“ war schon Klausur-Teilaufgabe. Punkte gibt es nur für das Einsetzen, nicht für „ja“ oder „nein“.\n\n- Superposition ohne Nachdenken anwenden. Sie gilt nur für **homogene** lineare DGL.\n- Bei iii) „löst die DGL nicht“ schreiben und aufhören. Dass die Differenz homogen löst, ist die Hälfte der Antwort.\n- $f$ ausrechnen oder raten wollen. Dass $f$ unbekannt ist, ist Absicht."
+      }
+     ]
     }
    ]
   },
@@ -863,6 +891,74 @@
        "text": "- Beim zweiten partiellen Integrieren die Rollen **nicht** tauschen. Sonst kommst du bei $0=0$ heraus.\n- Das $-J$ muss auf die linke Seite, dann durch $2$ teilen.\n- Alternative, sobald der Ansatz der rechten Seite dran war: $x_p=A\\cos t+B\\sin t$ einsetzen."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Bernoulli: Substitution selbst finden",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'=x-e^{2t}x^3,\\qquad x(0)=1.$$\n\n*Hinweis:* Es ist eine Bernoulli-DGL.\n\na) Wähle eine passende Substitution und leite damit eine lineare DGL her. (3 P)\n\nb) Löse das Anfangswertproblem. (5 P)\n\nc) Gib das maximale Intervall an. Welche Lösung der DGL geht durch die Substitution verloren? (2 P)",
+     "ergebnis": "a) $u=x^{-2}$ gibt $u'=-2u+2e^{2t}$, $u(0)=1$\n\nb) $x(t)=\\dfrac{1}{\\sqrt{\\frac12e^{2t}+\\frac12e^{-2t}}}=\\dfrac{1}{\\sqrt{\\cosh 2t}}$\n\nc) ganz $\\mathbb{R}$; verloren geht $x\\equiv0$",
+     "loesung": [
+      {
+       "titel": "a) Substitution finden",
+       "text": "Bernoulli heißt $x'=a(t)\\,x+b(t)\\,x^n$. Hier ist $a=1$, $b=-e^{2t}$ und $n=3$. Die Substitution ist immer\n\n$$u=x^{1-n},\\qquad\\text{hier }u=x^{-2}=\\frac1{x^2}.$$\n\n**Warum gerade dieser Exponent?** Teile die DGL durch $x^3$:\n\n$$x^{-3}x'=x^{-2}-e^{2t}$$\n\nRechts steht $x^{-2}$, und links steht bis auf einen Faktor die Ableitung davon. Deshalb wird in $u=x^{-2}$ alles linear."
+      },
+      {
+       "titel": "a) Umrechnen",
+       "text": "Kettenregel:\n\n$$\\begin{aligned}u'&=-2x^{-3}\\,x'\\\\&=-2x^{-3}\\left(x-e^{2t}x^3\\right)\\\\&=-2x^{-2}+2e^{2t}\\\\&=-2u+2e^{2t}\\end{aligned}$$\n\nStartwert mitnehmen: $u(0)=\\frac1{1^2}=1$."
+      },
+      {
+       "titel": "b) Lineare DGL lösen",
+       "text": "Homogen: $u_h=C\\,e^{-2t}$. Variation der Konstanten mit $A(t)=-2t$:\n\n$$C'(t)=2e^{2t}\\cdot e^{2t}=2e^{4t}\\;\\Rightarrow\\;C(t)=\\tfrac12e^{4t}+C$$\n\nAchtung, hier werden zwei e-Funktionen **malgenommen**, die Exponenten addieren sich: $2t+2t=4t$.\n\n$$u(t)=\\left(\\tfrac12e^{4t}+C\\right)e^{-2t}=\\tfrac12e^{2t}+C\\,e^{-2t}$$\n\n$u(0)=\\frac12+C=1$, also $C=\\frac12$."
+      },
+      {
+       "titel": "b) Zurück zu x",
+       "text": "$$u(t)=\\tfrac12\\left(e^{2t}+e^{-2t}\\right)=\\cosh 2t$$\n\nAus $u=\\frac1{x^2}$ folgt $x=\\pm\\frac1{\\sqrt u}$. Wegen $x(0)=1>0$ gilt das Pluszeichen:\n\n$$x(t)=\\frac1{\\sqrt{\\cosh 2t}}$$\n\nDie Schreibweise mit $\\cosh$ ist kein Muss. $\\frac12e^{2t}+\\frac12e^{-2t}$ unter der Wurzel ist genauso richtig."
+      },
+      {
+       "titel": "c) Intervall und verlorene Lösung",
+       "text": "Beide e-Funktionen sind positiv, also ist $u(t)>0$ für jedes $t$. Wurzel und Nenner machen nie Ärger: maximales Intervall $\\mathbb{R}$.\n\n$u=x^{-2}$ setzt $x\\neq0$ voraus. $x\\equiv0$ löst die DGL aber auch ($0=0-0$). Diese Lösung fehlt in der Formel. Für unseren Startwert ist das egal, denn nach dem Eindeutigkeitssatz berühren sich Lösungen nicht."
+      },
+      {
+       "titel": "Probe",
+       "text": "Aus $x=u^{-1/2}$ folgt\n\n$$x'=-\\tfrac12u^{-3/2}u'=-\\tfrac12u^{-3/2}\\left(-2u+2e^{2t}\\right)$$\n\nAusmultipliziert: $u^{-1/2}-e^{2t}u^{-3/2}=x-e^{2t}x^3$. Stimmt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Bernoulli, Variation der Konstanten, Potenzregeln der e-Funktion.\n\n- $u=x^{n-1}=x^2$ nehmen. Das Vorzeichen im Exponenten ist entscheidend: $1-n$.\n- Den Faktor $1-n=-2$ nur vor einen der beiden Terme schreiben.\n- $e^{2t}\\cdot e^{2t}=e^{4t^2}$ oder $=e^{2t}$. Exponenten werden addiert.\n- Auf dem Formelblatt steht die Kurzform $u'=(1-n)(a\\,u+b)$. Wer sie benutzt, sollte sie hinschreiben."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Parameter im Exponenten: woher das t kommt",
+     "aufgabe": "Für jede reelle Zahl $\\alpha$ betrachten wir\n\n$$x'+2x=e^{\\alpha t},\\qquad x(0)=0.$$\n\na) Löse das Problem für $\\alpha\\neq-2$. (4 P)\n\nb) Löse es für $\\alpha=-2$. (2 P)\n\nc) Zeige: Für $\\alpha\\to-2$ geht die Lösung aus a) bei festem $t$ in die Lösung aus b) über. (2 P)\n\nd) Für welche $\\alpha$ gilt $x(t)\\to0$ für $t\\to\\infty$? (2 P)",
+     "ergebnis": "a) $x(t)=\\dfrac{e^{\\alpha t}-e^{-2t}}{\\alpha+2}$\n\nb) $x(t)=t\\,e^{-2t}$\n\nc) siehe Lösungsweg (Grenzwert $\\frac{e^{ht}-1}{h}\\to t$)\n\nd) genau für $\\alpha<0$, auch für $\\alpha=-2$",
+     "loesung": [
+      {
+       "titel": "a) Homogen und Variation der Konstanten",
+       "text": "$\\alpha$ ist eine feste Zahl und wird mitgeschleppt. Homogen: $x_h=C\\,e^{-2t}$. Variation der Konstanten:\n\n$$C'(t)=e^{\\alpha t}\\cdot e^{2t}=e^{(\\alpha+2)t}$$\n\nBeim Malnehmen werden die Exponenten addiert und $t$ wird ausgeklammert."
+      },
+      {
+       "titel": "a) Integrieren, aber nur für α ≠ −2",
+       "text": "$$C(t)=\\frac{1}{\\alpha+2}\\,e^{(\\alpha+2)t}+C$$\n\nHier wird durch $\\alpha+2$ geteilt. **Genau deshalb** steht in der Aufgabe $\\alpha\\neq-2$.\n\n$$x(t)=\\frac{e^{(\\alpha+2)t}}{\\alpha+2}\\,e^{-2t}+C\\,e^{-2t}=\\frac{e^{\\alpha t}}{\\alpha+2}+C\\,e^{-2t}$$\n\n$x(0)=0$ gibt $C=-\\frac1{\\alpha+2}$:\n\n$$x(t)=\\frac{e^{\\alpha t}-e^{-2t}}{\\alpha+2}$$"
+      },
+      {
+       "titel": "b) Der Sonderfall",
+       "text": "Für $\\alpha=-2$ ist $C'(t)=e^{0}=1$. Das Integral von $1$ ist $t$, keine e-Funktion:\n\n$$x(t)=(t+C)\\,e^{-2t}$$\n\n$x(0)=C=0$, also $x(t)=t\\,e^{-2t}$.\n\nDas ist **Resonanz**: Die Störung $e^{-2t}$ löst schon die homogene DGL."
+      },
+      {
+       "titel": "c) Grenzwert",
+       "text": "Setze $h=\\alpha+2$, also $\\alpha=h-2$. Dann ist $e^{\\alpha t}=e^{ht}e^{-2t}$ und\n\n$$x(t)=e^{-2t}\\cdot\\frac{e^{ht}-1}{h}.$$\n\nFür $h\\to0$ ist das ein Bruch „$\\frac00$“. L'Hospital, nach $h$ abgeleitet ($t$ ist fest):\n\n$$\\lim_{h\\to0}\\frac{e^{ht}-1}{h}=\\lim_{h\\to0}\\frac{t\\,e^{ht}}{1}=t$$\n\nAlso $x(t)\\to t\\,e^{-2t}$. Der Faktor $t$ bei Resonanz ist kein Trick, sondern das, was übrig bleibt, wenn zwei e-Funktionen fast gleich werden."
+      },
+      {
+       "titel": "d) Langzeitverhalten",
+       "text": "$e^{-2t}\\to0$ immer. Es kommt auf $e^{\\alpha t}$ an:\n\n- $\\alpha<0$, $\\alpha\\neq-2$: $e^{\\alpha t}\\to0$, also $x\\to0$.\n- $\\alpha=-2$: $t\\,e^{-2t}\\to0$, denn die e-Funktion ist stärker als $t$.\n- $\\alpha=0$: $x\\to\\frac12$.\n- $\\alpha>0$: $x\\to\\infty$.\n\nAlso genau für $\\alpha<0$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: lineare DGL, Parameter, Potenzregeln, Resonanz, Grenzwert.\n\n- $e^{\\alpha t}\\cdot e^{2t}=e^{2\\alpha t}$. Malnehmen heißt **addieren**: $\\alpha t+2t=(\\alpha+2)t$.\n- $\\int e^{(\\alpha+2)t}dt=e^{(\\alpha+2)t}$ ohne den Faktor $\\frac1{\\alpha+2}$.\n- In d) den Fall $\\alpha=-2$ vergessen oder wegen des $t$ für unbeschränkt halten.\n\nBei Aufgaben mit Parameter: Sobald du durch einen Ausdruck mit $\\alpha$ teilst, notiere sofort, wann er null ist. Das ist fast immer der gefragte Sonderfall."
+      }
+     ]
     }
    ]
   },
@@ -1248,6 +1344,74 @@
        "text": "Hier spielen zusammen: Lösungsbegriff, lineares Gleichungssystem, Wronski, Variation der Konstanten.\n\n- Die Determinante ist negativ. Das Minus beim Kehrwert nicht verlieren.\n- $a$ und $b$ sind hier **Funktionen**. Wer Zahlen sucht, findet keine.\n- Bei Systemen geht es genauso rückwärts: $A(t)=W'(t)\\,W(t)^{-1}$."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Konstante Matrix 3·I: kein t trotz doppelt",
+     "aufgabe": "Gegeben sind\n\n$$\\vec x\\,'=\\begin{pmatrix}3&0\\\\0&3\\end{pmatrix}\\vec x,\\qquad \\vec x_1=e^{3t}\\begin{pmatrix}1\\\\2\\end{pmatrix},\\quad \\vec x_2=e^{3t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}.$$\n\na) Zeige, dass $\\vec x_1$ und $\\vec x_2$ ein Fundamentalsystem bilden. (3 P)\n\nb) $3$ ist doppelter Eigenwert. Warum taucht trotzdem kein Term mit $t\\,e^{3t}$ auf? (1 P)\n\nc) Löse das Anfangswertproblem mit $\\vec x(0)=\\begin{pmatrix}4\\\\-1\\end{pmatrix}$. (1 P)",
+     "ergebnis": "a) Einsetzen, $\\det W(t)=-3e^{6t}\\neq0$, zwei Lösungen bei Dimension 2\n\nb) Jeder Vektor ist Eigenvektor, es fehlt keiner.\n\nc) $\\vec x(t)=e^{3t}\\begin{pmatrix}4\\\\-1\\end{pmatrix}$",
+     "loesung": [
+      {
+       "titel": "a) Beide einsetzen",
+       "text": "**Links** ableiten: Die e-Funktion bringt den Faktor $3$.\n\n$$\\vec x_1\\,'=3e^{3t}\\begin{pmatrix}1\\\\2\\end{pmatrix}$$\n\n**Rechts** die Matrix anwenden. $3I$ multipliziert jeden Vektor mit $3$:\n\n$$\\begin{pmatrix}3&0\\\\0&3\\end{pmatrix}e^{3t}\\begin{pmatrix}1\\\\2\\end{pmatrix}=e^{3t}\\begin{pmatrix}3\\\\6\\end{pmatrix}=3e^{3t}\\begin{pmatrix}1\\\\2\\end{pmatrix}$$\n\nGleich. Bei $\\vec x_2$ genauso: beide Seiten sind $3e^{3t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}$."
+      },
+      {
+       "titel": "a) Lineare Unabhängigkeit und Anzahl",
+       "text": "$$\\det W(t)=\\det\\begin{pmatrix}e^{3t}&e^{3t}\\\\2e^{3t}&-e^{3t}\\end{pmatrix}=-e^{6t}-2e^{6t}=-3e^{6t}$$\n\nDas ist nie null. Es hätte auch gereicht, $t=0$ einzusetzen: $\\det W(0)=-3\\neq0$.\n\n**Satz zum Hinschreiben:** „Beide sind Lösungen (eingesetzt), sie sind linear unabhängig ($\\det W(0)\\neq0$), und es sind zwei bei Dimension 2. Also ein Fundamentalsystem.“"
+      },
+      {
+       "titel": "b) Warum kein Hauptvektor?",
+       "text": "$A-3I$ ist die Nullmatrix. $(A-3I)\\vec v=\\vec0$ gilt also für **jeden** Vektor. Es gibt zwei linear unabhängige Eigenvektoren zum doppelten Eigenwert ($m_g=m_a=2$).\n\nEin Hauptvektor und damit der Faktor $t$ werden nur gebraucht, wenn Eigenvektoren **fehlen**, wie bei $\\begin{pmatrix}3&1\\\\0&3\\end{pmatrix}$."
+      },
+      {
+       "titel": "c) Anfangswertproblem ohne Gleichungssystem",
+       "text": "Weil jeder Vektor Eigenvektor ist, ist auch $\\vec x(t)=e^{3t}\\,\\vec x(0)$ eine Lösung, und der Startwert stimmt:\n\n$$\\vec x(t)=e^{3t}\\begin{pmatrix}4\\\\-1\\end{pmatrix}$$\n\nWer lieber Konstanten rechnet: $c_1+c_2=4$ und $2c_1-c_2=-1$ geben $c_1=1$, $c_2=3$, also dasselbe."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Leicht verdiente Punkte, 2018 kam so eine Teilaufgabe mit 5 P.\n\n- Nur die Determinante ausrechnen. Ohne Einsetzen ist nicht gezeigt, dass es überhaupt **Lösungen** sind.\n- „Doppelter Eigenwert, also $t\\,e^{3t}$“ automatisch hinschreiben.\n- Eigenwerte und Eigenvektoren berechnen, obwohl nur der Nachweis verlangt ist."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "e^t in der Matrix: Eigenwerte führen irre",
+     "aufgabe": "Betrachte das System\n\n$$\\vec x\\,'=\\begin{pmatrix}-1&e^{t}\\\\0&-2\\end{pmatrix}\\vec x+\\vec b(t).$$\n\na) Zeige, dass $\\vec x_1=\\begin{pmatrix}e^{-t}\\\\0\\end{pmatrix}$ und $\\vec x_2=\\begin{pmatrix}t\\,e^{-t}\\\\e^{-2t}\\end{pmatrix}$ ein Fundamentalsystem des homogenen Systems bilden. (4 P)\n\nb) Jemand rechnet: „Eigenwerte $-1$ und $-2$, zu $-2$ gehört der Eigenvektor $\\begin{pmatrix}e^t\\\\-1\\end{pmatrix}$, also ist $e^{-2t}\\begin{pmatrix}e^t\\\\-1\\end{pmatrix}$ eine Lösung.“ Prüfe das. Was ist schiefgegangen? (2 P)\n\nc) Bestimme für $\\vec b(t)=\\begin{pmatrix}0\\\\e^{-2t}\\end{pmatrix}$ eine partikuläre Lösung und löse das Anfangswertproblem mit $\\vec x(0)=\\begin{pmatrix}1\\\\1\\end{pmatrix}$. (5 P)",
+     "ergebnis": "a) Einsetzen, $\\det W=e^{-3t}\\neq0$\n\nb) Es ist keine Lösung. Die Eigenwertmethode gilt nur für **konstante** Matrizen.\n\nc) $\\vec x_p=\\begin{pmatrix}\\frac{t^2}2e^{-t}\\\\t\\,e^{-2t}\\end{pmatrix}$ und $$\\vec x(t)=\\begin{pmatrix}\\left(1+t+\\frac{t^2}2\\right)e^{-t}\\\\(1+t)\\,e^{-2t}\\end{pmatrix}$$",
+     "loesung": [
+      {
+       "titel": "a) Einsetzen",
+       "text": "**Erste Funktion:** links $\\begin{pmatrix}-e^{-t}\\\\0\\end{pmatrix}$. Rechts\n\n$$\\begin{pmatrix}-1&e^{t}\\\\0&-2\\end{pmatrix}\\begin{pmatrix}e^{-t}\\\\0\\end{pmatrix}=\\begin{pmatrix}-e^{-t}\\\\0\\end{pmatrix}$$\n\n**Zweite Funktion:** links mit Produktregel $\\begin{pmatrix}(1-t)e^{-t}\\\\-2e^{-2t}\\end{pmatrix}$. Rechts\n\n$$\\begin{pmatrix}-t\\,e^{-t}+e^{t}\\cdot e^{-2t}\\\\-2e^{-2t}\\end{pmatrix}=\\begin{pmatrix}(1-t)e^{-t}\\\\-2e^{-2t}\\end{pmatrix}$$\n\nDie entscheidende Stelle ist $e^{t}\\cdot e^{-2t}=e^{-t}$. Beide sind Lösungen."
+      },
+      {
+       "titel": "a) Wronski-Determinante",
+       "text": "$$\\det W=\\det\\begin{pmatrix}e^{-t}&t\\,e^{-t}\\\\0&e^{-2t}\\end{pmatrix}=e^{-t}\\cdot e^{-2t}=e^{-3t}$$\n\nNie null, also linear unabhängig. Zwei unabhängige Lösungen bei Dimension 2: Fundamentalsystem."
+      },
+      {
+       "titel": "b) Den falschen Kandidaten prüfen",
+       "text": "$e^{-2t}\\begin{pmatrix}e^t\\\\-1\\end{pmatrix}=\\begin{pmatrix}e^{-t}\\\\-e^{-2t}\\end{pmatrix}$. Ableiten gibt oben $-e^{-t}$. Die rechte Seite gibt oben\n\n$$-e^{-t}+e^t\\cdot\\left(-e^{-2t}\\right)=-2e^{-t}$$\n\n$-e^{-t}\\neq-2e^{-t}$, also **keine** Lösung."
+      },
+      {
+       "titel": "b) Was ist schiefgegangen?",
+       "text": "Für jedes feste $t$ ist $\\begin{pmatrix}e^t\\\\-1\\end{pmatrix}$ wirklich ein Eigenvektor. Aber er **bewegt sich mit** $t$. Beim Ableiten von $e^{\\lambda t}\\vec v(t)$ kommt nach der Produktregel ein zusätzlicher Term $e^{\\lambda t}\\vec v\\,'(t)$ dazu, der im Ansatz fehlt.\n\nRegel: Steht irgendwo in der Matrix ein $t$, sind Eigenwerte das falsche Werkzeug."
+      },
+      {
+       "titel": "c) c' bestimmen",
+       "text": "Variation der Konstanten: $W\\vec c\\,'=\\vec b$, also\n\n$$\\begin{aligned}e^{-t}c_1'+t\\,e^{-t}c_2'&=0\\\\e^{-2t}c_2'&=e^{-2t}\\end{aligned}$$\n\nVon unten nach oben: $c_2'=1$. Oben durch $e^{-t}$ teilen: $c_1'=-t\\,c_2'=-t$.\n\n$$c_1=-\\tfrac{t^2}2,\\qquad c_2=t$$\n\nWeil $W$ eine Dreiecksmatrix ist, brauchst du keine Inverse."
+      },
+      {
+       "titel": "c) Partikuläre Lösung",
+       "text": "$$\\begin{aligned}\\vec x_p&=-\\frac{t^2}2\\begin{pmatrix}e^{-t}\\\\0\\end{pmatrix}+t\\begin{pmatrix}t\\,e^{-t}\\\\e^{-2t}\\end{pmatrix}\\\\&=\\begin{pmatrix}\\frac{t^2}2e^{-t}\\\\t\\,e^{-2t}\\end{pmatrix}\\end{aligned}$$\n\nProbe oben: links $\\left(t-\\frac{t^2}2\\right)e^{-t}$, rechts $-\\frac{t^2}2e^{-t}+e^t\\cdot t\\,e^{-2t}$. Gleich."
+      },
+      {
+       "titel": "c) Anfangswerte",
+       "text": "$\\vec x_p(0)=\\vec0$, also muss die homogene Lösung den Startwert allein schaffen. $W(0)=I$, deshalb $c_1=1$, $c_2=1$:\n\n$$\\vec x(t)=\\begin{pmatrix}\\left(1+t+\\frac{t^2}2\\right)e^{-t}\\\\(1+t)\\,e^{-2t}\\end{pmatrix}$$"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Hier spielen zusammen: Nachweis eines Fundamentalsystems, Potenzregeln, Grenzen der Eigenwertmethode, Variation der Konstanten.\n\n- $e^t\\cdot e^{-2t}=e^{-2t^2}$. Exponenten werden addiert: $t-2t=-t$.\n- Aus „alle Eigenwerte negativ“ auf „alles klingt ab“ schließen. Bei $A(t)$ ist dieser Schluss nicht erlaubt, auch wenn er hier zufällig stimmt.\n- Zweiter Weg zur Kontrolle: Die untere Zeile $x_2'=-2x_2+e^{-2t}$ ist allein lösbar, danach die obere. Das geht bei jeder Dreiecksmatrix."
+      }
+     ]
     }
    ]
   },
@@ -1289,28 +1453,28 @@
     {
      "stufe": 2,
      "spielart": "Polynom mal e-Funktion, dann System",
-     "aufgabe": "a) Ermittle eine homogene lineare DGL dritter Ordnung mit konstanten Koeffizienten, welche\n\n$$x(t)=(6t^2-1)\\,e^{2t}$$\n\nals Lösung besitzt. (3 P)\n\nb) Schreibe die DGL als System 1. Ordnung $\\vec y\\,'=A\\vec y$ und gib den Anfangsvektor $\\vec y(0)$ an, der zu dieser Lösung gehört. (3 P)",
-     "ergebnis": "a) $x'''-6x''+12x'-8x=0$\n\nb) $A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\8&-12&6\\end{pmatrix}$, $\\vec y(0)=\\begin{pmatrix}-1\\\\-2\\\\8\\end{pmatrix}$",
+     "aufgabe": "Die Funktion\n\n$$x(t)=(4t^2+t-3)\\,e^{-2t}$$\n\nsoll eine Lösung sein. Gesucht ist die passende homogene lineare DGL 3. Ordnung mit konstanten Koeffizienten.\n\na) Stelle die DGL auf, ohne $x$ dreimal abzuleiten. (3 P)\n\nb) Schreibe sie als System $\\vec y\\,'=A\\vec y$. Mit welchem Startvektor $\\vec y(0)$ kommt genau diese Funktion heraus? (3 P)",
+     "ergebnis": "a) $x'''+6x''+12x'+8x=0$\n\nb) $A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\-8&-12&-6\\end{pmatrix}$, $\\vec y(0)=\\begin{pmatrix}-3\\\\7\\\\-8\\end{pmatrix}$",
      "loesung": [
       {
        "titel": "a) Vielfachheit aus dem Grad ablesen",
-       "text": "Die Lösung ist Polynom mal $e^{2t}$, also $\\lambda=2$. Der höchste Term ist $t^2e^{2t}$. Er gehört zu einer mindestens **dreifachen** Nullstelle, denn eine $k$-fache Nullstelle liefert $e^{2t},\\,t\\,e^{2t},\\ldots,t^{k-1}e^{2t}$.\n\nDass der Term mit $t\\,e^{2t}$ in der gegebenen Funktion fehlt, spielt keine Rolle. Seine Konstante ist einfach null."
+       "text": "Die Lösung ist Polynom mal $e^{-2t}$, also $\\lambda=-2$. Der höchste Term ist $t^2e^{-2t}$. Er gehört zu einer mindestens **dreifachen** Nullstelle, denn eine $k$-fache Nullstelle liefert $e^{-2t},\\,t\\,e^{-2t},\\ldots,t^{k-1}e^{-2t}$.\n\nOrdnung 3 heißt drei Nullstellen. Damit sind alle verbraucht: dreimal $-2$."
       },
       {
        "titel": "a) Ausmultiplizieren",
-       "text": "$$\\begin{aligned}(\\lambda-2)^3&=\\lambda^3-3\\cdot2\\lambda^2+3\\cdot4\\lambda-8\\\\&=\\lambda^3-6\\lambda^2+12\\lambda-8\\end{aligned}$$\n\nAlso\n\n$$x'''-6x''+12x'-8x=0.$$\n\nDie Zahlen $6$ und $-1$ aus dem Polynom kommen in der DGL nicht vor."
+       "text": "Nullstelle $-2$ heißt Faktor $\\lambda+2$. Mit $(a+b)^3=a^3+3a^2b+3ab^2+b^3$:\n\n$$\\begin{aligned}(\\lambda+2)^3&=\\lambda^3+3\\cdot2\\lambda^2+3\\cdot4\\lambda+8\\\\&=\\lambda^3+6\\lambda^2+12\\lambda+8\\end{aligned}$$\n\nAlso\n\n$$x'''+6x''+12x'+8x=0.$$\n\nDie Zahlen $4$, $1$ und $-3$ aus dem Polynom kommen in der DGL nicht vor. Sie stecken in den Anfangswerten."
       },
       {
        "titel": "b) Als System schreiben",
-       "text": "$y_1=x$, $y_2=x'$, $y_3=x''$. Die ersten zwei Zeilen sind nur Umbenennungen: $y_1'=y_2$, $y_2'=y_3$. Die letzte kommt aus der DGL, nach $x'''$ aufgelöst:\n\n$$x'''=8x-12x'+6x''$$\n\n$$A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\8&-12&6\\end{pmatrix}$$\n\nIn der letzten Zeile stehen die Koeffizienten mit **umgekehrtem Vorzeichen** und in umgekehrter Reihenfolge."
+       "text": "$y_1=x$, $y_2=x'$, $y_3=x''$. Die ersten zwei Zeilen sind nur Umbenennungen: $y_1'=y_2$, $y_2'=y_3$. Die letzte kommt aus der DGL, nach $x'''$ aufgelöst:\n\n$$x'''=-8x-12x'-6x''$$\n\n$$A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\-8&-12&-6\\end{pmatrix}$$\n\nIn der letzten Zeile stehen die Koeffizienten mit **umgekehrtem Vorzeichen** und in umgekehrter Reihenfolge."
       },
       {
-       "titel": "b) Anfangsvektor",
-       "text": "Gebraucht werden $x(0)$, $x'(0)$, $x''(0)$. Produktregel:\n\n$$\\begin{aligned}x'&=(12t^2+12t-2)\\,e^{2t}\\\\x''&=(24t^2+48t+8)\\,e^{2t}\\end{aligned}$$\n\n$$\\vec y(0)=\\begin{pmatrix}x(0)\\\\x'(0)\\\\x''(0)\\end{pmatrix}=\\begin{pmatrix}-1\\\\-2\\\\8\\end{pmatrix}$$\n\nProbe der DGL bei $t=0$: $x'''(0)=8\\cdot(-1)-12\\cdot(-2)+6\\cdot8=64$. Direkt: $x'''=(48t^2+144t+64)\\,e^{2t}$, bei $0$ also $64$. Passt."
+       "titel": "b) Startvektor",
+       "text": "Gebraucht werden $x(0)$, $x'(0)$, $x''(0)$. Produktregel, die e-Funktion bringt jedes Mal den Faktor $-2$ mit:\n\n$$\\begin{aligned}x'&=(8t+1)\\,e^{-2t}-2(4t^2+t-3)\\,e^{-2t}\\\\&=(-8t^2+6t+7)\\,e^{-2t}\\\\x''&=(16t^2-28t-8)\\,e^{-2t}\\end{aligned}$$\n\n$$\\vec y(0)=\\begin{pmatrix}x(0)\\\\x'(0)\\\\x''(0)\\end{pmatrix}=\\begin{pmatrix}-3\\\\7\\\\-8\\end{pmatrix}$$\n\nProbe der DGL bei $t=0$: $x'''(0)=-8\\cdot(-3)-12\\cdot7-6\\cdot(-8)=-12$. Direkt: $x'''=(-32t^2+88t-12)\\,e^{-2t}$, bei $0$ also $-12$. Passt."
       },
       {
        "titel": "Punkte und typische Fehler",
-       "text": "- Grad 2 heißt Vielfachheit 3. Wer $(\\lambda-2)^2$ nimmt, bekommt nur $e^{2t}$ und $t\\,e^{2t}$.\n- Die Funktion dreimal ableiten und Koeffizienten suchen führt auch zum Ziel, kostet aber zehn Minuten.\n- In der Matrix: erst $x$, dann $x'$, dann $x''$. Die Reihenfolge der DGL ist genau andersherum."
+       "text": "- Grad 2 heißt Vielfachheit 3. Wer $(\\lambda+2)^2$ nimmt, bekommt nur $e^{-2t}$ und $t\\,e^{-2t}$.\n- $(\\lambda-2)^3$ statt $(\\lambda+2)^3$: Die Nullstelle ist $-2$, der Faktor also $\\lambda-(-2)$.\n- Die Funktion dreimal ableiten und Koeffizienten suchen führt auch zum Ziel, kostet aber zehn Minuten.\n- In der Matrix: erst $x$, dann $x'$, dann $x''$. Die Reihenfolge der DGL ist genau andersherum."
       }
      ]
     },

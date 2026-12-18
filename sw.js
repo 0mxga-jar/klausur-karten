@@ -2,7 +2,7 @@
    App-Hülle: aus dem Cache, neue Fassung kommt mit neuer VERSION.
    Inhalte (daten/…?h=HASH): lädt lade() im Hintergrund in den Cache „kk-daten“, Fortsetzung nach Abbruch. */
 /* ANFANG ERZEUGT */
-var VERSION = "kk-huelle-6b49debd00";
+var VERSION = "kk-huelle-8de8777b9f";
 var HUELLE = [
  "./",
  "index.html",

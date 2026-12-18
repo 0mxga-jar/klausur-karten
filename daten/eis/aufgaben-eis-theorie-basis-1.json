@@ -474,6 +474,106 @@
        "text": "- Zwei Phasenwechsel gezeichnet, also beide Ströme am Ende waagerecht.\n- Der Phasenwechsel beginnt schon bei $x = 0$. Dann wäre dort $\\dot C = \\infty$ und die erste Vorgabe verletzt.\n- Im ersten Abschnitt parallele Geraden. Die gehören zum **Gegenstrom** mit gleichen $\\dot C$.\n- Berührung am Austritt.\n\nSo eine Aufgabe mit frei wählbarer Lösung kam in W17/18 (3 P) und S16 (9 P). Zeichne immer den einfachsten Fall, der alle Vorgaben erfüllt."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "SoSe 2025 komplett: drei Diagramme",
+     "aufgabe": "Zwei Ströme ohne Phasenwechsel, $\\dot C_1 < \\dot C_2$. Strom 1 ist der heiße. $k$ und die Fläche sind in allen Fällen gleich. Beide Eintrittstemperaturen sind schon markiert.\n\nZeichne die Temperaturverläufe beider Ströme und beschrifte alle Ein- und Austritte:\n\na) Gegenstrom über der Lauflänge $x$ (2 P)\n\nb) Gleichstrom über der Lauflänge $x$ (2 P)\n\nc) Gleichstrom über dem übertragenen Wärmestrom $\\dot Q$ (2 P)\n\nNimm dir dafür 7 bis 8 Minuten, so viel Zeit hast du in der Klausur.\n\n![Drei leere Diagramme mit markierten Eintrittstemperaturen](img/et1-wue-17-a.svg)",
+     "ergebnis": "a) Beide Kurven fallen, links steil, rechts flach. b) Beide laufen aufeinander zu. c) Zwei Geraden. Überall ist $\\Delta\\vartheta_1 > \\Delta\\vartheta_2$.\n\n![Musterskizze: Gegenstrom, Gleichstrom, Gleichstrom über dem Wärmestrom](img/et1-wue-17-l.svg)",
+     "loesung": [
+      {
+       "titel": "Erst das Gemeinsame",
+       "text": "Vor dem Zeichnen eine Zeile Überlegung, die für **alle drei** Bilder gilt:\n$$\\dot C_1\\,\\Delta\\vartheta_1 = \\dot C_2\\,\\Delta\\vartheta_2 \\;\\Rightarrow\\; \\Delta\\vartheta_1 > \\Delta\\vartheta_2$$\nStrom 1 hat das kleinere $\\dot C$ und ändert seine Temperatur mehr. In den Musterskizzen gilt $\\dot C_2 = 2\\,\\dot C_1$, also ist $\\Delta\\vartheta_1$ immer doppelt so groß wie $\\Delta\\vartheta_2$."
+      },
+      {
+       "titel": "a) Gegenstrom",
+       "text": "1. Pfeile: Strom 1 nach rechts, Strom 2 nach links. Also liegt $\\vartheta_1''$ rechts und $\\vartheta_2''$ **links**.\n2. Enge Seite suchen: Sie liegt am Austritt des kleineren $\\dot C$, hier rechts.\n3. Wo es eng ist, sind beide Kurven flach. Links ist der Abstand groß, dort sind beide steil.\n\n**Muss erkennbar sein:**\n\n- beide Kurven fallen nach rechts und hängen durch: links steil, rechts flach **(1 P)**\n- $\\Delta\\vartheta_1$ sichtbar größer als $\\Delta\\vartheta_2$, vier Temperaturen richtig beschriftet, $\\vartheta_2''$ links **(1 P)**"
+      },
+      {
+       "titel": "b) Gleichstrom",
+       "text": "Beide Pfeile nach rechts, beide Eintritte links. Der Abstand ist links am größten und wird immer kleiner. Beide Kurven starten steil und flachen ab. Am Ende bleibt ein Abstand.\n\n**Muss erkennbar sein:**\n\n- Strom 1 fällt, Strom 2 steigt, beide werden flacher, kein Berühren **(1 P)**\n- $\\Delta\\vartheta_1$ größer als $\\Delta\\vartheta_2$, Austritte rechts beschriftet **(1 P)**"
+      },
+      {
+       "titel": "c) Dasselbe über dem Wärmestrom",
+       "text": "Aus $d\\dot Q = \\dot C\\,|d\\vartheta|$ folgt\n$$\\left|\\frac{d\\vartheta}{d\\dot Q}\\right| = \\frac{1}{\\dot C} = \\text{konstant}$$\nAlso zwei **Geraden**. Strom 1 hat das kleinere $\\dot C$ und ist doppelt so steil. Die Endpunkte sind dieselben vier Temperaturen wie in b), nur die Achse darunter ist anders.\n\n**Muss erkennbar sein:**\n\n- zwei Geraden mit dem Lineal, Strom 1 fällt steiler, als Strom 2 steigt **(1 P)**\n- gleiche Ein- und Austrittstemperaturen wie in b), beschriftet **(1 P)**"
+      },
+      {
+       "titel": "Kontrolle über alle drei Bilder",
+       "text": "- a) und b) haben dieselbe Fläche. Im Gegenstrom wird mehr übertragen, also ist $\\Delta\\vartheta_1$ in a) größer als in b) (Musterskizze: 5,2 gegen 4,5 Kästchen).\n- b) und c) sind **derselbe** Apparat: gleiche Höhen links und rechts.\n- In keinem Bild berühren sich die Kurven."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- In c) wieder Kurven gezeichnet. Über $\\dot Q$ gibt es keine Krümmung, weil dort nur die Bilanz zählt und nicht $k\\,\\Delta\\vartheta$.\n- In a) $\\vartheta_2''$ rechts eingetragen.\n- Zu lange am ersten Bild gemalt. Jedes Bild bringt nur 2 P, also höchstens zweieinhalb Minuten je Bild.\n- Nur das Verhältnis beachtet und die Krümmung vergessen: kostet in a) und b) je einen Punkt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Drei Zonen über x: Zonenbreiten aus k",
+     "aufgabe": "Im Verflüssiger einer Wärmepumpe (**Gegenstrom**) gibt das Kältemittel (Strom 1) insgesamt 10 kW ab. Es tritt mit 80 °C überhitzt ein, kondensiert bei 45 °C und tritt mit 35 °C unterkühlt aus. Das Wasser (Strom 2) wird von 25 °C auf 40 °C erwärmt. Für die drei Abschnitte gilt:\n\n| Abschnitt | $\\dot Q$ in kW | $k$ in W/(m²K) | $\\Delta\\bar\\vartheta_{\\text{log}}$ in K |\n|---|---|---|---|\n| Enthitzung | 2 | 100 | 20 |\n| Kondensation | 7 | 800 | 12,5 |\n| Unterkühlung | 1 | 400 | 14 |\n\na) Wie groß ist die Fläche jedes Abschnitts, und welchen Anteil der Länge $L$ belegt er? (3 P)\n\nb) Zeichne beide Temperaturverläufe über der Lauflänge $x$. (4 P)\n\nc) Über $\\dot Q$ aufgetragen ist die Kondensation der mit Abstand breiteste Abschnitt. Warum ist das über $x$ anders? (1 P)\n\nd) Auf der Kältemittelseite sollen Rippen an die Rohre. In welchem Abschnitt sparen sie am meisten Länge? (1 P)\n\n![Leeres Diagramm mit vier markierten Temperaturen und der Sättigungslinie](img/et1-wue-18-a.svg)",
+     "ergebnis": "a) 1,0, 0,7 und 0,18 m², also rund 53 %, 37 % und 10 % der Länge.\n\nb)\n\n![Musterskizze: drei Zonen über der Lauflänge](img/et1-wue-18-l.svg)\n\nc) Über $x$ zählt die Fläche $\\dot Q/(k\\,\\Delta\\vartheta)$, und $k$ ist beim Kondensieren am größten.\n\nd) In der Enthitzung.",
+     "loesung": [
+      {
+       "titel": "a) Fläche je Abschnitt",
+       "text": "In jedem Abschnitt gilt $\\dot Q = k\\,A\\,\\Delta\\bar\\vartheta_{\\text{log}}$, nach $A$ umgestellt:\n$$A = \\frac{\\dot Q}{k\\,\\Delta\\bar\\vartheta_{\\text{log}}}$$\n$$\\begin{aligned} A_1 &= \\frac{2000}{100\\cdot 20} = 1{,}0\\,\\mathrm{m^2} \\\\ A_2 &= \\frac{7000}{800\\cdot 12{,}5} = 0{,}7\\,\\mathrm{m^2} \\\\ A_3 &= \\frac{1000}{400\\cdot 14} = 0{,}18\\,\\mathrm{m^2} \\end{aligned}$$\n**(2 P)** Zusammen 1,88 m². Die Länge ist proportional zur Fläche: Die Grenzen liegen bei rund 53 % und 90 % von $L$. **(1 P)**"
+      },
+      {
+       "titel": "b) Kältemittel einzeichnen",
+       "text": "Senkrechte Hilfslinien bei $0{,}53\\,L$ und $0{,}90\\,L$. Dann Strom 1 von links nach rechts:\n\n- Enthitzung: fällt von 80 auf 45 °C, am Anfang steil, dann flacher, weil der Abstand zum Wasser schrumpft.\n- Kondensation: waagerecht auf 45 °C.\n- Unterkühlung: fällt auf 35 °C."
+      },
+      {
+       "titel": "b) Wasser an den Grenzen",
+       "text": "Gegenstrom: links tritt das Wasser mit 40 °C aus, rechts mit 25 °C ein. Dazwischen hilft die Bilanz: Je kW ändert es sich um $15/10 = 1{,}5$ K.\n\n- Grenze 1 (2 kW von links): $40 - 3 = 37$ °C\n- Grenze 2 (9 kW von links): $40 - 13{,}5 = 26{,}5$ °C"
+      },
+      {
+       "titel": "b) Wie steil ist das Wasser?",
+       "text": "Die Steigung ist proportional zu $k\\,\\Delta\\vartheta$. An den beiden Knicken springt nur $k$, der Abstand bleibt gleich:\n\n| Stelle | $k$ links | $k$ rechts | Wasser wird nach rechts |\n|---|---|---|---|\n| Grenze 1 | 100 | 800 | achtmal so steil |\n| Grenze 2 | 800 | 400 | halb so steil |\n\n**Muss erkennbar sein:**\n\n- Strom 1: fallend, waagerecht, fallend, zwei Knicke **(1 P)**\n- Grenzen bei etwa der halben Länge und bei 90 % der Länge, passend zu a) **(1 P)**\n- Wasser knickt an **denselben** zwei Stellen und ist im Kondensationsteil am steilsten **(1 P)**\n- Pfeile gegeneinander, kein Berühren, engste Stelle am Kondensationsbeginn (8 K) **(1 P)**"
+      },
+      {
+       "titel": "c) Warum sind die Breiten anders?",
+       "text": "Über $\\dot Q$ ist ein Abschnitt so breit wie seine Wärme: 20 %, 70 %, 10 %. Über $x$ ist er so breit wie seine **Fläche**, und die ist $\\dot Q/(k\\,\\Delta\\bar\\vartheta)$. Kondensierender Dampf hat ein sehr großes $\\alpha$, deshalb reicht für 70 % der Wärme gut ein Drittel der Länge. Das Gas am Eintritt bekommt nur 20 % der Wärme los und braucht dafür mehr als die Hälfte. **(1 P)**"
+      },
+      {
+       "titel": "d) Rippen",
+       "text": "Rippen gehören dorthin, wo der größte Widerstand sitzt. Das ist die Gasseite in der **Enthitzung** ($k$ nur 100 W/(m²K)). Dort steckt auch die meiste Fläche. **(1 P)** Beim Kondensieren ist die Kältemittelseite schon gut, Rippen brächten dort wenig."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Bilanz (wo steht welche Temperatur?), $\\dot Q = kA\\,\\Delta\\bar\\vartheta_{\\text{log}}$ (wie breit ist der Abschnitt?) und die Krümmungsregel (wie steil ist es?). **Typische Fehler:** die Breiten aus dem ϑ-$\\dot Q$-Bild übernommen; das Wasser als glatte Kurve ohne Knick; im Enthitzungsteil das Wasser am steilsten gezeichnet, weil dort der Abstand groß ist. Entscheidend ist das Produkt $k\\,\\Delta\\vartheta$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Ċ₂ verdoppelt: aus Geraden werden Kurven",
+     "aufgabe": "Ein Gegenstromkühler hat $kA = 1$ kW/K. Beide Ströme haben $\\dot C = 1$ kW/K, kein Phasenwechsel, $\\vartheta_1' = 80$ °C, $\\vartheta_2' = 20$ °C. Für $\\dot C_1 = \\dot C_2$ ist $P_1 = NTU/(1+NTU)$.\n\na) Berechne die Austrittstemperaturen und zeichne beide Verläufe. (3 P)\n\nb) Der Kühlwasserstrom wird verdoppelt ($\\dot C_2 = 2$ kW/K), $kA$ und die Eintrittstemperaturen bleiben gleich. Zeichne die neuen Verläufe in **dasselbe** Diagramm. (3 P)\n\nc) Um wie viel Prozent steigt $\\dot Q$? Benutze $e^{-0{,}5} \\approx 0{,}6$ und\n$$P_1 = \\frac{1 - e^{-NTU_1(1-R_1)}}{1 - R_1\\,e^{-NTU_1(1-R_1)}}$$\n(2 P)\n\nd) Wie viel Wärme ginge selbst bei unendlich viel Kühlwasser höchstens über? Was müsste man stattdessen ändern? ($e^{-1} \\approx 0{,}37$) (2 P)\n\n![Leeres Diagramm mit beiden Eintrittstemperaturen](img/et1-wue-19-a.svg)",
+     "ergebnis": "a) $\\vartheta_1'' = \\vartheta_2'' = 50$ °C, zwei parallele Geraden.\n\nb)\n\n![Musterskizze: vorher gestrichelt, nachher durchgezogen](img/et1-wue-19-l.svg)\n\nc) Von 30 auf rund 34 kW, also nur etwa 14 %.\n\nd) Höchstens 38 kW. $kA$ vergrößern.",
+     "loesung": [
+      {
+       "titel": "a) Ausgangszustand",
+       "text": "$NTU_1 = kA/\\dot C_1 = 1$, also $P_1 = 1/2$:\n$$\\Delta\\vartheta_1 = P_1(\\vartheta_1' - \\vartheta_2') = 0{,}5\\cdot 60 = 30\\,\\mathrm{K}$$\n$\\vartheta_1'' = 50$ °C. Wegen $\\dot C_1 = \\dot C_2$ auch $\\vartheta_2'' = 20 + 30 = 50$ °C. **(2 P)** Der Abstand ist überall 30 K: zwei parallele Geraden. $\\dot Q = 1\\cdot 30 = 30$ kW. **(1 P)**"
+      },
+      {
+       "titel": "b) Was bleibt, was ändert sich?",
+       "text": "Fest bleiben nur die beiden **Eintritte**: Strom 1 links bei 80 °C, Strom 2 rechts bei 20 °C. Beide Austritte verschieben sich.\n\n- Strom 2 ist jetzt doppelt so „schwer“ und erwärmt sich weniger: $\\vartheta_2''$ sinkt deutlich.\n- Dadurch ist der Abstand links größer als vorher. Es fließt mehr Wärme, $\\vartheta_1''$ sinkt etwas.\n- $\\dot C_1 < \\dot C_2$: Die enge Seite liegt rechts. Beide Kurven hängen durch."
+      },
+      {
+       "titel": "b) Abgleich mit der Musterskizze",
+       "text": "**Muss erkennbar sein:**\n\n- beide Eintrittspunkte unverändert, beide Austritte tiefer **(1 P)**\n- jetzt gekrümmt: links steil, rechts flach **(1 P)**\n- $\\Delta\\vartheta_2$ ist halb so groß wie $\\Delta\\vartheta_1$, und $\\vartheta_2''$ ändert sich stärker als $\\vartheta_1''$ **(1 P)**\n\nAnders als beim Gleichstrom darfst du die alten Kurven nicht einfach fortsetzen: Im Gegenstrom wirkt jede Änderung auf den ganzen Apparat zurück."
+      },
+      {
+       "titel": "c) Neuer Wärmestrom",
+       "text": "$NTU_1 = 1$ bleibt, $R_1 = \\dot C_1/\\dot C_2 = 0{,}5$. Im Exponenten steht $-1\\cdot(1-0{,}5) = -0{,}5$:\n$$P_1 = \\frac{1 - 0{,}6}{1 - 0{,}5\\cdot 0{,}6} = \\frac{0{,}4}{0{,}7} = 0{,}57$$\n$$\\dot Q = 1\\cdot 0{,}57\\cdot 60 \\approx 34\\,\\mathrm{kW}$$\n**(2 P)** Doppelt so viel Wasser, aber nur 14 % mehr Wärme (genau gerechnet 13 %). Die Austrittstemperaturen sind $80 - 34 = 46$ °C und $20 + 17 = 37$ °C."
+      },
+      {
+       "titel": "d) Grenze",
+       "text": "Unendlich viel Wasser heißt $\\dot C_2 \\to \\infty$: Strom 2 bleibt überall bei 20 °C, $R_1 = 0$:\n$$P_1 = 1 - e^{-NTU_1} = 1 - 0{,}37 = 0{,}63$$\n$$\\dot Q_{\\text{max}} = 0{,}63\\cdot 60 = 38\\,\\mathrm{kW}$$\n**(1 P)** Mehr Kühlwasser hilft also immer weniger. Der Engpass ist $kA$: größere Fläche oder besseres $k$. **(1 P)** Zum Vergleich: Ohne Flächenbegrenzung wären $\\dot C_1\\cdot 60 = 60$ kW möglich."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Parallele Geraden (Sonderfall), Krümmungsregel, $P$-$NTU$-Formel und der Grenzfall $\\dot C_2 \\to \\infty$. **Typische Fehler:** „doppelter Strom, doppelte Wärme“; nur die Kurve von Strom 2 geändert und Strom 1 gelassen; $\\vartheta_2''$ steigen lassen."
+      }
+     ]
     }
    ]
   },
@@ -1261,6 +1361,42 @@
        "text": "Wärmeübertrager (längs) und Wärmedurchgang (quer) sind zwei Schnitte durch denselben Apparat. Die Grädigkeit $\\Delta\\vartheta(x)$ aus dem Längsdiagramm ist die Gesamtdifferenz im Querdiagramm. **Typische Fehler:** mit einer mittleren Temperatur für beide Enden gerechnet; die Wandtemperatur als Mittelwert der beiden Fluide geschätzt. Das klappt nur, wenn die Widerstände auf beiden Seiten gleich groß sind."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Wärmestrom vorgegeben: Kalk im Kessel",
+     "aufgabe": "Eine Flamme heizt die ebene Stahlwand eines Dampfkessels. Die Wärmestromdichte ist durch die Flamme fest vorgegeben: $\\dot q = 50$ kW/m², egal wie die Wand dahinter aussieht. Auf der anderen Seite siedet Wasser.\n\n- Stahl: $\\delta = 10$ mm, $\\lambda = 50$ W/(m K)\n- Wasser: $\\vartheta_W = 100$ °C, $\\alpha = 5000$ W/(m²K)\n\na) Berechne die Temperaturen auf beiden Seiten der Stahlwand und zeichne das Profil. (3 P)\n\nb) Auf der Wasserseite wachsen 2 mm Kalk ($\\lambda = 1$ W/(m K)). Berechne und zeichne noch einmal. (3 P)\n\nc) Sonst heißt es immer: „Mehr Widerstand, weniger Wärme.“ Warum ist es hier anders, und was ändert sich stattdessen? (2 P)\n\nd) Ab 400 °C verliert der Stahl seine Festigkeit. Wie dick darf der Kalk höchstens werden? (2 P)\n\n![Zwei leere Diagramme: sauberer Kessel und Kessel mit Kalkbelag](img/et1-wand-17-a.svg)",
+     "ergebnis": "a) 110 °C am Wasser, 120 °C an der Flamme. b) 110 / 210 / 220 °C.\n\n![Musterskizze: Temperaturprofile ohne und mit Kalkbelag](img/et1-wand-17-l.svg)\n\nc) $\\dot q$ ist fest, also steigt die Temperatur der Wand.\n\nd) 5,6 mm",
+     "loesung": [
+      {
+       "titel": "a) Vom bekannten Ende aus",
+       "text": "Der Strom ist bekannt, die Wandtemperaturen nicht. Fang also dort an, wo eine Temperatur feststeht: beim Wasser. Jeder Abfall ist $\\dot q\\cdot R$:\n$$\\Delta\\vartheta_\\alpha = \\frac{\\dot q}{\\alpha} = \\frac{50\\,000}{5000} = 10\\,\\mathrm{K}$$\n$$\\Delta\\vartheta_{\\text{St}} = \\frac{\\dot q\\,\\delta}{\\lambda} = \\frac{50\\,000\\cdot 0{,}01}{50} = 10\\,\\mathrm{K}$$\nAlso $100 \\to 110 \\to 120$ °C. **(2 P)** Im Stahl eine Gerade, im Wasser eine dünne Grenzschicht. **(1 P)**"
+      },
+      {
+       "titel": "b) Mit Kalk",
+       "text": "Derselbe Strom geht durch eine Schicht mehr:\n$$\\Delta\\vartheta_K = \\frac{50\\,000\\cdot 0{,}002}{1} = 100\\,\\mathrm{K}$$\n$$100 \\to 110 \\to 210 \\to 220\\,^{\\circ}\\mathrm{C}$$\n**(2 P)** Die Abfälle im Wasser und im Stahl bleiben **genau gleich**, weil $\\dot q$ gleich bleibt."
+      },
+      {
+       "titel": "b) Abgleich mit der Musterskizze",
+       "text": "**Muss in b) erkennbar sein:**\n\n- Kalk ist trotz 2 mm Dicke der steilste Abschnitt, Stahl gleich steil wie in a) **(1 P)**\n\nSteigungen im Verhältnis: Im Kalk ist $\\lambda$ 50-mal kleiner, also ist die Gerade 50-mal so steil wie im Stahl. Die Grenzschicht im Wasser ist in der Skizze breiter gezeichnet als in Wirklichkeit."
+      },
+      {
+       "titel": "c) Strom fest oder Temperaturen fest?",
+       "text": "„Mehr Widerstand, weniger Wärme“ gilt, wenn die beiden **Temperaturen** links und rechts feststehen: $\\dot q = \\Delta\\vartheta/R$. Hier steht der **Strom** fest. Dann gilt dieselbe Gleichung andersherum:\n$$\\Delta\\vartheta = \\dot q\\,R$$\nMehr Widerstand, also mehr Temperaturdifferenz. **(1 P)** Weil das Wasser bei 100 °C bleibt, wird der Stahl heißer: 220 statt 120 °C. **(1 P)** Dasselbe passiert bei einem Prozessor mit schlechter Wärmeleitpaste oder bei einer zugedeckten Heizplatte."
+      },
+      {
+       "titel": "c) Warum ist der Strom fast fest?",
+       "text": "Hinter „fest vorgegeben“ steckt ein sehr großer Widerstand auf der Flammenseite. Mit Rauchgas von 1100 °C und $\\alpha_G = 50$ W/(m²K) ist $1/\\alpha_G = 0{,}02$ m²K/W. Der Rest der Wand hat ohne Kalk nur 0,0004, mit Kalk 0,0024 m²K/W. Der Strom sinkt also nur von 49 auf 45 kW/m². Die Wandtemperatur steigt trotzdem stark."
+      },
+      {
+       "titel": "d) Größte Kalkdicke",
+       "text": "Der Stahl ist an der Flammenseite am heißesten. Erlaubt ist dort 400 °C. Ohne Kalk sind es 120 °C, für den Kalk bleiben 280 K:\n$$\\delta_K = \\frac{\\lambda_K\\,\\Delta\\vartheta}{\\dot q} = \\frac{1\\cdot 280}{50\\,000} = 0{,}0056\\,\\mathrm{m}$$\n**(2 P)** Schon knapp 6 mm Kalk machen den Kessel gefährlich. Deshalb wird Kesselwasser entkalkt."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Reihenschaltung, Randbedingung 2. Art (Strom vorgegeben) und eine Umkehraufgabe. Frag bei jedem Wärmedurchgang zuerst: **Was steht fest, die beiden Temperaturen oder der Strom?** **Typische Fehler:** $\\dot q$ mit dem neuen Widerstand kleiner gerechnet; den Kalk als dünn abgetan; 400 − 220 statt 400 − 120 K für den Kalk eingesetzt."
+      }
+     ]
     }
    ]
   },
@@ -1550,6 +1686,38 @@
        "text": "Ersatzschaltbild und Energiebilanz um einen Knoten. **Typische Fehler:** alle vier Widerstände addiert, obwohl in der Mitte eine Quelle sitzt; $\\dot Q_{\\text{el}}$ einfach halbiert aufgeteilt (hier zufällig richtig, im Allgemeinen nicht); in e) mit dem ganzen Widerstand gerechnet."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Kugeltank: eigene Formeln, endliches Maximum",
+     "aufgabe": "Ein kugelförmiger Tank mit flüssigem Stickstoff ist mit einer Dämmschale umgeben. Innen siedet der Stickstoff an der Wand, deshalb ist der innere Übergangswiderstand vernachlässigbar. Die dünne Stahlhülle spielt keine Rolle. Rechne mit $4\\pi \\approx 12{,}5$.\n\na) Zeichne das Ersatzschaltbild und begründe, welcher Widerstand fehlt. (2 P)\n\nb) Gib die Formeln für die Widerstände an und berechne sie. (3 P)\n\nc) Wie viel Stickstoff verdampft je Tag? $\\Delta h_{\\text{lv}} = 200$ kJ/kg. (2 P)\n\nd) Die Dämmung wird doppelt so dick. Halbiert sich der Verlust? Wie groß kann $R_\\lambda$ bei dieser Kugel höchstens werden? (2 P)\n\n![Kugeltank mit Dämmschale](img/et1-schalt-11-a.svg)",
+     "ergebnis": "a) Zwei Widerstände in Reihe.\n\n![Ersatzschaltbild: Dämmung und äußerer Übergang](img/et1-schalt-11-l.svg)\n\nb) $R_\\lambda = 0{,}4$ K/W, $R_{\\alpha,a} \\approx 0{,}01$ K/W\n\nc) rund 210 kg\n\nd) Nein. $R_\\lambda$ kann höchstens 2 K/W werden.",
+     "loesung": [
+      {
+       "titel": "a) Schaltbild",
+       "text": "Weg der Wärme von außen nach innen: Übergang an der Außenfläche, Leitung durch die Dämmschale, dann ist sie schon beim siedenden Stickstoff. **(1 P)** Sieden hat ein sehr großes $\\alpha_i$, also $R_{\\alpha,i} = 1/(\\alpha_iA_i) \\approx 0$. Der Knoten −196 °C liegt direkt an der Innenseite der Dämmung. **(1 P)**"
+      },
+      {
+       "titel": "b) Woher die Kugelformel kommt",
+       "text": "Durch jede Kugelfläche $4\\pi r^2$ geht derselbe Wärmestrom:\n$$\\dot Q = -\\lambda\\,4\\pi r^2\\,\\frac{d\\vartheta}{dr}$$\nTrennen und von $r_1$ bis $r_2$ integrieren. Aus $\\int dr/r^2$ wird $1/r_1 - 1/r_2$:\n$$R_\\lambda = \\frac{1}{4\\pi\\lambda}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right)$$\nBeim Rohr steht an dieser Stelle $\\ln(r_2/r_1)$, bei der ebenen Wand einfach $\\delta$. **(1 P)**"
+      },
+      {
+       "titel": "b) Zahlen",
+       "text": "$$R_\\lambda = \\frac{1 - 0{,}8}{12{,}5\\cdot 0{,}04} = \\frac{0{,}2}{0{,}5} = 0{,}4\\,\\mathrm{K/W}$$\nDer Übergang hat seine **eigene** Fläche, die Außenfläche $4\\pi r_2^2 = 12{,}5\\cdot 1{,}56 \\approx 19{,}5$ m²:\n$$R_{\\alpha,a} = \\frac{1}{5\\cdot 19{,}5} \\approx 0{,}01\\,\\mathrm{K/W}$$\n**(2 P)** Die Dämmung macht 98 % des Widerstands aus."
+      },
+      {
+       "titel": "c) Verdampfter Stickstoff",
+       "text": "$$\\dot Q = \\frac{4 - (-196)}{0{,}4 + 0{,}01} = \\frac{200}{0{,}41} \\approx 490\\,\\mathrm{W}$$\n**(1 P)** Der Tank bleibt bei −196 °C, also verdampft diese Wärme Flüssigkeit:\n$$\\dot M = \\frac{\\dot Q}{\\Delta h_{\\text{lv}}} = \\frac{490}{200\\,000} \\approx 2{,}45\\cdot 10^{-3}\\,\\mathrm{kg/s}$$\nMal 86 400 s: rund 210 kg je Tag. **(1 P)** Im vollen Tank sind etwa 3,4 t, also gehen gut 6 % am Tag verloren."
+      },
+      {
+       "titel": "d) Doppelte Dicke",
+       "text": "$r_2 = 1{,}5$ m:\n$$R_\\lambda = \\frac{1 - 0{,}667}{0{,}5} = 0{,}67\\,\\mathrm{K/W}$$\nDas Doppelte wären 0,8. Der Verlust sinkt auf rund 60 %, nicht auf 50 %. Grund: Die äußeren Schalen haben mehr Fläche und dämmen deshalb schlechter. **(1 P)**\n\nFür unendlich dicke Dämmung wird $1/r_2 = 0$:\n$$R_{\\lambda,\\text{max}} = \\frac{1}{4\\pi\\lambda r_1} = \\frac{1}{0{,}5} = 2\\,\\mathrm{K/W}$$\n**(1 P)** Auch eine beliebig dicke Schale lässt also noch $200/2 = 100$ W durch. Bei Rohr und ebener Wand gibt es so eine Grenze nicht, dort wächst $R_\\lambda$ immer weiter."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- $\\delta/(\\lambda A_1)$ mit der Innenfläche gerechnet: ergibt 0,5 statt 0,4 K/W.\n- Beim Übergang $r_1$ statt $r_2$ eingesetzt.\n- $\\ln(r_2/r_1)$ vom Rohr übernommen.\n- Mittlere Fläche vergessen: Auch $\\delta/(\\lambda A_m)$ ist richtig, aber mit $A_m = 4\\pi r_1r_2$."
+      }
+     ]
     }
    ]
   },
@@ -1833,6 +2001,38 @@
       {
        "titel": "Was hier zusammenkommt",
        "text": "Tangentenregel, Fourier und Reihenschaltung. Aus einem einzigen Bild bekommst du $\\alpha_i$, $\\alpha_a$, $\\lambda$ und $k$. **Typische Fehler:** auf einer Seite die Tangente in die Wand hinein gezeichnet; cm nicht umgerechnet; $k$ als Summe der drei Koeffizienten statt der Widerstände."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Fixpunkt: ϑ_∞ und α aus zwei Zeitpunkten",
+     "aufgabe": "Eine warme Kunststoffplatte ($\\lambda = 0{,}5$ W/(m K)) kühlt in einem Luftstrom ab. Weder die Lufttemperatur $\\vartheta_\\infty$ noch $\\alpha$ sind bekannt, beide sind aber zeitlich konstant. Temperaturfühler in der Platte liefern das Profil zu zwei Zeiten $t_1 < t_2$. In der Luft wurde nichts gemessen.\n\na) Bestimme grafisch $\\vartheta_\\infty$ und $\\lambda/\\alpha$. (3 P)\n\nb) Wie groß ist $\\alpha$? (1 P)\n\nc) Wie groß ist die Wärmestromdichte an der Oberfläche zu beiden Zeiten? Rechne auf zwei Wegen. (2 P)\n\nd) Warum genügt ein einziges Profil nicht? (1 P)\n\n![Zwei Temperaturprofile in der Platte, Luftseite leer](img/et1-graf-11-a.svg)",
+     "ergebnis": "a) $\\vartheta_\\infty = 10$ °C, $\\lambda/\\alpha = 2$ cm\n\n![Musterlösung: beide Randtangenten schneiden sich im Fixpunkt](img/et1-graf-11-l.svg)\n\nb) $\\alpha = 25$ W/(m²K)\n\nc) 1250 und 750 W/m²\n\nd) Eine Gerade allein hat keinen Schnittpunkt.",
+     "loesung": [
+      {
+       "titel": "a) Idee: der gemeinsame Punkt",
+       "text": "An der Oberfläche gilt die Randbedingung 3. Art. Was durch Leitung ankommt, geht an die Luft. Als Beträge:\n$$\\lambda\\,\\frac{d\\vartheta}{dx}\\bigg|_{0} = \\alpha\\,(\\vartheta_S - \\vartheta_\\infty)$$\nNach der Steigung umgestellt:\n$$\\frac{d\\vartheta}{dx}\\bigg|_{0} = \\frac{\\vartheta_S - \\vartheta_\\infty}{\\lambda/\\alpha}$$\nDas ist ein Steigungsdreieck mit der Höhe $\\vartheta_S - \\vartheta_\\infty$ und der Breite $\\lambda/\\alpha$. Verlängerst du die Tangente nach außen, trifft sie $\\vartheta_\\infty$ im Abstand $\\lambda/\\alpha$ vor der Oberfläche. Weder $\\vartheta_\\infty$ noch $\\lambda/\\alpha$ ändern sich mit der Zeit. Also gehen **alle** Randtangenten durch denselben Punkt. **(1 P)**"
+      },
+      {
+       "titel": "a) Ablesen",
+       "text": "Leg an jede Kurve bei $x = 0$ die Tangente und verlängere beide in die Luft:\n\n- $t_1$: Randwert 60 °C, Steigung 25 K/cm\n- $t_2$: Randwert 40 °C, Steigung 15 K/cm\n\nSie schneiden sich bei $x = -2$ cm und 10 °C. Also $\\lambda/\\alpha = 2$ cm und $\\vartheta_\\infty = 10$ °C. **(2 P)**\n\nKontrolle ohne Zeichnen: $60 - 25\\,s = 40 - 15\\,s$ ergibt $s = 2$ cm und $60 - 50 = 10$ °C."
+      },
+      {
+       "titel": "b) Wärmeübergangskoeffizient",
+       "text": "$$\\alpha = \\frac{\\lambda}{s} = \\frac{0{,}5}{0{,}02} = 25\\,\\mathrm{W/(m^2K)}$$\n**(1 P)** Hier steht $\\lambda$ der **Platte**, weil die Tangente in der Platte angelegt wurde. Ein typischer Wert für strömende Luft, passt also."
+      },
+      {
+       "titel": "c) Wärmestromdichte",
+       "text": "| | $t_1$ | $t_2$ |\n|---|---|---|\n| $\\alpha(\\vartheta_S - \\vartheta_\\infty)$ | $25\\cdot 50 = 1250$ | $25\\cdot 30 = 750$ |\n| $\\lambda\\cdot$Steigung | $0{,}5\\cdot 2500 = 1250$ | $0{,}5\\cdot 1500 = 750$ |\n\nAlles in W/m². Beide Wege stimmen überein. **(2 P)** Die Steigung musst du in K/m einsetzen: 25 K/cm = 2500 K/m. Der Strom sinkt mit der Zeit, weil die Oberfläche abkühlt."
+      },
+      {
+       "titel": "d) Ein Profil ist zu wenig",
+       "text": "Aus einem Profil kennst du Randwert und Steigung. Das ist **eine** Gleichung für **zwei** Unbekannte, $\\vartheta_\\infty$ und $\\lambda/\\alpha$. Der gesuchte Punkt könnte überall auf der verlängerten Tangente liegen. Erst die zweite Tangente legt ihn fest. Wäre $\\vartheta_\\infty$ bekannt, würde ein Profil reichen. **(1 P)**"
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Die Tangentenregel aus dem Wärmeübergang und die Fixpunktregel der instationären Profile sind dieselbe Aussage, hier rückwärts benutzt. Im Endzustand liegt auch die Oberfläche bei 10 °C, die „Tangente“ ist dann waagerecht und geht ebenfalls durch den Punkt.\n\n**Typische Fehler:** Tangente nicht genau am Rand angelegt, sondern als Mittel über die ersten Zentimeter; $\\lambda$ der Luft eingesetzt; die Schnittstelle bei $x = 0$ gesucht."
       }
      ]
     }

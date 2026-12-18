@@ -805,7 +805,7 @@
       },
       {
        "titel": "So geht es in 60 Sekunden",
-       "text": "$\\tilde C$ in der Form mit dem Bruch bestimmen, **bevor** du nach $x$ auflöst. Das spart die Hälfte der Rechnung.\n\n**Häufiger Fehler:** den Betrag stehen lassen und $\\tilde C=+1$ nehmen. Dann wäre $x(0)$ gar nicht 0."
+       "text": "$\\tilde C$ in der Form mit dem Bruch bestimmen, **bevor** du nach $x$ auflöst. Mit $t=0$ und $x=0$ ist das eine Zeile.\n\n**Häufiger Fehler:** den Betrag stehen lassen und $\\tilde C=+1$ nehmen. Bei $t=0$ stünde dann $-1=1$ da."
       }
      ]
     }
@@ -1983,7 +1983,7 @@
      "stufe": 1,
      "spielart": "Standard",
      "aufgabe": "Schreibe die DGL\n\n$$x''(t)=-3x(t)+4x'(t)$$\n\nmit $y_1=x$ und $y_2=x'$ als System $\\vec y\\,'=A\\vec y$. Gib $A$ an.",
-     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\-3&4\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `0` | `1`\n- 2. Zeile: `-3` | `4`",
+     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\-3&4\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1`\n- Zeile 2: `-3` | `4`",
      "loesung": [
       {
        "titel": "Neue Namen einführen",
@@ -2007,7 +2007,7 @@
      "stufe": 2,
      "spielart": "Alles steht auf einer Seite",
      "aufgabe": "Schreibe die DGL\n\n$$x''(t)+5x'(t)+6x(t)=0$$\n\nmit $y_1=x$, $y_2=x'$ als System $\\vec y\\,'=A\\vec y$. Gib $A$ an.",
-     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\-6&-5\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `0` | `1`\n- 2. Zeile: `-6` | `-5`",
+     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\-6&-5\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1`\n- Zeile 2: `-6` | `-5`",
      "loesung": [
       {
        "titel": "Nach x'' auflösen",
@@ -2031,7 +2031,7 @@
      "stufe": 2,
      "spielart": "x' kommt nicht vor",
      "aufgabe": "Schreibe $x''(t)+9x(t)=0$ mit $y_1=x$, $y_2=x'$ als System $\\vec y\\,'=A\\vec y$. Gib $A$ an.",
-     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\-9&0\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `0` | `1`\n- 2. Zeile: `-9` | `0`",
+     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\-9&0\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1`\n- Zeile 2: `-9` | `0`",
      "loesung": [
       {
        "titel": "Nach x'' auflösen",
@@ -2055,7 +2055,7 @@
      "stufe": 2,
      "spielart": "Zahl vor x''",
      "aufgabe": "Schreibe die DGL\n\n$$2x''(t)+6x'(t)-4x(t)=0$$\n\nmit $y_1=x$, $y_2=x'$ als System $\\vec y\\,'=A\\vec y$. Gib $A$ an.",
-     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\2&-3\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `0` | `1`\n- 2. Zeile: `2` | `-3`",
+     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\2&-3\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1`\n- Zeile 2: `2` | `-3`",
      "loesung": [
       {
        "titel": "Auflösen und teilen",
@@ -2079,7 +2079,7 @@
      "stufe": 2,
      "spielart": "3. Ordnung mit fehlendem Term",
      "aufgabe": "Schreibe die DGL\n\n$$x'''(t)-2x''(t)+x(t)=0$$\n\nmit $y_1=x$, $y_2=x'$, $y_3=x''$ als System $\\vec y\\,'=A\\vec y$. Gib $A$ an.",
-     "ergebnis": "$A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\-1&0&2\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `0` | `1` | `0`\n- 2. Zeile: `0` | `0` | `1`\n- 3. Zeile: `-1` | `0` | `2`",
+     "ergebnis": "$A=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\-1&0&2\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1` | `0`\n- Zeile 2: `0` | `0` | `1`\n- Zeile 3: `-1` | `0` | `2`",
      "loesung": [
       {
        "titel": "Nach x''' auflösen",
@@ -2103,7 +2103,7 @@
      "stufe": 2,
      "spielart": "Mit Störfunktion",
      "aufgabe": "Schreibe die DGL\n\n$$x''(t)+2x'(t)+x(t)=\\cos t$$\n\nmit $y_1=x$, $y_2=x'$ als $\\vec y\\,'=A\\vec y+\\vec b(t)$. Gib $A$ und $\\vec b(t)$ an.",
-     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\-1&-2\\end{pmatrix},\\quad \\vec b(t)=\\begin{pmatrix}0\\\\\\cos(t)\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `0` | `1`\n- 2. Zeile: `-1` | `-2`\n- $\\vec b$: `0` | `cos(t)`",
+     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\-1&-2\\end{pmatrix},\\quad \\vec b(t)=\\begin{pmatrix}0\\\\\\cos(t)\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1`\n- Zeile 2: `-1` | `-2`\n- $\\vec b$: `0` | `cos(t)`",
      "loesung": [
       {
        "titel": "Nach x'' auflösen",
@@ -2151,7 +2151,7 @@
      "stufe": 2,
      "spielart": "Mit Anfangswertvektor",
      "aufgabe": "Schreibe das AWP\n\n$$x''(t)+4x'(t)-5x(t)=0$$\n\n$$x(0)=3,\\ x'(0)=-2$$\n\nmit $y_1=x$, $y_2=x'$ als $\\vec y\\,'=A\\vec y$, $\\vec y(0)=\\vec y_0$.",
-     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\5&-4\\end{pmatrix},\\quad\\vec y_0=\\begin{pmatrix}3\\\\-2\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `0` | `1`\n- 2. Zeile: `5` | `-4`\n- $\\vec y_0$: `3` | `-2`",
+     "ergebnis": "$A=\\begin{pmatrix}0&1\\\\5&-4\\end{pmatrix},\\quad\\vec y_0=\\begin{pmatrix}3\\\\-2\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1`\n- Zeile 2: `5` | `-4`\n- $\\vec y_0$: `3` | `-2`",
      "loesung": [
       {
        "titel": "Matrix",
@@ -2219,7 +2219,7 @@
      "stufe": 3,
      "spielart": "Koeffizienten hängen von t ab",
      "aufgabe": "Schreibe für $t>0$ die DGL\n\n$$t^2x''(t)+t\\,x'(t)-4x(t)=0$$\n\nmit $y_1=x$, $y_2=x'$ als $\\vec y\\,'=A(t)\\,\\vec y$. Gib $A(t)$ an.",
-     "ergebnis": "$A(t)=\\begin{pmatrix}0&1\\\\ \\frac{4}{t^2}&-\\frac1t\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `0` | `1`\n- 2. Zeile: `4/t^2` | `-1/t`",
+     "ergebnis": "$A(t)=\\begin{pmatrix}0&1\\\\ \\frac{4}{t^2}&-\\frac1t\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1`\n- Zeile 2: `4/t^2` | `-1/t`",
      "loesung": [
       {
        "titel": "Durch t² teilen",
@@ -2243,7 +2243,7 @@
      "stufe": 3,
      "spielart": "Reihenfolge der Komponenten vertauscht",
      "aufgabe": "Schreibe $x''(t)=-2x(t)+2x'(t)$ als System $\\vec y\\,'=A\\vec y$, diesmal mit\n\n$$y_1=x',\\quad y_2=x.$$\n\nGib $A$ an.",
-     "ergebnis": "$A=\\begin{pmatrix}2&-2\\\\1&0\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `2` | `-2`\n- 2. Zeile: `1` | `0`",
+     "ergebnis": "$A=\\begin{pmatrix}2&-2\\\\1&0\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `2` | `-2`\n- Zeile 2: `1` | `0`",
      "loesung": [
       {
        "titel": "Genau lesen",
@@ -2295,7 +2295,7 @@
      "stufe": 3,
      "spielart": "Zwei gekoppelte DGL 2. Ordnung",
      "aufgabe": "Zwei gekoppelte Federn:\n\n$$u''=-3u+v,\\quad v''=2u-2v$$\n\nMit $\\vec y=(u,\\,u',\\,v,\\,v')$ wird daraus $\\vec y\\,'=A\\vec y$. Gib $A$ an.",
-     "ergebnis": "$A=\\begin{pmatrix}0&1&0&0\\\\-3&0&1&0\\\\0&0&0&1\\\\2&0&-2&0\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `0` | `1` | `0` | `0`\n- 2. Zeile: `-3` | `0` | `1` | `0`\n- 3. Zeile: `0` | `0` | `0` | `1`\n- 4. Zeile: `2` | `0` | `-2` | `0`",
+     "ergebnis": "$A=\\begin{pmatrix}0&1&0&0\\\\-3&0&1&0\\\\0&0&0&1\\\\2&0&-2&0\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `0` | `1` | `0` | `0`\n- Zeile 2: `-3` | `0` | `1` | `0`\n- Zeile 3: `0` | `0` | `0` | `1`\n- Zeile 4: `2` | `0` | `-2` | `0`",
      "loesung": [
       {
        "titel": "Größe der Matrix",
@@ -2695,7 +2695,7 @@
       },
       {
        "titel": "So geht es in 60 Sekunden",
-       "text": "Eine Stelle mit $\\det W\\neq0$ genügt für „Fundamentalsystem“.\n\n**Häufiger Fehler:** den Satz auf beliebige Funktionen anwenden. $t$ und $t^2$ haben $\\det W=t^2$, bei $t=0$ null und sonst nicht. Sie lösen keine DGL, die auch bei $t=0$ passt."
+       "text": "Eine Stelle mit $\\det W\\neq0$ genügt für „Fundamentalsystem“.\n\n**Häufiger Fehler:** den Satz auf beliebige Funktionen anwenden. $t$ und $t^2$ haben $\\det W=t^2$, bei $t=0$ null und sonst nicht. Ihre DGL $x''-\\frac2t\\,x'+\\frac2{t^2}\\,x=0$ ist bei $t=0$ auch gar nicht definiert."
       }
      ]
     }
@@ -2712,7 +2712,7 @@
      "stufe": 1,
      "spielart": "Standard, alles gegeben",
      "aufgabe": "Die Matrix $A$ hat die Eigenwerte $3$ und $-1$ mit den Eigenvektoren $\\begin{pmatrix}1\\\\0\\end{pmatrix}$ und $\\begin{pmatrix}0\\\\1\\end{pmatrix}$.\n\nGib die allgemeine Lösung von $\\vec x\\,'=A\\vec x$ an.",
-     "ergebnis": "$\\vec x(t)=c_1e^{3t}\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}0\\\\1\\end{pmatrix}=\\begin{pmatrix}c_1 e^{3t}\\\\c_2 e^{-t}\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `c1*exp(3*t)`, auch `c1*e^(3*t)`\n- 2. Zeile: `c2*exp(-t)`, auch `c2*e^(-t)`",
+     "ergebnis": "$\\vec x(t)=c_1e^{3t}\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}0\\\\1\\end{pmatrix}=\\begin{pmatrix}c_1 e^{3t}\\\\c_2 e^{-t}\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `c1*exp(3*t)`, auch `c1*e^(3*t)`\n- Zeile 2: `c2*exp(-t)`, auch `c2*e^(-t)`",
      "loesung": [
       {
        "titel": "Warum e-Funktion mal Eigenvektor?",
@@ -2760,7 +2760,7 @@
      "stufe": 2,
      "spielart": "3x3 mit Eigenwert 0",
      "aufgabe": "Eine $3\\times3$-Matrix $A$ hat die Eigenwerte $0,\\ 1,\\ -2$ mit den Eigenvektoren\n\n$$\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix},\\quad\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix},\\quad\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}.$$\n\nGib die allgemeine Lösung von $\\vec x\\,'=A\\vec x$ an.",
-     "ergebnis": "$\\vec x(t)=c_1\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}+c_2e^{t}\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix}+c_3e^{-2t}\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `c1+c3*exp(-2*t)`, auch `c1+c3*e^(-2*t)`\n- 2. Zeile: `c1+c2*exp(t)`, auch `c1+c2*e^(t)`\n- 3. Zeile: `c2*exp(t)+c3*exp(-2*t)`, auch `c2*e^(t)+c3*e^(-2*t)`",
+     "ergebnis": "$\\vec x(t)=c_1\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}+c_2e^{t}\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix}+c_3e^{-2t}\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `c1+c3*exp(-2*t)`, auch `c1+c3*e^(-2*t)`\n- Zeile 2: `c1+c2*exp(t)`, auch `c1+c2*e^(t)`\n- Zeile 3: `c2*exp(t)+c3*exp(-2*t)`, auch `c2*e^(t)+c3*e^(-2*t)`",
      "loesung": [
       {
        "titel": "Eigenwert 0",
@@ -2784,7 +2784,7 @@
      "stufe": 2,
      "spielart": "Eigenwert zu gegebenem Eigenvektor",
      "aufgabe": "Der Vektor $\\vec v=\\begin{pmatrix}1\\\\2\\end{pmatrix}$ ist Eigenvektor von $A=\\begin{pmatrix}1&2\\\\4&3\\end{pmatrix}$.\n\na) Zu welchem Eigenwert $\\lambda$?\n\nb) Welche Lösung von $\\vec x\\,'=A\\vec x$ gehört dazu?",
-     "ergebnis": "a) $\\lambda=5$, Eingabe: `5`\n\nb) $\\vec x(t)=e^{5t}\\begin{pmatrix}1\\\\2\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `exp(5*t)`, auch `e^(5*t)`\n- 2. Zeile: `2*exp(5*t)`, auch `2*e^(5*t)`",
+     "ergebnis": "a) $\\lambda=5$, Eingabe: `5`\n\nb) $\\vec x(t)=e^{5t}\\begin{pmatrix}1\\\\2\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `exp(5*t)`, auch `e^(5*t)`\n- Zeile 2: `2*exp(5*t)`, auch `2*e^(5*t)`",
      "loesung": [
       {
        "titel": "a) Einfach ausrechnen",
@@ -2808,7 +2808,7 @@
      "stufe": 2,
      "spielart": "Diagonalmatrix ohne Rechnung",
      "aufgabe": "Gib die allgemeine Lösung an:\n\n$$\\vec x\\,'(t)=\\begin{pmatrix}-2&0\\\\0&5\\end{pmatrix}\\vec x(t)$$",
-     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}c_1e^{-2t}\\\\c_2e^{5t}\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `c1*exp(-2*t)`, auch `c1*e^(-2*t)`\n- 2. Zeile: `c2*exp(5*t)`, auch `c2*e^(5*t)`",
+     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}c_1e^{-2t}\\\\c_2e^{5t}\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `c1*exp(-2*t)`, auch `c1*e^(-2*t)`\n- Zeile 2: `c2*exp(5*t)`, auch `c2*e^(5*t)`",
      "loesung": [
       {
        "titel": "Zeilen lesen",
@@ -2832,7 +2832,7 @@
      "stufe": 2,
      "spielart": "Anfangswertproblem",
      "aufgabe": "$A$ hat die Eigenwerte $1$ und $3$ mit den Eigenvektoren $\\begin{pmatrix}1\\\\-1\\end{pmatrix}$ und $\\begin{pmatrix}1\\\\1\\end{pmatrix}$.\n\nLöse $\\vec x\\,'=A\\vec x$ mit $\\vec x(0)=\\begin{pmatrix}4\\\\2\\end{pmatrix}$.",
-     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}3e^{3t} + e^{t}\\\\3e^{3t} - e^{t}\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `3*exp(3*t)+exp(t)`, auch `3*e^(3*t)+e^(t)`\n- 2. Zeile: `3*exp(3*t)-exp(t)`, auch `3*e^(3*t)-e^(t)`",
+     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}3e^{3t} + e^{t}\\\\3e^{3t} - e^{t}\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `3*exp(3*t)+exp(t)`, auch `3*e^(3*t)+e^(t)`\n- Zeile 2: `3*exp(3*t)-exp(t)`, auch `3*e^(3*t)-e^(t)`",
      "loesung": [
       {
        "titel": "Allgemeine Lösung",
@@ -2860,7 +2860,7 @@
      "stufe": 2,
      "spielart": "Eigenvektoren selbst bestimmen",
      "aufgabe": "Die Matrix $A=\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$ hat die Eigenwerte $2$ und $5$. Bestimme die Eigenvektoren und die allgemeine Lösung von $\\vec x\\,'=A\\vec x$.",
-     "ergebnis": "$\\vec x(t)=c_1e^{2t}\\begin{pmatrix}1\\\\-2\\end{pmatrix}+c_2e^{5t}\\begin{pmatrix}1\\\\1\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `c1*exp(2*t)+c2*exp(5*t)`, auch `c1*e^(2*t)+c2*e^(5*t)`\n- 2. Zeile: `-2*c1*exp(2*t)+c2*exp(5*t)`, auch `-2*c1*e^(2*t)+c2*e^(5*t)`\n\nJedes Vielfache der Eigenvektoren ist auch richtig.",
+     "ergebnis": "$\\vec x(t)=c_1e^{2t}\\begin{pmatrix}1\\\\-2\\end{pmatrix}+c_2e^{5t}\\begin{pmatrix}1\\\\1\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `c1*exp(2*t)+c2*exp(5*t)`, auch `c1*e^(2*t)+c2*e^(5*t)`\n- Zeile 2: `-2*c1*exp(2*t)+c2*exp(5*t)`, auch `-2*c1*e^(2*t)+c2*e^(5*t)`\n\nJedes Vielfache der Eigenvektoren ist auch richtig.",
      "loesung": [
       {
        "titel": "Eigenvektor zu λ = 2",
@@ -2884,7 +2884,7 @@
      "stufe": 2,
      "spielart": "Dreiecksmatrix",
      "aufgabe": "Gib die allgemeine Lösung von\n\n$$\\vec x\\,'(t)=\\begin{pmatrix}2&1\\\\0&-1\\end{pmatrix}\\vec x(t)$$\n\nan.",
-     "ergebnis": "$\\vec x(t)=c_1e^{2t}\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}1\\\\-3\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `c1*exp(2*t)+c2*exp(-t)`, auch `c1*e^(2*t)+c2*e^(-t)`\n- 2. Zeile: `-3*c2*exp(-t)`, auch `-3*c2*e^(-t)`\n\n(Statt $c_2$ kann auch ein anderes Vielfaches stehen.)",
+     "ergebnis": "$\\vec x(t)=c_1e^{2t}\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}1\\\\-3\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `c1*exp(2*t)+c2*exp(-t)`, auch `c1*e^(2*t)+c2*e^(-t)`\n- Zeile 2: `-3*c2*exp(-t)`, auch `-3*c2*e^(-t)`\n\n(Statt $c_2$ kann auch ein anderes Vielfaches stehen.)",
      "loesung": [
       {
        "titel": "Eigenwerte ablesen",
@@ -2941,7 +2941,7 @@
      "stufe": 3,
      "spielart": "Alles selbst rechnen",
      "aufgabe": "Bestimme die allgemeine Lösung von\n\n$$\\vec x\\,'(t)=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}\\vec x(t).$$",
-     "ergebnis": "$\\vec x(t)=c_1e^{3t}\\begin{pmatrix}1\\\\1\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `c1*exp(3*t)+c2*exp(-t)`, auch `c1*e^(3*t)+c2*e^(-t)`\n- 2. Zeile: `c1*exp(3*t)-c2*exp(-t)`, auch `c1*e^(3*t)-c2*e^(-t)`",
+     "ergebnis": "$\\vec x(t)=c_1e^{3t}\\begin{pmatrix}1\\\\1\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `c1*exp(3*t)+c2*exp(-t)`, auch `c1*e^(3*t)+c2*e^(-t)`\n- Zeile 2: `c1*exp(3*t)-c2*exp(-t)`, auch `c1*e^(3*t)-c2*e^(-t)`",
      "loesung": [
       {
        "titel": "Eigenwerte",
@@ -2965,7 +2965,7 @@
      "stufe": 3,
      "spielart": "Selbst rechnen mit Anfangswert",
      "aufgabe": "Löse das Anfangswertproblem\n\n$$\\vec x\\,'=\\begin{pmatrix}5&-3\\\\2&0\\end{pmatrix}\\vec x,\\quad\\vec x(0)=\\begin{pmatrix}5\\\\4\\end{pmatrix}.$$",
-     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}3e^{3t} + 2e^{2t}\\\\2e^{3t} + 2e^{2t}\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `3*exp(3*t)+2*exp(2*t)`, auch `3*e^(3*t)+2*e^(2*t)`\n- 2. Zeile: `2*exp(3*t)+2*exp(2*t)`, auch `2*e^(3*t)+2*e^(2*t)`",
+     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}3e^{3t} + 2e^{2t}\\\\2e^{3t} + 2e^{2t}\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `3*exp(3*t)+2*exp(2*t)`, auch `3*e^(3*t)+2*e^(2*t)`\n- Zeile 2: `2*exp(3*t)+2*exp(2*t)`, auch `2*e^(3*t)+2*e^(2*t)`",
      "loesung": [
       {
        "titel": "Eigenwerte",
@@ -2993,7 +2993,7 @@
      "stufe": 3,
      "spielart": "Doppelter EW mit zwei Eigenvektoren",
      "aufgabe": "Die Matrix $A=\\begin{pmatrix}-1&0&0\\\\0&0&1\\\\0&2&1\\end{pmatrix}$ hat den doppelten Eigenwert $-1$ mit den **zwei** unabhängigen Eigenvektoren $\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}$ und $\\begin{pmatrix}0\\\\1\\\\-1\\end{pmatrix}$ sowie den Eigenwert $2$ mit $\\begin{pmatrix}0\\\\1\\\\2\\end{pmatrix}$.\n\nGib die allgemeine Lösung von $\\vec x\\,'=A\\vec x$ an.",
-     "ergebnis": "$\\vec x(t)=c_1e^{-t}\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}0\\\\1\\\\-1\\end{pmatrix}+c_3e^{2t}\\begin{pmatrix}0\\\\1\\\\2\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `c1*exp(-t)`, auch `c1*e^(-t)`\n- 2. Zeile: `c2*exp(-t)+c3*exp(2*t)`, auch `c2*e^(-t)+c3*e^(2*t)`\n- 3. Zeile: `-c2*exp(-t)+2*c3*exp(2*t)`, auch `-c2*e^(-t)+2*c3*e^(2*t)`",
+     "ergebnis": "$\\vec x(t)=c_1e^{-t}\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}0\\\\1\\\\-1\\end{pmatrix}+c_3e^{2t}\\begin{pmatrix}0\\\\1\\\\2\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `c1*exp(-t)`, auch `c1*e^(-t)`\n- Zeile 2: `c2*exp(-t)+c3*exp(2*t)`, auch `c2*e^(-t)+c3*e^(2*t)`\n- Zeile 3: `-c2*exp(-t)+2*c3*exp(2*t)`, auch `-c2*e^(-t)+2*c3*e^(2*t)`",
      "loesung": [
       {
        "titel": "Braucht man einen Faktor t?",
@@ -3013,7 +3013,7 @@
      "stufe": 3,
      "spielart": "Matrix zu gegebenen Lösungen",
      "aufgabe": "Ein System $\\vec x\\,'=A\\vec x$ hat die Lösungen\n\n$$\\vec x_1=e^{3t}\\begin{pmatrix}1\\\\1\\end{pmatrix},\\quad\\vec x_2=e^{t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}.$$\n\nBestimme die Matrix $A$.",
-     "ergebnis": "$A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- 1. Zeile: `2` | `1`\n- 2. Zeile: `1` | `2`",
+     "ergebnis": "$A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$\n\nEingabe Zeile für Zeile:\n\n- Zeile 1: `2` | `1`\n- Zeile 2: `1` | `2`",
      "loesung": [
       {
        "titel": "Was ist bekannt?",
@@ -3070,7 +3070,7 @@
      "stufe": 1,
      "spielart": "Standard: Bausteine zusammensetzen",
      "aufgabe": "Das System $\\vec x\\,'=A\\vec x+\\vec b(t)$ hat die partikuläre Lösung $\\vec x_p=\\begin{pmatrix}t\\\\1\\end{pmatrix}$. Ein Fundamentalsystem von $\\vec x\\,'=A\\vec x$ ist\n\n$$\\vec x_1=e^{2t}\\begin{pmatrix}1\\\\0\\end{pmatrix},\\quad\\vec x_2=e^{-t}\\begin{pmatrix}0\\\\1\\end{pmatrix}.$$\n\nGib die allgemeine Lösung des inhomogenen Systems an.",
-     "ergebnis": "$\\vec x(t)=c_1e^{2t}\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}0\\\\1\\end{pmatrix}+\\begin{pmatrix}t\\\\1\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `c1*exp(2*t)+t`, auch `c1*e^(2*t)+t`\n- 2. Zeile: `c2*exp(-t)+1`, auch `c2*e^(-t)+1`",
+     "ergebnis": "$\\vec x(t)=c_1e^{2t}\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2e^{-t}\\begin{pmatrix}0\\\\1\\end{pmatrix}+\\begin{pmatrix}t\\\\1\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `c1*exp(2*t)+t`, auch `c1*e^(2*t)+t`\n- Zeile 2: `c2*exp(-t)+1`, auch `c2*e^(-t)+1`",
      "loesung": [
       {
        "titel": "Regel",
@@ -3318,7 +3318,7 @@
      "stufe": 3,
      "spielart": "Anfangswertproblem im System",
      "aufgabe": "Löse das Anfangswertproblem\n\n$$\\vec x\\,'=\\begin{pmatrix}1&0\\\\0&-2\\end{pmatrix}\\vec x+\\begin{pmatrix}3\\\\4\\end{pmatrix},\\quad\\vec x(0)=\\begin{pmatrix}1\\\\-1\\end{pmatrix}.$$\n\nGegeben ist die partikuläre Lösung $\\vec x_p=\\begin{pmatrix}-3\\\\2\\end{pmatrix}$.",
-     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}4e^{t} - 3\\\\2 - 3e^{-2t}\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `4*exp(t)-3`, auch `4*e^(t)-3`\n- 2. Zeile: `2-3*exp(-2*t)`, auch `2-3*e^(-2*t)`",
+     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}4e^{t} - 3\\\\2 - 3e^{-2t}\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `4*exp(t)-3`, auch `4*e^(t)-3`\n- Zeile 2: `2-3*exp(-2*t)`, auch `2-3*e^(-2*t)`",
      "loesung": [
       {
        "titel": "Homogener Teil",
@@ -3556,7 +3556,7 @@
      "stufe": 2,
      "spielart": "Lösung mit t hinschreiben",
      "aufgabe": "$A$ hat den doppelten Eigenwert $2$ mit Eigenvektor $\\vec v=\\begin{pmatrix}1\\\\1\\end{pmatrix}$ und Hauptvektor $\\vec h=\\begin{pmatrix}1\\\\0\\end{pmatrix}$, also $(A-2I)\\vec h=\\vec v$.\n\nGib die zweite Lösung $\\vec x_2(t)$ des Fundamentalsystems an ($\\vec x_1=e^{2t}\\vec v$).",
-     "ergebnis": "$\\vec x_2(t)=e^{2t}\\left(\\begin{pmatrix}1\\\\0\\end{pmatrix}+t\\begin{pmatrix}1\\\\1\\end{pmatrix}\\right)=e^{2t}\\begin{pmatrix}t + 1\\\\t\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `(1+t)*exp(2*t)`\n- 2. Zeile: `t*exp(2*t)`",
+     "ergebnis": "$\\vec x_2(t)=e^{2t}\\left(\\begin{pmatrix}1\\\\0\\end{pmatrix}+t\\begin{pmatrix}1\\\\1\\end{pmatrix}\\right)=e^{2t}\\begin{pmatrix}t + 1\\\\t\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `(1+t)*exp(2*t)`\n- Zeile 2: `t*exp(2*t)`",
      "loesung": [
       {
        "titel": "Formel",
@@ -3666,7 +3666,7 @@
      "stufe": 3,
      "spielart": "Allgemeine Lösung komplett selbst",
      "aufgabe": "Bestimme die allgemeine Lösung von\n\n$$\\vec x\\,'(t)=\\begin{pmatrix}1&4\\\\-1&-3\\end{pmatrix}\\vec x(t).$$",
-     "ergebnis": "$\\vec x(t)=c_1e^{-t}\\begin{pmatrix}2\\\\-1\\end{pmatrix}+c_2e^{-t}\\left(\\begin{pmatrix}1\\\\0\\end{pmatrix}+t\\begin{pmatrix}2\\\\-1\\end{pmatrix}\\right)$\n\nEingabe:\n\n- 1. Zeile: `(2*c1+c2*(1+2*t))*exp(-t)`\n- 2. Zeile: `(-c1-c2*t)*exp(-t)`",
+     "ergebnis": "$\\vec x(t)=c_1e^{-t}\\begin{pmatrix}2\\\\-1\\end{pmatrix}+c_2e^{-t}\\left(\\begin{pmatrix}1\\\\0\\end{pmatrix}+t\\begin{pmatrix}2\\\\-1\\end{pmatrix}\\right)$\n\nEingabe:\n\n- Zeile 1: `(2*c1+c2*(1+2*t))*exp(-t)`\n- Zeile 2: `(-c1-c2*t)*exp(-t)`",
      "loesung": [
       {
        "titel": "Eigenwerte",
@@ -3722,7 +3722,7 @@
      "stufe": 3,
      "spielart": "Eigenwert 0: kein e in der Lösung",
      "aufgabe": "$A=\\begin{pmatrix}1&-1\\\\1&-1\\end{pmatrix}$ hat den doppelten Eigenwert $0$ mit Eigenvektor $\\begin{pmatrix}1\\\\1\\end{pmatrix}$.\n\nGib die allgemeine Lösung von $\\vec x\\,'=A\\vec x$ an.",
-     "ergebnis": "$\\vec x(t)=c_1\\begin{pmatrix}1\\\\1\\end{pmatrix}+c_2\\begin{pmatrix}t + 1\\\\t\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `c1+c2*(1+t)`\n- 2. Zeile: `c1+c2*t`",
+     "ergebnis": "$\\vec x(t)=c_1\\begin{pmatrix}1\\\\1\\end{pmatrix}+c_2\\begin{pmatrix}t + 1\\\\t\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `c1+c2*(1+t)`\n- Zeile 2: `c1+c2*t`",
      "loesung": [
       {
        "titel": "Hauptvektor",
@@ -3778,7 +3778,7 @@
      "stufe": 3,
      "spielart": "Anfangswertproblem mit t-Anteil",
      "aufgabe": "$A$ hat den doppelten Eigenwert $-1$ mit Eigenvektor $\\vec v=\\begin{pmatrix}2\\\\-1\\end{pmatrix}$ und Hauptvektor $\\vec h=\\begin{pmatrix}1\\\\0\\end{pmatrix}$ zu $\\vec v$.\n\nLöse $\\vec x\\,'=A\\vec x$ mit $\\vec x(0)=\\begin{pmatrix}3\\\\-1\\end{pmatrix}$.",
-     "ergebnis": "$\\vec x(t)=e^{-t}\\begin{pmatrix}2t + 3\\\\-t -1\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `(3+2*t)*exp(-t)`\n- 2. Zeile: `(-1-t)*exp(-t)`",
+     "ergebnis": "$\\vec x(t)=e^{-t}\\begin{pmatrix}2t + 3\\\\-t -1\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `(3+2*t)*exp(-t)`\n- Zeile 2: `(-1-t)*exp(-t)`",
      "loesung": [
       {
        "titel": "Allgemeine Lösung",
@@ -3806,7 +3806,7 @@
      "stufe": 3,
      "spielart": "Kette der Länge 3: dritte Lösung mit t²",
      "aufgabe": "$A=\\begin{pmatrix}2&1&0\\\\0&2&1\\\\0&0&2\\end{pmatrix}$ hat den dreifachen Eigenwert $2$, aber nur **einen** Eigenvektor $\\vec v=\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}$. Ein erster Hauptvektor ist $\\vec h_1=\\begin{pmatrix}0\\\\1\\\\0\\end{pmatrix}$, denn $(A-2I)\\vec h_1=\\vec v$.\n\na) Bestimme den zweiten Hauptvektor $\\vec h_2=\\begin{pmatrix}0\\\\0\\\\w\\end{pmatrix}$ mit $(A-2I)\\vec h_2=\\vec h_1$.\n\nb) Gib die dritte Lösung $\\vec x_3(t)$ des Fundamentalsystems an.",
-     "ergebnis": "a) $w=1$, Eingabe: `1`\n\nb) $\\vec x_3(t)=e^{2t}\\begin{pmatrix}\\frac{t^2}{2}\\\\t\\\\1\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `t^2/2*exp(2*t)`\n- 2. Zeile: `t*exp(2*t)`\n- 3. Zeile: `exp(2*t)`",
+     "ergebnis": "a) $w=1$, Eingabe: `1`\n\nb) $\\vec x_3(t)=e^{2t}\\begin{pmatrix}\\frac{t^2}{2}\\\\t\\\\1\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `t^2/2*exp(2*t)`\n- Zeile 2: `t*exp(2*t)`\n- Zeile 3: `exp(2*t)`",
      "loesung": [
       {
        "titel": "a) Gleichung aufschreiben",
@@ -4125,7 +4125,7 @@
      "stufe": 3,
      "spielart": "Vollständiges Anfangswertproblem",
      "aufgabe": "Löse\n\n$$\\vec x\\,'=\\begin{pmatrix}-1&0\\\\0&2\\end{pmatrix}\\vec x+\\begin{pmatrix}3\\\\-4\\end{pmatrix},\\quad\\vec x(0)=\\begin{pmatrix}5\\\\2\\end{pmatrix}.$$",
-     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}3 + 2e^{-t}\\\\2\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `3+2*exp(-t)`, auch `3+2*e^(-t)`\n- 2. Zeile: `2`",
+     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}3 + 2e^{-t}\\\\2\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `3+2*exp(-t)`, auch `3+2*e^(-t)`\n- Zeile 2: `2`",
      "loesung": [
       {
        "titel": "Konstante Lösung",
@@ -4384,7 +4384,7 @@
      "stufe": 2,
      "spielart": "Allgemeine reelle Lösung eintragen",
      "aufgabe": "$A=\\begin{pmatrix}0&4\\\\-1&0\\end{pmatrix}$ hat den Eigenwert $2i$ mit Eigenvektor $\\begin{pmatrix}2\\\\i\\end{pmatrix}$. Gib die allgemeine **reelle** Lösung von $\\vec x\\,'=A\\vec x$ an.",
-     "ergebnis": "$\\vec x(t)=c_1\\begin{pmatrix}2\\cos2t\\\\-\\sin2t\\end{pmatrix}+c_2\\begin{pmatrix}2\\sin2t\\\\\\cos2t\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `2*c1*cos(2*t)+2*c2*sin(2*t)`\n- 2. Zeile: `-c1*sin(2*t)+c2*cos(2*t)`",
+     "ergebnis": "$\\vec x(t)=c_1\\begin{pmatrix}2\\cos2t\\\\-\\sin2t\\end{pmatrix}+c_2\\begin{pmatrix}2\\sin2t\\\\\\cos2t\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `2*c1*cos(2*t)+2*c2*sin(2*t)`\n- Zeile 2: `-c1*sin(2*t)+c2*cos(2*t)`",
      "loesung": [
       {
        "titel": "Komplexe Lösung zerlegen",
@@ -4441,7 +4441,7 @@
      "stufe": 3,
      "spielart": "Eigenvektor selbst bestimmen",
      "aufgabe": "Bestimme die allgemeine reelle Lösung von\n\n$$\\vec x\\,'(t)=\\begin{pmatrix}-1&2\\\\-2&-1\\end{pmatrix}\\vec x(t).$$",
-     "ergebnis": "$\\vec x(t)=e^{-t}\\left[c_1\\begin{pmatrix}\\cos2t\\\\-\\sin2t\\end{pmatrix}+c_2\\begin{pmatrix}\\sin2t\\\\\\cos2t\\end{pmatrix}\\right]$\n\nEingabe:\n\n- 1. Zeile: `exp(-t)*(c1*cos(2*t)+c2*sin(2*t))`\n- 2. Zeile: `exp(-t)*(-c1*sin(2*t)+c2*cos(2*t))`",
+     "ergebnis": "$\\vec x(t)=e^{-t}\\left[c_1\\begin{pmatrix}\\cos2t\\\\-\\sin2t\\end{pmatrix}+c_2\\begin{pmatrix}\\sin2t\\\\\\cos2t\\end{pmatrix}\\right]$\n\nEingabe:\n\n- Zeile 1: `exp(-t)*(c1*cos(2*t)+c2*sin(2*t))`\n- Zeile 2: `exp(-t)*(-c1*sin(2*t)+c2*cos(2*t))`",
      "loesung": [
       {
        "titel": "Eigenwerte",
@@ -4469,7 +4469,7 @@
      "stufe": 3,
      "spielart": "Anfangswertproblem",
      "aufgabe": "Das System $\\vec x\\,'=A\\vec x$ hat die allgemeine Lösung\n\n$$\\vec x=c_1\\begin{pmatrix}2\\cos2t\\\\-\\sin2t\\end{pmatrix}+c_2\\begin{pmatrix}2\\sin2t\\\\\\cos2t\\end{pmatrix}.$$\n\nBestimme die Lösung mit $\\vec x(0)=\\begin{pmatrix}4\\\\1\\end{pmatrix}$.",
-     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}4\\cos2t+2\\sin2t\\\\\\cos2t-2\\sin2t\\end{pmatrix}$\n\nEingabe:\n\n- 1. Zeile: `2*sin(2*t)+4*cos(2*t)`\n- 2. Zeile: `-2*sin(2*t)+cos(2*t)`",
+     "ergebnis": "$\\vec x(t)=\\begin{pmatrix}4\\cos2t+2\\sin2t\\\\\\cos2t-2\\sin2t\\end{pmatrix}$\n\nEingabe:\n\n- Zeile 1: `2*sin(2*t)+4*cos(2*t)`\n- Zeile 2: `-2*sin(2*t)+cos(2*t)`",
      "loesung": [
       {
        "titel": "t = 0 einsetzen",
@@ -4526,7 +4526,7 @@
      "stufe": 3,
      "spielart": "3x3: komplexes Paar und reeller EW",
      "aufgabe": "$A=\\begin{pmatrix}-1&2&0\\\\-2&-1&0\\\\0&0&3\\end{pmatrix}$ hat die Eigenwerte $-1\\pm2i$ und $3$. Zu $-1+2i$ gehört $\\begin{pmatrix}1\\\\i\\\\0\\end{pmatrix}$, zu $3$ gehört $\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}$.\n\nGib die allgemeine reelle Lösung von $\\vec x\\,'=A\\vec x$ an.",
-     "ergebnis": "$$\\begin{aligned}x_1&=e^{-t}(c_1\\cos2t+c_2\\sin2t)\\\\x_2&=e^{-t}(-c_1\\sin2t+c_2\\cos2t)\\\\x_3&=c_3e^{3t}\\end{aligned}$$\n\nEingabe:\n\n- 1. Zeile: `exp(-t)*(c1*cos(2*t)+c2*sin(2*t))`\n- 2. Zeile: `exp(-t)*(-c1*sin(2*t)+c2*cos(2*t))`\n- 3. Zeile: `c3*exp(3*t)`",
+     "ergebnis": "$$\\begin{aligned}x_1&=e^{-t}(c_1\\cos2t+c_2\\sin2t)\\\\x_2&=e^{-t}(-c_1\\sin2t+c_2\\cos2t)\\\\x_3&=c_3e^{3t}\\end{aligned}$$\n\nEingabe:\n\n- Zeile 1: `exp(-t)*(c1*cos(2*t)+c2*sin(2*t))`\n- Zeile 2: `exp(-t)*(-c1*sin(2*t)+c2*cos(2*t))`\n- Zeile 3: `c3*exp(3*t)`",
      "loesung": [
       {
        "titel": "Zählen",
@@ -5573,7 +5573,7 @@
       },
       {
        "titel": "Wann ist x am größten?",
-       "text": "Im höchsten Punkt ist $x'=0$, und $x'$ ist genau $y$. Also $y=0$:\n\n$$x^4=16\\ \\Rightarrow\\ x=2$$\n\nAnders gesagt: $x^4=16-y^2$ ist am größten, wenn $y^2$ so klein wie möglich ist."
+       "text": "Im größten Ausschlag ist $x'=0$, und $x'$ ist genau $y$. Also $y=0$:\n\n$$x^4=16\\ \\Rightarrow\\ x=2$$\n\nAnders gesagt: $x^4=16-y^2$ ist am größten, wenn $y^2$ so klein wie möglich ist."
       },
       {
        "titel": "Kontrolle, dass E passt",

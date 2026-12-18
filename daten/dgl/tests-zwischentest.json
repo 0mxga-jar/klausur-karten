@@ -594,6 +594,255 @@
      ]
     }
    ]
+  },
+  {
+   "id": "DT5",
+   "titel": "Nur Stabilität und Laplace",
+   "minuten": 30,
+   "hinweis": "13 Fragen, 20 Punkte, nur Vorlesung 8 bis 10. Dazu gibt es in der Probe keine einzige Frage, hier siehst du, ob du es kannst. 1 Blatt A4 mit Laplacetabelle.",
+   "slots": [
+    {
+     "typen": [
+      "DZ21"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ21"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ22"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ22"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ23"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ16"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ16"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ17"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ17"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ18"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ18"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ19"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DZ20"
+     ],
+     "punkte": 2,
+     "stufe": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DT6",
+   "titel": "Schnelldurchlauf",
+   "minuten": 15,
+   "hinweis": "10 kurze Fragen quer durch VL 1 bis 10, 10 Punkte, 15 Minuten, alles Testniveau. Trainiert das Tempo: höchstens 90 Sekunden je Frage, sonst weiter.",
+   "slots": [
+    {
+     "typen": [
+      "DZ01",
+      "DZ03"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ04",
+      "DZ05"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ02",
+      "DZ24"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ06",
+      "DZ13"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ07",
+      "DZ10"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ08",
+      "DZ09",
+      "DZ11"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ12",
+      "DZ22"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ21",
+      "DZ23",
+      "DZ14"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ16",
+      "DZ18"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DZ17",
+      "DZ19",
+      "DZ20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      2
+     ]
+    }
+   ]
   }
  ]
 }

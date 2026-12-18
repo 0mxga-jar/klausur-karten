@@ -727,6 +727,38 @@
        "text": "In d) werden zwei Aussagen mit Begründung erwartet: Temperatur und Wärmestrom gehen in **verschiedene** Richtungen.\n\n**Typische Fehler:** „halber Strom, also doppelte Erwärmung“; doppelte Länge als doppelte Erwärmung gerechnet (24 m geben nur 80 °C statt 109 °C, das wäre sogar heißer als die Wand)."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Wege: e-Funktion und Δϑ_log iterativ",
+     "aufgabe": "**Lange Stichleitung zu einem Bauernhof (16 P, 27 min)**\n\nHeizwasser fließt durch ein 1800 m langes, gedämmtes Rohr zu einem Hof. Das Rohr liegt im Erdreich. Das Erdreich berührt die Dämmung überall, die Außenfläche der Dämmung hat konstant 8 °C.\n\n| Größe | Wert |\n|---|---|\n| $\\dot{M}$, $c_p$ | 0,70 kg/s, 4200 J/(kg K) |\n| Eintritt $\\vartheta'$ | 85 °C |\n| Stahlrohr $D_i$, $D_a$, $\\lambda$ | 70 mm, 76 mm, 50 W/(m K) |\n| Dämmung $D_D$, $\\lambda_D$ | 140 mm, 0,030 W/(m K) |\n| $\\alpha_i$ | 1800 W/(m² K) |\n| Verlegetiefe | 0,80 m |\n\n**a)** Zeichne das Ersatzschaltbild und berechne $kA$ für die ganze Leitung. (5 P)\n\n*Zwischeneinstieg: $kA = 550\\,\\mathrm{W/K}$.*\n\n**b)** Berechne die Austrittstemperatur aus einer differentiellen Bilanz. (4 P)\n\n**c)** Ein Mitstudent will stattdessen $\\dot{Q} = kA\\,\\Delta\\bar{\\vartheta}_{log}$ benutzen. Zeige an der Formel, warum er eine Austrittstemperatur schätzen muss. Rechne ab der Schätzung 80 °C zwei Schritte. (4 P)\n\n**d)** Müssen beide Wege dasselbe liefern? Begründe kurz. (1 P)\n\n**e)** Kommt das Wasser im Dauerbetrieb wärmer oder kälter an als berechnet? Nenne zwei Vereinfachungen mit ihrer Wirkung. (2 P)",
+     "ergebnis": "a) $kA = 555\\,\\mathrm{W/K}$\n\nb) $\\vartheta'' = 71{,}9\\,{}^\\circ\\mathrm{C}$\n\nc) 80 °C → 71,1 °C → 71,9 °C (Grenzwert 71,9 °C)\n\nd) ja, beides ist dieselbe Bilanz\n\ne) eher wärmer, vor allem weil das Erdreich selbst ein Widerstand ist",
+     "loesung": [
+      {
+       "titel": "a) Widerstände und kA",
+       "text": "Wärme geht vom Wasser durch Grenzschicht, Stahl und Dämmung ins Erdreich. Außen gibt es **keinen** Übergangswiderstand, denn die Temperatur der Außenfläche ist gegeben.\n\n![Drei Widerstände in Reihe, Werte je Meter Rohr](img/er1-70-schalt.svg)\n\n$$\\begin{aligned} R_{\\alpha,i} &= \\frac{1}{1800\\cdot\\pi\\cdot0{,}070} = 0{,}0025 \\\\ R_{St} &= \\frac{\\ln(76/70)}{2\\pi\\cdot50} = 0{,}00026 \\\\ R_D &= \\frac{\\ln(140/76)}{2\\pi\\cdot0{,}030} = 3{,}241 \\end{aligned}$$\n\nSumme 3,244 m K/W, also\n\n$$kA = \\frac{L}{R} = \\frac{1800}{3{,}244} = 555\\,\\mathrm{W/K}$$\n\nDie Dämmung allein macht 99,9 % aus. Wer die beiden anderen mit Begründung weglässt, liegt auch richtig."
+      },
+      {
+       "titel": "b) Weg 1: Bilanz am Element",
+       "text": "Stationär, ein Rohrstück d$x$: Enthalpie hinein, Enthalpie heraus, Wärme durch den Mantel an das Erdreich.\n\n$$0 = -\\dot{M}c_p\\frac{d\\vartheta}{dx}dx - \\frac{kA}{L}(\\vartheta - \\vartheta_E)\\,dx$$\n\nTrennen und von 0 bis $L$ integrieren:\n\n$$\\ln\\frac{\\vartheta'' - \\vartheta_E}{\\vartheta' - \\vartheta_E} = -\\frac{kA}{\\dot{M}c_p}$$\n\nMit $\\dot{M}c_p = 0{,}70\\cdot4200 = 2940\\,\\mathrm{W/K}$:\n\n$$\\begin{aligned} \\vartheta'' &= 8 + (85 - 8)\\cdot e^{-550/2940} \\\\ &= 8 + 77\\cdot0{,}829 = 71{,}9\\,{}^\\circ\\mathrm{C} \\end{aligned}$$\n\n![Verlauf entlang der Leitung, fast gerade](img/er1-70.svg)"
+      },
+      {
+       "titel": "c) Weg 2: mittlere Differenz",
+       "text": "Das Erdreich ist der „zweite Strom“ mit konstanter Temperatur. An den Enden der Leitung sind die Differenzen\n\n$$\\Delta\\vartheta_0 = 85 - 8 = 77\\,\\mathrm{K}$$\n\n$$\\Delta\\vartheta_L = \\vartheta'' - 8$$\n\nIn\n\n$$\\Delta\\bar{\\vartheta}_{log} = \\frac{\\Delta\\vartheta_0 - \\Delta\\vartheta_L}{\\ln(\\Delta\\vartheta_0/\\Delta\\vartheta_L)}$$\n\nsteckt also die gesuchte Temperatur $\\vartheta''$, sogar im Logarithmus. Deshalb: schätzen, $\\dot{Q}$ rechnen, neues $\\vartheta''$ aus der Bilanz $\\dot{Q} = \\dot{M}c_p(\\vartheta' - \\vartheta'')$ holen, wiederholen.\n\n**Schritt 1**, Schätzung 80 °C, $\\Delta\\vartheta_L = 72\\,\\mathrm{K}$:\n\n$$\\Delta\\bar{\\vartheta}_{log} = \\frac{77 - 72}{\\ln(77/72)} = 74{,}5\\,\\mathrm{K}$$\n\n$$\\dot{Q} = 550\\cdot74{,}5\\,\\mathrm{W} = 41{,}0\\,\\mathrm{kW}$$\n\n$$\\vartheta'' = 85 - \\frac{40\\,960}{2940} = 71{,}1\\,{}^\\circ\\mathrm{C}$$\n\n**Schritt 2**, mit 71,1 °C: $\\Delta\\bar{\\vartheta}_{log} = 69{,}8\\,\\mathrm{K}$, $\\dot{Q} = 38{,}4\\,\\mathrm{kW}$,\n\n$$\\vartheta'' = 85 - \\frac{38\\,391}{2940} = 71{,}9\\,{}^\\circ\\mathrm{C}$$\n\nEin dritter Schritt ändert nur noch die Nachkommastelle (71,9 °C). Die Schätzung 80 °C war schlecht, trotzdem stimmt es schon nach zwei Schritten."
+      },
+      {
+       "titel": "d) Warum beides gleich ist",
+       "text": "Setze beide Formeln für $\\dot{Q}$ gleich. Im Zähler von $\\Delta\\bar{\\vartheta}_{log}$ steht $\\Delta\\vartheta_0 - \\Delta\\vartheta_L = \\vartheta' - \\vartheta''$, das kürzt sich weg:\n\n$$\\dot{M}c_p(\\vartheta' - \\vartheta'') = kA\\,\\frac{\\vartheta' - \\vartheta''}{\\ln(\\Delta\\vartheta_0/\\Delta\\vartheta_L)}$$\n\n$$\\ln\\frac{\\Delta\\vartheta_0}{\\Delta\\vartheta_L} = \\frac{kA}{\\dot{M}c_p}$$\n\nDas ist genau Weg 1. Die Iteration war also unnötig: Wer das sieht, rechnet direkt. $\\Delta\\bar{\\vartheta}_{log}$ ist aus derselben differentiellen Bilanz hergeleitet."
+      },
+      {
+       "titel": "e) Modellkritik",
+       "text": "Zwei Punkte mit Richtung reichen, zum Beispiel:\n\n- **Das Erdreich hat selbst einen Widerstand.** Direkt am Rohr wird es wärmer als 8 °C. Der echte Verlust ist kleiner, das Wasser kommt **wärmer** an.\n- **Muffen, Ventile, feuchte Dämmung** leiten besser: **kälter**.\n- Nur beim Anfahren: Das Erdreich muss erst durchgewärmt werden, zuerst kommt das Wasser **kälter** an.\n- Stoffwerte konstant: kaum Einfluss.\n\nIm Dauerbetrieb überwiegt der erste Punkt. Für den Widerstand des Erdreichs bräuchte man die Verlegetiefe. Hier ist sie überzählig."
+      },
+      {
+       "titel": "Probe, Punkte, Fehler",
+       "text": "**Probe:** Mit $\\vartheta'' = 71{,}9\\,{}^\\circ\\mathrm{C}$ ist $\\Delta\\bar{\\vartheta}_{log} = 70{,}2\\,\\mathrm{K}$ und $kA\\,\\Delta\\bar{\\vartheta}_{log} = 38{,}6\\,\\mathrm{kW}$. Aus der Bilanz: $2940\\cdot13{,}14\\,\\mathrm{W} = 38{,}6\\,\\mathrm{kW}$. Passt.\n\n**So war es im SoSe 2018:** Beide Wege wurden gewertet. Die e-Funktion spart etwa 5 Minuten. Sind $\\vartheta''$ und $\\dot{Q}$ beide unbekannt, nimm sie.\n\n**Typische Fehler:** mit dem Mittel aus 85 °C und 8 °C gerechnet statt mit Differenzen; $kA$ je Meter und $kA$ der ganzen Leitung verwechselt; $\\Delta\\vartheta_L$ mit der Eintrittstemperatur gebildet."
+      }
+     ]
     }
    ]
   },
@@ -1268,6 +1300,70 @@
        "text": "**So wird bepunktet:** jeder richtig benannte Strom, weggefallene Terme mit Begründung, DGL, Verfahren. Das sind 8 von 13 P ohne eine einzige Zahl.\n\n**Typische Fehler:** $\\dot{w}$ ohne Volumen; Rührerleistung vergessen; Kühlung mit Plus. Schreibe zu jedem Term in Worten dazu, ob er die Temperatur hebt oder senkt."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Veränderliche Masse: Produktregel",
+     "aufgabe": "**Pufferbecken wird aufgefüllt (14 P, 24 min)**\n\nIn einem flachen Becken mit gedämmten Seitenwänden stehen $M_0 = 200\\,\\mathrm{kg}$ Wasser mit 15 °C. Ab $t = 0$ laufen $\\dot{M} = 0{,}25\\,\\mathrm{kg/s}$ heißes Wasser mit $\\vartheta_{zu} = 60\\,{}^\\circ\\mathrm{C}$ dazu. Es gibt keinen Ablauf. Das Wasser ist ideal durchmischt. Über Boden und Oberfläche geht Wärme an die Umgebung (10 °C). Unabhängig vom Füllstand gilt dafür $kA = 250\\,\\mathrm{W/K}$. $c = 4200\\,\\mathrm{J/(kg\\,K)}$.\n\n**a)** Skizziere den Bilanzraum und stelle Massen- und Energiebilanz auf. Was ist hier anders als beim abkühlenden Kaffee? (4 P)\n\n**b)** Leite daraus die DGL für $\\vartheta(t)$ her. (3 P)\n\n**c)** Ordne die DGL ein und nenne ein Lösungsverfahren. (2 P)\n\n*Zwischeneinstieg: Die Lösung ist*\n\n$$\\vartheta(t) = \\vartheta^* + (\\vartheta_0 - \\vartheta^*)\\left(\\frac{M_0}{M_0 + \\dot{M}t}\\right)^{1 + \\frac{kA}{\\dot{M}c}}$$\n\n$$\\vartheta^* = \\frac{\\dot{M}c\\vartheta_{zu} + kA\\,\\vartheta_U}{\\dot{M}c + kA}$$\n\n**d)** Welche Temperatur hat das Wasser nach 40 min? (2 P)\n\n**e)** Prüfe die Lösung an drei Grenzfällen: $kA = 0$, $kA \\to \\infty$ und leeres Becken am Anfang ($M_0 \\to 0$). Was sagt der letzte? (3 P)",
+     "ergebnis": "b) $(M_0 + \\dot{M}t)c\\,\\frac{d\\vartheta}{dt} = \\dot{M}c(\\vartheta_{zu} - \\vartheta) - kA(\\vartheta - \\vartheta_U)$\n\nc) linear, 1. Ordnung, inhomogen, Koeffizient hängt von $t$ ab: Variation der Konstanten (oder Trennung der Variablen mit $\\vartheta - \\vartheta^*$)\n\nd) 44,0 °C\n\ne) Mischtemperatur; Umgebungstemperatur; von Anfang an konstant 50,4 °C",
+     "loesung": [
+      {
+       "titel": "a) Bilanzraum und Bilanzen",
+       "text": "![Becken mit Zulauf und Wärmeverlust, ohne Ablauf](img/er1-71-bilanz.svg)\n\n**Massenbilanz**, es gibt nur einen Zulauf:\n\n$$\\frac{dM}{dt} = \\dot{M} \\;\\Rightarrow\\; M(t) = M_0 + \\dot{M}t$$\n\n**Energiebilanz**, der Inhalt ist das System:\n\n$$\\frac{d(M\\,c\\,\\vartheta)}{dt} = \\dot{M}c\\vartheta_{zu} - kA(\\vartheta - \\vartheta_U)$$\n\n**Neu gegenüber dem Kaffee:** Die Masse ändert sich. Sie muss in der Ableitung bleiben, $M$ darf man nicht vorziehen."
+      },
+      {
+       "titel": "b) Produktregel anwenden",
+       "text": "Links hängen $M$ und $\\vartheta$ beide von der Zeit ab:\n\n$$\\frac{d(Mc\\vartheta)}{dt} = Mc\\frac{d\\vartheta}{dt} + c\\vartheta\\frac{dM}{dt}$$\n\nDarin ist $\\frac{dM}{dt} = \\dot{M}$. Diesen zweiten Teil auf die rechte Seite bringen:\n\n$$\\begin{aligned} (M_0 + \\dot{M}t)\\,c\\,\\frac{d\\vartheta}{dt} &= \\dot{M}c(\\vartheta_{zu} - \\vartheta) \\\\ &\\quad - kA(\\vartheta - \\vartheta_U) \\end{aligned}$$\n\nDas ist anschaulich: Der heiße Zulauf hebt die Temperatur nur, solange er wärmer ist als der Inhalt. Mit einem gleich großen Ablauf sähe die rechte Seite genauso aus, dann wäre aber $M$ konstant."
+      },
+      {
+       "titel": "c) Einordnen",
+       "text": "- **linear** in $\\vartheta$, **1. Ordnung**\n- **inhomogen** (es gibt Terme ohne $\\vartheta$)\n- der Koeffizient vor $\\vartheta$ hängt von $t$ ab, weil durch $M_0 + \\dot{M}t$ geteilt wird\n\nDeshalb geht der einfache Ansatz $e^{-t/\\tau}$ nicht. Sicheres Verfahren: **Variation der Konstanten**.\n\nEleganter: Die rechte Seite ist $-(\\dot{M}c + kA)(\\vartheta - \\vartheta^*)$. Dann lassen sich die Variablen trennen:\n\n$$\\frac{d\\vartheta}{\\vartheta - \\vartheta^*} = -\\left(1 + \\frac{kA}{\\dot{M}c}\\right)\\frac{\\dot{M}\\,dt}{M_0 + \\dot{M}t}$$\n\nBeide Seiten geben einen Logarithmus. Daher kommt die **Potenz** statt der e-Funktion."
+      },
+      {
+       "titel": "d) Temperatur nach 40 min",
+       "text": "$$\\dot{M}c = 0{,}25\\cdot4200 = 1050\\,\\mathrm{W/K}$$\n\n$$\\vartheta^* = \\frac{1050\\cdot60 + 250\\cdot10}{1300} = 50{,}4\\,{}^\\circ\\mathrm{C}$$\n\nMasse nach 2400 s: $200 + 600 = 800\\,\\mathrm{kg}$. Exponent: $1 + 250/1050 = 1{,}238$.\n\n$$\\begin{aligned} \\vartheta &= 50{,}4 + (15 - 50{,}4)\\cdot0{,}25^{1{,}238} \\\\ &= 44{,}0\\,{}^\\circ\\mathrm{C} \\end{aligned}$$\n\n![Temperatur beim Füllen mit und ohne Verlust](img/er1-71.svg)"
+      },
+      {
+       "titel": "e) Drei Grenzfälle",
+       "text": "**$kA = 0$:** $\\vartheta^* = \\vartheta_{zu}$, Exponent 1.\n\n$$\\vartheta = 60 - 45\\cdot\\frac{200}{800} = 48{,}75\\,{}^\\circ\\mathrm{C}$$\n\nDas ist die Mischtemperatur $\\frac{200\\cdot15 + 600\\cdot60}{800}$. Passt.\n\n**$kA \\to \\infty$:** $\\vartheta^* \\to \\vartheta_U$. Der Exponent wird unendlich, die Klammer ist kleiner als 1, also wird der zweite Teil 0. Das Wasser hat immer 10 °C. Passt.\n\n**$M_0 \\to 0$:** Die Klammer ist 0, also $\\vartheta = \\vartheta^* = 50{,}4\\,{}^\\circ\\mathrm{C}$ **von Anfang an**. Zulauf und Verlust halten sich die Waage, obwohl das Becken immer voller wird."
+      },
+      {
+       "titel": "Punkte und Fehler",
+       "text": "**Das Muster kennst du:** Im SoSe 2025 hieß es „DGL aufstellen, Verfahren nennen, mit gegebener Lösung weiterrechnen“. Hier kommt nur die Produktregel dazu. 9 von 14 P gibt es ohne Taschenrechner.\n\n**Typische Fehler:** $M$ vor die Ableitung gezogen (dann fehlt der Term $-\\dot{M}c\\vartheta$, und das Wasser würde heißer als der Zulauf); einen Ablauf erfunden; „Trennung der Variablen“ genannt, ohne vorher $\\vartheta^*$ einzuführen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Phasen: erst schmelzen, dann erwärmen",
+     "aufgabe": "**Kühlbox am Badesee (16 P, 27 min)**\n\nIn eine Styroporbox kommen 10 kg Getränke (15 °C, Stoffwerte wie Wasser) und 5,0 kg Eis direkt aus dem Gefrierfach (−18 °C). Im Inneren ist alles gut durchmischt. Draußen sind 30 °C.\n\n| Größe | Wert |\n|---|---|\n| Wand: Dicke, $\\lambda$ | 3,0 cm, 0,035 W/(m K) |\n| Wandfläche (eben gerechnet) | 0,90 m² |\n| $\\alpha_a$ außen | 8 W/(m² K) |\n| innerer Übergang | vernachlässigbar |\n| $c_{Wasser}$, $c_{Eis}$ | 4200, 2100 J/(kg K) |\n| Schmelzenthalpie $\\Delta h_s$ | 334 kJ/kg |\n| Dichte Eis | 917 kg/m³ |\n\n**a)** Getränke und Eis gleichen sich zuerst schnell untereinander aus, der Wärmestrom von außen spielt dabei noch keine Rolle. Zeige, dass danach noch Eis übrig ist, und berechne wie viel. (4 P)\n\n*Zwischeneinstieg: Es sind noch 3,7 kg Eis da.*\n\n**b)** Berechne den Wärmestrom von außen, solange Eis da ist. Warum ist er konstant? (4 P)\n\n**c)** Wie lange dauert es, bis das Eis geschmolzen ist? (2 P)\n\n**d)** Wie lange dauert es danach noch, bis die Getränke 8 °C erreichen? Stelle zuerst die DGL auf. (4 P)\n\n**e)** Skizziere den Temperaturverlauf ab dem Ende des Ausgleichs aus a). (2 P)",
+     "ergebnis": "a) alles bei 0 °C, noch 3,7 kg Eis\n\nb) $\\dot{Q} = 27{,}5\\,\\mathrm{W}$\n\nc) 12,5 h\n\nd) weitere 5,9 h\n\ne) erst waagerecht bei 0 °C, dann e-Funktion gegen 30 °C",
+     "loesung": [
+      {
+       "titel": "a) Was passiert beim Ausgleich?",
+       "text": "Die Getränke geben Wärme ab, das Eis nimmt sie auf: Zuerst wird es von −18 °C auf 0 °C warm, dann schmilzt es.\n\n**Reicht die Wärme, um alles zu schmelzen?** Getränke bis 0 °C abkühlen liefert\n\n$$Q_G = 10\\cdot4200\\cdot15\\,\\mathrm{J} = 630\\,\\mathrm{kJ}$$\n\nDas Eis auf 0 °C bringen kostet\n\n$$Q_E = 5{,}0\\cdot2100\\cdot18\\,\\mathrm{J} = 189\\,\\mathrm{kJ}$$\n\nEs bleiben 441 kJ zum Schmelzen. Für alles Eis bräuchte man $5{,}0\\cdot334 = 1670\\,\\mathrm{kJ}$. Also bleibt Eis übrig. Solange Eis und Wasser zusammen da sind, haben beide **0 °C**.\n\n$$M_{s} = \\frac{441}{334}\\,\\mathrm{kg} = 1{,}32\\,\\mathrm{kg}$$\n\nÜbrig sind $5{,}0 - 1{,}32 = 3{,}68\\,\\mathrm{kg}$ Eis."
+      },
+      {
+       "titel": "b) Wärmestrom von außen",
+       "text": "Zwei Widerstände in Reihe, Wand und äußerer Übergang:\n\n$$\\frac1k = \\frac{0{,}030}{0{,}035} + \\frac18 = 0{,}982\\,\\mathrm{m^2\\,K/W}$$\n\n$$kA = \\frac{0{,}90}{0{,}982} = 0{,}916\\,\\mathrm{W/K}$$\n\n$$\\dot{Q} = kA(\\vartheta_U - 0) = 0{,}916\\cdot30 = 27{,}5\\,\\mathrm{W}$$\n\n**Konstant**, weil der Inhalt beim Schmelzen bei 0 °C stehen bleibt. Damit ändert sich auch die treibende Differenz nicht. Die Wärme geht in den Phasenwechsel, nicht in die Temperatur."
+      },
+      {
+       "titel": "c) Phase 1: Eis schmilzt",
+       "text": "Der Strom ist konstant, also genügt „Energie durch Leistung“:\n\n$$t_1 = \\frac{M_E\\,\\Delta h_s}{\\dot{Q}} = \\frac{3{,}7\\cdot334\\,000}{27{,}5} = 44\\,953\\,\\mathrm{s}$$\n\nDas sind **12,5 h**. Eine DGL ist nicht nötig, weil sich keine Temperatur ändert."
+      },
+      {
+       "titel": "d) Phase 2: Wasser erwärmt sich",
+       "text": "Jetzt sind $10 + 5 = 15\\,\\mathrm{kg}$ flüssig, das Schmelzwasser zählt mit:\n\n$$Mc\\frac{d\\vartheta}{dt} = kA(\\vartheta_U - \\vartheta)$$\n\nTrennung der Variablen mit $\\vartheta(0) = 0\\,{}^\\circ\\mathrm{C}$, die Zeit zählt ab hier neu:\n\n$$\\vartheta_U - \\vartheta = \\vartheta_U\\,e^{-t/\\tau}$$\n\n$$\\tau = \\frac{Mc}{kA} = \\frac{15\\cdot4200}{0{,}916} = 68\\,750\\,\\mathrm{s}$$\n\n$$t_2 = \\tau\\ln\\frac{30}{30 - 8} = 68\\,750\\cdot0{,}310 = 21\\,323\\,\\mathrm{s}$$\n\nDas sind noch einmal **5,9 h**, zusammen 18,4 h."
+      },
+      {
+       "titel": "e) Verlauf skizzieren",
+       "text": "![Plateau bei 0 °C, danach Erwärmung gegen 30 °C](img/er1-72.svg)\n\n**Muss erkennbar sein:** waagerecht bei 0 °C bis $t_1$, dort ein **Knick** (die Wärme geht plötzlich in die Temperatur), danach immer flacher gegen 30 °C."
+      },
+      {
+       "titel": "Was hier zusammenspielt",
+       "text": "Mischungsbilanz (a), Wärmedurchgang (b), Phasenwechsel (c) und die DGL vom Abkühlen (d). Merke: **Phasenwechsel heißt $\\vartheta$ konstant**. Dann ist auch $\\dot{Q}$ konstant, und die Zeit ist Energie durch Strom. Dasselbe Muster gilt für kochendes Wasser und Flüssigstickstoff.\n\n**Zum Vergleich:** 1 kg Eis schmelzen kostet 334 kJ. Das reicht, um 1 kg Wasser um 80 K zu erwärmen.\n\n**Typische Fehler:** das Aufwärmen des Eises von −18 °C auf 0 °C vergessen; in d) nur 10 kg gerechnet; für Phase 1 eine e-Funktion angesetzt. Die Dichte ist überzählig."
+      }
+     ]
     }
    ]
   },
@@ -1683,6 +1779,38 @@
       {
        "titel": "Was hier zusammenkommt",
        "text": "Wärmedurchgang im Rohr + Rippentheorie + „Größter Widerstand bestimmt“.\n\n**Typische Fehler:** nur eine Seite der Scheibe gezählt; $\\eta_R$ auch auf die freie Rohrfläche angewandt; $\\lambda$ der Luft in $m$ eingesetzt; vergessen, dass $kA$ auch mit unendlich vielen Rippen nicht über $1/R_{\\alpha,i} = 90\\,\\mathrm{W/(m\\,K)}$ steigt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Dicke stellt sich ein: 0 °C an der Grenze",
+     "aufgabe": "**Eisspeicher: Wie dick wird das Eis? (15 P, 25 min)**\n\nIn einem Eisspeicher stehen ebene Stahlplatten im Wasser. Innen strömt ein verdampfendes Kältemittel mit −10 °C. Das Wasser wird gerührt und hat überall 4 °C. Gesucht ist der Zustand, der sich nach langer Zeit einstellt.\n\n| Größe | Wert |\n|---|---|\n| Kältemittel: $\\alpha_i$ | 2000 W/(m² K) |\n| Stahl: Dicke, $\\lambda$ | 2,0 mm, 50 W/(m K) |\n| Wasser: $\\vartheta$, $\\alpha_a$ | 4 °C, 250 W/(m² K) |\n| Eis: $\\lambda_E$, $\\rho_E$ | 2,2 W/(m K), 917 kg/m³ |\n| Schmelzenthalpie $\\Delta h_s$ | 334 kJ/kg |\n\n**a)** Nimm zuerst an, dass sich kein Eis bildet. Zeige mit einer Rechnung, dass diese Annahme falsch ist. (4 P)\n\n**b)** Skizziere das stationäre Temperaturprofil mit Eisschicht. Welche Temperatur hat die Eisoberfläche, und warum? (3 P)\n\n**c)** Berechne die Wärmestromdichte und die Dicke der Eisschicht. (4 P)\n\n*Zwischeneinstieg: $\\delta_E = 21\\,\\mathrm{mm}$.*\n\n**d)** Das Wasser kühlt auf 2 °C ab. Wird das Eis dicker oder dünner? Berechne die neue Dicke. (2 P)\n\n**e)** Das Kältemittel wird abgestellt, das Wasser bleibt durch Zulauf bei 4 °C. Wie lange dauert es, bis das Eis aus c) geschmolzen ist? (Eis überall 0 °C) (2 P)",
+     "ergebnis": "a) Wandtemperatur wäre −8,3 °C, also unter 0 °C: Es bildet sich Eis\n\nb) Eisoberfläche 0 °C\n\nc) $\\dot{q} = 1000\\,\\mathrm{W/m^2}$, $\\delta_E = 20{,}8\\,\\mathrm{mm}$\n\nd) dicker: 43 mm\n\ne) 6432 s ≈ 1,8 h",
+     "loesung": [
+      {
+       "titel": "a) Annahme prüfen: kein Eis",
+       "text": "Ohne Eis liegen drei Widerstände in Reihe:\n\n$$\\begin{aligned} \\frac1k &= \\frac1{2000} + \\frac{0{,}0020}{50} + \\frac1{250} \\\\ &= 4{,}54\\cdot10^{-3}\\,\\mathrm{m^2\\,K/W} \\end{aligned}$$\n\n$$\\dot{q} = \\frac{4 - (-10)}{4{,}54\\cdot10^{-3}} = 3084\\,\\mathrm{W/m^2}$$\n\nTemperatur der Stahloberfläche im Wasser, vom bekannten Ende „Wasser“ aus:\n\n$$\\vartheta_{W,a} = 4 - \\frac{\\dot{q}}{\\alpha_a} = 4 - \\frac{3084}{250} = -8{,}3\\,{}^\\circ\\mathrm{C}$$\n\nDas liegt unter 0 °C. Wasser, das die Platte berührt, gefriert. Die Annahme war falsch, **es bildet sich Eis**."
+      },
+      {
+       "titel": "b) Profil mit Eisschicht",
+       "text": "Solange die Schicht wächst oder schmilzt, sind an ihrer Oberfläche Eis und Wasser gleichzeitig da. Das geht nur bei **0 °C**. Im stationären Zustand gilt das auch noch.\n\n![Temperatur vom Kältemittel bis zum Wasser](img/er1-73.svg)\n\n**Muss erkennbar sein (je 1 P):** Grenzfläche Eis/Wasser bei 0 °C; Gerade im Eis, fast kein Abfall im Stahl; auf der Wasserseite eine Grenzschicht bis 4 °C, an der Eisfläche am steilsten."
+      },
+      {
+       "titel": "c) Strom und Dicke",
+       "text": "**Der Trick:** Auf der Wasserseite sind jetzt beide Temperaturen bekannt. Der Strom steht damit fest, egal wie dick das Eis ist:\n\n$$\\dot{q} = \\alpha_a(4 - 0) = 250\\cdot4 = 1000\\,\\mathrm{W/m^2}$$\n\nDerselbe Strom muss durch Eis, Stahl und Übergang zum Kältemittel. Dort stehen $0 - (-10) = 10\\,\\mathrm{K}$ zur Verfügung:\n\n$$\\frac{\\delta_E}{\\lambda_E} + \\frac{\\delta_{St}}{\\lambda_{St}} + \\frac1{\\alpha_i} = \\frac{10}{1000} = 0{,}0100$$\n\n$$\\begin{aligned} \\delta_E &= 2{,}2\\cdot(0{,}0100 - 0{,}00004 - 0{,}00050) \\\\ &= 20{,}8\\cdot10^{-3}\\,\\mathrm{m} \\end{aligned}$$\n\nAlso etwa **21 mm**. Wäre das Eis dünner, ginge mehr Wärme durch das Eis weg, als das Wasser liefert: Es wächst. Wäre es dicker, schmilzt es. Deshalb stellt sich genau diese Dicke ein."
+      },
+      {
+       "titel": "d) Kälteres Wasser",
+       "text": "Das Wasser liefert nur noch $250\\cdot2 = 500\\,\\mathrm{W/m^2}$. Die 10 K auf der kalten Seite bleiben, der Widerstand muss doppelt so groß werden:\n\n$$\\delta_E = 2{,}2\\cdot(0{,}0200 - 0{,}00054) = 42{,}8\\cdot10^{-3}\\,\\mathrm{m}$$\n\nDas Eis wird **dicker**. Halbe Grädigkeit im Wasser gibt gut die doppelte Dicke."
+      },
+      {
+       "titel": "e) Abtauen",
+       "text": "Das Eis nimmt jetzt nur noch Wärme vom Wasser auf, weiter $1000\\,\\mathrm{W/m^2}$, weil die Oberfläche 0 °C behält:\n\n$$t = \\frac{\\rho_E\\,\\delta_E\\,\\Delta h_s}{\\dot{q}} = \\frac{917\\cdot0{,}021\\cdot334\\,000}{1000} = 6432\\,\\mathrm{s}$$\n\nDas sind 1,8 h."
+      },
+      {
+       "titel": "Punkte und Fehler",
+       "text": "**Was hier zusammenspielt:** Reihenschaltung, Zwischentemperatur und Phasenwechsel. Sobald Eis und Wasser sich berühren, ist dort 0 °C **vorgegeben**. Damit zerfällt die Aufgabe in zwei Teile, die man einzeln rechnet. In der Klausur W17/18 (Scheibenheizung) war es dieselbe Idee.\n\n**Typische Fehler:** mit allen 14 K und allen Widerständen gerechnet (dann fehlt die Bedingung 0 °C und die Dicke bleibt unbestimmt); Temperatur der Eisoberfläche gleich der Wassertemperatur gesetzt; mm und m verwechselt."
       }
      ]
     }

@@ -138,6 +138,9 @@ th { font-weight: 600; background: var(--flaeche); }
 .mitte { text-align: center; } .rechts { text-align: right; }
 .verlauf { border: none; }
 .verlauf td { border-width: 0 0 1px; padding: 8px 12px 8px 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.verlauf { width: 100%; }
+.verlauf td:last-child { padding-right: 0; }
+.verlauf td.name { white-space: normal; width: 100%; }
 figure.bild { margin: 16px 0; }
 figure.bild img { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; cursor: zoom-in; }
 code { font-size: 0.9em; }

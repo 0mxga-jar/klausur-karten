@@ -578,6 +578,150 @@
        "text": "- Endzustand mit ln- oder $1/r$-Kurve gezeichnet. Die gehören zu Hohlzylinder und Hohlkugel mit zwei **verschiedenen** Temperaturen. Hier ist am Ende alles gleich warm.\n- In der Mitte ein Knick."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Hohlzylinder: Endprofil ln statt Gerade",
+     "aufgabe": "Eine dicke Rohrwand ($r_2 = 3\\,r_1$) hat überall die Temperatur $\\vartheta_0$. Bei $t=0$ springt die **innere** Oberfläche auf $\\vartheta_S > \\vartheta_0$ und bleibt dort. Die äußere Oberfläche wird dauerhaft auf $\\vartheta_0$ gehalten. Keine Quellen, konstante Stoffwerte.\n\na) Gib Anfangs- und Randbedingungen mit Art an. (2 P)\n\nb) Zeichne $\\vartheta(r)$ in der Wand für $t_0 < t_1 < t_2 < t\\to\\infty$. Bei $t_1$ soll die Außenseite noch nichts gemerkt haben. (4 P)\n\nc) Warum ist das Endprofil keine Gerade, obwohl der Zustand stationär ist und es keine Quelle gibt? (2 P)\n\nd) Wie sähe der Endzustand aus, wenn die Außenseite stattdessen perfekt isoliert wäre? (1 P)\n\n\n![Leeres Diagramm: Rohrwand zwischen r1 und r2](img/evt-21-19-leer.svg)",
+     "ergebnis": "a) AB $\\vartheta(r,0)=\\vartheta_0$, beide RB 1. Art. b) Das Ende ist eine durchhängende ln-Kurve, innen steiler. c) $\\dot Q$ ist konstant, aber die Fläche wächst mit $r$. d) Waagerecht auf $\\vartheta_S$.",
+     "loesung": [
+      {
+       "titel": "a) Bedingungen",
+       "text": "- AB: $\\vartheta(r,\\,t=0) = \\vartheta_0$ für $r_1 < r < r_2$\n- innen: $\\vartheta(r_1,t) = \\vartheta_S$, 1. Art\n- außen: $\\vartheta(r_2,t) = \\vartheta_0$, 1. Art\n\nDie Geometrie ändert an den Bedingungen nichts. Sie steckt in der Gleichung und damit in der **Form** der Kurven."
+      },
+      {
+       "titel": "b) Anfang und Zwischenzeiten",
+       "text": "- $t_0$: waagerecht auf $\\vartheta_0$, innen Sprung.\n- $t_1$: Nur nahe der Innenseite ist es warm. Die Kurve trifft schon vor $r_2$ waagerecht auf $\\vartheta_0$.\n- $t_2$: Die ganze Wand ist gekrümmt, außen bleibt $\\vartheta_0$. Die Kurve liegt überall **unter** dem Endprofil, denn die Wand wird ja noch wärmer."
+      },
+      {
+       "titel": "b) Endprofil",
+       "text": "Stationär geht durch jeden Radius derselbe Wärmestrom:\n\n$$\\dot Q = -\\lambda\\,2\\pi r L\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dr} = \\text{konst.}$$\n\nTrennen und integrieren ergibt den Logarithmus:\n\n$$\\frac{\\vartheta - \\vartheta_0}{\\vartheta_S - \\vartheta_0} = 1 - \\frac{\\ln(r/r_1)}{\\ln(r_2/r_1)}$$\n\nZum Zeichnen reicht ein Punkt: In der Wandmitte ($r = 2\\,r_1$) sind es $1 - \\frac{\\ln 2}{\\ln 3} \\approx 37$ %, bei der Geraden wären es 50 %.\n\n![Musterskizze: ln-Profil als Endzustand, gepunktet die Gerade](img/evt-21-19.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein (4 P)",
+       "text": "- $t_0$ waagerecht, danach innen immer $\\vartheta_S$, außen immer $\\vartheta_0$ (1 P)\n- $t_1$ erreicht die Außenseite nicht (1 P)\n- $t_2$ überall gekrümmt, unter dem Endprofil (1 P)\n- $t\\to\\infty$ hängt durch, innen etwa dreimal so steil wie außen (1 P)"
+      },
+      {
+       "titel": "c) Warum keine Gerade?",
+       "text": "„Stationär und ohne Quelle“ heißt: $\\dot Q$ ist überall gleich. **(1 P)** Eine Gerade folgt daraus nur, wenn auch die **Fläche** überall gleich ist. Im Rohr ist sie außen dreimal so groß wie innen. Derselbe Strom braucht dort nur ein Drittel der Steigung. **(1 P)**\n\nIn der Gleichung siehst du es am zusätzlichen Term:\n\n$$0 = \\frac{\\partial^2\\vartheta}{\\partial r^2} + \\frac1r\\,\\frac{\\partial\\vartheta}{\\partial r}$$\n\nDie Krümmung ist nicht null, sondern gleicht genau den Geometrie-Term aus."
+      },
+      {
+       "titel": "d) Außen isoliert",
+       "text": "Dann kann nirgends Wärme hinaus. Die Wand lädt sich auf, bis überall $\\vartheta_S$ herrscht: **waagerecht** (im Bild gestrichelt). Das gilt in jeder Geometrie, denn ohne Wärmestrom gibt es auch keine Steigung. **(1 P)**"
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Als Endzustand mit dem Lineal eine Gerade gezogen. Vor dem letzten Strich immer fragen: Platte oder Rohr?\n- Die ln-Kurve nach oben gewölbt. Merke: Innen ist die Fläche klein, also muss es **innen** steil sein.\n- Die Regel „zwei feste Werte, also Gerade“ ohne Blick auf die Achse benutzt. Steht dort $r$, gilt sie nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Platte mit Quelle: Endzustand Parabel",
+     "aufgabe": "Eine Platte der Dicke $2R = 2$ cm ($\\lambda = 0{,}5\\ \\mathrm{W/(mK)}$, $\\varrho c = 2\\cdot 10^6\\ \\mathrm{J/(m^3K)}$) hat überall $\\vartheta_0 = 20\\,°\\mathrm C$. Beide Oberflächen werden von Kühlwasser dauerhaft auf 20 °C gehalten. Ab $t=0$ erzeugt ein elektrischer Strom in der ganzen Platte gleichmäßig $\\dot w = 5\\cdot 10^5\\ \\mathrm{W/m^3}$.\n\na) Wie lauten die Wärmeleitungsgleichung, die Anfangs- und die Randbedingungen? (3 P)\n\nb) Zeichne die Profile für $t_0$, $t_1$ (früh), $t_2$ und $t\\to\\infty$. (4 P)\n\nc) Wie schnell steigt die Temperatur in der Mitte ganz am Anfang? (1 P)\n\nd) Welche Temperatur erreicht die Mitte am Ende? (2 P)\n\ne) Die linke Oberfläche wird nun isoliert statt gekühlt. Wie groß ist dann der größte Temperaturunterschied im Endzustand? (2 P)\n\n\n![Leeres Diagramm: Platte mit Wärmequelle](img/evt-21-20-leer.svg)",
+     "ergebnis": "b) Symmetrische Bögen, am Ende eine Parabel. c) $0{,}25$ K/s. d) $70\\,°\\mathrm C$ (50 K über dem Rand). e) 200 K, viermal so viel.",
+     "loesung": [
+      {
+       "titel": "a) Gleichung und Bedingungen",
+       "text": "$$\\varrho c\\,\\frac{\\partial\\vartheta}{\\partial t} = \\lambda\\,\\frac{\\partial^2\\vartheta}{\\partial x^2} + \\dot w$$\n\n- AB: $\\vartheta(x,0) = \\vartheta_0$\n- RB: $\\vartheta(0,t) = \\vartheta_0$ und $\\vartheta(2R,t) = \\vartheta_0$, beide 1. Art\n\nGleichung, AB und RB geben je 1 P. Wegen der Symmetrie darfst du eine der beiden Randbedingungen durch $\\partial\\vartheta/\\partial x = 0$ in der Mitte ersetzen."
+      },
+      {
+       "titel": "b) Früh: ein Plateau",
+       "text": "Am Anfang ist das Profil flach, es gibt keine Leitung. Jede Stelle erwärmt sich gleich schnell. Nur an den Rändern hält das Kühlwasser dagegen. Deshalb sieht $t_1$ wie ein **flaches Plateau** aus, das an beiden Rändern steil auf $\\vartheta_0$ abfällt. Die Mitte weiß noch nichts von den Rändern."
+      },
+      {
+       "titel": "b) Ende: eine Parabel",
+       "text": "Stationär muss die Leitung die ganze Quelle wegtragen:\n\n$$\\frac{\\mathrm d^2\\vartheta}{\\mathrm dx^2} = -\\frac{\\dot w}{\\lambda} = \\text{konst.}$$\n\nKonstante Krümmung heißt **Parabel**. In der Mitte waagerecht, an den Rändern am steilsten, weil dort alle Wärme durchmuss.\n\n![Musterskizze: Plateau, Bogen, Parabel](img/evt-21-20.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein (4 P)",
+       "text": "- alle Kurven beginnen und enden auf $\\vartheta_0$ (1 P)\n- symmetrisch, Mitte waagerecht, kein Knick (1 P)\n- $t_1$ in der Mitte flach, nur an den Rändern gekrümmt (1 P)\n- Ende ist eine endliche Parabel, keine Gerade und kein Dreieck (1 P)"
+      },
+      {
+       "titel": "c) Anfangsanstieg",
+       "text": "Ohne Krümmung bleibt von der Gleichung nur Speicher = Quelle:\n\n$$\\frac{\\partial\\vartheta}{\\partial t} = \\frac{\\dot w}{\\varrho c} = \\frac{5\\cdot 10^5}{2\\cdot 10^6} = 0{,}25\\ \\frac{\\mathrm K}{\\mathrm s}$$"
+      },
+      {
+       "titel": "d) Endtemperatur der Mitte",
+       "text": "Zweimal integrieren, von der Mitte aus gezählt ($\\xi = x - R$):\n\n$$\\vartheta = \\vartheta_{max} - \\frac{\\dot w}{2\\lambda}\\,\\xi^2$$\n\nAm Rand ist $\\xi = R$ und $\\vartheta = \\vartheta_0$:\n\n$$\\vartheta_{max} - \\vartheta_0 = \\frac{\\dot w R^2}{2\\lambda} = \\frac{5\\cdot 10^5\\cdot 10^{-4}}{2\\cdot 0{,}5} = 50\\ \\mathrm K$$\n\nAlso 70 °C. Kontrolle über die Bilanz: Durch jede Oberfläche müssen $\\dot w R = 5000\\ \\mathrm{W/m^2}$. Die Randsteigung der Parabel ist $2\\cdot 50/0{,}01 = 10\\,000$ K/m, mal $\\lambda$ ergibt das genau 5000 W/m²."
+      },
+      {
+       "titel": "e) Eine Seite isoliert",
+       "text": "An der isolierten Seite ist die Tangente waagerecht, so wie vorher in der Mitte. Die Platte verhält sich wie die **Hälfte einer doppelt so dicken** Platte. Für $R$ musst du jetzt die volle Dicke 2 cm einsetzen **(1 P)**:\n\n$$\\Delta\\vartheta = \\frac{\\dot w\\,(2R)^2}{2\\lambda} = 4\\cdot 50 = 200\\ \\mathrm K$$\n\n**(1 P)** Doppelter Weg, vierfacher Temperaturunterschied."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Randbedingung 1. Art, Krümmung als lokale Bilanz und der Symmetrietrick. Solange sich die Platte erwärmt, ist das Profil trotzdem nach oben gewölbt: Die Regel „gewölbt heißt Abkühlen“ gilt nur **ohne** Quelle.\n\n**Typische Fehler:** Endzustand waagerecht auf $\\vartheta_0$, weil beide Seiten denselben Wert haben (das wäre ohne Quelle richtig); ein Dreieck gezeichnet (gehört zur Heizfolie in der Mitte); 2 cm statt 1 cm in d) eingesetzt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Fluide: Ende durch zwei Fixpunkte",
+     "aufgabe": "Eine 10 cm dicke Außenwand ($\\lambda = 1\\ \\mathrm{W/(mK)}$) und die Luft auf beiden Seiten haben 0 °C. Bei $t=0$ wird innen geheizt: Die Raumluft (links) hat ab sofort 25 °C, $\\alpha_i = 20\\ \\mathrm{W/(m^2K)}$. Außen (rechts) bleibt es bei 0 °C, $\\alpha_a = 10\\ \\mathrm{W/(m^2K)}$.\n\na) Gib die Anfangsbedingung und beide Randbedingungen mit Art an. (3 P)\n\nb) Berechne für $t\\to\\infty$ die Wärmestromdichte und beide Oberflächentemperaturen. (2 P)\n\nc) Zeichne in der Wand die Profile für $t_0$, $t_1$ (außen noch unverändert), $t_2$ und $t\\to\\infty$. Markiere auf beiden Seiten den Hilfspunkt für die Randtangenten. (5 P)\n\nd) Wie findest du das Endprofil mit dem Lineal, ganz ohne b)? (1 P)\n\n\n![Leeres Diagramm: Raumluft, Wand, Außenluft](img/evt-21-21-leer.svg)",
+     "ergebnis": "a) AB $\\vartheta(x,0) = 0\\,°\\mathrm C$, beide RB 3. Art. b) $100\\ \\mathrm{W/m^2}$, innen $20\\,°\\mathrm C$, außen $10\\,°\\mathrm C$. c) Hilfspunkte: 25 °C bei $x=-5$ cm und 0 °C bei $x = 20$ cm. d) Beide Hilfspunkte verbinden.",
+     "loesung": [
+      {
+       "titel": "a) Bedingungen",
+       "text": "- AB: $\\vartheta(x,0) = 0\\,°\\mathrm C$ für $0\\le x\\le L$ (1 P)\n\nBeide Ränder grenzen an ein Fluid mit endlichem $\\alpha$, also zweimal **3. Art**. Beide Seiten der Gleichung zählen in $+x$-Richtung:\n\n$$-\\lambda\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{0} = \\alpha_i\\,\\big(\\vartheta_i - \\vartheta(0,t)\\big)$$\n\n$$-\\lambda\\,\\frac{\\partial \\vartheta}{\\partial x}\\bigg|_{L} = \\alpha_a\\,\\big(\\vartheta(L,t) - \\vartheta_a\\big)$$\n\n(je 1 P) Links geht Wärme hinein, also steht dort Fluid minus Wand. Rechts geht sie hinaus, also Wand minus Fluid."
+      },
+      {
+       "titel": "b) Endzustand = Wärmedurchgang",
+       "text": "Für $t\\to\\infty$ ist das eine ganz normale Aufgabe mit drei Widerständen in Reihe, je m²:\n\n| innen | Wand | außen |\n|---|---|---|\n| $1/20 = 0{,}05$ | $0{,}1/1 = 0{,}10$ | $1/10 = 0{,}10$ |\n\n$$\\dot q = \\frac{25 - 0}{0{,}25} = 100\\ \\frac{\\mathrm W}{\\mathrm{m^2}}$$\n\nInnen $25 - 100\\cdot 0{,}05 = 20\\,°\\mathrm C$, außen $0 + 100\\cdot 0{,}10 = 10\\,°\\mathrm C$."
+      },
+      {
+       "titel": "c) Die zwei Hilfspunkte",
+       "text": "Jede 3. Art hat ihren eigenen Hilfspunkt, auf der Fluidtemperatur im Abstand $\\lambda/\\alpha$ außerhalb der Wand:\n\n- links: $1/20 = 0{,}05$ m, also 25 °C bei $x = -5$ cm\n- rechts: $1/10 = 0{,}10$ m, also 0 °C bei $x = 10 + 10 = 20$ cm\n\n$\\lambda$ ist das der **Wand**. Jede linke Randtangente zeigt auf den linken Punkt, jede rechte auf den rechten."
+      },
+      {
+       "titel": "c) Kurven",
+       "text": "- $t_1$: Links schon wärmer, aber noch lange nicht 20 °C. Rechts liegt die Kurve auf 0 °C.\n- $t_2$: überall gekrümmt und durchhängend. Auch die rechte Oberfläche ist jetzt etwas über 0 °C.\n- $t\\to\\infty$: Gerade von 20 °C auf 10 °C.\n\n![Musterskizze mit zwei Hilfspunkten](img/evt-21-21.svg)"
+      },
+      {
+       "titel": "c) Muss erkennbar sein (5 P)",
+       "text": "- beide Hilfspunkte an der richtigen Stelle (1 P)\n- $t_0$ auf 0 °C, $t_1$ rechts noch 0 °C (1 P)\n- $t_2$ durchhängend, beide Oberflächen unter ihrem Endwert (1 P)\n- $t\\to\\infty$ Gerade von 20 auf 10 °C (1 P)\n- linke Randwerte steigen, linke Tangenten werden flacher (1 P)"
+      },
+      {
+       "titel": "d) Nur mit dem Lineal",
+       "text": "Im Endzustand ist das Profil in der Wand eine Gerade. Sie fällt mit ihren beiden Randtangenten zusammen und muss deshalb durch **beide** Hilfspunkte gehen. Also: Punkt links und Punkt rechts verbinden, das Stück in der Wand nachziehen. Ablesen: 20 und 10 °C. **(1 P)**\n\nDahinter steckt die Widerstandsrechnung: Jeder Übergang wirkt wie eine zusätzliche Wandschicht der Dicke $\\lambda/\\alpha$. Hier ist die „gedachte“ Wand $5 + 10 + 10 = 25$ cm dick, und 25 K verteilen sich gleichmäßig auf sie."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Randbedingung 3. Art, Tangentenregel und Wärmedurchgang. Probe mit einem Grenzfall: Für $\\alpha_a \\to\\infty$ rückt der rechte Punkt an die Oberfläche, die Wand ist dort 0 °C, und es fließen 167 W/m².\n\n**Typische Fehler:** nur einen Hilfspunkt für beide Seiten benutzt; in der rechten Randbedingung das Vorzeichen der linken übernommen; als Endzustand eine Gerade von 25 auf 0 °C **in der Wand** gezeichnet."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Anfangsprofil ist schon eine Gerade",
+     "aufgabe": "In einer 20 cm dicken Wand herrschte lange Zeit Winter: innen (links) 20 °C, außen (rechts) −10 °C, das Profil war stationär. Bei $t = 0$ springt die **äußere** Oberfläche durch Sonne und Föhn auf +20 °C und bleibt dort. Innen bleibt es bei 20 °C. Keine Quellen, ebene Wand.\n\na) Schreib die Anfangsbedingung als Formel auf, dazu beide Randbedingungen mit Art. (3 P)\n\nb) Ergänze im Diagramm die Profile für $t_1$ (früh), $t_2$ und $t\\to\\infty$. (3 P)\n\nc) In welche Richtung fließt die Wärme bei $t_1$ an der linken und an der rechten Oberfläche? (2 P)\n\nd) Gibt es eine Stelle in der Wand, die nach $t=0$ zuerst noch kälter wird? Begründe mit der Krümmung. (1 P)\n\n\n![Anfangsprofil als Gerade von 20 auf −10 °C](img/evt-21-22-leer.svg)",
+     "ergebnis": "a) $\\vartheta(x,0) = 20 - 1{,}5\\,x$ ($x$ in cm, $\\vartheta$ in °C), beide RB 1. Art. b) Das Minimum wandert von rechts nach innen, am Ende waagerecht bei 20 °C. c) An beiden Seiten in die Wand hinein. d) Nein.",
+     "loesung": [
+      {
+       "titel": "a) Die Anfangsbedingung ist eine Funktion",
+       "text": "Meist ist das Anfangsprofil waagerecht. Hier nicht. Die Gerade durch 20 °C bei $x=0$ und −10 °C bei $x = 20$ cm fällt um 1,5 K je cm:\n\n$$\\vartheta(x,0) = 20 - 1{,}5\\,x \\quad (x \\text{ in cm})$$\n\n(1 P) Die Randbedingungen ab $t > 0$ sind beide 1. Art: $\\vartheta(0,t) = 20\\,°\\mathrm C$ und $\\vartheta(L,t) = 20\\,°\\mathrm C$. (je 1 P)"
+      },
+      {
+       "titel": "b) Was passiert zuerst?",
+       "text": "Nur die **gestörte** Seite ändert sich zuerst, und das ist die rechte. Links liegt die Kurve noch genau auf der alten Geraden. Dicht an der rechten Oberfläche muss das Profil steil von 20 °C hinunter zur Geraden. Also entsteht ein **Minimum im Inneren**."
+      },
+      {
+       "titel": "b) Musterskizze",
+       "text": "- $t_2$: Die Delle ist flacher geworden und das Minimum zur Mitte gewandert.\n- $t\\to\\infty$: Beide Seiten wollen 20 °C, keine Quelle, also überall 20 °C.\n\n![Musterskizze: das Minimum wandert nach innen und verschwindet](img/evt-21-22.svg)\n\n- $t_1$: links noch auf der Geraden, rechts 20 °C, Minimum nahe der Außenseite (1 P)\n- $t_2$: durchhängend, Minimum weiter innen und höher (1 P)\n- $t\\to\\infty$: waagerecht bei 20 °C (1 P)"
+      },
+      {
+       "titel": "c) Richtung der Wärme",
+       "text": "Wärme fließt bergab. Links fällt die Kurve nach rechts: Wärme fließt nach **rechts**, vom Raum in die Wand (1 P). Rechts steigt die Kurve zur Oberfläche hin an: Wärme fließt nach **links**, von außen in die Wand (1 P). Beide Ströme treffen sich am Minimum und wärmen die Wand auf. Erst im Endzustand fließt nichts mehr."
+      },
+      {
+       "titel": "d) Wird es irgendwo kälter?",
+       "text": "$$\\frac{\\partial\\vartheta}{\\partial t} = a\\,\\frac{\\partial^2\\vartheta}{\\partial x^2}$$\n\nAuf der alten Geraden ist die Krümmung null, dort ändert sich noch nichts. Wo die Störung angekommen ist, hängt die Kurve durch, die Krümmung ist positiv und es wird **wärmer**. Eine Stelle mit negativer Krümmung gibt es nicht, also wird es nirgends kälter. **(1 P)**"
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "„Das Endprofil von gestern ist das Anfangsprofil von heute.“ So entstehen Aufgaben, die zwei Teile verbinden: erst stationärer Wärmedurchgang, dann ein neuer Randwert.\n\n**Typische Fehler:** $t_0$ automatisch waagerecht gezeichnet; die ganze Gerade nach oben geschoben, obwohl die linke Seite noch nichts gemerkt hat; am Minimum einen Knick gemacht (ohne Quelle ist die Kurve dort glatt)."
+      }
+     ]
     }
    ]
   },
@@ -898,6 +1042,62 @@
       {
        "titel": "Worauf es ankommt",
        "text": "„Halbunendlich“ ist eine Frage der **Zeit**, nicht der Größe. Typische Fehler: an der Oberfläche geprüft; volle Dicke statt halber Dicke bei beidseitiger Erwärmung; Faktor 2 statt 4 in c)."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Konzentration mit Verbrauch: Dc″ gegen k₁c",
+     "aufgabe": "Eine 2 mm dicke Schicht wird von beiden Seiten mit Stoff A versorgt. Im Inneren diffundiert A ($D = 1\\cdot 10^{-9}\\ \\mathrm{m^2/s}$). Das Bild zeigt $c_A(x)$ in einem bestimmten Moment. In der Schicht ist die Krümmung überall $\\partial^2c_A/\\partial x^2 = 6\\cdot 10^6\\ \\mathrm{mol/m^5}$.\n\n\n![Durchhängendes Konzentrationsprofil, Punkt P in der Mitte](img/evt-22-11.svg)\n\n\na) Angenommen, A reagiert **nicht**. Steigt oder sinkt $c_A$ im Punkt P? (1 P)\n\nb) Jetzt wird A in einer Reaktion 1. Ordnung verbraucht, $\\dot\\gamma_A = -k_1c_A$. Schreib die Bilanz für eine Stelle $x$ auf. Wann kann so ein durchhängendes Profil stationär sein? (2 P)\n\nc) Es ist $k_1 = 2\\cdot 10^{-3}\\ \\mathrm{1/s}$. Steigt oder sinkt $c_A$ in P, und wie schnell? Bei welcher Konzentration ändert sich gerade nichts? (3 P)\n\nd) Ein anderes Profil ist nach **oben** gewölbt. Kann es mit diesem Verbrauch stationär sein? (1 P)",
+     "ergebnis": "a) Es steigt. b) Wenn überall $D\\,c_A'' = k_1c_A$ gilt. c) Es steigt mit $2\\cdot 10^{-3}\\ \\mathrm{mol/(m^3s)}$, nichts ändert sich bei $c_A = 3\\ \\mathrm{mol/m^3}$. d) Nein, es sinkt überall.",
+     "loesung": [
+      {
+       "titel": "a) Ohne Reaktion",
+       "text": "$$\\frac{\\partial c_A}{\\partial t} = D\\,\\frac{\\partial^2c_A}{\\partial x^2}$$\n\nDas ist dieselbe Regel wie bei der Temperatur: Durchhängend heißt positive Krümmung, von beiden Seiten fließt mehr A heran, als weiterfließt. $c_A$ **steigt**."
+      },
+      {
+       "titel": "b) Mit Verbrauch",
+       "text": "$$\\frac{\\partial c_A}{\\partial t} = D\\,\\frac{\\partial^2c_A}{\\partial x^2} - k_1c_A$$\n\nIn Worten: Speichern = was die Diffusion netto heranträgt − was die Reaktion verbraucht. (1 P)\n\nStationär, wenn sich beide **an jeder Stelle** aufheben:\n\n$$D\\,\\frac{\\mathrm d^2c_A}{\\mathrm dx^2} = k_1\\,c_A$$\n\nDie Krümmung hält dann genau den Verbrauch. (1 P) Wo $c_A$ groß ist, muss die Kurve auch stärker gekrümmt sein. Eine Parabel mit überall gleicher Krümmung kann das nicht, die Lösung ist ein cosh. Es ist dieselbe Gleichung wie bei der Rippe."
+      },
+      {
+       "titel": "c) Einsetzen im Punkt P",
+       "text": "Ablesen: $c_A = 2\\ \\mathrm{mol/m^3}$.\n\n$$\\begin{aligned}D\\,c_A'' &= 10^{-9}\\cdot 6\\cdot 10^6 = 6\\cdot 10^{-3}\\ \\tfrac{\\mathrm{mol}}{\\mathrm{m^3s}} \\\\ k_1c_A &= 2\\cdot 10^{-3}\\cdot 2 = 4\\cdot 10^{-3}\\ \\tfrac{\\mathrm{mol}}{\\mathrm{m^3s}}\\end{aligned}$$\n\nEs kommt mehr an, als verbraucht wird: $c_A$ **steigt** mit $2\\cdot 10^{-3}\\ \\mathrm{mol/(m^3s)}$. (2 P)\n\nIm Gleichgewicht wären beide gleich:\n\n$$c_A = \\frac{D\\,c_A''}{k_1} = \\frac{6\\cdot 10^{-3}}{2\\cdot 10^{-3}} = 3\\ \\frac{\\mathrm{mol}}{\\mathrm{m^3}}$$\n\n(1 P) Wo $c_A$ größer als 3 ist, also näher an den Oberflächen, überwiegt der Verbrauch und $c_A$ sinkt gerade, obwohl das Profil auch dort durchhängt."
+      },
+      {
+       "titel": "d) Nach oben gewölbt",
+       "text": "Dann ist $c_A''$ negativ: Die Diffusion trägt netto A **weg**, und die Reaktion verbraucht zusätzlich. Beide Terme sind negativ, $c_A$ sinkt. Stationär wäre so ein Profil nur mit einer **Quelle** für A."
+      },
+      {
+       "titel": "Übersicht zum Merken",
+       "text": "| Stationäres Profil | ebene Schicht |\n|---|---|\n| gerade | keine Quelle, keine Senke |\n| durchhängend | Senke (A wird verbraucht) |\n| gewölbt | Quelle (A entsteht) |\n\nDie Regel „durchhängend heißt steigend“ gilt nur ohne Reaktion. Mit Reaktion musst du beide Terme vergleichen.\n\n**Typische Fehler:** mm nicht in m umgerechnet; das Vorzeichen des Verbrauchs vergessen; aus der Form allein auf „steigt“ geschlossen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Randsteigungen: wie schnell kühlt es ab?",
+     "aufgabe": "Momentaufnahme in einer 10 cm dicken ebenen Platte ($\\lambda = 2\\ \\mathrm{W/(mK)}$, $\\varrho c = 2\\cdot 10^6\\ \\mathrm{J/(m^3K)}$, keine Quelle). Die gestrichelten Randtangenten haben die eingetragenen Steigungen.\n\n\n![Gewölbtes Temperaturprofil mit zwei Randtangenten](img/evt-22-12.svg)\n\n\na) Wird die Platte wärmer oder kälter? Begründe einmal mit der Krümmung und einmal mit den Wärmeströmen. (2 P)\n\nb) Berechne die Wärmestromdichten an beiden Oberflächen. (2 P)\n\nc) Wie schnell ändert sich die mittlere Temperatur der Platte? Rechne in K/min. (2 P)\n\nd) Wie groß müsste eine gleichmäßige Wärmequelle sein, damit genau dieses Profil stationär ist? (2 P)",
+     "ergebnis": "a) Kälter. b) Links $400\\ \\mathrm{W/m^2}$ hinein, rechts $1600\\ \\mathrm{W/m^2}$ hinaus. c) $-0{,}36$ K/min. d) $1{,}2\\cdot 10^4\\ \\mathrm{W/m^3}$.",
+     "loesung": [
+      {
+       "titel": "a) Zwei Begründungen",
+       "text": "**Krümmung:** Das Profil ist nach oben gewölbt, $\\partial^2\\vartheta/\\partial x^2 < 0$. Ohne Quelle gilt $\\partial\\vartheta/\\partial t = a\\,\\partial^2\\vartheta/\\partial x^2 < 0$. Es wird kälter. (1 P)\n\n**Ströme:** Überall fällt $\\vartheta$ nach rechts, also fließt die Wärme nach rechts: links hinein, rechts hinaus. Rechts ist die Kurve steiler, es geht mehr hinaus als hinein. Der Inhalt nimmt ab. (1 P)\n\nBeides sagt dasselbe: **Krümmung ist die Änderung der Steigung, also der Unterschied der Ströme.**"
+      },
+      {
+       "titel": "b) Fourier an beiden Rändern",
+       "text": "$$\\begin{aligned}\\dot q(0) &= -\\lambda\\,\\vartheta'(0) = -2\\cdot(-200) = 400\\ \\tfrac{\\mathrm W}{\\mathrm{m^2}} \\\\ \\dot q(L) &= -\\lambda\\,\\vartheta'(L) = -2\\cdot(-800) = 1600\\ \\tfrac{\\mathrm W}{\\mathrm{m^2}}\\end{aligned}$$\n\nBeide positiv, also beide nach rechts."
+      },
+      {
+       "titel": "c) Bilanz um die ganze Platte",
+       "text": "Je m² Platte, Speicher = hinein − hinaus:\n\n$$\\varrho c\\,L\\,\\frac{\\mathrm d\\bar\\vartheta}{\\mathrm dt} = \\dot q(0) - \\dot q(L)$$\n\n$$\\frac{\\mathrm d\\bar\\vartheta}{\\mathrm dt} = \\frac{400 - 1600}{2\\cdot 10^6\\cdot 0{,}1} = -0{,}006\\ \\frac{\\mathrm K}{\\mathrm s}$$\n\nMal 60: $-0{,}36$ K je Minute. Für diese Rechnung brauchst du das Profil dazwischen gar nicht, nur die beiden Randsteigungen."
+      },
+      {
+       "titel": "d) Quelle, die alles ausgleicht",
+       "text": "Stationär heißt: Was mehr hinausgeht als hinein, muss im Inneren entstehen.\n\n$$\\dot w\\,L = 1600 - 400 = 1200\\ \\frac{\\mathrm W}{\\mathrm{m^2}}$$\n\n$$\\dot w = \\frac{1200}{0{,}1} = 12\\,000\\ \\frac{\\mathrm W}{\\mathrm{m^3}}$$\n\nDasselbe Bild kann also „kühlt ab“ oder „stationär mit Quelle“ bedeuten. Deshalb steht in der Aufgabe immer dabei, ob es Quellen gibt."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Momentaufnahme, Fourier und integrale Bilanz. Wenn du in der Klausur bei der Krümmung unsicher bist, vergleiche die Steigungen an beiden Rändern: Das ist dieselbe Aussage und leichter zu sehen.\n\n**Typische Fehler:** cm nicht in m umgerechnet; $\\dot q(0) + \\dot q(L)$ statt der Differenz; bei d) das Vorzeichen verloren und eine Senke angegeben."
       }
      ]
     }
@@ -1328,6 +1528,78 @@
       {
        "titel": "Worauf es ankommt",
        "text": "Verknüpft sind Rippe und Symmetriebedingung aus den instationären Aufgaben. Typische Fehler: $2L$ in die Formel eingesetzt; gerade Linie auf $\\vartheta_0$ gezeichnet, weil beide Wände gleich warm sind. Ohne Wärmeabgabe an die Luft wäre das richtig, hier nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Klausurformat: Profil λ, dann ankreuzen",
+     "aufgabe": "Eine runde Stabrippe (Durchmesser $d$, Länge $L$, Fußtemperatur $\\vartheta_0 > \\vartheta_U$) kann aus zwei Werkstoffen mit $\\lambda_1 < \\lambda_2$ gebaut werden. $\\alpha$ ist gleich, die Stirnfläche gibt keine Wärme ab.\n\na) Zeichne das Temperaturprofil für beide Werkstoffe. (2 P)\n\nb) Wie ändert sich der Rippenwirkungsgrad beim Wechsel von $\\lambda_1$ zu $\\lambda_2$? Kreuze an und begründe. (2 P)\n\nc) Statt den Werkstoff zu wechseln, wird die Länge verdoppelt. Was passiert mit dem abgegebenen Wärmestrom? Kreuze an und begründe. (2 P)\n\n\n![Rippe und leeres Diagramm](img/evt-23-15-leer.svg)",
+     "auswahl": [
+      "b) $\\eta_R$ steigt",
+      "b) $\\eta_R$ sinkt",
+      "b) $\\eta_R$ bleibt gleich",
+      "c) $\\dot Q_R$ verdoppelt sich genau",
+      "c) $\\dot Q_R$ steigt auf weniger als das Doppelte",
+      "c) $\\dot Q_R$ steigt auf mehr als das Doppelte"
+     ],
+     "richtig": [
+      0,
+      4
+     ],
+     "ergebnis": "a) Beide starten bei $\\vartheta_0$ und enden waagerecht über $\\vartheta_U$, $\\lambda_2$ liegt höher. b) $\\eta_R$ steigt. c) $\\dot Q_R$ steigt auf weniger als das Doppelte.",
+     "loesung": [
+      {
+       "titel": "a) Musterskizze",
+       "text": "Wer besser leitet, braucht weniger Gefälle, um die Wärme nach hinten zu bringen. Die Kurve für $\\lambda_2$ fällt weniger ab und liegt überall höher. An der Spitze ist der Wärmestrom null, beide Kurven enden **waagerecht**.\n\n![Musterskizze: zwei Wärmeleitfähigkeiten](img/evt-23-15.svg)\n\n- gemeinsamer Start bei $\\vartheta_0$, waagerechtes Ende über $\\vartheta_U$ (1 P)\n- $\\lambda_2$ liegt über $\\lambda_1$ (1 P)"
+      },
+      {
+       "titel": "b) Begründungskette",
+       "text": "Schreib die Kette so kurz hin:\n\n$\\lambda$ größer → Rippe kühlt nach hinten weniger aus → $\\bar\\vartheta_R$ steigt → $\\eta_R$ **steigt**, denn\n\n$$\\eta_R = \\frac{\\bar\\vartheta_R - \\vartheta_U}{\\vartheta_0 - \\vartheta_U}$$\n\nKreuz 1 P, Begründung 1 P. Gleichwertig über die Formel: $mL = \\sqrt{4\\alpha/(\\lambda d)}\\,L$ wird kleiner, und $\\tanh(mL)/(mL)$ wächst, wenn $mL$ kleiner wird."
+      },
+      {
+       "titel": "c) Länge verdoppelt",
+       "text": "$$\\dot Q_R = \\eta_R\\,\\alpha\\,\\underbrace{\\pi d L}_{\\text{Mantel}}\\,(\\vartheta_0 - \\vartheta_U)$$\n\nDie Mantelfläche verdoppelt sich. Das neue Stück sitzt aber hinten, wo die Rippe schon kühler ist: $\\eta_R$ sinkt. Also steigt $\\dot Q_R$, aber auf **weniger als das Doppelte**.\n\nZahlenbeispiel: von $mL = 1$ auf $mL = 2$ sinkt $\\eta_R$ von 0,76 auf 0,48, der Wärmestrom steigt auf das 1,27-Fache. War die Rippe schon lang ($mL > 3$), ändert sich fast nichts mehr."
+      },
+      {
+       "titel": "Verwechslungsgefahr",
+       "text": "| Änderung | $\\eta_R$ | $\\dot Q_R$ |\n|---|---|---|\n| $\\alpha$ doppelt | sinkt | steigt, < doppelt |\n| $\\lambda$ doppelt | steigt | steigt, ≤ 1,41-fach |\n| $L$ doppelt | sinkt | steigt, < doppelt |\n| $d$ doppelt | steigt | steigt, **mehr** als doppelt |\n\nNur beim Durchmesser ist es mehr als das Doppelte, weil Fläche **und** Wirkungsgrad wachsen. Genau danach wurde in SoSe 2025 gefragt."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Die Kurven vertauscht, weil „gut leiten“ nach „viel Temperaturabfall“ klingt. Es ist umgekehrt.\n- Nur angekreuzt, nicht begründet: halbe Punktzahl.\n- Bei c) „doppelt, weil doppelte Fläche“."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Gleiches Material: eine dicke, vier dünne",
+     "aufgabe": "Ein Kühlkörper kann mit gleich viel Aluminium auf zwei Arten gebaut werden: **eine** runde Stabrippe mit dem Durchmesser $d$ oder **vier** Stabrippen mit $d/2$. Länge $L$, $\\alpha$, $\\vartheta_0$ und $\\vartheta_U$ sind gleich, die Stirnflächen sind vernachlässigbar. Für die dicke Rippe ist $mL = 1$.\n\na) Zeige, dass beide Varianten gleich viel Material brauchen. Wie verhalten sich die Mantelflächen? (2 P)\n\nb) Wie groß ist $mL$ bei den dünnen Rippen? Zeichne beide Temperaturprofile. (3 P)\n\nc) Um welchen Faktor ändert sich der gesamte Wärmestrom? Benutze $\\tanh(1) \\approx 0{,}76$ und $\\tanh(1{,}41) \\approx 0{,}89$. (2 P)\n\nd) Wie groß ist der Faktor für sehr kurze und für sehr lange Rippen? (2 P)\n\ne) Warum baut man trotzdem nicht tausend haarfeine Rippen? (1 P)\n\n\n![Eine dicke und vier dünne Rippen, leeres Diagramm](img/evt-23-16-leer.svg)",
+     "ergebnis": "a) Querschnitt gleich, Mantelfläche doppelt. b) $mL = \\sqrt 2 \\approx 1{,}41$, die dünnen liegen tiefer. c) 1,65-mal so viel. d) Kurz: 2, lang: $\\sqrt 2$. e) Die Luft dazwischen strömt nicht mehr, $\\alpha$ sinkt.",
+     "loesung": [
+      {
+       "titel": "a) Material und Fläche",
+       "text": "Querschnitt, bei gleicher Länge also auch das Volumen:\n\n$$4\\cdot\\frac{\\pi}{4}\\left(\\frac d2\\right)^2 = \\frac{\\pi d^2}{4} \\quad\\text{gleich}$$\n\nMantelfläche:\n\n$$4\\cdot\\pi\\,\\frac d2\\,L = 2\\,\\pi d L \\quad\\text{doppelt so groß}$$\n\nJe 1 P."
+      },
+      {
+       "titel": "b) mL der dünnen Rippen",
+       "text": "$$mL = \\sqrt{\\frac{4\\alpha}{\\lambda d}}\\;L$$\n\nHalber Durchmesser verdoppelt den Inhalt der Wurzel: $mL = \\sqrt 2\\cdot 1 \\approx 1{,}41$. (1 P) Dünne Rippen haben im Verhältnis zu ihrem Querschnitt mehr Oberfläche, sie kühlen nach hinten stärker aus.\n\n![Musterskizze: Profil der dicken und der dünnen Rippen](img/evt-23-16.svg)\n\n- beide waagerecht am Ende, über $\\vartheta_U$ (1 P)\n- dünne Rippe liegt überall tiefer (1 P)"
+      },
+      {
+       "titel": "c) Gesamter Wärmestrom",
+       "text": "$\\dot Q = \\eta_R\\cdot\\alpha\\cdot A_{Mantel}\\cdot(\\vartheta_0-\\vartheta_U)$. Zwei Effekte gegeneinander:\n\n- Fläche: Faktor 2\n- Wirkungsgrad: von $0{,}76/1 = 0{,}76$ auf $0{,}89/1{,}41 = 0{,}63$\n\n$$\\frac{\\dot Q_{4\\times}}{\\dot Q_{1\\times}} = 2\\cdot\\frac{0{,}63}{0{,}76} \\approx 1{,}65$$\n\nBei gleichem Material 65 % mehr Wärme."
+      },
+      {
+       "titel": "d) Grenzfälle",
+       "text": "- **Sehr kurz** ($mL\\to 0$): Beide haben $\\eta_R \\approx 1$. Nur die Fläche zählt: Faktor **2**. (1 P)\n- **Sehr lang** ($mL$ groß): $\\tanh \\approx 1$, also $\\eta_R \\approx 1/(mL)$. Der Wirkungsgrad sinkt um $\\sqrt 2$: Faktor $2/\\sqrt 2 = \\sqrt 2 \\approx$ **1,41**. (1 P)\n\nViele dünne sind also in jedem Fall besser, der Vorteil liegt zwischen 41 % und 100 %."
+      },
+      {
+       "titel": "e) Grenze in der Praxis",
+       "text": "Stehen die Rippen zu eng, kommt kaum noch Luft hindurch. Die Luft dazwischen wird warm, $\\alpha$ und die Temperaturdifferenz sinken. Die Annahme „gleiches $\\alpha$“ stimmt dann nicht mehr. Dazu kommen Herstellung und Festigkeit."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Geometrie, $mL$ und Wirkungsgrad, dazu die zwei Grenzfälle. Es ist die Umkehrung der Frage „Was bringt der doppelte Durchmesser?“. Dort wächst $\\dot Q$ auf das 2- bis 2,83-Fache, aber mit **vierfachem** Material.\n\n**Typische Fehler:** nur auf $\\eta_R$ geschaut und die dicke Rippe für besser gehalten; $mL$ halbiert statt mit $\\sqrt 2$ multipliziert; die Fläche von nur einer dünnen Rippe eingesetzt."
       }
      ]
     }
@@ -1820,6 +2092,78 @@
        "text": "Mit $D\\to\\lambda$, $\\beta\\to\\alpha$, $c_A \\to \\vartheta-\\vartheta_U$ steht hier die Rippengleichung. In der echten Klausur gab es genau diesen Aufgabentyp mit „Differentialgleichung herleiten, nicht lösen“."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Ring mit Senke: zweimal integrieren",
+     "aufgabe": "Um ein Heizrohr (Außenradius $r_1 = 5$ cm) liegt eine zylindrische Katalysatorschüttung bis $r_2 = 10$ cm. Die Reaktion verbraucht überall gleich viel Wärme: $\\dot w = -2\\cdot 10^4\\ \\mathrm{W/m^3}$. Das Heizrohr hält die innere Oberfläche auf $\\vartheta_W = 200\\,°\\mathrm C$, außen ist die Schüttung perfekt isoliert. $\\lambda = 2\\ \\mathrm{W/(mK)}$, stationär. Die Bilanz am Ring hat ergeben:\n\n$$0 = \\frac 1r\\,\\frac{\\mathrm d}{\\mathrm dr}\\left(r\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dr}\\right) + \\frac{\\dot w}{\\lambda}$$\n\na) Integriere zweimal und gib die allgemeine Lösung an. (3 P)\n\nb) Schreib beide Randbedingungen auf und bestimme $C_1$ mit Zahlen. (3 P)\n\nc) Wie groß ist die Temperatur an der Außenseite? ($\\ln 2 \\approx 0{,}69$) (2 P)\n\nd) Zeichne $\\vartheta(r)$. (2 P)\n\ne) Prüfe mit einer Bilanz, ob der Wärmestrom am Heizrohr stimmt. (2 P)\n\n\n![Leeres Diagramm: Heizrohr und Schüttung](img/evt-25-09-leer.svg)",
+     "ergebnis": "a) $\\vartheta = -\\frac{\\dot w}{4\\lambda}r^2 + C_1\\ln r + C_2$. b) $C_1 = \\frac{\\dot w r_2^2}{2\\lambda} = -50$ K. c) Rund $184\\,°\\mathrm C$. e) Beide Wege geben 471 W je Meter.",
+     "loesung": [
+      {
+       "titel": "a) Erste Integration",
+       "text": "Der Trick ist, den Ausdruck in der Klammer als **ein** Stück stehen zu lassen. Mit $r$ multiplizieren und umstellen:\n\n$$\\frac{\\mathrm d}{\\mathrm dr}\\left(r\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dr}\\right) = -\\frac{\\dot w}{\\lambda}\\,r$$\n\nJetzt beide Seiten integrieren. Links fällt die Ableitung einfach weg, aus $r$ wird $r^2/2$:\n\n$$r\\,\\frac{\\mathrm d\\vartheta}{\\mathrm dr} = -\\frac{\\dot w}{2\\lambda}\\,r^2 + C_1$$\n\n(1 P)"
+      },
+      {
+       "titel": "a) Zweite Integration",
+       "text": "Erst durch $r$ teilen, auch die Konstante:\n\n$$\\frac{\\mathrm d\\vartheta}{\\mathrm dr} = -\\frac{\\dot w}{2\\lambda}\\,r + \\frac{C_1}{r}$$\n\n(1 P) Dann noch einmal integrieren. Aus $1/r$ wird $\\ln r$:\n\n$$\\vartheta = -\\frac{\\dot w}{4\\lambda}\\,r^2 + C_1\\ln r + C_2$$\n\n(1 P) Ohne Quelle ($\\dot w = 0$) bleibt $C_1\\ln r + C_2$ übrig, das bekannte ln-Profil der Rohrwand."
+      },
+      {
+       "titel": "b) Randbedingungen",
+       "text": "Zwei Integrationskonstanten, also zwei Bedingungen:\n\n- innen: $\\vartheta(r_1) = \\vartheta_W$ (1. Art)\n- außen isoliert: $\\frac{\\mathrm d\\vartheta}{\\mathrm dr}\\Big|_{r_2} = 0$ (2. Art mit null)\n\n(2 P) Nimm zuerst die Bedingung mit der **Ableitung**. Sie enthält $C_2$ nicht, du bekommst $C_1$ direkt."
+      },
+      {
+       "titel": "b) C₁ ausrechnen",
+       "text": "$$0 = -\\frac{\\dot w}{2\\lambda}\\,r_2 + \\frac{C_1}{r_2} \\;\\Rightarrow\\; C_1 = \\frac{\\dot w\\,r_2^2}{2\\lambda}$$\n\n$$C_1 = \\frac{-2\\cdot 10^4\\cdot 0{,}1^2}{2\\cdot 2} = \\frac{-200}{4} = -50\\ \\mathrm K$$\n\n(1 P)"
+      },
+      {
+       "titel": "c) Temperatur außen",
+       "text": "$C_2$ musst du nicht einzeln ausrechnen. Bilde die Differenz $\\vartheta(r_2) - \\vartheta(r_1)$, dann fällt es weg:\n\n$$\\begin{aligned}\\Delta\\vartheta &= -\\frac{\\dot w}{4\\lambda}\\,(r_2^2 - r_1^2) + C_1\\ln\\frac{r_2}{r_1} \\\\ &= 2500\\cdot 0{,}0075 - 50\\cdot 0{,}69 \\\\ &= 18{,}75 - 34{,}5 \\approx -16\\ \\mathrm K\\end{aligned}$$\n\nAußen sind es rund $200 - 16 = 184\\,°\\mathrm C$. Achte auf das Vorzeichen: $\\dot w$ ist negativ, deshalb ist $-\\dot w/(4\\lambda) = +2500$ K/m²."
+      },
+      {
+       "titel": "d) Skizze",
+       "text": "Am Heizrohr muss die ganze Wärme hinein, dort ist es am steilsten. Nach außen wird immer weniger gebraucht, an der Isolierung kommt die Kurve **waagerecht** an.\n\n![Musterskizze: fallend, außen waagerecht](img/evt-25-09.svg)\n\n- 200 °C innen, steil fallend, durchhängend (1 P)\n- waagerecht bei $r_2$, rund 184 °C (1 P)"
+      },
+      {
+       "titel": "e) Probe mit der Bilanz",
+       "text": "**Aus dem Profil:** Steigung bei $r_1$:\n\n$$\\begin{aligned}\\vartheta'(r_1) &= 5000\\cdot 0{,}05 - \\frac{50}{0{,}05} \\\\ &= 250 - 1000 = -750\\ \\tfrac{\\mathrm K}{\\mathrm m}\\end{aligned}$$\n\n$\\dot q = 2\\cdot 750 = 1500\\ \\mathrm{W/m^2}$, mal Mantelfläche $2\\pi\\cdot 0{,}05 = 0{,}314\\ \\mathrm{m^2}$ je Meter: **471 W/m**.\n\n**Aus dem Verbrauch:** Volumen je Meter $\\pi(r_2^2 - r_1^2) = 0{,}02355\\ \\mathrm{m^2}$, mal $2\\cdot 10^4\\ \\mathrm{W/m^3}$: **471 W/m**. Stimmt."
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "Den größten Teil der Punkte gibt es für den Weg: Integrieren, Randbedingungen, Konstante. Verrechnest du dich bei den Zahlen, ist das nur ein Folgefehler.\n\n**Typische Fehler:** nach der ersten Integration $C_1$ nicht durch $r$ geteilt; $\\frac1r$ zu früh ausmultipliziert; bei der Bedingung außen $\\vartheta = 0$ statt $\\vartheta' = 0$ gesetzt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Rohrreaktor gegen Rührkessel",
+     "aufgabe": "Abwasser ($\\dot V = 0{,}01\\ \\mathrm{m^3/s}$, $c_{ein} = 30\\ \\mathrm{mol/m^3}$) soll von Stoff A befreit werden. A zerfällt in einer Reaktion 1. Ordnung, $\\dot\\gamma_A = -k_1c_A$ mit $k_1 = 0{,}02\\ \\mathrm{1/s}$. Zur Wahl stehen ein durchströmtes **Rohr** (keine Vermischung in Strömungsrichtung, Diffusion vernachlässigbar) und ein ideal durchmischter **Kessel**, beide mit $V = 1\\ \\mathrm{m^3}$. Stationär.\n\na) Skizziere für das Rohr ein Element der Länge $\\mathrm dx$ und leite die Differentialgleichung für $c_A(x)$ her (Querschnitt $A_q$). (4 P)\n\nb) Löse sie und berechne die Konzentration am Austritt. ($e^{-2}\\approx 0{,}135$) (3 P)\n\nc) Welche Austrittskonzentration hat der Kessel? (2 P)\n\nd) Zeichne beide Konzentrationsverläufe. Warum schafft das Rohr mehr, obwohl Volumen und Reaktion gleich sind? (3 P)\n\n\n![Leeres Diagramm: Konzentration über der Länge](img/evt-25-10-leer.svg)",
+     "ergebnis": "a) $\\dot V\\,\\frac{\\mathrm dc_A}{\\mathrm dx} = -k_1c_AA_q$. b) $c_A = c_{ein}\\,e^{-k_1A_qx/\\dot V}$, am Ende rund $4\\ \\mathrm{mol/m^3}$. c) $10\\ \\mathrm{mol/m^3}$. d) Im Kessel läuft die Reaktion überall bei der niedrigen Austrittskonzentration.",
+     "loesung": [
+      {
+       "titel": "a) Element und Ströme",
+       "text": "![Element im Rohrreaktor](img/evt-25-10-element.svg)\n\n\nMit der Strömung hinein $\\dot N_A(x) = \\dot Vc_A(x)$, heraus $\\dot N_A(x+\\mathrm dx)$, im Volumen $\\mathrm dV = A_q\\,\\mathrm dx$ reagiert A weg. Über die Rohrwand geht nichts.\n\nElement mit Strömen 2 P."
+      },
+      {
+       "titel": "a) Bilanz → DGL",
+       "text": "$$0 = \\dot N_A(x) - \\dot N_A(x+\\mathrm dx) + \\dot\\gamma_A\\,\\mathrm dV$$\n\nTaylor für den Ausgang, dann einsetzen:\n\n$$0 = -\\dot V\\,\\frac{\\mathrm dc_A}{\\mathrm dx}\\,\\mathrm dx - k_1c_A\\,A_q\\,\\mathrm dx$$\n\n(1 P) Durch $\\mathrm dx$ teilen:\n\n$$\\frac{\\mathrm dc_A}{\\mathrm dx} = -\\frac{k_1A_q}{\\dot V}\\,c_A$$\n\n(1 P)"
+      },
+      {
+       "titel": "b) Lösen",
+       "text": "Trennung der Variablen:\n\n$$\\int_{c_{ein}}^{c}\\frac{\\mathrm dc_A}{c_A} = -\\frac{k_1A_q}{\\dot V}\\int_0^x\\mathrm dx$$\n\n$$c_A(x) = c_{ein}\\;e^{-k_1A_qx/\\dot V}$$\n\n(2 P) Am Austritt ist $A_qL = V$:\n\n$$\\frac{k_1V}{\\dot V} = \\frac{0{,}02\\cdot 1}{0{,}01} = 2$$\n\n$$c_{aus} = 30\\cdot 0{,}135 \\approx 4\\ \\frac{\\mathrm{mol}}{\\mathrm{m^3}}$$\n\n(1 P) $V/\\dot V = 100$ s ist die Zeit, die ein Wasserteilchen im Rohr verbringt."
+      },
+      {
+       "titel": "c) Kessel",
+       "text": "Ideal durchmischt: überall und im Ablauf dieselbe Konzentration. Integrale Bilanz:\n\n$$0 = \\dot V(c_{ein} - c_{aus}) - k_1c_{aus}V$$\n\n$$c_{aus} = \\frac{c_{ein}}{1 + k_1V/\\dot V} = \\frac{30}{1+2} = 10\\ \\frac{\\mathrm{mol}}{\\mathrm{m^3}}$$"
+      },
+      {
+       "titel": "d) Skizze und Begründung",
+       "text": "![Musterskizze: Rohr fallend, Kessel waagerecht](img/evt-25-10.svg)\n\n- Rohr: e-Funktion von 30 auf 4, am Eintritt am steilsten (1 P)\n- Kessel: waagerecht bei 10, am Eintritt ein Sprung von 30 auf 10 (1 P)\n\nDie Reaktion ist umso schneller, je mehr A da ist. Im Rohr läuft sie vorn bei hoher Konzentration und damit schnell. Im Kessel wird der Zulauf sofort verdünnt, die Reaktion läuft **überall** nur bei 10 mol/m³. **(1 P)** Um ebenfalls auf 4 mol/m³ zu kommen, bräuchte der Kessel gut das Dreifache an Volumen."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Differentielle und integrale Bilanz für denselben Vorgang. Merke: Gesucht ist ein **Verlauf** → Element $\\mathrm dx$. Überall derselbe Wert → Bilanz um den ganzen Behälter.\n\nDie Rohrgleichung kennst du schon: Es ist dieselbe e-Funktion wie beim Fernwärmerohr, mit $k_1V$ statt $kA$ und $\\dot V$ statt $\\dot C$.\n\n**Typische Fehler:** die Reaktion mit $\\pi D\\,\\mathrm dx$ statt mit $A_q\\,\\mathrm dx$ multipliziert (sie läuft im Volumen, nicht an der Wand); im Kessel mit $c_{ein}$ in der Reaktion gerechnet; den Kessel als fallende Kurve gezeichnet."
+      }
+     ]
     }
    ]
   },
@@ -2007,6 +2351,42 @@
       {
        "titel": "Typische Fehler",
        "text": "- Für B die volle Dicke eingesetzt.\n- Umsatz verdoppelt, weil die Oberfläche doppelt so groß ist. Das wäre nur bei sehr großem Ha richtig."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Reaktion 0. Ordnung: Parabel, Ende bei null",
+     "aufgabe": "Sauerstoff diffundiert von der Oberfläche ($y=0$, $c_0 = 0{,}25\\ \\mathrm{mol/m^3}$) in einen 3 mm dicken Biofilm ($D = 2\\cdot 10^{-9}\\ \\mathrm{m^2/s}$). Die Bakterien verbrauchen ihn mit **konstanter** Geschwindigkeit, solange welcher da ist: $\\dot\\gamma_A = -k_0$ mit $k_0 = 1\\cdot 10^{-3}\\ \\mathrm{mol/(m^3s)}$. Das ist eine Reaktion 0. Ordnung. Stationär.\n\na) Stelle die Differentialgleichung für $c_A(y)$ auf. Welche Form hat die Kurve? (2 P)\n\nb) Der Sauerstoff reicht nur bis zu einer Tiefe $\\delta_p$. Welche **zwei** Bedingungen gelten dort? Leite daraus $c_A(y)$ und $\\delta_p$ her. (4 P)\n\nc) Berechne $\\delta_p$. Wie viel Prozent des Films arbeiten mit Sauerstoff? (2 P)\n\nd) Zeichne $c_A(y)$, und dazu gestrichelt ein Profil 1. Ordnung mit gleicher Anfangssteigung. (2 P)\n\ne) $c_0$ wird halbiert. Auf das Wievielfache sinken $\\delta_p$ und der aufgenommene Strom? (2 P)\n\n\n![Leeres Diagramm: Biofilm von 0 bis 3 mm](img/evt-26-07-leer.svg)",
+     "ergebnis": "a) $D\\,c_A'' = k_0$, eine Parabel. b) $c_A = c_0(1-y/\\delta_p)^2$ mit $\\delta_p = \\sqrt{2Dc_0/k_0}$. c) 1 mm, ein Drittel. e) Beide auf das $1/\\sqrt2 \\approx 0{,}71$-Fache.",
+     "loesung": [
+      {
+       "titel": "a) Gleichung",
+       "text": "Stationäre Bilanz an einer Scheibe: Was die Diffusion netto heranträgt, wird verbraucht.\n\n$$D\\,\\frac{\\mathrm d^2c_A}{\\mathrm dy^2} = k_0$$\n\n(1 P) Bei 1. Ordnung stünde rechts $k_1c_A$. Hier ist die rechte Seite **konstant**. Konstante Krümmung heißt Parabel (1 P). Vergleiche die Platte mit gleichmäßiger Wärmequelle, dort ist es dieselbe Mathematik mit umgekehrtem Vorzeichen."
+      },
+      {
+       "titel": "b) Bedingungen am Ende der Sauerstoffzone",
+       "text": "Bei $y=\\delta_p$ ist kein Sauerstoff mehr da, und es fließt auch keiner weiter (dahinter verbraucht ihn niemand):\n\n$$c_A(\\delta_p) = 0 \\qquad \\frac{\\mathrm dc_A}{\\mathrm dy}\\bigg|_{\\delta_p} = 0$$\n\n(2 P) Mit $c_A(0) = c_0$ sind das drei Bedingungen: zwei für die Integrationskonstanten, eine für die unbekannte Tiefe $\\delta_p$."
+      },
+      {
+       "titel": "b) Lösung",
+       "text": "Eine Parabel, die bei $\\delta_p$ den Wert null **und** die Steigung null hat, lautet\n\n$$c_A = \\frac{k_0}{2D}\\,(\\delta_p - y)^2$$\n\nProbe: zweimal ableiten gibt $k_0/D$. Passt. (1 P) An der Oberfläche muss $c_0$ herauskommen:\n\n$$c_0 = \\frac{k_0}{2D}\\,\\delta_p^2 \\;\\Rightarrow\\; \\delta_p = \\sqrt{\\frac{2Dc_0}{k_0}}$$\n\n(1 P) Damit lässt sich das Profil kurz als $c_A = c_0(1 - y/\\delta_p)^2$ schreiben."
+      },
+      {
+       "titel": "c) Zahlen",
+       "text": "$$\\delta_p = \\sqrt{\\frac{2\\cdot 2\\cdot 10^{-9}\\cdot 0{,}25}{10^{-3}}} = \\sqrt{10^{-6}} = 10^{-3}\\ \\mathrm m$$\n\n1 mm von 3 mm: Nur **ein Drittel** des Films bekommt Sauerstoff. Die hinteren 2 mm sind nutzlos, der Film könnte dünner sein, ohne dass sich etwas ändert."
+      },
+      {
+       "titel": "d) Skizze",
+       "text": "![Parabel endet bei 1 mm, e-Funktion läuft aus](img/evt-26-07.svg)\n\n- Parabel: fällt auf null bei 1 mm und kommt dort waagerecht an, danach null (1 P)\n- 1. Ordnung: gleiche Anfangssteigung, läuft aus und wird nie ganz null (1 P)\n\nWarum der Unterschied? Bei 1. Ordnung verbrauchen die Bakterien immer weniger, je weniger da ist. Bei 0. Ordnung verbrauchen sie bis zum letzten Rest gleich viel."
+      },
+      {
+       "titel": "e) Halbe Oberflächenkonzentration",
+       "text": "$\\delta_p \\propto \\sqrt{c_0}$, also Faktor $\\sqrt{0{,}5} = 0{,}71$. (1 P)\n\nDer aufgenommene Strom ist das, was in der Zone verbraucht wird:\n\n$$\\dot n_A = k_0\\,\\delta_p$$\n\nAuch er sinkt nur auf das 0,71-Fache. (1 P) Am Anfang waren es $10^{-3}\\cdot 10^{-3} = 10^{-6}\\ \\mathrm{mol/(m^2s)}$. Bei 1. Ordnung wäre es anders: Die Eindringtiefe $\\sqrt{D/k_1}$ hängt gar nicht von $c_0$ ab, und der Strom halbiert sich."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "In der Klausur kam bisher die 1. Ordnung mit der Hatta-Zahl. Steht aber „konstante Verbrauchsrate“ oder „0. Ordnung“ da, ist die Ha-Formel **falsch** und du brauchst diese Parabel.\n\n**Typische Fehler:** cosh und Ha trotzdem benutzt; die Parabel hinter $\\delta_p$ wieder ansteigen lassen; nur $c_A(\\delta_p) = 0$ gefordert und die waagerechte Tangente vergessen."
       }
      ]
     }

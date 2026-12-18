@@ -60,6 +60,12 @@
       baueFach(f, teile);
     }));
   }
+  /* Gleiche Gruppen zusammenziehen (in der Reihenfolge ihres ersten Auftretens), sonst steht eine Überschrift mehrfach in der Liste */
+  function nachGruppen(liste) {
+    var rang = {}, n = 0;
+    liste.forEach(function (x) { var g = x.gruppe || ""; if (rang[g] === undefined) rang[g] = n++; });
+    return liste.map(function (x, i) { return [x, i]; }).sort(function (a, b) { return rang[a[0].gruppe || ""] - rang[b[0].gruppe || ""] || a[1] - b[1]; }).map(function (p) { return p[0]; });
+  }
   /* Aus den Dateien eines Fachs die Nachschlagetabellen bauen */
   function baueFach(f, teile) {
     var F = D.fach[f] = { karten: [], aufgaben: [], rezepte: [], tests: [], weglassen: [], fehlt: 0 };
@@ -67,11 +73,13 @@
       if (!j) { F.fehlt++; return; }
       if (!Array.isArray(F[j.art])) return;
       F[j.art].push(j);
-      if (j.art === "karten") { j.karten = j.karten || []; j.karten.forEach(function (k) { k.deck = j.id; k.fehlerTitel = j.fehlerTitel || "Typische Fehler"; D.karte[k.id] = k; }); }
-      if (j.art === "rezepte") { j.rezepte = j.rezepte || []; j.rezepte.forEach(function (r) { D.rezept[r.id] = r; }); }
+      if (j.art === "karten") { j.karten = nachGruppen(j.karten || []); j.karten.forEach(function (k) { k.deck = j.id; k.fehlerTitel = j.fehlerTitel || "Typische Fehler"; D.karte[k.id] = k; }); }
+      if (j.art === "rezepte") { j.rezepte = nachGruppen(j.rezepte || []); j.rezepte.forEach(function (r) { D.rezept[r.id] = r; }); }
       if (j.art === "aufgaben") {
-        j.typen = (j.typen || []).filter(function (t) { return t.varianten && t.varianten.length; });
-        j.typen.forEach(function (t) { t.varianten.forEach(function (v) { v.key = L.schluessel(v); }); D.typ[t.id] = t; });
+        // „nurTest“: Typ kommt nur in Probetests vor (Generalprobe), nicht in Liste, Gemischt, Schwächen und Zählungen
+        j.alle = (j.typen || []).filter(function (t) { return t.varianten && t.varianten.length; });
+        j.alle.forEach(function (t) { t.varianten.forEach(function (v) { v.key = L.schluessel(v); }); D.typ[t.id] = t; });
+        j.typen = j.alle.filter(function (t) { return !t.nurTest; });
       }
     });
     ["karten", "aufgaben", "rezepte", "tests", "weglassen"].forEach(function (a) { F[a].sort(nachReihenfolge); });
@@ -231,7 +239,7 @@
     // Grauer Rand nur dort, wo es wirklich weitergeht
     (w || app).querySelectorAll(".fd, .fi.breit, .tabelle").forEach(function (k) { k.classList.toggle("weiter", k.scrollWidth > k.clientWidth + 1); });
     // Breite Tabelle: erste Spalte bleibt beim Schieben stehen, wenn sie höchstens den halben Kasten braucht
-    (w || app).querySelectorAll(".tabelle").forEach(function (k) { var z = k.querySelector("tr > *"); k.classList.toggle("fix", k.classList.contains("weiter") && !!z && z.offsetWidth <= k.clientWidth / 2); });
+    (w || app).querySelectorAll(".tabelle").forEach(function (k) { var z = k.querySelector("tr > *"); k.classList.toggle("fix", k.classList.contains("weiter") && !k.querySelector(".verlauf") && !!z && z.offsetWidth <= k.clientWidth / 2); });
   }
 
   /* ========== 4 Ansichten ========== */
@@ -519,7 +527,8 @@
   }
 
   /* ----- Aufgaben: Liste ----- */
-  function fehlerVon(f) { return L.fehlerAufgaben(typenVon(f), S.aufgaben); }
+  /* „Nur Fehler“ nimmt auch Aufgaben aus einer Generalprobe, wenn sie nach dem Test übernommen wurden */
+  function fehlerVon(f) { return L.fehlerAufgaben([].concat.apply([], D.fach[f].aufgaben.map(function (a) { return a.alle; })), S.aufgaben); }
   function gewaehlteTypen(f) {
     var e = einst(f), alle = typenVon(f).map(function (t) { return t.id; }), w = alle.filter(function (id) { return e.typen[id]; });
     return w.length ? w : alle;
@@ -728,29 +737,35 @@
   function puls() { var l = S.lauf; if (l && !l.fertig && l.rest === null && !frisch) { l.puls = Date.now(); sichere("lauf"); } }
   document.addEventListener("visibilitychange", puls); window.addEventListener("pagehide", puls);
   function summe(t) { return t.slots.reduce(function (s, x) { return s + (x.punkte || 0); }, 0); }
+  /* Generalprobe: Test, der Aufgaben zieht, die es sonst nirgends in der App gibt */
+  function generalprobe(t) { return t.slots.some(function (s) { return (s.typen || []).some(function (id) { return D.typ[id] && D.typ[id].nurTest; }); }); }
+  function geschrieben(f, id) { var v = S.verlauf.filter(function (x) { return x.fach === f && x.id === id; })[0]; return v ? tagText(new Date(v.t)) : ""; }
+  function tagText(d) { return ("0" + d.getDate()).slice(-2) + "." + ("0" + (d.getMonth() + 1)).slice(-2) + "." + d.getFullYear(); }
   function testVon(f, id) { return testsVon(f).filter(function (t) { return t.id === id; })[0]; }
   function verlaufZeilen(f, id) {
     return S.verlauf.filter(function (v) { return v.fach === f && (!id || v.id === id); }).map(function (v) {
       var d = new Date(v.t);
-      return h("tr", {}, h("td", {}, ("0" + d.getDate()).slice(-2) + "." + ("0" + (d.getMonth() + 1)).slice(-2) + "." + d.getFullYear()), !id && h("td", {}, v.titel),
-        h("td", { "class": "rechts" }, zahl(v.punkte) + " / " + zahl(v.max) + " P"), h("td", { "class": "rechts" }, Math.round(100 * v.punkte / v.max) + " %"), h("td", { "class": "rechts" }, Math.round(v.dauer / 60) + " min"));
+      return h("tr", {}, h("td", {}, id ? tagText(d) : tagText(d).slice(0, 6)), !id && h("td", { "class": "name" }, v.titel),
+        h("td", { "class": "rechts" }, zahl(v.punkte) + " / " + zahl(v.max) + " P"), h("td", { "class": "rechts" }, Math.round(100 * v.punkte / v.max) + " %"), !!id && h("td", { "class": "rechts" }, Math.round(v.dauer / 60) + " min")); // in der Übersicht ohne Dauer, sonst wird die Zeile zu breit
     });
   }
   function zeigeTests(f, _, F) {
     var l = S.lauf, alt = verlaufZeilen(f);
     setze(kopf(zurKnopf(F.kurz, "#/" + f)), h("h1", {}, "Probetest"),
       l && reihe(knopf(l.fertig ? "Auswertung fortsetzen" : "Laufenden Test fortsetzen", function () { geh("#/" + l.fach + "/testlauf"); }, "primaer")),
-      h("nav", { "class": "liste" }, testsVon(f).map(function (t) {
+      h("nav", { "class": "liste" }, gruppiert(nachGruppen(testsVon(f)), function (t) {
+        var war = generalprobe(t) && geschrieben(f, t.id);
         return h("a", { "class": "zeile hoch", href: "#/" + f + "/test/" + t.id }, h("span", { "class": "haupt" }, h("span", { "class": "titel einzeilig" }, t.titel),
-          h("span", { "class": "neben" }, [t.minuten + " min", mehr(t.slots.length, "Aufgabe", "Aufgaben"), zahl(summe(t)) + " P"].join(" · "))), h("span", { "class": "pfeil" }, "›"));
+          h("span", { "class": "neben" }, war ? "schon geschrieben am " + war : [t.minuten + " min", mehr(t.slots.length, "Aufgabe", "Aufgaben"), zahl(summe(t)) + " P"].join(" · "))), h("span", { "class": "pfeil" }, "›"));
       })),
       alt.length > 0 && h("section", {}, h("h2", {}, "Letzte Versuche"), h("div", { "class": "tabelle" }, h("table", { "class": "verlauf" }, h("tbody", {}, alt.slice(0, 10))))));
   }
   function zeigeTest(f, id) {
     var t = testVon(f, id); if (!t) { ersetze("#/" + f + "/tests"); return; }
-    var alt = verlaufZeilen(f, id), a = L.zieheTest(t, D.typ, D.karte, S.aufgaben);
+    var alt = verlaufZeilen(f, id), a = L.zieheTest(t, D.typ, D.karte, S.aufgaben), gp = generalprobe(t), war = gp && geschrieben(f, id);
     setze(kopf(zurKnopf("Probetests", "#/" + f + "/tests")), h("h1", {}, t.titel),
       h("p", {}, t.minuten + " min\u00a0· " + mehr(t.slots.length, "Aufgabe", "Aufgaben") + "\u00a0· " + zahl(summe(t)) + "\u00a0P"), t.hinweis && md(t.hinweis, f),
+      gp && h("p", {}, h("strong", {}, war ? "Schon geschrieben am " + war + "." : "Generalprobe."), war ? " Die Aufgaben kennst du jetzt, ein zweiter Durchgang ist nur noch Übung." : " Diese Aufgaben siehst du hier zum ersten Mal. Heb sie dir für die letzten Tage vor der Klausur auf."),
       h("p", { "class": "neben" }, "Du rechnest auf Papier. Nach dem Abgeben siehst du Ergebnisse und Lösungswege und trägst deine Punkte selbst ein."),
       reihe(knopf("Start", function () {
         if (S.lauf && !confirm("Es läuft noch ein anderer Test. Verwerfen und neu starten?")) return;

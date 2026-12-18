@@ -415,6 +415,82 @@
        "text": "Je Bild 1 P. Bei c) und d) reicht ein richtiges Profil **mit** passendem Pfeil.\n\n**Typischer Fehler:** aus Gewohnheit die Horizontale auf die rechte Seite zeichnen, weil das Gas sonst immer rechts steht."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Widerstandsanteile aus dem Bild schätzen",
+     "aufgabe": "Ein Stoff A geht stationär aus einer Flüssigkeit in ein Gas. Das Bild zeigt das gemessene Profil. Stoffwerte, $\\beta_F $ und $\\beta_G $ sind nicht bekannt.\n\n![Profil mit Raster](img/et2-06-15-a.svg)\n\na) Wie groß ist $k_H/p$? **(1 P)**\n\nb) Jemand sagt: „Im Gas fällt der Molanteil um 0,10 ab, in der Flüssigkeit nur um 0,05. Also macht das Gas zwei Drittel des Widerstands aus.“ Was ist daran falsch? Bestimme die richtigen Anteile. **(3 P)**\n\nc) Wie groß ist $\\beta_F  c_F$ im Vergleich zu $\\beta_G  c_G$? **(1 P)**\n\nd) Das Gas wird stärker bewegt, $\\beta_G $ verdoppelt sich. Die Kernwerte bleiben gleich. Um welchen Faktor steigt $\\dot{n}_A $, und wo liegen $\\tilde{x}_{A,I} $ und $\\tilde{y}_{A,I} $ jetzt? **(3 P)**",
+     "ergebnis": "a) 2. b) Je 50 %. c) Doppelt so groß. d) Faktor 4/3, $\\tilde{x}_{A,I}  \\approx 0{,}23$, $\\tilde{y}_{A,I}  \\approx 0{,}47$.",
+     "loesung": [
+      {
+       "titel": "a) Henry an der Grenzfläche",
+       "text": "Ablesen: $\\tilde{x}_{A,I}  = 0{,}25$ und $\\tilde{y}_{A,I}  = 0{,}5$. An der Phasengrenze herrscht Gleichgewicht:\n\n$$\\tilde{x}_{A,I}  k_H = \\tilde{y}_{A,I}  p \\;\\Rightarrow\\; \\frac{k_H}{p} = \\frac{\\tilde{y}_{A,I} }{\\tilde{x}_{A,I} } = \\frac{0{,}5}{0{,}25} = 2$$"
+      },
+      {
+       "titel": "b) Zwei verschiedene Maßstäbe",
+       "text": "Ein Molanteil von 0,05 in der Flüssigkeit ist nicht „gleich viel wert“ wie 0,05 im Gas. Im Gleichgewicht gehört zu $\\tilde{x} $ im Gas immer $2\\,\\tilde{x} $. Du musst beide Abfälle erst in **einen** Maßstab bringen, zum Beispiel in den des Gases:\n\n$$\\Delta \\tilde{y}_F = 0{,}05 \\cdot \\frac{k_H}{p} = 0{,}05 \\cdot 2 = 0{,}10$$\n\nIm Gas sind es ebenfalls $0{,}50 - 0{,}40 = 0{,}10$."
+      },
+      {
+       "titel": "b) Anteile",
+       "text": "Beide Widerstände liegen in Reihe, also geht derselbe Strom hindurch. Dann gilt wie bei der Wärme: **Abfall durch Gesamtabfall ist Widerstandsanteil.**\n\n$$\\frac{0{,}10}{0{,}10 + 0{,}10} = 50\\,\\%$$\n\nFlüssigkeit 50 %, Gas 50 %. Kontrolle mit dem gesamten Antrieb: $\\tilde{x}_{A,\\infty}  k_H/p - \\tilde{y}_{A,\\infty}  = 0{,}6 - 0{,}4 = 0{,}2$. Passt.\n\n- Umrechnung mit $k_H/p$ (2 P)\n- richtige Anteile (1 P)"
+      },
+      {
+       "titel": "c) Verhältnis der Übergangskoeffizienten",
+       "text": "Derselbe Strom in beiden Grenzschichten, diesmal jede Phase in ihrem eigenen Maßstab:\n\n$$\\beta_F  c_F \\cdot 0{,}05 = \\beta_G  c_G \\cdot 0{,}10$$\n\n$$\\beta_F  c_F = 2\\,\\beta_G  c_G$$\n\nTrotz doppelt so gutem Übergang hat die Flüssigkeit denselben Widerstand, weil der Faktor $k_H/p = 2$ dazukommt."
+      },
+      {
+       "titel": "d) Neuer Strom",
+       "text": "Setz den alten Gesamtwiderstand auf 1. Davon liegt die Hälfte im Gas, und diese Hälfte wird halbiert:\n\n$$0{,}5 + 0{,}25 = 0{,}75$$\n\n$$\\frac{\\dot{n}_{A,\\text{neu}}}{\\dot{n}_{A,\\text{alt}}} = \\frac{1}{0{,}75} = \\frac{4}{3}$$\n\nDoppeltes $\\beta_G $ bringt also nur 33 % mehr, nicht 100 %."
+      },
+      {
+       "titel": "d) Neue Grenzflächenwerte",
+       "text": "In der Flüssigkeit hat sich $\\beta_F $ nicht geändert. Mehr Strom braucht dort mehr Abfall:\n\n$$\\tilde{x}_{A,I}  = 0{,}30 - 0{,}05\\cdot\\tfrac{4}{3} = 0{,}233$$\n\n$$\\tilde{y}_{A,I}  = 2\\,\\tilde{x}_{A,I}  = 0{,}467$$\n\nKontrolle im Gas: $0{,}467 - 0{,}40 = 0{,}067$, das ist $0{,}10 \\cdot \\tfrac{4}{3}$, geteilt durch 2, weil $\\beta_G $ doppelt so groß ist. Stimmt."
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "Verknüpft sind Henry, Reihenschaltung und das Lesen eines Profils.\n\n**Typische Fehler:** Abfälle ohne Umrechnung vergleichen; den Sprung an der Grenze als Widerstand zählen (an der Grenzfläche herrscht Gleichgewicht, dort geht nichts verloren); bei d) die Grenzflächenwerte stehen lassen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Beide Phasen endlich: Bilanz und Henry",
+     "aufgabe": "In einer verschlossenen Flasche sind $N_F = 2\\,\\mathrm{mol}$ Flüssigkeit und $N_G = 1\\,\\mathrm{mol}$ Gas. Die Flüssigkeit enthält anfangs den Molanteil $\\tilde{x}_A  = 0{,}06$ eines Stoffes A, das Gas enthält kein A. Es ist $k_H/p = 2$. Weil die Molanteile klein sind, darfst du $N_F$ und $N_G$ als konstant ansehen. Beide Phasen sind im Kern gut gemischt, nahe der Grenzfläche gibt es Grenzschichten mit $\\beta_F  c_F = \\beta_G  c_G$.\n\na) Welche Molanteile stellen sich am Ende ein? **(3 P)**\n\nb) Zeichne die Profile kurz nach Beginn ($t_0$), zu einer mittleren Zeit $t_1$ und für $t \\to \\infty$. **(4 P)**\n\n![Leeres Diagramm mit den Startwerten](img/et2-06-16-a.svg)\n\nc) Jemand schreibt: „Am Ende sind die Molanteile gleich, also beide 0,04.“ Was stimmt daran nicht? **(1 P)**\n\nd) Die Flasche wird kräftig geschüttelt. Was ändert sich am Endzustand, was am Weg dorthin? **(1 P)**",
+     "ergebnis": "a) $\\tilde{x}_A  = 0{,}03$ und $\\tilde{y}_A  = 0{,}06$. c) Gleichgewicht heißt $\\tilde{y}_A  = 2\\,\\tilde{x}_A $, nicht $\\tilde{y}_A  = \\tilde{x}_A $. d) Endzustand gleich, er wird nur schneller erreicht.",
+     "loesung": [
+      {
+       "titel": "a) Zwei Bedingungen für zwei Unbekannte",
+       "text": "**Stoffbilanz:** Die Flasche ist dicht, A wird nicht erzeugt oder verbraucht. Was anfangs da ist, verteilt sich nur um:\n\n$$N_F \\tilde{x}_A  + N_G \\tilde{y}_A  = N_F \\cdot 0{,}06 = 0{,}12\\,\\mathrm{mol}$$\n\n**Gleichgewicht:** Am Ende fließt nichts mehr, beide Phasen sind in sich ausgeglichen und stehen im Gleichgewicht:\n\n$$\\tilde{y}_A  = \\frac{k_H}{p}\\,\\tilde{x}_A  = 2\\,\\tilde{x}_A $$"
+      },
+      {
+       "titel": "a) Ausrechnen",
+       "text": "Einsetzen:\n\n$$2\\,\\tilde{x}_A  + 1\\cdot 2\\,\\tilde{x}_A  = 0{,}12$$\n\n$$\\tilde{x}_A  = 0{,}03, \\quad \\tilde{y}_A  = 0{,}06$$\n\nKontrolle: $2 \\cdot 0{,}03 + 1 \\cdot 0{,}06 = 0{,}12\\,\\mathrm{mol}$. Stimmt. Je die Hälfte von A ist jetzt in jeder Phase."
+      },
+      {
+       "titel": "b) Kurz nach Beginn",
+       "text": "Die Kernwerte sind noch 0,06 und 0. An der Grenzfläche stellt sich **sofort** Gleichgewicht ein. Bei gleichem $\\beta c$ sind die Abfälle in beiden Phasen gleich groß:\n\n$$0{,}06 - \\tilde{x}_{A,I}  = \\tilde{y}_{A,I}  - 0 = 2\\,\\tilde{x}_{A,I} $$\n\n$$\\tilde{x}_{A,I}  = 0{,}02, \\quad \\tilde{y}_{A,I}  = 0{,}04$$\n\nDas Gas startet also an der Grenze hoch und fällt zum Kern auf null ab."
+      },
+      {
+       "titel": "b) Unterwegs und am Ende",
+       "text": "- $t_1$: Der Kern der Flüssigkeit ist gesunken, der des Gases gestiegen. In der Musterskizze ist die Hälfte des Weges geschafft: 0,045 und 0,03. Dieselbe Rechnung gibt $\\tilde{x}_{A,I}  = 0{,}025$, $\\tilde{y}_{A,I}  = 0{,}05$. Die Abfälle sind kleiner, der Strom lässt nach.\n- $t \\to \\infty$: beide Phasen waagerecht, **mit Sprung** von 0,03 auf 0,06.\n\n![Musterskizze mit drei Zeiten](img/et2-06-16-l.svg)"
+      },
+      {
+       "titel": "b) Muss erkennbar sein",
+       "text": "- $t_0$: Kern 0,06 und 0, beide Kurven fallen nach rechts (1 P)\n- Sprung an der Grenze immer im Verhältnis 1 : 2 (1 P)\n- $t_1$: Kernwerte laufen aufeinander zu, kleinere Abfälle (1 P)\n- $t \\to \\infty$: zwei Waagerechte bei 0,03 und 0,06 (1 P)"
+      },
+      {
+       "titel": "c) Der Denkfehler",
+       "text": "Gleich werden beim Stoffaustausch nicht die Molanteile, sondern die **Stoffströme** null. Das passiert bei $\\tilde{y}_A  = \\tilde{x}_A  k_H/p$. Zu 0,04 in der Flüssigkeit gehört im Gas der Wert 0,08. Bei 0,04 in beiden Phasen flösse also weiter A ins Gas. Temperaturen gleichen sich an, Molanteile an einer Phasengrenze nicht."
+      },
+      {
+       "titel": "d) Schütteln",
+       "text": "Schütteln vergrößert $\\beta$ und die Grenzfläche. Beides beschleunigt den Transport. In a) kommen aber weder $\\beta$ noch $A$ vor: Der Endzustand folgt allein aus Bilanz und Gleichgewicht."
+      },
+      {
+       "titel": "Was zusammenkommt",
+       "text": "Integrale Stoffbilanz und Henry-Gesetz. Bei „unendlich großer“ Flüssigkeit bleibt $\\tilde{x}_A $ stehen und nur das Gas ändert sich. Hier sind beide Phasen endlich, deshalb brauchst du die Bilanz.\n\n**Typischer Fehler:** $\\tilde{x}_A $ bei 0,06 lassen und $\\tilde{y}_A  = 0{,}12$ schreiben. Das wäre doppelt so viel A, wie überhaupt in der Flasche ist."
+      }
+     ]
     }
    ]
   },
@@ -769,6 +845,38 @@
        "text": "„mit Luft gesättigt“, „Luft kann nicht eindringen“, „undurchlässig für B“, „selektive Schicht“ bedeuten: $\\dot{n}_A  = {}^{u}j_A /(1-\\tilde{x}_A )$ und die ln-Formel.\n\n„Im Gegentausch“, „Gesamtdruck überall gleich, beide Enden offen“, „Reaktion 1 : 1“ bedeuten: $\\dot{n}_A  = {}^{u}j_A $ und ein gerades Profil."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Trichter: Stoffstrom gleich, Dichte nicht",
+     "aufgabe": "Ein Lösemittel A verdunstet aus einem Gefäß, das nach oben **weiter** wird: Bei $H_2$ ist die Querschnittsfläche $2A_1$, doppelt so groß wie bei $H_1$. Die Flüssigkeit ist mit Luft (L) gesättigt, oben strömt trockene Luft vorbei. Stationär. Bei $H_1$ (Oberfläche) ist $\\tilde{x}_A  = 0{,}4$, bei $H_2$ noch $0{,}2$.\n\n![Trichterförmiges Gefäß ohne Pfeile](img/et2-07-13-a.svg)\n\na) Welche Größe ist in beiden Höhen gleich: der Stoffstrom $\\dot{N} _A$ oder die Stromdichte $\\dot{n}_A $? In welchem Verhältnis stehen die beiden $\\dot{n}_A $? **(2 P)**\n\nb) Zeichne für beide Höhen alle Stromdichten in **demselben** Maßstab. **(5 P)**\n\nc) Im geraden Zylinder wird ${}^{u}j_A $ nach oben hin größer. Was passiert hier, und wo ist das Konzentrationsgefälle am steilsten? **(2 P)**",
+     "ergebnis": "a) $\\dot{N} _A$ ist gleich, $\\dot{n}_A $ ist bei $H_2$ halb so groß. b) In der Reihenfolge $\\dot{n}_A $, ${}^{u}j_A $, $u\\,c_A$, $u\\,c_L$, ${}^{u}j_L $: bei $H_1$ 1 / 0,6 / 0,4 / 0,6 / −0,6, bei $H_2$ 0,5 / 0,4 / 0,1 / 0,4 / −0,4. c) ${}^{u}j_A $ wird kleiner, am steilsten ist es unten.",
+     "loesung": [
+      {
+       "titel": "a) Was bleibt konstant?",
+       "text": "Stationär und ohne Reaktion gilt: Was unten durch den Querschnitt geht, muss auch oben hindurch. Das ist eine Aussage über den **Strom** in mol/s:\n\n$$\\dot{N} _A = \\dot{n}_A (H_1)\\,A_1 = \\dot{n}_A (H_2)\\cdot 2A_1$$\n\n$$\\dot{n}_A (H_2) = \\tfrac{1}{2}\\,\\dot{n}_A (H_1)$$\n\nIm Zylinder kürzt sich die Fläche, deshalb ist dort auch $\\dot{n}_A $ überall gleich. „$\\dot{n}_A $ gleich lang“ ist also keine Grundregel, sondern ein Sonderfall."
+      },
+      {
+       "titel": "b) Aufteilung in jeder Höhe",
+       "text": "Die drei Regeln gelten an jeder Stelle für sich: $u\\,c_A = \\tilde{x}_A  \\dot{n}_A $, ${}^{u}j_A  = (1-\\tilde{x}_A )\\dot{n}_A $, und für die Luft $u\\,c_L = -{}^{u}j_L  = {}^{u}j_A $. Mit $\\dot{n}_A (H_1) = 1$:\n\n| | $H_1$ | $H_2$ |\n|---|---|---|\n| $\\dot{n}_A $ | 1 | 0,5 |\n| $u\\,c_A$ | 0,4 | 0,2 · 0,5 = 0,1 |\n| ${}^{u}j_A $ | 0,6 | 0,8 · 0,5 = 0,4 |\n| $u\\,c_L$ | 0,6 | 0,4 |\n| ${}^{u}j_L $ | −0,6 | −0,4 |"
+      },
+      {
+       "titel": "b) Zeichnen",
+       "text": "![Musterlösung](img/et2-07-13-l.svg)\n\n**Muss erkennbar sein**\n\n- $\\dot{n}_A $ bei $H_2$ halb so lang wie bei $H_1$ (1 P)\n- in beiden Höhen $\\dot{n}_A  = u\\,c_A + {}^{u}j_A $ (1 P)\n- bei $H_2$ macht die Diffusion den größeren Anteil aus, 80 statt 60 % (1 P)\n- $u\\,c_L$ und ${}^{u}j_L $ gleich lang und entgegengesetzt (1 P)\n- $\\dot{n}_L  = 0$ hingeschrieben (1 P)"
+      },
+      {
+       "titel": "c) Vergleich mit dem Zylinder",
+       "text": "Im Zylinder wäre bei $H_2$ ${}^{u}j_A  = 0{,}8$, also länger als unten. Hier ist ${}^{u}j_A  = 0{,}4$, also **kürzer**. Der Anteil der Diffusion steigt zwar von 60 auf 80 %, aber der ganze Strom verteilt sich auf die doppelte Fläche."
+      },
+      {
+       "titel": "c) Konzentrationsgefälle",
+       "text": "Nach Fick ist ${}^{u}j_A $ proportional zum Gefälle $-d\\tilde{x}_A /dy$. Unten ist ${}^{u}j_A $ am größten, also ist das Profil **unten am steilsten** und wird nach oben flacher. Im Zylinder ist es genau andersherum."
+      },
+      {
+       "titel": "Wo du das wiederfindest",
+       "text": "Derselbe Gedanke wie beim Rohr in der Wärmeleitung: $\\dot Q$ konstant, aber $\\dot q$ und die Steigung fallen mit wachsender Fläche. Auch ein verdunstender Tropfen gehört hierher: Nach außen wächst die Kugelfläche.\n\n**Typischer Fehler:** $\\dot{n}_A $ aus Gewohnheit in beiden Höhen gleich lang zeichnen. Schau zuerst, ob sich der Querschnitt ändert."
+      }
+     ]
     }
    ]
   },
@@ -1021,6 +1129,78 @@
       {
        "titel": "Was zusammenkommt",
        "text": "Hier steckt alles drin: Profilform, Ficksches Gesetz, konstante Stromdichte und die Pfeillängen aus der Verdunstungsaufgabe. Wenn du c) und d) erklären kannst, kannst du jede einseitige Diffusion in Teil 1.\n\n**Typischer Fehler:** aus „unten flacher“ schließen, dass unten weniger Stoff fließt. $\\dot{n}_A $ ist überall gleich."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Absorption: Krümmung gespiegelt",
+     "aufgabe": "Ammoniak (A) aus der Luft (L) wird von einer Säure aufgenommen und reagiert dort sofort. Luft löst sich nicht in der Säure. Direkt an der Säure ($y = H_1$) ist $c_A = 0$, weiter oben ($y = H_2$) strömt Gas mit $c_A = 0{,}4\\,c$ vorbei. Stationär, $c$ überall gleich.\n\nDie Höhe $y$ ist nach **oben** aufgetragen, die Konzentration nach **rechts**.\n\n![Leeres Diagramm](img/et2-08-09-a.svg)\n\na) Zeichne $c_A(y)$ und $c_L(y)$. **(4 P)**\n\nb) In welcher Höhe ist ${}^{u}j_A $ am größten? Wie viel mal so groß wie in der anderen Höhe? **(2 P)**",
+     "ergebnis": "a) $c_A$ steigt von 0 unten auf $0{,}4\\,c$ oben, **unten** steiler. $c_L$ spiegelbildlich von $c$ auf $0{,}6\\,c$. b) An der Säure, dort 1,67-mal so groß wie oben.",
+     "loesung": [
+      {
+       "titel": "Was ist anders als bei der Verdunstung?",
+       "text": "Auch hier wandert nur A, und L steht insgesamt still: einseitige Diffusion. Aber A läuft diesmal nach **unten**, zur Flüssigkeit. Damit zeigt auch die Mitströmung $u$ nach unten."
+      },
+      {
+       "titel": "a) Randwerte",
+       "text": "- Unten ($H_1$): $c_A = 0$, also $c_L = c$.\n- Oben ($H_2$): $c_A = 0{,}4\\,c$, also $c_L = 0{,}6\\,c$."
+      },
+      {
+       "titel": "a) Krümmung herleiten statt merken",
+       "text": "Der Strom $\\dot{n}_A $ ist in jeder Höhe gleich groß. Mitströmen kann A nur dort, wo auch A vorhanden ist: oben hilft $u\\,c_A$ mit, an der Säure ist $c_A = 0$ und die Diffusion muss alles allein schaffen. Mehr Diffusion braucht mehr Gefälle. Also ist $c_A$ **unten am steilsten**.\n\nMerksatz für jede einseitige Diffusion: **In Wanderrichtung wird das Profil immer steiler.** Bei der Verdunstung heißt das nach oben, bei der Absorption nach unten."
+      },
+      {
+       "titel": "a) Stützpunkte",
+       "text": "Mit $y^+ = (y - H_1)/(H_2 - H_1)$ ist $c_A/c = 1 - 0{,}6^{\\,y^+}$:\n\n| $y^+$ | $c_A/c$ | $c_L/c$ |\n|---|---|---|\n| 0 | 0 | 1 |\n| 0,5 | 0,225 | 0,775 |\n| 1 | 0,4 | 0,6 |\n\nIn halber Höhe ist schon mehr als die Hälfte von 0,4 erreicht. Daran siehst du, dass es unten steiler ist."
+      },
+      {
+       "titel": "a) Zeichnen",
+       "text": "![Musterskizze](img/et2-08-09-l.svg)\n\n**Muss erkennbar sein**\n\n- Randwerte unten: $c_A = 0$ und $c_L = c$ (1 P)\n- Randwerte oben: $0{,}4\\,c$ und $0{,}6\\,c$, Summe $c$ (1 P)\n- $c_A$ ändert sich unten schneller als oben, nirgends ein Nullgradient (1 P)\n- $c_L$ ist das Spiegelbild (1 P)\n\nDenk an die gedrehten Achsen: Große Änderung von $c_A$ je Höhe heißt hier, dass die Kurve **flach liegt**."
+      },
+      {
+       "titel": "b) Diffusionsstrom in beiden Höhen",
+       "text": "${}^{u}j_A  = (1 - \\tilde{x}_A )\\,\\dot{n}_A $, und $\\dot{n}_A $ ist überall gleich:\n\n$$\\frac{{}^{u}j_A (H_1)}{{}^{u}j_A (H_2)} = \\frac{1 - 0}{1 - 0{,}4} = \\frac{1}{0{,}6} \\approx 1{,}67$$\n\nAn der Säure ist ${}^{u}j_A  = \\dot{n}_A $, dort gibt es keine Mitströmung von A."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Krümmung aus der Verdunstung abgemalt, also oben steiler. Hier ist die Wanderrichtung umgekehrt.\n- An der Säure $c_L = 0{,}6\\,c$ eingetragen. Wo kein A ist, ist nur Luft.\n- Gerade gezeichnet. Bei $\\tilde{x}_A  = 0{,}4$ ist der Unterschied deutlich."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Pegel gesunken: halber Strom, √t",
+     "aufgabe": "In einem schmalen Glas verdunstet eine Flüssigkeit A, die mit Luft gesättigt ist. Am Rand streicht reine Luft vorbei. Die Temperatur ist konstant, an der Oberfläche ist immer $c_A = c/2$. Vergleiche zwei Zeitpunkte: Im **Fall 1** steht die Oberfläche 5 cm unter dem Rand, im **Fall 2** 10 cm. $z$ zählt vom Rand nach unten.\n\n![Glas mit zwei Pegelständen und leeres Diagramm](img/et2-08-10-a.svg)\n\na) Zeichne $c_A(z)$ für beide Fälle. **(3 P)**\n\nb) In welchem Verhältnis stehen die beiden Stromdichten $\\dot{n}_A $? **(1 P)**\n\nc) Ändert sich an der Oberfläche die Aufteilung zwischen Diffusion und Mitströmen? **(1 P)**\n\nd) Das Absinken von 5 auf 6 cm hat 10 Tage gedauert. Schätze, wie lange es von 10 auf 11 cm dauert. **(2 P)**\n\ne) Der Pegel ändert sich ständig. Warum darfst du trotzdem zu jedem Zeitpunkt mit dem **stationären** Profil rechnen? **(1 P)**",
+     "ergebnis": "a) Gleiche Form, auf die doppelte Strecke gestreckt. b) Fall 2 hat halb so viel. c) Nein, je 50 %. d) Rund 19 Tage. e) Das Profil stellt sich viel schneller ein, als der Pegel sinkt.",
+     "loesung": [
+      {
+       "titel": "a) Gleiche Randwerte, anderer Weg",
+       "text": "In beiden Fällen gilt: an der Oberfläche $c_A = c/2$, am Rand $c_A = 0$. Nur die Strecke dazwischen ist verschieden. Das Profil hängt allein vom relativen Ort ab:\n\n$$\\tilde{x}_A  = 1 - (1-\\tilde{x}_{A,1} )^{1-s}$$\n\n$s$ ist der Abstand von der Oberfläche geteilt durch den ganzen Weg $L$, läuft also immer von 0 bis 1.\n\nFall 2 ist also dieselbe Kurve, nur doppelt so lang gezogen."
+      },
+      {
+       "titel": "a) Zeichnen",
+       "text": "![Musterskizze](img/et2-08-10-l.svg)\n\n**Muss erkennbar sein**\n\n- beide Kurven beginnen am Rand bei 0 und enden an **ihrer** Oberfläche bei $c/2$ (1 P)\n- beide werden zum Rand hin immer steiler, kein Nullgradient (1 P)\n- Fall 2 hat in jeder Höhe die größere Konzentration und das kleinere Gefälle (1 P)\n\nAchsen beachten: $c_A$ nach rechts, also ist das Profil „steil“, wo die Kurve flach liegt."
+      },
+      {
+       "titel": "b) Stromdichte",
+       "text": "$$\\dot{n}_A  = \\frac{cD}{L}\\,\\ln\\frac{1}{1-\\tilde{x}_{A,1} }$$\n\nNur $L$ ist anders. Doppelter Weg, **halber** Strom."
+      },
+      {
+       "titel": "c) Aufteilung",
+       "text": "$u\\,c_A = \\tilde{x}_A  \\dot{n}_A $ und ${}^{u}j_A  = (1-\\tilde{x}_A )\\dot{n}_A $. An der Oberfläche ist $\\tilde{x}_A $ in beiden Fällen 0,5. Die Anteile bleiben je 50 %, nur alle Pfeile sind im Fall 2 halb so lang."
+      },
+      {
+       "titel": "d) Wie schnell sinkt der Pegel?",
+       "text": "Die Pegelbilanz gibt $dL/dt \\propto \\dot{n}_A  \\propto 1/L$. Je cm braucht es also eine Zeit proportional zu $L$. Mit dem mittleren Abstand:\n\n$$t_2 = 10\\,\\mathrm{Tage} \\cdot \\frac{10{,}5}{5{,}5} \\approx 19\\,\\mathrm{Tage}$$\n\nGenauer: Aus $L\\,dL = \\text{konst.}\\,dt$ folgt, dass $L^2$ gleichmäßig mit der Zeit wächst. $(11^2 - 10^2) : (6^2 - 5^2) = 21 : 11$, das gibt dasselbe. Wer mit dem Anfangsstrom weiterrechnet, kommt fälschlich auf 10 Tage."
+      },
+      {
+       "titel": "e) Quasistationär",
+       "text": "Vergleiche zwei Zeiten. Ein Profil über $L$ baut sich in etwa $L^2/D$ auf:\n\n$$\\frac{(0{,}1\\,\\mathrm{m})^2}{2{,}5\\cdot 10^{-5}\\,\\mathrm{m^{2}/s}} = 400\\,\\mathrm{s}$$\n\nDas sind Minuten. Der Pegel braucht für 1 cm Tage. Das Profil passt sich also immer sofort an den neuen Pegel an. So ein Vorgang heißt **quasistationär**."
+      },
+      {
+       "titel": "Was zusammenkommt",
+       "text": "Einseitige Diffusion (Profil), integrale Bilanz (Pegel) und der Zeitvergleich. Die Regel „Weg ∝ Wurzel der Zeit“ kennst du schon von der instationären Wärmeleitung.\n\n**Typischer Fehler:** im Fall 2 an der Stelle $z = 5$ cm wieder $c/2$ eintragen. Dort ist jetzt Gas und keine Oberfläche mehr."
       }
      ]
     }
@@ -1452,6 +1632,118 @@
        "text": "Schreib den Speicherterm immer zuerst als $d(\\ldots)/dt$ der ganzen gespeicherten Menge: $d(\\rho A h)/dt$, $d(c V)/dt$, $d(M c_p \\vartheta )/dt$. Erst danach prüfen, was konstant ist und vor die Ableitung darf."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Durchlauferhitzer: Zu- und Ablauf",
+     "aufgabe": "Ein kleiner Warmwasserbehälter enthält $M = 12\\,\\mathrm{kg}$ Wasser und ist gut gerührt. Es laufen ständig $\\dot{M}  = 0{,}05\\,\\mathrm{kg/s}$ Wasser mit $\\vartheta _{\\mathrm{zu}} = 10\\,\\mathrm{^{\\circ}C}$ zu, gleich viel läuft ab. Ein Heizstab gibt $\\dot{Q} _{\\mathrm{el}} = 9\\,\\mathrm{kW}$ ab. Der Behälter verliert Wärme an den Raum ($kA = 40\\,\\mathrm{W/K}$, $\\vartheta_U  = 25\\,\\mathrm{^{\\circ}C}$). Rechne mit $c = 4000\\,\\mathrm{J/(kg\\,K)}$.\n\n![Behälter mit allen Strömen](img/et2-09-15-a.svg)\n\na) Stelle die Energiebilanz auf und leite die DGL für $\\vartheta (t)$ her. **(3 P)**\n\nb) Welche Temperatur hat das ablaufende Wasser im stationären Betrieb? **(2 P)**\n\nc) Mit welcher Zeitkonstante wird sie erreicht? **(1 P)**\n\nd) Jemand dreht den Hahn zu, der Heizstab läuft weiter. Auf welche Temperatur steuert die Rechnung zu? Was schließt du daraus? **(2 P)**",
+     "ergebnis": "a) $Mc\\,\\frac{d\\vartheta }{dt} = \\dot{M}  c(\\vartheta _{\\mathrm{zu}} - \\vartheta ) + \\dot{Q} _{\\mathrm{el}} - kA(\\vartheta  - \\vartheta_U )$. b) 50 °C. c) 200 s. d) 250 °C, das Wasser würde vorher sieden: Der Heizstab muss abschalten.",
+     "loesung": [
+      {
+       "titel": "a) Vier Terme",
+       "text": "Bilanzraum ist das Wasser im Behälter.\n\n- Speicher: $dU/dt = Mc\\,d\\vartheta /dt$, weil $M$ konstant ist\n- mit dem Wasser hinein: $\\dot{M}  c\\,\\vartheta _{\\mathrm{zu}}$, hinaus: $\\dot{M}  c\\,\\vartheta $\n- Heizstab: $+\\dot{Q} _{\\mathrm{el}}$\n- Verlust über die Wand: $-kA(\\vartheta  - \\vartheta_U )$\n\nGut gerührt heißt: Das ablaufende Wasser hat genau die Temperatur $\\vartheta $ im Behälter."
+      },
+      {
+       "titel": "a) Bilanz",
+       "text": "$$\\begin{aligned} Mc\\,\\frac{d\\vartheta }{dt} = &\\;\\dot{M}  c\\,(\\vartheta _{\\mathrm{zu}} - \\vartheta ) + \\dot{Q} _{\\mathrm{el}} \\\\[6pt] &- kA\\,(\\vartheta  - \\vartheta_U ) \\end{aligned}$$\n\n- richtige Ströme mit Vorzeichen (2 P)\n- Speicherterm und $\\vartheta _{\\mathrm{ab}} = \\vartheta $ (1 P)\n\nDie beiden Enthalpieströme kannst du nur deshalb zusammenfassen, weil Zu- und Ablauf gleich groß sind."
+      },
+      {
+       "titel": "b) Stationär",
+       "text": "$d\\vartheta /dt = 0$. Sammle alles mit $\\vartheta $ auf einer Seite. $\\dot{M}  c = 0{,}05 \\cdot 4000 = 200\\,\\mathrm{W/K}$:\n\n$$\\vartheta  = \\frac{\\dot{M}  c\\,\\vartheta _{\\mathrm{zu}} + \\dot{Q} _{\\mathrm{el}} + kA\\,\\vartheta_U }{\\dot{M}  c + kA}$$\n\n$$\\vartheta  = \\frac{2000 + 9000 + 1000}{200 + 40} = \\frac{12\\,000}{240} = 50\\,\\mathrm{^{\\circ}C}$$\n\nProbe: Das Wasser nimmt $200 \\cdot 40 = 8000\\,\\mathrm{W}$ auf, der Verlust ist $40 \\cdot 25 = 1000\\,\\mathrm{W}$. Zusammen 9000 W, stimmt."
+      },
+      {
+       "titel": "c) Zeitkonstante",
+       "text": "Alle Faktoren vor $\\vartheta $ zusammen: $\\dot{M}  c + kA$. Teile durch den Faktor der Ableitung:\n\n$$\\tau = \\frac{Mc}{\\dot{M}  c + kA} = \\frac{12 \\cdot 4000}{240}\\,\\mathrm{s} = 200\\,\\mathrm{s}$$\n\nBeide Wege, auf denen eine Temperaturstörung verschwindet (ausspülen und Wandverlust), machen den Behälter schneller. Nach $3\\tau = 10$ Minuten sind 95 % erreicht."
+      },
+      {
+       "titel": "d) Hahn zu",
+       "text": "Ohne Durchfluss fallen beide Wasserströme weg:\n\n$$\\vartheta _\\infty = \\vartheta_U  + \\frac{\\dot{Q} _{\\mathrm{el}}}{kA} = 25 + \\frac{9000}{40} = 250\\,\\mathrm{^{\\circ}C}$$\n\nSo heiß wird das Wasser nicht, es siedet vorher. Die Bilanz ohne Dampf gilt dann nicht mehr. Praktisch heißt das: Ein Durchlauferhitzer braucht einen Schalter, der ohne Durchfluss die Heizung abstellt."
+      },
+      {
+       "titel": "Punkte und Fallen",
+       "text": "Die Gleichung hat dieselbe Form wie der Rührkessel mit Reaktion: $\\dot{V} $ entspricht $\\dot{M}  c$, die Reaktion $k_1V$ entspricht $kA$, dazu kommt hier eine konstante Quelle.\n\n**Typische Fehler:** $\\dot{M} $ und $M$ verwechselt; den Ablauf vergessen; $\\tau = Mc/(kA)$ vom Kaffeebecher übernommen; $\\vartheta_U $ statt $\\vartheta _{\\mathrm{zu}}$ beim Zulauf."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Querschnitt wechselt: h(t) mit Knicken",
+     "aufgabe": "Ein anfangs leerer Behälter hat unten eine Grundfläche von 0,2 m² und ab 0,6 m Höhe eine von 0,6 m². Es laufen $\\dot{M} _{\\mathrm{zu}} = 30\\,\\mathrm{kg/min}$ Wasser zu, gleichzeitig laufen $\\dot{M} _{\\mathrm{ab}} = 6\\,\\mathrm{kg/min}$ ab ($\\rho = 1000\\,\\mathrm{kg/m^{3}}$). Nach 20 min wird der Zulauf abgestellt, der Ablauf läuft unverändert weiter.\n\n![Behälter mit zwei Querschnitten](img/et2-09-16-a.svg)\n\na) Leite aus der Massenbilanz eine Gleichung für $dh/dt$ her, die in beiden Teilen gilt. **(2 P)**\n\nb) Wie hoch steht das Wasser nach 20 min, und wann ist der Behälter wieder leer? **(4 P)**\n\nc) Zeichne $h(t)$ und begründe jeden Knick. **(3 P)**\n\n![Leeres Diagramm](img/et2-09-16-b.svg)\n\nd) Hätte eine Kurve $V(t)$ an denselben Stellen Knicke? **(1 P)**",
+     "ergebnis": "a) $\\frac{dh}{dt} = \\frac{\\dot{M} _{\\mathrm{zu}} - \\dot{M} _{\\mathrm{ab}}}{\\rho A(h)}$. b) 1,2 m, leer nach 100 min. c) Vier gerade Stücke. d) Nein, nur bei 20 min.",
+     "loesung": [
+      {
+       "titel": "a) Massenbilanz",
+       "text": "Keine Reaktion, Wasser wird nicht erzeugt:\n\n$$\\frac{dM}{dt} = \\dot{M} _{\\mathrm{zu}} - \\dot{M} _{\\mathrm{ab}}$$\n\nSteigt der Spiegel um $dh$, kommt eine Scheibe mit der Fläche dazu, die es **in dieser Höhe** gibt: $dM = \\rho A(h)\\,dh$. Also\n\n$$\\frac{dh}{dt} = \\frac{\\dot{M} _{\\mathrm{zu}} - \\dot{M} _{\\mathrm{ab}}}{\\rho\\,A(h)}$$\n\nSchreib nicht $M = \\rho A h$. Das gilt nur, wenn der Querschnitt überall gleich ist."
+      },
+      {
+       "titel": "b) Füllen",
+       "text": "Netto kommen $30 - 6 = 24\\,\\mathrm{kg/min}$ dazu, das sind 0,024 m³/min.\n\n- unten: $0{,}024/0{,}2 = 0{,}12\\,\\mathrm{m/min}$, die 0,6 m sind nach **5 min** erreicht\n- oben: $0{,}024/0{,}6 = 0{,}04\\,\\mathrm{m/min}$, in den restlichen 15 min noch einmal 0,6 m\n\nNach 20 min steht das Wasser bei **1,2 m**. **(2 P)**"
+      },
+      {
+       "titel": "b) Leeren",
+       "text": "Ohne Zulauf gehen 0,006 m³/min hinaus.\n\n- oben: $0{,}006/0{,}6 = 0{,}01\\,\\mathrm{m/min}$, für 0,6 m braucht es **60 min**\n- unten: $0{,}006/0{,}2 = 0{,}03\\,\\mathrm{m/min}$, für 0,6 m braucht es **20 min**\n\nLeer nach $20 + 60 + 20 = 100\\,\\mathrm{min}$. **(2 P)**"
+      },
+      {
+       "titel": "b) Probe mit dem Volumen",
+       "text": "Das Höchstvolumen ist $0{,}2 \\cdot 0{,}6 + 0{,}6 \\cdot 0{,}6 = 0{,}48\\,\\mathrm{m^{3}} = 480$ Liter. Hinein: $24 \\cdot 20 = 480$ Liter. Hinaus: $480/6 = 80\\,\\mathrm{min}$, und $20 + 80 = 100\\,\\mathrm{min}$. Stimmt. Auf diesem Weg kommst du sogar ohne die Einzelzeiten zum Ergebnis."
+      },
+      {
+       "titel": "c) Skizze",
+       "text": "![Musterskizze](img/et2-09-16-l.svg)\n\n**Muss erkennbar sein**\n\n- nur Geraden, weil die Ströme konstant sind (1 P)\n- Knicke bei 5 min und 80 min: Der Spiegel geht durch $h = 0{,}6$ m, die Fläche springt (1 P)\n- Spitze bei 20 min und 1,2 m: Der Zulauf fällt weg (1 P)\n\nUnten ist die Gerade jeweils dreimal so steil wie oben, weil die Fläche dreimal kleiner ist."
+      },
+      {
+       "titel": "d) V über t",
+       "text": "$dV/dt = (\\dot{M} _{\\mathrm{zu}} - \\dot{M} _{\\mathrm{ab}})/\\rho$ enthält keine Fläche. Es wechselt nur bei 20 min von +24 auf −6 l/min. $V(t)$ hat also **nur dort** einen Knick: eine Gerade hinauf, eine hinunter."
+      },
+      {
+       "titel": "Worauf es ankommt",
+       "text": "Der Speicherterm ist immer die Änderung der **Menge**. Die Höhe folgt erst danach aus der Geometrie. Bei einem Trichter oder einer liegenden Tonne ist $A(h)$ keine Stufe, sondern eine stetige Funktion. Dann wird aus den Geraden eine Kurve, der Ansatz bleibt gleich.\n\n**Typischer Fehler:** für den oberen Teil die Zeit mit der ganzen Höhe 1,2 m gerechnet."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Kombiaufgabe Teebecher: fünf Themen",
+     "aufgabe": "Ein offener Becher mit heißem Tee (80 °C, ständig gerührt) steht auf einem ideal isolierenden Korkuntersetzer. Die Raumluft ist trocken und hat 20 °C. Der Tee ist mit Luft gesättigt. Die Becherwand hat $\\lambda_W$, außen gilt überall $\\alpha$.\n\n![Becher auf Korkuntersetzer](img/et2-09-17-a.svg)\n\na) Wie heißt der Vorgang, mit dem Wasserdampf vom Tee in die Luft gelangt? Gib $\\dot{n}_W $ als Funktion von ${}^{u}j_W $ und dem Molanteil $\\tilde{x}_W$ an. **(2 P)**\n\nb) Stelle die integrale Energiebilanz für den Tee auf und setze alle Terme ein. Der Wärmestrom an die Luft ist mit $kA$ bekannt, ebenso $\\dot{n}_W $, die Oberfläche $A_O$, $\\tilde{M}_W$ und $\\Delta h_{lv}$. **(4 P)**\n\nc) Nun liegt ein Deckel ($\\lambda_D$) direkt auf dem Tee. Zeichne das Ersatzschaltbild. **(3 P)**\n\nd) Skizziere $\\vartheta (t)$ für den offenen Becher und für den Becher mit Deckel. Gegen welche Temperatur laufen die Kurven? **(3 P)**\n\n![Leeres Diagramm](img/et2-09-17-b.svg)\n\ne) Ein Silberlöffel steht im offenen Tee und ragt halb heraus. Welche Wirkung hat er, und welche Größe entscheidet darüber? **(1 P)**",
+     "ergebnis": "a) Einseitige Diffusion, $\\dot{n}_W  = {}^{u}j_W /(1-\\tilde{x}_W)$. b) $Mc\\,\\frac{d\\vartheta }{dt} = -kA(\\vartheta -\\vartheta_U ) - \\dot{n}_W  \\tilde{M}_W A_O \\Delta h_{lv}$. c) Zwei parallele Pfade, kein innerer Übergang, kein Boden. d) Mit Deckel gegen $\\vartheta_U $, offen etwas darunter. e) Er wirkt wie eine Rippe, entscheidend ist sein $\\lambda$.",
+     "loesung": [
+      {
+       "titel": "Zeitplan",
+       "text": "13 P entsprechen gut 17 Minuten. Die Teile hängen nicht voneinander ab. Wenn a) klemmt, mach mit b) weiter, $\\dot{n}_W $ ist dort als bekannt angegeben."
+      },
+      {
+       "titel": "a) Vorgang",
+       "text": "**Einseitige Diffusion** (1 P): Der Tee ist mit Luft gesättigt, also wandert nur Wasserdampf, die Luft steht insgesamt still.\n\nGesamtstrom = Diffusion + Mitströmen:\n\n$$\\dot{n}_W  = {}^{u}j_W  + \\tilde{x}_W \\dot{n}_W  \\;\\Rightarrow\\; \\dot{n}_W  = \\frac{{}^{u}j_W }{1 - \\tilde{x}_W}$$\n\n(1 P)"
+      },
+      {
+       "titel": "b) Bilanz",
+       "text": "Bilanzraum ist der Tee. Es kommt nichts hinein, es gibt keine Quelle, zwei Ströme gehen hinaus:\n\n$$\\frac{dU}{dt} = -\\dot{Q} _{\\mathrm{ab}} - \\dot{H} _{\\mathrm{Dampf}}$$\n\n- Speicherterm: $Mc\\,d\\vartheta /dt$ (1 P)\n- Wand und freie Oberfläche: $\\dot{Q} _{\\mathrm{ab}} = kA(\\vartheta  - \\vartheta_U )$ (1 P)\n- Dampf: Stromdichte × Fläche × Molmasse × Verdampfungsenthalpie (1 P)\n- Vorzeichen, kein Term für den Boden (1 P)"
+      },
+      {
+       "titel": "b) Ergebnis",
+       "text": "$$\\begin{aligned} Mc\\,\\frac{d\\vartheta }{dt} = &-kA\\,(\\vartheta -\\vartheta_U ) \\\\[6pt] &- \\dot{n}_W  \\tilde{M}_W A_O\\,\\Delta h_{lv} \\end{aligned}$$\n\nEinheitenprobe beim Dampf: mol/(m²s) · kg/mol · m² · J/kg = W. Dass $M$ durch das Verdunsten etwas abnimmt, wird vernachlässigt."
+      },
+      {
+       "titel": "c) Ersatzschaltbild mit Deckel",
+       "text": "![Ersatzschaltbild: Wand und Deckel parallel](img/et1-schalt-05-l.svg)\n\n- Der Tee ist gerührt und berührt Wand und Deckel: **kein** innerer Übergangswiderstand (1 P)\n- Wand und Deckel sind zwei **parallele** Wege, in jedem liegen Leitung und äußerer Übergang in Reihe (1 P)\n- Boden isoliert: kein Pfad. Knoten $\\vartheta $ und $\\vartheta_U $ beschriftet (1 P)"
+      },
+      {
+       "titel": "d) Verläufe",
+       "text": "**Mit Deckel:** kein Dampf, nur $-kA(\\vartheta -\\vartheta_U )$. Das ist die normale e-Funktion mit dem Endwert $\\vartheta_U $.\n\n**Offen:** Am Anfang verdunstet viel, die Kurve fällt deutlich steiler. Solange die Luft trocken ist, verdunstet auch bei $\\vartheta  = \\vartheta_U $ noch Wasser und kühlt den Tee weiter. Der Endwert liegt dort, wo die Raumluft genau so viel Wärme liefert, wie der Dampf mitnimmt, also **unter** $\\vartheta_U $. In der Musterskizze sind es rund 18 °C."
+      },
+      {
+       "titel": "d) Muss erkennbar sein",
+       "text": "![Musterskizze](img/et2-09-17-l.svg)\n\n- beide starten bei $\\vartheta _0$, am Anfang am steilsten, dann flacher (1 P)\n- offene Kurve fällt schneller (1 P)\n- Endwerte: mit Deckel $\\vartheta_U $ ohne Schnitt, offen etwas unter $\\vartheta_U $ (1 P)"
+      },
+      {
+       "titel": "e) Löffel",
+       "text": "Der herausragende Teil ist eine **Rippe**: Er leitet Wärme aus dem Tee nach oben und gibt sie über seine Oberfläche an die Luft ab. Entscheidend ist $\\lambda$ (Silber leitet sehr gut, ein Plastiklöffel brächte fast nichts). Im Schaltbild käme ein weiterer paralleler Pfad dazu."
+      },
+      {
+       "titel": "Was zusammenkommt",
+       "text": "Einseitige Diffusion, integrale Bilanz, Widerstandsmodell, DGL 1. Ordnung und Rippe. Genau diese Mischung gab es schon einmal als 13-Punkte-Aufgabe.\n\n**Typische Fehler:** Dampf in b) vergessen; in c) einen inneren Übergang gezeichnet, obwohl gerührt wird; den Dampfstrom als Widerstand ins Schaltbild gesetzt; die offene Kurve bei $\\vartheta_U $ enden lassen."
+      }
+     ]
     }
    ]
   },
@@ -1847,6 +2139,46 @@
       {
        "titel": "Was zusammenkommt",
        "text": "Mechanismen, Strahlung, Widerstände in Reihe und parallel, Temperaturprofil. Die Regel „gleicher Strom, Abfall proportional zum Widerstand“ löst c) und d).\n\n**Typische Fehler:** im Vakuum „keine Wärmeübertragung“ hinschreiben. Den größten Abfall ins Glas legen, weil man Glas für einen Dämmstoff hält. Es ist dünn und leitet gut genug."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Vom Temperaturprofil zum Wärmestrom",
+     "aufgabe": "Das Bild zeigt drei **stationäre** Temperaturprofile. **A:** ebene Wand aus zwei Schichten, keine Quelle. **B:** ebene Platte mit gleichmäßiger Wärmequelle. **C:** dicke Rohrwand ohne Quelle ($r_2 = 3\\,r_1$).\n\n![Drei Temperaturprofile, darunter leere Diagramme für die Wärmestromdichte](img/et2-10-15-a.svg)\n\na) Zeichne unter jedes Profil die Wärmestromdichte $\\dot{q} $ über dem Ort. Positiv heißt nach rechts. **(6 P)**\n\nb) Lies aus A das Verhältnis $\\lambda_1/\\lambda_2$ ab. **(1 P)**\n\nc) In welchen der drei Fälle ist der Wärmestrom $\\dot{Q} $ überall gleich? **(1 P)**",
+     "ergebnis": "a) A: eine Waagerechte. B: steigende Gerade, null am Temperaturmaximum. C: fällt wie $1/r$ auf ein Drittel. b) $\\lambda_1/\\lambda_2 = 4$. c) In A und C.",
+     "loesung": [
+      {
+       "titel": "Die zwei Regeln",
+       "text": "**Fourier** sagt, wie $\\dot{q} $ und Steigung zusammenhängen:\n\n$$\\dot{q}  = -\\lambda\\,\\frac{d\\vartheta }{dx}$$\n\n**Die Bilanz** sagt, wie sich $\\dot{q} $ von Ort zu Ort ändert. Stationär und ohne Quelle muss durch jede Fläche derselbe **Strom** $\\dot{Q}  = \\dot{q}  A$ gehen. Fang mit der Bilanz an, sie ist meistens schneller."
+      },
+      {
+       "titel": "a) A: zwei Schichten",
+       "text": "Eben, also überall gleiche Fläche. Keine Quelle. Damit ist $\\dot{q} $ überall gleich: **eine Waagerechte über beide Schichten**, ohne Sprung und ohne Knick. (2 P)\n\nDas Temperaturprofil knickt, der Strom nicht. Die steilere Steigung rechts wird durch das kleinere $\\lambda_2$ genau ausgeglichen."
+      },
+      {
+       "titel": "a) B: Platte mit Quelle",
+       "text": "Jede Scheibe $dx$ liefert $\\dot{w} \\,dx$ dazu. Also wächst $\\dot{q} $ gleichmäßig:\n\n$$\\frac{d\\dot{q} }{dx} = \\dot{w}  \\;\\Rightarrow\\; \\text{steigende Gerade}$$\n\n(1 P) Am Maximum der Temperatur ist die Steigung null, dort ist $\\dot{q}  = 0$. Links davon fließt die Wärme nach links ($\\dot{q}  < 0$), rechts davon nach rechts ($\\dot{q}  > 0$). (1 P) Das Maximum liegt hier links der Mitte, deshalb geht rechts mehr Wärme hinaus als links."
+      },
+      {
+       "titel": "a) C: Rohrwand",
+       "text": "Hier ist $\\dot{Q} $ überall gleich, aber die Fläche wächst mit dem Radius:\n\n$$\\dot{q}  = \\frac{\\dot{Q} }{2\\pi r L} \\propto \\frac{1}{r}$$\n\n$\\dot{q} $ ist positiv und fällt von innen nach außen (1 P), bei $r_2 = 3\\,r_1$ auf genau **ein Drittel** (1 P). Das passt zum Profil: Innen ist es dreimal so steil wie außen."
+      },
+      {
+       "titel": "a) Musterskizze",
+       "text": "![Musterskizze](img/et2-10-15-l.svg)"
+      },
+      {
+       "titel": "b) Verhältnis der Wärmeleitfähigkeiten",
+       "text": "$\\lambda_1 \\vartheta _1' = \\lambda_2 \\vartheta _2'$. Beide Schichten sind gleich dick. In Schicht 1 fällt die Temperatur um 0,15, in Schicht 2 um 0,60 der Diagrammhöhe:\n\n$$\\frac{\\lambda_1}{\\lambda_2} = \\frac{0{,}60}{0{,}15} = 4$$"
+      },
+      {
+       "titel": "c) Überall gleicher Wärmestrom",
+       "text": "In A und C: stationär und keine Quelle. In B kommt unterwegs Wärme dazu, $\\dot{Q} $ ändert sich mit $x$. Bei C ist $\\dot{Q} $ konstant, obwohl $\\dot{q} $ es nicht ist. Genau deshalb rechnet man beim Rohr mit $\\dot{Q} $ und $kA$ statt mit $\\dot{q} $ und $k$."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- In A zwei verschieden hohe Waagerechte gezeichnet. Dann würde an der Grenze Wärme verschwinden oder entstehen.\n- In B die Parabel noch einmal gezeichnet. $\\dot{q} $ ist die **Ableitung**, aus einer Parabel wird eine Gerade.\n- In C „konstant“ geschrieben, weil stationär. Konstant ist $\\dot{Q} $, nicht $\\dot{q} $."
       }
      ]
     }

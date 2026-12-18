@@ -359,7 +359,7 @@
      "stufe": 3,
      "spielart": "Dreifacher Eigenwert: Kette mit t²/2",
      "aufgabe": "Gegeben ist $\\vec{x}\\,'=A\\vec{x}$ mit\n\n$$A=\\begin{pmatrix}1&0&-1\\\\-1&2&-2\\\\1&0&3\\end{pmatrix}$$\n\na) Zeige, dass $2$ der einzige Eigenwert ist, und bestimme alle Eigenvektoren.\n\nb) Bestimme ein Fundamentalsystem.\n\nc) Löse das Anfangswertproblem mit $\\vec{x}(0)=\\begin{pmatrix}-2\\\\0\\\\1\\end{pmatrix}$.",
-     "ergebnis": "b) Mit $\\vec{v}_1=(0,1,0)^T$, $\\vec{v}_2=(1,0,-1)^T$, $\\vec{v}_3=(-2,0,1)^T$:\n\n$$\\begin{aligned}&e^{2t}\\vec{v}_1,\\quad e^{2t}(\\vec{v}_2+t\\vec{v}_1),\\\\&e^{2t}\\left(\\vec{v}_3+t\\vec{v}_2+\\tfrac{t^2}{2}\\vec{v}_1\\right)\\end{aligned}$$\n\nc) $$\\vec{x}(t)=e^{2t}\\begin{pmatrix}-2+t\\\\\\tfrac12t^2\\\\1-t\\end{pmatrix}$$",
+     "ergebnis": "a) Eigenvektoren: nur die Vielfachen von $(0,1,0)^T$\n\nb) Mit $\\vec{v}_1=(0,1,0)^T$, $\\vec{v}_2=(1,0,-1)^T$, $\\vec{v}_3=(-2,0,1)^T$:\n\n$$\\begin{aligned}&e^{2t}\\vec{v}_1,\\quad e^{2t}(\\vec{v}_2+t\\vec{v}_1),\\\\&e^{2t}\\left(\\vec{v}_3+t\\vec{v}_2+\\tfrac{t^2}{2}\\vec{v}_1\\right)\\end{aligned}$$\n\nc) $$\\vec{x}(t)=e^{2t}\\begin{pmatrix}-2+t\\\\\\tfrac12t^2\\\\1-t\\end{pmatrix}$$",
      "loesung": [
       {
        "titel": "a) Eigenwert",
@@ -686,6 +686,50 @@
        "text": "- Nur die Nulllösung als konstante Lösung nennen. Ist $0$ ein Eigenwert, gibt es eine ganze Gerade davon.\n- In b) den Faktor $e^{t}$ auch vor den Vektor zum Eigenwert $0$ schreiben."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Parameter im Exponenten: e^(αt) und e^(2αt)",
+     "aufgabe": "Für eine reelle Zahl $\\alpha$ ist gegeben\n\n$$\\vec{x}\\,'=\\begin{pmatrix}\\alpha&1\\\\0&2\\alpha\\end{pmatrix}\\vec{x}$$\n\na) Bestimme die Eigenwerte. Für welche $\\alpha$ braucht man einen Hauptvektor?\n\nb) Gib die allgemeine Lösung an: für $\\alpha\\ne0$ und für $\\alpha=0$.\n\nc) Löse für $\\alpha=-1$ das Anfangswertproblem $\\vec{x}(0)=\\begin{pmatrix}0\\\\1\\end{pmatrix}$. Zu welcher Zeit ist $x_1$ am größten, und wie groß ist $x_1$ dann?\n\nd) Für welche $\\alpha$ ist der Ursprung asymptotisch stabil, stabil oder instabil?",
+     "ergebnis": "a) $\\alpha$ und $2\\alpha$; Hauptvektor nur für $\\alpha=0$\n\nb) $\\alpha\\ne0$: $\\vec{x}=c_1e^{\\alpha t}\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2e^{2\\alpha t}\\begin{pmatrix}1\\\\\\alpha\\end{pmatrix}$\n\n$\\alpha=0$: $\\vec{x}=c_1\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2\\begin{pmatrix}t\\\\1\\end{pmatrix}$\n\nc) $$\\vec{x}(t)=\\begin{pmatrix}e^{-t}-e^{-2t}\\\\e^{-2t}\\end{pmatrix}$$ $x_1$ ist bei $t=\\ln2$ am größten, mit dem Wert $\\frac14$.\n\nd) $\\alpha<0$: asymptotisch stabil; $\\alpha\\ge0$: instabil",
+     "loesung": [
+      {
+       "titel": "a) Eigenwerte ablesen",
+       "text": "**Hier spielen zusammen:** Dreiecksmatrix, Parameter im Exponenten, e-Gleichung lösen, Stabilität mit Grenzfall.\n\nObere Dreiecksmatrix, also stehen die Eigenwerte auf der Diagonalen:\n\n$$\\lambda_1=\\alpha,\\qquad\\lambda_2=2\\alpha$$\n\n$\\alpha$ ist eine feste Zahl, die du nur nicht kennst. Du rechnest mit ihr wie mit $3$."
+      },
+      {
+       "titel": "a) Wann braucht man einen Hauptvektor?",
+       "text": "Höchstens, wenn beide Eigenwerte gleich sind: $\\alpha=2\\alpha$ gilt nur für $\\alpha=0$. Dann ist\n\n$$A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$$\n\nund $0$ ist doppelter Eigenwert. $A\\vec{v}=\\vec{0}$ heißt $v_2=0$. Es gibt also nur **einen** Eigenvektor, $\\begin{pmatrix}1\\\\0\\end{pmatrix}$. Hauptvektor nötig.\n\nFür jedes andere $\\alpha$ sind die Eigenwerte verschieden, zwei Eigenvektoren reichen."
+      },
+      {
+       "titel": "b) Fall α ≠ 0",
+       "text": "**Zu $\\alpha$:** $A-\\alpha I=\\begin{pmatrix}0&1\\\\0&\\alpha\\end{pmatrix}$ verlangt $v_2=0$, also $\\begin{pmatrix}1\\\\0\\end{pmatrix}$.\n\n**Zu $2\\alpha$:** $A-2\\alpha I=\\begin{pmatrix}-\\alpha&1\\\\0&0\\end{pmatrix}$ verlangt $-\\alpha v_1+v_2=0$. Mit $v_1=1$ ist $v_2=\\alpha$.\n\n$$\\vec{x}=c_1e^{\\alpha t}\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2e^{2\\alpha t}\\begin{pmatrix}1\\\\\\alpha\\end{pmatrix}$$\n\n**Probe** für den zweiten Vektor: $A\\begin{pmatrix}1\\\\\\alpha\\end{pmatrix}=\\begin{pmatrix}2\\alpha\\\\2\\alpha^2\\end{pmatrix}=2\\alpha\\begin{pmatrix}1\\\\\\alpha\\end{pmatrix}$. Stimmt."
+      },
+      {
+       "titel": "b) Fall α = 0",
+       "text": "Hauptvektor aus $A\\vec{h}=\\vec{v}$: $h_2=1$, $h_1$ ist frei, also $\\vec{h}=\\begin{pmatrix}0\\\\1\\end{pmatrix}$. Weil $e^{0\\cdot t}=1$ ist, steht keine e-Funktion da:\n\n$$\\vec{x}=c_1\\begin{pmatrix}1\\\\0\\end{pmatrix}+c_2\\begin{pmatrix}t\\\\1\\end{pmatrix}$$\n\nSetzt du $\\alpha=0$ in die Formel für $\\alpha\\ne0$ ein, sind beide Vektoren gleich. Dann fehlt eine Lösung. Deshalb muss dieser Fall extra gerechnet werden."
+      },
+      {
+       "titel": "c) Anfangswerte für α = −1",
+       "text": "Eigenvektoren $\\begin{pmatrix}1\\\\0\\end{pmatrix}$ und $\\begin{pmatrix}1\\\\-1\\end{pmatrix}$, bei $t=0$ sind beide e-Funktionen $1$:\n\n$$\\begin{aligned}c_1+c_2&=0\\\\-c_2&=1\\end{aligned}$$\n\nAlso $c_2=-1$ und $c_1=1$:\n\n$$\\vec{x}(t)=\\begin{pmatrix}e^{-t}-e^{-2t}\\\\e^{-2t}\\end{pmatrix}$$"
+      },
+      {
+       "titel": "c) Größter Wert von x₁",
+       "text": "Ableiten, null setzen. Innere Ableitung nicht vergessen:\n\n$$x_1'=-e^{-t}+2e^{-2t}=0$$\n\n**Verschachtelung auflösen:** $e^{-2t}=(e^{-t})^2$. Also $e^{-t}$ ausklammern:\n\n$$e^{-t}\\left(-1+2e^{-t}\\right)=0$$\n\n$e^{-t}$ ist nie null, also $e^{-t}=\\frac12$, das heißt $t=\\ln2$.\n\n$$x_1(\\ln2)=\\tfrac12-\\left(\\tfrac12\\right)^2=\\tfrac14$$\n\nDas ist das Maximum: $x_1$ startet bei $0$, ist für $t>0$ positiv und geht für $t\\to\\infty$ wieder gegen $0$."
+      },
+      {
+       "titel": "d) Stabilität mit Grenzfall",
+       "text": "- $\\alpha<0$: beide Eigenwerte negativ, **asymptotisch stabil**.\n- $\\alpha>0$: beide positiv, **instabil**.\n- $\\alpha=0$: Eigenwert $0$ doppelt, aber nur ein Eigenvektor. **Instabil**, denn die Lösung $\\begin{pmatrix}t\\\\1\\end{pmatrix}$ wächst.\n\nDer Grenzfall kippt also auf die instabile Seite, obwohl kein Eigenwert positiv ist."
+      },
+      {
+       "titel": "Zum Verstehen: woher das t kommt",
+       "text": "Löst du das Anfangswertproblem aus c) für beliebiges $\\alpha\\ne0$, dann ist\n\n$$x_1(t)=\\frac{e^{2\\alpha t}-e^{\\alpha t}}{\\alpha}$$\n\nFür sehr kleines $\\alpha$ ist $e^{\\alpha t}\\approx1+\\alpha t$ und $e^{2\\alpha t}\\approx1+2\\alpha t$. Die Differenz ist etwa $\\alpha t$, geteilt durch $\\alpha$ bleibt $t$. Das $t$ vom Hauptvektor ist also der Grenzfall zweier e-Funktionen, die zusammenrücken."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (etwa 10):** a) 2, b) 4, c) 3, d) 1.\n\n- $\\alpha=0$ vergessen. Bei Parametern immer fragen: Wann fallen Eigenwerte zusammen, wann wechselt das Vorzeichen?\n- $e^{2\\alpha t}$ als $2e^{\\alpha t}$ lesen. Richtig ist $(e^{\\alpha t})^2$.\n- $\\alpha=0$ als „stabil“ einstufen, weil kein Eigenwert positiv ist."
+      }
+     ]
     }
    ]
   },
@@ -836,7 +880,7 @@
      "stufe": 2,
      "spielart": "Komplexe Nullstellen, keine Resonanz",
      "aufgabe": "Gegeben ist\n\n$$x''+4x'+5x=3e^{-2t}+25t$$\n\na) Bestimme die allgemeine Lösung der homogenen DGL.\n\nb) Liegt beim Term $3e^{-2t}$ Resonanz vor? Begründe.\n\nc) Bestimme die allgemeine Lösung der gegebenen DGL.",
-     "ergebnis": "b) Nein, $-2$ ist keine Nullstelle (die Nullstellen sind $-2\\pm i$).\n\nc) $$x=e^{-2t}(c_1\\cos t+c_2\\sin t)+3e^{-2t}+5t-4$$",
+     "ergebnis": "a) $x_h=e^{-2t}(c_1\\cos t+c_2\\sin t)$\n\nb) Nein, $-2$ ist keine Nullstelle (die Nullstellen sind $-2\\pm i$).\n\nc) $$x=e^{-2t}(c_1\\cos t+c_2\\sin t)+3e^{-2t}+5t-4$$",
      "loesung": [
       {
        "titel": "a) Homogene Lösung",
@@ -928,7 +972,7 @@
      "stufe": 2,
      "spielart": "Einmal rechnen, einmal nur Ansatz angeben",
      "aufgabe": "Gegeben ist die DGL $x''-2x'-3x=b(t)$.\n\na) Bestimme die allgemeine Lösung der homogenen DGL.\n\nb) Bestimme die allgemeine Lösung für $b(t)=8e^{-t}$.\n\nc) Gib für $b(t)=e^{3t}+t^2+5\\sin t$ einen zielführenden Ansatz für eine partikuläre Lösung an. Die Konstanten sollst du **nicht** ausrechnen.",
-     "ergebnis": "b) $x=c_1e^{3t}+c_2e^{-t}-2t\\,e^{-t}$\n\nc) $$\\begin{aligned}x_p={}&At\\,e^{3t}+Bt^2+Ct+D\\\\&+E\\cos t+F\\sin t\\end{aligned}$$",
+     "ergebnis": "a) $x_h=c_1e^{3t}+c_2e^{-t}$\n\nb) $x=c_1e^{3t}+c_2e^{-t}-2t\\,e^{-t}$\n\nc) $$\\begin{aligned}x_p={}&At\\,e^{3t}+Bt^2+Ct+D\\\\&+E\\cos t+F\\sin t\\end{aligned}$$",
      "loesung": [
       {
        "titel": "a) Homogene Lösung",
@@ -1277,6 +1321,154 @@
       {
        "titel": "Punkte und typische Fehler",
        "text": "- Nur $t$ statt $t^2$ ergänzen (Vielfachheit nicht beachtet).\n- Das Schaukel-Beispiel auf jede DGL übertragen. Es gilt für ungedämpfte Systeme.\n- Bei c) braucht die Antwort eine Begründung: „e-Funktion schlägt Potenz“ genügt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wie 2022: homogen, System, Ansatz",
+     "aufgabe": "Gegeben ist die DGL\n\n$$x''+4x'+13x=b(t)$$\n\na) Bestimme die allgemeine reelle Lösung für $b(t)=0$. (4 P)\n\nb) Schreibe die homogene DGL als System 1. Ordnung und gib dessen allgemeine reelle Lösung an. Eigenvektoren sollst du dafür **nicht** ausrechnen. (5 P)\n\nc) Gib für $b(t)=26t+e^{-2t}+t\\cos3t$ einen zielführenden Ansatz für eine partikuläre Lösung an und begründe ihn. Die Konstanten sollst du **nicht** ausrechnen. (4 P)",
+     "ergebnis": "a) $x=e^{-2t}(c_1\\cos3t+c_2\\sin3t)$\n\nb) $A=\\begin{pmatrix}0&1\\\\-13&-4\\end{pmatrix}$ und\n\n$$\\begin{aligned}\\vec{y}={}&c_1e^{-2t}\\begin{pmatrix}\\cos3t\\\\-2\\cos3t-3\\sin3t\\end{pmatrix}\\\\&+c_2e^{-2t}\\begin{pmatrix}\\sin3t\\\\3\\cos3t-2\\sin3t\\end{pmatrix}\\end{aligned}$$\n\nc) $$\\begin{aligned}x_p={}&At+B+Ce^{-2t}\\\\&+(Dt+E)\\cos3t+(Ft+G)\\sin3t\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "a) Charakteristisches Polynom",
+       "text": "$$\\begin{aligned}\\lambda^2+4\\lambda+13&=0\\\\\\lambda&=-2\\pm\\sqrt{4-13}=-2\\pm3i\\end{aligned}$$\n\nDer Realteil $-2$ kommt in die e-Funktion, der Imaginärteil $3$ in Sinus und Kosinus:\n\n$$x=e^{-2t}(c_1\\cos3t+c_2\\sin3t)$$"
+      },
+      {
+       "titel": "b) Als System schreiben",
+       "text": "$y_1=x$ und $y_2=x'$. Die erste Zeile ist nur die Umbenennung $y_1'=y_2$. Die zweite kommt aus der DGL, nach $x''$ aufgelöst: $x''=-13x-4x'$.\n\n$$\\vec{y}\\,'=\\begin{pmatrix}0&1\\\\-13&-4\\end{pmatrix}\\vec{y}$$"
+      },
+      {
+       "titel": "b) Warum keine Eigenvektoren nötig sind",
+       "text": "$\\vec{y}$ ist nichts anderes als $\\begin{pmatrix}x\\\\x'\\end{pmatrix}$. Die erste Komponente kennst du aus a), die zweite ist ihre Ableitung. Produktregel und Kettenregel:\n\n$$\\begin{aligned}x'={}&-2e^{-2t}(c_1\\cos3t+c_2\\sin3t)\\\\&+e^{-2t}(-3c_1\\sin3t+3c_2\\cos3t)\\end{aligned}$$"
+      },
+      {
+       "titel": "b) Nach c₁ und c₂ sortieren",
+       "text": "Alles mit $c_1$ in den ersten Vektor, alles mit $c_2$ in den zweiten:\n\n$$\\begin{aligned}\\vec{y}={}&c_1e^{-2t}\\begin{pmatrix}\\cos3t\\\\-2\\cos3t-3\\sin3t\\end{pmatrix}\\\\&+c_2e^{-2t}\\begin{pmatrix}\\sin3t\\\\3\\cos3t-2\\sin3t\\end{pmatrix}\\end{aligned}$$\n\n**Probe** bei $t=0$: Die Vektoren sind $\\begin{pmatrix}1\\\\-2\\end{pmatrix}$ und $\\begin{pmatrix}0\\\\3\\end{pmatrix}$, Determinante $3\\ne0$. Es ist also ein Fundamentalsystem."
+      },
+      {
+       "titel": "c) Jeden Term mit den Nullstellen vergleichen",
+       "text": "Nullstellen: $-2+3i$ und $-2-3i$. Nur diese beiden Zahlen machen Resonanz.\n\n| Term | Zahl | Nullstelle? | Teilansatz |\n|---|---|---|---|\n| $26t$ | $0$ | nein | $At+B$ |\n| $e^{-2t}$ | $-2$ | nein | $Ce^{-2t}$ |\n| $t\\cos3t$ | $\\pm3i$ | nein | $(Dt+E)\\cos3t$ $+(Ft+G)\\sin3t$ |\n\nZwei Fallen stecken darin: $-2$ ist nur der **Realteil**, $\\pm3i$ nur der **Imaginärteil**. Resonant wäre erst $e^{-2t}\\cos3t$, also beides zusammen."
+      },
+      {
+       "titel": "c) Zusammensetzen",
+       "text": "$$\\begin{aligned}x_p={}&At+B+Ce^{-2t}\\\\&+(Dt+E)\\cos3t+(Ft+G)\\sin3t\\end{aligned}$$\n\nSieben Konstanten. Zu $t\\cos3t$ gehören vier davon: ein volles Polynom vor dem Kosinus **und** eines vor dem Sinus."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Diese Dreierkette (homogen, System, nur Ansatz) war 2022 die größte Aufgabe, 13 P in einem Stück.\n\n- Für das System noch einmal Eigenwerte und komplexe Eigenvektoren ausrechnen. Richtig, kostet aber zehn Minuten.\n- Bei $x'$ die Produktregel vergessen und nur $-2e^{-2t}$ davor schreiben.\n- Vor $Ce^{-2t}$ ein $t$ setzen, weil in $x_h$ auch $e^{-2t}$ vorkommt. Dort steht es aber nie allein, sondern immer mit $\\cos3t$ oder $\\sin3t$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Wie 2018: x_p rechnen, dann nur Ansatz",
+     "aufgabe": "Betrachte die DGL\n\n$$x''-8x'+16x=b(t)$$\n\na) Bestimme die allgemeine Lösung für $b(t)=0$. (3 P)\n\nb) Bestimme die allgemeine Lösung für $b(t)=32t$. (5 P)\n\nc) Für $b(t)=e^{-t}+3e^{4t}+\\cos3t$ ist nur ein passender Ansatz für $x_p$ gefragt, mit kurzer Begründung und **ohne** die Konstanten auszurechnen. (3 P)",
+     "ergebnis": "a) $x_h=(c_1+c_2t)\\,e^{4t}$\n\nb) $x(t)=(c_1+c_2t)\\,e^{4t}+2t+1$\n\nc) $x_p=Ae^{-t}+Bt^2e^{4t}+C\\cos3t+D\\sin3t$",
+     "loesung": [
+      {
+       "titel": "a) Doppelte Nullstelle",
+       "text": "$$\\lambda^2-8\\lambda+16=(\\lambda-4)^2=0$$\n\n$4$ ist doppelte Nullstelle. $e^{4t}$ allein liefert nur eine Lösung, die zweite entsteht durch den Faktor $t$:\n\n$$x_h=(c_1+c_2t)\\,e^{4t}$$"
+      },
+      {
+       "titel": "b) Ansatz",
+       "text": "Rechts steht ein Polynom vom Grad 1. Ansatz: ein **volles** Polynom vom Grad 1, auch wenn rechts keine Zahl ohne $t$ steht:\n\n$$x_p=At+B$$\n\nResonanz? Zu einem Polynom gehört die Zahl $0$. $0$ ist keine Nullstelle, also kein Faktor $t$."
+      },
+      {
+       "titel": "b) Einsetzen und vergleichen",
+       "text": "$x_p'=A$ und $x_p''=0$:\n\n$$0-8A+16(At+B)=32t$$\n\nNach Potenzen sortieren: $16A\\,t+(16B-8A)=32t+0$.\n\n- vor $t$: $16A=32$, also $A=2$\n- Zahl ohne $t$: $16B-8A=0$, also $B=1$\n\n$$x(t)=(c_1+c_2t)\\,e^{4t}+2t+1$$\n\n**Probe** für $x_p=2t+1$: $0-16+32t+16=32t$. Stimmt."
+      },
+      {
+       "titel": "c) Term für Term",
+       "text": "| Term | Zahl | Nullstelle? | Teilansatz |\n|---|---|---|---|\n| $e^{-t}$ | $-1$ | nein | $Ae^{-t}$ |\n| $3e^{4t}$ | $4$ | ja, doppelt | $Bt^2e^{4t}$ |\n| $\\cos3t$ | $\\pm3i$ | nein | $C\\cos3t+D\\sin3t$ |\n\n$$x_p=Ae^{-t}+Bt^2e^{4t}+C\\cos3t+D\\sin3t$$\n\n**Warum $t^2$?** $e^{4t}$ und $t\\,e^{4t}$ stecken beide schon in $x_h$. Eingesetzt ergeben sie links null. Erst $t^2e^{4t}$ liefert etwas."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- In b) nur $x_p=At$ ansetzen. Dann passt die Zahl ohne $t$ nicht, und es gibt keine Lösung für $A$.\n- In c) nur $Bt\\,e^{4t}$. Die Vielfachheit 2 verlangt $t^2$.\n- $\\cos3t$ ohne $\\sin3t$. Durch $-8x'$ entsteht beim Einsetzen immer ein Sinus.\n- Die Vorfaktoren $1$, $3$, $1$ in den Ansatz übernehmen. Schadet nicht, bringt aber nichts."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Polynom Grad 2: x'' liefert die Konstante",
+     "aufgabe": "Bestimme jeweils die allgemeine Lösung.\n\na) $$x''+4x=8t^2+5e^{t}$$\n\nb) $$x''-x'-2x=4t^2$$",
+     "ergebnis": "a) $x(t)=c_1\\cos2t+c_2\\sin2t+2t^2-1+e^{t}$\n\nb) $x(t)=c_1e^{2t}+c_2e^{-t}-2t^2+2t-3$",
+     "loesung": [
+      {
+       "titel": "a) Homogene Lösung",
+       "text": "$\\lambda^2+4=0$ gibt $\\lambda=\\pm2i$:\n\n$$x_h=c_1\\cos2t+c_2\\sin2t$$"
+      },
+      {
+       "titel": "a) Ansatz: das Polynom immer voll",
+       "text": "Rechts steht nur $t^2$, trotzdem kommt das ganze Polynom vom Grad 2 in den Ansatz. Dazu ein Teil für $5e^{t}$:\n\n$$x_p=At^2+Bt+C+De^{t}$$\n\nResonanz? $0$ (Polynom) und $1$ (von $e^t$) sind keine Nullstellen. Kein Faktor $t$ nötig."
+      },
+      {
+       "titel": "a) Einsetzen",
+       "text": "$$\\begin{aligned}x_p'&=2At+B+De^{t}\\\\x_p''&=2A+De^{t}\\end{aligned}$$\n\nIn $x''+4x$:\n\n$$\\begin{aligned}&2A+De^t+4At^2+4Bt+4C+4De^t\\\\&=8t^2+5e^t\\end{aligned}$$"
+      },
+      {
+       "titel": "a) Koeffizienten vergleichen",
+       "text": "$t^2$, $t$, $1$ und $e^t$ sind linear unabhängig. Also muss jeder Vorfaktor einzeln passen:\n\n- $t^2$: $4A=8$, also $A=2$\n- $t$: $4B=0$, also $B=0$\n- Zahl: $2A+4C=0$, also $C=-1$\n- $e^t$: $5D=5$, also $D=1$\n\nHier sieht man, warum das volle Polynom nötig ist: $x_p''$ macht aus $2t^2$ die Zahl $4$. Die muss $C$ wieder wegräumen.\n\n$$x(t)=c_1\\cos2t+c_2\\sin2t+2t^2-1+e^{t}$$"
+      },
+      {
+       "titel": "a) Probe",
+       "text": "$x_p=2t^2-1+e^t$ hat $x_p''=4+e^t$. Dann ist\n\n$$x_p''+4x_p=4+e^t+8t^2-4+4e^t=8t^2+5e^t$$"
+      },
+      {
+       "titel": "b) Homogene Lösung und Ansatz",
+       "text": "$\\lambda^2-\\lambda-2=(\\lambda-2)(\\lambda+1)=0$:\n\n$$x_h=c_1e^{2t}+c_2e^{-t}$$\n\n$0$ ist keine Nullstelle, also $x_p=At^2+Bt+C$."
+      },
+      {
+       "titel": "b) Drei gekoppelte Gleichungen",
+       "text": "$x_p'=2At+B$, $x_p''=2A$:\n\n$$2A-(2At+B)-2(At^2+Bt+C)=4t^2$$\n\nVon der höchsten Potenz nach unten:\n\n- $t^2$: $-2A=4$, also $A=-2$\n- $t$: $-2A-2B=0$, also $B=-A=2$\n- Zahl: $2A-B-2C=0$, also $-4-2-2C=0$ und $C=-3$\n\n$$x(t)=c_1e^{2t}+c_2e^{-t}-2t^2+2t-3$$"
+      },
+      {
+       "titel": "b) Probe bei t = 0",
+       "text": "$x_p(0)=-3$, $x_p'(0)=2$, $x_p''(0)=-4$. Einsetzen: $-4-2-2\\cdot(-3)=0$, und rechts steht $4\\cdot0^2=0$. Passt."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Genau so eine Aufgabe (Grad 2, ausrechnen) kam im Februar 2018 dran.\n\n- Nur $x_p=At^2$ ansetzen. In a) bliebe dann die Zahl $2A$ übrig, in b) zusätzlich ein Term mit $t$.\n- In b) das Minus vor der Klammer $(2At+B)$ nur auf den ersten Summanden anwenden.\n- $B=0$ in a) als Fehler ansehen. Einzelne Konstanten dürfen null werden, das Weglassen muss aber das Ergebnis sein, nicht der Ansatz."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "t²·e⁻ᵗ·cos t: erst die e-Funktion abspalten",
+     "aufgabe": "Gegeben ist\n\n$$x''+2x'+x=t^2e^{-t}\\cos t$$\n\na) Wie sähe der Ansatz vom Typ der rechten Seite aus? Liegt Resonanz vor? (2 P)\n\nb) Zeige: Mit $x(t)=u(t)\\,e^{-t}$ wird aus der DGL $u''=t^2\\cos t$. (3 P)\n\nc) Bestimme die allgemeine Lösung. (4 P)\n\nd) Bestimme die Lösung mit $x(0)=0$, $x'(0)=0$ und ihren Grenzwert für $t\\to\\infty$. (2 P)",
+     "ergebnis": "a) $x_p=e^{-t}\\left[(At^2+Bt+C)\\cos t+(Dt^2+Et+F)\\sin t\\right]$, keine Resonanz\n\nc) $$\\begin{aligned}x(t)=e^{-t}\\big(&c_1+c_2t-t^2\\cos t\\\\&+4t\\sin t+6\\cos t\\big)\\end{aligned}$$\n\nd) $$\\begin{aligned}x(t)=e^{-t}\\big(&-6-t^2\\cos t\\\\&+4t\\sin t+6\\cos t\\big)\\end{aligned}$$ Grenzwert $0$",
+     "loesung": [
+      {
+       "titel": "a) Ansatz und Resonanz",
+       "text": "**Hier spielen zusammen:** Polynom, e-Funktion und Schwingung in einem Produkt, dazu eine Substitution und zweimal partielle Integration.\n\nZu $t^2e^{-t}\\cos t$ gehören die Zahlen $-1\\pm i$. Das Polynom der DGL ist $\\lambda^2+2\\lambda+1=(\\lambda+1)^2$, die einzige Nullstelle ist $-1$. Das ist **nicht** $-1\\pm i$, also keine Resonanz.\n\nAnsatz: volles Polynom vom Grad 2 vor dem Kosinus und vor dem Sinus, $e^{-t}$ gemeinsam davor:\n\n$$e^{-t}\\left[(At^2+Bt+C)\\cos t+(Dt^2+Et+F)\\sin t\\right]$$\n\nSechs Konstanten. Deshalb gibt die Aufgabe einen besseren Weg vor."
+      },
+      {
+       "titel": "b) x = u·e⁻ᵗ ableiten",
+       "text": "Produktregel, zweimal. $e^{-t}$ bringt jedes Mal ein Minus mit:\n\n$$\\begin{aligned}x'&=(u'-u)\\,e^{-t}\\\\x''&=(u''-u'-u'+u)\\,e^{-t}\\\\&=(u''-2u'+u)\\,e^{-t}\\end{aligned}$$"
+      },
+      {
+       "titel": "b) Einsetzen",
+       "text": "$$\\begin{aligned}&x''+2x'+x\\\\&=(u''-2u'+u+2u'-2u+u)\\,e^{-t}\\\\&=u''\\,e^{-t}\\end{aligned}$$\n\nAlle Terme mit $u$ und $u'$ heben sich weg. Das ist kein Zufall: $-1$ ist **doppelte** Nullstelle, also sind $u=1$ und $u=t$ homogene Lösungen, und die haben $u''=0$.\n\nRechts steht $t^2e^{-t}\\cos t$. Durch $e^{-t}$ teilen (nie null):\n\n$$u''=t^2\\cos t$$"
+      },
+      {
+       "titel": "c) Zum ersten Mal integrieren",
+       "text": "Gesucht ist $\\int t^2\\cos t\\,dt$. Das Polynom wird abgeleitet, der Kosinus integriert, zweimal partiell:\n\n$$\\begin{aligned}\\int t^2\\cos t\\,dt&=t^2\\sin t-\\int2t\\sin t\\,dt\\\\\\int2t\\sin t\\,dt&=-2t\\cos t+2\\sin t\\end{aligned}$$\n\nZusammen, mit der Konstanten $c_2$:\n\n$$u'=t^2\\sin t+2t\\cos t-2\\sin t+c_2$$"
+      },
+      {
+       "titel": "c) Zum zweiten Mal integrieren",
+       "text": "Wieder partiell, Term für Term:\n\n$$\\begin{aligned}\\int t^2\\sin t\\,dt&=-t^2\\cos t+2t\\sin t+2\\cos t\\\\\\int2t\\cos t\\,dt&=2t\\sin t+2\\cos t\\\\\\int-2\\sin t\\,dt&=2\\cos t\\end{aligned}$$\n\nAufaddieren:\n\n$$u=-t^2\\cos t+4t\\sin t+6\\cos t+c_2t+c_1$$\n\n**Probe:** $u'$ aus dieser Zeile ist $-2t\\cos t+t^2\\sin t+4\\sin t+4t\\cos t-6\\sin t+c_2$. Zusammengefasst ist das wieder die Zeile von vorhin."
+      },
+      {
+       "titel": "c) Zurück zu x",
+       "text": "Mit $e^{-t}$ malnehmen:\n\n$$\\begin{aligned}x(t)=e^{-t}\\big(&c_1+c_2t-t^2\\cos t\\\\&+4t\\sin t+6\\cos t\\big)\\end{aligned}$$\n\n$c_1+c_2t$ mal $e^{-t}$ ist genau die homogene Lösung. Sie ist von selbst mit herausgekommen."
+      },
+      {
+       "titel": "d) Anfangswerte in u umrechnen",
+       "text": "Am kürzesten geht es mit $u$: $x=u\\,e^{-t}$ und $x'=(u'-u)\\,e^{-t}$. Aus $x(0)=0$ folgt $u(0)=0$, aus $x'(0)=0$ dann $u'(0)=0$.\n\n- $u(0)=6+c_1=0$, also $c_1=-6$\n- $u'(0)=c_2=0$\n\n$$\\begin{aligned}x(t)=e^{-t}\\big(&-6-t^2\\cos t\\\\&+4t\\sin t+6\\cos t\\big)\\end{aligned}$$\n\nFür $t\\to\\infty$ wächst die Klammer höchstens wie $t^2$, und $e^{-t}$ ist stärker: $x(t)\\to0$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- $e^{-t}$ beim zweiten Ableiten vergessen. Merkhilfe: $x''$ sieht aus wie $(a-b)^2$, also $u''-2u'+u$.\n- $\\cos t$ allein als Störung behandeln und $\\pm i$ statt $-1\\pm i$ mit den Nullstellen vergleichen.\n- Nur eine Integrationskonstante hinschreiben. Zweimal integrieren heißt zwei Konstanten, sonst fehlt die halbe homogene Lösung.\n\n**Wann hilft $x=u\\,e^{\\lambda t}$?** Immer, wenn alle Terme rechts denselben Faktor $e^{\\lambda t}$ haben. Ist $\\lambda$ auch noch doppelte Nullstelle, musst du nur noch integrieren."
       }
      ]
     }
@@ -1694,6 +1886,66 @@
       {
        "titel": "Punkte und typische Fehler",
        "text": "- Überall denselben Faktor nehmen. Die Vielfachheit gilt je Nullstelle.\n- Das Polynom ausmultiplizieren. Alles, was du brauchst, steht schon da.\n- Kontrollzählung bei a): Anzahl der Funktionen = Ordnung."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Polynom mal e mal Schwingung, resonant",
+     "aufgabe": "Gegeben ist\n\n$$x''-2x'+5x=t\\,e^{t}\\cos2t+e^{t}$$\n\nGib einen zielführenden Ansatz für eine partikuläre Lösung an und begründe ihn kurz. Die Konstanten sollst du **nicht** ausrechnen.",
+     "ergebnis": "$$\\begin{aligned}x_p={}&t\\,e^{t}\\big[(At+B)\\cos2t\\\\&\\quad+(Ct+D)\\sin2t\\big]+Fe^{t}\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "Nullstellen",
+       "text": "$$\\lambda^2-2\\lambda+5=0\\;\\Rightarrow\\;\\lambda=1\\pm\\sqrt{1-5}=1\\pm2i$$\n\nBeide einfach."
+      },
+      {
+       "titel": "Den ersten Term zerlegen",
+       "text": "$t\\,e^{t}\\cos2t$ ist ein Produkt aus drei Bausteinen. Jeder sagt etwas anderes:\n\n- $e^{t}$: Realteil $1$\n- $\\cos2t$: Imaginärteil $\\pm2$, zusammen also die Zahl $1\\pm2i$\n- $t$: Polynom vom Grad 1, das bestimmt nur die Zahl der Konstanten\n\n$1\\pm2i$ **ist** Nullstelle, einfach. Also Resonanz mit Faktor $t^1$."
+      },
+      {
+       "titel": "Term für Term",
+       "text": "| Term | Zahl | Nullstelle? | Teilansatz |\n|---|---|---|---|\n| $t\\,e^{t}\\cos2t$ | $1\\pm2i$ | ja, einfach | $t\\cdot e^t[(At+B)\\cos2t$ $+(Ct+D)\\sin2t]$ |\n| $e^{t}$ | $1$ | nein | $Fe^{t}$ |"
+      },
+      {
+       "titel": "In welcher Reihenfolge baut man das?",
+       "text": "1. Grundansatz ohne Resonanz: volles Polynom vor beiden Funktionen, $e^t$ davor: $e^{t}\\left[(At+B)\\cos2t+(Ct+D)\\sin2t\\right]$\n2. Resonanzfaktor $t$ vor das Ganze.\n3. Zweiter Term extra: $e^{t}$ allein gehört zur Zahl $1$, und $1$ ist **keine** Nullstelle. Nur $Fe^t$, ohne $t$.\n\n$$\\begin{aligned}x_p={}&t\\,e^{t}\\big[(At+B)\\cos2t\\\\&\\quad+(Ct+D)\\sin2t\\big]+Fe^{t}\\end{aligned}$$\n\nWer rechnen will, kann sich so kontrollieren: $A=0$, $B=\\frac1{16}$, $C=\\frac18$, $D=0$, $F=\\frac14$. Verlangt ist das hier **nicht**."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- Zwei verschiedene $t$ verwechseln. Das $t$ im Polynom $(At+B)$ kommt von der Störung, das $t$ ganz vorn von der Resonanz. Beide werden gebraucht.\n- Auch vor $Fe^{t}$ ein $t$ setzen. $e^t$ kommt in $x_h$ nur zusammen mit $\\cos2t$ oder $\\sin2t$ vor.\n- $(At+B)(C\\cos2t+D\\sin2t)$ ansetzen. Das sind zu wenige unabhängige Konstanten."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Eine Störung t²·e⁻ᵗ·cos t, mehrere DGL",
+     "aufgabe": "Gib jeweils einen zielführenden Ansatz für eine partikuläre Lösung an und begründe ihn kurz. Die Konstanten sollst du **nicht** ausrechnen.\n\na) $x''+x=t^2e^{-t}\\cos t$\n\nb) $x''+2x'+2x=t^2e^{-t}\\cos t$\n\nc) Eine DGL 4. Ordnung mit derselben Störung $t^2e^{-t}\\cos t$ und dem charakteristischen Polynom $(\\lambda^2+2\\lambda+2)^2$\n\nd) $x''+2x'+2x=t^2e^{-t}+t^2\\cos t$",
+     "ergebnis": "Mit $P=(At^2+Bt+C)\\cos t+(Dt^2+Et+F)\\sin t$:\n\na) $x_p=e^{-t}P$\n\nb) $x_p=t\\,e^{-t}P$\n\nc) $x_p=t^2e^{-t}P$\n\nd) $$\\begin{aligned}x_p={}&(At^2+Bt+C)e^{-t}\\\\&+(Dt^2+Et+F)\\cos t\\\\&+(Gt^2+Ht+J)\\sin t\\end{aligned}$$",
+     "loesung": [
+      {
+       "titel": "Grundbaustein",
+       "text": "Die Störung $t^2e^{-t}\\cos t$ gehört zur Zahl $-1\\pm i$: Realteil aus $e^{-t}$, Imaginärteil aus $\\cos t=\\cos(1\\cdot t)$. Das $t^2$ ist ein Polynom vom Grad 2 und verlangt volle Polynome.\n\nOhne Resonanz ist der Ansatz also $e^{-t}P$ mit\n\n$$\\begin{aligned}P={}&(At^2+Bt+C)\\cos t\\\\&+(Dt^2+Et+F)\\sin t\\end{aligned}$$\n\nDer Baustein bleibt in a) bis c) gleich. Nur der Faktor $t^k$ davor hängt von der **linken** Seite ab."
+      },
+      {
+       "titel": "a) Keine Resonanz",
+       "text": "$\\lambda^2+1=0$ gibt $\\pm i$. Gesucht ist aber $-1\\pm i$. Der Imaginärteil passt, der Realteil nicht. Keine Nullstelle, also $k=0$:\n\n$$x_p=e^{-t}P$$"
+      },
+      {
+       "titel": "b) Einfache Resonanz",
+       "text": "$\\lambda^2+2\\lambda+2=0$ gibt $\\lambda=-1\\pm\\sqrt{1-2}=-1\\pm i$. Treffer, einfache Nullstelle, also $k=1$:\n\n$$x_p=t\\,e^{-t}P$$\n\nDie höchste Potenz im Ansatz ist jetzt $t^3$."
+      },
+      {
+       "titel": "c) Doppelte Resonanz",
+       "text": "Das Polynom ist das Quadrat von b), jede Nullstelle zählt doppelt. $-1\\pm i$ ist zweifach, also $k=2$:\n\n$$x_p=t^2e^{-t}P$$\n\nAusmultiplizieren musst du das Polynom nicht. Die faktorisierte Form ist hier ein Geschenk."
+      },
+      {
+       "titel": "d) Summe statt Produkt",
+       "text": "Hier steht ein **Plus**. Zwei getrennte Störterme, zwei getrennte Prüfungen:\n\n| Term | Zahl | Nullstelle? | Teilansatz |\n|---|---|---|---|\n| $t^2e^{-t}$ | $-1$ | nein | $(At^2+Bt+C)e^{-t}$ |\n| $t^2\\cos t$ | $\\pm i$ | nein | $(Dt^2+Et+F)\\cos t$ $+(Gt^2+Ht+J)\\sin t$ |\n\nNullstellen sind $-1\\pm i$. Weder $-1$ allein noch $\\pm i$ allein ist dabei. Keine Resonanz."
+      },
+      {
+       "titel": "Merkregel und typische Fehler",
+       "text": "**Erst multiplizieren oder addieren?** Faktoren, die miteinander malgenommen sind, ergeben **eine** Zahl $a\\pm ib$. Summanden ergeben **mehrere** Zahlen, jede wird einzeln geprüft.\n\n- In a) Resonanz behaupten, weil $\\cos t$ in $x_h$ vorkommt. Der Faktor $e^{-t}$ zerstört sie.\n- In d) einen gemeinsamen Faktor $e^{-t}$ vor alles ziehen.\n- Den Resonanzfaktor nur vor $At^2$ statt vor die ganze Klammer setzen."
       }
      ]
     }
@@ -2331,6 +2583,154 @@
       {
        "titel": "Punkte und typische Fehler",
        "text": "- Mit Gewalt auflösen: $x+e^x=t^2+1$ wird **nicht** zu $x+x=\\ln(t^2+1)$.\n- $\\frac{1}{1+e^x}$ als $1+e^{-x}$ umschreiben. Der Kehrwert einer Summe ist nicht die Summe der Kehrwerte.\n- Die Probe geht auch implizit: beide Seiten nach $t$ ableiten, $(1+e^x)x'=2t$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Ohne Anfangswert: K bleibt im ln",
+     "aufgabe": "Betrachte die DGL\n\n$$x'=(3t^2+1)\\,e^{-2x}$$\n\na) Bestimme **alle** Lösungen. (4 P)\n\nb) Wo sind sie definiert? Begründe, dass zu jeder Konstanten genau ein Intervall gehört. (2 P)\n\nc) Bestimme die Lösung mit $x(0)=\\ln2$ samt Intervall. (2 P)",
+     "ergebnis": "a) $x(t)=\\frac12\\ln(2t^3+2t+K)$ mit $K\\in\\mathbb{R}$\n\nb) auf $]t^*,\\infty[$, wobei $t^*$ die einzige Nullstelle von $2t^3+2t+K$ ist\n\nc) $x(t)=\\frac12\\ln(2t^3+2t+4)$ auf $]-1,\\infty[$",
+     "loesung": [
+      {
+       "titel": "a) Trennen",
+       "text": "Separabel: $(3t^2+1)$ hängt nur von $t$ ab, $e^{-2x}$ nur von $x$. Durch $e^{-2x}$ teilen heißt mit $e^{2x}$ malnehmen. $e^{-2x}$ ist nie null, es gibt also keine konstante Lösung, und beim Teilen geht nichts verloren.\n\n$$e^{2x}\\,dx=(3t^2+1)\\,dt$$"
+      },
+      {
+       "titel": "a) Integrieren, Konstante sofort hinschreiben",
+       "text": "$$\\tfrac12e^{2x}=t^3+t+C$$\n\nLinks kommt der Faktor $\\frac12$ von der inneren Ableitung $2$. Jetzt mal $2$:\n\n$$e^{2x}=2t^3+2t+2C$$\n\n$2C$ ist auch nur irgendeine Zahl. Nenne sie $K$."
+      },
+      {
+       "titel": "a) Auflösen",
+       "text": "$$2x=\\ln(2t^3+2t+K)$$\n\n$$x(t)=\\tfrac12\\ln(2t^3+2t+K),\\qquad K\\in\\mathbb{R}$$\n\n$K$ steht **im** Logarithmus. Das ist der entscheidende Punkt dieser Aufgabe: Es ist kein Anfangswert gegeben, also bleibt $K$ stehen und gehört zur Antwort."
+      },
+      {
+       "titel": "b) Für welche t?",
+       "text": "Das Argument muss positiv sein. $g(t)=2t^3+2t+K$ hat die Ableitung $6t^2+2>0$, wächst also streng. Für $t\\to-\\infty$ geht $g$ gegen $-\\infty$, für $t\\to\\infty$ gegen $\\infty$.\n\nAlso hat $g$ für **jedes** $K$ genau eine Nullstelle $t^*$, links davon ist $g$ negativ, rechts positiv. Definitionsbereich: $]t^*,\\infty[$.\n\nDeshalb ist hier jedes $K\\in\\mathbb{R}$ erlaubt, auch negatives. „$K>0$“ wäre falsch."
+      },
+      {
+       "titel": "c) Anfangswert einsetzen",
+       "text": "Am bequemsten in $e^{2x}=2t^3+2t+K$, bevor der Logarithmus dasteht:\n\n$$e^{2\\ln2}=0+0+K$$\n\n$e^{2\\ln2}=(e^{\\ln2})^2=2^2=4$, also $K=4$:\n\n$$x(t)=\\tfrac12\\ln(2t^3+2t+4)$$\n\nNullstelle des Arguments raten: $t=-1$ gibt $-2-2+4=0$. Das ist nach b) die einzige. Intervall $]-1,\\infty[$, und $t_0=0$ liegt darin."
+      },
+      {
+       "titel": "Probe",
+       "text": "$$x'=\\frac12\\cdot\\frac{6t^2+2}{2t^3+2t+K}=\\frac{3t^2+1}{2t^3+2t+K}$$\n\nRechte Seite: $e^{-2x}=\\frac{1}{e^{2x}}=\\frac{1}{2t^3+2t+K}$, mal $(3t^2+1)$. Gleich."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "„Bestimme alle Lösungen“ ohne Anfangswert kam in zwei der vier neuesten Klausuren.\n\n- $x=\\frac12\\ln(2t^3+2t)+K$: Die Konstante ist aus dem Logarithmus gerutscht. Das löst die DGL nicht.\n- Den Faktor $\\frac12$ beim Integrieren vergessen. Dann fehlt er auch vor dem Logarithmus.\n- $e^{2\\ln2}$ als „$2$ mal $2$“ lesen. Das gibt hier zufällig auch $4$. Die Regel ist $e^{k\\ln a}=a^k$, bei $e^{2\\ln3}$ kommt also $9$ heraus, nicht $6$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Die Konstante entscheidet über das Intervall",
+     "aufgabe": "Gegeben ist die DGL\n\n$$x'=\\sin(t)\\,e^{-3x}$$\n\na) Bestimme die allgemeine Lösung mit einer Konstanten $K$.\n\nb) Für welche $K$ ist die Lösung auf ganz $\\mathbb{R}$ definiert, für welche nur auf Teilintervallen, für welche gar nicht?\n\nc) Bestimme die Lösungen mit $x(0)=0$ und mit $x(\\frac\\pi2)=0$ und jeweils das maximale Intervall.",
+     "ergebnis": "a) $x(t)=\\frac13\\ln(K-3\\cos t)$\n\nb) $K>3$: ganz $\\mathbb{R}$; $\\;-3<K\\le3$: nur Intervalle mit $3\\cos t<K$; $\\;K\\le-3$: gar nicht\n\nc) $x(0)=0$: $x(t)=\\frac13\\ln(4-3\\cos t)$ auf $\\mathbb{R}$\n\n$x(\\frac\\pi2)=0$: $x(t)=\\frac13\\ln(1-3\\cos t)$ auf $\\left]\\arccos\\frac13,\\;2\\pi-\\arccos\\frac13\\right[$",
+     "loesung": [
+      {
+       "titel": "a) Trennen und integrieren",
+       "text": "$e^{-3x}$ ist nie null. Mit $e^{3x}$ malnehmen und integrieren:\n\n$$\\int e^{3x}\\,dx=\\int\\sin t\\,dt\\;\\Rightarrow\\;\\tfrac13e^{3x}=-\\cos t+C$$\n\nMal $3$, und $3C$ heißt jetzt $K$:\n\n$$e^{3x}=K-3\\cos t$$\n\n$$x(t)=\\tfrac13\\ln(K-3\\cos t)$$"
+      },
+      {
+       "titel": "b) Bedingung aufstellen",
+       "text": "Der Logarithmus braucht $K-3\\cos t>0$, also\n\n$$3\\cos t<K$$\n\n$3\\cos t$ läuft zwischen $-3$ und $3$ hin und her. Der Vergleich mit $K$ ergibt drei Fälle."
+      },
+      {
+       "titel": "b) Die drei Fälle",
+       "text": "- **$K>3$:** $3\\cos t\\le3<K$ gilt immer. Lösung auf ganz $\\mathbb{R}$.\n- **$-3<K\\le3$:** Die Bedingung gilt nur dort, wo der Kosinus klein genug ist. Das sind einzelne Intervalle, die sich alle $2\\pi$ wiederholen. Bei $K=3$ fehlen nur die Punkte $t=2\\pi n$, trotzdem ist $\\mathbb{R}$ dort unterbrochen.\n- **$K\\le-3$:** $3\\cos t<K$ ist nie erfüllt. Zu solchem $K$ gehört keine Lösung.\n\nAnders als bei vielen Aufgaben ist hier also **nicht** jedes $K\\in\\mathbb{R}$ erlaubt."
+      },
+      {
+       "titel": "c) Start bei t = 0",
+       "text": "In $e^{3x}=K-3\\cos t$ einsetzen: $e^{0}=K-3\\cos0$, also $1=K-3$ und $K=4$.\n\n$$x(t)=\\tfrac13\\ln(4-3\\cos t)$$\n\n$K=4>3$: definiert auf ganz $\\mathbb{R}$. Das Argument bleibt zwischen $1$ und $7$."
+      },
+      {
+       "titel": "c) Start bei t = π/2",
+       "text": "$e^{0}=K-3\\cos\\frac\\pi2$, also $1=K-0$ und $K=1$.\n\n$$x(t)=\\tfrac13\\ln(1-3\\cos t)$$\n\nBedingung: $\\cos t<\\frac13$. Bei $t=0$ ist der Kosinus $1$, zu groß. Er fällt und erreicht $\\frac13$ bei $t=\\arccos\\frac13$. Danach ist er kleiner, bis er symmetrisch dazu bei $2\\pi-\\arccos\\frac13$ wieder auf $\\frac13$ steigt. $\\frac\\pi2$ liegt dazwischen:\n\n$$\\left]\\arccos\\tfrac13,\\;2\\pi-\\arccos\\tfrac13\\right[$$\n\nAn beiden Rändern geht das Argument gegen $0$, also $x\\to-\\infty$."
+      },
+      {
+       "titel": "c) Warum so verschieden?",
+       "text": "Beide Lösungen starten mit $x=0$, aber zu verschiedenen Zeiten. $x'$ hat das Vorzeichen von $\\sin t$. Ab $t=0$ wächst die erste sofort und kommt nie unter null. Verfolgst du die zweite von $\\frac\\pi2$ aus rückwärts, wird $x$ negativ. Dann wird $e^{-3x}$ riesig, die Kurve wird immer steiler und stürzt gegen $-\\infty$."
+      },
+      {
+       "titel": "Probe",
+       "text": "$x'=\\frac13\\cdot\\frac{3\\sin t}{K-3\\cos t}=\\frac{\\sin t}{K-3\\cos t}$ und $\\sin(t)\\,e^{-3x}=\\frac{\\sin t}{e^{3x}}=\\frac{\\sin t}{K-3\\cos t}$. Gleich."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (etwa 9):** a) 3, b) 3, c) 3.\n\n- $\\int\\sin t\\,dt=\\cos t$ ohne Minus. Dann stimmt jedes Vorzeichen danach nicht.\n- „$K\\in\\mathbb{R}$ beliebig“ ohne Prüfung hinschreiben.\n- $\\arccos\\frac13$ in eine Dezimalzahl umrechnen wollen. Ohne Taschenrechner bleibt es so stehen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "t·e^(t−x): partiell integrieren, Minimum",
+     "aufgabe": "Löse das Anfangswertproblem\n\n$$x'=t\\,e^{t-x},\\qquad x(0)=0$$\n\na) Bestimme die Lösung.\n\nb) Zeige, dass sie auf ganz $\\mathbb{R}$ existiert.\n\nc) Wohin strebt $x(t)$ für $t\\to-\\infty$?",
+     "ergebnis": "a) $x(t)=\\ln\\left((t-1)e^{t}+2\\right)$\n\nb) Das Argument hat sein Minimum bei $t=0$ mit dem Wert $1>0$.\n\nc) gegen $\\ln2$",
+     "loesung": [
+      {
+       "titel": "a) Exponent zerlegen",
+       "text": "**Hier spielen zusammen:** Potenzregel, Trennung, partielle Integration und eine Extremwertrechnung für das Intervall.\n\n$t-x$ steht zusammen im Exponenten, das sieht nicht separabel aus. Aber eine Differenz im Exponenten ist ein Produkt:\n\n$$e^{t-x}=e^{t}\\cdot e^{-x}\\;\\Rightarrow\\;x'=t\\,e^{t}\\cdot e^{-x}$$"
+      },
+      {
+       "titel": "a) Trennen und integrieren",
+       "text": "$$\\int e^{x}\\,dx=\\int t\\,e^{t}\\,dt$$\n\nRechts partiell: $t$ ableiten, $e^t$ integrieren.\n\n$$\\int t\\,e^{t}\\,dt=t\\,e^{t}-\\int e^{t}\\,dt=(t-1)\\,e^{t}$$\n\n$$e^{x}=(t-1)\\,e^{t}+C$$"
+      },
+      {
+       "titel": "a) Konstante und Auflösen",
+       "text": "$t=0$, $x=0$: $1=(0-1)\\cdot1+C$, also $C=2$.\n\n$$x(t)=\\ln\\left((t-1)e^{t}+2\\right)$$"
+      },
+      {
+       "titel": "b) Wann ist das Argument positiv?",
+       "text": "$h(t)=(t-1)e^t+2$ lässt sich nicht nach $t$ auflösen. Deshalb das Minimum suchen:\n\n$$h'(t)=e^t+(t-1)e^t=t\\,e^t$$\n\n$h'$ ist für $t<0$ negativ und für $t>0$ positiv. $h$ fällt also bis $t=0$ und steigt danach. Kleinster Wert:\n\n$$h(0)=-1+2=1>0$$\n\n$h$ ist überall mindestens $1$, der Logarithmus ist immer definiert. Maximales Intervall: $\\mathbb{R}$.\n\nNebenbei siehst du: $x(t)\\ge\\ln1=0$ für alle $t$."
+      },
+      {
+       "titel": "c) Grenzwert links",
+       "text": "Für $t\\to-\\infty$ geht $(t-1)e^t\\to0$, weil die e-Funktion stärker fällt, als $t$ wächst. Es bleibt $h\\to2$ und\n\n$$x(t)\\to\\ln2$$"
+      },
+      {
+       "titel": "Probe",
+       "text": "$$x'=\\frac{h'(t)}{h(t)}=\\frac{t\\,e^t}{h(t)}$$\n\nRechte Seite: $t\\,e^{t}e^{-x}=\\frac{t\\,e^t}{e^x}=\\frac{t\\,e^t}{h(t)}$. Gleich, und $x(0)=\\ln1=0$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (etwa 8):** a) 5, b) 2, c) 1.\n\n- $e^{t-x}=e^t-e^x$. Die wichtigste Regel dieser Aufgabe: Minus im Exponenten heißt **geteilt**, nicht minus.\n- $\\int t\\,e^t\\,dt=\\frac{t^2}2e^t$. Produkte darf man nicht Faktor für Faktor integrieren.\n- Bei b) nur „$e^t>0$“ schreiben. Der Faktor $t-1$ kann negativ sein, deshalb ist das Minimum nötig."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "1/(1+e⁻ˣ): Bruch mit eˣ erweitern",
+     "aufgabe": "Gegeben ist das Anfangswertproblem\n\n$$x'=2t\\,(1+e^{-x}),\\qquad x(0)=0$$\n\na) Bestimme die Lösung. *Tipp:* Erweitere einen Bruch mit $e^{x}$.\n\nb) Gib das maximale Definitionsintervall an und begründe es.\n\nc) Zeige: Für große $t$ ist $x(t)\\approx t^2+\\ln2$.",
+     "ergebnis": "a) $x(t)=\\ln\\left(2e^{t^2}-1\\right)$\n\nb) ganz $\\mathbb{R}$\n\nc) $x(t)-t^2=\\ln\\left(2-e^{-t^2}\\right)\\to\\ln2$",
+     "loesung": [
+      {
+       "titel": "a) Trennen",
+       "text": "**Hier spielen zusammen:** Trennung, Integral mit Ableitung im Zähler, e und ln ineinander.\n\n$1+e^{-x}$ ist immer größer als $1$, also nie null: keine konstante Lösung, Teilen erlaubt.\n\n$$\\int\\frac{dx}{1+e^{-x}}=\\int2t\\,dt$$"
+      },
+      {
+       "titel": "a) Das linke Integral",
+       "text": "So steht es in keiner Tabelle. Zähler und Nenner mit $e^x$ malnehmen, $e^x\\cdot e^{-x}=1$:\n\n$$\\frac{1}{1+e^{-x}}=\\frac{e^{x}}{e^{x}+1}$$\n\nJetzt ist der Zähler genau die Ableitung des Nenners. Das gibt einen Logarithmus:\n\n$$\\int\\frac{e^x}{e^x+1}\\,dx=\\ln(e^x+1)$$\n\nKein Betrag nötig, $e^x+1$ ist immer positiv."
+      },
+      {
+       "titel": "a) Auflösen",
+       "text": "$$\\ln(e^x+1)=t^2+C$$\n\nKonstante gleich bestimmen: $t=0$, $x=0$ gibt $\\ln2=C$. Beide Seiten in die e-Funktion:\n\n$$e^x+1=e^{t^2+\\ln2}=e^{t^2}\\cdot e^{\\ln2}=2e^{t^2}$$\n\n$$x(t)=\\ln\\left(2e^{t^2}-1\\right)$$"
+      },
+      {
+       "titel": "b) Intervall",
+       "text": "$t^2\\ge0$, also $e^{t^2}\\ge1$ und $2e^{t^2}-1\\ge1>0$. Der Logarithmus ist für jedes $t$ definiert. Maximales Intervall: $\\mathbb{R}$.\n\nFolge: $x(t)\\ge\\ln1=0$, die Lösung wird nie negativ."
+      },
+      {
+       "titel": "c) Verhalten für große t",
+       "text": "Im Logarithmus $e^{t^2}$ ausklammern. Das ist der Standardtrick bei $\\ln$ einer Summe:\n\n$$\\begin{aligned}x&=\\ln\\left(e^{t^2}\\left(2-e^{-t^2}\\right)\\right)\\\\&=t^2+\\ln\\left(2-e^{-t^2}\\right)\\end{aligned}$$\n\n$e^{-t^2}\\to0$, also geht der zweite Summand gegen $\\ln2$.\n\nAnschaulich: Ist $x$ groß, dann ist $e^{-x}$ fast null, und die DGL lautet nur noch $x'\\approx2t$. Daher das $t^2$."
+      },
+      {
+       "titel": "Probe",
+       "text": "$$x'=\\frac{2\\cdot2t\\,e^{t^2}}{2e^{t^2}-1}=\\frac{4t\\,e^{t^2}}{2e^{t^2}-1}$$\n\nRechts: $1+e^{-x}=1+\\frac{1}{2e^{t^2}-1}=\\frac{2e^{t^2}}{2e^{t^2}-1}$, mal $2t$. Gleich."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (etwa 9):** a) 6, b) 1, c) 2.\n\n- $\\frac{1}{1+e^{-x}}=1+e^{x}$. Einen Bruch mit einer **Summe** im Nenner darf man nicht zerlegen.\n- $e^{t^2+\\ln2}=e^{t^2}+2$. Plus im Exponenten heißt **mal**.\n- $\\ln(2e^{t^2}-1)=\\ln(2e^{t^2})-\\ln1$. Der Logarithmus einer Differenz bleibt stehen, bis du ausklammerst."
       }
      ]
     }

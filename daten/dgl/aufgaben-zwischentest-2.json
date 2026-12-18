@@ -406,6 +406,107 @@
        "text": "$b=x'-a(t)\\,x$. Beim Ableiten mit der Produktregel fällt der Term mit $a(t)$ heraus.\n\n**Typischer Fehler:** die innere Ableitung $-2t$ von $e^{-t^2}$ vergessen."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "2. Ordnung mit cos/sin: Resonanz",
+     "aufgabe": "Zu $x''+x=\\sin(t)$ gehört das Fundamentalsystem $\\cos(t)$, $\\sin(t)$. Der Ansatz ist $x_p=c_1(t)\\cos(t)+c_2(t)\\sin(t)$.\n\nBestimme $c_1'(t)$ und $c_2'(t)$.",
+     "ergebnis": "$c_1'(t)=-\\sin^{2}(t)$ und $c_2'(t)=\\sin(t)\\,\\cos(t)$\n\nEingabe: `-sin(t)^2` und `sin(t)*cos(t)`",
+     "loesung": [
+      {
+       "titel": "Gleichungen aufstellen",
+       "text": "Oben die Funktionen, darunter ihre Ableitungen. Die Störfunktion gehört in die **zweite** Zeile:\n\n$$\\begin{aligned}c_1'\\cos t+c_2'\\sin t&=0\\\\-c_1'\\sin t+c_2'\\cos t&=\\sin t\\end{aligned}$$"
+      },
+      {
+       "titel": "Trick mit sin² + cos² = 1",
+       "text": "Für $c_1'$: erste Zeile mal $\\cos t$, minus zweite Zeile mal $\\sin t$. Die $c_2'$ heben sich weg:\n\n$$c_1'(\\cos^2t+\\sin^2t)=-\\sin^2t$$\n\nFür $c_2'$: erste Zeile mal $\\sin t$, plus zweite Zeile mal $\\cos t$:\n\n$$c_2'(\\sin^2t+\\cos^2t)=\\sin t\\cos t$$\n\nBeide Klammern sind 1. Das ist die Wronski-Determinante von $\\cos t$, $\\sin t$."
+      },
+      {
+       "titel": "Weiter bis zur Lösung (nicht gefragt)",
+       "text": "Mit $\\sin^2t=\\frac12(1-\\cos2t)$ ist $c_1=-\\frac t2+\\frac14\\sin2t$, und $c_2=\\frac12\\sin^2t$. Einsetzen und zusammenfassen gibt $-\\frac12t\\cos t+\\frac12\\sin t$. Der letzte Teil löst die homogene DGL und darf weg. Es bleibt $x_p=-\\frac12\\,t\\cos t$."
+      },
+      {
+       "titel": "Woher das t kommt",
+       "text": "$c_1'=-\\sin^2t$ ist nie positiv und hat den Mittelwert $-\\frac12$. Beim Integrieren sammelt sich das an, so entsteht der Faktor $t$. Das ist die **Resonanz**: Die Störung schwingt genau im Takt der homogenen Lösung."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Für $\\cos,\\sin$ merken: $c_1'=-b(t)\\sin t$ und $c_2'=b(t)\\cos t$ (bei $x''+x=b$).\n\n**Typischer Fehler:** das Minus bei $c_1'$ verlieren oder $\\sin t$ in die erste Zeile schreiben."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Resonanz erkennen: x″ + x = sin t",
+     "aufgabe": "Welche Funktion ist eine partikuläre Lösung von\n\n$$x''+x=\\sin(t)?$$",
+     "auswahl": [
+      "$t\\sin(t)$",
+      "$-\\frac12\\cos(t)$",
+      "$\\frac12\\sin(t)$",
+      "$-\\frac12\\,t\\cos(t)$"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "$-\\frac12\\,t\\cos(t)$",
+     "loesung": [
+      {
+       "titel": "Zwei Antworten sofort streichen",
+       "text": "$\\frac12\\sin t$ und $-\\frac12\\cos t$ lösen die **homogene** DGL: $x''+x=0$. Sie können $\\sin t$ nie erzeugen. Weil die Störung selbst homogene Lösung ist (Resonanz), muss ein Faktor $t$ dazu."
+      },
+      {
+       "titel": "Die zwei mit t einsetzen",
+       "text": "$(t\\cos t)''=-2\\sin t-t\\cos t$. Also gibt $t\\cos t$ in $x''+x$ genau $-2\\sin t$, und mit dem Faktor $-\\frac12$ kommt $\\sin t$ heraus.\n\n$(t\\sin t)''=2\\cos t-t\\sin t$. Das gibt $2\\cos t$, also die falsche Störung."
+      },
+      {
+       "titel": "Was das bedeutet",
+       "text": "Jede Lösung ist $x_h-\\frac12t\\cos t$. Der Ausschlag wächst wie $\\frac t2$ und bleibt **nicht beschränkt**. Dasselbe passiert, wenn man eine Schaukel genau im richtigen Takt anstößt."
+      },
+      {
+       "titel": "Vergleich ohne Resonanz",
+       "text": "Bei $x''+x=\\sin(2t)$ wäre $-\\frac13\\sin2t$ eine Lösung, ohne $t$. Die Frequenz 2 passt nicht zur Eigenfrequenz 1."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Störung ist homogene Lösung: Antworten ohne $t$ streichen. Bei $\\sin$ rechts steht $t\\cos$ in der Lösung, bei $\\cos$ rechts $t\\sin$.\n\n**Typischer Fehler:** $t\\sin t$ wählen, weil rechts auch ein Sinus steht. Beim zweimaligen Ableiten wechselt er zum Kosinus."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "System mit e-Störung bis x_p rechnen",
+     "aufgabe": "Das System $\\vec x'=A\\vec x+\\vec b(t)$ hat das Fundamentalsystem\n\n$$e^{t}\\begin{pmatrix}1\\\\1\\end{pmatrix},\\quad e^{-t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}$$\n\nund die Störung $\\vec b(t)=e^{2t}\\begin{pmatrix}2\\\\0\\end{pmatrix}$. Bestimme eine partikuläre Lösung $\\vec x_p(t)$.",
+     "ergebnis": "$\\vec x_p(t)=e^{2t}\\begin{pmatrix}4/3\\\\2/3\\end{pmatrix}$\n\nEingabe: 1. Komponente `4/3*exp(2*t)`, 2. Komponente `2/3*exp(2*t)`",
+     "loesung": [
+      {
+       "titel": "W·c' = b aufstellen",
+       "text": "Die Basislösungen sind die Spalten von $W$:\n\n$$\\begin{aligned}c_1'e^{t}+c_2'e^{-t}&=2e^{2t}\\\\c_1'e^{t}-c_2'e^{-t}&=0\\end{aligned}$$"
+      },
+      {
+       "titel": "c₁' und c₂'",
+       "text": "Addieren: $2c_1'e^{t}=2e^{2t}$, also $c_1'=e^{t}$.\n\nAbziehen: $2c_2'e^{-t}=2e^{2t}$, also $c_2'=e^{2t}\\,e^{t}=e^{3t}$."
+      },
+      {
+       "titel": "Integrieren",
+       "text": "$c_1=e^{t}$ und $c_2=\\frac13e^{3t}$. Konstanten lässt du weg, sie gäben nur homogene Lösungen."
+      },
+      {
+       "titel": "Zusammensetzen",
+       "text": "$$\\begin{aligned}\\vec x_p&=e^{t}\\cdot e^{t}\\begin{pmatrix}1\\\\1\\end{pmatrix}+\\tfrac13e^{3t}\\cdot e^{-t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}\\\\&=e^{2t}\\begin{pmatrix}1+\\frac13\\\\1-\\frac13\\end{pmatrix}\\end{aligned}$$\n\nBeide Teile haben am Ende $e^{2t}$. Das muss so sein, denn die Störung hat auch $e^{2t}$. Gute Kontrolle."
+      },
+      {
+       "titel": "Probe",
+       "text": "Zum Fundamentalsystem gehört $A=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$. Links $\\vec x_p\\,'=e^{2t}(\\frac83,\\frac43)$. Rechts $A\\vec x_p+\\vec b=e^{2t}(\\frac23+2,\\ \\frac43)$. Passt."
+      },
+      {
+       "titel": "Schneller Weg",
+       "text": "2 ist kein Eigenwert, also darfst du $\\vec x_p=e^{2t}\\vec w$ ansetzen: $(2I-A)\\vec w=(2,0)$, das sind $2w_1-w_2=2$ und $-w_1+2w_2=0$. Ergebnis wieder $w_1=\\frac43$, $w_2=\\frac23$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Addieren, abziehen, integrieren, mit den Basislösungen malnehmen.\n\n**Typischer Fehler:** nach dem Integrieren aufhören und $(e^{t},\\frac13e^{3t})$ als $\\vec x_p$ eintragen. Das sind erst $c_1$ und $c_2$."
+      }
+     ]
     }
    ]
   },
@@ -1277,6 +1378,62 @@
        "text": "Erst durch den Vorfaktor von $s$ teilen, dann Tabelle.\n\n**Typischer Fehler:** $6e^{-4t}$ oder $4\\sin(t)$ ablesen, ohne zu normieren."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Startwert x(0) direkt aus X(s)",
+     "aufgabe": "Beim Lösen eines AWP ergibt sich\n\n$$X(s)=\\frac{3s+7}{s^{2}+2s+10}.$$\n\nWie groß ist $x(0)$? (Ohne Rücktransformation.)",
+     "ergebnis": "$x(0)=3$\n\nEingabe: `3`",
+     "loesung": [
+      {
+       "titel": "Anfangswertsatz",
+       "text": "$$x(0)=\\lim_{s\\to\\infty}s\\,X(s)$$\n\n**Warum?** $sX(s)-x(0)$ ist die Transformierte von $x'$. Jede Transformierte geht für $s\\to\\infty$ gegen 0, also nähert sich $sX(s)$ dem Wert $x(0)$."
+      },
+      {
+       "titel": "Grenzwert",
+       "text": "$$s\\,X(s)=\\frac{3s^2+7s}{s^2+2s+10}\\to3$$\n\nFür große $s$ zählen nur die höchsten Potenzen: $\\frac{3s^2}{s^2}=3$."
+      },
+      {
+       "titel": "Probe mit der Rücktransformation",
+       "text": "$x(t)=e^{-t}\\left(3\\cos(3t)+\\frac{4}{3}\\sin(3t)\\right)$, bei $t=0$ steht da 3."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Nennergrad um 1 größer: Quotient der höchsten Vorfaktoren. Nennergrad um 2 oder mehr größer: $x(0)=0$.\n\n**Typischer Fehler:** $s=0$ einsetzen: $X(0)=\\frac7{10}$ ist die Fläche $\\int_0^\\infty x\\,dt$, nicht der Startwert."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Start- und Endwert aus X(s)",
+     "aufgabe": "Gegeben ist\n\n$$X(s)=\\frac{6}{s(s+2)}.$$\n\nBestimme $x(0)$ und $\\lim\\limits_{t\\to\\infty}x(t)$, ohne $x(t)$ auszurechnen.",
+     "ergebnis": "$x(0)=0$ und $x(t)\\to3$\n\nEingabe: `0` und `3`",
+     "loesung": [
+      {
+       "titel": "Startwert",
+       "text": "$s\\,X(s)=\\frac{6}{s+2}\\to0$ für $s\\to\\infty$. Also $x(0)=0$. Das siehst du auch daran, dass der Nennergrad um 2 größer ist als der Zählergrad."
+      },
+      {
+       "titel": "Endwert: Pole ansehen",
+       "text": "Der Pol $s=-2$ gibt $e^{-2t}$, das verschwindet. Der Pol $s=0$ gibt eine Konstante, die bleibt übrig. Gesucht ist also nur der Vorfaktor von $\\frac1s$."
+      },
+      {
+       "titel": "Endwert: zuhalten",
+       "text": "Faktor $s$ zuhalten, $s=0$ einsetzen: $\\frac{6}{0+2}=3$. Als Formel: $\\lim\\limits_{t\\to\\infty}x(t)=\\lim\\limits_{s\\to0}s\\,X(s)$."
+      },
+      {
+       "titel": "Wann das gilt",
+       "text": "Nur wenn alle **anderen** Pole negativen Realteil haben. Bei $\\frac{s}{s^2+4}$ käme 0 heraus, aber $\\cos(2t)$ hat gar keinen Grenzwert. Bei $\\frac{1}{s-1}$ käme auch 0 heraus, aber $e^{t}$ wächst."
+      },
+      {
+       "titel": "Kontrolle",
+       "text": "$x(t)=3-3e^{-2t}$: startet bei 0 und läuft gegen 3."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$s$ groß gibt den Anfang, $s$ klein gibt das Ende.\n\n**Typischer Fehler:** beides vertauschen. $s\\to\\infty$ gehört zu $t\\to0$."
+      }
+     ]
     }
    ]
   },
@@ -2046,6 +2203,122 @@
        "text": "Kein Integral rechnen, nur $t=\\tau$ einsetzen.\n\n**Typischer Fehler:** partiell integrieren oder 0 antworten, weil $\\delta$ „fast überall null“ ist."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Sprung im AWP 2. Ordnung",
+     "aufgabe": "Löse mit Laplace:\n\n$$\\begin{aligned}x''+x&=u_\\pi(t)\\\\x(0)=0,\\quad x'(0)&=0\\end{aligned}$$",
+     "ergebnis": "$x(t)=u_{\\pi}(t)(1+\\cos(t))$\n\nEingabe: `u_pi(t)*(1+cos(t))`, auch `u_pi(t)*(1-cos(t-pi))`",
+     "loesung": [
+      {
+       "titel": "Bildbereich",
+       "text": "$s^2X+X=\\frac{e^{-\\pi s}}{s}$, also\n\n$$X(s)=\\frac{e^{-\\pi s}}{s\\,(s^2+1)}$$"
+      },
+      {
+       "titel": "Zerlegen ohne e-Faktor",
+       "text": "Ansatz $\\frac As+\\frac{Bs+C}{s^2+1}$. Zuhalten bei $s=0$ gibt $A=1$. Aus $1=s^2+1+Bs^2+Cs$ folgt $B=-1$, $C=0$:\n\n$$\\frac{1}{s(s^{2}+1)}=\\frac{1}{s}-\\frac{s}{s^{2}+1}$$\n\nDas gibt $1-\\cos(t)$."
+      },
+      {
+       "titel": "Verschieben",
+       "text": "Wegen $e^{-\\pi s}$ wird jedes $t$ zu $t-\\pi$ und $u_\\pi(t)$ kommt davor:\n\n$$x(t)=u_\\pi(t)\\left(1-\\cos(t-\\pi)\\right)$$\n\nMit $\\cos(t-\\pi)=-\\cos(t)$ wird daraus $u_\\pi(t)(1+\\cos t)$."
+      },
+      {
+       "titel": "Deutung",
+       "text": "Bis $t=\\pi$ ruht die Feder. Dann wird eine konstante Kraft eingeschaltet: Die neue Ruhelage ist 1, und $x$ schwingt zwischen 0 und 2 um sie herum. Bei $t=\\pi$ ist $1+\\cos\\pi=0$ und die Ableitung $-\\sin\\pi=0$. $x$ und $x'$ sind also stetig, nur $x''$ springt."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$\\frac{1}{s(s^2+\\omega^2)}$ gehört zu $\\frac{1-\\cos\\omega t}{\\omega^2}$, dann verschieben.\n\n**Typischer Fehler:** $u_\\pi(t)(1-\\cos t)$. Das springt bei $t=\\pi$ auf 2, obwohl $x$ bei einem Sprung in der Störung stetig bleiben muss."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Rechteck im AWP: ein- und ausschalten",
+     "aufgabe": "Eine Zufuhr läuft nur von $t=1$ bis $t=3$:\n\n$$x'+x=2\\left(u_1(t)-u_3(t)\\right),\\qquad x(0)=0$$\n\nBestimme $x(t)$.",
+     "ergebnis": "$x(t)=2u_1(t)\\left(1-e^{-(t-1)}\\right)-2u_3(t)\\left(1-e^{-(t-3)}\\right)$\n\nEingabe: `2*u_1(t)*(1-exp(-(t-1)))-2*u_3(t)*(1-exp(-(t-3)))`",
+     "loesung": [
+      {
+       "titel": "Bildbereich",
+       "text": "$$X(s)=\\frac{2\\left(e^{-s}-e^{-3s}\\right)}{s(s+1)}$$"
+      },
+      {
+       "titel": "Nur einmal zerlegen",
+       "text": "Beide e-Faktoren stehen vor demselben Bruch: $\\frac{2}{s(s+1)}=\\frac{2}{s}-\\frac{2}{s+1}$. Das gibt die Einschaltkurve $g(t)=2-2e^{-t}$."
+      },
+      {
+       "titel": "Zweimal verschieben",
+       "text": "$e^{-s}$: $g$ startet bei 1, mit Plus. $e^{-3s}$: $g$ startet bei 3, mit Minus. Also $x(t)=u_1(t)\\,g(t-1)-u_3(t)\\,g(t-3)$."
+      },
+      {
+       "titel": "Verlauf in drei Abschnitten",
+       "text": "- $t<1$: $x=0$\n- $1\\le t<3$: $x=2-2e^{-(t-1)}$, steigt Richtung 2\n- $t\\ge3$: $2(1-e^{-(t-1)})-2(1-e^{-(t-3)})=2e^{-(t-3)}-2e^{-(t-1)}$, klingt gegen 0 ab\n\nBei $t=3$ ist $x=2-2e^{-2}\\approx 1{,}73$. Dort ist ein Knick, kein Sprung."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Rechteck heißt: dieselbe Antwort zweimal, einmal mit Plus ab $\\tau_1$, einmal mit Minus ab $\\tau_2$.\n\n**Typischer Fehler:** nach $t=3$ einfach $x=0$ setzen. Die Zufuhr ist aus, aber was da ist, klingt erst ab."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Sprung mal e-Funktion, mit Resonanz",
+     "aufgabe": "Löse mit Laplace:\n\n$$x'+x=u_1(t)\\,e^{-t},\\qquad x(0)=3$$",
+     "ergebnis": "$x(t)=3e^{-t}+u_{1}(t)(t-1)\\,e^{-t}$\n\nEingabe: `3*exp(-t)+u_1(t)*(t-1)*exp(-t)`",
+     "loesung": [
+      {
+       "titel": "Hier spielen zusammen",
+       "text": "Verschiebungssatz mit der Falle $e^{-t}$, doppelter Pol und Resonanz."
+      },
+      {
+       "titel": "Rechte Seite umschreiben",
+       "text": "Der Satz braucht $(t-1)$: $e^{-t}=e^{-1}\\,e^{-(t-1)}$. Also $\\mathcal{L}[u_1(t)e^{-t}]=e^{-1}\\,\\frac{e^{-s}}{s+1}$."
+      },
+      {
+       "titel": "Nach X auflösen",
+       "text": "$(s+1)X=3+e^{-1}\\frac{e^{-s}}{s+1}$, also\n\n$$X(s)=\\frac{3}{s+1}+e^{-1}\\,\\frac{e^{-s}}{(s+1)^2}$$"
+      },
+      {
+       "titel": "Zurück",
+       "text": "Erster Teil: $3e^{-t}$. Zweiter Teil ohne $e^{-s}$: $\\frac{1}{(s+1)^2}\\to t\\,e^{-t}$. Um 1 verschoben: $u_1(t)\\,(t-1)\\,e^{-(t-1)}$. Mal $e^{-1}$:\n\n$$e^{-1}(t-1)\\,e^{-(t-1)}=(t-1)\\,e^{-t}$$"
+      },
+      {
+       "titel": "Probe für t > 1",
+       "text": "$x=(3+t-1)\\,e^{-t}=(t+2)\\,e^{-t}$. Ableiten: $x'=e^{-t}-(t+2)e^{-t}$, also $x'+x=e^{-t}$. Passt. Bei $t=1$ ist der Zusatzterm 0, $x$ ist stetig."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Variation der Konstanten geht hier schneller: $C'(t)=u_1(t)\\,e^{-t}e^{t}=u_1(t)$, also $C(t)=3+u_1(t)(t-1)$.\n\n**Typischer Fehler:** den Faktor $e^{-1}$ vergessen und $u_1(t)(t-1)e^{-(t-1)}$ angeben."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zurück: verschoben und quadratisch ergänzt",
+     "aufgabe": "Bestimme $f(t)$ zu\n\n$$F(s)=\\frac{4e^{-2s}}{s^{2}+2s+5}.$$",
+     "ergebnis": "$f(t)=2u_{2}(t)\\,e^{-(t-2)}\\sin(2(t-2))$\n\nEingabe: `2*u_2(t)*exp(-(t-2))*sin(2*(t-2))`",
+     "loesung": [
+      {
+       "titel": "e-Faktor abdecken",
+       "text": "$e^{-2s}$ heißt „alles 2 später“. Zuerst nur den Bruch $G(s)=\\frac{4}{s^{2}+2s+5}$ ansehen."
+      },
+      {
+       "titel": "Quadratisch ergänzen",
+       "text": "$s^{2}+2s+5=(s+1)^{2}+4$. Für den Sinus muss 2 im Zähler stehen: $G(s)=2\\cdot\\frac{2}{(s+1)^2+4}$. Also $g(t)=2e^{-t}\\sin(2t)$."
+      },
+      {
+       "titel": "Jedes t verschieben",
+       "text": "$t$ kommt **zweimal** vor, in der e-Funktion und im Sinus. Beide werden zu $t-2$:\n\n$$f(t)=2u_2(t)\\,e^{-(t-2)}\\sin\\left(2(t-2)\\right)$$"
+      },
+      {
+       "titel": "Deutung",
+       "text": "Das ist die Antwort einer gedämpften Feder $x''+2x'+5x=4\\delta_2(t)$ auf einen Schlag bei $t=2$: vorher Ruhe, danach eine abklingende Schwingung."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Reihenfolge: abdecken, Tabelle, verschieben. Nie gleichzeitig.\n\n**Typischer Fehler:** nur im Sinus verschieben und $e^{-t}$ stehen lassen. Dann fehlt ein Faktor $e^{2}$."
+      }
+     ]
     }
    ]
   },
@@ -2410,6 +2683,43 @@
       {
        "titel": "In 60 Sekunden",
        "text": "$f*f$ wird zu $F^2$. Wurzel im Bildbereich ziehen, nicht im Zeitbereich.\n\n**Typischer Fehler:** die Wurzel aus $4t\\,e^{2t}$ ziehen: $2\\sqrt t\\,e^{t}$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Green'sche Funktion, Startwerte nicht 0",
+     "aufgabe": "Die Green'sche Funktion zu $x''+3x'+2x=b(t)$ ist $K(t)=e^{-t}-e^{-2t}$. Wie lautet die Lösung mit\n\n$$x(0)=1,\\qquad x'(0)=-1$$\n\nfür eine beliebige Störung $b$?",
+     "auswahl": [
+      "$x=(K*b)(t)$",
+      "$x=1+(K*b)(t)$",
+      "$x=e^{-2t}+(K*b)(t)$",
+      "$x=e^{-t}+(K*b)(t)$"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "$x=e^{-t}+(K*b)(t)$",
+     "loesung": [
+      {
+       "titel": "Was K∗b allein kann",
+       "text": "$(K*b)(t)$ löst die DGL mit der Störung $b$, aber immer mit den Startwerten $x(0)=0$ und $x'(0)=0$. Hier sind die Startwerte andere, also fehlt noch etwas."
+      },
+      {
+       "titel": "Homogenen Teil dazunehmen",
+       "text": "Addiere eine homogene Lösung. Sie ändert an der Störung nichts und übernimmt die Startwerte ganz allein:\n\n$$\\begin{aligned}c_1+c_2&=1\\\\-c_1-2c_2&=-1\\end{aligned}$$\n\nDas gibt $c_2=0$, $c_1=1$, also $x_h=e^{-t}$."
+      },
+      {
+       "titel": "Dasselbe im Bildbereich",
+       "text": "Im Zähler stehen die Startwerte: $x(0)\\,s+x'(0)+3x(0)=s+2$.\n\n$$X(s)=\\frac{s+2}{(s+1)(s+2)}+\\frac{B(s)}{P(s)}$$\n\nDer erste Bruch kürzt sich zu $\\frac{1}{s+1}$, der zweite ist $\\mathcal{L}[K*b]$."
+      },
+      {
+       "titel": "Die anderen Antworten",
+       "text": "$e^{-2t}$ hätte die Startwerte $1$ und $-2$. Die Konstante 1 löst die homogene DGL nicht ($2\\cdot1\\neq0$)."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$x=x_h+K*b$. $x_h$ erfüllt die Startwerte, $K*b$ die Störung.\n\n**Typischer Fehler:** $x=K*b$ schreiben. Das gilt nur bei Startwerten 0."
       }
      ]
     }
@@ -2916,6 +3226,108 @@
        "text": "$\\vec b$ ignorieren, Eigenwerte von $A$ ansehen.\n\n**Typischer Fehler:** wegen der großen Zahlen in $\\vec b$ auf instabil tippen."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Stabil oder attraktiv? EW ±2i",
+     "aufgabe": "Ein **lineares** System $\\vec x'=A\\vec x$ im $\\mathbb{R}^2$ hat die Eigenwerte $\\pm2i$. Was gilt für den Gleichgewichtspunkt $\\vec 0$?",
+     "auswahl": [
+      "stabil und attraktiv",
+      "stabil, nicht attraktiv",
+      "attraktiv, nicht stabil",
+      "weder stabil noch attraktiv"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "stabil, nicht attraktiv",
+     "loesung": [
+      {
+       "titel": "Zwei getrennte Fragen",
+       "text": "**Stabil:** Wer nah startet, bleibt für immer nah.\n\n**Attraktiv:** Wer nah startet, läuft für $t\\to\\infty$ in den Punkt hinein.\n\nErst beides zusammen heißt asymptotisch stabil."
+      },
+      {
+       "titel": "Stabil?",
+       "text": "Die Lösungen bestehen aus $\\cos(2t)$ und $\\sin(2t)$: Ellipsen um den Ursprung. Eine kleine Ellipse bleibt klein. Ja, **stabil**."
+      },
+      {
+       "titel": "Attraktiv?",
+       "text": "Die Bahn kehrt immer wieder zum Startpunkt zurück. Sie kommt dem Ursprung nie beliebig nahe. Also **nicht attraktiv**."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$\\pm i\\omega$ und linear: bleibt nah, läuft aber nicht hinein.\n\n**Typischer Fehler:** „stabil“ mit „asymptotisch stabil“ gleichsetzen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Stabil oder attraktiv? EW −1 und 3",
+     "aufgabe": "Ein lineares System $\\vec x'=A\\vec x$ im $\\mathbb{R}^2$ hat die Eigenwerte $-1$ und $3$. Was gilt für den Gleichgewichtspunkt $\\vec 0$?",
+     "auswahl": [
+      "stabil und attraktiv",
+      "stabil, nicht attraktiv",
+      "attraktiv, nicht stabil",
+      "weder stabil noch attraktiv"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "weder stabil noch attraktiv",
+     "loesung": [
+      {
+       "titel": "Lösungen",
+       "text": "$\\vec x(t)=c_1e^{-t}\\vec v_1+c_2e^{3t}\\vec v_2$, ein Sattel."
+      },
+      {
+       "titel": "Stabil?",
+       "text": "Sobald $c_2\\neq0$ ist, wächst der zweite Teil über jede Grenze, auch wenn der Start beliebig nah am Ursprung liegt. **Nicht stabil.**"
+      },
+      {
+       "titel": "Attraktiv?",
+       "text": "Manche Lösungen laufen hinein, nämlich alle mit $c_2=0$ (Start genau auf der Geraden in Richtung $\\vec v_1$). Attraktiv heißt aber: **alle** Starts in der Nähe. Also **nicht attraktiv**."
+      },
+      {
+       "titel": "Die vierte Möglichkeit",
+       "text": "„Attraktiv, nicht stabil“ gibt es nur bei nichtlinearen Systemen: Lösungen machen erst einen großen Ausflug und kommen dann zurück. Bei $\\vec x'=A\\vec x$ folgt aus attraktiv immer stabil."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Ein positiver Realteil zerstört beides.\n\n**Typischer Fehler:** „attraktiv“ ankreuzen, weil einzelne Bahnen in den Ursprung laufen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Dämpfung: wann wird es ein Strudel?",
+     "aufgabe": "Die Schwingung $x''+a\\,x'+9x=0$ wird als System für $(x,x')$ geschrieben. Für welche $a\\in\\mathbb{R}$ laufen die Bahnen **als Strudel in den Ursprung hinein**?",
+     "ergebnis": "$0<a<6$\n\nEingabe: `0<a and a<6`",
+     "loesung": [
+      {
+       "titel": "Eigenwerte",
+       "text": "Die Eigenwerte der Systemmatrix sind die Nullstellen von $\\lambda^2+a\\lambda+9$:\n\n$$\\lambda=-\\frac a2\\pm\\sqrt{\\frac{a^2}{4}-9}$$"
+      },
+      {
+       "titel": "Bedingung 1: Drehung",
+       "text": "Ein Strudel braucht komplexe Eigenwerte. Die Zahl unter der Wurzel muss negativ sein: $\\frac{a^2}{4}<9$, also $-6<a<6$."
+      },
+      {
+       "titel": "Bedingung 2: nach innen",
+       "text": "Der Realteil $-\\frac a2$ muss negativ sein, also $a>0$. Zusammen: $0<a<6$."
+      },
+      {
+       "titel": "Alle Fälle auf einen Blick",
+       "text": "| $a$ | Bild | Ursprung |\n|---|---|---|\n| $a>6$ | Knoten | asympt. stabil |\n| $a=6$ | Knoten, 1 EV | asympt. stabil |\n| $0<a<6$ | Strudel | asympt. stabil |\n| $a=0$ | Zentrum | stabil |\n| $a<0$ | nach außen | instabil |"
+      },
+      {
+       "titel": "Hier spielen zusammen",
+       "text": "Charakteristisches Polynom (VL 6), Umschreiben als System (VL 3) und Phasenporträt (VL 8). $a$ ist die Dämpfung: ohne sie ewige Schwingung, mit wenig Dämpfung abklingende Schwingung, mit viel Dämpfung kein Überschwingen mehr."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Spur $=-a<0$ und $\\text{Spur}^2<4\\det$, also $a^2<36$.\n\n**Typischer Fehler:** nur $a<6$ antworten. Für $a<0$ läuft der Strudel nach außen."
+      }
+     ]
     }
    ]
   },
@@ -3387,6 +3799,154 @@
        "text": "Am Ursprung sieht man immer die Richtung mit dem kleineren Betrag des Eigenwerts."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Bahnkurven als Formel: Parabeln",
+     "aufgabe": "Auf welchen Kurven liegen die Bahnen von\n\n$$x'=x,\\qquad y'=2y$$\n\n(abgesehen von den Achsen)?",
+     "auswahl": [
+      "$y=C\\,x^2$",
+      "$x^2+y^2=C$",
+      "$y=C\\,x$",
+      "$y=C\\sqrt{x}$"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "$y=C\\,x^2$",
+     "loesung": [
+      {
+       "titel": "Lösen",
+       "text": "Die Gleichungen sind entkoppelt: $x=c_1e^{t}$, $y=c_2e^{2t}$."
+      },
+      {
+       "titel": "t entfernen",
+       "text": "Eine Bahn zeigt nur $x$ und $y$, nicht die Zeit. Aus der ersten Gleichung ist $e^{t}=\\frac{x}{c_1}$. Einsetzen in die zweite:\n\n$$y=c_2\\left(e^{t}\\right)^2=\\frac{c_2}{c_1^2}\\,x^2=C\\,x^2$$"
+      },
+      {
+       "titel": "Allgemein",
+       "text": "Für $x'=\\lambda_1x$, $y'=\\lambda_2y$ gilt $y=C\\,|x|^{\\lambda_2/\\lambda_1}$. Gleiche Vorzeichen: Kurven durch den Ursprung (Knoten). Verschiedene Vorzeichen: negativer Exponent, also Hyperbeln (Sattel)."
+      },
+      {
+       "titel": "Passt das zum Bild?",
+       "text": "Parabeln sind am Ursprung flach, sie berühren dort die x-Achse. Das ist die **langsame** Richtung (Eigenwert 1), genau wie beim Knoten üblich."
+      },
+      {
+       "titel": "Die anderen",
+       "text": "$y=Cx$: gleiche Eigenwerte (Stern). $y=C\\sqrt x$: Exponent umgedreht. $x^2+y^2=C$: Kreise, das wäre ein Zentrum."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Exponent $=\\frac{\\lambda_y}{\\lambda_x}=\\frac21$.\n\n**Typischer Fehler:** den Exponenten umdrehen und $\\sqrt x$ wählen. Merke: $y$ wächst schneller, also steht bei $x$ die höhere Potenz."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Bahnkurven beim stabilen Knoten",
+     "aufgabe": "Auf welchen Kurven liegen die Bahnen von\n\n$$x'=-x,\\qquad y'=-3y$$\n\n(abgesehen von den Achsen)?",
+     "auswahl": [
+      "$y=C\\sqrt[3]{x}$",
+      "$y=-3C\\,x$",
+      "$y=C\\,x^3$",
+      "$y=C\\,x^{-3}$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$y=C\\,x^3$",
+     "loesung": [
+      {
+       "titel": "Lösen und t entfernen",
+       "text": "$x=c_1e^{-t}$ und $y=c_2e^{-3t}=c_2\\left(e^{-t}\\right)^3$. Mit $e^{-t}=\\frac{x}{c_1}$ wird daraus $y=C\\,x^3$."
+      },
+      {
+       "titel": "Zweiter Weg über die Steigung",
+       "text": "$\\frac{dy}{dx}=\\frac{y'}{x'}=\\frac{-3y}{-x}=\\frac{3y}{x}$. Das ist eine separable DGL mit der Lösung $y=C\\,x^3$. Die beiden Minuszeichen kürzen sich weg."
+      },
+      {
+       "titel": "Was das Minus ändert",
+       "text": "Die **Kurven** sind dieselben wie bei $x'=x$, $y'=3y$. Nur die Pfeile sind umgedreht: Hier laufen alle Bahnen in den Ursprung hinein."
+      },
+      {
+       "titel": "Die Falle",
+       "text": "$y=C\\,x^{-3}$ gehört zu **verschiedenen** Vorzeichen, zum Beispiel $x'=-x$, $y'=+3y$. Das ist ein Sattel."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Exponent $\\frac{-3}{-1}=3$, positiv, also Knoten.\n\n**Typischer Fehler:** wegen der Minuszeichen auf einen negativen Exponenten schließen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zeitverlauf statt Phasenporträt",
+     "aufgabe": "Ein lineares System $\\vec x'=A\\vec x$ hat die Eigenwerte $-\\frac12\\pm3i$. Welches Bild kann $x_1(t)$ zeigen?\n\n![Vier Zeitverläufe: wachsende Schwingung, gleichbleibende Schwingung, ein einzelner Buckel ohne Schwingung, abklingende Schwingung](img/zt2-vier-verlaeufe.svg)",
+     "auswahl": [
+      "Verlauf A",
+      "Verlauf B",
+      "Verlauf C",
+      "Verlauf D"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "Verlauf D",
+     "loesung": [
+      {
+       "titel": "Realteil",
+       "text": "$-\\frac12<0$: Die Hülle $e^{-t/2}$ schrumpft. A (wächst) und B (bleibt gleich) fallen weg."
+      },
+      {
+       "titel": "Imaginärteil",
+       "text": "$3\\neq0$: $x_1$ schwingt, alle $\\frac{2\\pi}{3}\\approx2{,}1$ Zeiteinheiten kommt ein neuer Berg. C schwingt nicht. Bleibt **D**."
+      },
+      {
+       "titel": "Zusammenhang der Bilder",
+       "text": "| Eigenwerte | Verlauf | Phasenporträt |\n|---|---|---|\n| $\\alpha<0$, komplex | klingt ab | Strudel hinein |\n| $\\alpha=0$, komplex | bleibt gleich | Ellipsen |\n| $\\alpha>0$, komplex | wächst | Strudel hinaus |"
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Realteil = Hülle, Imaginärteil = Schwingung.\n\n**Typischer Fehler:** die 3 als Wachstum lesen und A wählen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "DGL → Verlauf: doppelte Nullstelle",
+     "aufgabe": "Gegeben ist das AWP\n\n$$\\begin{aligned}x''+2x'+x&=0\\\\x(0)=0,\\quad x'(0)&=2.\\end{aligned}$$\n\nWelches Bild zeigt die Form der Lösung?\n\n![Vier Zeitverläufe: wachsende Schwingung, gleichbleibende Schwingung, ein einzelner Buckel ohne Schwingung, abklingende Schwingung](img/zt2-vier-verlaeufe.svg)",
+     "auswahl": [
+      "Verlauf A",
+      "Verlauf B",
+      "Verlauf C",
+      "Verlauf D"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "Verlauf C",
+     "loesung": [
+      {
+       "titel": "Nullstellen",
+       "text": "$\\lambda^2+2\\lambda+1=(\\lambda+1)^2$: $-1$ doppelt, reell. Keine Schwingung, also bleibt nur **C**."
+      },
+      {
+       "titel": "Lösung zur Kontrolle",
+       "text": "$x=(c_1+c_2t)e^{-t}$. $x(0)=c_1=0$, $x'(0)=c_2-c_1=2$. Also $x(t)=2t\\,e^{-t}$."
+      },
+      {
+       "titel": "Passt die Form?",
+       "text": "$x'=2(1-t)\\,e^{-t}$ ist bei $t=1$ null: Dort liegt der Berg. Danach gewinnt $e^{-t}$ gegen $t$ und die Kurve geht gegen 0, ohne die Achse noch einmal zu schneiden."
+      },
+      {
+       "titel": "Merken",
+       "text": "Ein Faktor $t$ bedeutet nicht automatisch Wachstum. Bei negativem Realteil ist die e-Funktion stärker."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Doppelte reelle Nullstelle: höchstens ein Buckel, keine Schwingung.\n\n**Typischer Fehler:** wegen des Faktors $t$ ein wachsendes Bild wählen."
+      }
+     ]
     }
    ]
   },
@@ -3755,6 +4315,43 @@
       {
        "titel": "In 60 Sekunden",
        "text": "$\\sin x=0\\Rightarrow x=k\\pi$, dann $\\cos(k\\pi)=(-1)^k$.\n\n**Typischer Fehler:** nur $x=0$ angeben."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Räuber-Beute: Satz schweigt, E hilft",
+     "aufgabe": "Das Räuber-Beute-Modell\n\n$$\\begin{aligned}x'&=x(2-y)\\\\y'&=y(x-3)\\end{aligned}$$\n\nhat den Gleichgewichtspunkt $(3,2)$ und die Erhaltungsgröße $E=3\\ln x+2\\ln y-x-y$. Was sagt der Linearisierungssatz über $(3,2)$?",
+     "auswahl": [
+      "Nichts. Erst mit $E$ folgt: stabil, aber nicht asymptotisch stabil.",
+      "Stabil, weil beide Realteile 0 sind.",
+      "Instabil, weil kein Realteil negativ ist.",
+      "Asymptotisch stabil, weil kein Realteil positiv ist."
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Nichts. Erst mit $E$ folgt: stabil, aber nicht asymptotisch stabil.",
+     "loesung": [
+      {
+       "titel": "Jacobi-Matrix",
+       "text": "Ableiten und dann $(3,2)$ einsetzen:\n\n$$\\begin{pmatrix}2-y&-x\\\\y&x-3\\end{pmatrix}\\to\\begin{pmatrix}0&-3\\\\2&0\\end{pmatrix}$$"
+      },
+      {
+       "titel": "Eigenwerte",
+       "text": "$\\lambda^2+6=0$, also $\\lambda=\\pm i\\sqrt6$. Realteil 0 beim **nichtlinearen** System: Der Satz macht **keine Aussage**."
+      },
+      {
+       "titel": "Was E zusätzlich sagt",
+       "text": "$E_x=\\frac3x-1$ und $E_y=\\frac2y-1$ sind in $(3,2)$ beide null, und $E$ hat dort sein Maximum. Die Linien $E=$ konstant sind geschlossene Kurven um den Punkt. Jede Lösung bleibt auf ihrer Kurve: nah bleibt nah, aber niemand läuft hinein. Also **stabil, nicht asymptotisch stabil**.\n\n![Geschlossene Bahnen um den Gleichgewichtspunkt (3, 2)](img/zt1-bahnen.svg)"
+      },
+      {
+       "titel": "Hier spielen zusammen",
+       "text": "GGP, Linearisierung und Erhaltungsgröße. Im Test ist meist nur der erste Teil gefragt. Dann ist die richtige Antwort „keine Aussage“."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Inneres Gleichgewicht bei Räuber-Beute: immer $\\pm i\\sqrt{ad}$, hier $\\pm i\\sqrt{2\\cdot3}$.\n\n**Typischer Fehler:** aus $\\pm i\\sqrt6$ direkt „stabil“ folgern. Das Ergebnis stimmt hier, die Begründung nicht."
       }
      ]
     }
@@ -4210,6 +4807,122 @@
        "text": "Nur Zahlen vor $x$, $x'$, $x''$ und rechts null."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Richtungsfeld zuordnen: x' = t",
+     "aufgabe": "Welches Richtungsfeld gehört zur DGL $x'=t$?\n\n![Vier Richtungsfelder A bis D, waagrecht t, senkrecht x](img/zt2-vier-felder.svg)",
+     "auswahl": [
+      "Feld A",
+      "Feld B",
+      "Feld C",
+      "Feld D"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Feld B",
+     "loesung": [
+      {
+       "titel": "Was ein Strich bedeutet",
+       "text": "Im Punkt $(t,x)$ hat der Strich die Steigung $x'=G(t,x)$. Eine Lösung läuft überall in Strichrichtung."
+      },
+      {
+       "titel": "Wovon hängt die Steigung ab?",
+       "text": "Bei $x'=t$ nur von $t$, nicht von $x$. Also sind alle Striche **übereinander** (in einer Spalte) gleich. Das gibt es nur in Feld B."
+      },
+      {
+       "titel": "Kontrolle",
+       "text": "Bei $t=0$ ist die Steigung 0: Die mittlere Spalte ist waagrecht. Links davon fällt es, rechts steigt es. Die Lösungen sind Parabeln $\\frac{t^2}{2}+C$."
+      },
+      {
+       "titel": "Die anderen Felder",
+       "text": "In A, C und D sind die Striche **nebeneinander** (in einer Zeile) gleich. Dort hängt die Steigung nur von $x$ ab, die DGL ist autonom."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Spalten gleich: nur $t$. Zeilen gleich: nur $x$ (autonom). Dann die waagrechten Striche suchen.\n\n**Typischer Fehler:** A wählen, weil die Steigung dort nach oben zunimmt. Das ist $x'=x$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Vom Richtungsfeld zur DGL",
+     "aufgabe": "Zu welcher DGL gehört **Feld C**?\n\n![Vier Richtungsfelder A bis D, waagrecht t, senkrecht x](img/zt2-vier-felder.svg)",
+     "auswahl": [
+      "$x'=2-x$",
+      "$x'=t(2-t)$",
+      "$x'=x(2-x)$",
+      "$x'=x(x-2)$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$x'=x(2-x)$",
+     "loesung": [
+      {
+       "titel": "Zeilen oder Spalten?",
+       "text": "In Feld C sind alle Striche einer Zeile gleich. Die Steigung hängt nur von $x$ ab. Damit fällt $x'=t(2-t)$ weg, dort wären die Spalten gleich."
+      },
+      {
+       "titel": "Waagrechte Striche",
+       "text": "Waagrecht heißt $x'=0$. Das ist bei $x=0$ **und** bei $x=2$ der Fall. Das sind die konstanten Lösungen. $x'=2-x$ hätte nur die eine bei $x=2$."
+      },
+      {
+       "titel": "Vorzeichen dazwischen",
+       "text": "Bei $x=1$ zeigen die Striche nach oben, also $x'>0$. $x(2-x)$ gibt dort $+1$, $x(x-2)$ gibt $-1$. Richtig ist $x'=x(2-x)$."
+      },
+      {
+       "titel": "Was man noch abliest",
+       "text": "Von unten und oben läuft alles auf $x=2$ zu (asymptotisch stabil) und von $x=0$ weg (instabil). Das ist die logistische DGL mit Kapazität 2."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Drei Blicke: Zeilen oder Spalten, waagrechte Reihen, Vorzeichen in einem Testpunkt.\n\n**Typischer Fehler:** nur die Nullstellen prüfen und das Vorzeichen vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Wo entsteht ein Faktor t?",
+     "aufgabe": "In welchen Fällen kommt $t\\,e^{2t}$ in der allgemeinen Lösung bzw. im Ergebnis vor?",
+     "auswahl": [
+      "$\\vec x'=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}\\vec x$",
+      "$\\vec x'=\\begin{pmatrix}2&0\\\\0&2\\end{pmatrix}\\vec x$",
+      "$x''-4x'+4x=0$",
+      "$x'=2x+e^{2t}$",
+      "$\\mathcal{L}^{-1}\\left[\\frac{1}{(s-2)^2}\\right]$",
+      "$x'=2x+e^{t}$"
+     ],
+     "richtig": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "ergebnis": "- $\\vec x'=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}\\vec x$\n- $x''-4x'+4x=0$\n- $x'=2x+e^{2t}$\n- $\\mathcal{L}^{-1}\\left[\\frac{1}{(s-2)^2}\\right]$",
+     "loesung": [
+      {
+       "titel": "Ein Prinzip an vier Stellen",
+       "text": "Ein Faktor $t$ taucht auf, wenn dieselbe e-Funktion **doppelt** gebraucht wird, aber eine zweite unabhängige Lösung fehlt."
+      },
+      {
+       "titel": "Hier ist er dabei",
+       "text": "- $x''-4x'+4x=0$: $(\\lambda-2)^2=0$, doppelte Nullstelle.\n- $x'=2x+e^{2t}$: Die Störung ist selbst homogene Lösung, **Resonanz**.\n- $\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix}$: doppelter Eigenwert mit nur einem Eigenvektor, **Hauptvektor**.\n- $\\frac{1}{(s-2)^2}$: **doppelter Pol**."
+      },
+      {
+       "titel": "Hier nicht",
+       "text": "- $\\begin{pmatrix}2&0\\\\0&2\\end{pmatrix}$: auch doppelter Eigenwert, aber es gibt zwei Eigenvektoren. Es fehlt nichts, also kein $t$.\n- $x'=2x+e^{t}$: Der Exponent 1 ist nicht 2, keine Resonanz. Die Lösung ist $Ce^{2t}-e^{t}$."
+      },
+      {
+       "titel": "Warum das alles dasselbe ist",
+       "text": "$x'=2x+e^{2t}$ mit $x(0)=0$ gibt im Bildbereich $\\frac{1}{(s-2)^2}$. Und $x''-4x'+4x=0$ als System geschrieben hat eine Matrix mit doppeltem Eigenwert 2 und nur einem Eigenvektor. Es ist viermal dieselbe Situation in anderer Schreibweise."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "Doppelt **und** zu wenig unabhängige Lösungen: Faktor $t$.\n\n**Typischer Fehler:** bei jedem doppelten Eigenwert ein $t$ schreiben. Bei $2I$ ist das falsch."
+      }
+     ]
     }
    ]
   },
@@ -4507,6 +5220,34 @@
       {
        "titel": "In 60 Sekunden",
        "text": "Durch den Fang verschiebt sich die Kapazität von 4 auf 3. Nullstellen neu rechnen.\n\n**Typischer Fehler:** $\\frac ab=4$ als Grenzwert angeben."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Moment mit der größten Beute",
+     "aufgabe": "Im Modell\n\n$$\\begin{aligned}x'&=8x-2xy\\\\y'&=xy-5y\\end{aligned}$$\n\nschwingen Beute $x$ und Räuber $y$ (beide positiv). In dem Moment, in dem die Beute am größten ist:\n\na) Wie viele Räuber gibt es?\n\nb) Nimmt die Zahl der Räuber gerade zu oder ab?",
+     "ergebnis": "a) $y=4$, Eingabe: `4`\n\nb) Sie nimmt zu.",
+     "loesung": [
+      {
+       "titel": "a) Maximum heißt Ableitung null",
+       "text": "Die Beute ist am größten, wenn $x'=0$ ist. Ausklammern: $x(8-2y)=0$. Weil $x>0$ ist, muss $y=4$ sein. Das ist genau die Räuberzahl im Gleichgewicht."
+      },
+      {
+       "titel": "b) Vorzeichen von y'",
+       "text": "$y'=y(x-5)$. Die Beute pendelt um den Gleichgewichtswert 5. An ihrem Maximum liegt sie darüber, also $x-5>0$ und $y'>0$: Die Räuber werden **mehr**."
+      },
+      {
+       "titel": "Die ganze Runde",
+       "text": "Viel Beute lässt die Räuber wachsen. Viele Räuber drücken die Beute. Wenig Beute lässt die Räuber schrumpfen. Dann erholt sich die Beute. Deshalb kommt das Räuber-Maximum immer **nach** dem Beute-Maximum."
+      },
+      {
+       "titel": "Im Phasenporträt",
+       "text": "Beute nach rechts, Räuber nach oben: Am rechtesten Punkt der Bahn geht es nach oben. Die Bahnen laufen gegen den Uhrzeigersinn um $(5,4)$."
+      },
+      {
+       "titel": "In 60 Sekunden",
+       "text": "$x'=0$ gibt $y=\\frac ab$. Dann nur noch das Vorzeichen von $y'$ ansehen.\n\n**Typischer Fehler:** den Gleichgewichtspunkt $(5,4)$ als Zeitpunkt deuten. $x$ ist hier größer als 5, nur $y$ hat den Gleichgewichtswert."
       }
      ]
     }
