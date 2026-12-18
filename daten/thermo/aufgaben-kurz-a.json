@@ -541,7 +541,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "ΔU = m·c_v·ΔT gilt immer",
+     "spielart": "ΔU beim idealen Gas gilt auf jedem Weg",
      "aufgabe": "Wahr oder falsch?\n\nBeim idealen Gas darf man $\\Delta U = m\\,c_v\\,\\Delta T$ nur benutzen, wenn das Volumen konstant bleibt.",
      "auswahl": [
       "Wahr",
@@ -560,7 +560,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Warum c_p größer ist als c_v",
+     "spielart": "Isobar braucht mehr Wärme als isochor",
      "aufgabe": "Luft wird um 10 K erwärmt, einmal im starren Behälter, einmal unter einem frei beweglichen Kolben. Warum braucht der Fall mit dem Kolben **mehr** Wärme?",
      "auswahl": [
       "Das Gas schiebt den Kolben und gibt dabei Arbeit ab.",
@@ -582,7 +582,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "c_v aus Freiheitsgraden",
+     "spielart": "Wärmekapazität aus Freiheitsgraden",
      "aufgabe": "Schwingungen sind nicht angeregt. Welche Angaben für die **molare** Wärmekapazität stimmen?",
      "auswahl": [
       "Wasserdampf: $c_{v,m} = 3 R_m$",
@@ -626,7 +626,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "c_p aus R und κ",
+     "spielart": "Wärmekapazität aus R und κ",
      "aufgabe": "Für Stickstoff sind R = 0,2968 kJ/(kg K) und κ = 1,4 gegeben. Wie groß ist $c_p$ in kJ/(kg K)?",
      "auswahl": [
       "0,416",
@@ -1030,7 +1030,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Isobar durchströmt: w_t = 0",
+     "spielart": "Isobar durchströmt: technische Arbeit null",
      "aufgabe": "Wahr oder falsch?\n\nWird Wasser in einem Durchlauferhitzer reversibel isobar erwärmt, dann ist die technische Arbeit null.",
      "auswahl": [
       "Wahr",
@@ -1626,7 +1626,7 @@
      "loesung": [
       {
        "titel": "Rechnung und Denkfehler",
-       "text": "Außen adiabat, stationär: Erzeugt wird die Summe der Entropieänderungen **beider** Ströme, mit Kelvin im Logarithmus:\n\n$$\\dot S_{irr} = \\sum \\dot m\\,c\\,\\ln\\frac{T_{aus}}{T_{ein}}$$\n\n$$2\\cdot 4{,}18\\cdot\\ln\\tfrac{323{,}15}{353{,}15} = -0{,}742\\ \\text{kW/K}$$\n\n$$3\\cdot 4{,}18\\cdot\\ln\\tfrac{313{,}15}{293{,}15} = 0{,}828\\ \\text{kW/K}$$\n\nSumme: 0,085 kW/K. Positiv, wie es sein muss.\n\n**Woher die falschen Werte kommen**\n\n- **−0,742 kW/K:** Nur der heiße Strom. Seine Entropie sinkt, weil er Wärme abgibt. Das ist erlaubt, aber nicht die erzeugte Entropie.\n- **0,828 kW/K:** Nur der kalte Strom.\n- **4,76 kW/K:** Mit °C im Logarithmus gerechnet. Der Wert ist rund 50-mal zu groß.\n\n**Merke:** Zwei große Zahlen mit verschiedenem Vorzeichen heben sich fast auf. Deshalb nicht zu früh runden."
+       "text": "Außen adiabat, stationär: Erzeugt wird die Summe der Entropieänderungen **beider** Ströme, mit Kelvin im Logarithmus:\n\n$$\\dot S_{irr} = \\sum \\dot m\\,c\\,\\ln\\frac{T_{aus}}{T_{ein}}$$\n\n$$2\\cdot 4{,}18\\cdot\\ln\\tfrac{323{,}15}{353{,}15} = -0{,}742\\ \\text{kW/K}$$\n\n$$3\\cdot 4{,}18\\cdot\\ln\\tfrac{313{,}15}{293{,}15} = 0{,}828\\ \\text{kW/K}$$\n\nSumme: 0,085 kW/K. Positiv, wie es sein muss.\n\n**Woher die falschen Werte kommen**\n\n- **−0,742 kW/K:** Nur der heiße Strom. Seine Entropie sinkt, weil er Wärme abgibt. Das ist erlaubt, aber nicht die erzeugte Entropie.\n- **0,828 kW/K:** Nur der kalte Strom.\n- **4,76 kW/K:** Mit °C im Logarithmus gerechnet. Der Wert ist über 50-mal zu groß.\n\n**Merke:** Zwei große Zahlen mit verschiedenem Vorzeichen heben sich fast auf. Deshalb nicht zu früh runden."
       }
      ]
     }
@@ -1768,7 +1768,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "η_th gegen η_ex",
+     "spielart": "Thermischer gegen exergetischer Wirkungsgrad",
      "aufgabe": "Vergleiche bei einer **Wärmekraftmaschine** den thermischen mit dem exergetischen Wirkungsgrad. Was stimmt?",
      "auswahl": [
       "Eine reversible Maschine hat $\\eta _{th}$ = 1.",
@@ -2017,7 +2017,7 @@
      "loesung": [
       {
        "titel": "Rechnung und Denkfehler",
-       "text": "Die Wärme landet in der Umgebung, dort ist sie nichts mehr wert. Verloren ist also ihre **ganze** Exergie:\n\n$$\\dot E_V = \\left(1 - \\frac{T_a}{T}\\right)\\dot Q = \\left(1 - \\frac{288{,}15}{308{,}15}\\right)\\cdot 100 = 6{,}5\\ \\text{MW}$$\n\nDer Kondensator ist der größte Energieverlust im Kraftwerk, aber ein kleiner Exergieverlust.\n\n**Woher die falschen Werte kommen**\n\n- **0 MW:** Nur wenn die Wärme schon bei Umgebungstemperatur abgegeben würde.\n- **57 MW:** 1 − 15/35 mit °C gerechnet.\n- **100 MW:** Das ist der Energiestrom. Wärme bei 35 °C besteht nur zu einem kleinen Teil aus Exergie."
+       "text": "Die Wärme landet in der Umgebung, dort ist sie nichts mehr wert. Verloren ist also ihre **ganze** Exergie:\n\n$$\\dot E_V = \\left(1 - \\frac{T_a}{T}\\right)\\dot Q$$\n\n$$= \\left(1 - \\frac{288{,}15}{308{,}15}\\right)\\cdot 100 = 6{,}5\\ \\text{MW}$$\n\nDer Kondensator ist der größte Energieverlust im Kraftwerk, aber ein kleiner Exergieverlust.\n\n**Woher die falschen Werte kommen**\n\n- **0 MW:** Nur wenn die Wärme schon bei Umgebungstemperatur abgegeben würde.\n- **57 MW:** 1 − 15/35 mit °C gerechnet.\n- **100 MW:** Das ist der Energiestrom. Wärme bei 35 °C besteht nur zu einem kleinen Teil aus Exergie."
       }
      ]
     },

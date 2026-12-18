@@ -191,7 +191,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "η_th aus Leistungen und Wärme",
+     "spielart": "Thermischer Wirkungsgrad mit Zahlen",
      "aufgabe": "Ein Dampfkraftwerk: Turbine −400 MW, Pumpe +10 MW, Wärmezufuhr im Kessel 1000 MW. Wie groß ist $\\eta _{th}$?",
      "auswahl": [
       "0,39",
@@ -212,7 +212,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "η_ex aus η_th und Mitteltemperatur",
+     "spielart": "Exergetischer Wirkungsgrad mit Zahlen",
      "aufgabe": "Ein Dampfkraftprozess hat $\\eta _{th}$ = 0,38. Die Mitteltemperatur der Wärmezufuhr ist 550 K, die Umgebung hat 290 K. Wie groß ist der exergetische Wirkungsgrad des Prozesses?",
      "auswahl": [
       "0,18",
@@ -271,7 +271,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "η_ex: Prozess oder Anlage",
+     "spielart": "Exergie: Prozess oder Anlage",
      "aufgabe": "Beurteile die beiden Aussagen.\n\n**I.** Beim exergetischen Wirkungsgrad des **Prozesses** rechnet man die zugeführte Exergie mit der Mitteltemperatur des Arbeitsmediums.\n\n**II.** Rechnet man mit der höheren Temperatur der Wärmequelle (**Anlage**), dann kommt ein größerer exergetischer Wirkungsgrad heraus.",
      "auswahl": [
       "Nur Aussage I ist wahr.",
@@ -393,7 +393,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "ε_WP = ε_K + 1 mit Zahlen",
+     "spielart": "Wärmepumpe und Kälte: Differenz ist 1",
      "aufgabe": "Eine Anlage nimmt im Verdampfer 6 kW auf. Der Verdichter braucht 2 kW. Keine Wärmeverluste. Was stimmt?",
      "auswahl": [
       "Als Kältemaschine hat sie die Leistungszahl 3.",
@@ -502,7 +502,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Zwei Anlagen fair vergleichen (η_ex)",
+     "spielart": "Zwei Anlagen exergetisch vergleichen",
      "aufgabe": "Anlage A kühlt auf 5 °C mit $\\varepsilon _K$ = 4,0. Anlage B kühlt auf −20 °C mit $\\varepsilon _K$ = 2,5. Beide geben Wärme bei 25 °C ab. Was stimmt?",
      "auswahl": [
       "B nutzt ihren Strom thermodynamisch besser aus.",

@@ -102,7 +102,8 @@
      ]
     }
    ],
-   "gruppe": "Teil 2: Strukturanalytik"
+   "gruppe": "Teil 2: Strukturanalytik",
+   "anhang": "MSR16"
   },
   {
    "id": "MST2",
@@ -227,7 +228,8 @@
      ]
     }
    ],
-   "gruppe": "Teil 2: Strukturanalytik"
+   "gruppe": "Teil 2: Strukturanalytik",
+   "anhang": "MSR16"
   },
   {
    "id": "MST3",
@@ -347,7 +349,8 @@
      ]
     }
    ],
-   "gruppe": "Teil 2: Strukturanalytik"
+   "gruppe": "Teil 2: Strukturanalytik",
+   "anhang": "MSR16"
   }
  ]
 }

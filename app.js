@@ -652,7 +652,7 @@
       !naechsteFeste && segment("Stufe", [1, 2, 3].map(function (s) { return [s, STUFE[s], da.indexOf(s) >= 0]; }), v.stufe, function (s) {
         if (s === v.stufe) return; e.stufe = s; sichere("einst"); zieheNeu(schluessel, u.typ, s); speichern(); zeige(true);
       }),
-      h("article", {}, md(aufgabeText(v), f, "aufgabe"), v.auswahl && auswahl(v, f, u.wahl, mehrfach(t), u.phase > 0, function (w) { u.wahl = w; speichern(); })),
+      anhang(t, f), h("article", {}, md(aufgabeText(v), f, "aufgabe"), v.auswahl && auswahl(v, f, u.wahl, mehrfach(t), u.phase > 0, function (w) { u.wahl = w; speichern(); })),
       u.phase === 0 ? reihe(knopf("Neue Aufgabe", neu), knopf(v.auswahl ? "Prüfen" : "Ergebnis zeigen", ergebnis, "primaer"))
         : [h("section", { "class": "ergebnis", id: "ergebnis" }, h("h3", {}, v.auswahl ? (L.gleicheMenge(u.wahl, v.richtig) ? "Richtig" : "Nicht richtig") : "Ergebnis"), md(v.ergebnis, f)),
           u.phase === 1 ? reihe(knopf("Lösungsweg zeigen", function () { u.phase = 2; speichern(); zeige(true); })) : loesungsweg(v, f),
@@ -660,8 +660,10 @@
             knopf("Geschafft", function () { bewerte(1); }, u.note === 1 ? "gewaehlt" : "", { "aria-pressed": String(u.note === 1) })),
           reihe(knopf("Neue Aufgabe", neu, u.note === null ? "" : "primaer"))]);
   }
-  /* Mehrfachauswahl nur, wenn der Typ Varianten mit mehreren (oder keinen) richtigen Antworten hat */
-  function mehrfach(t) { return t.varianten.some(function (v) { return v.richtig && v.richtig.length !== 1; }); }
+  /* Nachschlageblatt, das auch in der echten Klausur beiliegt (Feld „anhang“ an Typ oder Test) */
+  function anhang(x, f) { return x.anhang && D.rezept[x.anhang] && h("p", { "class": "neben dicht" }, h("a", { href: "#/" + f + "/rezept/" + x.anhang }, "Beilage zur Klausur öffnen")); }
+  /* Mehrfachauswahl nur, wenn der Typ Varianten mit mehreren (oder keinen) richtigen Antworten hat; in Generalproben immer (verrät sonst die Zahl der richtigen) */
+  function mehrfach(t) { return !!t.nurTest || t.varianten.some(function (v) { return v.richtig && v.richtig.length !== 1; }); }
   function auswahl(v, f, wahl, viele, geprueft, fn) {
     var box = h("div", { "class": "auswahl", role: viele ? "group" : "radiogroup" });
     function zeichne() {
@@ -795,7 +797,7 @@
       l.aufgaben.forEach(function (a) { if (a.typ) { merke(a.typ, a.key); var v = variante(D.typ[a.typ], a.key); if (v && v.auswahl) a.p = L.gleicheMenge(a.wahl || [], v.richtig) ? a.punkte : 0; } });
       sichere("lauf"); zeige();
     }, "primaer"))),
-      h("h1", {}, t.titel), t.hinweis && md(t.hinweis, f, "neben"),
+      h("h1", {}, t.titel), t.hinweis && md(t.hinweis, f, "neben"), anhang(t, f),
       pause ? h("p", { "class": "leer" }, "Pause: Uhr steht, Aufgaben verdeckt.") : l.aufgaben.map(function (a, i) {
         return h("section", { "class": "testaufgabe" }, testkopf(i, a), testtext(f, a, false));
       }), reihe(knopf("Verwerfen", verwerfe)));

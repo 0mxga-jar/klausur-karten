@@ -240,7 +240,7 @@
     },
     {
      "stufe": 2,
-     "spielart": "Verflüssigen nur unterhalb von T_c",
+     "spielart": "Verflüssigen nur unter kritischer Temperatur",
      "aufgabe": "Wahr oder falsch?\n\nStickstoff lässt sich bei Raumtemperatur durch reines Zusammendrücken verflüssigen, Propan dagegen nicht.",
      "auswahl": [
       "Wahr",
@@ -686,7 +686,7 @@
     },
     {
      "stufe": 3,
-     "spielart": "Tank in der Sonne, ρ über ρ_c",
+     "spielart": "Tank in der Sonne läuft flüssig voll",
      "aufgabe": "Ein starrer, dichter Tank mit Flüssiggas hat eine mittlere Dichte **über** der kritischen Dichte. Er steht in der Sonne. Was passiert?",
      "auswahl": [
       "Der Spiegel steigt, weil durch die Wärme Masse dazukommt.",

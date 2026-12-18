@@ -13,13 +13,12 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein Fahrradreifen wird aufgepumpt. Die Systemgrenze liegt an der Innenwand des Reifens, betrachtet wird die Luft im Reifen. Was trifft zu?",
      "auswahl": [
       "Solange gepumpt wird, ist es ein offenes System.",
       "Die Systemgrenze kann sich bewegen.",
-      "Sobald das Ventil zu ist, ist das System abgeschlossen.",
-      "Das Aufpumpen ist ein stationärer Vorgang."
+      "Das Aufpumpen ist ein stationärer Vorgang.",
+      "Sobald das Ventil zu ist, ist das System abgeschlossen."
      ],
      "richtig": [
       0,
@@ -29,7 +28,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Solange gepumpt wird, ist es ein offenes System.* Luft strömt über die Grenze hinein.\n- **Richtig:** *Die Systemgrenze kann sich bewegen.* Der Reifen dehnt sich, die Grenze geht mit.\n- **Falsch:** *Sobald das Ventil zu ist, ist das System abgeschlossen.* Es ist dann **geschlossen**. Wärme kann weiter durch den Gummi, abgeschlossen wäre es nur ganz ohne Energieaustausch.\n- **Falsch:** *Das Aufpumpen ist ein stationärer Vorgang.* Masse und Druck im Reifen ändern sich mit der Zeit, also instationär.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „System, Größen, Einheiten“ (TQ01), Karte „Was darf bei einem offenen, geschlossenen und abgeschlossenen System über die Grenze?“ (TG01)."
+       "text": "- **Richtig:** *Solange gepumpt wird, ist es ein offenes System.* Luft strömt über die Grenze hinein.\n- **Richtig:** *Die Systemgrenze kann sich bewegen.* Der Reifen dehnt sich, die Grenze geht mit.\n- **Falsch:** *Das Aufpumpen ist ein stationärer Vorgang.* Masse und Druck im Reifen ändern sich mit der Zeit, also instationär.\n- **Falsch:** *Sobald das Ventil zu ist, ist das System abgeschlossen.* Es ist dann **geschlossen**. Wärme kann weiter durch den Gummi, abgeschlossen wäre es nur ganz ohne Energieaustausch.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „System, Größen, Einheiten“ (TQ01), Karte „Was darf bei einem offenen, geschlossenen und abgeschlossenen System über die Grenze?“ (TG01)."
       }
      ]
     }
@@ -44,7 +43,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Nennen Sie zwei intensive und zwei extensive Zustandsgrößen.",
      "ergebnis": "Intensiv: zum Beispiel T, p, ρ, v. Extensiv: zum Beispiel V, m, U, H, S.",
      "loesung": [
@@ -65,7 +63,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nIn $\\dfrac{T_2}{T_1} = \\Big(\\dfrac{p_2}{p_1}\\Big)^{(\\kappa-1)/\\kappa}$ darf man die Temperaturen in °C einsetzen, weil sich der Nullpunkt im Verhältnis herauskürzt.",
      "auswahl": [
       "Wahr",
@@ -93,25 +90,24 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein ideales Gas wird isobar erwärmt. Welche Größen nehmen dabei zu?",
      "auswahl": [
+      "spezifische Entropie",
       "spezifisches Volumen",
       "Dichte",
       "spezifische innere Energie",
-      "spezifische Entropie",
       "spezifische Gaskonstante"
      ],
      "richtig": [
       0,
-      2,
+      1,
       3
      ],
      "ergebnis": "v, u und s nehmen zu, ρ nimmt ab, R ist eine Stoffkonstante.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *spezifisches Volumen* $v = RT/p$ wächst mit $T$.\n- **Falsch:** *Dichte* $\\rho = 1/v$ sinkt.\n- **Richtig:** *spezifische innere Energie* $u$ hängt beim idealen Gas nur von $T$ ab und steigt mit ihr.\n- **Richtig:** *spezifische Entropie* Isobar ist $\\Delta s = c_p \\ln(T_2/T_1) > 0$.\n- **Falsch:** *spezifische Gaskonstante* $R = R_m/M$ hängt nur vom Gas ab.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Wovon hängen $u$, $h$ und $s$ beim idealen Gas ab?“ (TG11)."
+       "text": "- **Richtig:** *spezifische Entropie:* Isobar ist $\\Delta s = c_p \\ln(T_2/T_1) > 0$.\n- **Richtig:** *spezifisches Volumen:* $v = RT/p$ wächst mit $T$.\n- **Falsch:** *Dichte:* $\\rho = 1/v$ sinkt.\n- **Richtig:** *spezifische innere Energie:* $u$ hängt beim idealen Gas nur von $T$ ab und steigt mit ihr.\n- **Falsch:** *spezifische Gaskonstante:* $R = R_m/M$ hängt nur vom Gas ab.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Wovon hängen $u$, $h$ und $s$ beim idealen Gas ab?“ (TG11)."
       }
      ]
     }
@@ -126,7 +122,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Zwei gleich große Flaschen stehen im selben Raum und haben denselben Druck. In der einen ist Helium, in der anderen Stickstoff (beides ideale Gase). In welcher Flasche ist die größere Stoffmenge, in welcher die größere Masse?",
      "ergebnis": "Die Stoffmenge ist gleich. Die größere Masse hat der Stickstoff.",
      "loesung": [
@@ -147,7 +142,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nDurch denselben Punkt im p,v-Diagramm verläuft die Isentrope eines idealen Gases steiler als die Isotherme.",
      "auswahl": [
       "Wahr",
@@ -175,7 +169,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Geben Sie den 1. Hauptsatz für einen adiabaten Verdichter im stationären Betrieb an. Kinetische und potentielle Energie sind vernachlässigbar.",
      "ergebnis": "$P_{12} = \\dot m\\,(h_2 - h_1)$",
      "loesung": [
@@ -196,24 +189,23 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein ideales Gas dehnt sich in einem Zylinder reversibel isotherm aus. Was trifft zu?",
      "auswahl": [
-      "Die innere Energie bleibt gleich.",
       "Dem Gas wird Wärme zugeführt.",
-      "Die Wärme ist dem Betrag nach so groß wie die Arbeit.",
-      "Die Entropie des Gases bleibt gleich."
+      "Die Entropie des Gases bleibt gleich.",
+      "Die innere Energie bleibt gleich.",
+      "Die Wärme ist dem Betrag nach so groß wie die Arbeit."
      ],
      "richtig": [
       0,
-      1,
-      2
+      2,
+      3
      ],
      "ergebnis": "ΔU = 0, die Wärme deckt genau die abgegebene Arbeit, die Entropie steigt.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Die innere Energie bleibt gleich.* Sie hängt nur von $T$ ab.\n- **Richtig:** *Dem Gas wird Wärme zugeführt.* Sonst würde es beim Ausdehnen kälter.\n- **Richtig:** *Die Wärme ist dem Betrag nach so groß wie die Arbeit.* Aus $\\Delta U = Q + W = 0$ folgt $Q = -W$.\n- **Falsch:** *Die Entropie des Gases bleibt gleich.* Sie steigt um $Q/T$. Gleich bliebe sie nur reversibel **adiabat**.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Erster Hauptsatz“ (TQ03), Karte „„Wärme zuführen heißt immer wärmer werden.“ Stimmt das?“ (TG17), Karte „Ein Gas wird im Kolben isotherm verdichtet“ (TA02)."
+       "text": "- **Richtig:** *Dem Gas wird Wärme zugeführt.* Sonst würde es beim Ausdehnen kälter.\n- **Falsch:** *Die Entropie des Gases bleibt gleich.* Sie steigt um $Q/T$. Gleich bliebe sie nur reversibel **adiabat**.\n- **Richtig:** *Die innere Energie bleibt gleich.* Sie hängt nur von $T$ ab.\n- **Richtig:** *Die Wärme ist dem Betrag nach so groß wie die Arbeit.* Aus $\\Delta U = Q + W = 0$ folgt $Q = -W$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Erster Hauptsatz“ (TQ03), Karte „„Wärme zuführen heißt immer wärmer werden.“ Stimmt das?“ (TG17), Karte „Ein Gas wird im Kolben isotherm verdichtet“ (TA02)."
       }
      ]
     }
@@ -228,7 +220,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nDie Entropie eines geschlossenen Systems, das nicht adiabat ist, kann abnehmen.",
      "auswahl": [
       "Wahr",
@@ -256,7 +247,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Eine heiße Eisenkugel wird in kaltes Wasser geworfen. Das Gefäß ist nach außen isoliert. Wie ändern sich die Entropie der Kugel, die Entropie des Wassers und die Summe aus beiden?",
      "ergebnis": "Kugel: sinkt. Wasser: steigt. Summe: steigt.",
      "loesung": [
@@ -277,23 +267,22 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein Wärmestrom von 12 kW fließt einmal in ein System mit 300 K und einmal in ein System mit 600 K. Was gilt für den Entropiestrom, der mit der Wärme hineinfließt?",
      "auswahl": [
-      "Bei 300 K ist er doppelt so groß.",
-      "Er beträgt bei 600 K 20 W/K.",
+      "Seine Einheit ist kJ/(kg K).",
       "Er ist in beiden Fällen gleich, weil die Wärme gleich ist.",
-      "Seine Einheit ist kJ/(kg K)."
+      "Er beträgt bei 600 K 20 W/K.",
+      "Bei 300 K ist er doppelt so groß."
      ],
      "richtig": [
-      0,
-      1
+      2,
+      3
      ],
      "ergebnis": "Q̇/T: 40 W/K bei 300 K, 20 W/K bei 600 K.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Bei 300 K ist er doppelt so groß.* $12\\,000/300 = 40$ gegen $12\\,000/600 = 20$ W/K.\n- **Richtig:** *Er beträgt bei 600 K 20 W/K.* $\\dot S = \\dot Q/T$.\n- **Falsch:** *Er ist in beiden Fällen gleich, weil die Wärme gleich ist.* Es zählt auch die Temperatur, bei der sie übergeht.\n- **Falsch:** *Seine Einheit ist kJ/(kg K).* Das ist die Einheit der spezifischen Entropie. Ein Entropiestrom hat W/K.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Zweiter Hauptsatz und Entropie“ (TQ04), Karte „Entropiebilanz für ein stationäres Bauteil“ (TF37)."
+       "text": "- **Falsch:** *Seine Einheit ist kJ/(kg K).* Das ist die Einheit der spezifischen Entropie. Ein Entropiestrom hat W/K.\n- **Falsch:** *Er ist in beiden Fällen gleich, weil die Wärme gleich ist.* Es zählt auch die Temperatur, bei der sie übergeht.\n- **Richtig:** *Er beträgt bei 600 K 20 W/K.* $\\dot S = \\dot Q/T$.\n- **Richtig:** *Bei 300 K ist er doppelt so groß.* $12\\,000/300 = 40$ gegen $12\\,000/600 = 20$ W/K.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Zweiter Hauptsatz und Entropie“ (TQ04), Karte „Entropiebilanz für ein stationäres Bauteil“ (TF37)."
       }
      ]
     }
@@ -308,7 +297,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Was ist der Unterschied zwischen Exergie und Anergie?",
      "ergebnis": "Exergie ist der Teil der Energie, der sich bei gegebener Umgebung vollständig in Arbeit umwandeln lässt. Anergie ist der Rest, der das nicht kann.",
      "loesung": [
@@ -329,23 +317,22 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Eine adiabate Turbine gibt 300 kJ je kg Dampf ab. Bei reversibel adiabater Entspannung auf denselben Enddruck wären es 375 kJ/kg. Was trifft zu?",
      "auswahl": [
-      "Der isentrope Wirkungsgrad ist 0,80.",
       "Die Enthalpie am Austritt ist 75 kJ/kg höher als im reversiblen Fall.",
+      "Die Entropie des Dampfs sinkt in der Turbine.",
       "75 kJ/kg werden als Wärme an die Umgebung abgegeben.",
-      "Die Entropie des Dampfs sinkt in der Turbine."
+      "Der isentrope Wirkungsgrad ist 0,80."
      ],
      "richtig": [
       0,
-      1
+      3
      ],
      "ergebnis": "$\\eta_{\\mathrm{sT}}$ = 300/375 = 0,80. Die fehlenden 75 kJ/kg bleiben im Dampf.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Der isentrope Wirkungsgrad ist 0,80.* Bei der Turbine steht real durch ideal.\n- **Richtig:** *Die Enthalpie am Austritt ist 75 kJ/kg höher als im reversiblen Fall.* Was nicht als Arbeit hinausgeht, bleibt als Enthalpie im Dampf.\n- **Falsch:** *75 kJ/kg werden als Wärme an die Umgebung abgegeben.* Die Turbine ist adiabat. Nichts geht als Wärme verloren.\n- **Falsch:** *Die Entropie des Dampfs sinkt in der Turbine.* Adiabat und irreversibel heißt: Sie steigt.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Exergie und Wirkungsgrade“ (TQ05), Karte „Definiere $\\eta_{sV}$ und $\\eta_{sT}$“ (TG36)."
+       "text": "- **Richtig:** *Die Enthalpie am Austritt ist 75 kJ/kg höher als im reversiblen Fall.* Was nicht als Arbeit hinausgeht, bleibt als Enthalpie im Dampf.\n- **Falsch:** *Die Entropie des Dampfs sinkt in der Turbine.* Adiabat und irreversibel heißt: Sie steigt.\n- **Falsch:** *75 kJ/kg werden als Wärme an die Umgebung abgegeben.* Die Turbine ist adiabat. Nichts geht als Wärme verloren.\n- **Richtig:** *Der isentrope Wirkungsgrad ist 0,80.* Bei der Turbine steht real durch ideal.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Exergie und Wirkungsgrade“ (TQ05), Karte „Definiere $\\eta_{sV}$ und $\\eta_{sT}$“ (TG36)."
       }
      ]
     }
@@ -360,23 +347,22 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Auf einem Berg siedet Wasser im offenen Topf schon bei 90 °C. Was trifft zu?",
      "auswahl": [
-      "Der Luftdruck ist dort kleiner als 1 bar.",
+      "Im Schnellkochtopf siedet das Wasser bei einer noch niedrigeren Temperatur.",
       "Kartoffeln brauchen dort im offenen Topf länger.",
       "Mit einer stärkeren Herdplatte wird das siedende Wasser heißer.",
-      "Im Schnellkochtopf siedet das Wasser bei einer noch niedrigeren Temperatur."
+      "Der Luftdruck ist dort kleiner als 1 bar."
      ],
      "richtig": [
-      0,
-      1
+      1,
+      3
      ],
      "ergebnis": "Kleinerer Luftdruck, kleinere Siedetemperatur. Stärker heizen ändert daran nichts.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Der Luftdruck ist dort kleiner als 1 bar.* Wasser siedet, wenn sein Dampfdruck den Umgebungsdruck erreicht. 90 °C gehört zu rund 0,7 bar.\n- **Richtig:** *Kartoffeln brauchen dort im offenen Topf länger.* Das Wasser wird nicht heißer als 90 °C.\n- **Falsch:** *Mit einer stärkeren Herdplatte wird das siedende Wasser heißer.* Es verdampft nur schneller. Solange beide Phasen da sind, legt der Druck die Temperatur fest.\n- **Falsch:** *Im Schnellkochtopf siedet das Wasser bei einer noch niedrigeren Temperatur.* Dort ist der Druck höher, also siedet es **heißer**.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Phasendiagramme und Nassdampf“ (TQ06), Karte „Warum kann man im Nassdampfgebiet Druck und Temperatur nicht frei wählen?“ (TV17)."
+       "text": "- **Falsch:** *Im Schnellkochtopf siedet das Wasser bei einer noch niedrigeren Temperatur.* Dort ist der Druck höher, also siedet es **heißer**.\n- **Richtig:** *Kartoffeln brauchen dort im offenen Topf länger.* Das Wasser wird nicht heißer als 90 °C.\n- **Falsch:** *Mit einer stärkeren Herdplatte wird das siedende Wasser heißer.* Es verdampft nur schneller. Solange beide Phasen da sind, legt der Druck die Temperatur fest.\n- **Richtig:** *Der Luftdruck ist dort kleiner als 1 bar.* Wasser siedet, wenn sein Dampfdruck den Umgebungsdruck erreicht. 90 °C gehört zu rund 0,7 bar.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Phasendiagramme und Nassdampf“ (TQ06), Karte „Warum kann man im Nassdampfgebiet Druck und Temperatur nicht frei wählen?“ (TV17)."
       }
      ]
     }
@@ -391,7 +377,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Ein reiner Stoff hat 20 °C und 5 bar. Seine Siedetemperatur bei 5 bar beträgt 35 °C. In welchem Zustand liegt er vor?",
      "ergebnis": "Unterkühlte Flüssigkeit (15 K unterkühlt).",
      "loesung": [
@@ -412,7 +397,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nStrömt ein ideales Gas durch eine adiabate Drossel, dann wird es kälter.",
      "auswahl": [
       "Wahr",
@@ -440,13 +424,12 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Was gilt für ein Gemisch aus idealen Gasen?",
      "auswahl": [
       "Die Summe der Partialdrücke ist der Gesamtdruck.",
       "Volumenanteil und Molanteil sind gleich.",
-      "Massenanteil und Molanteil sind gleich.",
-      "Das schwerste Gas hat immer den größten Partialdruck."
+      "Das schwerste Gas hat immer den größten Partialdruck.",
+      "Massenanteil und Molanteil sind gleich."
      ],
      "richtig": [
       0,
@@ -456,7 +439,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Die Summe der Partialdrücke ist der Gesamtdruck.* $p_i = \\psi_i\\,p$, und die Molanteile ergeben zusammen 1.\n- **Richtig:** *Volumenanteil und Molanteil sind gleich.* Jedes Mol braucht bei gleichem $p$ und $T$ gleich viel Platz.\n- **Falsch:** *Massenanteil und Molanteil sind gleich.* Nur, wenn alle Gase dieselbe Molmasse haben.\n- **Falsch:** *Das schwerste Gas hat immer den größten Partialdruck.* Es zählt nur der Molanteil.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Realgas, Mischung, Phasenregel“ (TQ08), Karte „Massenanteil, Molanteil, Gemisch-Gaskonstante“ (TF38)."
+       "text": "- **Richtig:** *Die Summe der Partialdrücke ist der Gesamtdruck.* $p_i = \\psi_i\\,p$, und die Molanteile ergeben zusammen 1.\n- **Richtig:** *Volumenanteil und Molanteil sind gleich.* Jedes Mol braucht bei gleichem $p$ und $T$ gleich viel Platz.\n- **Falsch:** *Das schwerste Gas hat immer den größten Partialdruck.* Es zählt nur der Molanteil.\n- **Falsch:** *Massenanteil und Molanteil sind gleich.* Nur, wenn alle Gase dieselbe Molmasse haben.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Realgas, Mischung, Phasenregel“ (TQ08), Karte „Massenanteil, Molanteil, Gemisch-Gaskonstante“ (TF38)."
       }
      ]
     }
@@ -471,7 +454,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nEin Kreisprozess, der Arbeit liefert, wird im T,s-Diagramm im Uhrzeigersinn durchlaufen.",
      "auswahl": [
       "Wahr",
@@ -499,7 +481,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Ein Kühlschrank entzieht seinem Innenraum 150 W, der Verdichter nimmt 50 W auf. Wie viel Wärme gibt er an die Küche ab, und wie groß ist seine Leistungszahl?",
      "ergebnis": "200 W an die Küche, Leistungszahl 3.",
      "loesung": [
@@ -520,23 +501,22 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Überhitzter Kältemitteldampf strömt in den Kondensator einer Wärmepumpe und verlässt ihn als siedende Flüssigkeit. Druckverluste sind vernachlässigbar. Was trifft zu?",
      "auswahl": [
-      "Das Kältemittel gibt Wärme ab.",
-      "Der Druck bleibt gleich.",
       "Die Temperatur bleibt vom Eintritt bis zum Austritt gleich.",
-      "Die spezifische Enthalpie bleibt gleich."
+      "Die spezifische Enthalpie bleibt gleich.",
+      "Das Kältemittel gibt Wärme ab.",
+      "Der Druck bleibt gleich."
      ],
      "richtig": [
-      0,
-      1
+      2,
+      3
      ],
      "ergebnis": "Wärme geht hinaus, p bleibt, T fällt zuerst bis zur Kondensationstemperatur, h sinkt.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Das Kältemittel gibt Wärme ab.* Das ist der Nutzen der Wärmepumpe.\n- **Richtig:** *Der Druck bleibt gleich.* Ohne Druckverlust ist der Schritt isobar.\n- **Falsch:** *Die Temperatur bleibt vom Eintritt bis zum Austritt gleich.* Erst muss der Heißdampf bis zur Taulinie abkühlen. Nur beim Kondensieren danach ist $T$ konstant.\n- **Falsch:** *Die spezifische Enthalpie bleibt gleich.* Das gilt in der Drossel. Hier sinkt sie um die abgegebene Wärme.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Anlagen verbessern, Störungen“ (TQ11), Karte „Welche Energiebilanz gehört zu welchem Bauteil der Wärmepumpe?“ (TZ05)."
+       "text": "- **Falsch:** *Die Temperatur bleibt vom Eintritt bis zum Austritt gleich.* Erst muss der Heißdampf bis zur Taulinie abkühlen. Nur beim Kondensieren danach ist $T$ konstant.\n- **Falsch:** *Die spezifische Enthalpie bleibt gleich.* Das gilt in der Drossel. Hier sinkt sie um die abgegebene Wärme.\n- **Richtig:** *Das Kältemittel gibt Wärme ab.* Das ist der Nutzen der Wärmepumpe.\n- **Richtig:** *Der Druck bleibt gleich.* Ohne Druckverlust ist der Schritt isobar.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Anlagen verbessern, Störungen“ (TQ11), Karte „Welche Energiebilanz gehört zu welchem Bauteil der Wärmepumpe?“ (TZ05)."
       }
      ]
     }
@@ -643,7 +623,7 @@
     {
      "stufe": 2,
      "spielart": "Füllstand gegeben statt Masse",
-     "aufgabe": "Im Außenbereich einer Papierfabrik steht ein zylindrischer Tank mit Schwefeldioxid (SO₂) in einem zweiphasigen Zustand. Der Tank hat einen Durchmesser von $d = 1{,}8\\,\\mathrm{m}$ und eine Höhe von $H = 3{,}5\\,\\mathrm{m}$. Am untersten Punkt sitzt ein Ventil, das zunächst geschlossen ist. In Zustand 1 ist das SO₂ im thermischen Gleichgewicht mit der Umgebung ($T_1 = 15\\,{}^\\circ\\mathrm{C}$), die Füllstandsanzeige zeigt die Phasengrenze auf einer Höhe von $h_{PG,1} = 1{,}10\\,\\mathrm{m}$.\n\n![Stehender Zylindertank mit Ventil am Boden](img/TY22-tank.svg)\n\n*Gesamt: 20 P*\n\na) Bestimmen Sie den Druck $p_1$ im Tank. (0,5 P)\n\nb) Berechnen Sie die Gesamtmasse $m_1$ und die mittlere Dichte $\\rho_1$ des SO₂. (3,5 P)\n\nc) Wie groß ist der Dampfgehalt $x_1$? (1,5 P)\n\nd) An einem Sommertag erwärmt die Sonne den geschlossenen Tank auf $T_2 = 40\\,{}^\\circ\\mathrm{C}$ (Zustand 2). Welcher Druck $p_2$ herrscht dann im Tank? (0,5 P)\n\ne) Wie viel Wärme $Q_{12}$ hat das SO₂ bei der Zustandsänderung 1→2 aufgenommen? (6,5 P)\n\nf) Ausgehend von Zustand 1 wird stattdessen isotherm flüssiges SO₂ durch das Ventil entnommen, bis die Phasengrenze nur noch auf $h_{PG,3} = 0{,}20\\,\\mathrm{m}$ liegt (Zustand 3). Welche Masse $\\Delta m_{13}$ und welches Flüssigkeitsvolumen $\\Delta V'_{13}$ wurden entnommen? (2,5 P)\n\ng) Muss dem Tank bei der Entnahme 1→3 Wärme zu- oder abgeführt werden, damit die Temperatur gleich bleibt? Begründen Sie. (1 P)\n\nh) Zeichnen Sie die Zustandsänderungen 1→2 und 1→3 qualitativ in ein T,ρ-Diagramm ein. Zeichnen Sie auch die Siede- und Taulinie qualitativ ein. (4 P)\n\n**Hinweise:** PG steht für Phasengrenze. Das Volumen der Leitung zum Ventil ist zu vernachlässigen. Wenn nötig, interpolieren Sie linear.\n\n**Stoffdaten Schwefeldioxid** (kritisch: $T_c = 157{,}5\\,{}^\\circ\\mathrm{C}$, $p_c = 78{,}9\\,\\mathrm{bar}$, $\\rho_c = 517{,}5\\,\\mathrm{kg/m^3}$)\n\nZustandsgrößen auf Siede- und Taulinie:\n\n| T / °C | p / bar | ρ′ / kg/m³ | ρ″ / kg/m³ |\n|---:|---:|---:|---:|\n| 5 | 1,900 | 1421,9 | 5,497 |\n| 10 | 2,303 | 1408,4 | 6,585 |\n| 15 | 2,769 | 1394,7 | 7,835 |\n| 20 | 3,307 | 1380,9 | 9,262 |\n| 25 | 3,921 | 1366,8 | 10,89 |\n| 30 | 4,621 | 1352,6 | 12,72 |\n| 35 | 5,412 | 1338,1 | 14,80 |\n| 40 | 6,303 | 1323,4 | 17,13 |\n| 45 | 7,301 | 1308,4 | 19,74 |\n\n| T / °C | h′ / kJ/kg | h″ / kJ/kg | s′ / kJ/(kg K) | s″ / kJ/(kg K) |\n|---:|---:|---:|---:|---:|\n| 5 | 206,85 | 582,76 | 1,0248 | 2,3762 |\n| 10 | 213,73 | 584,91 | 1,0492 | 2,3601 |\n| 15 | 220,63 | 586,99 | 1,0732 | 2,3446 |\n| 20 | 227,56 | 588,98 | 1,0969 | 2,3298 |\n| 25 | 234,52 | 590,89 | 1,1203 | 2,3156 |\n| 30 | 241,52 | 592,70 | 1,1434 | 2,3019 |\n| 35 | 248,56 | 594,42 | 1,1663 | 2,2887 |\n| 40 | 255,65 | 596,04 | 1,1889 | 2,2759 |\n| 45 | 262,80 | 597,54 | 1,2113 | 2,2634 |\n\n**Ersatzwerte:** Falls Ihnen b) fehlt, rechnen Sie mit $m_1 = 4000\\,\\mathrm{kg}$ und $\\rho_1 = 450\\,\\mathrm{kg/m^3}$ weiter, falls Ihnen c) fehlt, mit $x_1 = 0{,}012$.",
+     "aufgabe": "Im Außenbereich einer Papierfabrik steht ein zylindrischer Tank mit Schwefeldioxid (SO₂) in einem zweiphasigen Zustand. Der Tank hat einen Durchmesser von $d = 1{,}8\\,\\mathrm{m}$ und eine Höhe von $H = 3{,}5\\,\\mathrm{m}$. Am untersten Punkt sitzt ein Ventil, das zunächst geschlossen ist. In Zustand 1 ist das SO₂ im thermischen Gleichgewicht mit der Umgebung ($T_1 = 15\\,{}^\\circ\\mathrm{C}$), die Füllstandsanzeige zeigt die Phasengrenze auf einer Höhe von $h_{PG,1} = 1{,}10\\,\\mathrm{m}$.\n\n![Stehender Zylindertank mit Ventil am Boden](img/TY22-tank.svg)\n\n*Gesamt: 20 P*\n\na) Bestimmen Sie den Druck $p_1$ im Tank. (0,5 P)\n\nb) Berechnen Sie die Gesamtmasse $m_1$ und die mittlere Dichte $\\rho_1$ des SO₂. (3,5 P)\n\nc) Wie groß ist der Dampfgehalt $x_1$? (1,5 P)\n\nd) An einem Sommertag erwärmt die Sonne den geschlossenen Tank auf $T_2 = 40\\,{}^\\circ\\mathrm{C}$ (Zustand 2). Welcher Druck $p_2$ herrscht dann im Tank? (0,5 P)\n\ne) Wie viel Wärme $Q_{12}$ hat das SO₂ bei der Zustandsänderung 1→2 aufgenommen? (6,5 P)\n\nf) Ausgehend von Zustand 1 wird stattdessen isotherm flüssiges SO₂ durch das Ventil entnommen, bis die Phasengrenze nur noch auf $h_{PG,3} = 0{,}20\\,\\mathrm{m}$ liegt (Zustand 3). Welche Masse $\\Delta m_{13}$ und welches Flüssigkeitsvolumen $\\Delta V'_{13}$ wurden entnommen? (2,5 P)\n\ng) Muss dem Tank bei der Entnahme 1→3 Wärme zu- oder abgeführt werden, damit die Temperatur gleich bleibt? Begründen Sie. (1 P)\n\nh) Zeichnen Sie die Zustandsänderungen 1→2 und 1→3 qualitativ in ein T,ρ-Diagramm ein. Zeichnen Sie auch die Siede- und Taulinie qualitativ ein. (4 P)\n\n**Hinweise:** PG steht für Phasengrenze. Das Volumen der Leitung zum Ventil ist zu vernachlässigen. Wenn nötig, interpolieren Sie linear.\n\n**Stoffdaten Schwefeldioxid** (kritisch: $T_c = 157{,}5\\,{}^\\circ\\mathrm{C}$, $p_c = 78{,}9\\,\\mathrm{bar}$, $\\rho_c = 517{,}5\\,\\mathrm{kg/m^3}$)\n\nZustandsgrößen auf Siede- und Taulinie:\n\n| T / °C | p / bar | ρ′ / kg/m³ | ρ″ / kg/m³ |\n|---:|---:|---:|---:|\n| 5 | 1,900 | 1421,9 | 5,497 |\n| 10 | 2,303 | 1408,4 | 6,585 |\n| 15 | 2,769 | 1394,7 | 7,835 |\n| 20 | 3,307 | 1380,9 | 9,262 |\n| 25 | 3,921 | 1366,8 | 10,89 |\n| 30 | 4,621 | 1352,6 | 12,72 |\n| 35 | 5,412 | 1338,1 | 14,80 |\n| 40 | 6,303 | 1323,4 | 17,13 |\n| 45 | 7,301 | 1308,4 | 19,74 |\n\n| T | h′ | h″ | s′ | s″ |\n|---:|---:|---:|---:|---:|\n| °C | kJ/kg | kJ/kg | kJ/(kg K) | kJ/(kg K) |\n| 5 | 206,85 | 582,76 | 1,0248 | 2,3762 |\n| 10 | 213,73 | 584,91 | 1,0492 | 2,3601 |\n| 15 | 220,63 | 586,99 | 1,0732 | 2,3446 |\n| 20 | 227,56 | 588,98 | 1,0969 | 2,3298 |\n| 25 | 234,52 | 590,89 | 1,1203 | 2,3156 |\n| 30 | 241,52 | 592,70 | 1,1434 | 2,3019 |\n| 35 | 248,56 | 594,42 | 1,1663 | 2,2887 |\n| 40 | 255,65 | 596,04 | 1,1889 | 2,2759 |\n| 45 | 262,80 | 597,54 | 1,2113 | 2,2634 |\n\n**Ersatzwerte:** Falls Ihnen b) fehlt, rechnen Sie mit $m_1 = 4000\\,\\mathrm{kg}$ und $\\rho_1 = 450\\,\\mathrm{kg/m^3}$ weiter, falls Ihnen c) fehlt, mit $x_1 = 0{,}012$.",
      "ergebnis": "- a) $p_1 = 2{,}769\\,\\mathrm{bar}$\n- b) $m_1 = 3951{,}9\\,\\mathrm{kg}$, $\\rho_1 = 443{,}71\\,\\mathrm{kg/m^3}$\n- c) $x_1 = 0{,}01211$\n- d) $p_2 = 6{,}303\\,\\mathrm{bar}$\n- e) $Q_{12} = 152{,}7\\,\\mathrm{MJ}$\n- f) $\\Delta m_{13} = 3176{,}3\\,\\mathrm{kg}$, $\\Delta V'_{13} = 2{,}277\\,\\mathrm{m^3}$\n- g) Wärme zuführen, weil ein Teil verdampft\n- h) siehe Lösungsweg",
      "loesung": [
       {
@@ -845,14 +825,13 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein Arbeitsmedium durchläuft einen Kreisprozess mit irreversiblen Schritten und ist danach wieder im Ausgangszustand. Was gilt für einen vollen Umlauf?",
      "auswahl": [
+      "Die Summe aus allen Wärmen und Arbeiten ist null.",
       "Die innere Energie des Mediums hat sich nicht geändert.",
-      "Die Entropie des Mediums hat sich nicht geändert.",
       "Die Entropie der Umgebung hat sich nicht geändert.",
       "Die Summe der zu- und abgeführten Wärmen ist null.",
-      "Die Summe aus allen Wärmen und Arbeiten ist null."
+      "Die Entropie des Mediums hat sich nicht geändert."
      ],
      "richtig": [
       0,
@@ -863,7 +842,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Die innere Energie des Mediums hat sich nicht geändert.* Zustandsgröße, gleicher Zustand.\n- **Richtig:** *Die Entropie des Mediums hat sich nicht geändert.* Auch das ist eine Zustandsgröße. Ob irreversibel oder nicht, spielt keine Rolle.\n- **Falsch:** *Die Entropie der Umgebung hat sich nicht geändert.* Die erzeugte Entropie muss mit der Wärme aus dem Medium hinaus, sie steckt jetzt in der Umgebung.\n- **Falsch:** *Die Summe der zu- und abgeführten Wärmen ist null.* Sie ist so groß wie die Nutzarbeit, nur mit umgekehrtem Vorzeichen.\n- **Richtig:** *Die Summe aus allen Wärmen und Arbeiten ist null.* 1. Hauptsatz mit $\\Delta U = 0$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „System, Größen, Einheiten“ (TQ01), Karte „Energie bleibt erhalten“ (TV01), Karte „Was unterscheidet Zustandsgröße und Prozessgröße?“ (TG02)."
+       "text": "- **Richtig:** *Die Summe aus allen Wärmen und Arbeiten ist null.* 1. Hauptsatz mit $\\Delta U = 0$.\n- **Richtig:** *Die innere Energie des Mediums hat sich nicht geändert.* Zustandsgröße, gleicher Zustand.\n- **Falsch:** *Die Entropie der Umgebung hat sich nicht geändert.* Die erzeugte Entropie muss mit der Wärme aus dem Medium hinaus, sie steckt jetzt in der Umgebung.\n- **Falsch:** *Die Summe der zu- und abgeführten Wärmen ist null.* Sie ist so groß wie die Nutzarbeit, nur mit umgekehrtem Vorzeichen.\n- **Richtig:** *Die Entropie des Mediums hat sich nicht geändert.* Auch das ist eine Zustandsgröße. Ob irreversibel oder nicht, spielt keine Rolle.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „System, Größen, Einheiten“ (TQ01), Karte „Energie bleibt erhalten“ (TV01), Karte „Was unterscheidet Zustandsgröße und Prozessgröße?“ (TG02)."
       }
      ]
     }
@@ -878,7 +857,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Freitext",
      "aufgabe": "Geben Sie je ein Beispiel an: a) Es wird keine Wärme übertragen, und die Temperatur sinkt trotzdem. b) Es wird Wärme zugeführt, und die Temperatur bleibt trotzdem gleich.",
      "ergebnis": "a) adiabate Expansion eines Gases. b) Verdampfen bei konstantem Druck oder isotherme Expansion.",
      "loesung": [
@@ -899,7 +877,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nZwei Stoffdatentabellen geben für denselben Zustand von Propan verschiedene Enthalpien an. Trotzdem können beide richtig sein.",
      "auswahl": [
       "Wahr",
@@ -927,24 +904,23 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein ideales Gas (κ = 1,4) wird im stationären Fließprozess reversibel vom selben Anfangszustand auf denselben Enddruck verdichtet: isotherm, polytrop mit n = 1,2 und isentrop. Was trifft zu?",
      "auswahl": [
-      "Isentrop ist die Endtemperatur am höchsten.",
+      "Isotherm fließt keine Wärme, weil die Temperatur gleich bleibt.",
       "Isotherm braucht man die kleinste technische Arbeit.",
       "Auf dem polytropen Weg wird Wärme abgeführt.",
-      "Isotherm fließt keine Wärme, weil die Temperatur gleich bleibt."
+      "Isentrop ist die Endtemperatur am höchsten."
      ],
      "richtig": [
-      0,
       1,
-      2
+      2,
+      3
      ],
      "ergebnis": "Je mehr gekühlt wird, desto kälter bleibt das Gas und desto weniger Arbeit braucht man.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Isentrop ist die Endtemperatur am höchsten.* Dort wird gar nicht gekühlt.\n- **Richtig:** *Isotherm braucht man die kleinste technische Arbeit.* $w_t = \\int v\\,\\mathrm{d}p$, und kaltes Gas hat das kleinste $v$.\n- **Richtig:** *Auf dem polytropen Weg wird Wärme abgeführt.* Verdichtung mit $1 < n < \\kappa$ liegt zwischen isotherm und isentrop, also teilweise gekühlt.\n- **Falsch:** *Isotherm fließt keine Wärme, weil die Temperatur gleich bleibt.* Gerade dort fließt am meisten: $q = -w_t$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Warum ist Verdichten mit Kühlung billiger?“ (TV13), Karte „Wie viel Wärme fließt bei einer polytropen Zustandsänderung?“ (TF05)."
+       "text": "- **Falsch:** *Isotherm fließt keine Wärme, weil die Temperatur gleich bleibt.* Gerade dort fließt am meisten: $q = -w_t$.\n- **Richtig:** *Isotherm braucht man die kleinste technische Arbeit.* $w_t = \\int v\\,\\mathrm{d}p$, und kaltes Gas hat das kleinste $v$.\n- **Richtig:** *Auf dem polytropen Weg wird Wärme abgeführt.* Verdichtung mit $1 < n < \\kappa$ liegt zwischen isotherm und isentrop, also teilweise gekühlt.\n- **Richtig:** *Isentrop ist die Endtemperatur am höchsten.* Dort wird gar nicht gekühlt.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Warum ist Verdichten mit Kühlung billiger?“ (TV13), Karte „Wie viel Wärme fließt bei einer polytropen Zustandsänderung?“ (TF05)."
       }
      ]
     }
@@ -959,7 +935,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Freitext",
      "aufgabe": "Ein ideales Gas wird kälter und dehnt sich gleichzeitig aus. Muss seine spezifische Entropie dabei sinken? Antworten Sie mit einer Gleichung und einem Satz.",
      "ergebnis": "Nein. In $\\Delta s = c_v \\ln\\frac{T_2}{T_1} + R \\ln\\frac{v_2}{v_1}$ ist der erste Term negativ, der zweite positiv.",
      "loesung": [
@@ -980,7 +955,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nEntspannt man ein ideales Gas adiabat auf einen festen Enddruck, dann ist es nach einer irreversiblen Expansion kälter als nach einer reversiblen.",
      "auswahl": [
       "Wahr",
@@ -1008,25 +982,24 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein ideales Gas strömt stationär durch eine waagerechte, adiabate Düse und wird schneller. Was trifft zu?",
      "auswahl": [
-      "Die Enthalpie nimmt ab.",
-      "Die Temperatur nimmt ab.",
-      "Das Gas gibt technische Arbeit ab.",
+      "Die Entropie nimmt ab.",
       "Die Summe aus Enthalpie und kinetischer Energie bleibt gleich.",
-      "Die Entropie nimmt ab."
+      "Das Gas gibt technische Arbeit ab.",
+      "Die Enthalpie nimmt ab.",
+      "Die Temperatur nimmt ab."
      ],
      "richtig": [
-      0,
       1,
-      3
+      3,
+      4
      ],
      "ergebnis": "Die Enthalpie wird zu kinetischer Energie. Arbeit an einer Welle gibt es nicht.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Die Enthalpie nimmt ab.* Aus $h + \\tfrac12c^2 = $ konstant folgt: Mehr Geschwindigkeit, weniger $h$.\n- **Richtig:** *Die Temperatur nimmt ab.* Beim idealen Gas hängt $h$ nur von $T$ ab.\n- **Falsch:** *Das Gas gibt technische Arbeit ab.* Es gibt keine Welle und keinen Kolben, $w_t = 0$.\n- **Richtig:** *Die Summe aus Enthalpie und kinetischer Energie bleibt gleich.* 1. Hauptsatz mit $q = 0$ und $w_t = 0$.\n- **Falsch:** *Die Entropie nimmt ab.* Adiabat kann sie nur gleich bleiben oder steigen.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Erster Hauptsatz“ (TQ03), Karte „Düse: Wie schnell strömt der Stoff aus?“ (TF20), Karte „Luft strömt aus einem Druckbehälter durch eine Düse ins Freie“ (TA14)."
+       "text": "- **Falsch:** *Die Entropie nimmt ab.* Adiabat kann sie nur gleich bleiben oder steigen.\n- **Richtig:** *Die Summe aus Enthalpie und kinetischer Energie bleibt gleich.* 1. Hauptsatz mit $q = 0$ und $w_t = 0$.\n- **Falsch:** *Das Gas gibt technische Arbeit ab.* Es gibt keine Welle und keinen Kolben, $w_t = 0$.\n- **Richtig:** *Die Enthalpie nimmt ab.* Aus $h + \\tfrac12c^2 = $ konstant folgt: Mehr Geschwindigkeit, weniger $h$.\n- **Richtig:** *Die Temperatur nimmt ab.* Beim idealen Gas hängt $h$ nur von $T$ ab.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Erster Hauptsatz“ (TQ03), Karte „Düse: Wie schnell strömt der Stoff aus?“ (TF20), Karte „Luft strömt aus einem Druckbehälter durch eine Düse ins Freie“ (TA14)."
       }
      ]
     }
@@ -1041,7 +1014,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Freitext",
      "aufgabe": "Ein starrer, geschlossener Tank wird beheizt. A berechnet die Wärme mit $Q = m\\,\\Delta h$, B mit $Q = m\\,\\Delta u$. Wer hat recht, und um welchen Ausdruck unterscheiden sich die Ergebnisse?",
      "ergebnis": "B hat recht. Der Unterschied ist $V\\,(p_2 - p_1)$.",
      "loesung": [
@@ -1062,24 +1034,23 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein Erfinder beschreibt ein Gerät: Es nimmt 5 kW Wärme aus der Umgebung (300 K) und 2 kW Strom auf und gibt 7 kW Wärme bei 360 K ab. Was trifft zu?",
      "auswahl": [
-      "Der 1. Hauptsatz ist erfüllt.",
       "Der 2. Hauptsatz ist erfüllt.",
-      "Die Leistungszahl als Wärmepumpe ist 3,5.",
-      "Das Gerät ist unmöglich, weil Wärme nicht von kalt nach warm fließen kann."
+      "Das Gerät ist unmöglich, weil Wärme nicht von kalt nach warm fließen kann.",
+      "Der 1. Hauptsatz ist erfüllt.",
+      "Die Leistungszahl als Wärmepumpe ist 3,5."
      ],
      "richtig": [
       0,
-      1,
-      2
+      2,
+      3
      ],
      "ergebnis": "Eine ganz normale Wärmepumpe: ε = 3,5, möglich wären höchstens 6.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Der 1. Hauptsatz ist erfüllt.* $5 + 2 = 7$ kW.\n- **Richtig:** *Der 2. Hauptsatz ist erfüllt.* Erzeugte Entropie: $7/360 - 5/300 = 0{,}0028$ kW/K, das ist positiv.\n- **Richtig:** *Die Leistungszahl als Wärmepumpe ist 3,5.* $7/2 = 3{,}5$. Die Grenze wäre $360/(360 - 300) = 6$.\n- **Falsch:** *Das Gerät ist unmöglich, weil Wärme nicht von kalt nach warm fließen kann.* Von **selbst** kann sie das nicht. Mit Antriebsleistung schon.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe, Kälte, Leistungszahl“ (TQ10), Typ „Entropie und Exergie: WÜ, Mischer“ (TK14, Spielart „Ist der Prozess möglich?“), Karte „Größte mögliche Leistungszahl“ (TZ08)."
+       "text": "- **Richtig:** *Der 2. Hauptsatz ist erfüllt.* Erzeugte Entropie: $7/360 - 5/300 = 0{,}0028$ kW/K, das ist positiv.\n- **Falsch:** *Das Gerät ist unmöglich, weil Wärme nicht von kalt nach warm fließen kann.* Von **selbst** kann sie das nicht. Mit Antriebsleistung schon.\n- **Richtig:** *Der 1. Hauptsatz ist erfüllt.* $5 + 2 = 7$ kW.\n- **Richtig:** *Die Leistungszahl als Wärmepumpe ist 3,5.* $7/2 = 3{,}5$. Die Grenze wäre $360/(360 - 300) = 6$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe, Kälte, Leistungszahl“ (TQ10), Typ „Entropie und Exergie: WÜ, Mischer“ (TK14, Spielart „Ist der Prozess möglich?“), Karte „Größte mögliche Leistungszahl“ (TZ08)."
       }
      ]
     }
@@ -1094,7 +1065,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nIn einem gekühlten Verdichter kann die Entropie der durchströmenden Luft sinken, obwohl Reibung auftritt.",
      "auswahl": [
       "Wahr",
@@ -1122,7 +1092,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Freitext",
      "aufgabe": "Zwei gleiche Metallblöcke haben 300 K und 500 K. Bringt man sie isoliert in Kontakt, stellen sich 400 K ein. Nun lässt man stattdessen eine reversible Wärmekraftmaschine zwischen ihnen arbeiten, bis die Temperaturen gleich sind. Ist die Endtemperatur dann größer, kleiner oder gleich 400 K? Begründen Sie.",
      "ergebnis": "Kleiner als 400 K, weil ein Teil der Energie als Arbeit hinausgeht.",
      "loesung": [
@@ -1143,23 +1112,22 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein großer Eisblock hat 260 K, die Umgebung 290 K. Was trifft zu?",
      "auswahl": [
-      "Der Eisblock hat Exergie, obwohl er kälter als die Umgebung ist.",
       "Eine Wärmekraftmaschine könnte zwischen Umgebung und Eisblock Arbeit liefern.",
       "Ein Körper unter Umgebungstemperatur hat keine Exergie.",
-      "Ohne Arbeitsaufwand kühlt der Eisblock von selbst weiter ab."
+      "Ohne Arbeitsaufwand kühlt der Eisblock von selbst weiter ab.",
+      "Der Eisblock hat Exergie, obwohl er kälter als die Umgebung ist."
      ],
      "richtig": [
       0,
-      1
+      3
      ],
      "ergebnis": "Auch Kälte ist wertvoll: Jeder Unterschied zur Umgebung hat Exergie.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Der Eisblock hat Exergie, obwohl er kälter als die Umgebung ist.* Er ist nicht im Gleichgewicht mit der Umgebung, und das lässt sich nutzen.\n- **Richtig:** *Eine Wärmekraftmaschine könnte zwischen Umgebung und Eisblock Arbeit liefern.* Die Umgebung ist die warme, das Eis die kalte Seite.\n- **Falsch:** *Ein Körper unter Umgebungstemperatur hat keine Exergie.* Null ist sie nur **bei** Umgebungstemperatur.\n- **Falsch:** *Ohne Arbeitsaufwand kühlt der Eisblock von selbst weiter ab.* Wärme fließt von selbst nur vom Warmen zum Kalten, er wird also wärmer.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Exergie und Wirkungsgrade“ (TQ05), Karte „Wie groß ist die Exergie von Wärme bei der Temperatur $T$?“ (TG30), Karte „Was hat die Exergie mit der Umgebung zu tun?“ (TV04)."
+       "text": "- **Richtig:** *Eine Wärmekraftmaschine könnte zwischen Umgebung und Eisblock Arbeit liefern.* Die Umgebung ist die warme, das Eis die kalte Seite.\n- **Falsch:** *Ein Körper unter Umgebungstemperatur hat keine Exergie.* Null ist sie nur **bei** Umgebungstemperatur.\n- **Falsch:** *Ohne Arbeitsaufwand kühlt der Eisblock von selbst weiter ab.* Wärme fließt von selbst nur vom Warmen zum Kalten, er wird also wärmer.\n- **Richtig:** *Der Eisblock hat Exergie, obwohl er kälter als die Umgebung ist.* Er ist nicht im Gleichgewicht mit der Umgebung, und das lässt sich nutzen.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Exergie und Wirkungsgrade“ (TQ05), Karte „Wie groß ist die Exergie von Wärme bei der Temperatur $T$?“ (TG30), Karte „Was hat die Exergie mit der Umgebung zu tun?“ (TV04)."
       }
      ]
     }
@@ -1174,13 +1142,12 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Freitext",
      "aufgabe": "Eine Wärmepumpe liefert Wärme bei 330 K, die Umgebung hat 270 K. Ihr exergetischer Wirkungsgrad ist 0,50. Wie groß ist ihre Leistungszahl?",
      "ergebnis": "ε = 0,50 · 5,5 = 2,75",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "Reversibel wäre\n\n$$\\varepsilon_{rev} = \\frac{T_H}{T_H - T_a} = \\frac{330}{60} = 5{,}5$$\n\nDer exergetische Wirkungsgrad sagt, welcher Anteil davon erreicht wird: $\\eta_{ex} = \\varepsilon/\\varepsilon_{rev}$. Das ist dasselbe wie $\\eta_{ex} = (1 - T_a/T_H)\\,\\varepsilon$.\n\n**Punkt:** Zahlenwert 2,75 (2,7 bis 2,8).\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe, Kälte, Leistungszahl“ (TQ10), Karte „Größte mögliche Leistungszahl“ (TZ08), Rezept „Rückwärts aus ε oder $\\eta_{\\mathrm{ex}}$“ (TR19)."
+       "text": "Reversibel wäre\n\n$$\\varepsilon_{rev} = \\frac{T_H}{T_H - T_a} = \\frac{330}{60} = 5{,}5$$\n\nDer exergetische Wirkungsgrad sagt, welcher Anteil davon erreicht wird: $\\eta_{ex} = \\varepsilon/\\varepsilon_{rev}$. Das ist dasselbe wie $\\eta_{ex} = (1 - T_a/T_H)\\,\\varepsilon$.\n\n**Punkt:** Zahlenwert 2,75 (2,7 bis 2,8).\n\n**Wenn das nicht ging:** Kurzfragen „Wärmepumpe, Kälte, Leistungszahl“ (TQ10), Karte „Größte mögliche Leistungszahl“ (TZ08), Rezept „Rückwärts aus ε oder Exergie“ (TR19)."
       }
      ]
     }
@@ -1195,24 +1162,23 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Welche Linien verlaufen im log p,h-Diagramm waagerecht?",
      "auswahl": [
       "Isobaren",
-      "Isothermen im Nassdampfgebiet",
-      "Isothermen im überhitzten Gebiet",
       "Isenthalpen",
-      "Isentropen"
+      "Isentropen",
+      "Isothermen im überhitzten Gebiet",
+      "Isothermen im Nassdampfgebiet"
      ],
      "richtig": [
       0,
-      1
+      4
      ],
      "ergebnis": "Isobaren überall, Isothermen nur im Nassdampfgebiet.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Isobaren* Der Druck ist die senkrechte Achse.\n- **Richtig:** *Isothermen im Nassdampfgebiet* Dort gehört zu jeder Temperatur genau ein Druck.\n- **Falsch:** *Isothermen im überhitzten Gebiet* Sie fallen steil ab und werden fast senkrecht, weil $h$ dort fast nur von $T$ abhängt.\n- **Falsch:** *Isenthalpen* Sie sind senkrecht. Das ist die Drossel.\n- **Falsch:** *Isentropen* Sie steigen schräg nach rechts an. Das ist der ideale Verdichter.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Phasendiagramme und Nassdampf“ (TQ06), Karte „Zeichne die Wärmepumpe ins log $p,h$-Diagramm“ (TZ03), Rezept „Diagramme mit Punkteliste“ (TR15)."
+       "text": "- **Richtig:** *Isobaren:* Der Druck ist die senkrechte Achse.\n- **Falsch:** *Isenthalpen:* Sie sind senkrecht. Das ist die Drossel.\n- **Falsch:** *Isentropen:* Sie steigen schräg nach rechts an. Das ist der ideale Verdichter.\n- **Falsch:** *Isothermen im überhitzten Gebiet:* Sie fallen steil ab und werden fast senkrecht, weil $h$ dort fast nur von $T$ abhängt.\n- **Richtig:** *Isothermen im Nassdampfgebiet:* Dort gehört zu jeder Temperatur genau ein Druck.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Phasendiagramme und Nassdampf“ (TQ06), Karte „Zeichne die Wärmepumpe ins log $p,h$-Diagramm“ (TZ03), Rezept „Diagramme mit Punkteliste“ (TR15)."
       }
      ]
     }
@@ -1227,7 +1193,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Freitext",
      "aufgabe": "Nassdampf hat den Dampfgehalt x = 0,5. Ist sein spezifisches Volumen der Mittelwert aus $v'$ und $v''$? Ist seine Dichte der Mittelwert aus $\\rho'$ und $\\rho''$?",
      "ergebnis": "Volumen: ja. Dichte: nein.",
      "loesung": [
@@ -1248,7 +1213,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nIn einem starren Tank, dessen mittlere Dichte **unter** der kritischen liegt, kann der Flüssigkeitsspiegel beim Erwärmen zunächst steigen.",
      "auswahl": [
       "Wahr",
@@ -1276,23 +1240,22 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Für ein Gas ist bei gegebenem p und T der Realgasfaktor z = 0,80. Was trifft zu?",
      "auswahl": [
+      "Für ein ideales Gas wäre z = 0.",
       "Die Dichte ist 25 % größer, als das ideale Gasgesetz vorhersagt.",
-      "Die Anziehung zwischen den Molekülen überwiegt.",
       "Das Gas nimmt mehr Platz ein als ein ideales Gas.",
-      "Für ein ideales Gas wäre z = 0."
+      "Die Anziehung zwischen den Molekülen überwiegt."
      ],
      "richtig": [
-      0,
-      1
+      1,
+      3
      ],
      "ergebnis": "z < 1: dichter als das ideale Gas, Anziehung überwiegt.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Die Dichte ist 25 % größer, als das ideale Gasgesetz vorhersagt.* $\\rho = p/(zRT)$, also Faktor $1/0{,}8 = 1{,}25$.\n- **Richtig:** *Die Anziehung zwischen den Molekülen überwiegt.* Sie zieht das Gas auf weniger Volumen zusammen.\n- **Falsch:** *Das Gas nimmt mehr Platz ein als ein ideales Gas.* Es nimmt **weniger** ein, nur 80 %.\n- **Falsch:** *Für ein ideales Gas wäre z = 0.* Für das ideale Gas ist $z = 1$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Realgas, Mischung, Phasenregel“ (TQ08), Karte „Was ist der Realgasfaktor, und wie verändert eine Virialgleichung die isotherme Arbeit?“ (TF10)."
+       "text": "- **Falsch:** *Für ein ideales Gas wäre z = 0.* Für das ideale Gas ist $z = 1$.\n- **Richtig:** *Die Dichte ist 25 % größer, als das ideale Gasgesetz vorhersagt.* $\\rho = p/(zRT)$, also Faktor $1/0{,}8 = 1{,}25$.\n- **Falsch:** *Das Gas nimmt mehr Platz ein als ein ideales Gas.* Es nimmt **weniger** ein, nur 80 %.\n- **Richtig:** *Die Anziehung zwischen den Molekülen überwiegt.* Sie zieht das Gas auf weniger Volumen zusammen.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Realgas, Mischung, Phasenregel“ (TQ08), Karte „Was ist der Realgasfaktor, und wie verändert eine Virialgleichung die isotherme Arbeit?“ (TF10)."
       }
      ]
     }
@@ -1307,7 +1270,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nZwei reversible Wärmekraftmaschinen nehmen Wärme nur bei 600 K auf und geben sie nur bei 300 K ab. Eine arbeitet mit Wasser, die andere mit Helium. Beide haben denselben thermischen Wirkungsgrad.",
      "auswahl": [
       "Wahr",
@@ -1335,7 +1297,6 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Freitext",
      "aufgabe": "Bei einer Wärmepumpe wird die Kondensationstemperatur erhöht. Der Zustand vor dem Verdichter bleibt gleich. Wie ändern sich die spezifische Verdichterarbeit, der Dampfgehalt nach der Drossel und die Leistungszahl?",
      "ergebnis": "Arbeit steigt, Dampfgehalt steigt, Leistungszahl sinkt.",
      "loesung": [
@@ -1356,24 +1317,23 @@
    "varianten": [
     {
      "stufe": 3,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Eine Kälteanlage wird von einstufig auf zweistufig mit Mitteldruckbehälter umgebaut. Verdampfungs- und Kondensationstemperatur bleiben gleich. Was trifft zu?",
      "auswahl": [
-      "Das Gas am Ende der Verdichtung ist weniger heiß.",
       "Für dieselbe Kälteleistung braucht man weniger Antriebsleistung.",
-      "Der Dampfgehalt am Eintritt in den Verdampfer wird kleiner.",
-      "Der Kondensator wird überflüssig."
+      "Das Gas am Ende der Verdichtung ist weniger heiß.",
+      "Der Kondensator wird überflüssig.",
+      "Der Dampfgehalt am Eintritt in den Verdampfer wird kleiner."
      ],
      "richtig": [
       0,
       1,
-      2
+      3
      ],
      "ergebnis": "Kühleres Druckgas, weniger Arbeit, weniger Dampf vor dem Verdampfer.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Das Gas am Ende der Verdichtung ist weniger heiß.* Die zweite Stufe saugt wieder kalten Sattdampf an.\n- **Richtig:** *Für dieselbe Kälteleistung braucht man weniger Antriebsleistung.* Zwischendurch abgekühltes Gas hat ein kleineres $v$, und der Drosseldampf muss nur noch durch die zweite Stufe.\n- **Richtig:** *Der Dampfgehalt am Eintritt in den Verdampfer wird kleiner.* Der Dampf aus der ersten Drosselung wird im Behälter schon abgetrennt.\n- **Falsch:** *Der Kondensator wird überflüssig.* Die Wärme muss weiterhin an die Umgebung.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Anlagen verbessern, Störungen“ (TQ11), Karte „Zweistufig mit Mitteldruckbehälter“ (TZ17), Rezept „Zweistufig mit Mitteldruckbehälter“ (TR23)."
+       "text": "- **Richtig:** *Für dieselbe Kälteleistung braucht man weniger Antriebsleistung.* Zwischendurch abgekühltes Gas hat ein kleineres $v$, und der Drosseldampf muss nur noch durch die zweite Stufe.\n- **Richtig:** *Das Gas am Ende der Verdichtung ist weniger heiß.* Die zweite Stufe saugt wieder kalten Sattdampf an.\n- **Falsch:** *Der Kondensator wird überflüssig.* Die Wärme muss weiterhin an die Umgebung.\n- **Richtig:** *Der Dampfgehalt am Eintritt in den Verdampfer wird kleiner.* Der Dampf aus der ersten Drosselung wird im Behälter schon abgetrennt.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Anlagen verbessern, Störungen“ (TQ11), Karte „Zweistufig mit Mitteldruckbehälter“ (TZ17), Rezept „Zweistufig mit Mitteldruckbehälter“ (TR23)."
       }
      ]
     }
@@ -1480,7 +1440,7 @@
     {
      "stufe": 3,
      "spielart": "Adiabate Dampfentnahme, zwei Unbekannte",
-     "aufgabe": "Eine Dampfspeicherlokomotive fährt ohne Feuer. Ihr Kessel ist ein sehr gut gedämmter, starrer Behälter mit $V = 9{,}0\\,\\mathrm{m^3}$. Er wird an einer Station gefüllt, bis der Druck $p_1 = 14\\,\\mathrm{bar}$ beträgt. Dann sind $80\\,\\%$ des Volumens siedendes Wasser, der Rest ist Sattdampf (Zustand 1).\n\n![Dampfspeicherlokomotive mit Kessel und Dampfmaschine](img/TY52-schema.svg)\n\nBeim Fahren strömt oben gesättigter Dampf aus dem Kessel zur Dampfmaschine. Der Inhalt bleibt dabei in jedem Moment im Gleichgewicht. Bei $p_2 = 4\\,\\mathrm{bar}$ ist die Fahrt zu Ende (Zustand 2).\n\n*Gesamt: 20 P*\n\na) Berechnen Sie die Gesamtmasse $m_1$, den Dampfgehalt $x_1$ und die innere Energie $U_1$ des Kesselinhalts. (2,5 P)\n\nb) Welche Dampfmasse $\\Delta m$ wurde bis zum Zustand 2 entnommen? Rechnen Sie für den ausströmenden Dampf mit dem Mittelwert von $h''$ zwischen $p_1$ und $p_2$. (7 P)\n\nc) Wie viel Prozent des Kesselvolumens sind in Zustand 2 noch flüssig? (1 P)\n\nd) Die Dampfmaschine arbeitet adiabat mit dem isentropen Wirkungsgrad $\\eta_s = 0{,}55$ und bläst den Dampf bei $1{,}2\\,\\mathrm{bar}$ aus. Rechnen Sie vereinfacht so, als käme der ganze Dampf als Sattdampf von $8\\,\\mathrm{bar}$. Welche Arbeit gibt die Maschine insgesamt ab, und wie viele Kilometer weit kommt die Lokomotive, wenn sie im Mittel eine Zugkraft von $6{,}5\\,\\mathrm{kN}$ braucht? (4,5 P)\n\ne) Zum Nachfüllen strömt überhitzter Dampf mit $h_{zu} = 2950\\,\\mathrm{kJ/kg}$ in den Kessel. Jemand schlägt vor, genau die entnommene Masse $\\Delta m$ an Dampf nachzufüllen. Ist der Kessel danach wieder im Zustand 1? Begründen Sie mit Massen- und Energiebilanz. (1,5 P)\n\nf) Zeichnen Sie in das T,s-Diagramm (Vorlage unten) die Zustände 1 und 2 des Kesselinhalts sowie die Entspannung des Dampfs in der Maschine von A (Sattdampf 8 bar) nach B ein, reversibel und real. (3,5 P)\n\n**Stoffdaten Wasser auf Siede- und Taulinie** (Werte zwischen den Zeilen linear interpolieren)\n\n| p / bar | T / °C | ρ′ / kg/m³ | ρ″ / kg/m³ |\n|---:|---:|---:|---:|\n| 1 | 99,61 | 958,63 | 0,5903 |\n| 1,2 | 104,78 | 954,86 | 0,7001 |\n| 1,5 | 111,35 | 949,92 | 0,8626 |\n| 2 | 120,21 | 942,94 | 1,129 |\n| 4 | 143,61 | 922,89 | 2,163 |\n| 6 | 158,83 | 908,59 | 3,169 |\n| 8 | 170,41 | 897,04 | 4,161 |\n| 10 | 179,88 | 887,13 | 5,145 |\n| 12 | 187,96 | 878,35 | 6,125 |\n| 14 | 195,04 | 870,39 | 7,103 |\n| 16 | 201,37 | 863,05 | 8,081 |\n\n| p / bar | h′ / kJ/kg | h″ / kJ/kg | s′ / kJ/(kg K) | s″ / kJ/(kg K) |\n|---:|---:|---:|---:|---:|\n| 1 | 417,50 | 2674,95 | 1,3028 | 7,3588 |\n| 1,2 | 439,36 | 2683,05 | 1,3609 | 7,2977 |\n| 1,5 | 467,13 | 2693,11 | 1,4337 | 7,2230 |\n| 2 | 504,70 | 2706,23 | 1,5302 | 7,1269 |\n| 4 | 604,65 | 2738,05 | 1,7765 | 6,8955 |\n| 6 | 670,38 | 2756,14 | 1,9308 | 6,7592 |\n| 8 | 720,86 | 2768,30 | 2,0457 | 6,6616 |\n| 10 | 762,52 | 2777,11 | 2,1381 | 6,5850 |\n| 12 | 798,33 | 2783,74 | 2,2159 | 6,5217 |\n| 14 | 829,97 | 2788,85 | 2,2835 | 6,4675 |\n| 16 | 858,46 | 2792,82 | 2,3435 | 6,4199 |\n\n**Vorlage zu f):**\n\n![Leeres T,s-Diagramm von Wasser mit Siede- und Taulinie](img/TY52-vorlage.svg)\n\n**Ersatzwerte:** Falls Ihnen a) fehlt, rechnen Sie mit $m_1 = 6300\\,\\mathrm{kg}$ und $U_1 = 5{,}25\\cdot 10^6\\,\\mathrm{kJ}$ weiter, falls Ihnen b) fehlt, mit $\\Delta m = 670\\,\\mathrm{kg}$ und $m'_2 = 5600\\,\\mathrm{kg}$.",
+     "aufgabe": "Eine Dampfspeicherlokomotive fährt ohne Feuer. Ihr Kessel ist ein sehr gut gedämmter, starrer Behälter mit $V = 9{,}0\\,\\mathrm{m^3}$. Er wird an einer Station gefüllt, bis der Druck $p_1 = 14\\,\\mathrm{bar}$ beträgt. Dann sind $80\\,\\%$ des Volumens siedendes Wasser, der Rest ist Sattdampf (Zustand 1).\n\n![Dampfspeicherlokomotive mit Kessel und Dampfmaschine](img/TY52-schema.svg)\n\nBeim Fahren strömt oben gesättigter Dampf aus dem Kessel zur Dampfmaschine. Der Inhalt bleibt dabei in jedem Moment im Gleichgewicht. Bei $p_2 = 4\\,\\mathrm{bar}$ ist die Fahrt zu Ende (Zustand 2).\n\n*Gesamt: 20 P*\n\na) Berechnen Sie die Gesamtmasse $m_1$, den Dampfgehalt $x_1$ und die innere Energie $U_1$ des Kesselinhalts. (2,5 P)\n\nb) Welche Dampfmasse $\\Delta m$ wurde bis zum Zustand 2 entnommen? Rechnen Sie für den ausströmenden Dampf mit dem Mittelwert von $h''$ zwischen $p_1$ und $p_2$. (7 P)\n\nc) Wie viel Prozent des Kesselvolumens sind in Zustand 2 noch flüssig? (1 P)\n\nd) Die Dampfmaschine arbeitet adiabat mit dem isentropen Wirkungsgrad $\\eta_s = 0{,}55$ und bläst den Dampf bei $1{,}2\\,\\mathrm{bar}$ aus. Rechnen Sie vereinfacht so, als käme der ganze Dampf als Sattdampf von $8\\,\\mathrm{bar}$. Welche Arbeit gibt die Maschine insgesamt ab, und wie viele Kilometer weit kommt die Lokomotive, wenn sie im Mittel eine Zugkraft von $6{,}5\\,\\mathrm{kN}$ braucht? (4,5 P)\n\ne) Zum Nachfüllen strömt überhitzter Dampf mit $h_{zu} = 2950\\,\\mathrm{kJ/kg}$ in den Kessel. Jemand schlägt vor, genau die entnommene Masse $\\Delta m$ an Dampf nachzufüllen. Ist der Kessel danach wieder im Zustand 1? Begründen Sie mit Massen- und Energiebilanz. (1,5 P)\n\nf) Zeichnen Sie in das T,s-Diagramm (Vorlage unten) die Zustände 1 und 2 des Kesselinhalts sowie die Entspannung des Dampfs in der Maschine von A (Sattdampf 8 bar) nach B ein, reversibel und real. (3,5 P)\n\n**Stoffdaten Wasser auf Siede- und Taulinie** (Werte zwischen den Zeilen linear interpolieren)\n\n| p / bar | T / °C | ρ′ / kg/m³ | ρ″ / kg/m³ |\n|---:|---:|---:|---:|\n| 1 | 99,61 | 958,63 | 0,5903 |\n| 1,2 | 104,78 | 954,86 | 0,7001 |\n| 1,5 | 111,35 | 949,92 | 0,8626 |\n| 2 | 120,21 | 942,94 | 1,129 |\n| 4 | 143,61 | 922,89 | 2,163 |\n| 6 | 158,83 | 908,59 | 3,169 |\n| 8 | 170,41 | 897,04 | 4,161 |\n| 10 | 179,88 | 887,13 | 5,145 |\n| 12 | 187,96 | 878,35 | 6,125 |\n| 14 | 195,04 | 870,39 | 7,103 |\n| 16 | 201,37 | 863,05 | 8,081 |\n\n| p | h′ | h″ | s′ | s″ |\n|---:|---:|---:|---:|---:|\n| bar | kJ/kg | kJ/kg | kJ/(kg K) | kJ/(kg K) |\n| 1 | 417,50 | 2674,95 | 1,3028 | 7,3588 |\n| 1,2 | 439,36 | 2683,05 | 1,3609 | 7,2977 |\n| 1,5 | 467,13 | 2693,11 | 1,4337 | 7,2230 |\n| 2 | 504,70 | 2706,23 | 1,5302 | 7,1269 |\n| 4 | 604,65 | 2738,05 | 1,7765 | 6,8955 |\n| 6 | 670,38 | 2756,14 | 1,9308 | 6,7592 |\n| 8 | 720,86 | 2768,30 | 2,0457 | 6,6616 |\n| 10 | 762,52 | 2777,11 | 2,1381 | 6,5850 |\n| 12 | 798,33 | 2783,74 | 2,2159 | 6,5217 |\n| 14 | 829,97 | 2788,85 | 2,2835 | 6,4675 |\n| 16 | 858,46 | 2792,82 | 2,3435 | 6,4199 |\n\n**Vorlage zu f):**\n\n![Leeres T,s-Diagramm von Wasser mit Siede- und Taulinie](img/TY52-vorlage.svg)\n\n**Ersatzwerte:** Falls Ihnen a) fehlt, rechnen Sie mit $m_1 = 6300\\,\\mathrm{kg}$ und $U_1 = 5{,}25\\cdot 10^6\\,\\mathrm{kJ}$ weiter, falls Ihnen b) fehlt, mit $\\Delta m = 670\\,\\mathrm{kg}$ und $m'_2 = 5600\\,\\mathrm{kg}$.",
      "ergebnis": "- a) $m_1 = 6279{,}6\\,\\mathrm{kg}$, $x_1 = 0{,}00204$, $U_1 = 5\\,224\\,315\\,\\mathrm{kJ}$\n- b) $\\Delta m = 656{,}6\\,\\mathrm{kg}$ ($m'_2 = 5616{,}7\\,\\mathrm{kg}$, $m''_2 = 6{,}30\\,\\mathrm{kg}$)\n- c) 67,6 %\n- d) $w_t = -179{,}05\\,\\mathrm{kJ/kg}$, $E = 117{,}6\\,\\mathrm{MJ}$, rund 18,1 km\n- e) nein, zu viel Energie, Druck über 14 bar\n- f) siehe Lösungsweg",
      "loesung": [
       {
@@ -1574,7 +1534,7 @@
     {
      "stufe": 3,
      "spielart": "Turbine treibt Verdichter, ein Kondensator",
-     "aufgabe": "Ein Weingut kühlt sein Lager ($T_R = 10\\,{}^\\circ\\mathrm{C}$) mit Sonnenwärme statt mit Strom. Zwei Kreisläufe mit demselben Arbeitsmittel Isobutan (R600a) teilen sich einen Kondensator: Im **Kraftkreis** treibt eine Turbine über eine gemeinsame Welle den Verdichter des **Kältekreises** und die Speisepumpe an. Elektrische Leistung wird nicht zu- oder abgeführt. Die Kälteleistung beträgt $\\dot Q_{81} = 90\\,\\mathrm{kW}$.\n\n![Schaltbild mit Kessel, Turbine, Verdichter, gemeinsamem Kondensator, Pumpe, Drossel und Verdampfer](img/TY53-schema.svg)\n\n- **1→2:** adiabate Kompression mit $\\eta_{sV} = 0{,}74$\n- **3→4:** adiabate Expansion in der Turbine mit $\\eta_{sT} = 0{,}80$, beginnend mit Sattdampf von 95 °C\n- **2 und 4→5:** adiabate, isobare Mischung beider Ströme\n- **5→6:** isobare Wärmeabgabe im Kondensator bis zur Siedelinie, Kondensation bei 35 °C\n- **6→7:** Teilstrom $\\dot m_H$: adiabate Speisepumpe mit $\\eta_{sP} = 0{,}65$, Flüssigkeit inkompressibel\n- **7→3:** isobare Wärmezufuhr im Kessel\n- **6→8:** Teilstrom $\\dot m_K$: adiabate Drossel\n- **8→1:** isobare Wärmeaufnahme im Verdampfer, Verdampfung bei 0 °C, Überhitzung um 5 K\n\n*Gesamt: 25 P*\n\na) Tragen Sie beide Kreisläufe in das log p,h-Diagramm (Vorlage unten) ein. Beschriften Sie die Zustände 1 bis 8 und die drei Drücke. (5 P)\n\nb) Berechnen Sie die spezifischen technischen Arbeiten des Verdichters $w_{t,12}$, der Turbine $w_{t,34}$ und der Speisepumpe $w_{t,67}$. (8,5 P)\n\nc) Wie groß sind die Massenströme $\\dot m_K$ im Kältekreis und $\\dot m_H$ im Kraftkreis? (4,5 P)\n\nd) Welcher Wärmestrom wird im Kessel zugeführt, welcher im Kondensator abgegeben? Prüfen Sie Ihr Ergebnis mit einer Bilanz um die ganze Anlage. (3 P)\n\ne) Berechnen Sie das Wärmeverhältnis $\\zeta = \\dot Q_{81}/\\dot Q_{73}$. Wie groß wäre es bei einer vollständig reversiblen Anlage, wenn die Solarwärme bei konstant $105\\,{}^\\circ\\mathrm{C}$ ankommt und die Umgebung $T_a = 25\\,{}^\\circ\\mathrm{C}$ hat? (2,5 P)\n\nf) Die Pumpe überwindet eine viel größere Druckdifferenz als der Verdichter und braucht trotzdem viel weniger Arbeit je Kilogramm. Warum? Und warum kommt der Kraftkreis nicht ohne Pumpe aus? (1,5 P)\n\n**Stoffdaten Isobutan (R600a)** (kritisch: $T_c = 134{,}7\\,{}^\\circ\\mathrm{C}$, $p_c = 36{,}29\\,\\mathrm{bar}$)\n\nZweiphasiger Zustand:\n\n| T / °C | p / bar | ρ′ / kg/m³ | h′ / kJ/kg | h″ / kJ/kg |\n|---:|---:|---:|---:|---:|\n| −5 | 1,310 | 586,27 | 188,63 | 547,63 |\n| 0 | 1,570 | 580,58 | 200,00 | 554,34 |\n| 5 | 1,867 | 574,80 | 211,50 | 561,06 |\n| 30 | 4,047 | 544,31 | 271,24 | 594,57 |\n| 35 | 4,648 | 537,83 | 283,67 | 601,21 |\n| 40 | 5,312 | 531,19 | 296,28 | 607,80 |\n| 90 | 16,420 | 451,05 | 434,54 | 667,86 |\n| 95 | 18,081 | 440,73 | 450,00 | 672,62 |\n| 100 | 19,865 | 429,64 | 465,90 | 676,94 |\n\n| T / °C | s′ / kJ/(kg K) | s″ / kJ/(kg K) |\n|---:|---:|---:|\n| −5 | 0,9582 | 2,2969 |\n| 0 | 1,0000 | 2,2972 |\n| 5 | 1,0415 | 2,2983 |\n| 30 | 1,2458 | 2,3123 |\n| 35 | 1,2861 | 2,3165 |\n| 40 | 1,3263 | 2,3211 |\n| 90 | 1,7283 | 2,3708 |\n| 95 | 1,7696 | 2,3743 |\n| 100 | 1,8114 | 2,3769 |\n\nHomogener Zustand (die Zeilen bei Siedetemperatur sind Sattdampf):\n\n| T / °C | p / bar | h / kJ/kg | s / kJ/(kg K) |\n|---:|---:|---:|---:|\n| 0 | 1,570 | 554,34 | 2,2972 |\n| 5 | 1,570 | 562,47 | 2,3267 |\n| 10 | 1,570 | 570,70 | 2,3560 |\n| 15 | 1,570 | 579,01 | 2,3851 |\n| 35 | 4,648 | 601,21 | 2,3165 |\n| 40 | 4,648 | 610,61 | 2,3468 |\n| 45 | 4,648 | 620,07 | 2,3768 |\n| 50 | 4,648 | 629,59 | 2,4065 |\n| 55 | 4,648 | 639,17 | 2,4359 |\n| 60 | 4,648 | 648,83 | 2,4651 |\n| 65 | 4,648 | 658,57 | 2,4941 |\n\n| T / °C | p / bar | h / kJ/kg | s / kJ/(kg K) |\n|---:|---:|---:|---:|\n| 40 | 5,312 | 607,80 | 2,3211 |\n| 45 | 5,312 | 617,42 | 2,3516 |\n| 50 | 5,312 | 627,09 | 2,3817 |\n| 55 | 5,312 | 636,80 | 2,4115 |\n| 60 | 5,312 | 646,58 | 2,4411 |\n| 65 | 5,312 | 656,42 | 2,4704 |\n\n**Hinweis:** Wenn nötig, interpolieren Sie linear.\n\n**Vorlage zu a):**\n\n![Leeres log p,h-Diagramm von Isobutan mit Siede- und Taulinie](img/TY53-vorlage.svg)\n\n**Ersatzwerte:** Falls Ihnen b) fehlt, rechnen Sie mit $w_{t,12} = 58$, $w_{t,34} = -43$ und $w_{t,67} = 4{,}0\\,\\mathrm{kJ/kg}$ weiter, falls Ihnen c) fehlt, mit $\\dot m_K = 0{,}33$ und $\\dot m_H = 0{,}48\\,\\mathrm{kg/s}$.",
+     "aufgabe": "Ein Weingut kühlt sein Lager ($T_R = 10\\,{}^\\circ\\mathrm{C}$) mit Sonnenwärme statt mit Strom. Zwei Kreisläufe mit demselben Arbeitsmittel Isobutan (R600a) teilen sich einen Kondensator: Im **Kraftkreis** treibt eine Turbine über eine gemeinsame Welle den Verdichter des **Kältekreises** und die Speisepumpe an. Elektrische Leistung wird nicht zu- oder abgeführt. Die Kälteleistung beträgt $\\dot Q_{81} = 90\\,\\mathrm{kW}$.\n\n![Schaltbild mit Kessel, Turbine, Verdichter, gemeinsamem Kondensator, Pumpe, Drossel und Verdampfer](img/TY53-schema.svg)\n\n- **1→2:** adiabate Kompression mit $\\eta_{sV} = 0{,}74$\n- **3→4:** adiabate Expansion in der Turbine mit $\\eta_{sT} = 0{,}80$, beginnend mit Sattdampf von 95 °C\n- **2 und 4→5:** adiabate, isobare Mischung beider Ströme\n- **5→6:** isobare Wärmeabgabe im Kondensator bis zur Siedelinie, Kondensation bei 35 °C\n- **6→7:** Teilstrom $\\dot m_H$: adiabate Speisepumpe mit $\\eta_{sP} = 0{,}65$, Flüssigkeit inkompressibel\n- **7→3:** isobare Wärmezufuhr im Kessel\n- **6→8:** Teilstrom $\\dot m_K$: adiabate Drossel\n- **8→1:** isobare Wärmeaufnahme im Verdampfer, Verdampfung bei 0 °C, Überhitzung um 5 K\n\n*Gesamt: 25 P*\n\na) Tragen Sie beide Kreisläufe in das log p,h-Diagramm (Vorlage unten) ein. Beschriften Sie die Zustände 1 bis 8 und die drei Drücke. (5 P)\n\nb) Berechnen Sie die spezifischen technischen Arbeiten des Verdichters $w_{t,12}$, der Turbine $w_{t,34}$ und der Speisepumpe $w_{t,67}$. (8,5 P)\n\nc) Wie groß sind die Massenströme $\\dot m_K$ im Kältekreis und $\\dot m_H$ im Kraftkreis? (4,5 P)\n\nd) Welcher Wärmestrom wird im Kessel zugeführt, welcher im Kondensator abgegeben? Prüfen Sie Ihr Ergebnis mit einer Bilanz um die ganze Anlage. (3 P)\n\ne) Berechnen Sie das Wärmeverhältnis $\\zeta = \\dot Q_{81}/\\dot Q_{73}$. Wie groß wäre es bei einer vollständig reversiblen Anlage, wenn die Solarwärme bei konstant $105\\,{}^\\circ\\mathrm{C}$ ankommt und die Umgebung $T_a = 25\\,{}^\\circ\\mathrm{C}$ hat? (2,5 P)\n\nf) Die Pumpe überwindet eine viel größere Druckdifferenz als der Verdichter und braucht trotzdem viel weniger Arbeit je Kilogramm. Warum? Und warum kommt der Kraftkreis nicht ohne Pumpe aus? (1,5 P)\n\n**Stoffdaten Isobutan (R600a)** (kritisch: $T_c = 134{,}7\\,{}^\\circ\\mathrm{C}$, $p_c = 36{,}29\\,\\mathrm{bar}$)\n\nZweiphasiger Zustand:\n\n| T | p | ρ′ | h′ | h″ |\n|---:|---:|---:|---:|---:|\n| °C | bar | kg/m³ | kJ/kg | kJ/kg |\n| −5 | 1,310 | 586,27 | 188,63 | 547,63 |\n| 0 | 1,570 | 580,58 | 200,00 | 554,34 |\n| 5 | 1,867 | 574,80 | 211,50 | 561,06 |\n| 30 | 4,047 | 544,31 | 271,24 | 594,57 |\n| 35 | 4,648 | 537,83 | 283,67 | 601,21 |\n| 40 | 5,312 | 531,19 | 296,28 | 607,80 |\n| 90 | 16,420 | 451,05 | 434,54 | 667,86 |\n| 95 | 18,081 | 440,73 | 450,00 | 672,62 |\n| 100 | 19,865 | 429,64 | 465,90 | 676,94 |\n\n| T / °C | s′ / kJ/(kg K) | s″ / kJ/(kg K) |\n|---:|---:|---:|\n| −5 | 0,9582 | 2,2969 |\n| 0 | 1,0000 | 2,2972 |\n| 5 | 1,0415 | 2,2983 |\n| 30 | 1,2458 | 2,3123 |\n| 35 | 1,2861 | 2,3165 |\n| 40 | 1,3263 | 2,3211 |\n| 90 | 1,7283 | 2,3708 |\n| 95 | 1,7696 | 2,3743 |\n| 100 | 1,8114 | 2,3769 |\n\nHomogener Zustand (die Zeilen bei Siedetemperatur sind Sattdampf):\n\n| T / °C | p / bar | h / kJ/kg | s / kJ/(kg K) |\n|---:|---:|---:|---:|\n| 0 | 1,570 | 554,34 | 2,2972 |\n| 5 | 1,570 | 562,47 | 2,3267 |\n| 10 | 1,570 | 570,70 | 2,3560 |\n| 15 | 1,570 | 579,01 | 2,3851 |\n| 35 | 4,648 | 601,21 | 2,3165 |\n| 40 | 4,648 | 610,61 | 2,3468 |\n| 45 | 4,648 | 620,07 | 2,3768 |\n| 50 | 4,648 | 629,59 | 2,4065 |\n| 55 | 4,648 | 639,17 | 2,4359 |\n| 60 | 4,648 | 648,83 | 2,4651 |\n| 65 | 4,648 | 658,57 | 2,4941 |\n\n| T / °C | p / bar | h / kJ/kg | s / kJ/(kg K) |\n|---:|---:|---:|---:|\n| 40 | 5,312 | 607,80 | 2,3211 |\n| 45 | 5,312 | 617,42 | 2,3516 |\n| 50 | 5,312 | 627,09 | 2,3817 |\n| 55 | 5,312 | 636,80 | 2,4115 |\n| 60 | 5,312 | 646,58 | 2,4411 |\n| 65 | 5,312 | 656,42 | 2,4704 |\n\n**Hinweis:** Wenn nötig, interpolieren Sie linear.\n\n**Vorlage zu a):**\n\n![Leeres log p,h-Diagramm von Isobutan mit Siede- und Taulinie](img/TY53-vorlage.svg)\n\n**Ersatzwerte:** Falls Ihnen b) fehlt, rechnen Sie mit $w_{t,12} = 58$, $w_{t,34} = -43$ und $w_{t,67} = 4{,}0\\,\\mathrm{kJ/kg}$ weiter, falls Ihnen c) fehlt, mit $\\dot m_K = 0{,}33$ und $\\dot m_H = 0{,}48\\,\\mathrm{kg/s}$.",
      "ergebnis": "- a) siehe Lösungsweg\n- b) $w_{t,12} = 56{,}62$, $w_{t,34} = -42{,}67$, $w_{t,67} = 3{,}84\\,\\mathrm{kJ/kg}$\n- c) $\\dot m_K = 0{,}3228\\,\\mathrm{kg/s}$, $\\dot m_H = 0{,}4707\\,\\mathrm{kg/s}$\n- d) $\\dot Q_{73} = 181{,}3\\,\\mathrm{kW}$, $\\dot Q_{56} = -271{,}3\\,\\mathrm{kW}$\n- e) $\\zeta = 0{,}496$, reversibel $3{,}993$\n- f) kleines $v$ der Flüssigkeit; gegen den höheren Kesseldruck muss gefördert werden",
      "loesung": [
       {
@@ -1658,23 +1618,22 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Welche Vorgänge darf man in guter Näherung als stationär behandeln?",
      "auswahl": [
-      "Eine Kraftwerksturbine läuft seit Stunden mit gleicher Leistung.",
       "Ein Durchlauferhitzer liefert gleichmäßig warmes Wasser.",
-      "Eine leere Gasflasche wird gefüllt.",
-      "Ein Wasserkocher bringt einen Liter Wasser zum Sieden."
+      "Ein Wasserkocher bringt einen Liter Wasser zum Sieden.",
+      "Eine Kraftwerksturbine läuft seit Stunden mit gleicher Leistung.",
+      "Eine leere Gasflasche wird gefüllt."
      ],
      "richtig": [
       0,
-      1
+      2
      ],
      "ergebnis": "Stationär heißt: An jedem Ort bleibt alles zeitlich gleich.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Eine Kraftwerksturbine läuft seit Stunden mit gleicher Leistung.* Dampf strömt durch, aber an jeder Stelle bleiben $p$ und $T$ gleich.\n- **Richtig:** *Ein Durchlauferhitzer liefert gleichmäßig warmes Wasser.* Zu- und Abfluss sind gleich, nichts sammelt sich an.\n- **Falsch:** *Eine leere Gasflasche wird gefüllt.* Masse und Druck steigen mit der Zeit.\n- **Falsch:** *Ein Wasserkocher bringt einen Liter Wasser zum Sieden.* Die Temperatur steigt mit der Zeit.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „System, Größen, Einheiten“ (TQ01), Karte „Nenne zwei Erhaltungsgrößen“ (TG05)."
+       "text": "- **Richtig:** *Ein Durchlauferhitzer liefert gleichmäßig warmes Wasser.* Zu- und Abfluss sind gleich, nichts sammelt sich an.\n- **Falsch:** *Ein Wasserkocher bringt einen Liter Wasser zum Sieden.* Die Temperatur steigt mit der Zeit.\n- **Richtig:** *Eine Kraftwerksturbine läuft seit Stunden mit gleicher Leistung.* Dampf strömt durch, aber an jeder Stelle bleiben $p$ und $T$ gleich.\n- **Falsch:** *Eine leere Gasflasche wird gefüllt.* Masse und Druck steigen mit der Zeit.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „System, Größen, Einheiten“ (TQ01), Karte „Nenne zwei Erhaltungsgrößen“ (TG05)."
       }
      ]
     }
@@ -1689,7 +1648,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Ein Gas wird einmal reversibel adiabat und einmal reversibel isotherm verdichtet. Was gilt jeweils für Wärme und Temperatur?",
      "ergebnis": "Adiabat: keine Wärme, T steigt. Isotherm: T bleibt gleich, Wärme wird abgeführt.",
      "loesung": [
@@ -1710,7 +1668,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nDie spezifische innere Energie ist eine extensive Größe, weil sie auf die Masse bezogen wird.",
      "auswahl": [
       "Wahr",
@@ -1738,23 +1695,22 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Bei einer festen Menge ideales Gas wird die Temperatur (in Kelvin) bei konstantem Druck verdoppelt. Was trifft zu?",
      "auswahl": [
-      "Das Volumen verdoppelt sich.",
       "Die Dichte halbiert sich.",
       "Die mittlere Geschwindigkeit der Moleküle verdoppelt sich.",
-      "Dabei wird keine Arbeit verrichtet, weil der Druck konstant ist."
+      "Dabei wird keine Arbeit verrichtet, weil der Druck konstant ist.",
+      "Das Volumen verdoppelt sich."
      ],
      "richtig": [
       0,
-      1
+      3
      ],
      "ergebnis": "Volumen doppelt, Dichte halb, Geschwindigkeit nur um √2.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Das Volumen verdoppelt sich.* $V = nR_mT/p$.\n- **Richtig:** *Die Dichte halbiert sich.* Gleiche Masse, doppeltes Volumen.\n- **Falsch:** *Die mittlere Geschwindigkeit der Moleküle verdoppelt sich.* Die kinetische **Energie** verdoppelt sich, sie geht mit $c^2$. Die Geschwindigkeit wächst nur um $\\sqrt2 = 1{,}41$.\n- **Falsch:** *Dabei wird keine Arbeit verrichtet, weil der Druck konstant ist.* Das Gas schiebt seine Umgebung weg: $W = -p\\,\\Delta V$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Helium und Argon haben dieselbe Temperatur“ (TG10)."
+       "text": "- **Richtig:** *Die Dichte halbiert sich.* Gleiche Masse, doppeltes Volumen.\n- **Falsch:** *Die mittlere Geschwindigkeit der Moleküle verdoppelt sich.* Die kinetische **Energie** verdoppelt sich, sie geht mit $c^2$. Die Geschwindigkeit wächst nur um $\\sqrt2 = 1{,}41$.\n- **Falsch:** *Dabei wird keine Arbeit verrichtet, weil der Druck konstant ist.* Das Gas schiebt seine Umgebung weg: $W = -p\\,\\Delta V$.\n- **Richtig:** *Das Volumen verdoppelt sich.* $V = nR_mT/p$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Ideales Gas und Zustandsänderungen“ (TQ02), Karte „Helium und Argon haben dieselbe Temperatur“ (TG10)."
       }
      ]
     }
@@ -1769,7 +1725,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Argon (einatomig) und Stickstoff (zweiatomig) werden von derselben Anfangstemperatur isentrop auf das gleiche Druckverhältnis verdichtet. Welches Gas wird heißer? Begründen Sie.",
      "ergebnis": "Argon. Sein κ ist größer (1,67 statt 1,40).",
      "loesung": [
@@ -1790,7 +1745,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nDehnt sich ein ideales Gas in einem isolierten Behälter ins Vakuum aus, dann gilt $p\\,V^{\\kappa} = $ konstant, weil der Vorgang adiabat ist.",
      "auswahl": [
       "Wahr",
@@ -1818,23 +1772,22 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Ein Haartrockner nimmt 1200 W elektrische Leistung auf und läuft stationär. Nach außen geht keine Wärme verloren, Geschwindigkeiten sind vernachlässigbar. Was trifft zu?",
      "auswahl": [
-      "Der Enthalpiestrom der Luft steigt um 1200 W.",
-      "Beim halben Luftstrom ist die Erwärmung doppelt so groß.",
+      "Die Entropie der Luft bleibt gleich.",
       "Zur Berechnung der Erwärmung gehört $c_v$, weil keine Arbeit an einer Welle abgegeben wird.",
-      "Die Entropie der Luft bleibt gleich."
+      "Der Enthalpiestrom der Luft steigt um 1200 W.",
+      "Beim halben Luftstrom ist die Erwärmung doppelt so groß."
      ],
      "richtig": [
-      0,
-      1
+      2,
+      3
      ],
      "ergebnis": "$P_{\\mathrm{el}}$ = ṁ·Δh. Weniger Luft heißt größere Erwärmung.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Der Enthalpiestrom der Luft steigt um 1200 W.* Stationär offen: $P_{el} = \\dot m\\,(h_2 - h_1)$.\n- **Richtig:** *Beim halben Luftstrom ist die Erwärmung doppelt so groß.* $\\Delta T = P_{el}/(\\dot m c_p)$.\n- **Falsch:** *Zur Berechnung der Erwärmung gehört $c_v$, weil keine Arbeit an einer Welle abgegeben wird.* Im Fließprozess zählt die Enthalpie, also $c_p$.\n- **Falsch:** *Die Entropie der Luft bleibt gleich.* Die Luft wird bei fast konstantem Druck wärmer, $s$ steigt.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Erster Hauptsatz“ (TQ03), Karte „Schreib den 1. Hauptsatz für einen stationären Fließprozess auf“ (TG19), Karte „Energiebilanz für jedes Bauteil“ (TF16)."
+       "text": "- **Falsch:** *Die Entropie der Luft bleibt gleich.* Die Luft wird bei fast konstantem Druck wärmer, $s$ steigt.\n- **Falsch:** *Zur Berechnung der Erwärmung gehört $c_v$, weil keine Arbeit an einer Welle abgegeben wird.* Im Fließprozess zählt die Enthalpie, also $c_p$.\n- **Richtig:** *Der Enthalpiestrom der Luft steigt um 1200 W.* Stationär offen: $P_{el} = \\dot m\\,(h_2 - h_1)$.\n- **Richtig:** *Beim halben Luftstrom ist die Erwärmung doppelt so groß.* $\\Delta T = P_{el}/(\\dot m c_p)$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Erster Hauptsatz“ (TQ03), Karte „Schreib den 1. Hauptsatz für einen stationären Fließprozess auf“ (TG19), Karte „Energiebilanz für jedes Bauteil“ (TF16)."
       }
      ]
     }
@@ -1849,7 +1802,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Ein Gas im Zylinder gibt 20 kJ Arbeit ab, und seine innere Energie sinkt um 50 kJ. Wie groß ist die Wärme, und in welche Richtung fließt sie?",
      "ergebnis": "30 kJ werden abgegeben, Q = −30 kJ.",
      "loesung": [
@@ -1870,7 +1822,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nIn einem Wärmeübertrager, der nach außen perfekt isoliert ist, wird keine Entropie erzeugt.",
      "auswahl": [
       "Wahr",
@@ -1898,13 +1849,12 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Eine reversible und eine irreversible Wärmekraftmaschine arbeiten zwischen denselben beiden Temperaturen und nehmen gleich viel Wärme auf. Was trifft für die irreversible Maschine zu?",
      "auswahl": [
+      "Sie erzeugt Entropie.",
       "Sie liefert weniger Arbeit.",
-      "Sie gibt mehr Abwärme ab.",
       "Sie verletzt den 1. Hauptsatz.",
-      "Sie erzeugt Entropie."
+      "Sie gibt mehr Abwärme ab."
      ],
      "richtig": [
       0,
@@ -1915,7 +1865,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Sie liefert weniger Arbeit.* Ihr Wirkungsgrad liegt unter dem Carnot-Wert.\n- **Richtig:** *Sie gibt mehr Abwärme ab.* Gleiche Zufuhr, weniger Arbeit, also muss der Rest größer sein.\n- **Falsch:** *Sie verletzt den 1. Hauptsatz.* Ihre Energiebilanz geht genauso auf.\n- **Richtig:** *Sie erzeugt Entropie.* Diese Entropie muss mit der zusätzlichen Abwärme hinaus.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Exergie und Wirkungsgrade“ (TQ05), Karte „Warum kann keine Maschine Wärme komplett in Arbeit verwandeln?“ (TV03), Karte „1000 kW kommen bei 1000 K hinein, 200 kW gehen bei 400 K hinaus“ (TG34)."
+       "text": "- **Richtig:** *Sie erzeugt Entropie.* Diese Entropie muss mit der zusätzlichen Abwärme hinaus.\n- **Richtig:** *Sie liefert weniger Arbeit.* Ihr Wirkungsgrad liegt unter dem Carnot-Wert.\n- **Falsch:** *Sie verletzt den 1. Hauptsatz.* Ihre Energiebilanz geht genauso auf.\n- **Richtig:** *Sie gibt mehr Abwärme ab.* Gleiche Zufuhr, weniger Arbeit, also muss der Rest größer sein.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Exergie und Wirkungsgrade“ (TQ05), Karte „Warum kann keine Maschine Wärme komplett in Arbeit verwandeln?“ (TV03), Karte „1000 kW kommen bei 1000 K hinein, 200 kW gehen bei 400 K hinaus“ (TG34)."
       }
      ]
     }
@@ -1930,7 +1880,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Ein geschlossenes System nimmt bei konstant 400 K eine Wärme von 100 kJ auf. Um wie viel steigt seine Entropie, wenn der Vorgang reversibel ist? Und um wie viel, wenn zusätzlich 20 kJ durch Reibung dissipiert werden?",
      "ergebnis": "Reversibel 0,25 kJ/K, mit Dissipation 0,30 kJ/K.",
      "loesung": [
@@ -1951,23 +1900,22 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Zwei Wärmeströme von je 100 kW: A bei 350 K, B bei 700 K. Die Umgebung hat 280 K. Was trifft zu?",
      "auswahl": [
-      "Der Exergiestrom von A beträgt 20 kW.",
-      "Der Exergiestrom von B beträgt 60 kW.",
       "B hat doppelt so viel Exergie, weil die Temperatur doppelt so hoch ist.",
-      "Beide sind gleich viel wert, weil die Energie gleich ist."
+      "Der Exergiestrom von A beträgt 20 kW.",
+      "Beide sind gleich viel wert, weil die Energie gleich ist.",
+      "Der Exergiestrom von B beträgt 60 kW."
      ],
      "richtig": [
-      0,
-      1
+      1,
+      3
      ],
      "ergebnis": "A enthält 20 kW Exergie, B 60 kW.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Der Exergiestrom von A beträgt 20 kW.* $(1 - 280/350)\\cdot 100 = 20$.\n- **Richtig:** *Der Exergiestrom von B beträgt 60 kW.* $(1 - 280/700)\\cdot 100 = 60$.\n- **Falsch:** *B hat doppelt so viel Exergie, weil die Temperatur doppelt so hoch ist.* Es ist das Dreifache. Es zählt der Abstand zur Umgebung, nicht die Temperatur allein.\n- **Falsch:** *Beide sind gleich viel wert, weil die Energie gleich ist.* Energetisch gleich, exergetisch nicht.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Exergie und Wirkungsgrade“ (TQ05), Karte „Wie groß ist die Exergie von Wärme bei der Temperatur $T$?“ (TG30), Karte „Wärme bei 60 °C, Umgebung 10 °C“ (TX13)."
+       "text": "- **Falsch:** *B hat doppelt so viel Exergie, weil die Temperatur doppelt so hoch ist.* Es ist das Dreifache. Es zählt der Abstand zur Umgebung, nicht die Temperatur allein.\n- **Richtig:** *Der Exergiestrom von A beträgt 20 kW.* $(1 - 280/350)\\cdot 100 = 20$.\n- **Falsch:** *Beide sind gleich viel wert, weil die Energie gleich ist.* Energetisch gleich, exergetisch nicht.\n- **Richtig:** *Der Exergiestrom von B beträgt 60 kW.* $(1 - 280/700)\\cdot 100 = 60$.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Exergie und Wirkungsgrade“ (TQ05), Karte „Wie groß ist die Exergie von Wärme bei der Temperatur $T$?“ (TG30), Karte „Wärme bei 60 °C, Umgebung 10 °C“ (TX13)."
       }
      ]
     }
@@ -1982,7 +1930,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nEin reversibler Wärmekraftprozess gibt seine Abwärme bei Umgebungstemperatur ab. Sein exergetischer Wirkungsgrad ist 1, sein thermischer ist trotzdem kleiner als 1.",
      "auswahl": [
       "Wahr",
@@ -2010,24 +1957,23 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Was gilt für Isothermen eines reinen Stoffs im p,v-Diagramm?",
      "auswahl": [
-      "Im Nassdampfgebiet verlaufen sie waagerecht.",
       "Im Flüssigkeitsgebiet verlaufen sie sehr steil.",
-      "Weit oberhalb der kritischen Temperatur haben sie zwei Knicke.",
-      "Die kritische Isotherme hat am kritischen Punkt eine waagerechte Tangente."
+      "Die kritische Isotherme hat am kritischen Punkt eine waagerechte Tangente.",
+      "Im Nassdampfgebiet verlaufen sie waagerecht.",
+      "Weit oberhalb der kritischen Temperatur haben sie zwei Knicke."
      ],
      "richtig": [
       0,
       1,
-      3
+      2
      ],
      "ergebnis": "Waagerecht im Nassdampfgebiet, Wendepunkt am kritischen Punkt, darüber ohne Knick.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Im Nassdampfgebiet verlaufen sie waagerecht.* Dort gehört zu $T$ genau ein Druck.\n- **Richtig:** *Im Flüssigkeitsgebiet verlaufen sie sehr steil.* Flüssigkeit lässt sich kaum zusammendrücken.\n- **Falsch:** *Weit oberhalb der kritischen Temperatur haben sie zwei Knicke.* Knicke gibt es nur an Siede- und Taulinie, und die erreicht eine überkritische Isotherme nicht.\n- **Richtig:** *Die kritische Isotherme hat am kritischen Punkt eine waagerechte Tangente.* Dort schrumpft das waagerechte Stück auf einen Wendepunkt zusammen.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Phasendiagramme und Nassdampf“ (TQ06), Karte „Skizziere das $p,T$- und das $p,v$-Diagramm“ (TG37)."
+       "text": "- **Richtig:** *Im Flüssigkeitsgebiet verlaufen sie sehr steil.* Flüssigkeit lässt sich kaum zusammendrücken.\n- **Richtig:** *Die kritische Isotherme hat am kritischen Punkt eine waagerechte Tangente.* Dort schrumpft das waagerechte Stück auf einen Wendepunkt zusammen.\n- **Richtig:** *Im Nassdampfgebiet verlaufen sie waagerecht.* Dort gehört zu $T$ genau ein Druck.\n- **Falsch:** *Weit oberhalb der kritischen Temperatur haben sie zwei Knicke.* Knicke gibt es nur an Siede- und Taulinie, und die erreicht eine überkritische Isotherme nicht.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Phasendiagramme und Nassdampf“ (TQ06), Karte „Skizziere das $p,T$- und das $p,v$-Diagramm“ (TG37)."
       }
      ]
     }
@@ -2042,7 +1988,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Propan steht unter 4,7 bar, dort liegt seine Siedetemperatur bei 0 °C. Gemessen werden 8 °C. Welcher Zustand liegt vor, und in welcher Tabelle finden Sie die Enthalpie?",
      "ergebnis": "Überhitzter Dampf (8 K überhitzt), homogene Tabelle.",
      "loesung": [
@@ -2063,7 +2008,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Am Manometer einer Flüssiggasflasche ändert sich bei gleicher Temperatur über Wochen nichts, obwohl täglich Gas entnommen wird. Warum? Wie stellen Sie fest, wie voll die Flasche noch ist?",
      "ergebnis": "Solange Flüssigkeit da ist, hängt der Druck nur von der Temperatur ab. Den Füllstand bestimmt man durch Wiegen.",
      "loesung": [
@@ -2084,13 +2028,12 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Was gilt für Wasser am Tripelpunkt?",
      "auswahl": [
       "Eis, flüssiges Wasser und Dampf sind gleichzeitig im Gleichgewicht.",
       "Druck und Temperatur sind beide festgelegt.",
-      "Man kann die Temperatur ändern, ohne dass eine Phase verschwindet.",
-      "Dort sind die Dichten von Flüssigkeit und Dampf gleich."
+      "Dort sind die Dichten von Flüssigkeit und Dampf gleich.",
+      "Man kann die Temperatur ändern, ohne dass eine Phase verschwindet."
      ],
      "richtig": [
       0,
@@ -2100,7 +2043,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Eis, flüssiges Wasser und Dampf sind gleichzeitig im Gleichgewicht.* Das ist die Definition.\n- **Richtig:** *Druck und Temperatur sind beide festgelegt.* Phasenregel: $F = 1 + 2 - 3 = 0$.\n- **Falsch:** *Man kann die Temperatur ändern, ohne dass eine Phase verschwindet.* Null Freiheitsgrade heißt: Jede Änderung von $T$ oder $p$ lässt eine Phase verschwinden.\n- **Falsch:** *Dort sind die Dichten von Flüssigkeit und Dampf gleich.* Das gilt am **kritischen** Punkt.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Realgas, Mischung, Phasenregel“ (TQ08), Karte „Mischungen und Phasenregel“ (TG45)."
+       "text": "- **Richtig:** *Eis, flüssiges Wasser und Dampf sind gleichzeitig im Gleichgewicht.* Das ist die Definition.\n- **Richtig:** *Druck und Temperatur sind beide festgelegt.* Phasenregel: $F = 1 + 2 - 3 = 0$.\n- **Falsch:** *Dort sind die Dichten von Flüssigkeit und Dampf gleich.* Das gilt am **kritischen** Punkt.\n- **Falsch:** *Man kann die Temperatur ändern, ohne dass eine Phase verschwindet.* Null Freiheitsgrade heißt: Jede Änderung von $T$ oder $p$ lässt eine Phase verschwinden.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Realgas, Mischung, Phasenregel“ (TQ08), Karte „Mischungen und Phasenregel“ (TG45)."
       }
      ]
     }
@@ -2115,7 +2058,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Wahr/Falsch",
      "aufgabe": "Wahr oder falsch?\n\nSenkt man den Kondensatordruck eines Dampfkraftwerks, dann steigt der thermische Wirkungsgrad, aber der Dampf am Turbinenaustritt wird feuchter.",
      "auswahl": [
       "Wahr",
@@ -2143,7 +2085,6 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Freitext",
      "aufgabe": "Eine Kältemaschine mit der Leistungszahl $\\varepsilon_K = 2{,}5$ liefert 5 kW Kälteleistung. Wie groß ist die Antriebsleistung, und wie viel Wärme wird an die Umgebung abgegeben?",
      "ergebnis": "2 kW Antrieb, 7 kW Abwärme.",
      "loesung": [
@@ -2164,23 +2105,22 @@
    "varianten": [
     {
      "stufe": 2,
-     "spielart": "Mehrfachauswahl",
      "aufgabe": "Der Verdichter einer Kälteanlage saugt Nassdampf mit x = 0,95 an statt Sattdampf. Was sind die Folgen?",
      "auswahl": [
-      "Flüssigkeitstropfen können den Verdichter beschädigen.",
       "Je Kilogramm Kältemittel wird weniger Wärme im Verdampfer aufgenommen.",
+      "Der isentrope Wirkungsgrad wird größer als 1.",
       "Die Verdampfungstemperatur steigt auf die Kondensationstemperatur.",
-      "Der isentrope Wirkungsgrad wird größer als 1."
+      "Flüssigkeitstropfen können den Verdichter beschädigen."
      ],
      "richtig": [
       0,
-      1
+      3
      ],
      "ergebnis": "Gefahr für den Verdichter und weniger Kälte je kg.",
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Flüssigkeitstropfen können den Verdichter beschädigen.* Flüssigkeit lässt sich nicht zusammendrücken, es kommt zu Schlägen.\n- **Richtig:** *Je Kilogramm Kältemittel wird weniger Wärme im Verdampfer aufgenommen.* 5 % der Masse sind noch flüssig, ihre Verdampfungsenthalpie fehlt.\n- **Falsch:** *Die Verdampfungstemperatur steigt auf die Kondensationstemperatur.* Beide Drücke bleiben, wie sie sind. Nur $x$ am Austritt ist anders.\n- **Falsch:** *Der isentrope Wirkungsgrad wird größer als 1.* Das ist nie möglich.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Anlagen verbessern, Störungen“ (TQ11), Karte „Warum überhitzt man den Dampf vor dem Verdichter, und was kostet das?“ (TZ10)."
+       "text": "- **Richtig:** *Je Kilogramm Kältemittel wird weniger Wärme im Verdampfer aufgenommen.* 5 % der Masse sind noch flüssig, ihre Verdampfungsenthalpie fehlt.\n- **Falsch:** *Der isentrope Wirkungsgrad wird größer als 1.* Das ist nie möglich.\n- **Falsch:** *Die Verdampfungstemperatur steigt auf die Kondensationstemperatur.* Beide Drücke bleiben, wie sie sind. Nur $x$ am Austritt ist anders.\n- **Richtig:** *Flüssigkeitstropfen können den Verdichter beschädigen.* Flüssigkeit lässt sich nicht zusammendrücken, es kommt zu Schlägen.\n\n**Punkt:** Nur, wenn genau die richtigen Aussagen angekreuzt sind.\n\n**Wenn das nicht ging:** Kurzfragen „Anlagen verbessern, Störungen“ (TQ11), Karte „Warum überhitzt man den Dampf vor dem Verdichter, und was kostet das?“ (TZ10)."
       }
      ]
     }
@@ -2279,7 +2219,7 @@
     {
      "stufe": 2,
      "spielart": "Bis überkritisch, dann Dauer",
-     "aufgabe": "Ein Satellit trägt Xenon als Treibstoff für sein Ionentriebwerk. Der starre Tank hat ein Innenvolumen von $V = 55{,}0\\,\\mathrm{L}$ und enthält $m = 89{,}0\\,\\mathrm{kg}$ Xenon. Beim Transport zum Startplatz ist der Tank auf $T_1 = -10\\,{}^\\circ\\mathrm{C}$ gekühlt (Zustand 1). Vor dem Start erwärmt er sich bei geschlossenem Ventil auf die Betriebstemperatur $T_2 = 30\\,{}^\\circ\\mathrm{C}$ (Zustand 2).\n\n*Gesamt: 20 P*\n\na) Bestimmen Sie für Zustand 1 den Druck, die mittlere Dichte und den Dampfgehalt $x_1$. (3,5 P)\n\nb) Wie viel Prozent des Tankvolumens sind in Zustand 1 flüssig? (1,5 P)\n\nc) Bei welcher Temperatur liegt beim Erwärmen zum ersten Mal nur noch eine Phase vor? Ist der Inhalt dann flüssig oder gasförmig? Begründen Sie. (2,5 P)\n\nd) Welcher Druck $p_2$ herrscht in Zustand 2? (2 P)\n\ne) Welche Wärme $Q_{12}$ nimmt das Xenon auf? (5 P)\n\nf) Im All strömen aus dem Tank konstant $4{,}2\\,\\mathrm{mg/s}$ Xenon zum Triebwerk, die Temperatur wird auf $30\\,{}^\\circ\\mathrm{C}$ gehalten. Bei $p_3 = 2{,}0\\,\\mathrm{bar}$ schaltet das Triebwerk ab. Wie viel Xenon bleibt im Tank (ideales Gas), und wie viele Tage läuft das Triebwerk? (3 P)\n\ng) Zeichnen Sie 1→2 qualitativ in ein p,v-Diagramm mit Siede- und Taulinie, kritischem Punkt und der Isotherme 30 °C. (2,5 P)\n\n**Hinweise:** Wenn nötig, interpolieren Sie linear. Molmasse Xenon $M = 131{,}29\\,\\mathrm{g/mol}$, $R_m = 8{,}314\\,\\mathrm{J/(mol\\,K)}$.\n\n**Stoffdaten Xenon** (kritisch: $T_c = 16{,}6\\,{}^\\circ\\mathrm{C}$, $p_c = 58{,}4\\,\\mathrm{bar}$, $\\rho_c = 1103\\,\\mathrm{kg/m^3}$)\n\nZustandsgrößen auf Siede- und Taulinie:\n\n| T / °C | p / bar | ρ′ / kg/m³ | ρ″ / kg/m³ |\n|---:|---:|---:|---:|\n| −20 | 26,183 | 2198,3 | 231,6 |\n| −10 | 33,140 | 2067,8 | 307,4 |\n| 0 | 41,359 | 1906,8 | 415,7 |\n| 5 | 46,001 | 1804,9 | 492,1 |\n| 10 | 51,046 | 1672,2 | 599,8 |\n| 12 | 53,189 | 1601,4 | 660,4 |\n| 14 | 55,412 | 1506,4 | 743,9 |\n| 16 | 57,726 | 1327,8 | 902,1 |\n\n| T / °C | h′ / kJ/kg | h″ / kJ/kg | s′ / kJ/(kg K) | s″ / kJ/(kg K) |\n|---:|---:|---:|---:|---:|\n| −20 | 189,06 | 251,42 | 0,9613 | 1,2076 |\n| −10 | 194,14 | 249,24 | 0,9797 | 1,1891 |\n| 0 | 200,00 | 245,78 | 1,0000 | 1,1676 |\n| 5 | 203,46 | 243,22 | 1,0117 | 1,1546 |\n| 10 | 207,68 | 239,55 | 1,0256 | 1,1382 |\n| 12 | 209,79 | 237,47 | 1,0326 | 1,1297 |\n| 14 | 212,48 | 234,62 | 1,0415 | 1,1186 |\n| 16 | 217,24 | 229,38 | 1,0574 | 1,0994 |\n\nHomogener Zustand:\n\n| T / °C | p / bar | ρ / kg/m³ | h / kJ/kg | s / kJ/(kg K) |\n|---:|---:|---:|---:|---:|\n| 30 | 70 | 842,7 | 235,62 | 1,1158 |\n| 30 | 80 | 1358,3 | 220,65 | 1,0634 |\n| 30 | 90 | 1569,6 | 215,74 | 1,0449 |\n| 30 | 100 | 1678,4 | 213,44 | 1,0353 |\n| 30 | 110 | 1752,9 | 211,99 | 1,0286 |\n| 30 | 120 | 1810,4 | 210,96 | 1,0234 |\n| 40 | 70 | 630,0 | 246,03 | 1,1496 |\n| 40 | 80 | 883,4 | 236,91 | 1,1162 |\n| 40 | 90 | 1203,4 | 227,40 | 1,0827 |\n| 40 | 100 | 1421,3 | 221,90 | 1,0628 |\n| 40 | 110 | 1551,4 | 218,94 | 1,0512 |\n| 40 | 120 | 1640,6 | 217,07 | 1,0432 |\n\n**Ersatzwerte:** Falls Ihnen a) fehlt, rechnen Sie mit $\\rho = 1600\\,\\mathrm{kg/m^3}$ und $x_1 = 0{,}05$ weiter, falls Ihnen d) fehlt, mit $p_2 = 95\\,\\mathrm{bar}$ und $h_2 = 215\\,\\mathrm{kJ/kg}$.",
+     "aufgabe": "Ein Satellit trägt Xenon als Treibstoff für sein Ionentriebwerk. Der starre Tank hat ein Innenvolumen von $V = 55{,}0\\,\\mathrm{L}$ und enthält $m = 89{,}0\\,\\mathrm{kg}$ Xenon. Beim Transport zum Startplatz ist der Tank auf $T_1 = -10\\,{}^\\circ\\mathrm{C}$ gekühlt (Zustand 1). Vor dem Start erwärmt er sich bei geschlossenem Ventil auf die Betriebstemperatur $T_2 = 30\\,{}^\\circ\\mathrm{C}$ (Zustand 2).\n\n*Gesamt: 20 P*\n\na) Bestimmen Sie für Zustand 1 den Druck, die mittlere Dichte und den Dampfgehalt $x_1$. (3,5 P)\n\nb) Wie viel Prozent des Tankvolumens sind in Zustand 1 flüssig? (1,5 P)\n\nc) Bei welcher Temperatur liegt beim Erwärmen zum ersten Mal nur noch eine Phase vor? Ist der Inhalt dann flüssig oder gasförmig? Begründen Sie. (2,5 P)\n\nd) Welcher Druck $p_2$ herrscht in Zustand 2? (2 P)\n\ne) Welche Wärme $Q_{12}$ nimmt das Xenon auf? (5 P)\n\nf) Im All strömen aus dem Tank konstant $4{,}2\\,\\mathrm{mg/s}$ Xenon zum Triebwerk, die Temperatur wird auf $30\\,{}^\\circ\\mathrm{C}$ gehalten. Bei $p_3 = 2{,}0\\,\\mathrm{bar}$ schaltet das Triebwerk ab. Wie viel Xenon bleibt im Tank (ideales Gas), und wie viele Tage läuft das Triebwerk? (3 P)\n\ng) Zeichnen Sie 1→2 qualitativ in ein p,v-Diagramm mit Siede- und Taulinie, kritischem Punkt und der Isotherme 30 °C. (2,5 P)\n\n**Hinweise:** Wenn nötig, interpolieren Sie linear. Molmasse Xenon $M = 131{,}29\\,\\mathrm{g/mol}$, $R_m = 8{,}314\\,\\mathrm{J/(mol\\,K)}$.\n\n**Stoffdaten Xenon** (kritisch: $T_c = 16{,}6\\,{}^\\circ\\mathrm{C}$, $p_c = 58{,}4\\,\\mathrm{bar}$, $\\rho_c = 1103\\,\\mathrm{kg/m^3}$)\n\nZustandsgrößen auf Siede- und Taulinie:\n\n| T / °C | p / bar | ρ′ / kg/m³ | ρ″ / kg/m³ |\n|---:|---:|---:|---:|\n| −20 | 26,183 | 2198,3 | 231,6 |\n| −10 | 33,140 | 2067,8 | 307,4 |\n| 0 | 41,359 | 1906,8 | 415,7 |\n| 5 | 46,001 | 1804,9 | 492,1 |\n| 10 | 51,046 | 1672,2 | 599,8 |\n| 12 | 53,189 | 1601,4 | 660,4 |\n| 14 | 55,412 | 1506,4 | 743,9 |\n| 16 | 57,726 | 1327,8 | 902,1 |\n\n| T | h′ | h″ | s′ | s″ |\n|---:|---:|---:|---:|---:|\n| °C | kJ/kg | kJ/kg | kJ/(kg K) | kJ/(kg K) |\n| −20 | 189,06 | 251,42 | 0,9613 | 1,2076 |\n| −10 | 194,14 | 249,24 | 0,9797 | 1,1891 |\n| 0 | 200,00 | 245,78 | 1,0000 | 1,1676 |\n| 5 | 203,46 | 243,22 | 1,0117 | 1,1546 |\n| 10 | 207,68 | 239,55 | 1,0256 | 1,1382 |\n| 12 | 209,79 | 237,47 | 1,0326 | 1,1297 |\n| 14 | 212,48 | 234,62 | 1,0415 | 1,1186 |\n| 16 | 217,24 | 229,38 | 1,0574 | 1,0994 |\n\nHomogener Zustand:\n\n| T | p | ρ | h | s |\n|---:|---:|---:|---:|---:|\n| °C | bar | kg/m³ | kJ/kg | kJ/(kg K) |\n| 30 | 70 | 842,7 | 235,62 | 1,1158 |\n| 30 | 80 | 1358,3 | 220,65 | 1,0634 |\n| 30 | 90 | 1569,6 | 215,74 | 1,0449 |\n| 30 | 100 | 1678,4 | 213,44 | 1,0353 |\n| 30 | 110 | 1752,9 | 211,99 | 1,0286 |\n| 30 | 120 | 1810,4 | 210,96 | 1,0234 |\n| 40 | 70 | 630,0 | 246,03 | 1,1496 |\n| 40 | 80 | 883,4 | 236,91 | 1,1162 |\n| 40 | 90 | 1203,4 | 227,40 | 1,0827 |\n| 40 | 100 | 1421,3 | 221,90 | 1,0628 |\n| 40 | 110 | 1551,4 | 218,94 | 1,0512 |\n| 40 | 120 | 1640,6 | 217,07 | 1,0432 |\n\n**Ersatzwerte:** Falls Ihnen a) fehlt, rechnen Sie mit $\\rho = 1600\\,\\mathrm{kg/m^3}$ und $x_1 = 0{,}05$ weiter, falls Ihnen d) fehlt, mit $p_2 = 95\\,\\mathrm{bar}$ und $h_2 = 215\\,\\mathrm{kJ/kg}$.",
      "ergebnis": "- a) $p_1 = 33{,}140\\,\\mathrm{bar}$, $\\rho = 1618{,}2\\,\\mathrm{kg/m^3}$, $x_1 = 0{,}04852$\n- b) 74,5 %\n- c) $T = 11{,}5\\,{}^\\circ\\mathrm{C}$, flüssig\n- d) $p_2 = 94{,}5\\,\\mathrm{bar}$\n- e) $Q_{12} = 1256\\,\\mathrm{kJ}$\n- f) $m_3 = 0{,}573\\,\\mathrm{kg}$, rund 244 Tage\n- g) siehe Lösungsweg",
      "loesung": [
       {

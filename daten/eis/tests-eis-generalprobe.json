@@ -1,0 +1,284 @@
+{
+ "art": "tests",
+ "id": "eis-tests-generalprobe",
+ "name": "Generalprobe",
+ "reihenfolge": 90,
+ "tests": [
+  {
+   "id": "EYT1",
+   "titel": "Generalprobe A, Teil 1",
+   "gruppe": "Generalprobe",
+   "minuten": 60,
+   "hinweis": "So schwer wie SoSe 2025. 45 Punkte, **keine Hilfsmittel**, kein Taschenrechner, nur Stift und Lineal. Etwa 1,3 min je Punkt. Zeichne die Diagramme groß auf dein Blatt ab. Skizzen werden nach Kriterien bepunktet, Begründungen geben eigene Punkte.",
+   "slots": [
+    {
+     "typen": [
+      "EY01"
+     ],
+     "punkte": 8
+    },
+    {
+     "typen": [
+      "EY02"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "EY03"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "EY04"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "EY05"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "EY06"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "EY07"
+     ],
+     "punkte": 8
+    },
+    {
+     "typen": [
+      "EY08"
+     ],
+     "punkte": 2
+    }
+   ]
+  },
+  {
+   "id": "EYT2",
+   "titel": "Generalprobe A, Teil 2",
+   "gruppe": "Generalprobe",
+   "minuten": 90,
+   "hinweis": "So schwer wie SoSe 2025. 52 Punkte. Erlaubt: Taschenrechner, dein eigenes A4-Blatt (beidseitig) und der 4-seitige Klausuranhang. Etwa 1,7 min je Punkt. Fehlt dir ein Zwischenwert, nimm den Zwischeneinstieg.",
+   "slots": [
+    {
+     "typen": [
+      "EY09"
+     ],
+     "punkte": 14
+    },
+    {
+     "typen": [
+      "EY10"
+     ],
+     "punkte": 16
+    },
+    {
+     "typen": [
+      "EY11"
+     ],
+     "punkte": 12
+    },
+    {
+     "typen": [
+      "EY12"
+     ],
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "EYT3",
+   "titel": "Generalprobe B, Teil 1",
+   "gruppe": "Generalprobe",
+   "minuten": 60,
+   "hinweis": "Spürbar schwerer als SoSe 2025. Unter 50 % ist hier noch kein Grund zur Panik, schau dir an, woran es lag. 45 Punkte, **keine Hilfsmittel**, kein Taschenrechner, nur Stift und Lineal. Etwa 1,3 min je Punkt. Zeichne die Diagramme groß auf dein Blatt ab. Skizzen werden nach Kriterien bepunktet, Begründungen geben eigene Punkte.",
+   "slots": [
+    {
+     "typen": [
+      "EY13"
+     ],
+     "punkte": 7
+    },
+    {
+     "typen": [
+      "EY14"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "EY15"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "EY16"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "EY17"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "EY18"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "EY19"
+     ],
+     "punkte": 8
+    },
+    {
+     "typen": [
+      "EY20"
+     ],
+     "punkte": 3
+    }
+   ]
+  },
+  {
+   "id": "EYT4",
+   "titel": "Generalprobe B, Teil 2",
+   "gruppe": "Generalprobe",
+   "minuten": 90,
+   "hinweis": "Spürbar schwerer als SoSe 2025. Unter 50 % ist hier noch kein Grund zur Panik, schau dir an, woran es lag. 52 Punkte. Erlaubt: Taschenrechner, dein eigenes A4-Blatt (beidseitig) und der 4-seitige Klausuranhang. Etwa 1,7 min je Punkt. Fehlt dir ein Zwischenwert, nimm den Zwischeneinstieg.",
+   "slots": [
+    {
+     "typen": [
+      "EY21"
+     ],
+     "punkte": 13
+    },
+    {
+     "typen": [
+      "EY22"
+     ],
+     "punkte": 16
+    },
+    {
+     "typen": [
+      "EY23"
+     ],
+     "punkte": 13
+    },
+    {
+     "typen": [
+      "EY24"
+     ],
+     "punkte": 10
+    }
+   ]
+  },
+  {
+   "id": "EYT5",
+   "titel": "Generalprobe C, Teil 1",
+   "gruppe": "Generalprobe",
+   "minuten": 60,
+   "hinweis": "Etwas schwerer als SoSe 2025, mit anderen Themen. 45 Punkte, **keine Hilfsmittel**, kein Taschenrechner, nur Stift und Lineal. Etwa 1,3 min je Punkt. Zeichne die Diagramme groß auf dein Blatt ab. Skizzen werden nach Kriterien bepunktet, Begründungen geben eigene Punkte.",
+   "slots": [
+    {
+     "typen": [
+      "EY25"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "EY26"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "EY27"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "EY28"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "EY29"
+     ],
+     "punkte": 5
+    },
+    {
+     "typen": [
+      "EY30"
+     ],
+     "punkte": 6
+    },
+    {
+     "typen": [
+      "EY31"
+     ],
+     "punkte": 4
+    },
+    {
+     "typen": [
+      "EY32"
+     ],
+     "punkte": 8
+    }
+   ]
+  },
+  {
+   "id": "EYT6",
+   "titel": "Generalprobe C, Teil 2",
+   "gruppe": "Generalprobe",
+   "minuten": 90,
+   "hinweis": "Etwas schwerer als SoSe 2025, mit anderen Themen. 52 Punkte. Erlaubt: Taschenrechner, dein eigenes A4-Blatt (beidseitig) und der 4-seitige Klausuranhang. Etwa 1,7 min je Punkt. Fehlt dir ein Zwischenwert, nimm den Zwischeneinstieg.",
+   "slots": [
+    {
+     "typen": [
+      "EY33"
+     ],
+     "punkte": 12
+    },
+    {
+     "typen": [
+      "EY34"
+     ],
+     "punkte": 13
+    },
+    {
+     "typen": [
+      "EY35"
+     ],
+     "punkte": 11
+    },
+    {
+     "typen": [
+      "EY36"
+     ],
+     "punkte": 10
+    },
+    {
+     "typen": [
+      "EY37"
+     ],
+     "punkte": 6
+    }
+   ]
+  }
+ ]
+}
