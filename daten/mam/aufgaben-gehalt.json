@@ -2138,7 +2138,7 @@
       },
       {
        "titel": "b) Entscheidung",
-       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,04 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}084$ µg/L), der hier knapp wird."
+       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,04 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}084$ µg/L). Sie liegt hier über der erwarteten Konzentration: Nachweisen geht, sicher quantifizieren nicht."
       },
       {
        "titel": "c) Gründe",
@@ -2157,7 +2157,7 @@
       },
       {
        "titel": "b) Entscheidung",
-       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,05 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}057$ µg/L), der hier knapp wird."
+       "text": "Die Nachweisgrenze muss **kleiner** als die erwartete Konzentration (0,05 µg/L) sein. Das erfüllt nur die **Graphitrohr-AAS**. Zum sicheren Quantifizieren braucht man noch etwas Abstand (Bestimmungsgrenze, etwa $10\\sigma/m = 0{,}057$ µg/L). Sie liegt hier über der erwarteten Konzentration: Nachweisen geht, sicher quantifizieren nicht."
       },
       {
        "titel": "c) Gründe",
@@ -2447,7 +2447,7 @@
     },
     {
      "stufe": 2,
-     "aufgabe": "Natrium (Linie 350 nm), p(i)/p(0) = 3. Berechne das Verhältnis angeregter Atome zu Grundzustandsatomen\n\na) in einer Flamme bei 2500 °C,\n\nb) in einem Plasma bei 6000 °C.\n\nc) Was folgt daraus für eine Flamme als Strahlungsquelle?",
+     "aufgabe": "Ein Element mit einer Linie bei 350 nm, p(i)/p(0) = 3. Berechne das Verhältnis angeregter Atome zu Grundzustandsatomen\n\na) in einer Flamme bei 2500 °C,\n\nb) in einem Plasma bei 6000 °C.\n\nc) Was folgt daraus für eine Flamme als Strahlungsquelle?",
      "ergebnis": "a) 1,1·10⁻⁶, b) 4,3·10⁻³",
      "loesung": [
       {
@@ -2752,19 +2752,19 @@
     {
      "stufe": 3,
      "aufgabe": "Ein Echelle-Gitter hat 52,67 Striche/mm und einen Blazewinkel von 63,43°. Es gilt i ≈ r ≈ α.\n\na) In welcher Ordnung erscheint Licht um 400 nm?\n\nb) Wie groß ist das Auflösungsvermögen bei 60 mm beleuchteter Breite?\n\nc) Welche Wellenlänge der nächsthöheren Ordnung fällt auf dieselbe Stelle wie 400 nm?",
-     "ergebnis": "n ≈ 84, R ≈ 265 000, 395,3 nm",
+     "ergebnis": "n ≈ 85, R ≈ 269 000, 395,3 nm",
      "loesung": [
       {
        "titel": "a) Ordnung",
-       "text": "Gitterkonstante: $d = 1/52{,}67\\,\\mathrm{mm} = 18\\,990$ nm\n\n$$\\begin{aligned} n\\lambda &= 2d\\sin\\alpha \\\\ &= 2\\cdot 18\\,990\\cdot\\sin(63{,}43°) \\\\ &= 33\\,960\\,\\mathrm{nm} \\end{aligned}$$\n\n$$n = \\frac{33\\,960}{400} = 84{,}9\\ \\Rightarrow\\ \\underline{n \\approx 84}$$\n\nDie Ordnung ist immer eine ganze Zahl."
+       "text": "Gitterkonstante: $d = 1/52{,}67\\,\\mathrm{mm} = 18\\,990$ nm\n\n$$\\begin{aligned} n\\lambda &= 2d\\sin\\alpha \\\\ &= 2\\cdot 18\\,990\\cdot\\sin(63{,}43°) \\\\ &= 33\\,960\\,\\mathrm{nm} \\end{aligned}$$\n\n$$n = \\frac{33\\,960}{400} = 84{,}9\\ \\Rightarrow\\ \\underline{n \\approx 85}$$\n\nDie Ordnung ist immer eine ganze Zahl."
       },
       {
        "titel": "b) Auflösungsvermögen",
-       "text": "$$R = n\\cdot N = 84\\cdot 52{,}67\\cdot 60 = \\underline{265\\,000}$$\n\nDas entspricht $\\Delta\\lambda = 400/R \\approx 0{,}0015$ nm."
+       "text": "$$R = n\\cdot N = 85\\cdot 52{,}67\\cdot 60 = \\underline{269\\,000}$$\n\nDas entspricht $\\Delta\\lambda = 400/R \\approx 0{,}0015$ nm."
       },
       {
        "titel": "c) Überlappung",
-       "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{84\\cdot 400}{85} = \\underline{395{,}3\\,\\mathrm{nm}}$$\n\nNur 4,7 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
+       "text": "Gleicher Winkel heißt gleicher Gangunterschied: $n\\lambda = (n+1)\\lambda'$\n\n$$\\lambda' = \\frac{85\\cdot 400}{86} = \\underline{395{,}3\\,\\mathrm{nm}}$$\n\nNur 4,7 nm Unterschied zur nächsten Ordnung. Deshalb braucht man das Prisma, das die Ordnungen trennt."
       }
      ]
     }

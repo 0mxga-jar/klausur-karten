@@ -1,12 +1,12 @@
-{"version": "4c28247c92cf", "stand": "2026-12-18",
+{"version": "6a5f44e49302", "stand": "2026-12-18",
  "dateien": [
   {"datei": "faecher.json", "hash": "6733e4c89606", "art": "faecher"},
-  {"datei": "mam/aufgaben-gehalt.json", "hash": "6d636f872eef", "fach": "mam", "art": "aufgaben"},
+  {"datei": "mam/aufgaben-gehalt.json", "hash": "f5abbcb05b80", "fach": "mam", "art": "aufgaben"},
   {"datei": "mam/karten-gehalt-ganze-aufgaben.json", "hash": "8189cd7c16e1", "fach": "mam", "art": "karten"},
   {"datei": "mam/karten-gehalt-grundlagen.json", "hash": "722701478d61", "fach": "mam", "art": "karten"},
   {"datei": "mam/karten-gehalt-klausur.json", "hash": "3897beab6dba", "fach": "mam", "art": "karten"},
-  {"datei": "mam/karten-gehalt-neu.json", "hash": "e7974e816f64", "fach": "mam", "art": "karten"},
-  {"datei": "mam/rezepte-gehalt.json", "hash": "329b17c38597", "fach": "mam", "art": "rezepte"},
+  {"datei": "mam/karten-gehalt-neu.json", "hash": "9996a2abc36b", "fach": "mam", "art": "karten"},
+  {"datei": "mam/rezepte-gehalt.json", "hash": "2323a8872bf9", "fach": "mam", "art": "rezepte"},
   {"datei": "mam/tests-gehalt.json", "hash": "4f8518f7dce4", "fach": "mam", "art": "tests"},
   {"datei": "mam/weglassen-gehalt.json", "hash": "2e2269e469ad", "fach": "mam", "art": "weglassen"}
  ],
