@@ -1,0 +1,596 @@
+{
+ "art": "karten",
+ "id": "mam-gehalt-definitionen",
+ "name": "Teil 1: Definitionen",
+ "reihenfolge": 2,
+ "standard": true,
+ "fehlerTitel": "Zu ungenau, kostet Punkte",
+ "karten": [
+  {
+   "id": "MG401",
+   "gruppe": "Allgemein",
+   "frage": "Definiere: Nachweisgrenze",
+   "antwort": "Die Nachweisgrenze ist die **kleinste Konzentration** des Analyten, deren Messsignal sich noch **statistisch signifikant vom Untergrundsignal** unterscheidet.\n\n$$I_\\mathrm{NWG} = I_0 + 3\\sigma$$\n\nI₀: mittleres Untergrundsignal, σ: **Standardabweichung des Untergrundsignals**. Als Konzentration: $c_\\mathrm{NWG} = 3\\sigma/m$ (m = Steigung der Kalibriergeraden).",
+   "pflicht": [
+    "kleinste Konzentration",
+    "statistisch signifikant",
+    "Unterschied zum Untergrund",
+    "I₀ + 3σ, beide Größen benannt"
+   ],
+   "fehler": [
+    "„Die kleinste Konzentration, die man noch messen kann.“ Es fehlen die Statistik und der Vergleich mit dem Untergrund."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was heißt „gute Nachweisgrenze“?",
+     "a": "Eine **kleine** Zahl. „Hohe Nachweisgrenze“ klingt gut, bedeutet aber, dass man Spuren nicht findet."
+    }
+   ],
+   "info": "2× so voll gewertet (23/24, 25/26)"
+  },
+  {
+   "id": "MG402",
+   "gruppe": "Allgemein",
+   "frage": "Definiere: Bestimmungsgrenze",
+   "antwort": "Die Bestimmungsgrenze ist die **kleinste Konzentration**, die sich mit einer **festgelegten Genauigkeit quantitativ** angeben lässt.\n\n$$I_\\mathrm{BG} = I_0 + 10\\sigma \\qquad c_\\mathrm{BG} = \\frac{10\\sigma}{m}$$\n\nSie liegt etwa beim Dreifachen der Nachweisgrenze.",
+   "pflicht": [
+    "kleinste Konzentration",
+    "quantitativ, mit festgelegter Genauigkeit",
+    "I₀ + 10σ"
+   ],
+   "fehler": [
+    "„Ab der Nachweisgrenze kann ich den Gehalt angeben.“ Dort weißt du nur, **dass** der Stoff da ist, nicht **wie viel**."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was schreibst du bei einem Wert zwischen beiden Grenzen?",
+     "a": "„Nachweisbar, aber unter der Bestimmungsgrenze von …“. Keinen Zahlenwert als Gehalt angeben."
+    }
+   ],
+   "info": "Lehrbuch"
+  },
+  {
+   "id": "MG403",
+   "gruppe": "Allgemein",
+   "frage": "Definiere: Empfindlichkeit einer Methode",
+   "antwort": "Die Empfindlichkeit ist die **Änderung des Messsignals pro Änderung der Konzentration**, also die **Steigung der Kalibriergeraden**.\n\n$$m = \\frac{\\Delta\\,\\mathrm{Signal}}{\\Delta c}$$",
+   "pflicht": [
+    "Steigung der Kalibriergeraden",
+    "Signaländerung je Konzentrationsänderung"
+   ],
+   "fehler": [
+    "„Empfindlich heißt, die Methode findet kleine Mengen.“ Das ist die Nachweisgrenze. Dafür zählt zusätzlich das **Rauschen**: 3σ/m."
+   ],
+   "info": "Lehrbuch · Gerade: Folie AAS-2 (8)"
+  },
+  {
+   "id": "MG404",
+   "gruppe": "Allgemein",
+   "frage": "Definiere: Selektivität",
+   "antwort": "Eine Methode ist selektiv, wenn sie den Analyten **neben den anderen Bestandteilen der Probe** bestimmt, **ohne dass diese das Signal stören**.\n\nReagiert sie nur auf einen einzigen Stoff, heißt sie **spezifisch**.\n\nGegenbeispiel: Die Leitfähigkeit ist **unspezifisch**. Alle Ionen tragen bei, man kann keinen Stoff identifizieren.",
+   "pflicht": [
+    "Analyt neben anderen Stoffen",
+    "keine Störung durch die Begleitstoffe"
+   ],
+   "fehler": [
+    "„Selektiv heißt genau.“ Genauigkeit ist etwas anderes. Selektivität fragt, ob **andere Stoffe** das Signal verfälschen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wodurch ist die AAS so selektiv?",
+     "a": "Die Hohlkatodenlampe sendet nur die schmalen Linien **eines** Elements. Andere Elemente absorbieren dort praktisch nicht."
+    }
+   ],
+   "info": "Lehrbuch"
+  },
+  {
+   "id": "MG405",
+   "gruppe": "Allgemein",
+   "frage": "Definiere: Untergrund und Rauschen",
+   "antwort": "Der Untergrund ist das Signal, das man **auch ohne Analyten** misst (Blindwert). Das Rauschen ist die **zufällige Schwankung** dieses Signals, angegeben als Standardabweichung σ.\n\nEinen konstanten Untergrund kann man **abziehen**, das Rauschen nicht. Deshalb bestimmt das Rauschen die Nachweisgrenze.",
+   "pflicht": [
+    "Untergrund: Signal ohne Analyt",
+    "Rauschen: zufällige Schwankung, σ"
+   ],
+   "fehler": [
+    "„Untergrund und Rauschen sind dasselbe.“ In I₀ + 3σ stehen beide getrennt: I₀ ist der Untergrund, σ das Rauschen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Definiere das Signal/Rausch-Verhältnis.",
+     "a": "Signal des Analyten (Messsignal minus Untergrund) geteilt durch die Standardabweichung σ des Untergrunds. Ein großes Verhältnis bedeutet eine kleine, also gute Nachweisgrenze."
+    }
+   ],
+   "info": "Lehrbuch · steckt in I₀ + 3σ"
+  },
+  {
+   "id": "MG406",
+   "gruppe": "Allgemein",
+   "frage": "Definiere: linearer Bereich der Kalibriergeraden",
+   "antwort": "Der lineare Bereich ist der **Konzentrationsbereich**, in dem das Messsignal **proportional zur Konzentration** des Analyten ist.\n\nNur dort darf man mit der Geradengleichung auswerten. Nach oben endet er, wenn die Kurve abflacht, zum Beispiel durch Selbstabsorption (ICP-OES) oder zu hohe Konzentration (Lambert-Beer).",
+   "pflicht": [
+    "Konzentrationsbereich",
+    "Signal proportional zur Konzentration"
+   ],
+   "fehler": [
+    "„Die radiale Messung hat den größeren Messbereich.“ Schreibe **linearer Bereich der Kalibriergeraden**. „Messbereich“ kann auch den Ausschnitt des Plasmas meinen."
+   ],
+   "info": "volle Punkte WiSe 23/24 (ICP-OES)"
+  },
+  {
+   "id": "MG407",
+   "gruppe": "Allgemein",
+   "frage": "Definiere: Matrix und Matrixeffekt",
+   "antwort": "Die Matrix sind **alle Bestandteile der Probe außer dem Analyten**. Ein Matrixeffekt liegt vor, wenn sie das **Signal des Analyten beeinflussen**.\n\nAbhilfe: **Standardaddition**. Man setzt der Probe bekannte Mengen des Analyten zu. Dann liegen Probe und Standard in derselben Matrix.",
+   "pflicht": [
+    "alles außer dem Analyten",
+    "Einfluss auf das Analytsignal"
+   ],
+   "fehler": [
+    "„Die Matrix ist das Lösungsmittel.“ Das ist nur ein Teil. Auch Salze, Säuren und andere Elemente gehören dazu."
+   ],
+   "info": "Folie AES (17)"
+  },
+  {
+   "id": "MG408",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Definiere: Extinktion",
+   "antwort": "Die Extinktion ist der **dekadische Logarithmus des Verhältnisses von eingestrahlter zu durchgelassener Intensität**.\n\n$$E = \\lg\\frac{I_0}{I} = \\varepsilon\\cdot c\\cdot d$$\n\nSie hat **keine Einheit** und ist proportional zur Konzentration (Lambert-Beer). I₀ misst man mit der **Referenz**, I mit der Probe.",
+   "pflicht": [
+    "Logarithmus",
+    "I₀ durch I (nicht umgekehrt)",
+    "proportional zu c"
+   ],
+   "fehler": [
+    "„Die Extinktion ist das absorbierte Licht.“ Das ist der **Absorptionsgrad** 1 − T. Er ist nicht proportional zur Konzentration."
+   ],
+   "nachfragen": [
+    {
+     "f": "Auf einer anderen Folie steht ln statt lg. Was gilt?",
+     "a": "Auf Folie UV-Vis-2 (10) steht lg, auf (11) und in der AAS steht ln. Mit den üblichen Werten für ε in L/(mol·cm) rechnest du mit **lg**. E ist in beiden Fällen proportional zu c, nur der Zahlenwert von ε unterscheidet sich um den Faktor 2,303."
+    }
+   ],
+   "info": "Folie UV-Vis-2 (10)"
+  },
+  {
+   "id": "MG409",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Definiere: Transmission (Transmissionsgrad)",
+   "antwort": "Die Transmission ist der **Anteil der eingestrahlten Intensität, der durch die Probe hindurchgeht**.\n\n$$T = \\frac{I}{I_0} \\le 1 = 100\\,\\% \\qquad E = -\\lg T$$\n\nSie fällt **exponentiell** mit der Konzentration.",
+   "pflicht": [
+    "I/I₀",
+    "Anteil, höchstens 1 (100 %)"
+   ],
+   "fehler": [
+    "„T = 1 − E.“ Richtig ist E = −lg T. Und 1 − T ist der Absorptionsgrad, nicht die Extinktion."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie groß ist E bei T = 1 %?",
+     "a": "E = −lg 0,01 = 2."
+    }
+   ],
+   "info": "Folie UV-Vis-2 (10)"
+  },
+  {
+   "id": "MG410",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Definiere: molarer Extinktionskoeffizient ε",
+   "antwort": "ε ist der **stoffspezifische, von der Wellenlänge abhängige Faktor** zwischen der Extinktion und dem Produkt aus Konzentration und Schichtdicke.\n\n$$\\varepsilon(\\lambda) = \\frac{E(\\lambda)}{c\\cdot d}$$\n\nEinheit: L/(mol·cm). Großes ε heißt: Der Stoff absorbiert bei dieser Wellenlänge stark.",
+   "pflicht": [
+    "stoffspezifisch",
+    "abhängig von der Wellenlänge",
+    "Einheit L/(mol·cm)"
+   ],
+   "fehler": [
+    "„ε ist eine Stoffkonstante.“ Ohne die **Wellenlänge** ist das unvollständig. Derselbe Stoff hat bei 400 nm ein anderes ε als bei 500 nm."
+   ],
+   "info": "Folie UV-Vis-2 (11)"
+  },
+  {
+   "id": "MG411",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Definiere: Auflösung eines Monochromators",
+   "antwort": "Die Auflösung gibt an, welchen **kleinsten Wellenlängenunterschied Δλ** zwei benachbarte Linien haben dürfen, damit man sie noch als **getrennt** erkennt, bezogen auf die Wellenlänge λ.\n\n$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N$$\n\nn: Beugungsordnung, N: Zahl der **beleuchteten** Gitterstriche. Großes R = kleines Δλ = gute Auflösung.",
+   "pflicht": [
+    "kleinster Wellenlängenunterschied",
+    "zwei Linien noch getrennt erkennbar",
+    "λ/Δλ = n·N, Größen benannt"
+   ],
+   "fehler": [
+    "„Auflösung ist, wie weit zwei Linien auseinanderliegen.“ Das ist die **Dispersion**."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum hat das Echelle-Gitter trotz weniger Striche die größere Auflösung?",
+     "a": "Weil es in sehr hoher Beugungsordnung arbeitet (n ≈ 75 bei 300 nm statt n = 1). Im Produkt n·N überwiegt das große n."
+    }
+   ],
+   "info": "WiSe 25/26 · Folie AES (10)"
+  },
+  {
+   "id": "MG412",
+   "gruppe": "UV/Vis, Monochromator",
+   "frage": "Definiere: lineare Dispersion",
+   "antwort": "Die lineare Dispersion gibt an, **wie weit zwei benachbarte Wellenlängen am Austrittsspalt räumlich auseinanderliegen**.\n\nAngegeben wird meist der Kehrwert, die **reziproke Lineardispersion** in nm/mm: Wie viele nm passen auf 1 mm? Echelette 1,6 nm/mm, Echelle 0,15 nm/mm.\n\n**Kleine** reziproke Lineardispersion = weit aufgefächert.",
+   "pflicht": [
+    "räumlicher Abstand am Austrittsspalt",
+    "reziprok in nm/mm, klein ist gut"
+   ],
+   "fehler": [
+    "„Hohe Dispersion heißt hohe Auflösung.“ Nicht automatisch: Wenn die Linien selbst breit abgebildet werden, überlappen sie trotz großem Abstand."
+   ],
+   "info": "Werte: Folie AES (10) · Lehrbuch"
+  },
+  {
+   "id": "MG413",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Definiere: Resonanzlinie",
+   "antwort": "Die Resonanzlinie ist die Spektrallinie des Übergangs zwischen dem **Grundzustand** und dem **ersten angeregten Zustand** eines Atoms.\n\nSie ist meist die stärkste Absorptionslinie, weil fast alle Atome im Grundzustand sind. Die Hohlkatodenlampe sendet genau diese Linie aus.",
+   "pflicht": [
+    "Grundzustand",
+    "erster angeregter Zustand"
+   ],
+   "fehler": [
+    "„Die Linie, die der Analyt absorbiert.“ Er hat mehrere. Entscheidend ist, **zwischen welchen Zuständen** der Übergang liegt."
+   ],
+   "info": "Folien AAS-1 (7) und AAS-2 (10)"
+  },
+  {
+   "id": "MG414",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Wie formulierst du die Anforderung „schmale Linie“ an die Strahlungsquelle der AAS?",
+   "antwort": "Die **Emissionslinie der Quelle** muss **schmaler sein als die Absorptionslinie des Analyten** im Atomisator und bei **derselben Wellenlänge** liegen.\n\nNur dann kann das gesamte Licht der Linie absorbiert werden, die Strahlung ist praktisch monochromatisch, und das **Lambert-Beersche Gesetz** gilt.",
+   "pflicht": [
+    "Emissionslinie der Quelle",
+    "schmaler **als** die Absorptionslinie des Analyten",
+    "gleiche Wellenlänge",
+    "Lambert-Beer gilt"
+   ],
+   "fehler": [
+    "„Die Lampe sendet schmale Emissionslinien aus.“ Korrekturkommentar in einer echten Klausur: **„als was?“**. Ohne Vergleich ist „schmal“ leer."
+   ],
+   "info": "Korrektur WiSe 25/26: „als was?“"
+  },
+  {
+   "id": "MG415",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Definiere: Stoßanregung",
+   "antwort": "Stoßanregung heißt, dass ein Atom seine Anregungsenergie durch den **Stoß mit einem schnellen Teilchen** (Ion oder Elektron) bekommt, das im **elektrischen Feld** beschleunigt wurde.\n\nIn der Hohlkatodenlampe sind das Ar⁺-Ionen und Elektronen. Das Gas bleibt dabei relativ **kühl**, deshalb bleiben die Linien schmal.",
+   "pflicht": [
+    "Stoß mit beschleunigten Teilchen",
+    "nicht thermisch, Temperatur bleibt niedrig"
+   ],
+   "fehler": [
+    "„In der Hohlkatodenlampe wird thermisch angeregt.“ Thermisch heißt durch hohe Temperatur, wie in Flamme und Plasma. Dann wären die Linien breit."
+   ],
+   "info": "Folie AAS-1 (10)"
+  },
+  {
+   "id": "MG416",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Definiere: Dopplerverbreiterung",
+   "antwort": "Dopplerverbreiterung ist die Verbreiterung einer Spektrallinie, weil sich die Atome durch ihre **Wärmebewegung** mit verschiedenen Geschwindigkeiten **auf den Beobachter zu und von ihm weg** bewegen.\n\nSie wächst mit der **Temperatur** (mit √T) und ist bei leichten Atomen größer. Dazu kommt bei hohem Druck die **Druckverbreiterung** durch Stöße.",
+   "pflicht": [
+    "Wärmebewegung der Atome",
+    "wächst mit der Temperatur"
+   ],
+   "fehler": [
+    "„Die Linien im Plasma sind breit, weil die Temperatur schwankt.“ So begründet gab es in einer korrigierten Klausur nur 1 von 2 Punkten. Schwankungen machen **Rauschen**, die hohe Temperatur macht die **Breite**."
+   ],
+   "info": "Lehrbuch · Plasma-Frage 4×"
+  },
+  {
+   "id": "MG417",
+   "gruppe": "Atomspektrometrie",
+   "frage": "Definiere: Selbstabsorption",
+   "antwort": "Selbstabsorption heißt, dass die vom Analyten ausgesandte Strahlung von **Atomen desselben Elements im Grundzustand** wieder absorbiert wird, bevor sie den Detektor erreicht.\n\nDas passiert vor allem in den **kühleren Randzonen** des Plasmas und bei **hoher Konzentration**. Folge: Die Kalibrierkurve flacht ab, der lineare Bereich wird kleiner. Bei axialer Beobachtung ist der Effekt stärker.",
+   "pflicht": [
+    "Atome desselben Elements",
+    "Grundzustand, kühlere Zone",
+    "Kalibrierkurve flacht ab"
+   ],
+   "fehler": [
+    "„Das Plasma absorbiert einen Teil des Lichts.“ Es fehlt, **wer** absorbiert: Grundzustandsatome des Analyten selbst."
+   ],
+   "info": "Lehrbuch · axial/radial 2×"
+  },
+  {
+   "id": "MG418",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: starker und schwacher Elektrolyt",
+   "antwort": "Ein starker Elektrolyt ist in Lösung **bei jeder Konzentration vollständig dissoziiert** (α = 1). Ein schwacher Elektrolyt ist **nur teilweise dissoziiert** (α < 1), und α **steigt beim Verdünnen**.\n\nStark: NaCl, HCl, NaOH (Kohlrausch-Gesetz). Schwach: Essigsäure, NH₃ (Ostwaldsches Verdünnungsgesetz).",
+   "pflicht": [
+    "vollständig gegen teilweise dissoziiert",
+    "Dissoziationsgrad α",
+    "α hängt beim schwachen von c ab"
+   ],
+   "fehler": [
+    "„Starke Elektrolyte leiten gut, schwache schlecht.“ Das ist nur eine Folge. Die Definition geht über den **Dissoziationsgrad**."
+   ],
+   "info": "so voll gewertet in WiSe 23/24"
+  },
+  {
+   "id": "MG419",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Dissoziationsgrad α",
+   "antwort": "Der Dissoziationsgrad ist der **Anteil der gelösten Formeleinheiten, der in Ionen zerfallen ist**.\n\n$$\\alpha = \\frac{c(\\mathrm{dissoziiert})}{c(\\mathrm{gesamt})} = \\frac{\\Lambda}{\\Lambda_\\infty}$$\n\nEr liegt zwischen 0 und 1. Die Gleichung mit Λ/Λ∞ gilt nur für **schwache** Elektrolyte.",
+   "pflicht": [
+    "Anteil",
+    "dissoziiert geteilt durch gesamt",
+    "α = Λ/Λ∞ (schwache Elektrolyte)"
+   ],
+   "fehler": [
+    "„α ist die Zahl der Ionen.“ Es ist ein **Verhältnis** ohne Einheit. Verdünnt man, steigt α, obwohl die Ionenkonzentration sinkt."
+   ],
+   "info": "Folie Elektroanalytik-2 (15)"
+  },
+  {
+   "id": "MG420",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Äquivalentleitfähigkeit Λ",
+   "antwort": "Die Äquivalentleitfähigkeit ist die **spezifische Leitfähigkeit κ, bezogen auf die Konzentration und die Ladung** der Ionen.\n\n$$\\Lambda = \\frac{\\kappa}{c\\cdot z}$$\n\nEinheit: S·cm²/mol. Mit κ in S/cm und c in mol/L kommt der Faktor 1000 cm³/L dazu.",
+   "pflicht": [
+    "spezifische Leitfähigkeit κ",
+    "geteilt durch c und z",
+    "Einheit S·cm²/mol"
+   ],
+   "fehler": [
+    "„Λ ist die Leitfähigkeit der Lösung.“ Das ist κ. Beim Verdünnen **sinkt** κ, aber Λ **steigt**."
+   ],
+   "info": "Folie Elektroanalytik-2 (12, 14)"
+  },
+  {
+   "id": "MG421",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Grenzleitfähigkeit Λ∞",
+   "antwort": "Die Grenzleitfähigkeit ist die Äquivalentleitfähigkeit **bei unendlicher Verdünnung**, also der Grenzwert von Λ **für c gegen null**.\n\n$$\\Lambda_\\infty = \\lim_{c\\to0}\\Lambda$$\n\nDort beeinflussen sich die Ionen nicht mehr. Λ∞ ist deshalb die **Summe der Werte von Kation und Anion**.",
+   "pflicht": [
+    "unendliche Verdünnung, c → 0",
+    "keine Wechselwirkung zwischen den Ionen",
+    "Summe der Ionenwerte"
+   ],
+   "fehler": [
+    "„Bei c = 0 leitet die Lösung am besten.“ Für c → 0 geht **κ gegen null**. Nur Λ, die Leitfähigkeit pro Mol Ladung, erreicht ihren größten Wert."
+   ],
+   "info": "Folie Elektroanalytik-2 (13, 14)"
+  },
+  {
+   "id": "MG422",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Zersetzungsspannung",
+   "antwort": "Die Zersetzungsspannung ist die **kleinste angelegte Spannung, ab der eine dauerhafte Elektrolyse** mit deutlich ansteigendem Strom abläuft.\n\nSie entspricht der größten **Polarisationsspannung**, die sich durch die abgeschiedenen Stoffe aufbaut und der angelegten Spannung entgegenwirkt:\n\n$$U_Z = E_\\mathrm{Anode} - E_\\mathrm{Katode}$$\n\nIn der Praxis kommen die **Überspannungen** dazu.",
+   "pflicht": [
+    "kleinste Spannung",
+    "dauerhafte Elektrolyse, Strom steigt an",
+    "E(Anode) − E(Katode)"
+   ],
+   "fehler": [
+    "„Die Spannung, ab der Strom fließt.“ Auch darunter fließt ein sehr kleiner Strom (**Polarisationsstrom**)."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist die Polarisationsspannung?",
+     "a": "Unterhalb der Zersetzungsspannung scheiden sich Spuren ab, z. B. Cu und O₂. Beide bilden eine galvanische Zelle, deren Spannung der angelegten **entgegengesetzt** ist."
+    }
+   ],
+   "info": "Folie Elektroanalytik-1 (13, 14)"
+  },
+  {
+   "id": "MG423",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Überspannung η",
+   "antwort": "Die Überspannung ist die Differenz zwischen dem Potential, das für die Abscheidung **tatsächlich nötig** ist, und dem **Gleichgewichtspotential nach Nernst**.\n\nUrsache ist eine **gehemmte Elektrodenreaktion**, vor allem bei Gasen. Sie hängt ab von **Elektrodenmaterial, Oberfläche, Stromdichte und Temperatur**. H₂ an platiniertem Pt: 0 V, an Hg: 0,78 V.",
+   "pflicht": [
+    "Differenz zum Nernst-Potential",
+    "gehemmte Elektrodenreaktion",
+    "abhängig vom Elektrodenmaterial"
+   ],
+   "fehler": [
+    "„Überspannung heißt, es liegt zu viel Spannung an.“ Sie ist keine Fehlbedienung, sondern eine Eigenschaft von Reaktion **und** Elektrode."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum ist sie für die Analytik nützlich?",
+     "a": "Durch die hohe Überspannung von H₂ an Zn oder Hg entsteht kein Wasserstoff. So lassen sich auch **unedle Metalle** aus wässriger Lösung abscheiden."
+    }
+   ],
+   "info": "Lehrbuch · Folie Elektro-1 (17)"
+  },
+  {
+   "id": "MG424",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Stromausbeute",
+   "antwort": "Die Stromausbeute ist der **Anteil der geflossenen Ladung, der für die gewünschte Elektrodenreaktion verbraucht wird**.\n\nCoulometrie setzt **100 % Stromausbeute** voraus: Nur die zu bestimmende Komponente darf Elektronen aufnehmen oder abgeben. Entsteht nebenbei Gas, findet man **zu viel** (Überbestimmung).",
+   "pflicht": [
+    "Anteil der Ladung",
+    "nur für die gewünschte Reaktion",
+    "Coulometrie: 100 %"
+   ],
+   "fehler": [
+    "„100 % Stromausbeute heißt, der Analyt ist vollständig umgesetzt.“ Das ist der **Umsatz**. Die Stromausbeute fragt, ob jedes Elektron beim richtigen Stoff gelandet ist."
+   ],
+   "info": "Folie Elektroanalytik-2 (2)"
+  },
+  {
+   "id": "MG425",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Nernstsche Diffusionsschicht",
+   "antwort": "Die Nernstsche Diffusionsschicht ist die Flüssigkeitsschicht **direkt an der Elektrode**, in der der Analyt **nur durch Diffusion** transportiert wird und seine **Konzentration zur Elektrode hin abfällt**.\n\nIhre Dicke heißt δ. **Rühren** macht sie dünner, dann kommt der Analyt schneller zur Elektrode und der Strom wird größer.",
+   "pflicht": [
+    "an der Elektrode",
+    "Transport nur durch Diffusion",
+    "Konzentrationsgefälle",
+    "Dicke δ, Rühren verkleinert sie"
+   ],
+   "fehler": [
+    "„Die geladene Schicht an der Elektrode.“ Das ist die **Helmholtz-Schicht** (1 bis 10 nm). Die Diffusionsschicht ist viel dicker, ohne starkes Rühren um 100 µm."
+   ],
+   "info": "Folie Elektroanalytik-2 (3, 6)"
+  },
+  {
+   "id": "MG426",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Diffusionsgrenzstrom",
+   "antwort": "Der Diffusionsgrenzstrom ist der **größte Strom, den ein Stoff liefern kann**, weil jedes Teilchen, das durch **Diffusion** zur Elektrode kommt, dort **sofort umgesetzt** wird.\n\nDie Konzentration direkt an der Elektrode ist dann null. Mehr Spannung bringt nicht mehr Strom, die Kurve wird waagerecht. Er ist **proportional zur Konzentration** in der Lösung und wird als **Stufenhöhe** ab dem Grundstrom gemessen.",
+   "pflicht": [
+    "durch Diffusion begrenzt",
+    "proportional zur Konzentration",
+    "Stufenhöhe ab dem Grundstrom"
+   ],
+   "fehler": [
+    "„Der höchste Strom im Polarogramm.“ Bei mehreren Stufen zählt nur die **eigene** Stufe, und der Grundstrom gehört nicht dazu."
+   ],
+   "info": "Folie Elektroanalytik-2 (6, 7)"
+  },
+  {
+   "id": "MG427",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Halbstufenpotential",
+   "antwort": "Das Halbstufenpotential ist das Potential, bei dem der Strom die **Hälfte der Stufenhöhe** (des Diffusionsgrenzstroms) erreicht.\n\nEs ist **charakteristisch für den Stoff** und **unabhängig von seiner Konzentration**. Damit identifiziert man den Analyten (qualitativ).",
+   "pflicht": [
+    "halbe Stufenhöhe",
+    "stoffspezifisch, qualitativ",
+    "unabhängig von der Konzentration"
+   ],
+   "fehler": [
+    "„Das Potential, ab dem Strom fließt.“ Der Beginn der Stufe ist schlecht abzulesen und verschiebt sich mit der Konzentration. Gemeint ist die **halbe Höhe**."
+   ],
+   "info": "Folie Elektroanalytik-2 (7)"
+  },
+  {
+   "id": "MG428",
+   "gruppe": "Elektroanalytik",
+   "frage": "Definiere: Äquivalenzpunkt und Endpunkt",
+   "antwort": "Am Äquivalenzpunkt ist **genau die Stoffmenge Maßlösung zugegeben, die nach der Reaktionsgleichung** zum Analyten passt. Der Endpunkt ist der Punkt, den die **Indikation anzeigt**.\n\nBeide sollen möglichst zusammenfallen. Bei Leitfähigkeit, Extinktion oder Strom ist der Endpunkt der **Schnittpunkt der beiden Geraden**.",
+   "pflicht": [
+    "stöchiometrisch passende Stoffmenge",
+    "Endpunkt = durch die Messung angezeigt"
+   ],
+   "fehler": [
+    "„Der Äquivalenzpunkt ist das Minimum der Kurve.“ Das stimmt nur manchmal. Steigt L schon vorher an, gibt es kein Minimum, nur einen **Knick**."
+   ],
+   "info": "Lehrbuch"
+  },
+  {
+   "id": "MG429",
+   "gruppe": "Chromatographie, BET",
+   "frage": "Definiere: Monoschichtkapazität",
+   "antwort": "Die Monoschichtkapazität ist die **Gasmenge, die nötig ist, um die gesamte Oberfläche mit genau einer Moleküllage** zu bedecken.\n\nAngegeben als Volumen V(m) oder Stoffmenge n(m). Man erhält sie aus der BET-Geraden, $V_m = 1/(\\text{Steigung} + \\text{Achsenabschnitt})$. Daraus folgt die Oberfläche:\n\n$$A = n_m\\cdot N_A\\cdot\\sigma$$",
+   "pflicht": [
+    "genau eine Moleküllage",
+    "gesamte Oberfläche",
+    "aus der BET-Geraden, 0,05 < p/p₀ < 0,35"
+   ],
+   "fehler": [
+    "„Die größte Menge, die adsorbiert werden kann.“ Bei Physisorption folgen weitere Schichten und gefüllte Poren, es passt also viel mehr darauf."
+   ],
+   "info": "BET 3× · Folie Chrom.-1 (7)"
+  },
+  {
+   "id": "MG430",
+   "gruppe": "Chromatographie, BET",
+   "frage": "Definiere: Kapillarkondensation",
+   "antwort": "Kapillarkondensation heißt, dass ein Gas in **engen Poren** schon **unterhalb seines Sättigungsdampfdrucks** (p/p₀ < 1) flüssig wird.\n\nGrund ist der **gekrümmte Meniskus**: Über ihm ist der Dampfdruck kleiner. In **Mesoporen (2 bis 50 nm)** füllen und leeren sich die Poren bei verschiedenem Druck, das ergibt die **Hysterese**. Sie liefert Porengröße, Porengrößenverteilung und Porenform.",
+   "pflicht": [
+    "Verflüssigung bei p/p₀ < 1",
+    "enge Poren, gekrümmter Meniskus",
+    "Mesoporen 2–50 nm, Hysterese"
+   ],
+   "fehler": [
+    "„Bei hohem Druck kondensiert das Gas.“ Es fehlt das Besondere: Es kondensiert **früher** als über einer ebenen Fläche, weil die Poren so eng sind."
+   ],
+   "info": "Lehrbuch · Hysterese 3× gefragt"
+  },
+  {
+   "id": "MG431",
+   "gruppe": "Chromatographie, BET",
+   "frage": "Definiere: Retentionszeit",
+   "antwort": "Die Retentionszeit ist die Zeit, die ein Stoff **von der Injektion bis zur Detektion** (Peakmaximum) braucht, um durch die Säule zu wandern.\n\nSie hängt vom Stoff, der stationären Phase, der Temperatur und der Fließgeschwindigkeit ab. Unter gleichen Bedingungen ist sie charakteristisch für den Stoff (**qualitativ**).",
+   "pflicht": [
+    "von der Injektion bis zur Detektion",
+    "Weg durch die Säule"
+   ],
+   "fehler": [
+    "„Die Zeit, die der Stoff an der stationären Phase hängt.“ Das ist nur t(R) − t₀. Die **Totzeit** t₀, die jeder Stoff in der mobilen Phase verbringt, gehört zur Retentionszeit dazu."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist die Totzeit?",
+     "a": "Die Durchlaufzeit eines Stoffs, der **nicht** mit der stationären Phase wechselwirkt, also die Zeit der mobilen Phase."
+    },
+    {
+     "f": "Und Retention?",
+     "a": "Die Verzögerung eines Stoffs durch Wechselwirkung mit der stationären Phase."
+    }
+   ],
+   "info": "Folie Chromatographie-2 (7)"
+  },
+  {
+   "id": "MG432",
+   "gruppe": "Chromatographie, BET",
+   "frage": "Definiere: Trennstufenhöhe (theoretische Bodenhöhe H)",
+   "antwort": "Die theoretische Bodenhöhe H ist die **Länge des Säulenabschnitts, in dem sich einmal das Gleichgewicht** zwischen mobiler und stationärer Phase einstellt. **Je kleiner H, desto besser die Trennleistung.**\n\n$$H = \\frac{L}{N}$$\n\nL: Säulenlänge, N: Zahl der theoretischen Böden. Die Böden sind ein **Denkmodell**, es gibt sie in der Säule nicht wirklich.",
+   "pflicht": [
+    "theoretische Bodenhöhe",
+    "einmal Gleichgewicht zwischen den Phasen",
+    "klein = gute Trennleistung"
+   ],
+   "fehler": [
+    "„Das Maß für die Trennleistung ist die Bodenhöhe.“ Fast gut, aber es fehlt die Richtung: **klein** ist gut."
+   ],
+   "info": "2× voll gewertet · Chrom.-3 (10)"
+  },
+  {
+   "id": "MG433",
+   "gruppe": "Chromatographie, BET",
+   "frage": "Definiere: chromatographische Auflösung R(S)",
+   "antwort": "Die Auflösung ist der **Abstand zweier benachbarter Peaks, bezogen auf ihre mittlere Basisbreite**.\n\n$$R_S = \\frac{2\\,(t_{R2} - t_{R1})}{w_1 + w_2}$$\n\nAb **R(S) = 1,5** sind die Peaks bis zur Basislinie getrennt. R(S) wächst mit √N, also mit der Wurzel der Säulenlänge.",
+   "pflicht": [
+    "Abstand der Peakmaxima",
+    "bezogen auf die Peakbreite",
+    "1,5 = Basislinientrennung"
+   ],
+   "fehler": [
+    "„Die Auflösung ist der Abstand der Peaks.“ Ohne die **Breite** sagt der Abstand nichts: Breite Peaks überlappen auch bei großem Abstand."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was unterscheidet sie von der Auflösung eines Monochromators?",
+     "a": "Beim Monochromator geht es um zwei **Wellenlängen** (λ/Δλ = n·N), hier um zwei **Peaks in der Zeit**. Die Idee ist dieselbe: Sind zwei Signale noch getrennt zu erkennen?"
+    }
+   ],
+   "info": "Lehrbuch"
+  },
+  {
+   "id": "MG434",
+   "gruppe": "Thermoanalyse",
+   "frage": "Definiere: Thermogravimetrie und Differenzthermoanalyse",
+   "antwort": "**TG:** Man misst die **Massenänderung** einer Probe während eines vorgegebenen **Temperatur-Zeit-Programms** in definierter Atmosphäre.\n\n**DTA:** Man misst die **Temperaturdifferenz zwischen Probe und Vergleichsprobe**, die beide dasselbe Temperaturprogramm durchlaufen.\n\nTG geht nur, wenn die Probe **Materie** mit der Umgebung austauscht. DTA geht, wenn sie **Wärme** austauscht. Schmelzen sieht man deshalb nur in der DTA.",
+   "pflicht": [
+    "TG: Massenänderung",
+    "DTA: Temperaturdifferenz zur Vergleichsprobe",
+    "vorgegebenes Temperatur-Zeit-Programm"
+   ],
+   "fehler": [
+    "„Die DTA misst die Wärme.“ Gemessen wird eine **Temperaturdifferenz**. Den Wärmestrom misst die DSC."
+   ],
+   "info": "Folien Thermoanalyse (6, 9)"
+  },
+  {
+   "id": "MG435",
+   "gruppe": "Röntgenfluoreszenz",
+   "frage": "Definiere: Fluoreszenzausbeute",
+   "antwort": "Die Fluoreszenzausbeute ist der **Anteil der Atome mit einer Lücke in einer inneren Schale**, die beim Auffüllen der Lücke ein **Röntgenphoton** aussenden statt ein **Auger-Elektron**.\n\nSie **steigt mit der Ordnungszahl**. Bei leichten Elementen überwiegt der **Auger-Effekt**. Das ist einer der zwei Gründe, warum sich die RFA im Wesentlichen für Z > 10 eignet. Der andere: Ihre weiche Strahlung wird stark **absorbiert**.",
+   "pflicht": [
+    "Röntgenphoton statt Auger-Elektron",
+    "Anteil",
+    "steigt mit der Ordnungszahl Z"
+   ],
+   "fehler": [
+    "„Leichte Elemente geben keine Röntgenstrahlung ab.“ Sie tun es, aber **selten**. Meist geht die Energie auf ein Auger-Elektron über."
+   ],
+   "info": "Folien RFA (11, 12) · WiSe 25/26"
+  }
+ ]
+}

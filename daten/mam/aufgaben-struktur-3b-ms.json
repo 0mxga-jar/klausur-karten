@@ -502,6 +502,246 @@
        "text": "**Punkte** (nach dem Muster der letzten Klausuren geschätzt): a) je Zuordnung 0,5 P, b) je Mechanismus 0,5 P, c) etwa 1,5 P.\n\nBei Br-Verbindungen rechnest du immer mit **einem** Isotop durch, am einfachsten mit ⁷⁹Br: 226 → 198, nicht 228 → 198."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Drei Stoffe, unruhig: N, Br oder Cl?",
+     "aufgabe": "Gegeben sind die EI-Massenspektren der drei gezeigten Verbindungen. Sie sind so unruhig wie in der echten Klausur: Beschriftet sind nur die Signale, um die es geht. Die vielen kleinen Signale ohne Zahl musst du nicht erklären. (Intensitäten modelliert)\n\n![Strukturformeln der Verbindungen 1 bis 3](img/struktur-3b-mol-u1.svg)\n\n![Unruhige EI-Spektren A, B, C](img/struktur-3b-spek-u1.svg)\n\na) Ordne die Spektren A, B und C den Verbindungen 1, 2 und 3 zu.\n\nb) Wie heißt der Mechanismus, der das jeweilige Ion erklärt? Gib auch das abgespaltene Neutralteilchen an.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 156 | … | … |\n| B | 91 | … | … |\n| C | 128 | … | … |\n| C | 85 | … | … |\n\nc) Zeichne den stufenförmigen Mechanismus m/z 212 → m/z 128 (Spektrum C) einschließlich der Neutralteilchen. Halbe Pfeile für ein Elektron, ganze Pfeile für ein Elektronenpaar. Kennzeichne eindeutig, wo Ladung und ungepaartes Elektron sitzen.\n\nd) Gib zu jedem Spektrum **eine** Sekundärfragmentierung an (m/z → m/z und Summenformel des Neutralteilchens).",
+     "ergebnis": "a) A = 3 (*N*,*N*-Dipentylbutan-1-amin), B = 2 ((4-Brombutyl)benzol), C = 1 (Pentansäure-4-chlorphenylester).\n\nb) A 156: α-Spaltung (− C₄H₉•); B 91: Benzylspaltung (− C₃H₆Br•); C 128: McLafferty-Umlagerung bei Aromaten (− C₅H₈O); C 85: α-Spaltung (− C₆H₄ClO•).\n\n![Mechanismus m/z 212 → m/z 128 (Spektrum C)](img/struktur-3b-mech-N1.svg)\n\nd) A: 156 → 100 (− C₄H₈); B: 91 → 65 (− C₂H₂); C: 85 → 57 (− CO).",
+     "loesung": [
+      {
+       "titel": "a) Erst M ausrechnen, dann den rechten Rand ansehen",
+       "text": "Mit ³⁵Cl und ⁷⁹Br gerechnet:\n\n|  | Formel | M | Hinweis |\n|---|---|---|---|\n| 1 | C₁₁H₁₃ClO₂ | 212 | gerade und M+2 = 32 % |\n| 2 | C₁₀H₁₃Br | 212 | gerade und M+2 = 97 % |\n| 3 | C₁₄H₃₁N | 213 | ungerade: N |\n\nRechne zuerst M für jede Verbindung aus und suche dann am **rechten Rand** der Spektren.\n\n- **213 ist ungerade:** ungerade Zahl an N. Nur das Amin passt, also **A = *N*,*N*-Dipentylbutan-1-amin**.\n- **212 und 214 gleich hoch:** ein Br. Also **B = (4-Brombutyl)benzol**.\n- **212 sehr klein, kein auffälliger Partner:** Bei 7 % Höhe ist das Signal 214 (ein Drittel davon) kaum zu sehen. Das Cl erkennst du hier sicherer am Fragment: 128 und 130 im Verhältnis 3 : 1. Also **C = Pentansäure-4-chlorphenylester**."
+      },
+      {
+       "titel": "a) Mit Fragmenten absichern",
+       "text": "Eine Zuordnung nur über M ist schnell, aber prüfe jede mit **einem** Fragment:\n\n- Amin: größter Rest geht ab, 213 − 57 (•C₄H₉) = **156**, höchstes Signal in A.\n- Alkylbenzol: Benzylspaltung **91**, höchstes Signal in B, ohne Br-Partner bei 93.\n- Arylester: Phenol-Ion mit Cl am Ring **128/130** und Acylium-Ion **85** (Säurerest C₄H₉CO)."
+      },
+      {
+       "titel": "b) Differenz rechnen, Mechanismus benennen",
+       "text": "Rechne zuerst immer die Differenz aus. Sie sagt dir, was abgegangen ist:\n\n- **A, m/z 156:** 213 − 156 = 57 u = C₄H₉•. •C₄H₉ geht aus einer Pentylkette ab. Das Molekül hat zwei Pentylketten und eine Butylkette. Die Butylkette liefert 170 (− •C₃H₇).\n- **B, m/z 91:** 212 − 91 = 121 u = C₃H₆Br•. •C₃H₆Br geht ab, das Br ist mit weg.\n- **C, m/z 128:** 212 − 128 = 84 u = C₅H₈O. Propylketen (C₅H₈O, 84 u) geht ab, ein H wandert vorher in den Ring. Cl bleibt am Ring.\n- **C, m/z 85:** 212 − 85 = 127 u = C₆H₄ClO•. ClC₆H₄O• geht ab, übrig bleibt C₄H₉–C≡O⁺. **Nicht** C₆H₁₃⁺, denn eine Hexylgruppe gibt es hier nicht.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 156 | α-Spaltung | C₄H₉• |\n| B | 91 | Benzylspaltung | C₃H₆Br• |\n| C | 128 | McLafferty-Umlagerung bei Aromaten | C₅H₈O |\n| C | 85 | α-Spaltung | C₆H₄ClO• |"
+      },
+      {
+       "titel": "b) So sehen die Ionen aus",
+       "text": "Ladung und Punkt stehen immer an **einem** Atom.\n\n![Fragment-Ionen von Pentansäure-4-chlorphenylester](img/struktur-3b-ionen-N1.svg)\n\n![Fragment-Ionen von (4-Brombutyl)benzol](img/struktur-3b-ionen-N2.svg)\n\n![Fragment-Ionen von N,N-Dipentylbutan-1-amin](img/struktur-3b-ionen-N3.svg)"
+      },
+      {
+       "titel": "c) Mechanismus zeichnen",
+       "text": "Ungepaartes Elektron an das *ortho*-C, Plus an das C mit dem O (*ipso*-C). Sechsring zählen: *ortho*-C, *ipso*-C, O, C(=O), α-C, H.\n\n![Mechanismus m/z 212 → m/z 128 (Spektrum C)](img/struktur-3b-mech-N1.svg)\n\n**1. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am ortho-C geht in die neue Bindung ortho-C–H.\n- **2** (halb): ein Elektron der Bindung α-C–H kommt dazu, damit ist das neue Paar ortho-C–H komplett.\n- **3** (halb): das andere Elektron der Bindung α-C–H bleibt am α-C und ist dort das neue ungepaarte Elektron.\n\n**2. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am α-C macht aus Carbonyl-C–α-C eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung O–Carbonyl-C kommt dazu, damit ist das neue Paar Carbonyl-C–α-C komplett.\n- **3** (halb): das andere Elektron der Bindung O–Carbonyl-C bleibt am O und ist dort das neue ungepaarte Elektron.\n\nDas H kommt vom α-C der Säure, deshalb geht ein **Keten** ab und kein Alken."
+      },
+      {
+       "titel": "d) Sekundärfragmentierungen",
+       "text": "Gesucht ist ein Zerfall, bei dem **schon das Ausgangs-Ion ein Fragment** ist.\n\n| Spektrum | m/z → m/z | Neutral | Reaktion |\n|---|---|---|---|\n| A | 156 → 100 | C₄H₈ (56 u) | McLafferty am Pentyl oder Onium am Butyl |\n| B | 91 → 65 | C₂H₂ (26 u) | C₇H₇⁺ verliert Ethin |\n| C | 85 → 57 | CO (28 u) | Acylium verliert CO |\n\nBei 156 → 100 sind **zwei** Antworten richtig, denn beide Wege verlieren C₄H₈: Die Pentylkette verliert ein C weniger als sie hat (McLafferty von Onium-Ionen) oder die ganze Butylkette geht ab (Onium-Reaktion). Schreib einen Weg sauber hin."
+      },
+      {
+       "titel": "Was du ignorieren darfst",
+       "text": "In echten Spektren stehen 20 bis 40 Signale, gefragt sind vier oder fünf. Ein kleines Signal ohne Zahl ist kein Auftrag.\n\nIn A gehören 41, 43, 55, 57 und 70 zu kleinen Alkyl-Bruchstücken. In B sind 39, 51, 63, 77 und 104 Trümmer des Benzolrings und der Kette. Die 65 in C hat nichts mit einem Benzylrest zu tun, denn 91 fehlt dort."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte** (nach dem Muster der letzten Klausuren geschätzt): a) je Zuordnung 0,5 P, b) je Mechanismus 0,5 P, c) etwa 1,5 P, d) je Zeile 0,5 bis 1 P.\n\nDrei Stoffe, zwei davon mit M = 212, einer mit 213: Genau so war die letzte Klausur gebaut. Typischer Punktverlust war eine leere Zeile bei d). Das Acylium-Ion (hier 85) verliert CO, das ist immer einen Versuch wert."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Unruhig: 91/92 gegen 92/93 am Pyridin",
+     "aufgabe": "Gegeben sind die EI-Massenspektren der drei gezeigten Verbindungen. Sie sind so unruhig wie in der echten Klausur: Beschriftet sind nur die Signale, um die es geht. Die vielen kleinen Signale ohne Zahl musst du nicht erklären. (Intensitäten modelliert)\n\n![Strukturformeln der Verbindungen 1 bis 3](img/struktur-3b-mol-u2.svg)\n\n![Unruhige EI-Spektren A, B, C](img/struktur-3b-spek-u2.svg)\n\na) Ordne die Spektren A, B und C den Verbindungen 1, 2 und 3 zu.\n\nb) Wie heißt der Mechanismus, der das jeweilige Ion erklärt? Gib auch das abgespaltene Neutralteilchen an.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 119 | … | … |\n| A | 113 | … | … |\n| B | 93 | … | … |\n| C | 92 | … | … |\n| C | 91 | … | … |\n\nc) Zeichne den stufenförmigen Mechanismus m/z 149 → m/z 93 (Spektrum B) einschließlich der Neutralteilchen. Halbe Pfeile für ein Elektron, ganze Pfeile für ein Elektronenpaar. Kennzeichne eindeutig, wo Ladung und ungepaartes Elektron sitzen.\n\nd) Gib zu jedem Spektrum **eine** Sekundärfragmentierung an (m/z → m/z und Summenformel des Neutralteilchens).",
+     "ergebnis": "a) A = 2 (3-Chlorhexan-2,4-dion), B = 3 (4-Pentylpyridin), C = 1 (Pentylbenzol).\n\nb) A 119: α-Spaltung (− C₂H₅•); A 113: σ-Spaltung, heterolytisch (− Cl•); B 93: McLafferty-Umlagerung bei Aromaten (− C₄H₈); C 92: McLafferty-Umlagerung bei Aromaten (− C₄H₈); C 91: Benzylspaltung (− C₄H₉•).\n\n![Mechanismus m/z 149 → m/z 93 (Spektrum B)](img/struktur-3b-mech-N6.svg)\n\nd) A: 57 → 29 (− CO); B: 92 → 65 (− HCN); C: 91 → 65 (− C₂H₂).",
+     "loesung": [
+      {
+       "titel": "a) Erst M ausrechnen, dann den rechten Rand ansehen",
+       "text": "Mit ³⁵Cl und ⁷⁹Br gerechnet:\n\n|  | Formel | M | Hinweis |\n|---|---|---|---|\n| 1 | C₁₁H₁₆ | 148 | gerade |\n| 2 | C₆H₉ClO₂ | 148 | gerade und M+2 = 32 % |\n| 3 | C₁₀H₁₅N | 149 | ungerade: N |\n\n- **149 ist ungerade:** ein N, also **B = 4-Pentylpyridin**.\n- Zwei Stoffe haben M = 148. Bei 3-Chlorhexan-2,4-dion erwartest du einen Cl-Partner bei 150 (ein Drittel). In A ist 148 so klein, dass man den Partner kaum sieht. Sicherer ist das Fragment 119: Bei 121 steht ein Partner mit einem Drittel der Höhe: **A = 3-Chlorhexan-2,4-dion**.\n- Bleibt **C = Pentylbenzol**, M = 148 ohne Partner."
+      },
+      {
+       "titel": "a) Mit Fragmenten absichern",
+       "text": "Gegenprobe mit den Fragmenten:\n\n| | Pentylbenzol | 4-Pentylpyridin |\n|---|---|---|\n| Radikal •C₄H₉ geht ab | 148 − 57 = **91** | 149 − 57 = **92** |\n| But-1-en geht ab | 148 − 56 = **92** | 149 − 56 = **93** |\n\nGleiche Mechanismen, alles um 1 u verschoben, weil N statt CH im Ring sitzt (14 statt 13). Deshalb dreht sich auch die Regel um: Beim Pyridin ist das **Umlagerungs-Ion ungerade** (93) und das Radikalverlust-Ion gerade (92)."
+      },
+      {
+       "titel": "b) Differenz rechnen, Mechanismus benennen",
+       "text": "Rechne zuerst immer die Differenz aus. Sie sagt dir, was abgegangen ist:\n\n- **A, m/z 119:** 148 − 119 = 29 u = C₂H₅•. •C₂H₅ geht am Ethylketon-Ende ab (Partner bei 121, Cl noch drin).\n- **A, m/z 113:** 148 − 113 = 35 u = Cl•. Cl• geht ab und nimmt beide Bindungselektronen mit. Beweis: 113 hat **keinen** Partner bei 115.\n- **B, m/z 93:** 149 − 93 = 56 u = C₄H₈. But-1-en (C₄H₈) geht ab, ein H wandert vorher an den Pyridinring.\n- **C, m/z 92:** 148 − 92 = 56 u = C₄H₈. Derselbe Vorgang am Benzolring.\n- **C, m/z 91:** 148 − 91 = 57 u = C₄H₉•. •C₄H₉ geht ab, übrig bleibt das Benzylkation.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 119 | α-Spaltung | C₂H₅• |\n| A | 113 | σ-Spaltung, heterolytisch | Cl• |\n| B | 93 | McLafferty-Umlagerung bei Aromaten | C₄H₈ |\n| C | 92 | McLafferty-Umlagerung bei Aromaten | C₄H₈ |\n| C | 91 | Benzylspaltung | C₄H₉• |"
+      },
+      {
+       "titel": "b) So sehen die Ionen aus",
+       "text": "Ladung und Punkt stehen immer an **einem** Atom.\n\n![Fragment-Ionen von Pentylbenzol](img/struktur-3b-ionen-N4.svg)\n\n![Fragment-Ionen von 3-Chlorhexan-2,4-dion](img/struktur-3b-ionen-N5.svg)\n\n![Fragment-Ionen von 4-Pentylpyridin](img/struktur-3b-ionen-N6.svg)"
+      },
+      {
+       "titel": "c) Mechanismus zeichnen",
+       "text": "Der Pyridinring verhält sich wie ein Benzolring. Das ungepaarte Elektron kommt an das Ring-C **neben** der Kette (*ortho*-C), das Plus an das C, an dem die Kette hängt. Sechsring: *ortho*-C, *ipso*-C, Cα, Cβ, Cγ, H.\n\n![Mechanismus m/z 149 → m/z 93 (Spektrum B)](img/struktur-3b-mech-N6.svg)\n\n**1. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am ortho-C geht in die neue Bindung ortho-C–H.\n- **2** (halb): ein Elektron der Bindung Cγ–H kommt dazu, damit ist das neue Paar ortho-C–H komplett.\n- **3** (halb): das andere Elektron der Bindung Cγ–H bleibt am Cγ und ist dort das neue ungepaarte Elektron.\n\n**2. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am Cγ macht aus Cβ–Cγ eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung Cα–Cβ kommt dazu, damit ist das neue Paar Cβ–Cγ komplett.\n- **3** (halb): das andere Elektron der Bindung Cα–Cβ bleibt am Cα und ist dort das neue ungepaarte Elektron.\n\nDas N im Ring macht bei einer Kette in 4-Stellung nicht mit, es liegt zu weit weg."
+      },
+      {
+       "titel": "d) Sekundärfragmentierungen",
+       "text": "Gesucht ist ein Zerfall, bei dem **schon das Ausgangs-Ion ein Fragment** ist.\n\n| Spektrum | m/z → m/z | Neutral | Reaktion |\n|---|---|---|---|\n| A | 57 → 29 | CO (28 u) | Propionyl-Kation verliert CO |\n| B | 92 → 65 | HCN (27 u) | Ring verliert HCN |\n| C | 91 → 65 | C₂H₂ (26 u) | C₇H₇⁺ verliert Ethin |\n\nFür C ist auch 65 → 39 (− C₂H₂) richtig. In B geht statt Ethin (26 u) **HCN** (27 u) ab, weil ein N im Ring sitzt. Das Ion 65 ist in beiden Fällen C₅H₅⁺."
+      },
+      {
+       "titel": "Was du ignorieren darfst",
+       "text": "In echten Spektren stehen 20 bis 40 Signale, gefragt sind vier oder fünf. Ein kleines Signal ohne Zahl ist kein Auftrag.\n\nIn A liegen kleine Signale bei 27, 28, 42, 55 und 69: Bruchstücke der Ketone. m/z 106/108 in A ist das Ion nach Verlust von Keten (42 u), es war nicht gefragt. In B ist 106 (− •C₃H₇) ein Nebenweg der Kette, dort ohne Partner bei 108."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte** (nach dem Muster der letzten Klausuren geschätzt): a) je Zuordnung 0,5 P, b) je Mechanismus 0,5 P, c) etwa 1,5 P, d) je Zeile 0,5 bis 1 P.\n\nWer bei 92 sofort „McLafferty“ schreibt, liegt bei B falsch: Dort ist 92 das Benzyl-artige Ion. Rechne immer erst die Differenz zum **eigenen** Molekülion aus: 57 ist ein Radikal, 56 ein Alken."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Unruhig: gerade Masse trotz Stickstoff",
+     "aufgabe": "Gegeben sind die EI-Massenspektren der drei gezeigten Verbindungen. Sie sind so unruhig wie in der echten Klausur: Beschriftet sind nur die Signale, um die es geht. Die vielen kleinen Signale ohne Zahl musst du nicht erklären. (Intensitäten modelliert)\n\n![Strukturformeln der Verbindungen 1 bis 3](img/struktur-3b-mol-u3.svg)\n\n![Unruhige EI-Spektren A, B, C](img/struktur-3b-spek-u3.svg)\n\na) Ordne die Spektren A, B und C den Verbindungen 1, 2 und 3 zu.\n\nb) Wie heißt der Mechanismus, der das jeweilige Ion erklärt? Gib auch das abgespaltene Neutralteilchen an.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 128 | … | … |\n| B | 150 | … | … |\n| B | 135 | … | … |\n| C | 142 | … | … |\n| C | 100 | … | … |\n\nc) Zeichne den stufenförmigen Mechanismus m/z 186 → m/z 142 → m/z 100 (Spektrum C) einschließlich der Neutralteilchen. Halbe Pfeile für ein Elektron, ganze Pfeile für ein Elektronenpaar. Kennzeichne eindeutig, wo Ladung und ungepaartes Elektron sitzen.\n\nd) Gib für B und C je eine Sekundärfragmentierung an. Zeichne außerdem die Struktur des Ions m/z 128 (Spektrum A).",
+     "ergebnis": "a) A = 2 (1-(2-Chlorphenoxy)propan-2-ol), B = 3 (1-(4-Methoxyphenyl)butan-1-on), C = 1 (*N*,*N*-Dibutylpropan-1,3-diamin).\n\nb) A 128: McLafferty-Umlagerung bei Aromaten (− C₃H₆O); B 150: McLafferty-Umlagerung (− C₂H₄); B 135: α-Spaltung (− C₃H₇•); C 142: α-Spaltung (− •C₂H₆N); C 100: McLafferty-Umlagerung von Onium-Ionen (− C₃H₆).\n\n![Mechanismus m/z 186 → m/z 142 → m/z 100 (Spektrum C)](img/struktur-3b-mech-N7.svg)\n\nd) B: 135 → 107 (− CO); C: 100 → 44 (− C₄H₈).\n\n![Struktur des Ions m/z 128](img/struktur-3b-ion-N8-128.svg)",
+     "loesung": [
+      {
+       "titel": "a) Erst M ausrechnen, dann den rechten Rand ansehen",
+       "text": "Mit ³⁵Cl und ⁷⁹Br gerechnet:\n\n|  | Formel | M | Hinweis |\n|---|---|---|---|\n| 1 | C₁₁H₂₆N₂ | 186 | gerade |\n| 2 | C₉H₁₁ClO₂ | 186 | gerade und M+2 = 32 % |\n| 3 | C₁₁H₁₄O₂ | 178 | gerade |\n\nZwei Stoffe haben M = 186, beide gerade. **Gerade Masse heißt nicht „kein N“**, sondern gerade Zahl: 0, 2, 4 … Das Diamin hat zwei N und passt deshalb zu 186.\n\n- 186 und 188 im Verhältnis 3 : 1 in Spektrum A: ein Cl, also **A = 1-(2-Chlorphenoxy)propan-2-ol**.\n- 186 ohne Partner in Spektrum C: **C = *N*,*N*-Dibutylpropan-1,3-diamin**.\n- 178: **B = 1-(4-Methoxyphenyl)butan-1-on**."
+      },
+      {
+       "titel": "a) Mit Fragmenten absichern",
+       "text": "Beim Diamin hilft die N-Regel ein zweites Mal, und zwar bei den **Fragmenten**. Ein geschlossenschaliges Ion mit **einem** N hat gerades m/z, mit **zwei** N ungerades:\n\n- 142 (gerade): ein N ist mit •CH₂CH₂NH₂ (44 u) abgegangen.\n- 143 (ungerade): beide N sind noch da, abgegangen ist •C₃H₇ (43 u) aus einer Butylkette.\n\nDie Ladung sitzt beide Male am tertiären N: Sein freies Elektronenpaar ist durch drei Alkylreste lockerer gebunden als das der NH₂-Gruppe."
+      },
+      {
+       "titel": "b) Differenz rechnen, Mechanismus benennen",
+       "text": "Rechne zuerst immer die Differenz aus. Sie sagt dir, was abgegangen ist:\n\n- **A, m/z 128:** 186 − 128 = 58 u = C₃H₆O. C₃H₆O (58 u) geht ab. Das ist kein Alken und kein Keten, sondern ein **Enol**: H₂C=C(OH)CH₃. Cl bleibt am Ring (Partner 130).\n- **B, m/z 150:** 178 − 150 = 28 u = C₂H₄. C₂H₄ geht ab, das H kommt vom γ-C der Propylkette.\n- **B, m/z 135:** 178 − 135 = 43 u = C₃H₇•. •C₃H₇ geht ab, übrig bleibt CH₃O–C₆H₄–C≡O⁺.\n- **C, m/z 142:** 186 − 142 = 44 u = •C₂H₆N. •CH₂CH₂NH₂ geht ab. 44 u ist hier weder CO₂ noch C₃H₈.\n- **C, m/z 100:** 142 − 100 = 42 u = C₃H₆. C₃H₆ geht ab: ein C weniger als die Butylkette, ein CH₃ bleibt am N.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 128 | McLafferty-Umlagerung bei Aromaten | C₃H₆O |\n| B | 150 | McLafferty-Umlagerung | C₂H₄ |\n| B | 135 | α-Spaltung | C₃H₇• |\n| C | 142 | α-Spaltung | •C₂H₆N |\n| C | 100 | McLafferty-Umlagerung von Onium-Ionen | C₃H₆ |"
+      },
+      {
+       "titel": "b) So sehen die Ionen aus",
+       "text": "Ladung und Punkt stehen immer an **einem** Atom.\n\n![Fragment-Ionen von N,N-Dibutylpropan-1,3-diamin](img/struktur-3b-ionen-N7.svg)\n\n![Fragment-Ionen von 1-(2-Chlorphenoxy)propan-2-ol](img/struktur-3b-ionen-N8.svg)\n\n![Fragment-Ionen von 1-(4-Methoxyphenyl)butan-1-on](img/struktur-3b-ionen-N9.svg)"
+      },
+      {
+       "titel": "c) Mechanismus zeichnen",
+       "text": "Erst die α-Spaltung am Radikalkation (halbe Pfeile), dann die McLafferty-Umlagerung am Onium-Ion (ganze Pfeile). Die NH₂-Gruppe hängt am Teil, der im ersten Schritt wegfliegt.\n\n![Mechanismus m/z 186 → m/z 142 → m/z 100 (Spektrum C)](img/struktur-3b-mech-N7.svg)\n\n**1. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am N macht aus N–Cα eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung Cα–Cβ kommt dazu, damit ist das neue Paar N–Cα komplett.\n- **3** (halb): das andere Elektron der Bindung Cα–Cβ bleibt am Cβ und ist dort das neue ungepaarte Elektron.\n\n**2. Bild mit Pfeilen:**\n\n- **1** (ganz): das Elektronenpaar der Bindung Cγ–H geht in die neue Bindung CH₂–H.\n- **2** (ganz): das π-Elektronenpaar der Doppelbindung CH₂=N geht ganz zum N.\n\n**3. Bild mit Pfeilen:**\n\n- **1** (ganz): das freie Elektronenpaar am N (im Bild der kurze Strich am N, kein Minuszeichen) macht aus N–Cα eine Doppelbindung.\n- **2** (ganz): das Elektronenpaar der Bindung Cα–Cβ macht aus Cβ–Cγ eine Doppelbindung.\n\n142 ist dasselbe Ion, das auch Tributylamin liefern würde: CH₂=N⁺(C₄H₉)₂."
+      },
+      {
+       "titel": "d) Sekundärfragmentierungen",
+       "text": "Gesucht ist ein Zerfall, bei dem **schon das Ausgangs-Ion ein Fragment** ist.\n\n| Spektrum | m/z → m/z | Neutral | Reaktion |\n|---|---|---|---|\n| B | 135 → 107 | CO (28 u) | Acylium verliert CO |\n| C | 100 → 44 | C₄H₈ (56 u) | Onium-Reaktion der zweiten Butylkette |\n\n**Struktur von 128:** das Radikalkation des 2-Chlorphenols, gezeichnet in seiner Form nach der H-Wanderung.\n\n![Struktur des Ions m/z 128](img/struktur-3b-ion-N8-128.svg)\n\nIm Ring sitzt ein CH₂ (dorthin ist das H gewandert), das Plus am C mit dem O, der Punkt am O. Auf der anderen Seite steht das Cl. Nur **ein** *ortho*-C war frei, das H kann also nur dorthin."
+      },
+      {
+       "titel": "Was du ignorieren darfst",
+       "text": "In echten Spektren stehen 20 bis 40 Signale, gefragt sind vier oder fünf. Ein kleines Signal ohne Zahl ist kein Auftrag.\n\n143 in C ist **kein** kleines Nebensignal. Das ¹³C-Signal von 142 wäre nur 9 · 1,1 % = 9,9 % hoch. In B sind 92, 64 und 63 Trümmer des Rings, in A 43, 59 und 75."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte** (nach dem Muster der letzten Klausuren geschätzt): a) je Zuordnung 0,5 P, b) je Mechanismus 0,5 P, c) etwa 2 P, d) je Zeile 0,5 bis 1 P.\n\n28 u kommt in B zweimal vor: 178 → 150 ist C₂H₄ (Umlagerung, startet an M•⁺), 135 → 107 ist CO. Danach geht noch CH₂O ab (107 → 77, 30 u), typisch für OCH₃ am Ring."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Unruhig: 139/111 in zwei Spektren",
+     "aufgabe": "Gegeben sind die EI-Massenspektren der drei gezeigten Verbindungen. Sie sind so unruhig wie in der echten Klausur: Beschriftet sind nur die Signale, um die es geht. Die vielen kleinen Signale ohne Zahl musst du nicht erklären. (Intensitäten modelliert)\n\n![Strukturformeln der Verbindungen 1 bis 3](img/struktur-3b-mol-u4.svg)\n\n![Unruhige EI-Spektren A, B, C](img/struktur-3b-spek-u4.svg)\n\na) Ordne die Spektren A, B und C den Verbindungen 1, 2 und 3 zu.\n\nb) Wie heißt der Mechanismus, der das jeweilige Ion erklärt? Gib auch das abgespaltene Neutralteilchen an.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 139 | … | … |\n| B | 171 | … | … |\n| C | 156 | … | … |\n| C | 139 | … | … |\n\nc) Zeichne den stufenförmigen Mechanismus m/z 155 → m/z 139 → m/z 111 (Spektrum A) einschließlich der Neutralteilchen. Halbe Pfeile für ein Elektron, ganze Pfeile für ein Elektronenpaar. Kennzeichne eindeutig, wo Ladung und ungepaartes Elektron sitzen.\n\nd) Gib zu jedem Spektrum **eine** Sekundärfragmentierung an (m/z → m/z und Summenformel des Neutralteilchens).",
+     "ergebnis": "a) A = 2 (4-Chlorbenzamid), B = 3 (4-Bromacetanilid), C = 1 (4-Chlorbenzoesäurepropylester).\n\nb) A 139: α-Spaltung (− •NH₂); B 171: McLafferty-Umlagerung bei Aromaten (− C₂H₂O); C 156: McLafferty-Umlagerung (− C₃H₆); C 139: α-Spaltung (− C₃H₇O•).\n\n![Mechanismus m/z 155 → m/z 139 → m/z 111 (Spektrum A)](img/struktur-3b-mech-N11.svg)\n\nd) A: 139 → 111 (− CO); B: 171 → 92 (− Br•); C: 156 → 139 (− •OH).",
+     "loesung": [
+      {
+       "titel": "a) Erst M ausrechnen, dann den rechten Rand ansehen",
+       "text": "Mit ³⁵Cl und ⁷⁹Br gerechnet:\n\n|  | Formel | M | Hinweis |\n|---|---|---|---|\n| 1 | C₁₀H₁₁ClO₂ | 198 | gerade und M+2 = 32 % |\n| 2 | C₇H₆ClNO | 155 | ungerade: N und M+2 = 32 % |\n| 3 | C₈H₈BrNO | 213 | ungerade: N und M+2 = 97 % |\n\n- **155 ungerade, 155/157 = 3 : 1:** ein N **und** ein Cl, also **A = 4-Chlorbenzamid**.\n- **213 ungerade, 213/215 = 1 : 1:** ein N und ein Br, also **B = 4-Bromacetanilid**.\n- **198 gerade, 198/200 = 3 : 1:** Cl, kein N, also **C = 4-Chlorbenzoesäurepropylester**.\n\nStickstoffregel und Halogenmuster sind zwei unabhängige Hinweise. Nimm immer beide."
+      },
+      {
+       "titel": "a) Mit Fragmenten absichern",
+       "text": "A und C zeigen dieselben Fragmente 139 und 111, jeweils mit einem kleinen Cl-Partner rechts daneben (141 und 113): Cl–C₆H₄–C≡O⁺ und Cl–C₆H₄⁺. Das ist kein Widerspruch. Nur das, **was abgeht**, ist verschieden:\n\n- Amid: 155 − 139 = **16 u** = •NH₂\n- Propylester: 198 − 139 = **59 u** = C₃H₇O•\n\nDie Differenz 16 gehört in deine Liste: Sie ist das Kennzeichen des primären Amids. (Auch ein O-Atom hat 16 u. Es geht aber nur in Sonderfällen allein ab, zum Beispiel bei Nitroverbindungen.)"
+      },
+      {
+       "titel": "b) Differenz rechnen, Mechanismus benennen",
+       "text": "Rechne zuerst immer die Differenz aus. Sie sagt dir, was abgegangen ist:\n\n- **A, m/z 139:** 155 − 139 = 16 u = •NH₂. •NH₂ geht ab. Die Bindung zwischen Carbonyl-C und N bricht, genau wie beim Ester die Bindung zum O.\n- **B, m/z 171:** 213 − 171 = 42 u = C₂H₂O. Keten (H₂C=C=O, 42 u) geht ab, ein H wandert vom CH₃ in den Ring. Gleicher Weg wie beim Phenylester, nur mit NH statt O. Übrig bleibt ein Bromanilin-Ion.\n- **C, m/z 156:** 198 − 156 = 42 u = C₃H₆. Propen (42 u) geht ab, das H kommt aus der Propylgruppe. Übrig bleibt ionisierte Chlorbenzoesäure.\n- **C, m/z 139:** 198 − 139 = 59 u = C₃H₇O•. C₃H₇O• geht ab.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 139 | α-Spaltung | •NH₂ |\n| B | 171 | McLafferty-Umlagerung bei Aromaten | C₂H₂O |\n| C | 156 | McLafferty-Umlagerung | C₃H₆ |\n| C | 139 | α-Spaltung | C₃H₇O• |"
+      },
+      {
+       "titel": "b) So sehen die Ionen aus",
+       "text": "Ladung und Punkt stehen immer an **einem** Atom.\n\n![Fragment-Ionen von 4-Chlorbenzoesäurepropylester](img/struktur-3b-ionen-N10.svg)\n\n![Fragment-Ionen von 4-Chlorbenzamid](img/struktur-3b-ionen-N11.svg)\n\n![Fragment-Ionen von 4-Bromacetanilid](img/struktur-3b-ionen-N12.svg)"
+      },
+      {
+       "titel": "c) Mechanismus zeichnen",
+       "text": "Ionisiert wird am Carbonyl-O. Erster Schritt: α-Spaltung mit drei **halben** Pfeilen. Zweiter Schritt: CO-Verlust mit **einem ganzen** Pfeil, weil 139 geschlossenschalig ist.\n\n![Mechanismus m/z 155 → m/z 139 → m/z 111 (Spektrum A)](img/struktur-3b-mech-N11.svg)\n\n**1. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am O macht aus O–Carbonyl-C eine Dreifachbindung.\n- **2** (halb): ein Elektron der Bindung Carbonyl-C–Amid-N kommt dazu, damit ist das neue Paar O–Carbonyl-C komplett.\n- **3** (halb): das andere Elektron der Bindung Carbonyl-C–Amid-N bleibt am Amid-N und ist dort das neue ungepaarte Elektron.\n\n**2. Bild mit Pfeilen:**\n\n- **1** (ganz): das Elektronenpaar der Bindung Carbonyl-C–Nachbar-C geht ganz zum Carbonyl-C.\n\nAuf der anderen Seite der C=O-Gruppe kann auch der Ring abgehen. Dann entsteht O=C=NH₂⁺ mit m/z 44, das kleine Signal in A."
+      },
+      {
+       "titel": "d) Sekundärfragmentierungen",
+       "text": "Gesucht ist ein Zerfall, bei dem **schon das Ausgangs-Ion ein Fragment** ist.\n\n| Spektrum | m/z → m/z | Neutral | Reaktion |\n|---|---|---|---|\n| A | 139 → 111 | CO (28 u) | Acylium verliert CO |\n| B | 171 → 92 | Br• (79 u) | Bromanilin-Ion verliert Br• |\n| C | 156 → 139 | •OH (17 u) | ionisierte Säure verliert •OH |\n\nIn B und C geht ein **Radikal** aus einem Fragment ab. Das ist erlaubt: 171 und 156 sind selbst Radikalkationen, denn sie entstanden durch Verlust eines ganzen Moleküls aus M•⁺. Für C ist auch 139 → 111 (− CO) richtig."
+      },
+      {
+       "titel": "Was du ignorieren darfst",
+       "text": "In echten Spektren stehen 20 bis 40 Signale, gefragt sind vier oder fünf. Ein kleines Signal ohne Zahl ist kein Auftrag.\n\n42 u steht zweimal da und bedeutet Verschiedenes: In B ist es Keten (C₂H₂O), in C ist es Propen (C₃H₆). Die kleinen Signale 50, 63, 74, 75 und 76 sind Trümmer des Benzolrings und kommen in allen drei Spektren vor."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte** (nach dem Muster der letzten Klausuren geschätzt): a) je Zuordnung 0,5 P, b) je Mechanismus 0,5 P, c) etwa 1,5 P, d) je Zeile 0,5 bis 1 P.\n\nBei Halogenen immer mit dem **leichten** Isotop rechnen: 155 − 139, nicht 157 − 139. Und bei 43 in B nicht an Propyl denken: Das Molekül enthält CH₃CO, also CH₃–C≡O⁺."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Unruhig: große Moleküle, kleines M",
+     "aufgabe": "Gegeben sind die EI-Massenspektren der drei gezeigten Verbindungen. Sie sind so unruhig wie in der echten Klausur: Beschriftet sind nur die Signale, um die es geht. Die vielen kleinen Signale ohne Zahl musst du nicht erklären. (Intensitäten modelliert)\n\n![Strukturformeln der Verbindungen 1 bis 3](img/struktur-3b-mol-u5.svg)\n\n![Unruhige EI-Spektren A, B, C](img/struktur-3b-spek-u5.svg)\n\na) Ordne die Spektren A, B und C den Verbindungen 1, 2 und 3 zu.\n\nb) Wie heißt der Mechanismus, der das jeweilige Ion erklärt? Gib auch das abgespaltene Neutralteilchen an.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 94 | … | … |\n| A | 163 | … | … |\n| B | 120 | … | … |\n| C | 58 | … | … |\n| C | 125 | … | … |\n\nc) Zeichne den Mechanismus m/z 289 → m/z 58 (Spektrum C) einschließlich der Neutralteilchen. Halbe Pfeile für ein Elektron, ganze Pfeile für ein Elektronenpaar. Kennzeichne eindeutig, wo Ladung und ungepaartes Elektron sitzen.\n\nd) Gib für A **zwei** und für B **eine** Sekundärfragmentierung an (m/z → m/z und Neutralteilchen).",
+     "ergebnis": "a) A = 2 (5-Brompentansäurephenylester), B = 3 (1-Phenyldecan-1-on), C = 1 (Chloropyramin).\n\nb) A 94: McLafferty-Umlagerung bei Aromaten (− C₅H₇BrO); A 163: α-Spaltung (− C₆H₅O•); B 120: McLafferty-Umlagerung (− C₈H₁₆); C 58: α-Spaltung (− C₁₃H₁₂ClN₂•); C 125: Benzylspaltung (− C₉H₁₄N₃•).\n\n![Mechanismus m/z 289 → m/z 58 (Spektrum C)](img/struktur-3b-mech-N13.svg)\n\nd) A: 163 → 135 (− CO); A: 94 → 66 (− CO); B: 105 → 77 (− CO).",
+     "loesung": [
+      {
+       "titel": "a) Erst M ausrechnen, dann den rechten Rand ansehen",
+       "text": "Mit ³⁵Cl und ⁷⁹Br gerechnet:\n\n|  | Formel | M | Hinweis |\n|---|---|---|---|\n| 1 | C₁₆H₂₀ClN₃ | 289 | ungerade: N und M+2 = 32 % |\n| 2 | C₁₁H₁₃BrO₂ | 256 | gerade und M+2 = 97 % |\n| 3 | C₁₆H₂₄O | 232 | gerade |\n\nBei großen Molekülen ist M•⁺ oft nur ein Strichlein. Rechne M trotzdem aus und suche an dieser Stelle:\n\n- **289 ungerade:** drei N (ungerade Zahl), also **C = Chloropyramin**. Das Signal ist nur 4 % hoch, der Cl-Partner bei 291 geht im Untergrund unter.\n- **256 und 258 gleich hoch:** Br, also **A = 5-Brompentansäurephenylester**.\n- **232:** gerade, kein Halogen: **B = 1-Phenyldecan-1-on**."
+      },
+      {
+       "titel": "a) Mit Fragmenten absichern",
+       "text": "Verlass dich bei so kleinem M•⁺ nicht nur darauf, sondern prüfe die Fragmente:\n\n- Phenylester → **94** (Phenol-Ion, ohne Br) und Acylium-Ion **163/165** (mit Br)\n- Phenylketon mit langer Kette → **105** und das Umlagerungs-Ion **120**. Die Länge der Kette spielt für 120 keine Rolle, sie steckt ganz im Neutralteilchen.\n- Diamin mit N(CH₃)₂ am Ende → **58** als höchstes Signal; Chlorbenzyl → **125/127** im Verhältnis 3 : 1"
+      },
+      {
+       "titel": "b) Differenz rechnen, Mechanismus benennen",
+       "text": "Rechne zuerst immer die Differenz aus. Sie sagt dir, was abgegangen ist:\n\n- **A, m/z 94:** 256 − 94 = 162 u = C₅H₇BrO. Das bromhaltige Keten (C₅H₇BrO, 162 u) geht ab. 94 hat keinen Partner bei 96.\n- **A, m/z 163:** 256 − 163 = 93 u = C₆H₅O•. C₆H₅O• (93 u) geht ab, übrig bleibt BrC₄H₈–C≡O⁺ mit Partner bei 165.\n- **B, m/z 120:** 232 − 120 = 112 u = C₈H₁₆. Oct-1-en (C₈H₁₆, 112 u) geht ab. Gerade Masse aus gerader Masse.\n- **C, m/z 58:** 289 − 58 = 231 u = C₁₃H₁₂ClN₂•. Der große Rest (231 u) geht als Radikal ab, übrig bleibt CH₂=N⁺(CH₃)₂.\n- **C, m/z 125:** 289 − 125 = 164 u = C₉H₁₄N₃•. Die Bindung zwischen Benzyl-C und N bricht, der Aminrest (164 u) geht als Radikal ab. Cl sitzt am Benzylrest, deshalb 125 und 127.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 94 | McLafferty-Umlagerung bei Aromaten | C₅H₇BrO |\n| A | 163 | α-Spaltung | C₆H₅O• |\n| B | 120 | McLafferty-Umlagerung | C₈H₁₆ |\n| C | 58 | α-Spaltung | C₁₃H₁₂ClN₂• |\n| C | 125 | Benzylspaltung | C₉H₁₄N₃• |"
+      },
+      {
+       "titel": "b) So sehen die Ionen aus",
+       "text": "Ladung und Punkt stehen immer an **einem** Atom.\n\n![Fragment-Ionen von Chloropyramin](img/struktur-3b-ionen-N13.svg)\n\n![Fragment-Ionen von 5-Brompentansäurephenylester](img/struktur-3b-ionen-N14.svg)\n\n![Fragment-Ionen von 1-Phenyldecan-1-on](img/struktur-3b-ionen-N15.svg)"
+      },
+      {
+       "titel": "c) Mechanismus zeichnen",
+       "text": "Das Molekül hat drei N. Ionisiert wird am **aliphatischen** N(CH₃)₂: Sein freies Elektronenpaar gehört ihm allein. Das Paar am mittleren N ist in den Pyridinring hinein verteilt und deshalb fester gebunden. Es bricht die CH₂–CH₂-Bindung.\n\n![Mechanismus m/z 289 → m/z 58 (Spektrum C)](img/struktur-3b-mech-N13.svg)\n\n**1. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am N macht aus N–Cα eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung Cα–Cβ kommt dazu, damit ist das neue Paar N–Cα komplett.\n- **3** (halb): das andere Elektron der Bindung Cα–Cβ bleibt am Cβ und ist dort das neue ungepaarte Elektron.\n\nDieselbe Bindung kann auch die Ladung auf der anderen Seite lassen. Dann entsteht 231 und •CH₂N(CH₃)₂ (58 u) geht neutral ab. Kontrolle: 58 + 231 = 289."
+      },
+      {
+       "titel": "d) Sekundärfragmentierungen",
+       "text": "Gesucht ist ein Zerfall, bei dem **schon das Ausgangs-Ion ein Fragment** ist.\n\n| Spektrum | m/z → m/z | Neutral | Reaktion |\n|---|---|---|---|\n| A | 163 → 135 | CO (28 u) | Acylium verliert CO, Br bleibt |\n| A | 94 → 66 | CO (28 u) | Phenol-Radikalkation verliert CO |\n| B | 105 → 77 | CO (28 u) | Acylium verliert CO |"
+      },
+      {
+       "titel": "Was du ignorieren darfst",
+       "text": "In echten Spektren stehen 20 bis 40 Signale, gefragt sind vier oder fünf. Ein kleines Signal ohne Zahl ist kein Auftrag.\n\nZwischen 60 und 230 stehen in allen drei Spektren viele kleine Striche. Bei C sind 71 und 72 weitere Bruchstücke der N(CH₃)₂-Kette, 89 ist 125 ohne HCl. In B ist 133 ein Nebenprodukt der langen Kette. Keines davon brauchst du für die Punkte."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte** (nach dem Muster der letzten Klausuren geschätzt): a) je Zuordnung 0,5 P, b) je Mechanismus 0,5 P, c) etwa 2 P, d) je Zeile 0,5 bis 1 P.\n\nBei A nicht 77 als Phenyl-Kation deuten und daraus „C=O am Ring“ schließen: 105 fehlt in A. Erst wenn 105 **und** 77 zusammen groß sind, ist es ein Benzoylrest."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Unruhig, ohne Halogen: 85 doppeldeutig",
+     "aufgabe": "Gegeben sind die EI-Massenspektren der drei gezeigten Verbindungen. Sie sind so unruhig wie in der echten Klausur: Beschriftet sind nur die Signale, um die es geht. Die vielen kleinen Signale ohne Zahl musst du nicht erklären. (Intensitäten modelliert)\n\n![Strukturformeln der Verbindungen 1 bis 3](img/struktur-3b-mol-u6.svg)\n\n![Unruhige EI-Spektren A, B, C](img/struktur-3b-spek-u6.svg)\n\na) Ordne die Spektren A, B und C den Verbindungen 1, 2 und 3 zu.\n\nb) Wie heißt der Mechanismus, der das jeweilige Ion erklärt? Gib auch das abgespaltene Neutralteilchen an.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 114 | … | … |\n| A | 176 | … | … |\n| B | 100 | … | … |\n| B | 85 | … | … |\n| C | 94 | … | … |\n\nc) Zeichne den stufenförmigen Mechanismus m/z 205 → m/z 114 → m/z 72 (Spektrum A), mit Ion-Neutral-Komplex und protonengebundenem Komplex einschließlich der Neutralteilchen. Halbe Pfeile für ein Elektron, ganze Pfeile für ein Elektronenpaar. Kennzeichne eindeutig, wo Ladung und ungepaartes Elektron sitzen.\n\nd) Gib zu jedem Spektrum **eine** Sekundärfragmentierung an (m/z → m/z und Summenformel des Neutralteilchens).",
+     "ergebnis": "a) A = 3 (*N*-(2-Phenylethyl)-*N*-propylpropan-1-amin), B = 1 (Nonan-5-on), C = 2 (Hexyloxybenzol).\n\nb) A 114: α-Spaltung (− C₇H₇•); A 176: α-Spaltung (− C₂H₅•); B 100: McLafferty-Umlagerung (− C₃H₆); B 85: α-Spaltung (− C₄H₉•); C 94: McLafferty-Umlagerung bei Aromaten (− C₆H₁₂).\n\n![Mechanismus m/z 205 → m/z 114 → m/z 72 (Spektrum A), mit Ion-Neutral-Komplex und protonengebundenem Komplex](img/struktur-3b-mech-N18.svg)\n\nd) A: 114 → 86 (− C₂H₄); B: 85 → 57 (− CO); C: 94 → 66 (− CO).",
+     "loesung": [
+      {
+       "titel": "a) Erst M ausrechnen, dann den rechten Rand ansehen",
+       "text": "Mit ³⁵Cl und ⁷⁹Br gerechnet:\n\n|  | Formel | M | Hinweis |\n|---|---|---|---|\n| 1 | C₉H₁₈O | 142 | gerade |\n| 2 | C₁₂H₁₈O | 178 | gerade |\n| 3 | C₁₄H₂₃N | 205 | ungerade: N |\n\nHier gibt es kein Halogenmuster. Es bleiben M und die Stickstoffregel:\n\n- **205 ungerade:** ein N, also **A = *N*-(2-Phenylethyl)-*N*-propylpropan-1-amin**.\n- 142 und 178 sind gerade, die Verbindungen enthalten kein N: **B = Nonan-5-on** (142), **C = Hexyloxybenzol** (178)."
+      },
+      {
+       "titel": "a) Mit Fragmenten absichern",
+       "text": "Prüfe mit je einem Fragment:\n\n- **Amin:** Zwei verschiedene Ketten, also zwei α-Spaltungen. •CH₂C₆H₅ (91 u) geht ab: **114**. •C₂H₅ (29 u) geht ab: **176**. Das Benzylradikal ist viel stabiler als das Ethylradikal, deshalb ist 114 so hoch.\n- **Keton:** symmetrisch, α-Spaltung gibt nur C₄H₉–C≡O⁺ = **85**, daraus 57. γ-H ist da, also auch eine Umlagerung: **100**.\n- **Phenolether:** Phenol-Ion **94**, Hexylkette geht als Hexen ab."
+      },
+      {
+       "titel": "b) Differenz rechnen, Mechanismus benennen",
+       "text": "Rechne zuerst immer die Differenz aus. Sie sagt dir, was abgegangen ist:\n\n- **A, m/z 114:** 205 − 114 = 91 u = C₇H₇•. C₆H₅CH₂• geht als **Radikal** ab (91 u). Die Ladung bleibt am N, weil CH₂=N⁺ stabiler ist als das Benzylkation. Darum ist 91 als Ion hier nur klein.\n- **A, m/z 176:** 205 − 176 = 29 u = C₂H₅•. •C₂H₅ geht aus einer Propylkette ab.\n- **B, m/z 100:** 142 − 100 = 42 u = C₃H₆. Propen (42 u) geht ab, das H kommt vom γ-C einer Butylkette.\n- **B, m/z 85:** 142 − 85 = 57 u = C₄H₉•. •C₄H₉ geht ab, übrig bleibt C₄H₉–C≡O⁺.\n- **C, m/z 94:** 178 − 94 = 84 u = C₆H₁₂. Hex-1-en (C₆H₁₂, 84 u) geht ab, das H wandert in den Ring.\n\n| Spektrum | m/z | Mechanismus | Neutral |\n|---|---|---|---|\n| A | 114 | α-Spaltung | C₇H₇• |\n| A | 176 | α-Spaltung | C₂H₅• |\n| B | 100 | McLafferty-Umlagerung | C₃H₆ |\n| B | 85 | α-Spaltung | C₄H₉• |\n| C | 94 | McLafferty-Umlagerung bei Aromaten | C₆H₁₂ |"
+      },
+      {
+       "titel": "b) So sehen die Ionen aus",
+       "text": "Ladung und Punkt stehen immer an **einem** Atom.\n\n![Fragment-Ionen von Nonan-5-on](img/struktur-3b-ionen-N16.svg)\n\n![Fragment-Ionen von Hexyloxybenzol](img/struktur-3b-ionen-N17.svg)\n\n![Fragment-Ionen von N-(2-Phenylethyl)-N-propylpropan-1-amin](img/struktur-3b-ionen-N18.svg)"
+      },
+      {
+       "titel": "c) Mechanismus zeichnen",
+       "text": "Im ersten Bild ist die Kette am N ein CH₂–CH₂–C₆H₅. Es bricht die Bindung zwischen den beiden CH₂. Danach ist das Ion geschlossenschalig, also nur noch ganze Pfeile.\n\n![Mechanismus m/z 205 → m/z 114 → m/z 72 (Spektrum A), mit Ion-Neutral-Komplex und protonengebundenem Komplex](img/struktur-3b-mech-N18.svg)\n\n**1. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am N macht aus N–Cα eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung Cα–Cβ kommt dazu, damit ist das neue Paar N–Cα komplett.\n- **3** (halb): das andere Elektron der Bindung Cα–Cβ bleibt am Cβ und ist dort das neue ungepaarte Elektron.\n\n**2. Bild mit Pfeilen:**\n\n- **1** (ganz): das Elektronenpaar der Bindung N–Cα geht ganz zum N.\n\nIon 114, INC und PBC haben alle m/z 114."
+      },
+      {
+       "titel": "d) Sekundärfragmentierungen",
+       "text": "Gesucht ist ein Zerfall, bei dem **schon das Ausgangs-Ion ein Fragment** ist.\n\n| Spektrum | m/z → m/z | Neutral | Reaktion |\n|---|---|---|---|\n| A | 114 → 86 | C₂H₄ (28 u) | McLafferty von Onium-Ionen |\n| B | 85 → 57 | CO (28 u) | Acylium verliert CO |\n| C | 94 → 66 | CO (28 u) | Phenol-Radikalkation verliert CO |\n\nIn B gibt es noch einen zweiten Umlagerungsschritt: 100 → 58 (− C₃H₆). Das Ion 100 hat auf der anderen Seite der C=O-Gruppe noch eine Butylkette mit γ-H, also läuft die McLafferty-Umlagerung ein zweites Mal. Auch das ist eine richtige Antwort."
+      },
+      {
+       "titel": "Was du ignorieren darfst",
+       "text": "In echten Spektren stehen 20 bis 40 Signale, gefragt sind vier oder fünf. Ein kleines Signal ohne Zahl ist kein Auftrag.\n\n85 ist nur in einem Spektrum wichtig, aber in zweien beschriftet. In B ist es C₅H₉O⁺ (Acylium), in C ist es C₆H₁₃⁺ (Hexylkation, σ-Spaltung am O). In B ist 43 klein und unbeschriftet, in C ist 43 = C₃H₇⁺ aus der Hexylkette (85 − C₃H₆)."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte** (nach dem Muster der letzten Klausuren geschätzt): a) je Zuordnung 0,5 P, b) je Mechanismus 0,5 P, c) etwa 2 P, d) je Zeile 0,5 bis 1 P.\n\nm/z 58 in B ist gerade. Das ¹³C-Signal von 57 wäre nur 4 · 1,1 % = 4,4 % hoch. Ein hohes gerades Signal ohne N im Molekül heißt immer Umlagerung."
+      }
+     ]
     }
    ]
   },
@@ -947,6 +1187,123 @@
        "text": "Ionisierungsmethode, Ladungsort und Säure-Base-Denken. In 23/24 war genau diese Wahl offen: Es reichte, **einen** der beiden Wege vollständig zu zeichnen. Schreib dann aber das passende Ion und das passende Neutralteilchen zusammen hin: 57 mit Butanol, 75 mit Buten."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Pyridin statt Benzol: 93 und 92",
+     "aufgabe": "4-Hexylpyridin (M = 163) zeigt im EI-Spektrum m/z 93 (100 %) und m/z 92 (40 %).\n\n![Strukturformel 4-Hexylpyridin](img/struktur-3b-mol-N20.svg)\n\na) Zeichne den stufenförmigen Mechanismus m/z 163 → m/z 93. Zeichne halbe Pfeile für die Verschiebung eines Elektrons und ganze Pfeile für die Verschiebung eines Elektronenpaares. Kennzeichne eindeutig, wo Ladung und ungepaartes Elektron sitzen, und gib das Neutralteilchen an.\n\nb) Wie entsteht m/z 92? Nenne Mechanismus und Neutralteilchen.\n\nc) Bei Hexylbenzol ist das Umlagerungs-Ion gerade (92). Warum ist es hier ungerade?\n\nd) Was ändert sich am Mechanismus, wenn die Kette in 2-Stellung sitzt (2-Hexylpyridin)?",
+     "ergebnis": "a) McLafferty-Umlagerung bei Aromaten, Neutralteilchen Pent-1-en (C₅H₁₀, 70 u).\n\n![McLafferty bei 4-Hexylpyridin](img/struktur-3b-mech-N20.svg)\n\nb) Benzylspaltung, − •C₅H₁₁ (71 u).\n\nc) Ein N im Ion dreht die Regel um.\n\nd) Das H geht an das Ring-N, weil es jetzt in der *ortho*-Position liegt.",
+     "loesung": [
+      {
+       "titel": "a) Startbild",
+       "text": "Behandle den Pyridinring wie einen Benzolring: Punkt an das Ring-C **neben** der Kette (*ortho*-C), Plus an das C mit der Kette (*ipso*-C). Das N behält sein freies Elektronenpaar und macht nicht mit, es sitzt der Kette gegenüber."
+      },
+      {
+       "titel": "a) Sechsring und Pfeile",
+       "text": "*ortho*-C, *ipso*-C, Cα, Cβ, Cγ, H: Das H kommt vom **γ-C**.\n\n![McLafferty-Umlagerung bei 4-Hexylpyridin, zweistufig](img/struktur-3b-mech-N20.svg)\n\n**1. Schritt, H geht an den Ring:**\n\n- **1** (halb): das ungepaarte Elektron am ortho-C geht in die neue Bindung ortho-C–H.\n- **2** (halb): ein Elektron der Bindung Cγ–H kommt dazu, damit ist das neue Paar ortho-C–H komplett.\n- **3** (halb): das andere Elektron der Bindung Cγ–H bleibt am Cγ und ist dort das neue ungepaarte Elektron.\n\n**2. Schritt, Cα–Cβ bricht:**\n\n- **1** (halb): das ungepaarte Elektron am Cγ macht aus Cβ–Cγ eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung Cα–Cβ kommt dazu, damit ist das neue Paar Cβ–Cγ komplett.\n- **3** (halb): das andere Elektron der Bindung Cα–Cβ bleibt am Cα und ist dort das neue ungepaarte Elektron."
+      },
+      {
+       "titel": "a) Probe",
+       "text": "- 163 − 93 = 70 u, abgegangen ist C₅H₁₀ (70 u), übrig bleibt C₆H₇N•⁺\n\nDas Alken hat ein C weniger als die Hexylkette, denn das Cα bleibt am Ring."
+      },
+      {
+       "titel": "b) m/z 92",
+       "text": "- 163 − 92 = 71 u, abgegangen ist C₅H₁₁• (71 u), übrig bleibt C₆H₆N⁺\n\nEs bricht dieselbe Bindung Cα–Cβ, aber ohne H-Wanderung. Das ist die **Benzylspaltung**, am Pyridin genauso wie am Benzol:\n\n![Benzylspaltung von 4-Hexylpyridin](img/struktur-3b-mech-N20b.svg)\n\n**Bild 1, drei halbe Pfeile:**\n\n- **1** (halb): das ungepaarte Elektron am ipso-C macht aus ipso-C–Benzyl-C eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung Benzyl-C–Cβ kommt dazu, damit ist das neue Paar ipso-C–Benzyl-C komplett.\n- **3** (halb): das andere Elektron der Bindung Benzyl-C–Cβ bleibt am Cβ und ist dort das neue ungepaarte Elektron.\n\n**Bild 2, Mesomerie:**\n\n- **1** (ganz): das π-Elektronenpaar der Doppelbindung ipso-C=Benzyl-C macht aus ipso-C–ortho-C eine Doppelbindung."
+      },
+      {
+       "titel": "c) Gerade oder ungerade?",
+       "text": "Merksatz ohne N: Umlagerung → gerades Ion, Radikalverlust → ungerades Ion. **Mit einem N im Ion ist es genau umgekehrt.**\n\n|  | Hexylbenzol (162) | 4-Hexylpyridin (163) |\n|---|---|---|\n| − Alken | 92 | **93** |\n| − Radikal | 91 | **92** |\n\nVerlass dich deshalb lieber auf die **Differenz**: 70 u ist ein Alken (C₅H₁₀), 71 u ist ein Radikal (•C₅H₁₁). Das gilt immer."
+      },
+      {
+       "titel": "d) Kette in 2-Stellung",
+       "text": "Dann liegt auf einer Seite der Kette ein Ring-C–H, auf der anderen das **N**. Das N ist basisch und nimmt das H leichter auf. Zähle nach: N, *ipso*-C, Cα, Cβ, Cγ, H, wieder ein Sechsring. m/z bleibt 93, nur die Struktur hat jetzt N–H statt CH₂ im Ring."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Ein Alkylpyridin stand in der Klausur 22/23 neben einem Alkylbenzol. Typische Fehler: 92 bei beiden Stoffen „McLafferty“ nennen, oder das Plus ans N schreiben und dann keinen Platz für die Doppelbindungen finden."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Neutralteilchen ist ein Enol, ortho belegt",
+     "aufgabe": "2-(2-Bromphenoxy)ethanol (M = 216 mit ⁷⁹Br) zeigt als höchste Signale m/z 172 und 174, beide gleich hoch.\n\n![Strukturformel 2-(2-Bromphenoxy)ethanol](img/struktur-3b-mol-N21.svg)\n\na) Zeichne den stufenförmigen Mechanismus m/z 216 → m/z 172. Zeichne halbe Pfeile für die Verschiebung eines Elektrons und ganze Pfeile für die Verschiebung eines Elektronenpaares. Kennzeichne eindeutig, wo Ladung und ungepaartes Elektron sitzen, und gib das Neutralteilchen an.\n\nb) Welche Summenformel hat das Neutralteilchen? Gehen hier 44 u als CO₂ ab?\n\nc) Warum kann das H nur an **eine** Stelle des Rings wandern?\n\nd) Ein weiteres Signal liegt bei m/z 31. Erkläre es.",
+     "ergebnis": "a) McLafferty-Umlagerung bei Aromaten.\n\n![McLafferty bei 2-(2-Bromphenoxy)ethanol](img/struktur-3b-mech-N21.svg)\n\nb) C₂H₄O, Vinylalkohol H₂C=CH–OH (44 u). CO₂ ist unmöglich.\n\nc) Das zweite *ortho*-C trägt das Br.\n\nd) CH₂=OH⁺, α-Spaltung am Alkohol-O.",
+     "loesung": [
+      {
+       "titel": "a) Startbild",
+       "text": "Wie bei jedem Phenolether: Punkt am *ortho*-C, Plus am *ipso*-C (dort hängt das O). Wähle das **freie** *ortho*-C, nicht das mit dem Br. Zeichne das Br in jedem Bild mit."
+      },
+      {
+       "titel": "a) Welches H?",
+       "text": "Sechsring zählen: *ortho*-C, *ipso*-C, O, CH₂, CH(OH), H. Das H kommt also vom **C mit der OH-Gruppe**, nicht von der OH-Gruppe selbst.\n\n![McLafferty-Umlagerung, zweistufig](img/struktur-3b-mech-N21.svg)"
+      },
+      {
+       "titel": "a) Die Pfeile einzeln",
+       "text": "**1. Schritt, H geht an den Ring:**\n\n- **1** (halb): das ungepaarte Elektron am ortho-C geht in die neue Bindung ortho-C–H.\n- **2** (halb): ein Elektron der Bindung C-2 der Kette–H kommt dazu, damit ist das neue Paar ortho-C–H komplett.\n- **3** (halb): das andere Elektron der Bindung C-2 der Kette–H bleibt am C-2 der Kette und ist dort das neue ungepaarte Elektron.\n\n**2. Schritt, O–C-Bindung bricht:**\n\n- **1** (halb): das ungepaarte Elektron am C-2 der Kette macht aus C-1 der Kette–C-2 der Kette eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung O–C-1 der Kette kommt dazu, damit ist das neue Paar C-1 der Kette–C-2 der Kette komplett.\n- **3** (halb): das andere Elektron der Bindung O–C-1 der Kette bleibt am O und ist dort das neue ungepaarte Elektron."
+      },
+      {
+       "titel": "b) Das Neutralteilchen",
+       "text": "- 216 − 172 = 44 u, abgegangen ist C₂H₄O (44 u), übrig bleibt C₆H₅BrO•⁺\n\n44 u hat drei bekannte Kandidaten: CO₂, C₃H₈ und C₂H₄O. Entscheide über die Struktur: Vom Phenol-O löst sich CH₂–CH₂–OH (C₂H₅O), ein H davon ist vorher in den Ring gewandert. Bleibt **C₂H₄O**, und zwischen den beiden C entsteht eine Doppelbindung: H₂C=CH–OH (**Vinylalkohol**, ein Enol). CO₂ bräuchte eine Säure- oder Estergruppe."
+      },
+      {
+       "titel": "c) Nur ein Platz",
+       "text": "Ein Phenolether hat zwei *ortho*-C. Hier ist eines mit Br besetzt. Bei 2,6-disubstituierten Phenolethern wären beide belegt, dann wäre dieser Weg stark behindert. Solche Fragen nach der Struktur des Ions lassen sich nur mit der richtigen Stellung von Br, O und CH₂ beantworten."
+      },
+      {
+       "titel": "d) m/z 31",
+       "text": "- 216 − 31 = 185 u, abgegangen ist C₇H₆BrO• (185 u), übrig bleibt CH₃O⁺\n\nHier startet die Reaktion am **Alkohol-O**: α-Spaltung zwischen den beiden CH₂. 31 = CH₂=OH⁺ ist das typische Zeichen für einen primären Alkohol (–CH₂OH). Es hat keinen Br-Partner."
+      },
+      {
+       "titel": "Probe und Punkte",
+       "text": "172 und 174 sind gleich hoch, das Br ist also noch im Ion. Das bestätigt, dass nur die Kette abging. Eine ganz ähnliche Aufgabe war 23/24 dran, dort war die Struktur des Phenol-Ions zu zeichnen. Typische Fehler: Ethen statt C₂H₄O, H am O statt am Ring, Br vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "PBC: vier Zeichnungen, eine stimmt",
+     "aufgabe": "Dipropylamin (M = 101) wird protoniert: MH⁺ hat m/z 102. Auf dem Weg zu m/z 60 tritt ein protonengebundener Komplex (PBC) auf. Vier Studierende haben ihn gezeichnet:\n\n![Vier Zeichnungen des protonengebundenen Komplexes](img/struktur-3b-pbc-auswahl.svg)\n\nWelche Zeichnung gibt volle Punkte? Begründe auch, was an den anderen falsch ist.",
+     "ergebnis": "Zeichnung 4.\n\n![Richtig gezeichneter protonengebundener Komplex](img/struktur-3b-pbc-richtig.svg)",
+     "loesung": [
+      {
+       "titel": "Was der PBC ausdrücken soll",
+       "text": "Im Ion-Neutral-Komplex liegt ein Propylkation neben neutralem Propylamin. Das Kation gibt ein H⁺ vom β-C ab. **Genau in diesem Moment** halten zwei Partner das Proton gemeinsam: das entstehende Propen und das N. Das ist der PBC. Nichts ist abgegangen, also weiter m/z 102."
+      },
+      {
+       "titel": "Die vier Merkmale",
+       "text": "1. Die zwei C des entstehenden Alkens sind mit einem **einfachen** Strich verbunden.\n2. Von **beiden** C geht je eine gestrichelte Linie zum H⁺.\n3. Vom H⁺ geht **eine** gestrichelte Linie zum N.\n4. Alles steht in eckigen Klammern, darunter m/z von MH⁺."
+      },
+      {
+       "titel": "Zeichnung 1: Doppelbindung",
+       "text": "Hier ist die C=C-Bindung schon fertig und dazu gehen noch zwei gestrichelte Linien ab. Das sind zu viele Bindungen. Die gestrichelten Linien stehen gerade für das Elektronenpaar, das später die Doppelbindung bildet. Genau dieser Fehler hat in einer korrigierten Arbeit 0,25 P gekostet."
+      },
+      {
+       "titel": "Zeichnung 2: das ist der INC",
+       "text": "Ein Kation mit Plus am C und ein neutrales Amin nebeneinander, kein gemeinsames Proton: So sieht der **Ion-Neutral-Komplex** aus. Er kommt einen Schritt früher. Die Beschriftung „PBC“ ist falsch."
+      },
+      {
+       "titel": "Zeichnung 3: nur ein C gebunden",
+       "text": "Das H⁺ hängt nur an einem der beiden C. So sieht ein gewöhnliches C–H aus, das gerade abgegeben wird. Im PBC ist das Proton an die ganze spätere Doppelbindung gebunden, also an **beide** C."
+      },
+      {
+       "titel": "Wie es weitergeht",
+       "text": "Der Komplex zerfällt. Das Proton bleibt beim basischeren Partner, hier dem Amin:\n\n$$102 - 42 = 60$$\n\nm/z 60 ist C₃H₇–NH₃⁺, Propen (42 u) geht neutral ab."
+      },
+      {
+       "titel": "Punkte",
+       "text": "Der PBC kommt in **jeder** Aufgabe 6 vor. In zwei korrigierten Arbeiten war er dort der einzige Abzug. Zeichne Nummer 4 heute dreimal aus dem Kopf, einmal mit N und einmal mit O als Partner."
+      }
+     ],
+     "auswahl": [
+      "Zeichnung 1",
+      "Zeichnung 2",
+      "Zeichnung 3",
+      "Zeichnung 4"
+     ],
+     "richtig": [
+      3
+     ]
     }
    ]
   },
@@ -1202,6 +1559,74 @@
       {
        "titel": "Was hier zusammenkommt",
        "text": "Isotopenmuster, Struktur und Differenzen. Reihenfolge, die immer funktioniert: erst Cl- oder Br-Partner suchen, dann die Differenz rechnen, dann prüfen, ob das Neutralteilchen im Ion vorhanden ist."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Vier Primärschritte, Br entscheidet je Ion",
+     "aufgabe": "3-Brompentan-2,4-dion (M = 178 mit ⁷⁹Br). Die Intensitäten sind modelliert, eingezeichnet sind nur die wichtigen Signale mit ihren Isotopensignalen.\n\n![Strukturformel 3-Brompentan-2,4-dion](img/struktur-3b-mol-N19.svg)\n\n![EI-Stabspektrum](img/struktur-3b-spek-sN19.svg)\n\na) Vier Ionen entstehen **direkt** aus M•⁺: 163, 136, 99 und 43. Gib zu jedem Mechanismus und Neutralteilchen an.\n\nb) Welche dieser Ionen enthalten noch Br? Woran siehst du das?\n\nc) m/z 121 ist das Ergebnis einer Sekundärfragmentierung. Aus welchem Ion entsteht es, und was geht ab?\n\nd) Warum ist 136 gerade, 163 aber ungerade?",
+     "ergebnis": "a) 163: α-Spaltung (− •CH₃). 136: H-Wanderung, − Keten (C₂H₂O). 99: σ-Spaltung, heterolytisch (− Br•). 43: α-Spaltung (− C₃H₄BrO•), Ion CH₃CO⁺.\n\nb) 163 und 136, erkennbar am gleich hohen Partner 2 u höher (165, 138).\n\nc) 163 → 121, − Keten (42 u).\n\nd) 136: ein ganzes Molekül ging ab. 163: ein Radikal ging ab.",
+     "loesung": [
+      {
+       "titel": "a) Alle schwachen Stellen suchen",
+       "text": "Das Molekül hat zwei C=O-Gruppen und eine C–Br-Bindung. Jede bietet eigene Wege an:\n\n- **links und rechts von C=O** bricht eine Bindung: α-Spaltung\n- **C–Br** bricht: σ-Spaltung\n- ein H kann wandern, dann geht ein ganzes Molekül ab"
+      },
+      {
+       "titel": "a) Differenzen rechnen",
+       "text": "- 178 − 163 = 15 u, abgegangen ist CH₃• (15 u), übrig bleibt C₄H₄BrO₂⁺\n- 178 − 136 = 42 u, abgegangen ist C₂H₂O (42 u), übrig bleibt C₃H₅BrO•⁺\n- 178 − 99 = 79 u, abgegangen ist Br• (79 u), übrig bleibt C₅H₇O₂⁺\n- 178 − 43 = 135 u, abgegangen ist C₃H₄BrO• (135 u), übrig bleibt C₂H₃O⁺\n\nBei 42 u denkst du zuerst an Propen. Hier gibt es keine Propylgruppe, aber CH₃–C=O: Das CH₃CO gibt ein H ab und geht als **Keten** H₂C=C=O."
+      },
+      {
+       "titel": "b) Br-Partner prüfen",
+       "text": "| Ion | Partner | Br noch da? |\n|---|---|---|\n| 163 | 165 (97 %) | ja |\n| 136 | 138 (97 %) | ja |\n| 99 | keiner | nein, Br• ist weg |\n| 43 | keiner | nein |\n\nDas Isotopenmuster beantwortet die Frage für **jedes Ion einzeln**. So bestätigst du die Zuordnung, ohne eine Struktur zu kennen."
+      },
+      {
+       "titel": "c) Der zweite Schritt",
+       "text": "| m/z → m/z | Differenz | Neutral |\n|---|---|---|\n| 163 → 121 | 42 u | C₂H₂O |\n\n163 ist CH₃CO–CHBr–C≡O⁺. Es hat noch eine CH₃CO-Gruppe, also kann wieder Keten abgehen. Übrig bleibt BrCH₂–C≡O⁺ mit m/z 121 (Partner 123).\n\nProbe: 24 + 2 + 79 + 16 = 121. Auch 136 → 121 (− •CH₃, 15 u) ist richtig: 136 ist ein Radikalkation und darf ein Radikal verlieren. Beide Wege führen zum selben Ion, schreib einen hin."
+      },
+      {
+       "titel": "d) Gerade und ungerade",
+       "text": "Kein N im Molekül, M = 178 gerade. Geht ein Radikal ab, ist das Ion ungerade (163, 99, 43). Geht ein Molekül ab, ist es gerade (136). 136 ist also ein Radikalkation, die anderen drei sind geschlossenschalig."
+      },
+      {
+       "titel": "So sehen die Ionen aus",
+       "text": "![Fragment-Ionen von 3-Brompentan-2,4-dion](img/struktur-3b-ionen-N19.svg)"
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Isotopenmuster, α- und σ-Spaltung, Keten-Verlust und die Gerade-ungerade-Regel. Ein Diketon mit Halogen stand in der Klausur 22/23. Dort waren 119 (− •CH₃, Cl noch drin) und 99 (− Cl•, kein Cl mehr) gefragt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Sechs Ionen, je ein Folgeschritt",
+     "aufgabe": "Kein Spektrum, nur Ionen. Überlege zu jedem Ion, was als Nächstes abgeht.\n\n![Sechs Fragment-Ionen, nummeriert](img/struktur-3b-drill.svg)\n\na) Ergänze die Tabelle.\n\n| Ion | m/z → m/z | Neutral |\n|---|---|---|\n| 1 | 85 → … | … |\n| 2 | 91 → … | … |\n| 3 | 100 → … | … |\n| 4 | 94 → … | … |\n| 5 | 122 → … | … |\n| 6 | 58 → … | … |\n\nb) Für ein Ion gibt es zwei sinnvolle Antworten. Welches ist es?\n\nc) In einem Fall geht ein Radikal ab. Warum ist das erlaubt?",
+     "ergebnis": "a)\n\n| Ion | m/z → m/z | Neutral |\n|---|---|---|\n| 1 | 85 → 57 | CO |\n| 2 | 91 → 65 | C₂H₂ |\n| 3 | 100 → 44 | C₄H₈ |\n| 4 | 94 → 66 | CO |\n| 5 | 122 → 105 | •OH |\n| 6 | 58 → 30 | C₂H₄ |\n\nb) Ion 3: auch 100 → 58 (− C₃H₆).\n\nc) Ion 5 ist ein Radikalkation.",
+     "loesung": [
+      {
+       "titel": "a) Frag zuerst: Was für ein Ion ist das?",
+       "text": "Für die Sekundärtabelle brauchst du nur vier Regeln:\n\n| Ion | verliert | u |\n|---|---|---|\n| Acylium R–C≡O⁺ | CO | 28 |\n| Benzyl, Phenyl | C₂H₂ | 26 |\n| Iminium mit Kette | Alken | 28, 42, 56 … |\n| Phenol•⁺ | CO | 28 |"
+      },
+      {
+       "titel": "a) Alle sechs durchgehen",
+       "text": "**Ion 1:** 85 − 28 (CO) = **57**. Acylium-Ion: CO geht ab.\n\n**Ion 2:** 91 − 26 (C₂H₂) = **65**. Benzylkation: immer C₂H₂.\n\n**Ion 3:** 100 − 56 (C₄H₈) = **44**. Ganze Butylkette weg.\n\n**Ion 4:** 94 − 28 (CO) = **66**. Phenol-Ion: CO aus dem Ring.\n\n**Ion 5:** 122 − 17 (•OH) = **105**. Ionisierte Säure, Radikal erlaubt.\n\n**Ion 6:** 58 − 28 (C₂H₄) = **30**. Ethyl kann nur Onium."
+      },
+      {
+       "titel": "b) Zwei Wege bei Ion 3",
+       "text": "CH₂=N⁺(CH₃)–C₄H₉ trägt eine Butylkette. Sie kann ganz abgehen (Onium-Reaktion, − C₄H₈, 56 u → **44**) oder bis auf ein CH₃ (McLafferty-Umlagerung von Onium-Ionen, − C₃H₆, 42 u → **58**).\n\nBei Ion 6 geht nur die Onium-Reaktion, denn eine Ethylgruppe hat kein γ-C."
+      },
+      {
+       "titel": "c) Radikalverlust aus einem Fragment",
+       "text": "Ion 5 (122) ist ionisierte Benzoesäure. Es entstand durch eine McLafferty-Umlagerung und trägt noch das ungepaarte Elektron. Die Even-Electron-Rule verbietet Radikalverluste nur bei geschlossenschaligen Ionen.\n\nIon 4 ist ebenfalls ein Radikalkation, verliert aber ein Molekül (CO). Auch das ist erlaubt."
+      },
+      {
+       "titel": "Falle bei 28 u",
+       "text": "Dreimal steht hier 28 u: Bei Ion 1 und 4 ist es CO, bei Ion 6 ist es C₂H₄. Ion 6 enthält gar kein O. Schau immer ins Ion, bevor du die Formel hinschreibst."
+      },
+      {
+       "titel": "Merke",
+       "text": "In der letzten Klausur brachte die Tabelle der Sekundärfragmentierungen 1,5 P, und eine leere Zeile war der einzige große Abzug der Aufgabe. Diese sechs Ionen decken fast alles ab, was vorkommen kann."
       }
      ]
     }
@@ -1493,6 +1918,62 @@
        "text": "Alle drei Fragen kamen in dieser oder ähnlicher Form schon in Klausuren vor. Lies, **wonach** gefragt ist: Baustein, Grund oder Folgerung. Ein richtiger Satz zur falschen Frage gibt keinen Punkt."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Weich gegen hart, Basispeak, M•⁺ fehlt",
+     "aufgabe": "Drei Kurzfragen, je 1 P.\n\na) Im EI-Spektrum eines Amins stehen zehn Fragmente, im ESI-Spektrum fast nur MH⁺. Warum?\n\nb) Was bedeutet „Basispeak“? Ist das immer das Molekülion?\n\nc) Bei 2,2-Dimethylhexan und *tert*-Butylmethylether sieht man im EI-Spektrum kein M•⁺. Warum?",
+     "ergebnis": "a) EI ist hart: viel Überschussenergie, M•⁺ zerfällt. ESI ist weich: MH⁺ entsteht fast ohne Überschussenergie.\n\nb) Höchstes Signal im Spektrum, auf 100 % gesetzt. Es ist oft ein Fragment.\n\nc) M•⁺ zerfällt sofort, weil ein sehr stabiles Ion entsteht (tertiäres Carbeniumion, Oxonium-Ion).",
+     "loesung": [
+      {
+       "titel": "a) Hart und weich",
+       "text": "**EI:** Elektronen mit 70 eV treffen das Molekül. Zum Ionisieren reichen 8 bis 10 eV, ein Teil des Rests bleibt als **Überschussenergie** im Ion. Dazu ist M•⁺ ein Radikalkation, es hat leichte Zerfallswege (α-Spaltung, McLafferty).\n\n**ESI:** Das Proton kommt schon in der Lösung oder im Tröpfchen dazu, Stöße mit Gas kühlen das Ion. Es bleibt kaum Überschussenergie übrig, und MH⁺ ist geschlossenschalig.\n\nWill man bei ESI Fragmente sehen, muss man Energie zuführen: **CID**."
+      },
+      {
+       "titel": "b) Basispeak",
+       "text": "Der **Basispeak** ist das Signal mit der höchsten Intensität. Es bekommt 100 %, alle anderen werden darauf bezogen. Bei Aminen ist es meist das Ion der α-Spaltung, bei Alkylbenzolen m/z 91.\n\nVerwechsle ihn nicht mit dem **Molekülion** (M•⁺, größte Masse ohne schwere Isotope). Das Molekülion kann winzig sein oder fehlen."
+      },
+      {
+       "titel": "c) Warum fehlt M•⁺?",
+       "text": "Je stabiler das entstehende Fragment, desto schneller zerfällt M•⁺ und desto kleiner ist sein Signal.\n\n- 2,2-Dimethylhexan: σ-Spaltung am quartären C gibt das ***tert*-Butylkation** (57).\n- *tert*-Butylmethylether: α-Spaltung gibt CH₃–O⁺=C(CH₃)₂ (73).\n\nAromaten sind das Gegenteil: Der Ring verteilt die Ladung, M•⁺ ist gut zu sehen."
+      },
+      {
+       "titel": "Folge für die Klausur",
+       "text": "Das größte m/z im Spektrum ist **nicht** automatisch M. Rechne M immer aus der Strukturformel aus. Wenn dort nichts steht, ist das bei verzweigten Alkanen, Ethern und Acetalen normal."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "Bei a) nur „ESI ist schonender“ schreiben: Es fehlt der Grund (Überschussenergie). Bei b) „Basispeak = Molekülion“ schreiben."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Radikalkation oder geschlossenschalig?",
+     "aufgabe": "In EI-Spektren verschiedener Stoffe tauchen diese sechs Ionen auf. (3 P)\n\n| Nr. | m/z | Formel |\n|---|---|---|\n| 1 | 58 | C₃H₆O |\n| 2 | 58 | C₃H₈N |\n| 3 | 91 | C₇H₇ |\n| 4 | 92 | C₇H₈ |\n| 5 | 105 | C₇H₅O |\n| 6 | 120 | C₈H₈O |\n\na) Entscheide für jedes Ion ohne Strukturzeichnung: Radikalkation oder geschlossenschalig?\n\nb) Welche der Ionen stammen aus einer Umlagerung (McLafferty), welche aus einer einfachen Spaltung?\n\nc) Zweimal steht m/z 58 da. Warum ist die Antwort verschieden?",
+     "ergebnis": "a) Radikalkationen: 1, 4, 6. Geschlossenschalig: 2, 3, 5.\n\nb) Umlagerung: 1, 4, 6. Einfache Spaltung: 2 (α), 3 (Benzyl), 5 (α).\n\nc) Ion 2 enthält ein N, dadurch dreht sich die Regel um.",
+     "loesung": [
+      {
+       "titel": "a) Die Schnellregel",
+       "text": "Entscheidend sind nur zwei Dinge: Ist m/z gerade? Wie viele N stecken im Ion?\n\n|  | m/z gerade | m/z ungerade |\n|---|---|---|\n| 0 oder 2 N | Radikalkation •⁺ | geschlossenschalig ⁺ |\n| 1 oder 3 N | geschlossenschalig ⁺ | Radikalkation •⁺ |\n\nDas folgt direkt aus der Stickstoffregel: M•⁺ ist selbst ein Radikalkation. Spaltet es ein **Molekül** ab, bleibt es eins. Spaltet es ein **Radikal** ab, sind danach alle Elektronen gepaart."
+      },
+      {
+       "titel": "a) Anwenden",
+       "text": "| Nr. | Ion | N | Ergebnis |\n|---|---|---|---|\n| 1 | C₃H₆O•⁺ | 0 | Radikalkation |\n| 2 | C₃H₈N⁺ | 1 | geschlossenschalig |\n| 3 | C₇H₇⁺ | 0 | geschlossenschalig |\n| 4 | C₇H₈•⁺ | 0 | Radikalkation |\n| 5 | C₇H₅O⁺ | 0 | geschlossenschalig |\n| 6 | C₈H₈O•⁺ | 0 | Radikalkation |"
+      },
+      {
+       "titel": "b) Woher kommen sie?",
+       "text": "- **1** (58): McLafferty eines Methylketons, ionisiertes Enol des Acetons\n- **2** (58): α-Spaltung eines Dimethylamins, CH₂=N⁺(CH₃)₂\n- **3** (91): Benzylspaltung\n- **4** (92): McLafferty bei Aromaten\n- **5** (105): α-Spaltung am Phenylketon, C₆H₅–C≡O⁺\n- **6** (120): McLafferty eines Phenylketons\n\nRadikalkation heißt hier immer: Umlagerung mit H-Wanderung, ein ganzes Molekül ging ab."
+      },
+      {
+       "titel": "c) Zweimal 58",
+       "text": "C₃H₆O hat kein N: 58 ist gerade, also Radikalkation. C₃H₈N hat ein N: 58 ist gerade, also geschlossenschalig. Deshalb brauchst du zur Zahl immer auch die Information, ob N im Ion ist."
+      },
+      {
+       "titel": "Wofür du das brauchst",
+       "text": "Beim Zeichnen weißt du dann sofort, ob ein **Punkt** ins Bild gehört. Und du weißt, was als Nächstes abgehen darf: Nur Radikalkationen dürfen Radikale verlieren."
+      }
+     ]
     }
    ]
   },
@@ -1688,6 +2169,82 @@
       {
        "titel": "Merke",
        "text": "Genau diese Fehler standen in korrigierten Arbeiten und kosteten jeweils 1 bis 2 P. Kontrolle für die Tabelle: Abstand der beiden Signale = 1/z. Steht dort 1, obwohl das Ion 2+ ist, hast du das Teilen vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: nur y-Ionen und MH⁺ gegeben",
+     "aufgabe": "Ein Tetrapeptid zeigt im ESI-Spektrum MH⁺ bei m/z 418. Im CID-Experiment siehst du nur die y-Reihe: m/z 147, 218 und 331.\n\n| Rest | Ala | Ser | Val | Leu |\n|---|---|---|---|---|\n| Masse in u | 71 | 87 | 99 | 113 |\n\n| Rest | Lys | His | Phe | Arg |\n|---|---|---|---|---|\n| Masse in u | 128 | 137 | 147 | 156 |\n\na) Bestimme die Sequenz vom N- zum C-Terminus.\n\nb) Sage b₂ und b₃ voraus und prüfe sie mit der Summe b + y.\n\nc) Warum siehst du hier vor allem y-Ionen und kaum b-Ionen?\n\nd) Eine Aminosäure ist nicht eindeutig. Welche?",
+     "ergebnis": "a) Ser-Leu-Ala-Lys\n\nb) b₂ = 201, b₃ = 272; b₂ + y₂ = b₃ + y₁ = 419\n\nc) Das Proton sitzt an der basischen Lys-Seitenkette, und Lys steht am C-Terminus.\n\nd) Leu, denn Ile hat dieselbe Masse (113).",
+     "loesung": [
+      {
+       "titel": "a) y₁ ist die letzte Aminosäure",
+       "text": "y-Ionen enthalten den **C-Terminus** und tragen + 19 (H₂O und H⁺):\n\n$$y_1 - 19 = 147 - 19 = 128$$\n\n128 u ist **Lys**. Lys steht also **rechts**, am Ende der Sequenz."
+      },
+      {
+       "titel": "a) Die Treppe nach links",
+       "text": "Jede weitere Differenz ist genau ein Rest:\n\n- y₂ − y₁ = 218 − 147 = 71 → **Ala**\n- y₃ − y₂ = 331 − 218 = 113 → **Leu**"
+      },
+      {
+       "titel": "a) Die erste Aminosäure über MH⁺",
+       "text": "Sie steckt in keinem y-Ion. MH⁺ ist das ganze Peptid, also wie „y₄“:\n\n418 − 331 = 87 → **Ser**\n\nSequenz: **Ser-Leu-Ala-Lys**. Achtung Richtung: Die y-Reihe liest du von rechts nach links, aufgeschrieben wird vom N-Terminus.\n\n![Schnittstellen in Ser-Leu-Ala-Lys](img/struktur-3b-pep-SLAK.svg)"
+      },
+      {
+       "titel": "b) b-Ionen vorhersagen",
+       "text": "b = Reste + 1:\n\n- b₂ = 87 + 113 + 1 = **201**\n- b₃ = 87 + 113 + 71 + 1 = **272**\n\nProbe: 201 + 218 = 419 und 272 + 147 = 419. Beides ist M + 2 = 417 + 2. Ganz ohne Reste geht es auch: b₂ = 419 − y₂."
+      },
+      {
+       "titel": "c) Warum y-Ionen?",
+       "text": "Bricht eine Amidbindung, gibt es zwei Bruchstücke, aber nur **ein** Proton. Es bleibt beim basischeren Stück. Lys hat eine NH₂-Gruppe in der Seitenkette und steht im rechten Stück. Darum trägt meist das y-Ion die Ladung."
+      },
+      {
+       "titel": "d) Leu oder Ile",
+       "text": "Beide haben die Formel C₆H₁₁NO im Rest, also 113 u. Über b- und y-Ionen sind sie nicht zu unterscheiden. Schreib „Leu (oder Ile)“, wenn danach gefragt ist."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Sequenz rückwärts aufgeschrieben (Lys-Ala-Leu-Ser)\n- bei y₁ nur 1 statt 19 abgezogen: 147 − 1 = 146 passt zu keinem Rest. Das ist dein Alarmzeichen.\n- Bei der letzten Aminosäure M statt MH⁺ benutzt, dann fehlt 1 u."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Alles zusammen: Tabelle, Spektrum, Oxazolon",
+     "aufgabe": "Das Tetrapeptid Ala-Gly-Arg-Val (C₁₆H₃₁N₇O₅) wird als [M+2H]²⁺ ausgewählt und mit Stoßgas fragmentiert. Es zerfällt in b₂⁺ und y₂⁺.\n\n| Rest | Ala | Gly | Arg | Val |\n|---|---|---|---|---|\n| Masse in u | 71 | 57 | 156 | 99 |\n\na) Vervollständige die Tabelle (höchstens ein ¹³C, eine Nachkommastelle).\n\n| Ion | m/z (¹²C) | m/z (¹³C) | Int. (%) |\n|---|---|---|---|\n| [M+2H]²⁺ | … | … | … |\n| b₂⁺ | … | … | … |\n| y₂⁺ | … | … | … |\n\nb) Gib die vollständige Formel des ¹³C-Isotopologs vom Dikation an und zeichne sein Isotopenmuster.\n\nc) Zeichne die Bildung des b₂-Ions als protoniertes Oxazolon (Seitenketten R₁ bis R₄).\n\nd) Welches m/z hätte a₂?",
+     "ergebnis": "a)\n\n| Ion | m/z (¹²C) | m/z (¹³C) | Int. (%) |\n|---|---|---|---|\n| [M+2H]²⁺ | 201,5 | 202 | 17,6 |\n| b₂⁺ | 129 | 130 | 5,5 |\n| y₂⁺ | 274 | 275 | 12,1 |\n\nb) [¹³C¹²C₁₅H₃₃N₇O₅]²⁺\n\n![Isotopenmuster des Dikations](img/struktur-3b-dik-AGRV.svg)\n\nc)\n\n![Bildung des b₂-Ions als protoniertes Oxazolon](img/struktur-3b-mech-oxazolon.svg)\n\nd) 101",
+     "loesung": [
+      {
+       "titel": "a) Dikation",
+       "text": "M = 71 + 57 + 156 + 99 + 18 = **401**. Zwei Protonen dazu, dann durch z = 2 teilen:\n\n$$\\frac{401+2}{2} = 201{,}5$$\n\nHalbzahlig, weil M ungerade ist (7 N-Atome). Das ¹³C-Signal liegt 0,5 daneben: 202."
+      },
+      {
+       "titel": "a) b₂ und y₂",
+       "text": "b₂ = 71 + 57 + 1 = **129**, y₂ = 156 + 99 + 19 = **274**. Probe: 129 + 274 = 403 = 2 · 201,5. Beide sind einfach geladen, Abstand also 1.\n\n![Schnittstellen in Ala-Gly-Arg-Val](img/struktur-3b-pep-AGRV.svg)"
+      },
+      {
+       "titel": "a) Intensitäten",
+       "text": "C-Atome **dieses** Ions zählen. Ala-Rest 3, Gly-Rest 2, Arg-Rest 6, Val-Rest 5, zusammen 16:\n\n- Dikation: 16 · 1,1 = **17,6**\n- b₂ (Ala, Gly): 5 · 1,1 = **5,5**\n- y₂ (Arg, Val): 11 · 1,1 = **12,1**\n\nProbe: 5,5 + 12,1 = 17,6."
+      },
+      {
+       "titel": "b) Formel und Spektrum",
+       "text": "Zwei H mehr als im Molekül (H₃₁ → H₃₃), ein C durch ¹³C ersetzt, Klammer und Ladung: **[¹³C¹²C₁₅H₃₃N₇O₅]²⁺**.\n\n![Isotopenmuster des Dikations](img/struktur-3b-dik-AGRV.svg)\n\nPunkte gibt es für beide Linien, den Abstand 0,5, die Höhe und die beschriftete Achse."
+      },
+      {
+       "titel": "c) Oxazolon",
+       "text": "![Bildung des b₂-Ions als protoniertes Oxazolon](img/struktur-3b-mech-oxazolon.svg)\n\n**Vorbereitung:** Das Proton sitzt am Amid-N **zwischen Aminosäure 2 und 3**. Das schwächt genau diese C–N-Bindung. Zeichne dort NH₂⁺.\n\n- **1** (ganz): freies Elektronenpaar am Carbonyl-O von AS 1 (im Bild der kurze Strich am O, kein Minuszeichen) greift das Carbonyl-C von AS 2 an. Es entsteht ein Fünfring.\n- **2** (ganz): das Elektronenpaar der C–N-Bindung geht zum N. Damit geht der Rest ab AS 3 als neutrales Molekül mit H₂N-Ende weg.\n- **3** und **4** (ganz): das Elektronenpaar der C=O-Gruppe klappt zum O hoch und wieder zurück, die C=O-Gruppe bleibt erhalten.\n\nIm Produkt verteilt das freie Elektronenpaar am N die Ladung: protoniertes Oxazolon."
+      },
+      {
+       "titel": "d) a₂",
+       "text": "Das b₂-Ion verliert CO: 129 − 28 = **101**."
+      },
+      {
+       "titel": "Wo sitzen die Ladungen?",
+       "text": "Im Dikation sitzt ein Proton an der Guanidin-Gruppe von Arg (stärkste Base), das zweite am N-Terminus. Beim Stoß wird das zweite beweglich und löst am Amid-N die b₂-Bildung aus. y₂ enthält Arg und behält das erste Proton. So bekommt jedes Bruchstück eine Ladung, und es geht nichts Neutrales verloren."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Die Peptid-Aufgabe aus 21/22 und 22/23 in einem Stück: Masse, Ladung, Isotopologe, Zeichnung und Mechanismus, dort zusammen 4 bis 5 P. Arbeite in dieser Reihenfolge: erst M, dann Tabelle, dann das Spektrum (schnelle Punkte), zuletzt der Mechanismus."
       }
      ]
     }

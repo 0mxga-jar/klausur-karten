@@ -9,7 +9,7 @@
    "id": "EK301",
    "gruppe": "Welcher Ansatz?",
    "frage": "Ein Körper wird plötzlich in ein anderes Fluid gelegt. Nach welchem Schema entscheidest du: durchmischt, Kurzzeit oder Langzeit?",
-   "antwort": "**Drei Fragen in dieser Reihenfolge:**\n\n1. **Ist $Bi=\\alpha R/\\lambda<0{,}1$?** (oder steht „Temperatur im Körper überall gleich“ da)\n → **durchmischt**, $\\vartheta^+=e^{-t/\\tau}$\n\n2. **Merkt die Mitte (oder die Rückseite) noch nichts?** $\\xi=x/(2\\sqrt{at})>1{,}8$\n → **Kurzzeit**, erfc\n\n3. **Ist $t^+=at/R^2>0{,}2$?**\n → **Langzeit**, $\\mu_1$ und $C_1$ aus Tabelle 2\n\n**Ist $t$ selbst gesucht,** rechne mit der Formel, die zur Frage passt, und prüfe hinterher: Frage nach einer dünnen Schicht am Rand → Kurzzeit. Frage nach der Mitte → Langzeit.\n\nDazwischen (etwa $t^+$ von 0,08 bis 0,2) ist keine ganz genau. In der Klausur liegt man fast nie dort.",
+   "antwort": "**Drei Fragen in dieser Reihenfolge:**\n\n1. **Ist $Bi=\\alpha R/\\lambda<0{,}1$?** (oder steht „Temperatur im Körper überall gleich“ da)\n → **durchmischt**, $\\vartheta^+=e^{-t/\\tau}$\n\n2. **Merkt die Mitte (oder die Rückseite) noch nichts?** $\\xi=x/(2\\sqrt{at})$ ist größer als 1,8 (Platte), 2,3 (Zylinder), 2,5 (Kugel)\n → **Kurzzeit**, erfc\n\n3. **Ist $t^+=at/R^2>0{,}2$?**\n → **Langzeit**, $\\mu_1$ und $C_1$ aus Tabelle 2\n\n**Ist $t$ selbst gesucht,** rechne mit der Formel, die zur Frage passt, und prüfe hinterher: Frage nach einer dünnen Schicht am Rand → Kurzzeit. Frage nach der Mitte → Langzeit.\n\nDazwischen (etwa $t^+$ von 0,08 bis 0,2) ist keine ganz genau. In der Klausur liegt man fast nie dort.",
    "pflicht": [
     "Bi prüfen",
     "Gültigkeit hinterher prüfen"
@@ -211,14 +211,14 @@
    "id": "EK323",
    "gruppe": "Punkte verschenkt",
    "frage": "Was ist am Beispiel-Spicker von ISIS falsch, und was fehlt dort?",
-   "antwort": "**Falsch:** Die Biot-Zahl für Diffusion steht dort mit α. Richtig:\n\n$$Bi_D=\\frac{\\beta\\,L}{D_{AB}}$$\n\n**Es fehlen und müssen auf dein Blatt:**\n\n- ln-Formel der einseitigen Diffusion\n- Wärmestrom der Rippe $\\dot Q_R=\\lambda A_qm\\theta_0\\tanh(mL)$\n- mittlere Temperatur $\\bar\\vartheta^+=D_1e^{-\\mu_1^2t^+}$\n- nach $t$ umgestellte Formeln (Kurz- und Langzeit)\n- Gültigkeit: ξ > 1,8 und $t^+$ > 0,2\n- eingedrungene Menge $2\\Delta c\\sqrt{Dt/\\pi}$\n- Kontakttemperatur\n- $P$-$NTU$-Formeln\n- $\\frac nr$-Term für Zylinder und Kugel\n\nAlso: nicht abschreiben, sondern als Gerüst benutzen.",
+   "antwort": "**Falsch:** Die Biot-Zahl für Diffusion steht dort mit α. Richtig:\n\n$$Bi_D=\\frac{\\beta\\,L}{D_{AB}}$$\n\n**Es fehlen und müssen auf dein Blatt:**\n\n- ln-Formel der einseitigen Diffusion\n- Wärmestrom der Rippe $\\dot Q_R=\\lambda A_qm\\theta_0\\tanh(mL)$\n- mittlere Temperatur $\\bar\\vartheta^+=D_1e^{-\\mu_1^2t^+}$\n- nach $t$ umgestellte Formeln (Kurz- und Langzeit)\n- Gültigkeit: Kurzzeit ab ξ > 1,8 (Platte), 2,3 (Zylinder), 2,5 (Kugel), Langzeit ab $t^+$ > 0,2\n- eingedrungene Menge $2\\Delta c\\sqrt{Dt/\\pi}$\n- Kontakttemperatur\n- $P$-$NTU$-Formeln\n- $\\frac nr$-Term für Zylinder und Kugel\n\nAlso: nicht abschreiben, sondern als Gerüst benutzen.",
    "info": "betrifft dein A4-Blatt"
   },
   {
    "id": "EK324",
    "gruppe": "Punkte verschenkt",
    "frage": "Jemand rechnet die Wärme einer Kartoffel aus der Randsteigung der Langzeitlösung von $t=0$ an. Warum ist das falsch?",
-   "antwort": "**Weil das erste Reihenglied am Anfang nicht stimmt.** Bei kleinen Zeiten ist der echte Wärmestrom am Rand viel größer, als das erste Glied sagt. Wer ab $t=0$ integriert, lässt genau den stärksten Teil weg.\n\nEine Musterlösung macht diesen Fehler und liegt rund 30 % zu tief.\n\n**Richtig** über die mittlere Temperatur zum **Endzeitpunkt** (dort gilt $t^+>0{,}2$):\n\n$$Q=Mc(\\vartheta_U-\\vartheta_0)\\left(1-D_1e^{-\\mu_1^2t^+}\\right)$$\n\nDas ist eine reine Bilanz: Was der Körper jetzt enthält, muss hineingeflossen sein. Wie schnell es unterwegs ging, ist egal.\n\n**Allgemein:** Mengen lieber aus Anfang und Ende bilanzieren als Ströme über die Zeit integrieren.",
+   "antwort": "**Weil das erste Reihenglied am Anfang nicht stimmt.** Bei kleinen Zeiten ist der echte Wärmestrom am Rand viel größer, als das erste Glied sagt. Wer ab $t=0$ integriert, lässt genau den stärksten Teil weg.\n\nEine Musterlösung macht diesen Fehler und liegt rund 30 % zu tief.\n\n**Richtig** über die mittlere Temperatur zum **Endzeitpunkt** (dort gilt $t^+>0{,}2$):\n\n$$Q=Mc(\\vartheta_U-\\vartheta_0)\\left(1-D_1e^{-\\mu_1^2t^+}\\right)$$\n\nDas ist eine reine Bilanz: Was der Körper jetzt enthält, muss hineingeflossen sein. Wie schnell es unterwegs ging, ist egal.\n\n**Allgemein:** Mengen lieber aus Anfang und Ende bilanzieren als Ströme über die Zeit integrieren.\n\n**Wenn die Aufgabe den Weg über den Wandgradienten ausdrücklich verlangt:** Hinschreiben, ausrechnen und einen Satz dazu, dass das erste Glied am Anfang zu wenig liefert. Durchgerechnet in der Kombi-Aufgabe „Wärmemenge auf zwei Wegen“.",
    "info": "WiSe 19/20 · Fehler in der Lösung"
   },
   {

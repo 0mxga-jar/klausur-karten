@@ -209,6 +209,23 @@
    "info": "Klausur WS17/18 (Monotonie) · 2022"
   },
   {
+   "id": "DG37",
+   "gruppe": "Existenz und Eindeutigkeit",
+   "frage": "$$x'=2\\cos(x^3)-5e^{t},\\quad x(0)=1$$\n\nWarum fällt diese Lösung für $t\\ge0$ streng, obwohl du sie nicht ausrechnen kannst?",
+   "antwort": "**Abschätzen.** Beide Teile einzeln nach oben begrenzen:\n\n- $\\cos(\\dots)\\le1$, egal was darin steht, also $2\\cos(x^3)\\le2$\n- $e^{t}\\ge1$ für $t\\ge0$, also $-5e^{t}\\le-5$\n\n$$x'(t)\\le2-5=-3<0$$\n\nDas gilt für jedes $t\\ge0$, also fällt $x$ streng.\n\n**Gratis dazu:** Wer überall mindestens mit $3$ fällt, liegt unter der Geraden $x(t)\\le1-3t$.\n\n**„Genau eine Lösung“** begründest du extra: $G(t,x)=2\\cos(x^3)-5e^t$ ist auf ganz $\\mathbb R^2$ stetig differenzierbar, also gilt der Existenz- und Eindeutigkeitssatz.",
+   "fehler": [
+    "Nur $x'(0)=2\\cos1-5<0$ ausrechnen. Ein Punkt reicht nicht, die Ungleichung muss für alle $t$ gelten.",
+    "Bei $-5e^t$ die Richtung verwechseln: Aus $e^t\\ge1$ wird durch das Minus $-5e^t\\le-5$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und wenn nur $x'\\le-e^{-t}$ bekannt ist: Geht $x$ dann gegen $-\\infty$?",
+     "a": "Nein. $x=e^{-t}$ erfüllt das und geht gegen $0$. Gegen $-\\infty$ braucht es eine **feste** Schranke $x'\\le-c$."
+    }
+   ],
+   "info": "wie Klausur April 2018 · 5 P"
+  },
+  {
    "id": "DG19",
    "gruppe": "Lineare Systeme",
    "frage": "Wie machst du aus $x'''+2x''-5x'+3x=\\cos t$ ein System 1. Ordnung?",

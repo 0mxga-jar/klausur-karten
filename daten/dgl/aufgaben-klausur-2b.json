@@ -478,6 +478,110 @@
        "text": "**Punkte (von 10):** a) 6, b) 3, c) 1.\n\n**Typische Fehler**\n\n- bei (i) „zwei Bedingungen, zwei Konstanten, also eindeutig“ schreiben. Das gilt nur für Anfangswerte\n- in b) $\\omega=0$ oder negative $n$ dazunehmen. $\\omega>0$ war verlangt, und $\\sin(-nx)=-\\sin(nx)$ bringt nichts Neues"
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Stab der Länge 1 oder 2: π im Sinus",
+     "aufgabe": "Für $u(x,t)$ gilt die Wärmeleitungsgleichung $u_t=u_{xx}$.\n\na) Der Stab hat die Länge 1, also $u(0,t)=u(1,t)=0$. Bestimme alle Lösungen $u=X(x)T(t)$, die nicht null sind. Du darfst benutzen, dass $X''/X$ dafür negativ sein muss.\n\nb) Bestimme die Lösung mit $u(x,0)=3\\sin(\\pi x)-\\sin(4\\pi x)$.\n\nc) Jetzt ist der Stab 2 lang: $w_t=w_{xx}$, $w(0,t)=w(2,t)=0$ und $w(x,0)=5\\sin\\frac{\\pi x}{2}-2\\sin(3\\pi x)$. Bestimme $w$.\n\nd) Nach welcher Zeit ist der Anteil mit $\\sin(\\pi x)$ aus b) auf die Hälfte gefallen?",
+     "ergebnis": "a) $u_n=c_n\\,e^{-n^2\\pi^2t}\\sin(n\\pi x)$, $n=1,2,3,\\dots$\n\nb) $$u(x,t)=3e^{-\\pi^2t}\\sin(\\pi x)-e^{-16\\pi^2t}\\sin(4\\pi x)$$\n\nc) $$\\begin{aligned}w(x,t)&=5e^{-\\frac{\\pi^2}{4}t}\\sin\\frac{\\pi x}{2}\\\\&\\quad-2e^{-9\\pi^2t}\\sin(3\\pi x)\\end{aligned}$$\n\nd) $t=\\frac{\\ln2}{\\pi^2}\\approx0{,}07$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "Bisher war der Stab meist $\\pi$ lang. Dann heißen die Lösungen $\\sin(nx)$ und $e^{-n^2t}$. Bei jeder anderen Länge $L$ rutscht ein Faktor in den Sinus, und **sein Quadrat** in die e-Funktion. Genau dort passieren die Fehler."
+      },
+      {
+       "titel": "a) Trennen",
+       "text": "$u=X(x)T(t)$ einsetzen und durch $XT$ teilen:\n\n$$\\frac{T'}{T}=\\frac{X''}{X}=-\\omega^2$$\n\nLinks steht nur $t$, rechts nur $x$, also sind beide Seiten konstant. Dass die Konstante negativ ist, darfst du benutzen. Schreibe sie als $-\\omega^2$ mit $\\omega>0$:\n\n$$X=c_1\\cos(\\omega x)+c_2\\sin(\\omega x),\\qquad T=e^{-\\omega^2t}$$"
+      },
+      {
+       "titel": "a) Randbedingungen bei 0 und 1",
+       "text": "$X(0)=c_1=0$. Dann $X(1)=c_2\\sin(\\omega)=0$ mit $c_2\\neq0$, also\n\n$$\\sin\\omega=0\\quad\\Rightarrow\\quad\\omega=n\\pi,\\ n=1,2,3,\\dots$$\n\nHier ist $\\omega$ selbst ein Vielfaches von $\\pi$, weil am Rand $x=1$ steht und nicht $x=\\pi$. In $T$ steht $\\omega^2=n^2\\pi^2$:\n\n$$u_n=c_n\\,e^{-n^2\\pi^2t}\\sin(n\\pi x)$$"
+      },
+      {
+       "titel": "b) Ablesen",
+       "text": "$3\\sin(\\pi x)$ ist $n=1$, $-\\sin(4\\pi x)$ ist $n=4$. Exponenten: $-\\pi^2$ und $-16\\pi^2$.\n\n$$u(x,t)=3e^{-\\pi^2t}\\sin(\\pi x)-e^{-16\\pi^2t}\\sin(4\\pi x)$$\n\n**Probe** am zweiten Anteil: Zweimal nach $x$ ableiten gibt den Faktor $-(4\\pi)^2=-16\\pi^2$. Einmal nach $t$ ableiten gibt denselben Faktor. Passt."
+      },
+      {
+       "titel": "c) Länge 2",
+       "text": "Der Rand ist jetzt bei $x=2$: $\\sin(2\\omega)=0$, also $\\omega=\\frac{n\\pi}{2}$. Allgemein gilt\n\n$$\\omega=\\frac{n\\pi}{L}$$\n\n$\\sin\\frac{\\pi x}{2}$ hat $\\omega=\\frac\\pi2$ (das ist $n=1$). $\\sin(3\\pi x)$ hat $\\omega=3\\pi$ (das ist $n=6$). Beide sind erlaubt. Für die e-Funktion brauchst du nur $\\omega^2$: $\\frac{\\pi^2}{4}$ und $9\\pi^2$.\n\n$$\\begin{aligned}w(x,t)&=5e^{-\\frac{\\pi^2}{4}t}\\sin\\frac{\\pi x}{2}\\\\&\\quad-2e^{-9\\pi^2t}\\sin(3\\pi x)\\end{aligned}$$\n\n**Abkürzung:** $n$ musst du gar nicht bestimmen. Lies $\\omega$ aus dem Sinus ab und schreibe $e^{-\\omega^2t}$ davor."
+      },
+      {
+       "titel": "d) Halbwertszeit",
+       "text": "$$\\begin{aligned}e^{-\\pi^2t}&=\\tfrac12\\\\-\\pi^2t&=-\\ln2\\\\t&=\\frac{\\ln2}{\\pi^2}\\approx0{,}07\\end{aligned}$$\n\nBeim Stab der Länge 2 dauert es für den langsamsten Anteil viermal so lange, denn dort steht $\\frac{\\pi^2}{4}$ im Exponenten."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "**Punkte (von 10):** a) 4, b) 2, c) 3, d) 1.\n\n- $e^{-n^2t}$ ohne $\\pi^2$. Das ist die Formel für $L=\\pi$, auswendig gelernt statt hergeleitet\n- $e^{-n\\pi t}$: $\\omega$ wird **quadriert**\n- bei c) wieder $\\sin(n\\pi x)$ ansetzen und dann $\\sin\\frac{\\pi x}{2}$ nicht unterbringen"
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "t vor u_xx: t² im Exponenten, mit Rand",
+     "aufgabe": "Für $0\\le x\\le\\pi$, $t\\ge0$ ist gegeben\n\n$$u_t=2t\\,u_{xx}-u$$\n\nmit $u(0,t)=u(\\pi,t)=0$.\n\na) Trenne mit dem Produktansatz die Variablen. (3 P)\n\nb) Bestimme alle Produktlösungen, die die Randbedingungen erfüllen und nicht null sind. Du darfst benutzen, dass $X''/X$ negativ sein muss. (4 P)\n\nc) Bestimme die Lösung mit $u(x,0)=\\sin x+4\\sin3x$. (2 P)\n\nd) Vergleiche mit $u_t=2u_{xx}-u$: Wo steckt der Unterschied, und was bedeutet er für kleine $t$? (1 P)",
+     "ergebnis": "a) $\\frac{T'+T}{2t\\,T}=\\frac{X''}{X}=-\\omega^2$\n\nb) $u_n=c_n\\,e^{-t-n^2t^2}\\sin(nx)$, $n=1,2,3,\\dots$\n\nc) $$u(x,t)=e^{-t-t^2}\\sin x+4e^{-t-9t^2}\\sin3x$$\n\nd) $t^2$ statt $2t$ im Exponenten: Am Anfang gleicht sich fast nichts aus.",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Produktansatz, Randbedingungen und eine lineare DGL 1. Ordnung, deren Koeffizient von $t$ abhängt. Ein $t$ vor $u_{xx}$ stört den Produktansatz nicht. Es muss nur auf die $T$-Seite."
+      },
+      {
+       "titel": "a) Einsetzen und sortieren",
+       "text": "$$X\\,T'=2t\\,X''\\,T-X\\,T$$\n\nDurch $X\\,T$ teilen:\n\n$$\\frac{T'}{T}=2t\\,\\frac{X''}{X}-1$$\n\nNoch nicht fertig: Rechts stehen $t$ und $x$ gemischt. Erst die $-1$ nach links, dann durch $2t$ teilen:\n\n$$\\frac{T'+T}{2t\\,T}=\\frac{X''}{X}$$\n\nJetzt steht links nur $t$, rechts nur $x$. Beide Seiten sind also gleich einer Konstanten, $-\\omega^2$ mit $\\omega>0$. (Durch $2t$ teilen geht für $t>0$. Die Lösung wird sich bis $t=0$ fortsetzen lassen.)"
+      },
+      {
+       "titel": "b) X und Rand",
+       "text": "$X''=-\\omega^2X$ mit $X(0)=0$ und $X(\\pi)=0$ kennst du: $\\omega=n$ und $X=\\sin(nx)$ für $n=1,2,3,\\dots$\n\nDie $x$-Seite merkt vom $t$ im Koeffizienten nichts."
+      },
+      {
+       "titel": "b) T: Stammfunktion des Koeffizienten",
+       "text": "Aus $\\frac{T'+T}{2t\\,T}=-n^2$ wird\n\n$$T'=-(1+2n^2t)\\,T$$\n\nLinear und homogen, Form $T'=a(t)\\,T$. Lösung ist $e^{A(t)}$ mit einer Stammfunktion $A$ von $a(t)=-1-2n^2t$:\n\n$$A(t)=-t-n^2t^2\\quad\\Rightarrow\\quad T=C\\,e^{-t-n^2t^2}$$\n\n$$u_n=c_n\\,e^{-t-n^2t^2}\\sin(nx)$$"
+      },
+      {
+       "titel": "c) Anfangsbedingung",
+       "text": "Bei $t=0$ sind alle e-Faktoren 1. Vergleich mit $\\sin x+4\\sin3x$: $c_1=1$, $c_3=4$, sonst null.\n\n$$u(x,t)=e^{-t-t^2}\\sin x+4e^{-t-9t^2}\\sin3x$$\n\n**Probe** am ersten Anteil: $u_t=(-1-2t)\\,u$. Rechts $2t\\cdot(-u)-u=(-2t-1)\\,u$. Gleich."
+      },
+      {
+       "titel": "d) Vergleich",
+       "text": "Ohne das $t$ vor $u_{xx}$ stünde im Exponenten $-t-2n^2t$. Hier steht $-t-n^2t^2$. Für kleine $t$ ist $t^2$ viel kleiner als $2t$, der Ausgleich zwischen warm und kalt startet also erst langsam. Später ist es umgekehrt: Ab $t=2$ ist $t^2$ größer als $2t$."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- $T=e^{-(1+2n^2t)\\,t}$: Den Koeffizienten einfach mit $t$ malnehmen geht nur, wenn er **konstant** ist. Sonst integrieren, aus $2n^2t$ wird $n^2t^2$.\n- $2t$ auf der $x$-Seite stehen lassen und trotzdem „beide Seiten konstant“ schreiben\n- $e^{-t-9t^2}$ als $e^{-t}-e^{9t^2}$ lesen. Es ist das Produkt $e^{-t}\\cdot e^{-9t^2}$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zusatzterm und Länge 2π zusammen",
+     "aufgabe": "Gegeben ist $u_t=u_{xx}-2u$ für $u(x,t)$, $t\\ge0$.\n\na) Bestimme mit dem Produktansatz alle reellen Lösungen, die in $x$ periodisch und nicht konstant sind. Behandle dabei alle Vorzeichen der Trennungskonstanten. (5 P)\n\nb) Löse die PDE mit $u(0,t)=u(2\\pi,t)=0$ und $u(x,0)=4\\sin\\frac x2-\\sin3x$. (5 P)",
+     "ergebnis": "a) $u=e^{-(\\omega^2+2)t}\\left(c_1\\cos\\omega x+c_2\\sin\\omega x\\right)$ mit $\\omega>0$\n\nb) $$u(x,t)=4e^{-\\frac94t}\\sin\\frac x2-e^{-11t}\\sin3x$$",
+     "loesung": [
+      {
+       "titel": "a) Trennen",
+       "text": "$u=X(x)T(t)$ einsetzen, durch $XT$ teilen, den Zusatzterm zur $t$-Seite bringen:\n\n$$\\frac{T'}{T}+2=\\frac{X''}{X}=\\lambda$$\n\nLinks nur $t$, rechts nur $x$, also sind beide Seiten gleich einer Konstanten $\\lambda$. Diesen Satz hinschreiben, er gibt Punkte."
+      },
+      {
+       "titel": "a) Drei Fälle für λ",
+       "text": "- $\\lambda>0$: $X=c_1e^{\\sqrt\\lambda x}+c_2e^{-\\sqrt\\lambda x}$. Eine Summe von e-Funktionen wiederholt sich nie, außer sie ist null. Nicht periodisch.\n- $\\lambda=0$: $X=c_1+c_2x$. Eine Gerade ist nur periodisch, wenn sie waagerecht ist. Dann ist sie konstant, und das ist ausgeschlossen.\n- $\\lambda<0$: schreibe $\\lambda=-\\omega^2$ mit $\\omega>0$. $X=c_1\\cos\\omega x+c_2\\sin\\omega x$ ist periodisch.\n\nEs bleibt nur $\\lambda=-\\omega^2$."
+      },
+      {
+       "titel": "a) T und Ergebnis",
+       "text": "$$T'=-(\\omega^2+2)\\,T\\quad\\Rightarrow\\quad T=C\\,e^{-(\\omega^2+2)t}$$\n\n$C$ steckt in $c_1$ und $c_2$:\n\n$$u=e^{-(\\omega^2+2)t}\\left(c_1\\cos\\omega x+c_2\\sin\\omega x\\right)$$"
+      },
+      {
+       "titel": "b) Randbedingungen bei 0 und 2π",
+       "text": "$X(0)=c_1=0$. $X(2\\pi)=c_2\\sin(2\\pi\\omega)=0$ verlangt $2\\pi\\omega=n\\pi$, also\n\n$$\\omega=\\frac n2,\\quad n=1,2,3,\\dots$$\n\nEs sind also auch **halbe** Frequenzen erlaubt. $\\sin\\frac x2$ passt genau einmal als halber Bogen zwischen $0$ und $2\\pi$."
+      },
+      {
+       "titel": "b) Anfangsbedingung",
+       "text": "- $4\\sin\\frac x2$: $\\omega=\\frac12$, Exponent $-\\left(\\frac14+2\\right)=-\\frac94$\n- $-\\sin3x$: $\\omega=3$ (das ist $n=6$), Exponent $-(9+2)=-11$\n\n$$u(x,t)=4e^{-\\frac94t}\\sin\\frac x2-e^{-11t}\\sin3x$$\n\nSummieren ist erlaubt, weil die PDE linear und homogen ist und die Ränder null sind."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** am ersten Anteil: $u_{xx}=-\\frac14u$, also $u_{xx}-2u=-\\frac94u=u_t$. Passt.\n\nIm Februar 2018 kamen Zusatzterm, „periodisch und nicht konstant“ und der Rand bei $2\\pi$ zusammen in einer Aufgabe.\n\n- $n$ statt $\\frac n2$ in den Exponenten setzen: $e^{-(1+2)t}$ zu $\\sin\\frac x2$ ist falsch\n- den Zusatzterm nur beim ersten Anteil berücksichtigen\n- in a) die Fälle $\\lambda\\ge0$ ohne Begründung weglassen"
+      }
+     ]
     }
    ]
   },
@@ -552,7 +656,7 @@
      "stufe": 2,
      "spielart": "E nachprüfen: Pendel und größter Ausschlag",
      "aufgabe": "Ein reibungsfreies Pendel mit Winkel $\\varphi(t)$ erfüllt $\\varphi''=-4\\sin\\varphi$.\n\na) Schreibe die DGL als System für $x=\\varphi$, $y=\\varphi'$.\n\nb) Zeige, dass $E(x,y)=\\frac{y^2}{2}-4\\cos x$ eine Erhaltungsgröße ist.\n\nc) Das Pendel startet bei $\\varphi(0)=0$ mit $\\varphi'(0)=2$. Wie groß wird der Winkel höchstens?\n\nd) Ab welcher Startgeschwindigkeit $\\varphi'(0)>0$ bei $\\varphi(0)=0$ überschlägt sich das Pendel?\n\ne) Mit Reibung lautet die DGL $\\varphi''=-4\\sin\\varphi-d\\,\\varphi'$ mit $d>0$. Ist $E$ noch eine Erhaltungsgröße?",
-     "ergebnis": "a) $x'=y$, $y'=-4\\sin x$\n\nc) $\\varphi_{\\max}=\\frac{\\pi}{3}$\n\nd) für $\\varphi'(0)>4$\n\ne) nein, $E$ nimmt ab: $\\frac{d}{dt}E=-d\\,y^2\\le0$",
+     "ergebnis": "a) $x'=y$, $y'=-4\\sin x$\n\nb) $E_x\\,x'+E_y\\,y'=4y\\sin x-4y\\sin x=0$\n\nc) $\\varphi_{\\max}=\\frac{\\pi}{3}$\n\nd) für $\\varphi'(0)>4$\n\ne) nein, $E$ nimmt ab: $\\frac{d}{dt}E=-d\\,y^2\\le0$",
      "loesung": [
       {
        "titel": "Worum geht es?",
@@ -684,7 +788,7 @@
      "stufe": 3,
      "spielart": "Phasenbahnen als Niveaulinien lesen",
      "aufgabe": "Für das System $x'=2y$, $y'=4x-4x^3$ zeigt das Bild einige Phasenbahnen (Pfeile fehlen absichtlich).\n\n![Phasenbahnen mit vier Kurven A bis D: eine große Kurve außen, eine liegende Acht, eine kleine Kurve rechts und eine kleine Kurve links](img/k2b-bahnen-frage.svg)\n\na) Zeige, dass $E=x^4-2x^2+y^2$ eine Erhaltungsgröße ist. Was haben die Kurven im Bild mit $E$ zu tun?\n\nb) Bestimme die Gleichgewichtspunkte.\n\nc) Auf welcher Kurve (A bis D) läuft die Lösung, die in $(0,1)$ startet? Auf welcher die mit Start in $(1,\\tfrac{1}{\\sqrt2})$?\n\nd) In welche Richtung werden die Kurven durchlaufen?\n\ne) Was passiert mit der Lösung, die in $(\\sqrt2,0)$ startet, für $t\\to\\infty$?",
-     "ergebnis": "b) $(0,0)$, $(1,0)$, $(-1,0)$\n\nc) Start $(0,1)$: Kurve A ($E=1$). Start $(1,\\frac1{\\sqrt2})$: Kurve C ($E=-\\frac12$, rechts)\n\nd) im Uhrzeigersinn um $(1,0)$ und $(-1,0)$: oben nach rechts, unten nach links\n\ne) sie läuft auf der Acht (Kurve B) gegen $(0,0)$, erreicht den Punkt aber nie",
+     "ergebnis": "a) $E_x\\,x'+E_y\\,y'=0$. Auf jeder Kurve hat $E$ einen festen Wert.\n\nb) $(0,0)$, $(1,0)$, $(-1,0)$\n\nc) Start $(0,1)$: Kurve A ($E=1$). Start $(1,\\frac1{\\sqrt2})$: Kurve C ($E=-\\frac12$, rechts)\n\nd) im Uhrzeigersinn um $(1,0)$ und $(-1,0)$: oben nach rechts, unten nach links\n\ne) sie läuft auf der Acht (Kurve B) gegen $(0,0)$, erreicht den Punkt aber nie",
      "loesung": [
       {
        "titel": "Worum geht es?",
@@ -1120,6 +1224,78 @@
        "text": "Definitionsaussagen sind schnelle Punkte, wenn die Definition auf deinem A4-Blatt steht: linear, autonom, homogen, Gleichgewichtspunkt, Fundamentalsystem."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Lebensdauer, Sprung und Zentrum",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) Die Lösung von $x'=x^2$, $x(0)=1$ existiert nicht auf ganz $\\mathbb{R}$.\n\nb) $\\mathcal{L}[u_1(t)\\,t^2](s)=\\frac{2e^{-s}}{s^3}$\n\nc) Für alle differenzierbaren Funktionen $X$ und $T$ löst $u(x,t)=X(x)+T(t)$ die PDE $u_{xt}=0$.\n\nd) Die Linearisierung eines nichtlinearen Systems zeigt in einem Gleichgewichtspunkt ein Zentrum. Dann hat auch das nichtlineare System dort ein Zentrum.\n\ne) Hat $x''+ax'+bx=0$ mit reellen Zahlen $a$, $b$ die Lösung $e^{t}\\sin t$, dann ist auch $e^{t}\\cos t$ eine Lösung.",
+     "ergebnis": "a) **wahr**: $x=\\frac{1}{1-t}$ läuft bei $t=1$ gegen unendlich\n\nb) **falsch**: richtig ist $e^{-s}\\left(\\frac2{s^3}+\\frac2{s^2}+\\frac1s\\right)$\n\nc) **wahr**: $u_x=X'(x)$ hängt nicht von $t$ ab, also $u_{xt}=0$\n\nd) **falsch**: Realteil 0: keine Aussage. Gegenbeispiel $x'=y-x^3$, $y'=-x-y^3$\n\ne) **wahr**: $e^{t}\\sin t$ gehört zu $1\\pm i$, und beide Nullstellen kommen zusammen vor",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Fünf Themen, ein Vorgehen: Schreib zuerst den Satz oder die Formel hin, um die es geht, und prüfe dann, ob die Voraussetzung wirklich erfüllt ist."
+      },
+      {
+       "titel": "a) Wahr: Explosion bei t = 1",
+       "text": "Trennen: $-\\frac1x=t+C$, mit $x(0)=1$ ist $C=-1$:\n\n$$x(t)=\\frac{1}{1-t}$$\n\nFür $t\\to1$ geht $x\\to\\infty$. Die Lösung lebt nur auf $]-\\infty,1[$, obwohl die rechte Seite $x^2$ überall glatt ist. Der Eindeutigkeitssatz garantiert eben nur ein **Stück** der Lösung."
+      },
+      {
+       "titel": "b) Falsch: t² muss erst durch t − 1 ausgedrückt werden",
+       "text": "Der Verschiebungssatz braucht $u_1(t)\\,g(t-1)$. Umschreiben mit $t=(t-1)+1$:\n\n$$t^2=(t-1)^2+2(t-1)+1$$\n\nAlso ist $g(t)=t^2+2t+1$, und\n\n$$\\mathcal{L}[u_1(t)\\,t^2](s)=e^{-s}\\left(\\frac2{s^3}+\\frac2{s^2}+\\frac1s\\right)$$\n\nDie Formel aus der Aussage gehört zu $u_1(t)\\,(t-1)^2$."
+      },
+      {
+       "titel": "c) Wahr: eine Summe getrennter Funktionen",
+       "text": "Nach $x$ ableiten: $T(t)$ ist dabei konstant, also $u_x=X'(x)$. Darin kommt kein $t$ vor. Noch einmal nach $t$ abgeleitet bleibt $0$.\n\nBeim **Produkt** $X(x)T(t)$ wäre $u_{xt}=X'T'$, und das ist meistens nicht null."
+      },
+      {
+       "titel": "d) Falsch: der Satz schweigt bei Realteil 0",
+       "text": "Zentrum heißt Eigenwerte $\\pm i\\beta$, Realteil null. Dann entscheiden die Terme, die beim Linearisieren weggefallen sind.\n\n**Gegenbeispiel:** $x'=y-x^3$, $y'=-x-y^3$ hat in $(0,0)$ die Eigenwerte $\\pm i$. Für $r^2=x^2+y^2$ gilt aber\n\n$$(r^2)'=2xx'+2yy'=-2x^4-2y^4$$\n\nDas ist außerhalb von $(0,0)$ negativ. Der Abstand schrumpft, die Bahnen laufen nach innen statt im Kreis."
+      },
+      {
+       "titel": "e) Wahr: komplexe Nullstellen kommen als Paar",
+       "text": "$e^{t}\\sin t$ kann nur aus der Nullstelle $1+i$ entstehen. Bei reellen Koeffizienten ist dann auch $1-i$ Nullstelle. Das Paar liefert **beide** Funktionen, $e^{t}\\cos t$ und $e^{t}\\sin t$.\n\nDie DGL steht damit sogar fest: $(\\lambda-1)^2+1=\\lambda^2-2\\lambda+2$, also $x''-2x'+2x=0$."
+      },
+      {
+       "titel": "Merke",
+       "text": "Zwei Aussagen klingen plausibel und sind falsch, weil ein Schritt fehlt: das Umschreiben auf $t-1$ und der Blick auf „Realteil genau null“. Beides sind Klassiker."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei Stöße, Wronski null, Schranken",
+     "aufgabe": "Wahr oder falsch? Begründe jede Antwort mit einer Rechnung, einem Satz oder einem Beispiel. Ohne Begründung gibt es keine Punkte.\n\na) $\\delta_1*\\delta_2=\\delta_3$\n\nb) $x_1$ und $x_2$ lösen beide $x''+p(t)\\,x'+q(t)\\,x=0$ mit auf ganz $\\mathbb{R}$ stetigen $p$, $q$. Ist ihre Wronski-Determinante bei $t=0$ null, dann sind $x_1$ und $x_2$ linear abhängig.\n\nc) Jede Lösung von $u_t=u_{xx}$ klingt für $t\\to\\infty$ auf null ab.\n\nd) Gilt $x'(t)\\le-e^{-t}$ für alle $t\\ge0$, dann geht $x(t)\\to-\\infty$ für $t\\to\\infty$.\n\ne) Jede Lösung von $x'=e^{-x^2}$ wächst streng und existiert auf ganz $\\mathbb{R}$.",
+     "ergebnis": "a) **wahr**: im Bildbereich $e^{-s}\\cdot e^{-2s}=e^{-3s}$\n\nb) **wahr**: eine Kombination mit Startwerten null ist nach dem Eindeutigkeitssatz überall null\n\nc) **falsch**: $u=x$ bleibt stehen, $u=e^{t+x}$ wächst sogar\n\nd) **falsch**: $x(t)=e^{-t}$ erfüllt es mit Gleichheit und geht gegen 0\n\ne) **wahr**: $0<e^{-x^2}\\le1$: immer steigend, nie steiler als 1",
+     "loesung": [
+      {
+       "titel": "So gehst du vor",
+       "text": "Drei der Aussagen behaupten etwas für „jede Lösung“ oder „für alle $t$“. Such dort zuerst nach einem möglichst einfachen Gegenbeispiel: konstante Funktionen, $x$, $e^{-t}$. Findest du keins, versuch einen Beweis."
+      },
+      {
+       "titel": "a) Wahr: Verschiebungen addieren sich",
+       "text": "Faltungssatz: Aus der Faltung wird ein Produkt. $\\mathcal{L}[\\delta_\\tau]=e^{-\\tau s}$:\n\n$$e^{-s}\\cdot e^{-2s}=e^{-3s}$$\n\nDas ist die Transformierte von $\\delta_3$. Anschaulich: Falten mit $\\delta_1$ verschiebt um 1. Verschiebst du einen Stoß bei 2 um 1, landet er bei 3."
+      },
+      {
+       "titel": "b) Wahr: bei Lösungen reicht eine Stelle",
+       "text": "$\\det W(0)=0$ heißt: Die Spalten $\\begin{pmatrix}x_1(0)\\\\x_1'(0)\\end{pmatrix}$ und $\\begin{pmatrix}x_2(0)\\\\x_2'(0)\\end{pmatrix}$ sind linear abhängig. Es gibt also $c_1$, $c_2$, nicht beide null, sodass $z=c_1x_1+c_2x_2$ die Werte $z(0)=0$, $z'(0)=0$ hat.\n\n$z$ löst die homogene DGL. Die Nullfunktion tut das auch, mit denselben Anfangswerten. Nach dem Eindeutigkeitssatz ist $z\\equiv0$, also sind $x_1$ und $x_2$ abhängig.\n\n**Wichtig:** Das gilt nur für **Lösungen** derselben linearen DGL. Bei irgendwelchen Funktionen wie $t$ und $t^2$ kann die Determinante bei $0$ null sein, obwohl sie unabhängig sind."
+      },
+      {
+       "titel": "c) Falsch: ohne Randbedingung gibt es viele Lösungen",
+       "text": "$u=x$: $u_t=0$ und $u_{xx}=0$, also eine Lösung, die sich nie ändert.\n\n$u=e^{t+x}$: $u_t=u_{xx}=e^{t+x}$. Auch eine Lösung, und sie wächst.\n\nAbklingen folgt erst aus den **Randbedingungen**. Bei $u(0,t)=u(\\pi,t)=0$ bleiben nur $e^{-n^2t}\\sin(nx)$ übrig."
+      },
+      {
+       "titel": "d) Falsch: die Schranke wird selbst immer schwächer",
+       "text": "Gegenbeispiel $x(t)=e^{-t}$: $x'(t)=-e^{-t}$, die Bedingung ist erfüllt. Trotzdem $x(t)\\to0$.\n\nGrund: Integrieren der Ungleichung gibt nur $x(t)\\le x(0)-(1-e^{-t})$. Garantiert ist also insgesamt nur ein Verlust von 1. Gegen $-\\infty$ geht es sicher, wenn $x'(t)\\le-c$ mit einer **festen** Zahl $c>0$ gilt."
+      },
+      {
+       "titel": "e) Wahr: beschränkte Steigung, keine Explosion",
+       "text": "$e^{-x^2}$ ist immer positiv, also $x'>0$: streng wachsend.\n\nAußerdem ist $-x^2\\le0$, also $e^{-x^2}\\le1$. Die Steigung ist nie größer als 1. In der Zeit $T$ kann $x$ sich höchstens um $T$ ändern und damit in endlicher Zeit nicht unendlich werden. Deshalb gibt es keine Grenze für das Intervall.\n\nDie Lösung ausrechnen kannst du nicht, denn zu $e^{x^2}$ gibt es keine elementare Stammfunktion. Für die Antwort brauchst du sie auch nicht."
+      },
+      {
+       "titel": "Merke",
+       "text": "„Nur eine Stelle prüfen“ ist bei der Wronski-Determinante erlaubt, **weil** der Eindeutigkeitssatz dahinter steht. Nimm den Satz weg (beliebige Funktionen, keine Randbedingungen, Schranken, die gegen null gehen), und die Aussage kippt."
+      }
+     ]
     }
    ]
   },
@@ -1382,7 +1558,7 @@
      "stufe": 2,
      "spielart": "Faltung mit der Greenschen Funktion",
      "aufgabe": "Gegeben ist $x''+4x'+4x=6t\\,e^{-2t}$ mit $x(0)=0$, $x'(0)=0$.\n\na) Bestimme die Green'sche Funktion $K(t)$, also $K=\\mathcal{L}^{-1}\\left[\\frac{1}{P(s)}\\right]$ mit dem charakteristischen Polynom $P$.\n\nb) Berechne $x(t)$ mit einem Faltungsintegral.\n\nc) Überprüfe dein Ergebnis im Bildbereich.\n\nd) Gib ohne neue Rechnung die Lösung an, wenn die rechte Seite durch $\\delta_3(t)$ ersetzt wird.",
-     "ergebnis": "a) $K(t)=t\\,e^{-2t}$\n\nb) $x(t)=t^3e^{-2t}$\n\nd) $x(t)=u_3(t)\\,(t-3)\\,e^{-2(t-3)}$",
+     "ergebnis": "a) $K(t)=t\\,e^{-2t}$\n\nb) $x(t)=t^3e^{-2t}$\n\nc) $X(s)=\\frac{6}{(s+2)^4}$, das gehört zu $t^3e^{-2t}$\n\nd) $x(t)=u_3(t)\\,(t-3)\\,e^{-2(t-3)}$",
      "loesung": [
       {
        "titel": "Worum geht es?",
@@ -1763,6 +1939,82 @@
       {
        "titel": "Punkte und typische Fehler",
        "text": "**Punkte (von 9):** knapp 2 je Aussage, nur mit Begründung.\n\n**Muster:** Bei „falsch“ zusätzlich das richtige Ergebnis nennen. Das zeigt, dass du nicht geraten hast, und kostet meist nur eine Zeile."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "u = eˣ macht die DGL linear",
+     "aufgabe": "Gegeben ist\n\n$$x'=1+2t\\,e^{-x}$$\n\nmit $x(0)=0$.\n\na) Warum ist die DGL weder separabel noch linear? Zeige: Mit $u=e^{x}$ wird daraus $u'=u+2t$. (4 P)\n\nb) Bestimme $u(t)$ und daraus $x(t)$. (4 P)\n\nc) Zeige, dass $x(t)$ für alle $t\\in\\mathbb{R}$ existiert. (2 P)\n\nd) Bestimme $\\lim\\limits_{t\\to\\infty}(x(t)-t)$. (1 P)",
+     "ergebnis": "a) siehe Lösungsweg, $u(0)=1$\n\nb) $u(t)=3e^{t}-2t-2$ und $$x(t)=\\ln\\left(3e^{t}-2t-2\\right)$$\n\nc) Das Argument hat sein Minimum bei $t=\\ln\\frac23$ mit dem Wert $2\\ln\\frac32>0$.\n\nd) $\\ln3$",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Substitution, lineare DGL 1. Ordnung, partielle Integration, $e$ und $\\ln$ als Umkehrfunktionen und ein Minimum für das Intervall.\n\nDas Muster lohnt sich: Steht in der DGL $e^{-x}$ neben einem Summanden **ohne** $e^{-x}$, ist $u=e^{x}$ ein guter Versuch."
+      },
+      {
+       "titel": "a) Welcher Typ?",
+       "text": "Separabel hieße: Produkt aus $f(t)$ und $g(x)$. $1+2t\\,e^{-x}$ ist eine Summe, die sich nicht so zerlegen lässt. Linear hieße: $x$ nur in erster Potenz. $e^{-x}$ verletzt das."
+      },
+      {
+       "titel": "a) Substitution",
+       "text": "$u=e^{x}$ ableiten, Kettenregel:\n\n$$u'=e^{x}\\,x'=e^{x}\\left(1+2t\\,e^{-x}\\right)=e^{x}+2t\\,e^{x}e^{-x}$$\n\n$e^{x}e^{-x}=1$ und $e^{x}=u$:\n\n$$u'=u+2t$$\n\nStartwert: $u(0)=e^{0}=1$. Die neue DGL ist linear."
+      },
+      {
+       "titel": "b) Variation der Konstanten",
+       "text": "Homogen: $u_h=C\\,e^{t}$. Ansatz $u=C(t)\\,e^{t}$:\n\n$$C'(t)=2t\\,e^{-t}$$\n\nPartiell integrieren ($2t$ ableiten, $e^{-t}$ integrieren):\n\n$$\\begin{aligned}\\int2t\\,e^{-t}\\,dt&=-2t\\,e^{-t}+\\int2e^{-t}\\,dt\\\\&=-2(t+1)\\,e^{-t}+C\\end{aligned}$$\n\nMit $e^{t}$ malnehmen, $e^{-t}e^{t}=1$:\n\n$$u(t)=C\\,e^{t}-2t-2$$\n\n$u(0)=C-2=1$, also $C=3$."
+      },
+      {
+       "titel": "b) Zurück zu x",
+       "text": "$u=e^{x}$ heißt $x=\\ln u$:\n\n$$x(t)=\\ln\\left(3e^{t}-2t-2\\right)$$\n\nDas lässt sich nicht weiter zerlegen. $\\ln$ einer Summe bleibt stehen."
+      },
+      {
+       "titel": "c) Argument positiv für alle t?",
+       "text": "$g(t)=3e^{t}-2t-2$ kannst du nicht nach $t$ auflösen. Also Minimum suchen:\n\n$g'(t)=3e^{t}-2$, null setzen:\n\n$$3e^{t}-2=0\\quad\\Rightarrow\\quad e^{t}=\\frac23\\quad\\Rightarrow\\quad t=\\ln\\frac23$$\n\n$g''(t)=3e^{t}$ ist immer positiv, es ist wirklich ein Minimum, und das einzige. Der Wert dort:\n\n$$3\\cdot\\frac23-2\\ln\\frac23-2=-2\\ln\\frac23=2\\ln\\frac32\\approx0{,}81$$\n\nPositiv. Also ist $g(t)>0$ überall und $x$ auf ganz $\\mathbb{R}$ definiert."
+      },
+      {
+       "titel": "d) Verhalten für große t",
+       "text": "$e^{t}$ im Logarithmus ausklammern:\n\n$$x(t)=t+\\ln\\left(3-(2t+2)\\,e^{-t}\\right)$$\n\n$(2t+2)\\,e^{-t}\\to0$, also $x(t)-t\\to\\ln3$. Passt zur DGL: Für großes $x$ ist $e^{-x}$ winzig, und es bleibt $x'\\approx1$."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** bei $t=0$: DGL sagt $x'(0)=1+0=1$. Formel: $x'(0)=1$, denn $\\frac{3e^0-2}{3-2}=1$. Passt.\n\n- $u'=e^{x}$ ohne die innere Ableitung $x'$\n- den Startwert nicht umrechnen und $u(0)=0$ nehmen. $e^{x(0)}=e^0=1$\n- $\\ln(3e^{t}-2t-2)=\\ln3+t-\\ln(2t+2)$. Für Summen gibt es keine Logarithmusregel\n- in c) „$e^{t}>0$, also fertig“ schreiben. $-2t-2$ ist für $t>-1$ negativ, deshalb ist die Rechnung nötig"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Ruhelage, Stoß und Rückkehr",
+     "aufgabe": "Ein gedämpftes Federpendel mit konstanter Zugkraft bekommt bei $t=\\pi$ einen Stoß:\n\n$$x''+2x'+5x=10+4\\,\\delta_\\pi(t)$$\n\nmit $x(0)=2$, $x'(0)=0$.\n\na) Lass den Stoß zuerst weg. Schreibe $x''+2x'+5x=10$ als System für $x$ und $v=x'$. Bestimme den Gleichgewichtspunkt, seine Stabilität und die Art der Bahnen. (5 P)\n\nb) Löse das Problem **mit** Stoß. *Tipp:* Was für ein Problem löst $y=x-2$? (5 P)\n\nc) Um wie viel springen $x$ und $x'$ bei $t=\\pi$? Wie passt das Verhalten für $t\\to\\infty$ zu a)? (2 P)",
+     "ergebnis": "a) $x'=v$, $v'=10-5x-2v$; GGP $(2,0)$, asymptotisch stabil (Eigenwerte $-1\\pm2i$), Strudel nach innen im Uhrzeigersinn\n\nb) $x(t)=2+2\\,u_\\pi(t)\\,e^{-(t-\\pi)}\\sin(2t)$\n\nc) $x$ springt nicht, $x'$ springt um 4. Die Lösung kehrt zur Ruhelage 2 zurück.",
+     "loesung": [
+      {
+       "titel": "Worum geht es?",
+       "text": "**Hier spielen zusammen:** Umschreiben als System, Gleichgewichtspunkt, Eigenwerte, Laplace mit Stoß und Verschiebung. Jeder Schritt ist Standard. Neu ist nur, dass a) dir bei b) Arbeit spart."
+      },
+      {
+       "titel": "a) System und Gleichgewichtspunkt",
+       "text": "$$x'=v,\\qquad v'=10-5x-2v$$\n\nBeide null setzen: $v=0$ und $5x=10$, also $(x,v)=(2,0)$."
+      },
+      {
+       "titel": "a) Stabilität und Bahnen",
+       "text": "Die Matrix des Systems entscheidet, die Konstante 10 verschiebt nur den Punkt:\n\n$$A=\\begin{pmatrix}0&1\\\\-5&-2\\end{pmatrix}$$\n\n$\\lambda^2+2\\lambda+5=0$ gibt $\\lambda=-1\\pm2i$. Realteil negativ: **asymptotisch stabil**. Imaginärteil nicht null: Strudel nach innen. Links unten steht $-5<0$, also im Uhrzeigersinn."
+      },
+      {
+       "titel": "b) Verschieben auf die Ruhelage",
+       "text": "Der Start $x(0)=2$, $x'(0)=0$ ist genau der Gleichgewichtspunkt. Ohne Stoß würde nichts passieren. Setze $y=x-2$. Dann $y'=x'$, $y''=x''$ und $5x=5y+10$:\n\n$$y''+2y'+5y=4\\,\\delta_\\pi(t)$$\n\nmit $y(0)=0$ und $y'(0)=0$.\n\nDie 10 und beide Anfangswerte sind weg. Das spart eine ganze Partialbruchzerlegung."
+      },
+      {
+       "titel": "b) Laplace",
+       "text": "$$(s^2+2s+5)\\,Y=4e^{-\\pi s}$$\n\n$$Y(s)=e^{-\\pi s}\\cdot\\frac{4}{(s+1)^2+4}$$\n\n$\\frac{4}{(s+1)^2+2^2}=2\\cdot\\frac{2}{(s+1)^2+2^2}$ gehört zu $2e^{-t}\\sin(2t)$. Um $\\pi$ verschoben:\n\n$$y(t)=2\\,u_\\pi(t)\\,e^{-(t-\\pi)}\\sin(2(t-\\pi))$$\n\n$\\sin(2t-2\\pi)=\\sin(2t)$, der Dämpfungsfaktor bleibt verschoben. Mit $x=y+2$:\n\n$$x(t)=2+2\\,u_\\pi(t)\\,e^{-(t-\\pi)}\\sin(2t)$$"
+      },
+      {
+       "titel": "c) Sprünge und Langzeitverhalten",
+       "text": "Bei $t=\\pi$ ist $\\sin(2\\pi)=0$: $x$ bleibt stetig bei 2. Die Ableitung von $2e^{-(t-\\pi)}\\sin(2t)$ ist dort $2\\cdot2\\cos(2\\pi)=4$. $x'$ springt also von 0 auf 4, genau um den Faktor vor $\\delta_\\pi$.\n\nFür $t\\to\\infty$ geht $e^{-(t-\\pi)}\\to0$ und $x\\to2$. Das ist asymptotische Stabilität in Aktion: Der Stoß wirft das System aus der Ruhelage, es spiralt zurück."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "- die 10 transformieren und ohne Not $\\frac{10}{s(s^2+2s+5)}$ zerlegen. Geht auch, dauert aber dreimal so lange\n- $\\sin(2(t-\\pi))$ zu $\\sin(2t)$ vereinfachen und dabei auch $e^{-(t-\\pi)}$ zu $e^{-t}$ machen. Die e-Funktion ist **nicht** periodisch\n- den GGP bei $(0,0)$ suchen, weil man es von $\\vec x\\,'=A\\vec x$ so kennt"
       }
      ]
     }

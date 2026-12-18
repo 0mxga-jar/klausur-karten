@@ -173,6 +173,27 @@
    ]
   },
   {
+   "id": "MS347",
+   "gruppe": "Fragmentierung erkennen",
+   "frage": "Am Carbonyl neben einem Ring geht ein Radikal ab. Welche Differenz gehört zu Amid, Säure, Methylester, Ethylester?",
+   "antwort": "| Δ | Radikal | Stoff |\n|---|---|---|\n| **16** | •NH₂ | primäres Amid |\n| 17 | •OH | Säure |\n| 30 | •NHCH₃ | *N*-Methylamid |\n| 31 | CH₃O• | Methylester |\n| 45 | C₂H₅O• | Ethylester |\n\nDas Ion ist jedes Mal dasselbe **Acylium-Ion** Ar–C≡O⁺ (105, mit Cl 139, mit Br 183). Danach geht CO ab (− 28).\n\n**Folge:** Zwei Stoffe können dieselben Fragmente zeigen. Entscheidend ist dann die **Differenz zu M**.",
+   "info": "primäres Amid in Aufgabe 8: WiSe 21/22"
+  },
+  {
+   "id": "MS349",
+   "gruppe": "Fragmentierung erkennen",
+   "frage": "30 u oder 44 u gehen ab. Woran denkst du, und wie entscheidest du?",
+   "antwort": "| Δ | möglich | braucht |\n|---|---|---|\n| 30 | •CH₂NH₂ | Diamin N–CH₂–CH₂–NH₂ |\n| 30 | •NHCH₃ | *N*-Methylamid |\n| 30 | CH₂O | OCH₃ am Ring, zweiter Schritt |\n| 44 | C₂H₄O (H₂C=CH–OH) | Ar–O–CH₂–CH₂–OH |\n| 44 | •CH₂CH₂NH₂ | Diamin mit drei CH₂ |\n| 44 | CO₂ | Säure, Ester |\n\n**Entscheide immer über die Struktur:** Welches dieser Teile steckt überhaupt im Molekül?",
+   "info": "Diamin (30) und Chlorphenoxyethanol (44): WiSe 23/24"
+  },
+  {
+   "id": "MS351",
+   "gruppe": "Fragmentierung erkennen",
+   "frage": "Das Iminium-Ion heißt CH₃–CH=N⁺(CH₃)–C₃H₇ statt CH₂=N⁺ … Was bleibt nach der McLafferty-Umlagerung am N?",
+   "antwort": "**Eine Ethylgruppe**, kein Methyl.\n\nDas H vom γ-C wandert an das C der **C=N⁺-Bindung**. Aus CH₃–CH= wird CH₃–CH₂–.\n\n100 − 28 (C₂H₄) = **72** = CH₂=N⁺(CH₃)–C₂H₅\n\n**Allgemein:** Am N bleibt das C der Doppelbindung **mit einem H mehr**. Nur bei CH₂=N⁺ ist das ein CH₃.\n\nSolche Ionen entstehen, wenn am **α-C** schon ein Rest hängt (verzweigte Kette, Acetale).",
+   "info": "dieselbe Überlegung beim Acetal: WiSe 21/22"
+  },
+  {
    "id": "MS323",
    "gruppe": "Pfeile zeichnen",
    "frage": "Wann zeichnest du einen halben, wann einen ganzen Pfeil? Wo beginnt er?",
@@ -324,6 +345,21 @@
    "info": "Aufgabe 7 in SoSe 20 war genau so ein Fall"
   },
   {
+   "id": "MS350",
+   "gruppe": "Isotope und Ladung",
+   "frage": "Ein Dikation [M+2H]²⁺ bei m/z 300 verliert NH₃. Wo erscheint das neue Signal?",
+   "antwort": "Bei **m/z 291,5**, nicht bei 283.\n\n1. Masse des Ions: 2 · 300 = 600\n2. 600 − 17 = 583\n3. NH₃ ist neutral, beide Ladungen bleiben: 583/2 = **291,5**\n\n**Regel:** Bei z = 2 verschiebt ein Neutralverlust das Signal um die **halbe** Masse (NH₃ 8,5, H₂O 9, CO 14).\n\n**Erkennungszeichen:** Der Isotopenabstand bleibt **0,5**. Entstehen dagegen zwei einfach geladene Ionen, ist er 1.",
+   "fehler": [
+    "17 direkt von m/z abziehen."
+   ]
+  },
+  {
+   "id": "MS352",
+   "gruppe": "Isotope und Ladung",
+   "frage": "Bei M+2 siehst du nur 4,5 % statt 32 oder 97 %. Was heißt das, und wie rechnest du weiter?",
+   "antwort": "**Ein Schwefel.** ³⁴S hat 4,25 %, ³²S 94,99 %: 4,25/94,99 = 4,5 %.\n\nBeispiel 146 / 147 / 148 = 100 / 8,8 / 4,5:\n\n- 8,8 / 1,1 = **8 C**\n- 146 − 32 (S) − 96 = 18 H → **C₈H₁₈S**\n- DBÄ = 0, denn S zählt nicht mit\n\n**Fragmente wie beim Amin:** α-Spaltung neben S, dann Onium oder McLafferty. Typisch sind 47 (CH₂=SH⁺) und 61 (CH₂=S⁺–CH₃)."
+  },
+  {
    "id": "MS340",
    "gruppe": "Peptide",
    "frage": "Was sind b- und y-Ionen, und wie rechnest du ihre Massen?",
@@ -367,6 +403,32 @@
    "gruppe": "Fallen und Kontrolle",
    "frage": "Checkliste: Wofür gab es in den korrigierten MS-Aufgaben Abzug?",
    "antwort": "Vor dem Abgeben durchgehen:\n\n- **Ladung** und **Radikal** an einem Atom, nicht nur an der Klammer\n- jedes Kästchen hat **Struktur, m/z und Name der Reaktion**\n- beim Dikation durch **z = 2** geteilt, **2+** steht in der Formel\n- **Spektrum gezeichnet**, wenn es verlangt war\n- Intensitäten mit der C-Zahl **dieses** Ions\n- PBC ohne Doppelbindung, mit drei gestrichelten Linien\n- Sekundärtabelle ohne leere Zeile, Neutralteilchen als **Formel**\n- Bausteine ≠ Ionisierungsmethoden\n\n**Lieber etwas hinschreiben als leer lassen.** Teilpunkte gab es auch für einzelne richtige Kästchen."
+  },
+  {
+   "id": "MS346",
+   "gruppe": "Fallen und Kontrolle",
+   "frage": "Ein Stoff hat M = 144, also eine gerade Masse. Kann er Stickstoff enthalten? Woran merkst du es im EI-Spektrum?",
+   "antwort": "**Ja, zwei N (oder vier).** Gerade Masse heißt nur: **gerade Zahl** an N, also 0, 2, 4.\n\nBeispiel *N*,*N*-Dipropylethan-1,2-diamin (M = 144):\n\n- 144 − 30 = **114**, •CH₂NH₂ geht ab, ein N bleibt → **gerade**\n- 144 − 29 = **115**, •C₂H₅ geht ab, beide N bleiben → **ungerade**\n\n**Merkmal:** Starke **gerade** Fragmente (44, 58, 72, 86, 100, 114) bei gerader Masse und ohne C=O im Molekül sprechen für ein Diamin.",
+   "fehler": [
+    "Aus gerader Masse schließen, dass kein N da ist."
+   ],
+   "info": "Diamin neben Cl-Verbindung gleicher Masse: WiSe 23/24"
+  },
+  {
+   "id": "MS348",
+   "gruppe": "Fallen und Kontrolle",
+   "frage": "Im echten EI-Spektrum stehen 30 Signale. Welche schaust du an, und in welcher Reihenfolge?",
+   "antwort": "1. **M ausrechnen**, für jede Strukturformel, mit ³⁵Cl und ⁷⁹Br. Nicht aus dem Spektrum raten.\n2. **Rechter Rand:** Steht dort M? Ungerade → N. Partner bei M+2: 3 : 1 → Cl, 1 : 1 → Br.\n3. **Höchstes Signal:** Differenz zu M bilden.\n4. **Beschriftete Signale** aus der Tabelle der Aufgabe, eins nach dem anderen.\n5. **Halogen-Partner** bei den Fragmenten: noch da oder weg?\n\n**Ignorieren:** kleine Signale ohne Zahl. 39, 51, 63, 77 sind meist Trümmer eines Rings, 27, 29, 41, 43, 55 Trümmer von Ketten.",
+   "nachfragen": [
+    {
+     "f": "M•⁺ fehlt ganz. Was dann?",
+     "a": "Das ist bei verzweigten Alkanen, Ethern, Acetalen und langen Aminen normal. Ordne dann nur über die Fragmente zu: Rechne für jede Verbindung zwei erwartete Fragmente aus und suche sie."
+    },
+    {
+     "f": "Ab welcher Höhe zählt ein Signal neben einem großen?",
+     "a": "Wenn es deutlich höher ist als n(C) · 1,1 %. Darunter ist es nur das ¹³C-Signal."
+    }
+   ]
   }
  ]
 }

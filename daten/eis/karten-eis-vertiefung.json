@@ -121,10 +121,11 @@
    "id": "EK210",
    "gruppe": "Kurzzeitlösung",
    "frage": "Was heißt „halbunendlicher Körper“? Wie prüfst du, ob die Kurzzeitlösung noch gilt?",
-   "antwort": "**Es ist eine Frage der Zeit, nicht der Größe.** Solange die Störung das andere Ende noch nicht erreicht hat, merkt der Körper nicht, dass er endlich ist.\n\n**Prüfen:** ξ an der Stelle ausrechnen, die zuletzt etwas merkt:\n\n$$\\xi=\\frac{x}{2\\sqrt{at}}$$\n\n- beidseitig erwärmt: $x$ bis zur **Mitte**\n- eine Seite isoliert: $x$ bis zur **Rückseite**\n\n**Gültig, wenn $\\xi>1{,}8$:** Dort ist erfc = 0,011, also erst 1 % angekommen.\n\n**Als Faustzahl für die Zeit:** $t<\\dfrac{x^2}{13\\,a}$.\n\n**Kommentar für die Klausur:** „In der Mitte hat sich die Temperatur praktisch noch nicht geändert, die Annahme halbunendlich ist zulässig.“",
+   "antwort": "**Es ist eine Frage der Zeit, nicht der Größe.** Solange die Störung das andere Ende noch nicht erreicht hat, merkt der Körper nicht, dass er endlich ist.\n\n**Randbedingungen hinschreiben** (Oberfläche sofort $\\vartheta_S$, eben gerechnet): $\\vartheta(0,t)=\\vartheta_S$ und $\\vartheta(x\\to\\infty,t)=\\vartheta_0$, beide 1. Art. Der zweite Satz gibt einen eigenen Punkt. Rechnest du den echten Körper mit Mitte, steht dort stattdessen Symmetrie: Gradient null. Schreib dazu, welches Modell du meinst.\n\n**Prüfen:** ξ an der Stelle ausrechnen, die zuletzt etwas merkt:\n\n$$\\xi=\\frac{x}{2\\sqrt{at}}$$\n\n- beidseitig erwärmt: $x$ bis zur **Mitte**\n- eine Seite isoliert: $x$ bis zur **Rückseite**\n\n**Grenze je nach Form** (Änderung an dieser Stelle etwa 1 %):\n\n| Körper | gültig ab |\n|---|---|\n| Platte | $\\xi>1{,}8$ |\n| Zylinder, Mitte | $\\xi>2{,}3$ |\n| Kugel, Mitte | $\\xi>2{,}5$ |\n\n**Warum verschieden?** In der Kugelmitte kommt Wärme von allen Seiten zusammen. Bei ξ = 1,8 sind es dort schon 16 %, im Zylinder 7 %. Bei der Platte liefert jede Seite erfc = 0,011, in der Mitte also 2 %. Unter 1 % bleibt sie ab ξ = 2,0.\n\n**Als Faustzahl für die Zeit (Platte):** $t<\\dfrac{x^2}{13\\,a}$.\n\n**Kommentar für die Klausur:** „In der Mitte hat sich die Temperatur praktisch noch nicht geändert, die Annahme halbunendlich ist zulässig.“",
    "pflicht": [
     "Stelle benennen",
-    "Zahlenwert und Schluss"
+    "Zahlenwert und Schluss",
+    "$\\vartheta(x\\to\\infty,t)=\\vartheta_0$ als zweite Randbedingung"
    ],
    "info": "4× in Teil 2 · 1–2 P"
   },

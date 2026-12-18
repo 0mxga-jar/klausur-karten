@@ -1,0 +1,748 @@
+{
+ "art": "aufgaben",
+ "id": "eis-rechnen-kombi",
+ "name": "Teil 2: Kombiniert",
+ "reihenfolge": 13,
+ "typen": [
+  {
+   "id": "ER31",
+   "titel": "Verdunstung, dann Bilanz",
+   "info": "SoSe 25: 16 P in einer Aufgabe",
+   "rezept": "EZ62",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Klausurformat: Verdunstung, dann Reaktor",
+     "aufgabe": "**Erst Becken, dann Reaktor (16 P, 27 min)**\n\nEine Textilwäscherei bereitet ihr Waschwasser in zwei Schritten auf. Erst setzen sich in einem offenen Becken Fasern ab. Danach wird in einem Rührkessel ein Tensid (Stoff A) abgebaut.\n\n![Offenes Absetzbecken und durchströmter Rührkessel](img/erk-anlage.svg)\n\n**Teil 1: Absetzbecken.** Wasser verdunstet durch die ruhende Luft im Becken nach oben. Am Beckenrand weht trockene Luft vorbei.\n\n**Annahmen:** stationär, Temperatur überall gleich, alle Gase ideal, das Wasser ist mit Luft gesättigt, die Luft an der Wasseroberfläche ist mit Wasserdampf gesättigt.\n\n| Größe | Wert |\n|---|---|\n| Wasseroberfläche | $A=8\\,\\mathrm{m^2}$ |\n| Abstand bis zum Rand | $\\Delta H=25\\,\\mathrm{cm}$ |\n| Wassertiefe | $H=1{,}2\\,\\mathrm{m}$ |\n| Temperatur | $\\vartheta =29\\,\\mathrm{^{\\circ}C}$ |\n| Umgebungsdruck | $p=1\\,\\mathrm{bar}$ |\n| Sättigungsdruck | $p_{\\mathrm{sat}}=40{,}06\\,\\mathrm{mbar}$ |\n| Diffusionskoeffizient | $D=2{,}6\\cdot 10^{-5}\\,\\mathrm{m^2/s}$ |\n| Molmasse Wasser | $\\tilde{M}_W=18\\,\\mathrm{g/mol}$ |\n\na) Welcher Stofftransportvorgang läuft über der Wasseroberfläche ab? Begründe mit den Annahmen. (2 P)\n\nb) Leite eine Gleichung für die Stoffstromdichte $\\dot{n}_W$ her und berechne den verdunstenden Massenstrom $\\dot{M}_W$. (5 P)\n\n**Teil 2: Rührkessel.** Er ist ideal durchmischt, der Füllstand bleibt konstant. Beim Start enthält er sauberes Wasser ($c_A=0$). A wird mit $\\dot{\\gamma}_A=-k_1c_A$ abgebaut.\n\n| Größe | Wert |\n|---|---|\n| Volumen | $V=12\\,\\mathrm{m^3}$ |\n| Zulauf = Ablauf | $\\dot{V}=600\\,\\mathrm{l/min}$ |\n| Konzentration im Zulauf | $c_{A,\\mathrm{zu}}=80\\,\\mathrm{mol/m^3}$ |\n| Reaktionskoeffizient | $k_1=4\\cdot 10^{-3}\\,\\mathrm{1/s}$ |\n\nc) Wie groß ist der Stoffstrom an A im Zulauf? (1 P)\n\nd) Zeichne eine Skizze mit Systemgrenze und allen Stoffströmen. Stelle die Stoffbilanz für A auf. (3 P)\n\ne) Leite die DGL für $c_A(t)$ her und nenne ein Verfahren, mit dem man sie löst. (2 P)\n\n**Zwischeneinstieg:** Rechne mit dieser Lösung weiter:\n\n$$c_A(t)=\\frac{c_{A,\\mathrm{zu}}}{1+k_1\\frac{V}{\\dot{V}}}\\left(1-e^{-\\left(\\frac{\\dot{V}}{V}+k_1\\right)t}\\right)$$\n\nf) Wie groß ist $c_A$ nach 3 Minuten? (1 P)\n\ng) Welche Konzentration stellt sich auf Dauer ein? Erlaubt sind $10\\,\\mathrm{mol/m^3}$. Nenne zwei Prozessgrößen, die du bei festem $k_1$ ändern kannst, und die Richtung. (2 P)",
+     "ergebnis": "a) einseitige Diffusion\nb) $\\dot{M}_W=2{,}44\\cdot10^{-5}\\,\\mathrm{kg/s}$ (etwa 2,1 kg am Tag)\nc) $\\dot{N}_{A,\\mathrm{zu}}=0{,}80\\,\\mathrm{mol/s}$\nf) $c_A(180\\,\\mathrm{s})=8{,}01\\,\\mathrm{mol/m^3}$\ng) $13{,}8\\,\\mathrm{mol/m^3}$, zu viel: $\\dot{V}$ kleiner oder $V$ größer",
+     "loesung": [
+      {
+       "titel": "a) Vorgang benennen und begründen (2 P)",
+       "text": "Es ist **einseitige Diffusion** von Wasserdampf durch Luft (1 P).\n\n**Begründung** (1 P): Das Wasser ist schon **mit Luft gesättigt**, es kann keine weitere Luft aufnehmen. Der Nettostrom der Luft ist deshalb null: $\\dot{n}_L=0$. Nur der Dampf wandert.\n\n„Verdunstung, weil oben trockene Luft ist“ reicht nicht. Der Punkt hängt an $\\dot{n}_L=0$."
+      },
+      {
+       "titel": "b) Gleichung herleiten (5 P)",
+       "text": "Der Dampf wird durch Diffusion **und** durch die Aufwärtsströmung transportiert: $\\dot{n}_W={}^{u}j_W+c_Wu$. Weil $\\dot{n}_L=0$ ist, gilt $u=\\dot{n}_W/c$. Einsetzen und auflösen gibt den Ansatz (1 P):\n\n$$\\dot{n}_W=\\frac{{}^{u}j_W}{1-\\tilde{x}_W}=-\\frac{c\\cdot D}{1-\\tilde{x}_W}\\cdot \\frac{d\\tilde{x}_W}{dy}$$\n\n$\\dot{n}_W$ ist über die Höhe konstant (stationär, gleiche Fläche). Variablen trennen und integrieren (1 P):\n\n$$\\dot{n}_W\\int_0^{\\Delta H}dy=-cD\\int_{\\tilde{x}_1}^{\\tilde{x}_2}\\frac{d\\tilde{x}_W}{1-\\tilde{x}_W}$$\n\n$$\\dot{n}_W=\\frac{cD}{\\Delta H}\\cdot \\ln\\frac{1-\\tilde{x}_2}{1-\\tilde{x}_1}$$"
+      },
+      {
+       "titel": "Randwerte und Zahlen",
+       "text": "- Unten gesättigt: $\\tilde{x}_1=\\frac{p_{\\mathrm{sat}}}{p}=\\frac{4006\\,\\mathrm{Pa}}{10^5\\,\\mathrm{Pa}}=0{,}0401$ (1 P)\n- Oben trocken: $\\tilde{x}_2=0$\n- Gesamtkonzentration: $c=\\frac{p}{\\tilde{R}T}=\\frac{10^5}{8{,}314\\cdot 302{,}15}=39{,}8\\,\\mathrm{mol/m^3}$ (1 P)\n\n$$\\begin{aligned}\\dot{n}_W&=\\frac{39{,}8\\cdot 2{,}6\\cdot 10^{-5}}{0{,}25}\\cdot \\ln\\frac{1}{1-0{,}0401}\\\\&=1{,}69\\cdot10^{-4}\\,\\mathrm{mol/(m^2\\ s)}\\end{aligned}$$\n\n$$\\dot{M}_W=\\tilde{M}_W\\cdot \\dot{n}_W\\cdot A=0{,}018\\cdot 1{,}69\\cdot10^{-4}\\cdot 8$$\n\n$$\\dot{M}_W=2{,}44\\cdot10^{-5}\\,\\mathrm{kg/s}$$\n\n(1 P) Das sind 2,1 kg am Tag. Der Kessel braucht 600 kg in der Minute, die Verdunstung spielt für die Wassermenge also keine Rolle. Die Wassertiefe $H$ wird nicht gebraucht."
+      },
+      {
+       "titel": "c) Stoffstrom im Zulauf (1 P)",
+       "text": "Ab hier wechselt das Thema. Aus Teil 1 wird nichts mehr gebraucht. Wer in b) hängt, macht hier weiter.\n\n$\\dot{V}=600\\,\\mathrm{l/min}=\\frac{0{,}6\\,\\mathrm{m^3}}{60\\,\\mathrm{s}}=0{,}010\\,\\mathrm{m^3/s}$\n\n$$\\dot{N}_{A,\\mathrm{zu}}=\\dot{V}\\cdot c_{A,\\mathrm{zu}}=0{,}010\\cdot 80=0{,}80\\,\\mathrm{mol/s}$$"
+      },
+      {
+       "titel": "d) Skizze und Bilanz (3 P)",
+       "text": "![Bilanzraum mit Zulauf, Ablauf und Reaktion](img/erk-kessel-bilanz.svg)\n\n**Muss erkennbar sein:** gestrichelte Systemgrenze (1 P), Zulauf, Ablauf und Reaktionsterm als benannte Pfeile (1 P).\n\n$$\\frac{dN_A}{dt}=\\dot{N}_{A,\\mathrm{zu}}-\\dot{N}_{A,\\mathrm{ab}}(t)+\\dot{W}_A(t)$$\n\n(1 P) Der Speicherterm bleibt stehen, weil der Kessel gerade anläuft."
+      },
+      {
+       "titel": "e) DGL und Verfahren (2 P)",
+       "text": "Einsetzen: $N_A=Vc_A$, $\\dot{N}_{A,\\mathrm{ab}}=\\dot{V}c_A$ (ideal durchmischt, im Ablauf steht die Konzentration aus dem Kessel), $\\dot{W}_A=-k_1c_AV$.\n\n$$\\frac{dc_A}{dt}=-\\left(\\frac{\\dot{V}}{V}+k_1\\right)c_A+\\frac{\\dot{V}}{V}c_{A,\\mathrm{zu}}$$\n\n(1 P) Linear, 1. Ordnung, **inhomogen**. Verfahren: homogene Lösung plus **partikulärer Ansatz** oder Variation der Konstanten (1 P)."
+      },
+      {
+       "titel": "f) Wert nach 3 Minuten (1 P)",
+       "text": "$$\\frac{\\dot{V}}{V}+k_1=\\frac{0{,}010}{12}+0{,}004=4{,}83\\cdot10^{-3}\\,\\mathrm{1/s}$$\n\n$$k_1\\frac{V}{\\dot{V}}=0{,}004\\cdot 1200=4{,}8$$\n\n$$c_A=\\frac{80}{1+4{,}8}\\cdot (1-e^{-0{,}870})=8{,}01\\,\\mathrm{mol/m^3}$$"
+      },
+      {
+       "titel": "g) Endwert und Maßnahmen (2 P)",
+       "text": "Für $t\\to \\infty $ verschwindet die e-Funktion:\n\n$$c_{A,\\mathrm{stat}}=\\frac{80}{1+4{,}8}=13{,}8\\,\\mathrm{mol/m^3}$$\n\n(1 P) Das ist mehr als $10\\,\\mathrm{mol/m^3}$. Der Nenner muss wachsen: **$\\dot{V}$ senken oder $V$ vergrößern** (1 P). Beides verlängert die Verweilzeit $V/\\dot{V}$.\n\nWie viel? $V=\\frac{\\dot{V}}{k_1}(\\frac{80}{10}-1)=17{,}5\\,\\mathrm{m^3}$ statt 12, oder $\\dot{V}=411\\,\\mathrm{l/min}$ statt 600."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "Zwei Themen hintereinander: **einseitige Diffusion** (nur Gas, stationär, Integral über den Weg) und **Reaktorbilanz** (nur Wasser, instationär, DGL über die Zeit). Genau so war Aufgabe 2 im SoSe 2025 gebaut, 16 Punkte. Beide Hälften sind unabhängig, also nie beim ersten Hänger aufhören.\n\n**Typisch falsch:** mbar nicht in Pa umgerechnet. $\\ln(1-\\tilde{x}_1)$ statt $-\\ln(1-\\tilde{x}_1)$, dann wird der Strom negativ. l/min nicht in m³/s umgerechnet. Verfahren „Trennung der Variablen“ für die inhomogene DGL, ohne vorher zu substituieren.\n\n**Plausibel?** $\\ln\\frac{1}{1-0{,}0401}=0{,}0409$ liegt knapp über $\\tilde{x}_1$. Und $c_A$ nach 3 min muss unter dem Endwert liegen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Dampf ist die Quelle der Raumluftbilanz",
+     "aufgabe": "**Acetonwanne in der Werkstatt (16 P, 27 min)**\n\nIn einer Werkstatt steht eine offene Wanne mit Aceton (Stoff A). Aceton verdunstet, Luft löst sich nicht darin. Der Dampf verteilt sich im Raum, eine Lüftung tauscht die Raumluft aus.\n\n![Raum mit Acetonwanne und Lüftung](img/erk-raum.svg)\n\n**Annahmen:** In der Wanne ist die Luft ruhend, darüber ist die Raumluft ideal durchmischt. Temperatur überall 20 °C, $p=1\\,\\mathrm{bar}$, alle Gase ideal. Die Zuluft ist sauber. Zu Beginn ist kein Aceton in der Raumluft.\n\n| Größe | Wert |\n|---|---|\n| Fläche der Wanne | $A=0{,}50\\,\\mathrm{m^2}$ |\n| Flüssigkeit bis zum Rand | $\\Delta y=10\\,\\mathrm{cm}$ |\n| Sättigungsdruck | $p_{\\mathrm{sat}}=246\\,\\mathrm{mbar}$ |\n| Diffusionskoeffizient | $D=1{,}05\\cdot 10^{-5}\\,\\mathrm{m^2/s}$ |\n| Molmasse Aceton | $\\tilde{M}_A=58{,}1\\,\\mathrm{g/mol}$ |\n| Raumvolumen | $V=60\\,\\mathrm{m^3}$ |\n| Zuluft = Abluft | $\\dot{V}=90\\,\\mathrm{m^3/h}$ |\n| Grenzwert am Arbeitsplatz | $1200\\,\\mathrm{mg/m^3}$ |\n\na) Welcher Transportvorgang läuft in der Wanne ab? Begründe. (2 P)\n\nb) Berechne den verdunstenden Massenstrom $\\dot{M}_A$. Setze dafür am Wannenrand $\\tilde{x}_A=0$. (5 P)\n\n**Zwischeneinstieg:** Rechne mit $\\dot{M}_A=3{,}55\\cdot 10^{-5}\\,\\mathrm{kg/s}$ weiter.\n\nc) Zeichne den Bilanzraum „Raumluft“ mit allen Strömen und stelle die Massenbilanz für A auf. (3 P)\n\nd) Leite die DGL für die Partialdichte $\\rho_A(t)$ her und berechne den Endwert. Wird der Grenzwert eingehalten? (3 P)\n\ne) Nach welcher Zeit ist der Grenzwert erreicht? (2 P)\n\nf) War es in b) erlaubt, am Wannenrand $\\tilde{x}_A=0$ zu setzen? (1 P)",
+     "ergebnis": "a) einseitige Diffusion\nb) $\\dot{M}_A=3{,}53\\cdot10^{-5}\\,\\mathrm{kg/s}$ (127 g pro Stunde)\nd) $\\rho_{A,\\mathrm{stat}}=1420\\,\\mathrm{mg/m^3}$, Grenzwert überschritten\ne) nach etwa 75 min\nf) ja, $\\tilde{x}_A$ im Raum nur 0,059 %",
+     "loesung": [
+      {
+       "titel": "a) Vorgang (2 P)",
+       "text": "**Einseitige Diffusion** (1 P). Luft löst sich nicht im Aceton, also ist $\\dot{n}_L=0$. Nur der Acetondampf wandert nach oben (1 P)."
+      },
+      {
+       "titel": "b) Massenstrom (5 P)",
+       "text": "Ansatz der einseitigen Diffusion (1 P), Variablen getrennt und von unten (1) nach oben (2) integriert (1 P):\n\n$$\\begin{aligned}&\\dot{n}_A=-\\frac{cD}{1-\\tilde{x}_A}\\frac{d\\tilde{x}_A}{dy}\\\\&\\Rightarrow\\;\\dot{n}_A=\\frac{cD}{\\Delta y}\\ln\\frac{1-\\tilde{x}_2}{1-\\tilde{x}_1}\\end{aligned}$$\n\nRandwerte (1 P): $\\tilde{x}_1=\\frac{p_{\\mathrm{sat}}}{p}=0{,}246$ und $\\tilde{x}_2=0$.\n\nGesamtkonzentration (1 P): $c=\\frac{10^5}{8{,}314\\cdot 293{,}15}=41{,}0\\,\\mathrm{mol/m^3}$\n\n$$\\begin{aligned}\\dot{n}_A&=\\frac{41{,}0\\cdot 1{,}05\\cdot 10^{-5}}{0{,}10}\\cdot \\ln\\frac{1}{1-0{,}246}\\\\&=1{,}22\\cdot10^{-3}\\,\\mathrm{mol/(m^2\\ s)}\\end{aligned}$$\n\n$$\\begin{aligned}\\dot{M}_A&=\\tilde{M}_A\\dot{n}_AA=0{,}0581\\cdot 1{,}22\\cdot10^{-3}\\cdot 0{,}50\\\\&=3{,}53\\cdot10^{-5}\\,\\mathrm{kg/s}\\end{aligned}$$\n\n(1 P) **Hier lohnt der Logarithmus:** Aceton macht an der Oberfläche fast ein Viertel der Luft aus. Die äquimolare Formel ohne ln gäbe $1{,}06\\cdot10^{-3}$, also 13 % zu wenig."
+      },
+      {
+       "titel": "c) Bilanzraum und Massenbilanz (3 P)",
+       "text": "![Bilanzraum Raumluft mit Verdunstung und Lüftung](img/erk-raum-bilanz.svg)\n\nSystemgrenze um die Raumluft, **nicht** um die Wanne (1 P). Ströme: $\\dot{M}_A$ aus der Wanne hinein, Abluft hinaus, Zuluft bringt kein Aceton mit (1 P).\n\n$$\\frac{dM_A}{dt}=\\dot{M}_A-\\dot{M}_{A,\\mathrm{ab}}(t)$$\n\n(1 P) Das Ergebnis aus b) ist jetzt ein **Zustrom**. Es gibt keine Reaktion, also keinen Wandlungsterm."
+      },
+      {
+       "titel": "d) DGL und Endwert (3 P)",
+       "text": "$M_A=V\\rho_A$ und $\\dot{M}_{A,\\mathrm{ab}}=\\dot{V}\\rho_A$ (durchmischt, die Abluft hat die Raumkonzentration):\n\n$$\\frac{d\\rho_A}{dt}=-\\frac{\\dot{V}}{V}\\rho_A+\\frac{\\dot{M}_A}{V}$$\n\n(1 P) Stationär ist die linke Seite null:\n\n$$\\begin{aligned}\\rho_{A,\\mathrm{stat}}&=\\frac{\\dot{M}_A}{\\dot{V}}=\\frac{3{,}55\\cdot 10^{-5}}{0{,}025}\\\\&=1{,}42\\cdot10^{-3}\\,\\mathrm{kg/m^3}\\end{aligned}$$\n\nDas sind $1420\\,\\mathrm{mg/m^3}$ (1 P). **Der Grenzwert 1200 wird überschritten** (1 P). Das Raumvolumen kommt im Endwert nicht vor, es bestimmt nur, wie lange es dauert.\n\nNötig wären $\\dot{V}=\\frac{\\dot{M}_A}{1200\\cdot 10^{-6}}=107\\,\\mathrm{m^3/h}$."
+      },
+      {
+       "titel": "e) Zeit bis zum Grenzwert (2 P)",
+       "text": "Start bei null, Endwert bekannt, also die übliche Anlaufkurve mit $\\tau =V/\\dot{V}=60/0{,}025=2400\\,\\mathrm{s}$ (40 min):\n\n$$\\rho_A(t)=\\rho_{A,\\mathrm{stat}}(1-e^{-t/\\tau})$$\n\nNach $t$ umstellen (1 P):\n\n$$\\begin{aligned}t&=-\\tau \\ln\\left(1-\\frac{1200}{1420}\\right)\\\\&=-2400\\cdot \\ln(0{,}155)=4475\\,\\mathrm{s}\\end{aligned}$$\n\n(1 P) Also nach rund **75 Minuten**. Das sind fast $2\\tau $, obwohl der Grenzwert nur 15 % unter dem Endwert liegt: Am Ende kriecht die Kurve."
+      },
+      {
+       "titel": "f) Annahme prüfen (1 P)",
+       "text": "Im Raum ist $c_A=\\rho_A/\\tilde{M}_A=0{,}0244\\,\\mathrm{mol/m^3}$, das ist ein Molanteil von $5{,}9\\cdot10^{-4}$. Gegen $\\tilde{x}_1=0{,}246$ ist das nichts. Die Annahme war erlaubt (1 P).\n\nDeshalb hängt $\\dot{M}_A$ auch nicht von $\\rho_A(t)$ ab und die DGL bleibt einfach. In einem kleinen, dichten Raum wäre das anders."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Kette:** Sättigungsdruck → Molanteil → ln-Formel → Massenstrom → **Quelle in der Bilanz** → e-Funktion → Zeit. Das Ergebnis der ersten Hälfte ist die Eingabe der zweiten, deshalb gibt es den Zwischeneinstieg.\n\n**Typisch falsch:** 90 m³/h nicht in m³/s umgerechnet (Faktor 3600). Systemgrenze um Raum **und** Wanne, dann wird $\\dot{M}_A$ zur inneren Größe und fehlt. Beim Umstellen $\\ln\\frac{1200}{1420}$ statt $\\ln(1-\\frac{1200}{1420})$.\n\n**Was wirkt besser als Lüften?** Deckel drauf, oder weniger einfüllen: Doppeltes $\\Delta y$ halbiert den Strom und damit den Endwert."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Start über dem Endwert, feuchte Luft",
+     "aufgabe": "**Klärbecken nach einem Störfall (16 P, 27 min)**\n\nIn einem offenen Belebungsbecken bauen Bakterien Ammonium (Stoff A) ab. Das Becken ist ideal durchmischt und wird ständig durchströmt. Nach einem Störfall ist die Konzentration zu hoch, jetzt läuft wieder normales Abwasser zu.\n\n**Annahmen:** konstante Temperatur, über dem Wasser ruhende Luft bis zum Beckenrand, dort Außenluft mit 50 % relativer Feuchte. Wasser ist mit Luft gesättigt. Gase ideal.\n\n| Größe | Wert |\n|---|---|\n| Wasseroberfläche | $A=60\\,\\mathrm{m^2}$ |\n| Wasser bis Beckenrand | $\\Delta y=40\\,\\mathrm{cm}$ |\n| Temperatur, Druck | $24\\,\\mathrm{^{\\circ}C}$, $1\\,\\mathrm{bar}$ |\n| Sättigungsdruck | $p_{\\mathrm{sat}}=29{,}84\\,\\mathrm{mbar}$ |\n| Diffusionskoeffizient | $D=2{,}5\\cdot 10^{-5}\\,\\mathrm{m^2/s}$ |\n| Molmasse Wasser | $\\tilde{M}_W=18\\,\\mathrm{g/mol}$ |\n| Beckenvolumen | $V=150\\,\\mathrm{m^3}$ |\n| Zulauf | $\\dot{V}=50\\,\\mathrm{l/s}$ |\n| Konzentration im Zulauf | $c_{A,\\mathrm{zu}}=1{,}6\\,\\mathrm{mol/m^3}$ |\n| Anfangswert im Becken | $c_{A,0}=2{,}8\\,\\mathrm{mol/m^3}$ |\n| Reaktionskoeffizient | $k_1=1{,}0\\cdot 10^{-3}\\,\\mathrm{1/s}$ |\n| Grenzwert im Ablauf | $0{,}60\\,\\mathrm{mol/m^3}$ |\n\na) Welcher Stofftransportvorgang läuft über dem Wasser ab? Begründe. (2 P)\n\nb) Berechne den Massenstrom des verdunstenden Wassers. (4 P)\n\nc) Darfst du in der Gesamtbilanz des Beckens $\\dot{V}_{\\mathrm{ab}}=\\dot{V}_{\\mathrm{zu}}$ setzen? Begründe mit einer Zahl. (1 P)\n\nd) Skizziere das Becken mit Systemgrenze und allen Stoffströmen von A und stelle die Bilanz auf. (3 P)\n\ne) Leite die DGL für $c_A(t)$ her und nenne ein Lösungsverfahren. (2 P)\n\n**Zwischeneinstieg:** Die Lösung lautet\n\n$$c_A(t)=c_{\\mathrm{stat}}+(c_{A,0}-c_{\\mathrm{stat}})\\cdot e^{-\\left(\\frac{\\dot{V}}{V}+k_1\\right)t}$$\n\nf) Berechne $c_{\\mathrm{stat}}$ und die Zeit, bis der Grenzwert wieder eingehalten wird. (3 P)\n\ng) Wäre der Grenzwert schneller erreicht, wenn man den Zulauf so lange abstellt? Rechne nach. (1 P)",
+     "ergebnis": "a) einseitige Diffusion\nb) $\\dot{M}_W=4{,}17\\cdot10^{-5}\\,\\mathrm{kg/s}$ (etwa 3,6 kg am Tag)\nc) ja, Verdunstung ist nur ein Millionstel des Zulaufs\nf) $c_{\\mathrm{stat}}=0{,}40\\,\\mathrm{mol/m^3}$, $t=1864\\,\\mathrm{s}\\approx 31\\,\\mathrm{min}$\ng) ja, etwa 26 min",
+     "loesung": [
+      {
+       "titel": "a) Vorgang (2 P)",
+       "text": "**Einseitige Diffusion** (1 P): Das Wasser ist mit Luft gesättigt und nimmt keine weitere auf. Deshalb $\\dot{n}_L=0$, nur Wasserdampf wandert (1 P)."
+      },
+      {
+       "titel": "b) Verdunstung in feuchte Luft (4 P)",
+       "text": "$$\\dot{n}_W=\\frac{cD}{\\Delta y}\\cdot \\ln\\frac{1-\\tilde{x}_2}{1-\\tilde{x}_1}$$\n\n(1 P) **Der Unterschied zu trockener Luft:** Oben ist $\\tilde{x}_2$ nicht null. 50 % Feuchte heißt halber Sättigungsdruck.\n\n- unten gesättigt: $\\tilde{x}_1=\\frac{2984}{10^5}=0{,}02984$\n- oben: $\\tilde{x}_2=0{,}50\\cdot \\tilde{x}_1=0{,}01492$ (1 P für beide)\n- $c=\\frac{10^5}{8{,}314\\cdot 297{,}15}=40{,}5\\,\\mathrm{mol/m^3}$ (1 P)\n\n$$\\begin{aligned}\\dot{n}_W&=\\frac{40{,}5\\cdot 2{,}5\\cdot 10^{-5}}{0{,}40}\\cdot \\ln\\frac{0{,}98508}{0{,}97016}\\\\&=3{,}86\\cdot10^{-5}\\,\\mathrm{mol/(m^2\\ s)}\\end{aligned}$$\n\n$$\\begin{aligned}\\dot{M}_W&=0{,}018\\cdot 3{,}86\\cdot10^{-5}\\cdot 60\\\\&=4{,}17\\cdot10^{-5}\\,\\mathrm{kg/s}\\end{aligned}$$\n\n(1 P) Der Strom ist ungefähr halb so groß wie in trockene Luft."
+      },
+      {
+       "titel": "c) Gesamtbilanz (1 P)",
+       "text": "Zulauf: $50\\,\\mathrm{l/s}\\approx 50\\,\\mathrm{kg/s}$. Verdunstung: $4{,}2\\cdot10^{-5}\\,\\mathrm{kg/s}$, also ein Anteil von $8\\cdot10^{-7}$. **Ja**, $\\dot{V}_{\\mathrm{ab}}=\\dot{V}_{\\mathrm{zu}}=\\dot{V}$ und $V$ bleibt konstant (1 P). Die Verdunstung ändert an der Ammoniumrechnung nichts."
+      },
+      {
+       "titel": "d) Skizze und Bilanz (3 P)",
+       "text": "![Bilanzraum mit Zulauf, Ablauf und Reaktion](img/erk-kessel-bilanz.svg)\n\nSystemgrenze (1 P), alle Ströme und der Abbau benannt (1 P), Bilanz (1 P):\n\n$$\\frac{dN_A}{dt}=\\dot{N}_{A,\\mathrm{zu}}-\\dot{N}_{A,\\mathrm{ab}}+\\dot{W}_A$$\n\nAmmonium verdunstet hier nicht mit, deshalb gibt es nach oben keinen A-Strom."
+      },
+      {
+       "titel": "e) DGL und Verfahren (2 P)",
+       "text": "Mit $N_A=Vc_A$, $\\dot{N}_{A,\\mathrm{ab}}=\\dot{V}c_A$ und $\\dot{W}_A=-k_1c_AV$, geteilt durch $V$:\n\n$$\\frac{dc_A}{dt}=-\\left(\\frac{\\dot{V}}{V}+k_1\\right)c_A+\\frac{\\dot{V}}{V}c_{A,\\mathrm{zu}}$$\n\n(1 P) Inhomogen, linear: **partikulärer Ansatz** oder Variation der Konstanten (1 P). Auch gut: Substitution $\\theta =c_A-c_{\\mathrm{stat}}$, danach Trennung der Variablen."
+      },
+      {
+       "titel": "f) Endwert und Zeit (3 P)",
+       "text": "Stationär, also Ableitung null:\n\n$$c_{\\mathrm{stat}}=\\frac{c_{A,\\mathrm{zu}}}{1+k_1V/\\dot{V}}=\\frac{1{,}6}{1+3}=0{,}40\\,\\mathrm{mol/m^3}$$\n\n(1 P) Der Grenzwert 0,60 liegt darüber, er wird also irgendwann erreicht. Zeitkonstante:\n\n$$\\begin{aligned}\\tau &=\\frac{1}{\\dot{V}/V+k_1}=\\frac{1}{3{,}33\\cdot 10^{-4}+10^{-3}}\\\\&=750\\,\\mathrm{s}\\end{aligned}$$\n\nUmstellen: erst $c_{\\mathrm{stat}}$ abziehen, dann logarithmieren (1 P):\n\n$$t=\\tau \\ln\\frac{c_{A,0}-c_{\\mathrm{stat}}}{c_A-c_{\\mathrm{stat}}}=750\\cdot \\ln\\frac{2{,}8-0{,}4}{0{,}6-0{,}4}$$\n\n$$t=750\\cdot \\ln 12=1864\\,\\mathrm{s}\\approx 31\\,\\mathrm{min}$$\n\n(1 P)"
+      },
+      {
+       "titel": "g) Zulauf abstellen (1 P)",
+       "text": "Ohne Durchfluss bleibt nur die Reaktion: $c_A=c_{A,0}e^{-k_1t}$.\n\n$$\\begin{aligned}t&=\\frac{1}{k_1}\\ln\\frac{2{,}8}{0{,}6}=1000\\cdot 1{,}54\\\\&=1540\\,\\mathrm{s}\\approx 26\\,\\mathrm{min}\\end{aligned}$$\n\n**Ja, etwas schneller** (1 P). Das ist nicht selbstverständlich: Die Zeitkonstante wird mit 1000 s sogar **größer** als 750 s. Aber der Endwert sinkt von 0,4 auf 0, dadurch ist der Weg bis 0,6 nicht mehr so zäh. Nachteil: Das Abwasser staut sich."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "Verdunstung (Gasseite) und Reaktorbilanz (Wasserseite) treffen sich nur in Teil c). Die eine Formel, die man aus SoSe 2025 erweitern muss, ist die Lösung mit $c_{A,0}\\ne 0$: Abstand zum Endwert schrumpft mit $e^{-t/\\tau}$.\n\n**Typisch falsch:** $\\ln\\frac{c_{A,0}}{c_A}$ ohne Abzug von $c_{\\mathrm{stat}}$. Relative Feuchte auf $1-\\tilde{x}$ statt auf $\\tilde{x}$ angewendet. Über dem Becken $\\tilde{x}_2=0$ gesetzt, obwohl die Feuchte angegeben ist.\n\n**Plausibel?** $c_A(t)$ muss zwischen 2,8 und 0,4 liegen. Nach $3\\tau =2250\\,\\mathrm{s}$ sind 95 % des Wegs geschafft, $1864\\,\\mathrm{s}$ für 92 % passt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Rückkopplung: Strom hängt von c(t) ab",
+     "aufgabe": "**Wäsche im Bad trocknen (17 P, 29 min)**\n\nNasse Wäsche (Gesamtoberfläche $A$) hängt in einem Badezimmer. Das Wasser verdunstet in die Raumluft. Je feuchter die Luft wird, desto langsamer trocknet die Wäsche. Ein Lüfter tauscht die Luft aus.\n\n**Annahmen:** Raumluft ideal durchmischt, alles hat 22 °C, Gase ideal. An der Stoffoberfläche ist die Luft gesättigt. Der Anteil des Dampfs in der Luft ist klein, deshalb gilt $\\dot{n}_W=\\beta (c_{\\mathrm{sat}}-c_W)$. Zu Beginn ist $c_W=c_{\\mathrm{zu}}$.\n\n| Größe | Wert |\n|---|---|\n| Raumvolumen | $V=20\\,\\mathrm{m^3}$ |\n| nasse Oberfläche | $A=6{,}0\\,\\mathrm{m^2}$ |\n| Stoffübergangskoeffizient | $\\beta =4{,}0\\cdot 10^{-3}\\,\\mathrm{m/s}$ |\n| Zuluft = Abluft | $\\dot{V}=40\\,\\mathrm{m^3/h}$ |\n| Sättigungsdruck bei 22 °C | $p_{\\mathrm{sat}}=2645\\,\\mathrm{Pa}$ |\n| Dampfdruck in der Zuluft | $p_{W,\\mathrm{zu}}=697\\,\\mathrm{Pa}$ |\n| Wasser in der Wäsche | $2{,}5\\,\\mathrm{kg}$ |\n| Molmasse Wasser | $\\tilde{M}_W=18\\,\\mathrm{g/mol}$ |\n\na) Berechne die Konzentrationen $c_{\\mathrm{sat}}$ und $c_{\\mathrm{zu}}$. (2 P)\n\nb) Zeichne den Bilanzraum mit allen Wasserströmen und leite die DGL für $c_W(t)$ im Raum her. (4 P)\n\nc) Bestimme die Endkonzentration und die Zeitkonstante. Wie groß ist die relative Feuchte am Ende? (4 P)\n\nd) Wie lange dauert es, bis 70 % relative Feuchte erreicht sind (Schimmelgefahr)? (2 P)\n\ne) Wie lange braucht die Wäsche zum Trocknen? Begründe, warum du dafür stationär rechnen darfst. (3 P)\n\nf) Der Lüfter läuft auf Stufe 2 mit $200\\,\\mathrm{m^3/h}$. Wie ändern sich Feuchte und Trockenzeit? (2 P)",
+     "ergebnis": "a) $c_{\\mathrm{sat}}=1{,}08\\,\\mathrm{mol/m^3}$, $c_{\\mathrm{zu}}=0{,}284\\,\\mathrm{mol/m^3}$\nc) $c_{\\mathrm{stat}}=0{,}827\\,\\mathrm{mol/m^3}$, $\\tau =570\\,\\mathrm{s}$, $\\varphi =77\\,\\mathrm{\\%}$\nd) $1149\\,\\mathrm{s}\\approx 19\\,\\mathrm{min}$\ne) 6,4 h\nf) 49 % Feuchte, 2,9 h",
+     "loesung": [
+      {
+       "titel": "a) Konzentrationen (2 P)",
+       "text": "Ideales Gas, $c=\\frac{p_W}{\\tilde{R}T}$ mit $T=295{,}15\\,\\mathrm{K}$:\n\n$$c_{\\mathrm{sat}}=\\frac{2645}{8{,}314\\cdot 295{,}15}=1{,}08\\,\\mathrm{mol/m^3}$$\n\n$$c_{\\mathrm{zu}}=\\frac{697}{8{,}314\\cdot 295{,}15}=0{,}284\\,\\mathrm{mol/m^3}$$\n\n(je 1 P)"
+      },
+      {
+       "titel": "b) Bilanz und DGL (4 P)",
+       "text": "![Bilanzraum Raumluft mit Verdunstung und Lüftung](img/erk-raum-bilanz.svg)\n\nGrenze um die Raumluft (1 P). Drei Ströme: Zuluft bringt $\\dot{V}c_{\\mathrm{zu}}$, Abluft nimmt $\\dot{V}c_W$ mit, die Wäsche liefert $\\dot{N}_W$.\n\n$$\\frac{dN_W}{dt}=\\dot{V}c_{\\mathrm{zu}}-\\dot{V}c_W+\\beta A(c_{\\mathrm{sat}}-c_W)$$\n\n(1 P Lüftung, 1 P Verdunstung) **Das ist die Rückkopplung:** $c_W$ steht auch im Verdunstungsterm. Mit $N_W=Vc_W$ nach $c_W$ ordnen:\n\n$$\\frac{dc_W}{dt}=-\\frac{\\dot{V}+\\beta A}{V}c_W+\\frac{\\dot{V}c_{\\mathrm{zu}}+\\beta Ac_{\\mathrm{sat}}}{V}$$\n\n(1 P) Die Form ist wieder dieselbe: minus Konstante mal $c$ plus Konstante. Die Verdunstung steckt jetzt in **beiden** Konstanten."
+      },
+      {
+       "titel": "c) Endwert, Zeitkonstante, Feuchte (4 P)",
+       "text": "Zum Vergleichen: $\\dot{V}=40/3600=0{,}01111\\,\\mathrm{m^3/s}$ und $\\beta A=0{,}004\\cdot 6=0{,}024\\,\\mathrm{m^3/s}$. Beide haben dieselbe Einheit.\n\nAbleitung null setzen (1 P):\n\n$$c_{\\mathrm{stat}}=\\frac{\\dot{V}c_{\\mathrm{zu}}+\\beta Ac_{\\mathrm{sat}}}{\\dot{V}+\\beta A}$$\n\n$$\\begin{aligned}c_{\\mathrm{stat}}&=\\frac{0{,}01111\\cdot 0{,}284+0{,}024\\cdot 1{,}08}{0{,}03511}\\\\&=0{,}827\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\n(1 P) Das ist ein **gewichteter Mittelwert**: Die Lüftung zieht zu $c_{\\mathrm{zu}}$, die Wäsche zu $c_{\\mathrm{sat}}$.\n\n$$\\tau =\\frac{V}{\\dot{V}+\\beta A}=\\frac{20}{0{,}03511}=570\\,\\mathrm{s}$$\n\n(1 P) Relative Feuchte:\n\n$$\\varphi =\\frac{c_{\\mathrm{stat}}}{c_{\\mathrm{sat}}}=\\frac{0{,}827}{1{,}08}=77\\,\\mathrm{\\%}$$\n\n(1 P)"
+      },
+      {
+       "titel": "d) Zeit bis 70 % Feuchte (2 P)",
+       "text": "70 % heißt $c_W=0{,}70\\cdot 1{,}08=0{,}755\\,\\mathrm{mol/m^3}$. Lösung der DGL mit Startwert $c_{\\mathrm{zu}}$:\n\n$$c_W(t)=c_{\\mathrm{stat}}+(c_{\\mathrm{zu}}-c_{\\mathrm{stat}})e^{-t/\\tau}$$\n\n$$t=\\tau \\ln\\frac{c_{\\mathrm{stat}}-c_{\\mathrm{zu}}}{c_{\\mathrm{stat}}-c_W}=570\\cdot \\ln\\frac{0{,}543}{0{,}0721}$$\n\n$$t=1149\\,\\mathrm{s}\\approx 19\\,\\mathrm{min}$$\n\n(1 P Umstellen, 1 P Zahl)"
+      },
+      {
+       "titel": "e) Trockenzeit (3 P)",
+       "text": "Im Endzustand verdunstet ständig\n\n$$\\begin{aligned}\\dot{M}_W&=\\tilde{M}_W\\beta A(c_{\\mathrm{sat}}-c_{\\mathrm{stat}})\\\\&=0{,}018\\cdot 0{,}024\\cdot (1{,}08-0{,}827)\\\\&=1{,}09\\cdot10^{-4}\\,\\mathrm{kg/s}\\end{aligned}$$\n\n(1 P), also 0,39 kg pro Stunde. Für 2,5 kg:\n\n$$t=\\frac{2{,}5}{1{,}09\\cdot10^{-4}}=2{,}30\\cdot10^{4}\\,\\mathrm{s}\\approx 6{,}4\\,\\mathrm{h}$$\n\n(1 P) **Warum stationär?** (1 P) Die Feuchte ist nach $3\\tau \\approx 28\\,\\mathrm{min}$ fast am Endwert. Gegen 6 Stunden ist das kurz. Den Anfang, in dem die Luft noch trocken ist und es schneller geht, darfst du vernachlässigen (mit Anlauf gerechnet sind es 6,1 h). So ein Vergleich von Zeitkonstanten ist oft einen Punkt wert."
+      },
+      {
+       "titel": "f) Lüfter auf Stufe 2 (2 P)",
+       "text": "$\\dot{V}=200/3600=0{,}0556\\,\\mathrm{m^3/s}$:\n\n$$\\begin{aligned}c_{\\mathrm{stat}}&=\\frac{0{,}0556\\cdot 0{,}284+0{,}024\\cdot 1{,}08}{0{,}0796}\\\\&=0{,}524\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\nFeuchte 49 % (1 P). Der Antrieb $c_{\\mathrm{sat}}-c_{\\mathrm{stat}}$ steigt von 0,25 auf 0,55, die Trockenzeit sinkt auf **2,9 h** (1 P).\n\nFünffacher Luftstrom bringt nur gut doppelte Geschwindigkeit. Grenze: Selbst bei unendlich viel Luft wäre $\\dot{M}_W$ höchstens 1,2 kg/h, dann bestimmt nur noch $\\beta $."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Stoffübergang + Raumbilanz + DGL.** Oft ist der Verdunstungsstrom einfach eine Konstante. Hier hängt er vom Ergebnis ab. Trotzdem bleibt es bei $\\dot c=-c/\\tau +b$, weil $\\dot{n}_W$ linear in $c_W$ ist.\n\n**Typisch falsch:** $\\beta A$ nur in den Endwert, aber nicht in $\\tau $ nehmen. Mit $c_{\\mathrm{sat}}-c_{\\mathrm{zu}}$ statt $c_{\\mathrm{sat}}-c_{\\mathrm{stat}}$ die Trockenzeit rechnen (dann kommt $2{,}0\\,\\mathrm{h}$ heraus, viel zu kurz)."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: Fläche und Volumen gesucht",
+     "aufgabe": "**Erst eindicken, dann abbauen? (17 P, 29 min)**\n\nEine Gerberei in einer trockenen Gegend reinigt ihr Abwasser (Stoff A) in einem Rührkessel mit Bakterien. Ein Ingenieur schlägt vor, vorher in einem flachen offenen Becken die Hälfte des Wassers verdunsten zu lassen. Seine Hoffnung: halber Volumenstrom, halber Kessel.\n\n**Annahmen:** beide Behälter stationär und ideal durchmischt. A verdunstet nicht und wird im Becken nicht abgebaut. Wasserdichte $1000\\,\\mathrm{kg/m^3}$. Weil der Dampfanteil klein ist, gilt $\\dot{n}_W=\\beta (c_{W,\\mathrm{sat}}-c_{W,\\infty})$.\n\n| Größe | Wert |\n|---|---|\n| Abwasser | $\\dot{V}_0=0{,}10\\,\\mathrm{l/s}$ |\n| Konzentration von A | $c_{A,0}=20\\,\\mathrm{mol/m^3}$ |\n| Grenzwert im Ablauf | $c_{\\mathrm{soll}}=2{,}0\\,\\mathrm{mol/m^3}$ |\n| Reaktionskoeffizient | $k_1=2{,}0\\cdot 10^{-5}\\,\\mathrm{1/s}$ |\n| Temperatur | $30\\,\\mathrm{^{\\circ}C}$ |\n| Sättigungsdruck | $p_{\\mathrm{sat}}=42{,}46\\,\\mathrm{mbar}$ |\n| relative Luftfeuchte | $30\\,\\mathrm{\\%}$ |\n| Stoffübergangskoeffizient | $\\beta =0{,}010\\,\\mathrm{m/s}$ |\n\na) Wie viel Wasser muss verdunsten und welche Konzentration hat A hinter dem Becken? (3 P)\n\nb) Welche Beckenfläche ist dafür nötig? (4 P)\n\nc) Welches Kesselvolumen braucht man **ohne** Becken? Leite die Gleichung aus der Bilanz her. (4 P)\n\nd) Welches Volumen braucht man **mit** Becken bei gleichem Grenzwert? (2 P)\n\ne) Die Behörde begrenzt stattdessen den Stoffstrom von A im Ablauf auf den Wert, der ohne Becken erlaubt wäre. Welches Volumen reicht jetzt mit Becken? (2 P)\n\nf) Erkläre den Unterschied zwischen d) und e) in zwei Sätzen. (2 P)",
+     "ergebnis": "a) $0{,}050\\,\\mathrm{kg/s}$, $c_{A,1}=40\\,\\mathrm{mol/m^3}$\nb) $A=236\\,\\mathrm{m^2}$\nc) $V=45{,}0\\,\\mathrm{m^3}$\nd) $V=47{,}5\\,\\mathrm{m^3}$, also sogar mehr\ne) $V=22{,}5\\,\\mathrm{m^3}$, die Hälfte",
+     "loesung": [
+      {
+       "titel": "a) Wasser- und Stoffbilanz am Becken (3 P)",
+       "text": "Zwei Bilanzen um das Becken, beide stationär.\n\n**Wasser:** Die Hälfte von $0{,}10\\,\\mathrm{kg/s}$ geht in die Luft, also $\\dot{M}_W=0{,}050\\,\\mathrm{kg/s}$ (1 P). Es bleiben $\\dot{V}_1=0{,}050\\,\\mathrm{l/s}$.\n\n**Stoff A:** verdunstet nicht, reagiert nicht. Was hineinfließt, fließt wieder hinaus:\n\n$$\\dot{V}_0c_{A,0}=\\dot{V}_1c_{A,1}$$\n\n(1 P)\n\n$$c_{A,1}=20\\cdot \\frac{0{,}10}{0{,}050}=40\\,\\mathrm{mol/m^3}$$\n\n(1 P) Doppelte Konzentration, gleicher Stoffstrom $\\dot{N}_A=\\dot{V}_0c_{A,0}=2{,}0\\cdot10^{-3}\\,\\mathrm{mol/s}$."
+      },
+      {
+       "titel": "b) Beckenfläche (4 P)",
+       "text": "Konzentrationen mit $T=303{,}15\\,\\mathrm{K}$:\n\n$$c_{W,\\mathrm{sat}}=\\frac{4246}{8{,}314\\cdot 303{,}15}=1{,}68\\,\\mathrm{mol/m^3}$$\n\n$$c_{W,\\infty}=0{,}30\\cdot 1{,}68=0{,}505\\,\\mathrm{mol/m^3}$$\n\n(je 1 P) Stromdichte:\n\n$$\\begin{aligned}\\dot{n}_W&=0{,}010\\cdot (1{,}68-0{,}505)\\\\&=1{,}18\\cdot10^{-2}\\,\\mathrm{mol/(m^2\\ s)}\\end{aligned}$$\n\n(1 P) In Masse: $\\dot{m}_W=0{,}018\\cdot 1{,}18\\cdot10^{-2}=2{,}12\\cdot10^{-4}\\,\\mathrm{kg/(m^2\\ s)}$.\n\n$$A=\\frac{\\dot{M}_W}{\\dot{m}_W}=\\frac{0{,}050}{2{,}12\\cdot10^{-4}}=236\\,\\mathrm{m^2}$$\n\n(1 P) Das ist etwa ein Tennisplatz, nur um das Wasser eines dünnen Schlauchs zur Hälfte zu verdunsten."
+      },
+      {
+       "titel": "c) Kessel ohne Becken (4 P)",
+       "text": "Stationäre Stoffbilanz um den Kessel (1 P):\n\n$$0=\\dot{V}c_{A,\\mathrm{ein}}-\\dot{V}c_A-k_1c_AV$$\n\n$c_A$ ist Kessel- und Ablaufkonzentration zugleich, hier also $c_{\\mathrm{soll}}$ (1 P). Nach $V$ umstellen (1 P):\n\n$$V=\\frac{\\dot{V}(c_{A,\\mathrm{ein}}-c_{\\mathrm{soll}})}{k_1c_{\\mathrm{soll}}}=\\frac{\\dot{V}}{k_1}\\left(\\frac{c_{A,\\mathrm{ein}}}{c_{\\mathrm{soll}}}-1\\right)$$\n\n$$V=\\frac{10^{-4}}{2\\cdot 10^{-5}}\\cdot \\left(\\frac{20}{2}-1\\right)=5\\cdot 9=45{,}0\\,\\mathrm{m^3}$$\n\n(1 P)"
+      },
+      {
+       "titel": "d) Kessel mit Becken, gleicher Grenzwert (2 P)",
+       "text": "Jetzt fließt nur noch die Hälfte zu, aber doppelt konzentriert (1 P für beide Werte):\n\n$$\\begin{aligned}V&=\\frac{0{,}5\\cdot 10^{-4}}{2\\cdot 10^{-5}}\\cdot \\left(\\frac{40}{2}-1\\right)=2{,}5\\cdot 19\\\\&=47{,}5\\,\\mathrm{m^3}\\end{aligned}$$\n\n(1 P) **Der Kessel wird nicht kleiner, sondern etwas größer.** Der Vorschlag bringt nichts."
+      },
+      {
+       "titel": "e) Gleicher Stoffstrom im Ablauf (2 P)",
+       "text": "Ohne Becken wären erlaubt: $\\dot{N}_{A,\\mathrm{ab}}=\\dot{V}_0c_{\\mathrm{soll}}=10^{-4}\\cdot 2=2\\cdot10^{-4}\\,\\mathrm{mol/s}$. Bei halbem Volumenstrom darf der Ablauf doppelt so konzentriert sein:\n\n$$c_A=\\frac{2\\cdot10^{-4}}{0{,}5\\cdot 10^{-4}}=4{,}0\\,\\mathrm{mol/m^3}$$\n\n(1 P)\n\n$$V=2{,}5\\cdot \\left(\\frac{40}{4}-1\\right)=22{,}5\\,\\mathrm{m^3}$$\n\n(1 P) Jetzt stimmt die Hoffnung des Ingenieurs: genau die Hälfte."
+      },
+      {
+       "titel": "f) Erklärung (2 P)",
+       "text": "Im Kessel wird je Sekunde $k_1c_AV$ abgebaut, und $c_A$ ist die **Ablaufkonzentration**, nicht die im Zulauf (1 P).\n\nBleibt $c_A$ bei 2, arbeitet jeder Kubikmeter genauso langsam wie vorher. Abzubauen ist sogar etwas mehr, weil mit dem kleineren Ablauf weniger A hinausgeht. Darf $c_A$ auf 4 steigen, läuft die Reaktion doppelt so schnell und das halbe Volumen genügt (1 P)."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Verdunstung (Fläche) + Stoffbilanz ohne Reaktion (Aufkonzentrieren) + Stoffbilanz mit Reaktion (Volumen).** Alles stationär, keine DGL, aber drei Bilanzräume. Schreib bei jeder Bilanz dazu, um welchen Behälter die Grenze liegt.\n\n**Typisch falsch:** In d) nur $\\dot{V}$ halbieren und $c_{A,\\mathrm{ein}}=20$ stehen lassen, dann kommen scheinbar 22,5 m³ heraus. Reaktion mit $c_{A,\\mathrm{ein}}$ statt mit $c_A$ ansetzen. $\\dot{n}_W$ in mol mit $\\dot{M}_W$ in kg verrechnen.\n\n**Plausibel?** $V_d/V_c=1{,}06$: Für große $c_{\\mathrm{ein}}/c_{\\mathrm{soll}}$ geht das Verhältnis gegen 1, Eindicken ist dann genau neutral."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ER32",
+   "titel": "Wärmeübertrager im System",
+   "info": "SoSe 25 und 19: 11–14 P",
+   "rezept": "EZ63",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "F ≈ 1: reicht Δϑ_log?",
+     "aufgabe": "**Ölkühler eines Baggers (14 P, 24 min)**\n\nHydrauliköl (Strom 1) wird in einem Kreuzstromkühler mit Luft (Strom 2) gekühlt. Für den Apparat gilt das Kennfeld für reinen Kreuzstrom.\n\n| Größe | Wert |\n|---|---|\n| Öl: $\\dot{M}_1$, $c_{p1}$ | 0,50 kg/s, 2000 J/(kg K) |\n| Öl: $\\vartheta_1'$, $\\vartheta_1''$ | 60 °C, 48 °C |\n| Luft: $\\dot{C}_2$ | 2000 W/K |\n| Luft: $\\vartheta_2'$ | 20 °C |\n| $\\alpha_1$ (Öl), $\\alpha_2$ (Luft) | 400, 60 W/(m² K) |\n| Wand | sehr dünn, gut leitend |\n\n![Kennfeld für reinen Kreuzstrom](img/erk-kf.svg)\n\na) Berechne den Wärmestrom, $P_1$, $R_1$ und die Austrittstemperatur der Luft. (4 P)\n\nb) Lies $\\mathrm{NTU}_1$ und den Korrekturfaktor $F$ ab. (2 P)\n\nc) Berechne $k$ und die nötige Fläche. Welcher Widerstand bestimmt $k$? (3 P)\n\nd) Unterscheiden sich die wirkliche mittlere Temperaturdifferenz $\\Delta \\bar{\\vartheta}_m$ und $\\Delta \\bar{\\vartheta}_{\\mathrm{log}}$ merklich? Begründe mit dem Kennfeld und rechne zur Kontrolle nach. (3 P)\n\ne) Das Öl soll stattdessen auf 30 °C gekühlt werden, die beiden Ströme bleiben gleich. Darfst du dann immer noch $F=1$ setzen? (2 P)",
+     "ergebnis": "a) $\\dot{Q}=12\\,\\mathrm{kW}$, $P_1=0{,}30$, $R_1=0{,}50$, $\\vartheta_2''=26\\,\\mathrm{^{\\circ}C}$\nb) $\\mathrm{NTU}_1\\approx 0{,}4$, $F\\approx 0{,}99$\nc) $k=52{,}2\\,\\mathrm{W/(m^2\\ K)}$, $A=7{,}7\\,\\mathrm{m^2}$\nd) nein, nur etwa 1 %\ne) nein, $F\\approx 0{,}85$",
+     "loesung": [
+      {
+       "titel": "a) Betriebspunkt aus den Bilanzen (4 P)",
+       "text": "$\\dot{C}_1=0{,}50\\cdot 2000=1000\\,\\mathrm{W/K}$. Das ist der kleinere Kapazitätsstrom, also Index 1.\n\n$$\\dot{Q}=\\dot{C}_1(\\vartheta_1'-\\vartheta_1'')=1000\\cdot 12=12\\,\\mathrm{kW}$$\n\n$$P_1=\\frac{\\vartheta_1'-\\vartheta_1''}{\\vartheta_1'-\\vartheta_2'}=\\frac{12}{40}=0{,}30$$\n\n$$R_1=\\frac{\\dot{C}_1}{\\dot{C}_2}=\\frac{1000}{2000}=0{,}50$$\n\n$$\\vartheta_2''=20+\\frac{12\\,000}{2000}=26\\,\\mathrm{^{\\circ}C}$$\n\n(je 1 P)"
+      },
+      {
+       "titel": "b) Kennfeld ablesen (2 P)",
+       "text": "Vom Ursprung eine Gerade zu $R_1=0{,}5$ am **oberen** Rand, dann waagerecht bei $P_1=0{,}30$:\n\n![Ablesung bei P₁ = 0,30 und R₁ = 0,5](img/erk-kf-lesen.svg)\n\nDer Punkt liegt auf der Linie $\\mathrm{NTU}_1=0{,}4$ (1 P). Er liegt weit **unterhalb** der Linie $F=0{,}95$, nahe am Ursprung. Dort ist $F$ fast 1, geschätzt 0,98 bis 1 (1 P). Gerechnet: $F=0{,}989$."
+      },
+      {
+       "titel": "c) k und Fläche (3 P)",
+       "text": "$$\\begin{aligned}&\\frac1k=\\frac1{\\alpha_1}+\\frac1{\\alpha_2}=\\frac1{400}+\\frac1{60}\\\\&\\Rightarrow\\;k=52{,}2\\,\\mathrm{W/(m^2\\ K)}\\end{aligned}$$\n\n(1 P)\n\n$$A=\\frac{\\mathrm{NTU}_1\\cdot \\dot{C}_1}{k}=\\frac{0{,}4\\cdot 1000}{52{,}2}=7{,}67\\,\\mathrm{m^2}$$\n\n(1 P) Die **Luftseite** bestimmt: $1/60$ ist 6,7-mal so groß wie $1/400$ (1 P). Wer den Kühler kleiner bauen will, muss dort ansetzen, zum Beispiel mit Rippen."
+      },
+      {
+       "titel": "d) Reicht $\\Delta \\vartheta_{\\mathrm{log}}$? (3 P)",
+       "text": "**Zusammenhang** (1 P): $\\Delta \\bar{\\vartheta}_m=F\\cdot \\Delta \\bar{\\vartheta}_{\\mathrm{log}}$. $F$ ist also genau das Verhältnis der beiden.\n\n**Antwort** (1 P): Nein, sie unterscheiden sich nicht merklich. Bei $F\\approx 0{,}99$ ist $\\Delta \\bar{\\vartheta}_m$ nur etwa 1 % kleiner. Der Betriebspunkt liegt bei kleinem $P$ und kleinem NTU. Beide Ströme ändern ihre Temperatur wenig, dann ist es fast egal, in welcher Richtung sie aneinander vorbeiströmen.\n\n**Kontrolle** (1 P) mit den Gegenstrom-Differenzen $60-26=34\\,\\mathrm{K}$ und $48-20=28\\,\\mathrm{K}$:\n\n$$\\Delta \\bar{\\vartheta}_{\\mathrm{log}}=\\frac{34-28}{\\ln(34/28)}=30{,}9\\,\\mathrm{K}$$\n\n$$\\Delta \\bar{\\vartheta}_m=\\frac{\\dot{Q}}{kA}=\\frac{12\\,000}{0{,}4\\cdot 1000}=30\\,\\mathrm{K}$$\n\nDie abgelesene NTU ist gerundet, genauer ist $\\mathrm{NTU}_1=0{,}393$ und $\\Delta \\bar{\\vartheta}_m=30{,}6\\,\\mathrm{K}$. Der Rest ist Ablesefehler."
+      },
+      {
+       "titel": "e) Stärkere Kühlung (2 P)",
+       "text": "$$P_1=\\frac{60-30}{40}=0{,}75,\\quad R_1=0{,}50$$\n\n(1 P) Der Punkt liegt jetzt weit oben im Kennfeld, zwischen den Linien $F=0{,}9$ und $F=0{,}8$: $F\\approx 0{,}85$. **Nein**, ohne $F$ wäre die Fläche um 15 % zu klein (1 P). $\\mathrm{NTU}_1$ ist von 0,4 auf 2,2 gestiegen: 2,5-mal so viel Kühlung braucht mehr als fünfmal so viel Fläche."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Energiebilanz ($P$, $R$) → Kennfeld (NTU, $F$) → Wärmewiderstände ($k$) → Fläche.** Teil d) war im SoSe 2019 eine eigene Frage mit 2 Punkten.\n\n**Faustregel:** $F$ über 0,97 darfst du „praktisch 1“ nennen. Bei einem Strom mit Phasenwechsel ist $F$ immer genau 1.\n\n**Typisch falsch:** $\\Delta \\vartheta_{\\mathrm{log}}$ mit den Gleichstrom-Differenzen (60 − 20 und 48 − 26) bilden. Das gehört nicht zur Definition von $F$. Oder: „Kreuzstrom, also muss F deutlich kleiner sein“ ohne Blick auf den Betriebspunkt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Reaktionswärme bestimmt die Kühlfläche",
+     "aufgabe": "**Rührkessel mit Kühlschlange (14 P, 24 min)**\n\nIn einem stationär betriebenen Rührkessel läuft eine exotherme Reaktion: Stoff A wird mit $\\dot{\\gamma}_A=-k_1c_A$ verbraucht, dabei werden $150\\,\\mathrm{kJ}$ je Mol A frei. Der Kesselinhalt ist ideal durchmischt und soll auf 50 °C bleiben. Dafür fließt Kühlwasser durch eine Rohrschlange im Kessel. Verluste nach außen sind vernachlässigbar.\n\n![Rührkessel mit Kühlschlange](img/erk-schlange.svg)\n\n| Größe | Wert |\n|---|---|\n| Volumen | $V=2{,}0\\,\\mathrm{m^3}$ |\n| Zulauf = Ablauf | $\\dot{V}=1{,}0\\,\\mathrm{l/s}$ |\n| Zulauf | $c_{A,\\mathrm{zu}}=1500\\,\\mathrm{mol/m^3}$, $20\\,\\mathrm{^{\\circ}C}$ |\n| Reaktionskoeffizient bei 50 °C | $k_1=2{,}0\\cdot 10^{-3}\\,\\mathrm{1/s}$ |\n| Lösung | $\\rho c=4{,}2\\cdot 10^6\\,\\mathrm{J/(m^3\\ K)}$ |\n| Kühlwasser | $0{,}80\\,\\mathrm{kg/s}$, $4200\\,\\mathrm{J/(kg\\ K)}$, $\\vartheta_K'=15\\,\\mathrm{^{\\circ}C}$ |\n| Wärmedurchgangskoeffizient | $k=500\\,\\mathrm{W/(m^2\\ K)}$ |\n| Rohrdurchmesser | $d=30\\,\\mathrm{mm}$ |\n\na) Welche Konzentration von A verlässt den Kessel? Stelle dafür die Bilanz auf. (3 P)\n\nb) Welcher Wärmestrom wird durch die Reaktion frei? (2 P)\n\nc) Stelle die Energiebilanz um den Kesselinhalt auf. Wie viel muss das Kühlwasser abführen? (3 P)\n\n**Zwischeneinstieg:** Rechne mit $\\dot{Q}_K=54\\,\\mathrm{kW}$ weiter.\n\nd) Mit welcher Temperatur verlässt das Kühlwasser die Schlange? Wie lang muss das Rohr sein? (4 P)\n\ne) Das Kühlwasser fällt aus. Auf welche Temperatur steuert der Kessel zu, wenn $k_1$ gleich bliebe? Warum wird es in Wirklichkeit schlimmer? (2 P)",
+     "ergebnis": "a) $c_A=300\\,\\mathrm{mol/m^3}$\nb) $\\dot{Q}_R=180\\,\\mathrm{kW}$\nc) $\\dot{Q}_K=54{,}0\\,\\mathrm{kW}$\nd) $\\vartheta_K''=31{,}1\\,\\mathrm{^{\\circ}C}$, $L=43{,}8\\,\\mathrm{m}$\ne) 62,9 °C, real höher",
+     "loesung": [
+      {
+       "titel": "a) Stoffbilanz (3 P)",
+       "text": "Stationär, Grenze um den Kesselinhalt (1 P Ansatz, 1 P Reaktionsterm):\n\n$$0=\\dot{V}c_{A,\\mathrm{zu}}-\\dot{V}c_A-k_1c_AV$$\n\n$$c_A=\\frac{c_{A,\\mathrm{zu}}}{1+k_1V/\\dot{V}}=\\frac{1500}{1+4}=300\\,\\mathrm{mol/m^3}$$\n\n(1 P)"
+      },
+      {
+       "titel": "b) Reaktionswärme (2 P)",
+       "text": "Umgesetzt werden je Sekunde\n\n$$\\begin{aligned}\\dot{N}_R&=k_1c_AV=2\\cdot 10^{-3}\\cdot 300\\cdot 2{,}0\\\\&=1{,}2\\,\\mathrm{mol/s}\\end{aligned}$$\n\n(1 P) Probe über die Ströme: $\\dot{V}(c_{A,\\mathrm{zu}}-c_A)=10^{-3}\\cdot 1200=1{,}2\\,\\mathrm{mol/s}$.\n\n$$\\dot{Q}_R=1{,}2\\cdot 150\\,000=180\\,\\mathrm{kW}$$\n\n(1 P) Hier wird aus der Stoffbilanz die **Quelle** der Energiebilanz."
+      },
+      {
+       "titel": "c) Energiebilanz (3 P)",
+       "text": "Hinein: Enthalpie mit dem Zulauf (20 °C) und Reaktionswärme. Hinaus: Enthalpie mit dem Ablauf (50 °C) und Wärme an das Kühlwasser (1 P).\n\n$$0=\\dot{V}\\rho c(\\vartheta_{\\mathrm{zu}}-\\vartheta_R)+\\dot{Q}_R-\\dot{Q}_K$$\n\n(1 P)\n\nDer Zulauf nimmt auf: $\\dot{V}\\rho c\\cdot 30\\,\\mathrm{K}=10^{-3}\\cdot 4{,}2\\cdot 10^6\\cdot 30=126\\,\\mathrm{kW}$.\n\n$$\\dot{Q}_K=180-126=54{,}0\\,\\mathrm{kW}$$\n\n(1 P) Der **kalte Zulauf** übernimmt 70 % der Kühlung. Wer diesen Term vergisst, rechnet mit 180 kW. Das Kühlwasser müsste dann mit 69 °C austreten, wärmer als der Kessel. Das geht nicht."
+      },
+      {
+       "titel": "d) Kühlschlange auslegen (4 P)",
+       "text": "Kühlwasser: $\\dot{C}_K=0{,}80\\cdot 4200=3360\\,\\mathrm{W/K}$\n\n$$\\vartheta_K''=15+\\frac{54\\,000}{3360}=31{,}1\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) Der Kesselinhalt hat **überall** 50 °C. Für die Schlange ist das ein Wärmeübertrager mit einer konstanten Seite ($R=0$):\n\n$$P=1-e^{-\\mathrm{NTU}}$$\n\n(1 P)\n\n$$P=\\frac{31{,}1-15}{50-15}=0{,}459$$\n\n$$\\mathrm{NTU}=-\\ln(1-0{,}459)=0{,}615$$\n\n(1 P)\n\n$$A=\\frac{\\mathrm{NTU}\\cdot \\dot{C}_K}{k}=\\frac{0{,}615\\cdot 3360}{500}=4{,}13\\,\\mathrm{m^2}$$\n\n$$L=\\frac{A}{\\pi d}=\\frac{4{,}13}{\\pi \\cdot 0{,}030}=43{,}8\\,\\mathrm{m}$$\n\n(1 P) Gleich gut geht $\\dot{Q}_K=kA\\,\\Delta \\bar{\\vartheta}_{\\mathrm{log}}$ mit den Enden 35 K und 18,9 K, also $\\Delta \\bar{\\vartheta}_{\\mathrm{log}}=26{,}1\\,\\mathrm{K}$."
+      },
+      {
+       "titel": "e) Kühlung fällt aus (2 P)",
+       "text": "Ohne $\\dot{Q}_K$ muss der Zulauf die ganze Wärme aufnehmen:\n\n$$\\vartheta_{\\mathrm{Ende}}=20+\\frac{180\\,000}{4200}=62{,}9\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) In Wirklichkeit steigt $k_1$ mit der Temperatur. Dann wird mehr A umgesetzt, mehr Wärme frei, es wird noch heißer (1 P). Obergrenze: Wenn alles A reagiert, sind es $1{,}5\\cdot 150\\,\\mathrm{kW}$, also 73,6 °C."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Stoffbilanz → Wärmequelle → Energiebilanz → Wärmeübertrager.** Vier kurze Formeln, jede einzeln leicht. Die Schwierigkeit ist, die Ergebnisse in der richtigen Reihenfolge weiterzureichen.\n\n**Typisch falsch:** $\\dot{Q}_R$ mit $c_{A,\\mathrm{zu}}$ statt $c_A$ rechnen. Für die Schlange Gegenstrom-Formeln mit $R$ suchen. Im Kessel ein Temperaturprofil annehmen, obwohl „ideal durchmischt“ dasteht.\n\n**Plausibel?** $\\vartheta_K''$ muss unter 50 °C bleiben."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Heizkörper und Außenwand im Gleichgewicht",
+     "aufgabe": "**Heizkörper im Altbau (14 P, 24 min)**\n\nEin Zimmer verliert Wärme durch die Außenwand und ein Fenster. Ein Heizkörper gleicht das aus. Die Raumluft ist überall gleich warm.\n\n| Größe | Wert |\n|---|---|\n| Raumluft, Außenluft | $20\\,\\mathrm{^{\\circ}C}$, $-10\\,\\mathrm{^{\\circ}C}$ |\n| Außenwand | $12\\,\\mathrm{m^2}$, 24 cm Ziegel, $\\lambda =0{,}80\\,\\mathrm{W/(m\\ K)}$ |\n| $\\alpha_i$, $\\alpha_a$ | 8 und 25 W/(m² K) |\n| Fenster | $3{,}0\\,\\mathrm{m^2}$, $k_F=2{,}8\\,\\mathrm{W/(m^2\\ K)}$ |\n| Heizwasser | $0{,}020\\,\\mathrm{kg/s}$, $c=4200\\,\\mathrm{J/(kg\\ K)}$ |\n| Vorlauftemperatur | $70\\,\\mathrm{^{\\circ}C}$ |\n| Wärmekapazität des Zimmers (Luft, Möbel, Wandinnenseite) | $3{,}0\\cdot 10^6\\,\\mathrm{J/K}$ |\n\na) Zeichne das Ersatzschaltbild von der Raumluft zur Außenluft und berechne $kA$ für den ganzen Raum. (4 P)\n\nb) Welche Heizleistung ist nötig und mit welcher Temperatur verlässt das Wasser den Heizkörper? (2 P)\n\nc) Welches $(kA)_H$ muss der Heizkörper haben? Begründe die Formel, die du benutzt. (3 P)\n\nd) Im nächsten Winter liefert eine Wärmepumpe nur noch 55 °C Vorlauf. Heizkörper, Wasserstrom und Außentemperatur bleiben gleich. Welche Raumtemperatur stellt sich ein? (3 P)\n\ne) Die Heizung fällt nachts 8 Stunden aus. Wie kalt wird es im Zimmer (Start 20 °C)? (2 P)",
+     "ergebnis": "a) $kA=34{,}2\\,\\mathrm{W/K}$\nb) $\\dot{Q}=1026\\,\\mathrm{W}$, Rücklauf 57,8 °C\nc) $(kA)_H=23{,}5\\,\\mathrm{W/K}$\nd) 14,4 °C\ne) 11,6 °C",
+     "loesung": [
+      {
+       "titel": "a) Ersatzschaltbild und kA (4 P)",
+       "text": "![Ersatzschaltbild: Wand und Fenster parallel](img/erk-schalt-raum.svg)\n\nWand und Fenster liegen **parallel**: beide verbinden dieselben zwei Temperaturen (1 P). In der Wand liegen drei Widerstände in Reihe (1 P):\n\n$$\\frac{1}{k_W}=\\frac18+\\frac{0{,}24}{0{,}80}+\\frac1{25}=0{,}465\\,\\mathrm{m^2\\ K/W}$$\n\n$$k_W=2{,}15\\,\\mathrm{W/(m^2\\ K)}$$\n\n(1 P) Parallel heißt, die Leitwerte addieren sich:\n\n$$\\begin{aligned}kA&=2{,}15\\cdot 12+2{,}8\\cdot 3{,}0=25{,}8+8{,}4\\\\&=34{,}2\\,\\mathrm{W/K}\\end{aligned}$$\n\n(1 P)"
+      },
+      {
+       "titel": "b) Heizleistung und Rücklauf (2 P)",
+       "text": "Stationär: Was der Heizkörper abgibt, geht durch Wand und Fenster hinaus.\n\n$$\\dot{Q}=kA(\\vartheta_R-\\vartheta_a)=34{,}2\\cdot 30=1026\\,\\mathrm{W}$$\n\n(1 P) Heizwasser: $\\dot{C}=0{,}020\\cdot 4200=84\\,\\mathrm{W/K}$\n\n$$\\vartheta ''=70-\\frac{1026}{84}=57{,}8\\,\\mathrm{^{\\circ}C}$$\n\n(1 P)"
+      },
+      {
+       "titel": "c) Heizkörper als Wärmeübertrager (3 P)",
+       "text": "Die Raumluft hat überall 20 °C, egal wie viel Wärme sie aufnimmt. Das ist derselbe Fall wie kondensierender Dampf: eine Seite konstant, also $R=0$ und $P=1-e^{-\\mathrm{NTU}}$ (1 P).\n\n$$P=\\frac{70-57{,}8}{70-20}=0{,}244$$\n\n(1 P)\n\n$$\\mathrm{NTU}=-\\ln(1-0{,}244)=0{,}280$$\n\n$$(kA)_H=0{,}280\\cdot 84=23{,}5\\,\\mathrm{W/K}$$\n\n(1 P)"
+      },
+      {
+       "titel": "d) Niedrigerer Vorlauf (3 P)",
+       "text": "$(kA)_H$ und $\\dot{C}$ bleiben, also bleiben auch NTU und $P$ (1 P). Der Heizkörper gibt bei der neuen Raumtemperatur $\\vartheta_R$ ab:\n\n$$\\dot{Q}=\\dot{C}P(55-\\vartheta_R)=20{,}5\\cdot (55-\\vartheta_R)$$\n\nGleichsetzen mit dem Verlust (1 P):\n\n$$20{,}5\\cdot (55-\\vartheta_R)=34{,}2\\cdot (\\vartheta_R+10)$$\n\n$$\\vartheta_R=\\frac{20{,}5\\cdot 55-34{,}2\\cdot 10}{20{,}5+34{,}2}=14{,}4\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) Wieder ein gewichteter Mittelwert: zwischen Vorlauf und Außentemperatur, gewichtet mit den Leitwerten. Zu kalt, also größere Heizkörper oder besser dämmen."
+      },
+      {
+       "titel": "e) Auskühlen (2 P)",
+       "text": "Ohne Heizung: $C_R\\frac{d\\vartheta_R}{dt}=-kA(\\vartheta_R-\\vartheta_a)$. Trennung der Variablen gibt die bekannte e-Funktion mit\n\n$$\\tau =\\frac{C_R}{kA}=\\frac{3{,}0\\cdot 10^6}{34{,}2}=8{,}77\\cdot10^{4}\\,\\mathrm{s}\\approx 24{,}4\\,\\mathrm{h}$$\n\n(1 P)\n\n$$\\vartheta_R=-10+30\\cdot e^{-8/24{,}4}=11{,}6\\,\\mathrm{^{\\circ}C}$$\n\n(1 P)"
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Wärmedurchgang (parallel) + Wärmeübertrager ($R=0$) + Energiebilanz des Raums.** Der Schlüssel ist d): Zwei Ströme, die beide von $\\vartheta_R$ abhängen, stellen das Gleichgewicht ein.\n\n**Typisch falsch:** In d) die Heizleistung aus b) übernehmen. Sie sinkt, weil der Vorlauf kälter ist. Widerstände von Wand und Fenster addieren. In e) $e^{-t/\\tau}$ auf 20 °C statt auf die Differenz 30 K anwenden.\n\n**Plausibel?** 24 % der möglichen Abkühlung nutzt der Heizkörper nur, deshalb ist der Rücklauf mit 57,8 °C noch heiß."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Erst Rohrverlust, dann Gegenstrom",
+     "aufgabe": "**Nahwärme für eine Wäscherei (17 P, 29 min)**\n\nEin Heizwerk schickt Wasser (Strom 1) mit 90 °C durch ein 800 m langes erdverlegtes Rohr zu einer Wäscherei. Dort erwärmt es in einem Gegenstrom-Wärmeübertrager das Waschwasser (Strom 2). Die Maschinen brauchen mindestens 75 °C.\n\n![Heizwerk, Erdleitung und Wärmeübertrager](img/erk-nahwaerme.svg)\n\n**Annahmen:** stationär, konstante Stoffwerte. Im Rohr zählt nur der Widerstand der Dämmung. Die Außenfläche der Dämmung hat überall Erdreichtemperatur.\n\n| Größe | Wert |\n|---|---|\n| Strom 1 | $0{,}60\\,\\mathrm{kg/s}$ |\n| Strom 2 | $0{,}40\\,\\mathrm{kg/s}$, $\\vartheta_2'=40\\,\\mathrm{^{\\circ}C}$ |\n| Wasser | $c_p=4200\\,\\mathrm{J/(kg\\ K)}$ |\n| Dämmung | $60\\,\\mathrm{mm}$ auf $120\\,\\mathrm{mm}$ Durchmesser, $\\lambda =0{,}030\\,\\mathrm{W/(m\\ K)}$ |\n| Erdreich | $8\\,\\mathrm{^{\\circ}C}$ |\n| Wärmeübertrager | $kA=4000\\,\\mathrm{W/K}$ |\n\na) Stelle die Energiebilanz an einem Rohrabschnitt $dx$ auf und leite her, mit welcher Temperatur das Heizwasser an der Wäscherei ankommt (Formel). (5 P)\n\nb) Berechne $kA$ der Rohrdämmung, die Ankunftstemperatur und den Verlust. (4 P)\n\nc) Berechne die Austrittstemperatur des Waschwassers. Reicht sie? (4 P)\n\nd) Zwei Verbesserungen stehen zur Wahl: (A) Dämmung außen auf $180\\,\\mathrm{mm}$ verstärken, (B) 30 % mehr Wärmeübertragerfläche. Erreichen sie 75 °C? Welche empfiehlst du? Begründe. (4 P)",
+     "ergebnis": "b) $kA=218\\,\\mathrm{W/K}$, Ankunft 83,2 °C, Verlust 17,1 kW\nc) $\\vartheta_2''=73{,}9\\,\\mathrm{^{\\circ}C}$, zu kalt\nd) (A) 75,8 °C, (B) 76,5 °C: beide reichen, aber nur (A) spart Energie (6,1 kW)",
+     "loesung": [
+      {
+       "titel": "a) Differentielle Bilanz am Rohr (5 P)",
+       "text": "Element der Länge $dx$ mit Enthalpiestrom hinein, Enthalpiestrom hinaus und Verlust durch die Dämmung (1 P). Stationär:\n\n$$0=\\dot{H}(x)-\\dot{H}(x+dx)-d\\dot{Q}_V$$\n\nTaylor: $\\dot{H}(x+dx)=\\dot{H}(x)+\\frac{d\\dot{H}}{dx}dx$ mit $\\dot{H}=\\dot{C}_1\\vartheta $ (1 P). Verlust: $d\\dot{Q}_V=\\frac{kA}{L}(\\vartheta -\\vartheta_E)dx$ (1 P).\n\n$$\\dot{C}_1\\frac{d\\vartheta}{dx}=-\\frac{kA}{L}(\\vartheta -\\vartheta_E)$$\n\n(1 P) Trennung der Variablen mit $\\theta =\\vartheta -\\vartheta_E$, integriert von 0 bis $L$:\n\n$$\\vartheta (L)=\\vartheta_E+(\\vartheta_0-\\vartheta_E)\\cdot e^{-kA/\\dot{C}_1}$$\n\n(1 P) Das ist wieder $P=1-e^{-\\mathrm{NTU}}$: Das Erdreich ist der Strom mit konstanter Temperatur."
+      },
+      {
+       "titel": "b) Zahlen zum Rohr (4 P)",
+       "text": "Zylinderschale:\n\n$$\\begin{aligned}kA&=\\frac{2\\pi \\lambda L}{\\ln(D_a/D_i)}=\\frac{2\\pi \\cdot 0{,}030\\cdot 800}{\\ln 2}\\\\&=218\\,\\mathrm{W/K}\\end{aligned}$$\n\n(1 P) $\\dot{C}_1=0{,}60\\cdot 4200=2520\\,\\mathrm{W/K}$, $\\mathrm{NTU}=0{,}0863$ (1 P).\n\n$$\\vartheta_1'=8+82\\cdot e^{-0{,}0863}=83{,}2\\,\\mathrm{^{\\circ}C}$$\n\n(1 P)\n\n$$\\dot{Q}_V=2520\\cdot (90-83{,}2)=17{,}1\\,\\mathrm{kW}$$\n\n(1 P)"
+      },
+      {
+       "titel": "c) Wärmeübertrager nachrechnen (4 P)",
+       "text": "Beide Austrittstemperaturen sind unbekannt, also NTU-Methode. Der kleinere Kapazitätsstrom ist Strom 2: $\\dot{C}_2=1680\\,\\mathrm{W/K}$ (1 P).\n\n$$\\begin{aligned}&R_2=\\frac{1680}{2520}=0{,}667,\\\\&\\mathrm{NTU}_2=\\frac{4000}{1680}=2{,}38\\end{aligned}$$\n\n(1 P) Gegenstrom, $\\mathrm{NTU}_2(1-R_2)=0{,}794$:\n\n$$P_2=\\frac{1-e^{-0{,}794}}{1-0{,}667\\cdot e^{-0{,}794}}=0{,}784$$\n\n(1 P) **Eintritt von Strom 1 ist die Ankunftstemperatur aus b), nicht 90 °C:**\n\n$$\\vartheta_2''=40+0{,}784\\cdot (83{,}2-40)=73{,}9\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) Es fehlen 1,1 K. Strom 1 geht mit 60,6 °C zurück."
+      },
+      {
+       "titel": "d) Verbesserungen vergleichen (4 P)",
+       "text": "**(A) Dickere Dämmung:** $kA=\\frac{2\\pi \\cdot 0{,}030\\cdot 800}{\\ln 3}=137\\,\\mathrm{W/K}$, Ankunft 85,7 °C.\n\n$$\\vartheta_2''=40+0{,}784\\cdot (85{,}7-40)=75{,}8\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) **(B) Mehr Fläche:** $\\mathrm{NTU}_2=1{,}3\\cdot 2{,}38=3{,}10$, daraus $P_2=0{,}844$.\n\n$$\\vartheta_2''=40+0{,}844\\cdot (83{,}2-40)=76{,}5\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) **Beide** erreichen 75 °C (1 P).\n\n**Empfehlung** (1 P): (A) senkt den Verlust im Boden von 17,1 auf 11,0 kW. Das spart das ganze Jahr Brennstoff. (B) holt nur mehr aus dem ankommenden Wasser heraus, der Verlust bleibt. Wer (B) nimmt, weil dafür niemand 800 m Rohr ausgraben muss, hat auch recht. Der Punkt ist für die Begründung."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Differentielle Bilanz + Zylinderwiderstand + NTU-Methode.** Die Ankunftstemperatur ist das Bindeglied.\n\n**Typisch falsch:** In c) mit $90\\,\\mathrm{^{\\circ}C}$ weiterrechnen. Im Kennfeld oder in der Formel Index 1 nehmen und $P_1$ für die Erwärmung von Strom 2 halten. $\\ln(D_a/D_i)$ mit Dicken statt Durchmessern.\n\n**Näherung zum Prüfen:** Weil das Wasser im Rohr kaum abkühlt, ist $\\dot{Q}_V\\approx kA\\cdot (90-8)=17{,}8\\,\\mathrm{kW}$, nur 4 % daneben."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Belag wächst: Wann reinigen?",
+     "aufgabe": "**Milcherhitzer setzt Belag an (16 P, 27 min)**\n\nMilch fließt durch Rohre, außen kondensiert Dampf. Auf der Milchseite wächst langsam eine Eiweißschicht. Nach einiger Zeit wird die Milch nicht mehr heiß genug, dann muss gereinigt werden.\n\n**Annahmen:** Zu jedem Zeitpunkt darf stationär gerechnet werden. Die Belagdicke wächst gleichmäßig mit der Zeit. Die Rohre sind dünnwandig, alle Flächen gleich groß.\n\n| Größe | Wert |\n|---|---|\n| Milch | $2{,}0\\,\\mathrm{kg/s}$, $c_p=3900\\,\\mathrm{J/(kg\\ K)}$ |\n| Eintritt Milch | $60\\,\\mathrm{^{\\circ}C}$ |\n| Dampf (kondensiert) | $95\\,\\mathrm{^{\\circ}C}$ |\n| Fläche | $A=6{,}0\\,\\mathrm{m^2}$ |\n| $k$ im sauberen Zustand | $k_0=1500\\,\\mathrm{W/(m^2\\ K)}$ |\n| Mindesttemperatur am Austritt | $75\\,\\mathrm{^{\\circ}C}$ |\n| Wachstum des Belags | $0{,}050\\,\\mathrm{mm/h}$ |\n| Wärmeleitfähigkeit Belag | $\\lambda_B=0{,}60\\,\\mathrm{W/(m\\ K)}$ |\n\na) Wie heiß wird die Milch im sauberen Apparat? Begründe die Formel. (4 P)\n\nb) Wie weit darf $k$ sinken, bis die Milch nicht mehr heiß genug wird? (3 P)\n\nc) Wie dick ist der Belag dann und nach welcher Zeit muss gereinigt werden? (4 P)\n\nd) Skizziere $\\vartheta ''$ der Milch über der Zeit. Warum ist es keine Gerade, obwohl der Belag gleichmäßig wächst? (2 P)\n\ne) Jemand will 12 Stunden durchfahren und dafür nach und nach den Dampf heißer stellen. Welche Dampftemperatur wäre am Ende nötig und was spricht dagegen? (3 P)",
+     "ergebnis": "a) $\\vartheta ''=84{,}0\\,\\mathrm{^{\\circ}C}$\nb) $k_{\\mathrm{min}}=728\\,\\mathrm{W/(m^2\\ K)}$\nc) $0{,}42\\,\\mathrm{mm}$, nach 8,5 h\ne) 101 °C",
+     "loesung": [
+      {
+       "titel": "a) Sauberer Apparat (4 P)",
+       "text": "Der Dampf kondensiert bei konstanter Temperatur. Damit ist $R=0$, die Stromführung ist egal und es gilt $P=1-e^{-\\mathrm{NTU}}$ (1 P).\n\n$$\\dot{C}=2{,}0\\cdot 3900=7800\\,\\mathrm{W/K}$$\n\n$$\\mathrm{NTU}=\\frac{k_0A}{\\dot{C}}=\\frac{1500\\cdot 6{,}0}{7800}=1{,}15$$\n\n(1 P)\n\n$$P=1-e^{-1{,}15}=0{,}685$$\n\n(1 P)\n\n$$\\vartheta ''=60+0{,}685\\cdot (95-60)=84{,}0\\,\\mathrm{^{\\circ}C}$$\n\n(1 P)"
+      },
+      {
+       "titel": "b) Kleinstes erlaubtes k (3 P)",
+       "text": "Rückwärts: Erst $P$ aus der Vorgabe (1 P), dann NTU (1 P), dann $k$ (1 P).\n\n$$P=\\frac{75-60}{95-60}=0{,}429$$\n\n$$\\mathrm{NTU}=-\\ln(1-0{,}429)=0{,}560$$\n\n$$\\begin{aligned}k_{\\mathrm{min}}&=\\frac{\\mathrm{NTU}\\cdot \\dot{C}}{A}=\\frac{0{,}560\\cdot 7800}{6{,}0}\\\\&=728\\,\\mathrm{W/(m^2\\ K)}\\end{aligned}$$\n\n$k$ darf also auf etwa die Hälfte fallen."
+      },
+      {
+       "titel": "c) Belagdicke und Zeit (4 P)",
+       "text": "Der Belag ist ein **zusätzlicher Widerstand in Reihe** (1 P):\n\n$$\\frac1k=\\frac1{k_0}+\\frac{\\delta_B}{\\lambda_B}$$\n\n$$\\frac{\\delta_B}{\\lambda_B}=\\frac{1}{728}-\\frac{1}{1500}=7{,}08\\cdot10^{-4}\\,\\mathrm{m^2\\ K/W}$$\n\n(1 P)\n\n$$\\begin{aligned}\\delta_B&=0{,}60\\cdot 7{,}08\\cdot10^{-4}=4{,}25\\cdot10^{-4}\\,\\mathrm{m}\\\\&=0{,}42\\,\\mathrm{mm}\\end{aligned}$$\n\n(1 P)\n\n$$t=\\frac{0{,}425\\,\\mathrm{mm}}{0{,}050\\,\\mathrm{mm/h}}=8{,}5\\,\\mathrm{h}$$\n\n(1 P) Weniger als ein halber Millimeter Belag halbiert den Wärmedurchgang."
+      },
+      {
+       "titel": "d) Verlauf über der Zeit (2 P)",
+       "text": "![Austrittstemperatur der Milch über der Zeit](img/erk-belag.svg)\n\n**Muss erkennbar sein:** Start bei 84,0 °C, fallend, Durchgang durch 75 °C bei 8,5 h, Kurve wird flacher (1 P).\n\nNicht $k$, sondern $1/k$ wächst linear. $k$ selbst fällt am Anfang schnell, später langsamer. Dann kommt noch die e-Funktion in $P$ dazu (1 P). Schon nach 4 Stunden fehlen 5,2 K, für die restlichen 3,8 K dauert es länger."
+      },
+      {
+       "titel": "e) Dampf heißer stellen (3 P)",
+       "text": "Nach 12 h: $\\frac{\\delta_B}{\\lambda_B}=\\frac{0{,}60\\cdot 10^{-3}}{0{,}60}=10^{-3}\\,\\mathrm{m^2\\ K/W}$, also\n\n$$k=\\frac{1}{1/1500+10^{-3}}=600\\,\\mathrm{W/(m^2\\ K)}$$\n\n(1 P) $\\mathrm{NTU}=0{,}462$, $P=0{,}370$. Für 15 K Erwärmung:\n\n$$\\vartheta_D=60+\\frac{15}{0{,}370}=101\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) **Dagegen spricht** (1 P): Die Wand wird heißer, Eiweiß setzt sich dann noch schneller ab. Das gleichmäßige Wachstum stimmt nicht mehr, der Belag beschleunigt sich selbst. Außerdem liegt Dampf über 100 °C im Überdruck."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Phasenwechsel ($R=0$) + Umkehr über den Logarithmus + Widerstände in Reihe + Zeit.** Die Zeit kommt nur über die Dicke hinein, es gibt keine DGL. „Zu jedem Zeitpunkt stationär“ heißt quasistationär und ist erlaubt, weil Milch in Sekunden durchläuft, der Belag aber Stunden braucht.\n\n**Typisch falsch:** $k$ und Belag als Leitwerte addieren ($k_0+\\lambda_B/\\delta_B$). Mit $\\dot{Q}=kA(95-60)$ rechnen, obwohl sich die Milch unterwegs erwärmt. mm und m mischen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ER33",
+   "titel": "Quelle, Wand, Behälter verknüpft",
+   "info": "ähnlich WiSe 17/18 und 19/20",
+   "rezept": "EZ64",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Rippe als Zusatzterm in der Abkühlung",
+     "aufgabe": "**Silberlöffel im Kaffee (15 P, 25 min)**\n\nIn einer Tasse steht Kaffee, ideal durchmischt. Ein Löffel ragt 10 cm aus dem Kaffee heraus. Der Stiel leitet Wärme nach oben und gibt sie an die Luft ab.\n\n![Tasse mit Löffel als Rippe](img/erk-loeffel.svg)\n\n**Annahmen:** Der Löffelstiel ist am Kaffee so warm wie der Kaffee. Seine Spitze gilt als adiabat, seine Wärmekapazität zählt nicht. Der Stiel darf zu jedem Zeitpunkt stationär gerechnet werden. Verdunstung wird vernachlässigt.\n\n| Größe | Wert |\n|---|---|\n| Kaffee | $M=0{,}25\\,\\mathrm{kg}$, $c=4200\\,\\mathrm{J/(kg\\ K)}$ |\n| Start, Umgebung | $85\\,\\mathrm{^{\\circ}C}$, $22\\,\\mathrm{^{\\circ}C}$ |\n| Tasse | $(kA)_T=0{,}35\\,\\mathrm{W/K}$ |\n| Stiel: Breite, Dicke, Länge | 12 mm, 1,5 mm, 100 mm |\n| $\\alpha $ am Stiel | $10\\,\\mathrm{W/(m^2\\ K)}$ |\n| $\\lambda $ Silber, Edelstahl | 430, 15 W/(m K) |\n\na) Stelle die Energiebilanz um den Kaffee mit Löffel auf und leite die DGL her. Der Löffelstrom darf noch $\\dot{Q}_L$ heißen. (3 P)\n\nb) Berechne für beide Werkstoffe $mL$ und den Wärmestrom des Löffels je Kelvin Übertemperatur, also $G_L=\\dot{Q}_L/(\\vartheta -\\vartheta_U)$. (5 P)\n\nc) Wie lange braucht der Kaffee bis 60 °C ohne Löffel und mit Silberlöffel? (4 P)\n\nd) Beurteile: Lohnt sich der Löffel? Mit welcher einfachen Maßnahme ginge es deutlich schneller? (2 P)\n\ne) Warum gibt der Edelstahllöffel weniger ab, obwohl seine Oberfläche gleich groß ist? (1 P)",
+     "ergebnis": "b) Silber: $mL=0{,}591$, $G_L=0{,}0242\\,\\mathrm{W/K}$; Edelstahl: $mL=3{,}16$, $G_L=8{,}5\\cdot10^{-3}\\,\\mathrm{W/K}$\nc) ohne 25,3 min, mit Silberlöffel 23,6 min\nd) kaum, nur 1,6 min",
+     "loesung": [
+      {
+       "titel": "a) Energiebilanz und DGL (3 P)",
+       "text": "Grenze um den Kaffee. Kein Zustrom, zwei Abströme: Tasse und Löffel (1 P).\n\n$$Mc\\frac{d\\vartheta}{dt}=-(kA)_T(\\vartheta -\\vartheta_U)-\\dot{Q}_L$$\n\n(1 P) Der Löffel ist eine Rippe mit der Fußtemperatur $\\vartheta (t)$. Ihr Wärmestrom ist proportional zu $\\vartheta -\\vartheta_U$, also $\\dot{Q}_L=G_L(\\vartheta -\\vartheta_U)$:\n\n$$\\frac{d\\theta}{dt}=-\\frac{(kA)_T+G_L}{Mc}\\cdot \\theta ,\\quad \\theta =\\vartheta -\\vartheta_U$$\n\n(1 P) Der Löffel wirkt wie ein **zweiter, paralleler Leitwert**."
+      },
+      {
+       "titel": "b) Löffel als Rippe (5 P)",
+       "text": "Rechteckquerschnitt, Umfang und Fläche (1 P):\n\n$$U=2(b+\\delta )=2\\cdot 13{,}5\\,\\mathrm{mm}=0{,}027\\,\\mathrm{m}$$\n\n$$A_q=b\\delta =1{,}8\\cdot 10^{-5}\\,\\mathrm{m^2}$$\n\nRippenmodul $m=\\sqrt{\\frac{\\alpha U}{\\lambda A_q}}$, mal $L=0{,}10\\,\\mathrm{m}$ (1 P):\n\n- Silber: $m=5{,}91\\,\\mathrm{1/m}$, $mL=0{,}591$\n- Edelstahl: $m=31{,}6\\,\\mathrm{1/m}$, $mL=3{,}16$\n\nWärmestrom der Rippe (1 P Formel, je 1 P Zahl):\n\n$$G_L=\\frac{\\dot{Q}_L}{\\theta_0}=\\sqrt{\\alpha U\\lambda A_q}\\cdot \\tanh(mL)$$\n\n$$G_{\\mathrm{Silber}}=0{,}0457\\cdot 0{,}530=0{,}0242\\,\\mathrm{W/K}$$\n\n$$\\begin{aligned}G_{\\mathrm{Stahl}}&=8{,}54\\cdot10^{-3}\\cdot 0{,}996\\\\&=8{,}5\\cdot10^{-3}\\,\\mathrm{W/K}\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Zeit bis 60 °C (4 P)",
+       "text": "Trennung der Variablen gibt $t=\\tau \\ln\\frac{\\theta_0}{\\theta}$ mit $\\tau =\\frac{Mc}{(kA)_T+G_L}$ (1 P). Der Logarithmus ist in beiden Fällen gleich:\n\n$$\\ln\\frac{85-22}{60-22}=\\ln\\frac{63}{38}=0{,}506$$\n\n(1 P) Ohne Löffel: $\\tau =\\frac{1050}{0{,}35}=3000\\,\\mathrm{s}$\n\n$$t=3000\\cdot 0{,}506=1517\\,\\mathrm{s}=25{,}3\\,\\mathrm{min}$$\n\n(1 P) Mit Silberlöffel: $\\tau =\\frac{1050}{0{,}35+0{,}0242}=2806\\,\\mathrm{s}$\n\n$$t=2806\\cdot 0{,}506=1418\\,\\mathrm{s}=23{,}6\\,\\mathrm{min}$$\n\n(1 P)"
+      },
+      {
+       "titel": "d) Beurteilung (2 P)",
+       "text": "Der Löffel erhöht den Leitwert nur um 7 %, das spart nur 1,6 Minuten. **Lohnt nicht** (1 P).\n\nBesser ist, was am großen Term dreht (1 P): pusten (größeres $\\alpha $ und mehr Verdunstung an der ganzen Oberfläche), in eine breite flache Schale umgießen (größeres $A$) oder kalte Milch dazu (kleineres $\\theta $ sofort)."
+      },
+      {
+       "titel": "e) Edelstahl gegen Silber (1 P)",
+       "text": "Edelstahl leitet schlecht, $mL=3{,}16$ ist groß. Nach 5 cm ist vom Temperaturüberschuss nur noch ein Fünftel übrig, die obere Hälfte des Stiels arbeitet kaum mit. Wirkungsgrad: $\\eta_R=\\frac{\\tanh(mL)}{mL}=0{,}32$ gegen 0,90 bei Silber (1 P). Deshalb kann man den Stahllöffel oben anfassen."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Abkühl-DGL + Rippenlösung.** Beide Formeln stehen auf deinem A4-Blatt. Neu ist nur der Gedanke: Die Rippe liefert einen Leitwert, der sich zu $kA$ addiert.\n\n**Typisch falsch:** Für einen flachen Stiel $m=\\sqrt{4\\alpha /(\\lambda d)}$ nehmen (gilt nur für runde Stäbe). Die ganze Stielfläche mit $\\theta_0$ rechnen: $\\alpha UL=0{,}0270\\,\\mathrm{W/K}$ ist die Obergrenze, die Silber nur zu 90 % erreicht.\n\n**Plausibel?** $G_L$ muss kleiner sein als $\\alpha UL$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Sperrschicht außen: lohnt sie sich?",
+     "aufgabe": "**Wasserstofftank mit Außenlack (15 P, 25 min)**\n\nEin kugelförmiger Kunststofftank enthält Wasserstoff (A) bei 100 bar und 20 °C. A diffundiert langsam durch die Wand. Der Hersteller trägt außen eine „Sperrschicht“ (S) auf und verspricht deutlich weniger Verlust.\n\n**Annahmen:** quasistationär, A ist in der Wand stark verdünnt, kein Konzentrationssprung zwischen Wand und Sperrschicht, außen $c_A=0$, Übergangswiderstände vernachlässigbar. Innen an der Wand stellt sich $c_{A,i}$ ein, proportional zum Druck im Tank. Gas ideal.\n\n| Größe | Wert |\n|---|---|\n| Tankwand | $r_i=0{,}300\\,\\mathrm{m}$ bis $r_a=0{,}320\\,\\mathrm{m}$ |\n| Sperrschicht | $r_a$ bis $r_S=0{,}323\\,\\mathrm{m}$ |\n| Diffusionskoeffizient Wand | $D_W=2{,}0\\cdot 10^{-10}\\,\\mathrm{m^2/s}$ |\n| Diffusionskoeffizient Sperrschicht | $D_S=3{,}0\\cdot 10^{-10}\\,\\mathrm{m^2/s}$ |\n| Konzentration in der Wand, innen | $c_{A,i}=160\\,\\mathrm{mol/m^3}$ |\n\na) Skizziere $c_A(r)$ in der Wand ohne und mit Sperrschicht in ein Diagramm. (4 P)\n\nb) Warum darfst du ohne den Nenner $1-\\tilde{x}_A$ rechnen? Berechne den Verluststrom ohne Sperrschicht. (3 P)\n\nc) Berechne den Verluststrom mit Sperrschicht. Konnte der Verlust signifikant gesenkt werden? Begründe mit den Widerständen. (4 P)\n\nd) Nach welcher Zeit sind 10 % des Wasserstoffs verloren? Beachte, dass $c_{A,i}$ mit dem Druck sinkt. (4 P)",
+     "ergebnis": "b) $\\dot{N}_A=1{,}93\\cdot10^{-6}\\,\\mathrm{mol/s}$\nc) $\\dot{N}_A=1{,}77\\cdot10^{-6}\\,\\mathrm{mol/s}$, nur 8,5 % weniger: nicht signifikant\nd) etwa 320 Tage",
+     "loesung": [
+      {
+       "titel": "a) Profile (4 P)",
+       "text": "![Konzentrationsprofil ohne und mit Sperrschicht](img/erk-tank.svg)\n\n**Muss erkennbar sein (je 1 P):**\n\n- beide Kurven starten bei $c_{A,i}$ und fallen nach außen\n- ohne Sperrschicht: null bei $r_a$; mit: kleiner Restwert bei $r_a$, null bei $r_S$\n- **Knick** bei $r_a$, im Lack etwas **flacher**, weil $D_S>D_W$ ist\n- innen etwas steiler als außen (Kugel, die Fläche wächst mit $r$). Bei der dünnen Wand ist das kaum zu sehen, ein Hinweis genügt."
+      },
+      {
+       "titel": "b) Verlust ohne Sperrschicht (3 P)",
+       "text": "A ist in der Wand stark verdünnt, $\\tilde{x}_A\\ll 1$. Der Konvektionsanteil ist vernachlässigbar und der Nenner $1-\\tilde{x}_A\\approx 1$ (1 P). Es bleibt reine Diffusion, das rechnest du wie Wärmeleitung.\n\nWiderstand der Kugelschale (1 P):\n\n$$R_W=\\frac{r_a-r_i}{4\\pi D_Wr_ir_a}$$\n\n$$\\begin{aligned}R_W&=\\frac{0{,}020}{4\\pi \\cdot 2\\cdot 10^{-10}\\cdot 0{,}300\\cdot 0{,}320}\\\\&=8{,}29\\cdot10^{7}\\,\\mathrm{s/m^3}\\end{aligned}$$\n\n$$\\dot{N}_A=\\frac{c_{A,i}}{R_W}=\\frac{160}{8{,}29\\cdot10^{7}}=1{,}93\\cdot10^{-6}\\,\\mathrm{mol/s}$$\n\n(1 P)"
+      },
+      {
+       "titel": "c) Verlust mit Sperrschicht (4 P)",
+       "text": "Zweiter Widerstand in Reihe (1 P):\n\n$$\\begin{aligned}R_S&=\\frac{0{,}003}{4\\pi \\cdot 3\\cdot 10^{-10}\\cdot 0{,}320\\cdot 0{,}323}\\\\&=7{,}70\\cdot10^{6}\\,\\mathrm{s/m^3}\\end{aligned}$$\n\n(1 P)\n\n$$\\begin{aligned}\\dot{N}_A&=\\frac{160}{8{,}29\\cdot10^{7}+7{,}70\\cdot10^{6}}\\\\&=1{,}77\\cdot10^{-6}\\,\\mathrm{mol/s}\\end{aligned}$$\n\n(1 P) Das sind nur **8,5 % weniger. Nicht signifikant** (1 P). Der Lack macht nur 8,5 % des Gesamtwiderstands aus.\n\nDas Wort „Sperrschicht“ ist die Falle: $D_S$ ist sogar **größer** als $D_W$, es wirkt nur die zusätzliche Dicke. Für den halben Verlust müsste $R_S=R_W$ sein, also $D_S=2{,}8\\cdot10^{-11}\\,\\mathrm{m^2/s}$, gut zehnmal kleiner."
+      },
+      {
+       "titel": "d) Zeit für 10 % Verlust (4 P)",
+       "text": "Stoffmenge im Tank am Anfang (1 P):\n\n$$\\begin{aligned}c_{\\mathrm{Gas}}&=\\frac{p}{\\tilde{R}T}=\\frac{10^7}{8{,}314\\cdot 293{,}15}\\\\&=4103\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\n$$N_0=c_{\\mathrm{Gas}}\\cdot \\frac43\\pi r_i^3=4103\\cdot 0{,}113=464\\,\\mathrm{mol}$$\n\nBilanz um das Gas (1 P): $\\frac{dN}{dt}=-\\dot{N}_A$. Weil $c_{A,i}$ proportional zum Druck und der proportional zu $N$ ist, gilt $\\dot{N}_A=\\dot{N}_{A,0}\\frac{N}{N_0}$:\n\n$$\\begin{aligned}&\\frac{dN}{dt}=-\\frac{\\dot{N}_{A,0}}{N_0}N\\\\&\\Rightarrow\\;N=N_0e^{-t/\\tau},\\quad \\tau =\\frac{N_0}{\\dot{N}_{A,0}}\\end{aligned}$$\n\n(1 P) Mit Sperrschicht: $\\tau =\\frac{464}{1{,}77\\cdot10^{-6}}=2{,}63\\cdot10^{8}\\,\\mathrm{s}$.\n\n$$t=-\\tau \\ln 0{,}9=2{,}77\\cdot10^{7}\\,\\mathrm{s}\\approx 320\\,\\mathrm{Tage}$$\n\n(1 P) Mit konstantem Strom wären es $0{,}1\\tau =304$ Tage. Für kleine Verluste ist das fast gleich, für 50 % nicht mehr."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Kugelwiderstände + ideales Gas + Stoffmengenbilanz mit e-Funktion.** Aus dem stationären Verluststrom wird der Abfluss in einer zeitabhängigen Bilanz. Erlaubt ist das, weil sich der Druck nur über Monate ändert.\n\n**Typisch falsch:** $c_{\\mathrm{Gas}}$ mit $c_{A,i}$ verwechseln. Im Gas sind es 4103 mol/m³, gelöst in der Wand nur 160. Bei der Skizze die Sperrschicht steil zeichnen, ohne auf $D_S$ zu schauen. Bar nicht in Pa umrechnen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei e-Funktionen: Reaktion und Kühlung",
+     "aufgabe": "**Rührkessel im Satzbetrieb (17 P, 29 min)**\n\nEin Kessel wird einmal gefüllt, dann läuft die Reaktion ohne Zu- und Ablauf. Stoff A wird mit $\\dot{\\gamma}_A=-k_1c_A$ verbraucht, je Mol werden $100\\,\\mathrm{kJ}$ frei. Kühlwasser im Mantel hält die Manteltemperatur konstant auf $\\vartheta_K$. Der Inhalt ist ideal durchmischt und startet mit der Manteltemperatur.\n\n| Größe | Wert |\n|---|---|\n| Volumen | $V=1{,}0\\,\\mathrm{m^3}$ |\n| Anfangskonzentration | $c_{A,0}=2000\\,\\mathrm{mol/m^3}$ |\n| Reaktionskoeffizient (konstant) | $k_1=1{,}0\\cdot 10^{-3}\\,\\mathrm{1/s}$ |\n| Lösung | $\\rho c=4{,}0\\cdot 10^6\\,\\mathrm{J/(m^3\\ K)}$ |\n| Kühlmantel | $kA=1600\\,\\mathrm{W/K}$, $\\vartheta_K=20\\,\\mathrm{^{\\circ}C}$ |\n| höchste erlaubte Temperatur | $45\\,\\mathrm{^{\\circ}C}$ |\n\na) Leite $c_A(t)$ aus der Stoffbilanz her. (3 P)\n\nb) Wie heiß würde der Kessel ohne Kühlung, wenn alles A reagiert? (2 P)\n\nc) Stelle die Energiebilanz auf und leite die DGL für $\\theta =\\vartheta -\\vartheta_K$ her. Welcher Typ ist das? Warum ist das Störglied hier nicht konstant? (4 P)\n\nd) Zeige durch Einsetzen, dass\n\n$$\\theta (t)=\\frac{k_1\\Delta \\vartheta_{\\mathrm{ad}}}{k_1-1/\\tau}\\left(e^{-t/\\tau}-e^{-k_1t}\\right)$$\n\nmit $\\tau =\\frac{V\\rho c}{kA}$ und $\\Delta \\vartheta_{\\mathrm{ad}}=\\frac{c_{A,0}|\\Delta h_R|}{\\rho c}$ die Lösung ist. (3 P)\n\ne) Wann ist der Kessel am heißesten und wie heiß wird er dann? Wird die Grenze eingehalten? (4 P)\n\nf) Nenne zwei Maßnahmen, um unter 45 °C zu bleiben. (1 P)",
+     "ergebnis": "a) $c_A=c_{A,0}e^{-k_1t}$\nb) $\\Delta \\vartheta_{\\mathrm{ad}}=50\\,\\mathrm{K}$, also 70 °C\ne) $t_{\\mathrm{max}}=1527\\,\\mathrm{s}\\approx 25\\,\\mathrm{min}$, $\\vartheta_{\\mathrm{max}}=47{,}1\\,\\mathrm{^{\\circ}C}$, Grenze verletzt\nf) größeres $kA$, kleineres $c_{A,0}$, A langsam zudosieren",
+     "loesung": [
+      {
+       "titel": "a) Stoffbilanz (3 P)",
+       "text": "Keine Ströme über die Grenze (1 P), nur Verbrauch:\n\n$$V\\frac{dc_A}{dt}=-k_1c_AV$$\n\n(1 P) $V$ kürzt sich. Trennung der Variablen:\n\n$$c_A(t)=c_{A,0}\\cdot e^{-k_1t}$$\n\n(1 P)"
+      },
+      {
+       "titel": "b) Adiabate Erwärmung (2 P)",
+       "text": "Alles A reagiert, die ganze Wärme bleibt im Kessel:\n\n$$V\\rho c\\,\\Delta \\vartheta_{\\mathrm{ad}}=c_{A,0}V\\cdot |\\Delta h_R|$$\n\n(1 P)\n\n$$\\Delta \\vartheta_{\\mathrm{ad}}=\\frac{2000\\cdot 100\\,000}{4{,}0\\cdot 10^6}=50\\,\\mathrm{K}$$\n\nAlso 70 °C (1 P). $V$ kürzt sich auch hier: Ein großer Kessel wird adiabat nicht heißer als ein Becherglas."
+      },
+      {
+       "titel": "c) Energiebilanz und DGL (4 P)",
+       "text": "Speicher = Reaktionswärme − Wärme an den Mantel (1 P):\n\n$$V\\rho c\\frac{d\\vartheta}{dt}=k_1c_A(t)V|\\Delta h_R|-kA(\\vartheta -\\vartheta_K)$$\n\n$c_A(t)$ aus a) einsetzen und durch $V\\rho c$ teilen (1 P):\n\n$$\\frac{d\\theta}{dt}=-\\frac{\\theta}{\\tau}+k_1\\Delta \\vartheta_{\\mathrm{ad}}\\cdot e^{-k_1t}$$\n\nmit $\\tau =\\frac{V\\rho c}{kA}=\\frac{4\\cdot 10^6}{1600}=2500\\,\\mathrm{s}$.\n\n**Typ** (1 P): linear, 1. Ordnung, inhomogen.\n\n**Störglied** (1 P): Die Reaktion wird langsamer, weil A verbraucht wird. Die Wärmequelle klingt deshalb mit derselben e-Funktion ab wie $c_A$. Ansatz für die partikuläre Lösung: $\\theta_p=K\\cdot e^{-k_1t}$."
+      },
+      {
+       "titel": "d) Lösung einsetzen (3 P)",
+       "text": "Schreib den Vorfaktor kurz als $B$. Ableiten (1 P):\n\n$$\\frac{d\\theta}{dt}=B\\left(-\\frac1\\tau e^{-t/\\tau}+k_1e^{-k_1t}\\right)$$\n\nRechte Seite der DGL:\n\n$$-\\frac B\\tau e^{-t/\\tau}+\\frac B\\tau e^{-k_1t}+k_1\\Delta \\vartheta_{\\mathrm{ad}}e^{-k_1t}$$\n\nDie Terme mit $e^{-t/\\tau}$ stimmen überein. Vergleich der Terme mit $e^{-k_1t}$ (1 P):\n\n$$Bk_1=\\frac B\\tau +k_1\\Delta \\vartheta_{\\mathrm{ad}}\\quad\\Rightarrow\\quad B=\\frac{k_1\\Delta \\vartheta_{\\mathrm{ad}}}{k_1-1/\\tau}$$\n\nGenau der Vorfaktor. Anfangsbedingung: $\\theta (0)=B(1-1)=0$ (1 P)."
+      },
+      {
+       "titel": "e) Höchste Temperatur (4 P)",
+       "text": "Am Maximum ist die Ableitung null (1 P):\n\n$$\\frac1\\tau e^{-t/\\tau}=k_1e^{-k_1t}\\quad\\Rightarrow\\quad e^{(k_1-1/\\tau )t}=k_1\\tau $$\n\n$$t_{\\mathrm{max}}=\\frac{\\ln(k_1\\tau )}{k_1-1/\\tau}=\\frac{\\ln 2{,}5}{0{,}001-0{,}0004}=1527\\,\\mathrm{s}$$\n\n(1 P) Das sind 25 min. Einsetzen mit $B=\\frac{0{,}001\\cdot 50}{0{,}0006}=83{,}3\\,\\mathrm{K}$:\n\n$$\\theta_{\\mathrm{max}}=83{,}3\\cdot (0{,}543-0{,}217)=27{,}1\\,\\mathrm{K}$$\n\n(1 P) $\\vartheta_{\\mathrm{max}}=47{,}1\\,\\mathrm{^{\\circ}C}$. **Die Grenze von 45 °C wird überschritten** (1 P).\n\n![Konzentration und Temperatur über der Zeit](img/erk-satz.svg)\n\n**Deutung:** Vor $t_{\\mathrm{max}}$ heizt die Reaktion stärker, als der Mantel kühlt, danach ist es umgekehrt. Am Maximum sind beide Ströme genau gleich groß."
+      },
+      {
+       "titel": "f) Maßnahmen (1 P)",
+       "text": "Mehr Kühlung ($kA$ größer, hier ab 2000 W/K, oder kälterer Mantel), weniger A je Füllung, oder A **langsam zudosieren**, damit nie viel auf einmal reagiert. Zwei davon genügen."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Stoffbilanz (e-Funktion) speist die Energiebilanz (zweite e-Funktion).** Die Lösung ist die Differenz der beiden. Das Muster „erst steigen, dann fallen“ kommt immer heraus, wenn eine abklingende Quelle auf einen Verlust trifft.\n\n**Typisch falsch:** Reaktionswärme konstant mit $c_{A,0}$ ansetzen. Das Maximum dort suchen, wo A verbraucht ist: Bei $t_{\\mathrm{max}}$ sind erst 78 % umgesetzt.\n\n**Sonderfall:** Ist $k_1=1/\\tau $, steht 0/0 da. Dann ist die Lösung $\\theta =k_1\\Delta \\vartheta_{\\mathrm{ad}}\\cdot t\\cdot e^{-k_1t}$. Das ist der Resonanzfall aus DGL."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Lüfter fällt aus: neues η_R, dann DGL",
+     "aufgabe": "**LED-Strahler ohne Lüfter (17 P, 29 min)**\n\nEin LED-Strahler gibt $60\\,\\mathrm{W}$ Wärme an einen Kühlkörper aus Aluminium ab: eine Grundplatte mit 49 runden Stiften. Normalerweise bläst ein Lüfter. Dann fällt er aus, und der Strahler wird heißer.\n\n![Grundplatte mit Stiften](img/erk-led.svg)\n\n**Annahmen:** Platte und Stiftfüße haben überall dieselbe Temperatur $\\vartheta_B$. Stiftspitzen adiabat. Nur die Seite mit den Stiften gibt Wärme ab. Für die Abkühlung zählt die Wärmekapazität des ganzen Kühlkörpers, für den Wärmestrom der Stifte darf immer die stationäre Rippenformel benutzt werden.\n\n| Größe | Wert |\n|---|---|\n| Grundplatte | $100\\,\\mathrm{cm^2}$ |\n| Stifte | 49 Stück, $d=4{,}0\\,\\mathrm{mm}$, $L=40\\,\\mathrm{mm}$ |\n| $\\lambda $ Aluminium | $200\\,\\mathrm{W/(m\\ K)}$ |\n| $\\alpha $ mit Lüfter, ohne Lüfter | 60, 10 W/(m² K) |\n| Luft | $\\vartheta_U=30\\,\\mathrm{^{\\circ}C}$ |\n| Kühlkörper | $0{,}35\\,\\mathrm{kg}$, $c=900\\,\\mathrm{J/(kg\\ K)}$ |\n| höchste Temperatur der LED | $85\\,\\mathrm{^{\\circ}C}$ |\n\na) Berechne $mL$ und $\\eta_R$ der Stifte mit Lüfter. (3 P)\n\nb) Welche Temperatur $\\vartheta_B$ stellt sich mit Lüfter ein? (4 P)\n\nc) Der Lüfter fällt aus. Steigt oder sinkt $\\eta_R$? Begründe und berechne den neuen Endwert von $\\vartheta_B$. (4 P)\n\nd) Stelle die Energiebilanz des Kühlkörpers auf und berechne, wann 85 °C erreicht sind. (4 P)\n\ne) Auf welche Leistung muss die Elektronik drosseln, damit 85 °C nie überschritten werden? (2 P)",
+     "ergebnis": "a) $mL=0{,}693$, $\\eta_R=0{,}866$\nb) $\\vartheta_B=62{,}6\\,\\mathrm{^{\\circ}C}$\nc) $\\eta_R$ steigt auf 0,974, Endwert 210 °C\nd) nach 156 s\ne) 18,4 W",
+     "loesung": [
+      {
+       "titel": "a) Stift mit Lüfter (3 P)",
+       "text": "Runder Stift, $\\frac{U}{A_q}=\\frac4d$:\n\n$$m=\\sqrt{\\frac{4\\alpha}{\\lambda d}}=\\sqrt{\\frac{4\\cdot 60}{200\\cdot 0{,}004}}=17{,}3\\,\\mathrm{1/m}$$\n\n(1 P)\n\n$$mL=17{,}3\\cdot 0{,}040=0{,}693$$\n\n(1 P)\n\n$$\\eta_R=\\frac{\\tanh(mL)}{mL}=\\frac{0{,}600}{0{,}693}=0{,}866$$\n\n(1 P)"
+      },
+      {
+       "titel": "b) Temperatur mit Lüfter (4 P)",
+       "text": "Flächen (1 P): Mantel eines Stifts $A_R=\\pi dL=5{,}03\\cdot10^{-4}\\,\\mathrm{m^2}$. Frei bleibt auf der Platte $A_0-N\\frac{\\pi d^2}{4}=9{,}38\\cdot10^{-3}\\,\\mathrm{m^2}$.\n\nPlatte und Stifte geben parallel ab (1 P):\n\n$$G=\\alpha \\left[A_{\\mathrm{frei}}+N\\eta_RA_R\\right]$$\n\n$$\\begin{aligned}G&=60\\cdot \\left[0{,}00938+49\\cdot 0{,}866\\cdot 5{,}03\\cdot10^{-4}\\right]\\\\&=1{,}84\\,\\mathrm{W/K}\\end{aligned}$$\n\n(1 P) Stationär geht die ganze Leistung an die Luft:\n\n$$\\vartheta_B=30+\\frac{60}{1{,}84}=62{,}6\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) Ohne Stifte wären es $30+\\frac{60}{0{,}6}=130\\,\\mathrm{^{\\circ}C}$."
+      },
+      {
+       "titel": "c) Ohne Lüfter (4 P)",
+       "text": "$\\alpha $ sinkt auf ein Sechstel, $mL$ sinkt um $\\sqrt6$ auf 0,283. **$\\eta_R$ steigt** auf 0,974 (1 P).\n\n**Warum** (1 P): Der Stift gibt weniger Wärme ab, also fällt die Temperatur längs des Stifts weniger. Er ist fast überall so warm wie der Fuß.\n\nTrotzdem wird es heißer, denn $G$ enthält $\\alpha $ direkt:\n\n$$\\begin{aligned}G&=10\\cdot \\left[0{,}00938+49\\cdot 0{,}974\\cdot 5{,}03\\cdot10^{-4}\\right]\\\\&=0{,}334\\,\\mathrm{W/K}\\end{aligned}$$\n\n(1 P)\n\n$$\\vartheta_{B,\\infty}=30+\\frac{60}{0{,}334}=210\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) Ein hoher Rippenwirkungsgrad heißt also **nicht** gute Kühlung."
+      },
+      {
+       "titel": "d) Bilanz und Zeit (4 P)",
+       "text": "Speicher = Leistung − Abgabe (1 P):\n\n$$Mc\\frac{d\\vartheta_B}{dt}=\\dot{Q}-G(\\vartheta_B-\\vartheta_U)$$\n\nZeitkonstante und Endwert sind bekannt:\n\n$$\\tau =\\frac{Mc}{G}=\\frac{315}{0{,}334}=944\\,\\mathrm{s}$$\n\n(1 P) Der Abstand zum Endwert schrumpft mit $e^{-t/\\tau}$ (1 P):\n\n$$t=\\tau \\ln\\frac{\\vartheta_{B,\\infty}-\\vartheta_{B,0}}{\\vartheta_{B,\\infty}-85}=944\\cdot \\ln\\frac{210-62{,}6}{210-85}$$\n\n$$t=944\\cdot 0{,}165=156\\,\\mathrm{s}$$\n\n(1 P) Nur gut zweieinhalb Minuten. Startwert ist die Temperatur aus b), nicht die Raumtemperatur."
+      },
+      {
+       "titel": "e) Drosseln (2 P)",
+       "text": "Dauerhaft 85 °C heißt stationär (1 P):\n\n$$\\dot{Q}_{\\mathrm{max}}=G\\cdot (85-30)=0{,}334\\cdot 55=18{,}4\\,\\mathrm{W}$$\n\n(1 P) Also knapp ein Drittel der vollen Leistung."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Rippe + Parallelschaltung + Energiebilanz mit Quelle + e-Funktion.** $\\alpha $ steckt an zwei Stellen: in $\\eta_R$ und vor der Klammer. Nur die zweite entscheidet.\n\n**Typisch falsch:** $\\eta_R$ nach dem Ausfall nicht neu rechnen. Die Fußflächen der Stifte doppelt zählen. In d) $\\ln\\frac{85-30}{…}$ wie bei einer Abkühlung ansetzen, obwohl eine Quelle da ist und der Endwert 210 °C ist."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Henry + Widerstände + Verbrauch",
+     "aufgabe": "**Reicht die Luft im Aquarium? (17 P, 29 min)**\n\nIn einem Aquarium ohne Pumpe schwimmen Fische und verbrauchen Sauerstoff (A). Nachschub kommt nur durch die ruhige Wasseroberfläche. Das Wasser ist in sich gut durchmischt. Am Anfang ist es mit Luftsauerstoff gesättigt.\n\n![Aquarium mit Sauerstoff aus der Luft](img/erk-aquarium.svg)\n\n| Größe | Wert |\n|---|---|\n| Luft | $1\\,\\mathrm{bar}$, $25\\,\\mathrm{^{\\circ}C}$, $\\tilde{y}_A=0{,}21$ |\n| Henry-Koeffizient | $k_H=4{,}4\\cdot 10^4\\,\\mathrm{bar}$ |\n| Gesamtkonzentration Wasser | $c_F=55\\,400\\,\\mathrm{mol/m^3}$ |\n| Stoffübergang im Wasser | $\\beta_F=2{,}0\\cdot 10^{-5}\\,\\mathrm{m/s}$ |\n| Stoffübergang in der Luft | $\\beta_G=5{,}0\\cdot 10^{-3}\\,\\mathrm{m/s}$ |\n| Oberfläche, Volumen | $A=0{,}18\\,\\mathrm{m^2}$, $V=60\\,\\mathrm{l}$ |\n| Fische | $0{,}20\\,\\mathrm{kg}$, Verbrauch je kg: 300 mg O₂ in der Stunde |\n| Molmasse O₂ | $32\\,\\mathrm{g/mol}$ |\n| kritischer Wert | $5\\,\\mathrm{mg/l}=0{,}156\\,\\mathrm{mol/m^3}$ |\n\na) Welche Sauerstoffkonzentration $c_A^*$ hat gesättigtes Wasser? (2 P)\n\nb) Zeige, dass der Widerstand auf der Luftseite vernachlässigbar ist. (3 P)\n\nc) Stelle die Stoffbilanz für O₂ im Wasser auf und leite die DGL her. (4 P)\n\nd) Welcher Endwert stellt sich ein? Wann wird der kritische Wert erreicht? (5 P)\n\ne) Wie viel Kilogramm Fisch verträgt das Becken höchstens? Was bewirkt ein Sprudelstein? (3 P)",
+     "ergebnis": "a) $c_A^*=0{,}264\\,\\mathrm{mol/m^3}$ (etwa 8,5 mg/l)\nb) Luftseite nur $1\\cdot10^{-4}$ des Widerstands\nd) Endwert $0{,}120\\,\\mathrm{mol/m^3}$, kritisch nach 6,4 h\ne) höchstens 0,15 kg",
+     "loesung": [
+      {
+       "titel": "a) Sättigung nach Henry (2 P)",
+       "text": "An der Grenzfläche gilt $\\tilde{x}_Ak_H=\\tilde{y}_Ap$:\n\n$$\\tilde{x}_A^*=\\frac{0{,}21\\cdot 1}{4{,}4\\cdot 10^4}=4{,}77\\cdot10^{-6}$$\n\n(1 P)\n\n$$\\begin{aligned}c_A^*&=\\tilde{x}_A^*c_F=4{,}77\\cdot10^{-6}\\cdot 55\\,400\\\\&=0{,}264\\,\\mathrm{mol/m^3}\\end{aligned}$$\n\n(1 P) In mg/l: $0{,}264\\cdot 32=8{,}5$. Das passt zum bekannten Wert für Wasser bei 25 °C."
+      },
+      {
+       "titel": "b) Welcher Widerstand zählt? (3 P)",
+       "text": "Bezogen auf die Flüssigkeit:\n\n$$\\frac1{k_F}=\\frac{1}{\\beta_Fc_F}+\\frac{1}{\\beta_Gc_G}\\cdot \\frac{p}{k_H}$$\n\n(1 P) $c_G=\\frac{10^5}{8{,}314\\cdot 298{,}15}=40{,}3\\,\\mathrm{mol/m^3}$\n\n- Wasserseite: $\\frac{1}{2\\cdot 10^{-5}\\cdot 55\\,400}=0{,}903\\,\\mathrm{m^2\\ s/mol}$\n- Luftseite: $\\frac{1}{0{,}005\\cdot 40{,}3}\\cdot \\frac{1}{4{,}4\\cdot 10^4}=1{,}1\\cdot10^{-4}\\,\\mathrm{m^2\\ s/mol}$\n\n(1 P) Die Luftseite macht nur etwa ein Zehntausendstel aus (1 P). O₂ löst sich sehr schlecht, $k_H$ ist riesig, deshalb bestimmt das Wasser. Ab hier genügt\n\n$$\\dot{n}_A=\\beta_F(c_A^*-c_A)$$"
+      },
+      {
+       "titel": "c) Stoffbilanz (4 P)",
+       "text": "Grenze um das Wasser (1 P). Zustrom durch die Oberfläche (1 P), Verbrauch durch die Fische als Senke (1 P):\n\n$$V\\frac{dc_A}{dt}=\\beta_FA(c_A^*-c_A)-\\dot{N}_V$$\n\n$$\\dot{N}_V=\\frac{0{,}20\\cdot 0{,}300\\,\\mathrm{g}}{32\\,\\mathrm{g/mol}\\cdot 3600\\,\\mathrm{s}}=5{,}21\\cdot10^{-7}\\,\\mathrm{mol/s}$$\n\n$$\\frac{dc_A}{dt}=-\\frac{\\beta_FA}{V}c_A+\\frac{\\beta_FAc_A^*-\\dot{N}_V}{V}$$\n\n(1 P) Der Verbrauch ist konstant (0. Ordnung). Er verschiebt nur den Endwert, nicht die Zeitkonstante."
+      },
+      {
+       "titel": "d) Endwert und Zeit (5 P)",
+       "text": "$\\beta_FA=2\\cdot 10^{-5}\\cdot 0{,}18=3{,}6\\cdot10^{-6}\\,\\mathrm{m^3/s}$. Stationär:\n\n$$c_{A,\\mathrm{stat}}=c_A^*-\\frac{\\dot{N}_V}{\\beta_FA}=0{,}264-\\frac{5{,}21\\cdot10^{-7}}{3{,}6\\cdot10^{-6}}$$\n\n(1 P)\n\n$$c_{A,\\mathrm{stat}}=0{,}264-0{,}145=0{,}120\\,\\mathrm{mol/m^3}$$\n\n(1 P) Das liegt **unter** dem kritischen Wert 0,156. Zeitkonstante (1 P):\n\n$$\\tau =\\frac{V}{\\beta_FA}=\\frac{0{,}060}{3{,}6\\cdot10^{-6}}=1{,}67\\cdot10^{4}\\,\\mathrm{s}\\approx 4{,}6\\,\\mathrm{h}$$\n\nStart bei $c_A^*$ (1 P):\n\n$$t=\\tau \\ln\\frac{c_A^*-c_{A,\\mathrm{stat}}}{0{,}156-c_{A,\\mathrm{stat}}}=\\tau \\ln\\frac{0{,}145}{0{,}0363}$$\n\n$$t=1{,}67\\cdot10^{4}\\cdot 1{,}38=2{,}31\\cdot10^{4}\\,\\mathrm{s}\\approx 6{,}4\\,\\mathrm{h}$$\n\n(1 P) Schon in der ersten Nacht wird der Sauerstoff also knapp."
+      },
+      {
+       "titel": "e) Fischmenge und Sprudelstein (3 P)",
+       "text": "Grenzfall: Der Endwert ist genau 0,156 (1 P).\n\n$$\\begin{aligned}\\dot{N}_{V,\\mathrm{max}}&=\\beta_FA(c_A^*-0{,}156)\\\\&=3{,}6\\cdot10^{-6}\\cdot 0{,}108\\\\&=3{,}90\\cdot10^{-7}\\,\\mathrm{mol/s}\\end{aligned}$$\n\n$$M_{\\mathrm{max}}=0{,}20\\cdot \\frac{3{,}90\\cdot10^{-7}}{5{,}21\\cdot10^{-7}}=0{,}15\\,\\mathrm{kg}$$\n\n(1 P) **Sprudelstein** (1 P): Er rührt das Wasser an der Oberfläche um ($\\beta_F$ größer), und die Blasen schaffen zusätzliche Fläche ($A$ größer). Schon der Faktor 1,3 genügt für die vorhandenen Fische. Reiner Sauerstoff statt Luft würde $c_A^*$ fast verfünffachen."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Henry (Sättigung) + zwei Widerstände (wer bestimmt?) + Bilanz mit Zustrom und Senke + e-Funktion.** Die Phasengrenze liefert nur $c_A^*$, danach ist es eine ganz normale DGL 1. Ordnung.\n\n**Typisch falsch:** $c_A^*$ gleich der Konzentration in der Luft setzen ($0{,}21\\cdot 40{,}3=8{,}5$ mol/m³, dreißigmal zu viel). Den Faktor $p/k_H$ beim falschen Widerstand. Den Antrieb als $c_A-c_A^*$ schreiben, dann hat der Nachschub das falsche Vorzeichen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Flächenquelle, Schmelzen, Luftverlust",
+     "aufgabe": "**Heizbare Frontscheibe abtauen (19 P, 32 min)**\n\nEine Frontscheibe besteht aus zwei Glasscheiben mit einer hauchdünnen Heizfolie dazwischen. Außen klebt eine Eisschicht. Die Folie gibt die elektrische Leistung $\\dot{w}_A$ (in W/m²) gleichmäßig ab.\n\n**Annahmen:** In den Scheiben darf stationär und eindimensional gerechnet werden. Das Eis hat überall genau 0 °C und wird nur noch geschmolzen. Schmelzwasser läuft sofort ab. Die Eisoberfläche verliert Wärme an die Außenluft.\n\n| Größe | Wert |\n|---|---|\n| Glas: Dicke je Scheibe, $\\lambda $ | $3{,}0\\,\\mathrm{mm}$, $0{,}90\\,\\mathrm{W/(m\\ K)}$ |\n| Innenluft | $-5\\,\\mathrm{^{\\circ}C}$, $\\alpha_i=8\\,\\mathrm{W/(m^2\\ K)}$ |\n| Außenluft | $-10\\,\\mathrm{^{\\circ}C}$, $\\alpha_a=20\\,\\mathrm{W/(m^2\\ K)}$ |\n| Eis | $s=0{,}40\\,\\mathrm{mm}$, $\\rho =917\\,\\mathrm{kg/m^3}$ |\n| Schmelzenthalpie | $\\Delta h_s=334\\,\\mathrm{kJ/kg}$ |\n| Scheibe | $1{,}2\\,\\mathrm{m^2}$ |\n| gewünschte Abtauzeit | $3{,}0\\,\\mathrm{min}$ |\n\na) Stelle die Energiebilanz für die Folie auf. (2 P)\n\nb) Skizziere das Temperaturprofil von der Innenluft bis zur Außenluft. (4 P)\n\nc) Welche Wärmestromdichte $\\dot{q}_a$ muss von der Folie nach außen fließen, damit das Eis in 3 Minuten weg ist? (4 P)\n\nd) Welche Temperatur hat die Folie und wie viel Wärme geht nach innen? (4 P)\n\ne) Welche elektrische Leistung braucht die Scheibe? (2 P)\n\nf) Das Bordnetz liefert nur $500\\,\\mathrm{W/m^2}$. Wie lange dauert das Abtauen dann? Warum ist es viel mehr als doppelt so lang? (3 P)",
+     "ergebnis": "a) $\\dot{w}_A=\\dot{q}_a+\\dot{q}_i$\nc) $\\dot{q}_a=881\\,\\mathrm{W/m^2}$\nd) $\\vartheta_F=2{,}94\\,\\mathrm{^{\\circ}C}$, $\\dot{q}_i=61{,}8\\,\\mathrm{W/m^2}$\ne) 1,13 kW\nf) 8,2 min",
+     "loesung": [
+      {
+       "titel": "a) Bilanz um die Folie (2 P)",
+       "text": "Die Folie ist so dünn, dass sie nichts speichert. Grenze eng um die Folie (1 P):\n\n$$0=\\dot{w}_A-\\dot{q}_a-\\dot{q}_i$$\n\n(1 P) Der Strom teilt sich nach beiden Seiten auf. Deshalb kann man **nicht** mit einem $k$ von innen bis außen durchrechnen."
+      },
+      {
+       "titel": "b) Temperaturprofil (4 P)",
+       "text": "![Temperaturprofil durch die beheizte Scheibe](img/erk-folie.svg)\n\n**Muss erkennbar sein (je 1 P):**\n\n- Spitze an der Folie, dort ist die höchste Temperatur\n- im Glas Geraden, nach außen viel steiler als nach innen ($\\dot{q}_a\\gg \\dot{q}_i$, gleiches $\\lambda $)\n- Eis waagerecht bei 0 °C\n- Grenzschichten: innen steigt die Temperatur von −5 °C zum Glas, außen fällt sie vom Eis auf −10 °C"
+      },
+      {
+       "titel": "c) Strom an das Eis (4 P)",
+       "text": "Am Eis kommt $\\dot{q}_a$ an. Ein Teil schmilzt, ein Teil geht gleich an die Luft verloren. **Zweite Bilanz, jetzt um das Eis** (1 P):\n\n$$\\dot{q}_a=\\dot{q}_{\\mathrm{Schmelz}}+\\dot{q}_{\\mathrm{Luft}}$$\n\nSchmelzen, je Quadratmeter (1 P Ansatz, 1 P Zahl):\n\n$$\\begin{aligned}\\dot{q}_{\\mathrm{Schmelz}}&=\\frac{\\rho s\\Delta h_s}{t}=\\frac{917\\cdot 0{,}0004\\cdot 334\\,000}{180}\\\\&=681\\,\\mathrm{W/m^2}\\end{aligned}$$\n\nLuft:\n\n$$\\dot{q}_{\\mathrm{Luft}}=\\alpha_a(0-\\vartheta_a)=20\\cdot 10=200\\,\\mathrm{W/m^2}$$\n\n$$\\dot{q}_a=681+200=881\\,\\mathrm{W/m^2}$$\n\n(1 P)"
+      },
+      {
+       "titel": "d) Folientemperatur und Strom nach innen (4 P)",
+       "text": "Außen am Glas sind 0 °C bekannt. Von dort zur Folie zurück (1 P Ansatz, 1 P Zahl):\n\n$$\\vartheta_F=0+\\dot{q}_a\\frac{\\delta}{\\lambda}=881\\cdot \\frac{0{,}0030}{0{,}90}=2{,}94\\,\\mathrm{^{\\circ}C}$$\n\nNach innen: eine Scheibe und der Übergang in Reihe (1 P):\n\n$$\\begin{aligned}\\dot{q}_i&=\\frac{\\vartheta_F-\\vartheta_i}{\\frac \\delta \\lambda +\\frac1{\\alpha_i}}=\\frac{2{,}94+5}{0{,}00333+0{,}125}\\\\&=61{,}8\\,\\mathrm{W/m^2}\\end{aligned}$$\n\n(1 P) Innen am Glas sind es $-5+\\frac{61{,}8}{8}=2{,}73\\,\\mathrm{^{\\circ}C}$."
+      },
+      {
+       "titel": "e) Elektrische Leistung (2 P)",
+       "text": "$$\\dot{w}_A=881+61{,}8=942\\,\\mathrm{W/m^2}$$\n\n(1 P)\n\n$$P=942\\cdot 1{,}2=1{,}13\\,\\mathrm{kW}$$\n\n(1 P) Bei 12 V wären das fast 100 A. Deshalb brauchen solche Scheiben ein stärkeres Bordnetz oder mehr Zeit."
+      },
+      {
+       "titel": "f) Nur 500 W/m² (3 P)",
+       "text": "Jetzt ist $\\dot{w}_A$ gegeben und $\\vartheta_F$ unbekannt. Beide Ströme durch $\\vartheta_F$ ausdrücken und in die Folienbilanz einsetzen (1 P):\n\n$$500=\\frac{\\vartheta_F}{0{,}00333}+\\frac{\\vartheta_F+5}{0{,}1283}$$\n\n$$\\vartheta_F=1{,}50\\,\\mathrm{^{\\circ}C},\\quad \\dot{q}_a=449\\,\\mathrm{W/m^2}$$\n\nZum Schmelzen bleiben $449-200=249\\,\\mathrm{W/m^2}$:\n\n$$t=\\frac{\\rho s\\Delta h_s}{249}=\\frac{1{,}23\\cdot10^{5}}{249}=491\\,\\mathrm{s}\\approx 8{,}2\\,\\mathrm{min}$$\n\n(1 P) **Warum so lange?** (1 P) Der Verlust an die Luft (200 W/m²) bleibt gleich, egal wie stark geheizt wird. Zum Schmelzen bleiben statt 681 nur 249 W/m², gut ein Drittel. Unter etwa $244\\,\\mathrm{W/m^2}$ würde das Eis gar nicht mehr schmelzen."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Zwei Bilanzen (Folie, Eis) + Widerstände in Reihe auf jeder Seite + Schmelzwärme.** Die Reihenfolge folgt dem, was bekannt ist: Abtauzeit → $\\dot{q}_a$ → $\\vartheta_F$ → $\\dot{q}_i$ → Leistung. Der Aufbau kam im WiSe 17/18 mit 19 Punkten dran.\n\n**Typisch falsch:** Luftverlust am Eis vergessen. $\\dot{w}_A$ je zur Hälfte nach innen und außen schicken. mm nicht in m umrechnen.\n\n**Weitergedacht:** Ist der Innenraum 20 °C warm, fließt die Wärme von innen **zur** Folie ($\\dot{q}_i=-133\\,\\mathrm{W/m^2}$). Dann hat das Profil an der Folie keine Spitze mehr, nur noch einen Knick."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ER34",
+   "titel": "Zeitabhängig plus Bilanz",
+   "info": "ähnlich SoSe 25 und WiSe 19/20",
+   "rezept": "EZ65",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Klausurformat, dazu Dampf aus der Wärme",
+     "aufgabe": "**Fleisch mit Dampf entkeimen (15 P, 25 min)**\n\nEin flaches Stück Fleisch wird kurz in kondensierendem Wasserdampf von 100 °C behandelt, damit Keime an der Oberfläche absterben. In 3 mm Tiefe müssen 70 °C erreicht werden, die Mitte soll roh bleiben. Der Dampf strömt an beide großen Flächen.\n\n**Annahmen:** konstante Stoffwerte, Wärmeübergangswiderstand des Dampfs vernachlässigbar, Ränder vernachlässigt. Nächster Tabellenwert genügt.\n\n| Größe | Wert |\n|---|---|\n| Dicke | $50\\,\\mathrm{mm}$ |\n| beide Flächen zusammen | $A=0{,}12\\,\\mathrm{m^2}$ |\n| Anfangstemperatur | $\\vartheta_0=6\\,\\mathrm{^{\\circ}C}$ |\n| $\\lambda $, $\\rho $, $c$ | 0,48 W/(m K), 1060 kg/m³, 3350 J/(kg K) |\n| Verdampfungsenthalpie bei 100 °C | $\\Delta h_{\\mathrm{lv}}=2257\\,\\mathrm{kJ/kg}$ |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,25 | 0,72367 |\n| 0,30 | 0,67137 |\n| 0,35 | 0,62062 |\n| 0,40 | 0,57161 |\n\na) Betrachte das Fleisch als halbunendlichen, ebenen Körper. Gib DGL, Anfangs- und Randbedingungen an und benenne die Art der Randbedingungen. (4 P)\n\nb) Skizziere die Temperatur über der Tiefe $x$ für $t_0=0$, $t_1>0$ und $t_{\\mathrm{krit}}$. (3 P)\n\nc) Welchen Lösungsansatz wählst du? Begründe. (1 P)\n\nd) Berechne $t_{\\mathrm{krit}}$. (3 P)\n\n**Zwischeneinstieg:** Rechne mit $t_{\\mathrm{krit}}=180\\,\\mathrm{s}$ weiter.\n\ne) Prüfe, ob die Mitte etwas merkt. (1 P)\n\nf) Wie viel Dampf kondensiert bis $t_{\\mathrm{krit}}$ auf dem Fleisch? (3 P)",
+     "ergebnis": "d) $t_{\\mathrm{krit}}=185\\,\\mathrm{s}$ (mit $\\xi =0{,}30$)\ne) $\\xi =2{,}5$ in der Mitte, sie bleibt bei 6 °C\nf) $M_D=99\\,\\mathrm{g}$",
+     "loesung": [
+      {
+       "titel": "a) DGL und Bedingungen (4 P)",
+       "text": "Eben, keine Quelle (1 P):\n\n$$\\frac{\\partial \\vartheta}{\\partial t}=a\\frac{\\partial^2\\vartheta}{\\partial x^2}$$\n\nEine Zeitableitung, also **eine** AB. Zwei Ortsableitungen, also **zwei** RB:\n\n- AB: $\\vartheta (x,t=0)=\\vartheta_0$ (1 P)\n- RB 1: $\\vartheta (x=0,t)=\\vartheta_D=100\\,\\mathrm{^{\\circ}C}$, **1. Art**. Grund: Der Dampf hat keinen Übergangswiderstand. (1 P)\n- RB 2: $\\vartheta (x\\to \\infty ,t)=\\vartheta_0$, **1. Art**. Tief drinnen merkt das Fleisch nichts. (1 P)\n\nDer letzte Satz wird gern vergessen. In SoSe 2025 gab er einen eigenen Punkt. Wer statt halbunendlich die echte Platte rechnet, schreibt dort die Symmetrie: $\\frac{\\partial \\vartheta}{\\partial x}=0$ in der Mitte (2. Art)."
+      },
+      {
+       "titel": "b) Skizze (3 P)",
+       "text": "![Temperatur über der Tiefe für drei Zeiten](img/erk-dampf-profil.svg)\n\n**Muss erkennbar sein (je 1 P):** $t_0$ waagerecht auf $\\vartheta_0$. Für $t_1$ und $t_{\\mathrm{krit}}$ beginnt die Kurve bei 100 °C und läuft innen waagerecht in $\\vartheta_0$ ein. Die Kurve für $t_{\\mathrm{krit}}$ geht durch den Punkt (3 mm, 70 °C)."
+      },
+      {
+       "titel": "c) Lösungsansatz (1 P)",
+       "text": "**Kurzzeitlösung**, halbunendlicher Körper, RB 1. Art. Begründung: 3 mm sind dünn gegen die halbe Dicke von 25 mm, die Wärme erreicht die Mitte in dieser Zeit nicht. Das wird in e) geprüft."
+      },
+      {
+       "titel": "d) Zeit (3 P)",
+       "text": "$$\\text{erfc}\\,\\xi =\\frac{\\vartheta -\\vartheta_0}{\\vartheta_D-\\vartheta_0}=\\frac{70-6}{100-6}=0{,}681$$\n\n(1 P) Nächster Tabellenwert: $0{,}671$, also $\\xi =0{,}30$ (1 P).\n\n$$a=\\frac{\\lambda}{\\rho c}=\\frac{0{,}48}{1060\\cdot 3350}=1{,}35\\cdot10^{-7}\\,\\mathrm{m^2/s}$$\n\nAus $\\xi =\\frac{x}{2\\sqrt{at}}$ folgt\n\n$$t_{\\mathrm{krit}}=\\frac{(x/\\xi )^2}{4a}=\\frac{(0{,}003/0{,}30)^2}{4\\cdot 1{,}35\\cdot10^{-7}}=185\\,\\mathrm{s}$$\n\n(1 P)"
+      },
+      {
+       "titel": "e) Mitte prüfen (1 P)",
+       "text": "$x=25\\,\\mathrm{mm}$, $t=180\\,\\mathrm{s}$:\n\n$$\\xi =\\frac{0{,}025}{2\\sqrt{1{,}35\\cdot10^{-7}\\cdot 180}}=2{,}53$$\n\nDas ist größer als 1,8 (Grenze für die Platte). erfc ist dort unter 0,001, die Mitte bleibt bei 6 °C. Der Ansatz war zulässig und das Fleisch bleibt innen roh."
+      },
+      {
+       "titel": "f) Kondensierter Dampf (3 P)",
+       "text": "Die eingedrungene Wärme je Fläche bei RB 1. Art steht auf deinem A4-Blatt:\n\n$$q=2b(\\vartheta_D-\\vartheta_0)\\sqrt{\\frac{t}{\\pi}},\\quad b=\\sqrt{\\lambda \\rho c}$$\n\n(1 P) $b=\\sqrt{0{,}48\\cdot 1060\\cdot 3350}=1306\\,\\mathrm{W\\ s^{0{,}5}/(m^2\\ K)}$\n\n$$q=2\\cdot 1306\\cdot 94\\cdot \\sqrt{\\frac{180}{\\pi}}=1{,}86\\,\\mathrm{MJ/m^2}$$\n\n(1 P) Jetzt die Energiebilanz um das Fleisch: Die Wärme kommt aus dem Kondensieren.\n\n$$M_D=\\frac{q\\cdot A}{\\Delta h_{\\mathrm{lv}}}=\\frac{1{,}86\\cdot 0{,}12}{2{,}257}=0{,}0988\\,\\mathrm{kg}$$\n\n(1 P) Also rund **99 g** Wasser auf dem Fleisch. Abtropfen lassen."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Kurzzeitlösung + eingedrungene Wärme + Bilanz mit Phasenwechsel.** Die Teile a) bis e) entsprechen Aufgabe 5 aus SoSe 2025. Teil f) hängt eine Bilanz daran.\n\n**Typisch falsch:** Die Wärme aus $Mc\\cdot 94\\,\\mathrm{K}$ rechnen, als wäre das ganze Stück 100 °C warm. $q$ mit nur einer Fläche rechnen, obwohl der Dampf beide Seiten trifft. Den Strom am Ende, $5{,}2\\,\\mathrm{kW/m^2}$, mal die Zeit nehmen: Anfangs war er viel größer, im Mittel genau doppelt so groß.\n\n**Plausibel?** In 180 s dringt die Wärme etwa $2\\sqrt{at}=9{,}9\\,\\mathrm{mm}$ tief ein."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Mittelwert mit D₁ bestimmt die Eismenge",
+     "aufgabe": "**Brühwürste im Eiswasser (15 P, 25 min)**\n\n200 frisch gebrühte Würste (lange Zylinder) kommen mit 76 °C in ein gut gerührtes Bad aus Wasser und Eis. Sie dürfen verpackt werden, wenn die Mitte 10 °C hat. Das Bad bleibt die ganze Zeit bei 0 °C, weil Eis schmilzt.\n\n**Annahmen:** konstante Stoffwerte, Stirnflächen und Wärme aus der Umgebung vernachlässigt. Nächste Tabellenzeile genügt.\n\n| Größe | Wert |\n|---|---|\n| Wurst: Durchmesser, Länge | 30 mm, 200 mm |\n| $\\lambda $, $\\rho $, $c$ | 0,45 W/(m K), 1050 kg/m³, 3060 J/(kg K) |\n| $\\alpha $ im Bad | $300\\,\\mathrm{W/(m^2\\ K)}$ |\n| Schmelzenthalpie Eis | $334\\,\\mathrm{kJ/kg}$ |\n\n**Klausuranhang, Tabelle 2, Zylinder**\n\n| Bi | $\\mu_1$ | $C_1$ | $D_1$ |\n|---|---|---|---|\n| 8 | 2,12864 | 1,5526 | 0,8244 |\n| 10 | 2,17950 | 1,5677 | 0,8039 |\n| 12 | 2,21468 | 1,5769 | 0,7887 |\n\na) Gib die DGL für eine Wurst, die Anfangsbedingung und beide Randbedingungen mit Art an. (4 P)\n\nb) Warum darfst du die Wurst nicht als ideal durchmischt behandeln? (1 P)\n\nc) Wie lange muss sie im Bad bleiben? Prüfe die Gültigkeit. (5 P)\n\n**Zwischeneinstieg:** Rechne mit $t=840\\,\\mathrm{s}$ weiter.\n\nd) Welche mittlere Temperatur hat die Wurst dann? Wozu dient die Spalte $D_1$? (2 P)\n\ne) Wie viel Eis schmilzt dabei? (3 P)",
+     "ergebnis": "c) $t=838\\,\\mathrm{s}\\approx 14\\,\\mathrm{min}$ ($t^+=0{,}522$)\nd) $\\bar{\\vartheta}=5{,}1\\,\\mathrm{^{\\circ}C}$\ne) 19,3 kg Eis",
+     "loesung": [
+      {
+       "titel": "a) DGL und Bedingungen (4 P)",
+       "text": "Zylinder ohne Quelle, Wärme läuft nur radial (1 P):\n\n$$\\frac{\\partial \\vartheta}{\\partial t}=a\\left(\\frac{\\partial^2\\vartheta}{\\partial r^2}+\\frac1r\\frac{\\partial \\vartheta}{\\partial r}\\right)$$\n\n- AB: $\\vartheta (r,0)=\\vartheta_0=76\\,\\mathrm{^{\\circ}C}$ (1 P)\n- RB Mitte: $\\frac{\\partial \\vartheta}{\\partial r}\\Big|_{r=0}=0$, 2. Art, Symmetrie (1 P)\n- RB Rand: $-\\lambda \\frac{\\partial \\vartheta}{\\partial r}\\Big|_{r=R}=\\alpha (\\vartheta (R,t)-\\vartheta_U)$, 3. Art (1 P)"
+      },
+      {
+       "titel": "b) Biot-Zahl (1 P)",
+       "text": "$$Bi=\\frac{\\alpha R}{\\lambda}=\\frac{300\\cdot 0{,}015}{0{,}45}=10$$\n\nViel größer als 0,1: Der Widerstand liegt **in** der Wurst. Innen und außen sind die Temperaturen sehr verschieden (1 P)."
+      },
+      {
+       "titel": "c) Zeit (5 P)",
+       "text": "Gefragt ist die **Mitte**, also Langzeitlösung. Zeile Bi = 10: $\\mu_1=2{,}1795$, $C_1=1{,}5677$ (1 P).\n\n$$\\vartheta^+=\\frac{\\vartheta -\\vartheta_U}{\\vartheta_0-\\vartheta_U}=\\frac{10-0}{76-0}=0{,}132$$\n\n(1 P) In der Mitte ist $J_0(0)=1$:\n\n$$\\vartheta^+=C_1e^{-\\mu_1^2t^+}\\quad\\Rightarrow\\quad t^+=\\frac{1}{\\mu_1^2}\\ln\\frac{C_1}{\\vartheta^+}$$\n\n$$t^+=\\frac{1}{4{,}750}\\ln\\frac{1{,}5677}{0{,}132}=0{,}522$$\n\n(1 P) Größer als 0,2, das erste Glied genügt (1 P).\n\n$$a=\\frac{0{,}45}{1050\\cdot 3060}=1{,}40\\cdot10^{-7}\\,\\mathrm{m^2/s}$$\n\n$$t=t^+\\frac{R^2}{a}=0{,}522\\cdot \\frac{0{,}015^2}{1{,}40\\cdot10^{-7}}=838\\,\\mathrm{s}$$\n\n(1 P) Also rund **14 Minuten**."
+      },
+      {
+       "titel": "d) Mittlere Temperatur (2 P)",
+       "text": "$D_1$ gehört zur **mittleren** Temperatur (1 P), im Anhang steht das nicht dabei:\n\n$$\\bar{\\vartheta}^+=D_1e^{-\\mu_1^2t^+}$$\n\nMit $t^+=\\frac{at}{R^2}=0{,}523$:\n\n$$\\bar{\\vartheta}^+=0{,}8039\\cdot e^{-2{,}48}=0{,}0671$$\n\n$$\\bar{\\vartheta}=0+0{,}0671\\cdot 76=5{,}1\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) Kälter als die Mitte, denn außen ist die Wurst fast bei 0 °C."
+      },
+      {
+       "titel": "e) Geschmolzenes Eis (3 P)",
+       "text": "Masse aller Würste (1 P):\n\n$$M=200\\cdot 1050\\cdot \\pi \\cdot 0{,}015^2\\cdot 0{,}20=29{,}7\\,\\mathrm{kg}$$\n\nAbgegebene Wärme, mit der **mittleren** Temperatur (1 P):\n\n$$\\begin{aligned}Q&=Mc(\\vartheta_0-\\bar{\\vartheta})\\\\&=29{,}7\\cdot 3060\\cdot (76-5{,}1)=6{,}44\\,\\mathrm{MJ}\\end{aligned}$$\n\nEnergiebilanz um das Bad: Die Wärme schmilzt Eis, das Bad bleibt bei 0 °C.\n\n$$M_{\\mathrm{Eis}}=\\frac{Q}{\\Delta h_s}=\\frac{6{,}44}{0{,}334}=19{,}3\\,\\mathrm{kg}$$\n\n(1 P) Also mindestens 20 kg bereitlegen."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Langzeitlösung (Zylinder) + Mittelwert mit $D_1$ + Schmelzbilanz.** Für „wann fertig?“ zählt die Mitte, für „wie viel Wärme?“ zählt der Mittelwert. Zwei Temperaturen, eine Tabelle.\n\n**Typisch falsch:** Durchmesser statt Radius in Bi und $t^+$. Für Q die Mittentemperatur 10 °C nehmen (hier nur 7 % zu wenig, bei kürzeren Zeiten viel mehr). $C_1$ und $D_1$ verwechseln."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Wärmemenge auf zwei Wegen",
+     "aufgabe": "**Wärmemenge einer Kartoffel (17 P, 29 min)**\n\nEine Kartoffel (Kugel) liegt 20 Minuten in heißem Dampf. Gesucht ist die Wärme, die sie aufgenommen hat. Dafür gibt es zwei Wege, und sie liefern nicht dasselbe.\n\n| Größe | Wert |\n|---|---|\n| Radius | $R=25\\,\\mathrm{mm}$ |\n| $\\lambda $, $\\rho $, $c$ | 0,50 W/(m K), 1080 kg/m³, 3300 J/(kg K) |\n| $\\alpha $ | $400\\,\\mathrm{W/(m^2\\ K)}$ |\n| Anfang, Dampf | $\\vartheta_0=15\\,\\mathrm{^{\\circ}C}$, $\\vartheta_U=100\\,\\mathrm{^{\\circ}C}$ |\n| Zeit | $t=20\\,\\mathrm{min}$ |\n\n**Klausuranhang, Tabelle 2, Kugel, Bi = 20:** $\\mu_1=2{,}98572$, $C_1=1{,}9781$, $D_1=0{,}6922$\n\na) Prüfe, ob das erste Reihenglied zur Zeit $t$ genügt, und berechne die Kerntemperatur. (4 P)\n\nb) **Weg 1:** Leite aus dem ersten Reihenglied die Wärmestromdichte an der Oberfläche als Funktion der Zeit her. (3 P)\n\nc) Integriere sie von 0 bis $t$ und berechne die aufgenommene Wärme. (4 P)\n\nd) **Weg 2:** Berechne die Wärme aus der mittleren Temperatur. (3 P)\n\ne) Vergleiche. Welcher Wert ist richtig und warum liegt der andere daneben? (3 P)",
+     "ergebnis": "a) $t^+=0{,}269$, Kern 84,8 °C\nb) $\\dot{q}(t)=\\dot{q}_1e^{-\\mu_1^2t^+}$ mit $\\dot{q}_1=3{,}50\\,\\mathrm{kW/m^2}$\nc) $Q_1=12{,}5\\,\\mathrm{kJ}$\nd) $Q_2=18{,}6\\,\\mathrm{kJ}$ (richtig)\ne) Weg 1 liegt 33 % zu tief",
+     "loesung": [
+      {
+       "titel": "a) Gültigkeit und Kern (4 P)",
+       "text": "$$\\begin{aligned}&Bi=\\frac{400\\cdot 0{,}025}{0{,}50}=20,\\\\&a=\\frac{0{,}50}{1080\\cdot 3300}=1{,}40\\cdot10^{-7}\\,\\mathrm{m^2/s}\\end{aligned}$$\n\n(1 P)\n\n$$t^+=\\frac{at}{R^2}=\\frac{1{,}40\\cdot10^{-7}\\cdot 1200}{0{,}025^2}=0{,}269$$\n\n(1 P) Größer als 0,2, das erste Glied genügt **zu diesem Zeitpunkt** (1 P).\n\n$$e^{-\\mu_1^2t^+}=e^{-8{,}915\\cdot 0{,}269}=0{,}0906$$\n\nIn der Mitte ist $\\frac{\\sin(\\mu_1r^+)}{\\mu_1r^+}=1$:\n\n$$\\vartheta_{\\mathrm{Kern}}=100-85\\cdot 1{,}9781\\cdot 0{,}0906=84{,}8\\,\\mathrm{^{\\circ}C}$$\n\n(1 P)"
+      },
+      {
+       "titel": "b) Wärmestromdichte am Rand (3 P)",
+       "text": "Erstes Glied, mit $r^+=r/R$:\n\n$$\\vartheta =\\vartheta_U+(\\vartheta_0-\\vartheta_U)C_1\\frac{\\sin(\\mu_1r^+)}{\\mu_1r^+}e^{-\\mu_1^2t^+}$$\n\nIn die Kugel hinein fließt $\\dot{q}=\\lambda \\frac{\\partial \\vartheta}{\\partial r}\\Big|_{r=R}$ (1 P). Ableitung nach der Quotientenregel bei $r^+=1$ (1 P):\n\n$$\\frac{\\partial}{\\partial r^+}\\left(\\frac{\\sin(\\mu_1r^+)}{\\mu_1r^+}\\right)=-\\frac{\\sin\\mu_1-\\mu_1\\cos\\mu_1}{\\mu_1}$$\n\nDamit\n\n$$\\dot{q}(t)=\\dot{q}_1\\cdot e^{-\\mu_1^2t^+}$$\n\n$$\\dot{q}_1=\\frac{\\lambda}{R}(\\vartheta_U-\\vartheta_0)C_1\\frac{\\sin\\mu_1-\\mu_1\\cos\\mu_1}{\\mu_1}$$\n\n(1 P) Rechner auf **Bogenmaß**: $\\sin\\mu_1=0{,}1552$, $\\cos\\mu_1=-0{,}9879$, der Bruch ist 1,040.\n\n$$\\begin{aligned}\\dot{q}_1&=\\frac{0{,}50}{0{,}025}\\cdot 85\\cdot 1{,}9781\\cdot 1{,}040\\\\&=3497\\,\\mathrm{W/m^2}\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Über die Zeit integrieren (4 P)",
+       "text": "Nur die e-Funktion hängt von $t$ ab (1 P):\n\n$$\\int_0^te^{-\\mu_1^2at/R^2}dt=\\frac{R^2}{a\\mu_1^2}\\left(1-e^{-\\mu_1^2t^+}\\right)$$\n\n(1 P)\n\n$$\\frac{R^2}{a\\mu_1^2}=\\frac{0{,}025^2}{1{,}40\\cdot10^{-7}\\cdot 8{,}915}=500\\,\\mathrm{s}$$\n\nOberfläche $A=4\\pi R^2=7{,}85\\cdot10^{-3}\\,\\mathrm{m^2}$ (1 P).\n\n$$Q_1=\\dot{q}_1\\cdot A\\cdot 500\\cdot (1-0{,}0906)=12{,}5\\,\\mathrm{kJ}$$\n\n(1 P)"
+      },
+      {
+       "titel": "d) Über die mittlere Temperatur (3 P)",
+       "text": "$$\\bar{\\vartheta}^+=D_1e^{-\\mu_1^2t^+}=0{,}6922\\cdot 0{,}0906=0{,}0627$$\n\n(1 P) Masse: $M=\\rho \\frac43\\pi R^3=0{,}0707\\,\\mathrm{kg}$. Höchstens möglich wären\n\n$$Q_{\\mathrm{max}}=Mc\\cdot 85=19{,}8\\,\\mathrm{kJ}$$\n\n(1 P)\n\n$$Q_2=Q_{\\mathrm{max}}(1-\\bar{\\vartheta}^+)=19{,}8\\cdot 0{,}937=18{,}6\\,\\mathrm{kJ}$$\n\n(1 P)"
+      },
+      {
+       "titel": "e) Vergleich (3 P)",
+       "text": "$$\\frac{Q_1}{Q_2}=\\frac{12{,}5}{18{,}6}=0{,}672$$\n\nWeg 1 liegt **33 % zu tief** (1 P). **Richtig ist Weg 2** (1 P).\n\n**Warum** (1 P): Weg 1 benutzt das erste Glied ab $t=0$. Für kleine Zeiten ist das falsch, der echte Strom ist am Anfang viel größer (die kalte Oberfläche springt fast auf 100 °C). Genau dieser Anfang fehlt. Weg 2 braucht nur den **Endzustand**, und dort stimmt das erste Glied.\n\nEs geht sogar exakt: Setzt man die Zahlen allgemein ein, ist $Q_1=Q_{\\mathrm{max}}\\cdot D_1(1-e^{-\\mu_1^2t^+})$. Richtig wäre $Q_{\\mathrm{max}}(1-D_1e^{-\\mu_1^2t^+})$. Der Unterschied ist immer $Q_{\\mathrm{max}}(1-D_1)$, hier 6,10 kJ."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Ortsableitung (Fourier) + Zeitintegral der e-Funktion + integrale Bilanz.** Im WiSe 19/20 war Weg 1 ausdrücklich verlangt (6 P), die Musterlösung hat das Problem nicht erwähnt.\n\n**So holst du alle Punkte:** Verlangt die Aufgabe den Wandgradienten, dann rechne Weg 1 vollständig vor. Schreib danach einen Satz: „Das erste Glied gilt erst ab $t^+>0{,}2$, deshalb ist der Wert zu klein. Über $D_1$ ergeben sich 18,6 kJ.“\n\n**Kontrolle:** Mit 60 Reihengliedern kommen 18,6 kJ heraus. Weg 2 stimmt.\n\n**Typisch falsch:** Faktor $1/R$ aus der Umrechnung von $r^+$ auf $r$ vergessen. Im Gradmaß rechnen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Vom Anlauf bis zum Endzustand",
+     "aufgabe": "**Brandschutzwand (17 P, 29 min)**\n\nAuf einer Seite einer 20 cm dicken Betonwand bricht Feuer aus. Die Oberfläche dort hat sofort und dauerhaft 940 °C. Auf der anderen Seite ist Raumluft. Der Bewehrungsstahl liegt 3 cm tief unter der heißen Seite und verliert bei 500 °C seine Festigkeit.\n\n| Größe | Wert |\n|---|---|\n| Wanddicke | $\\delta =20\\,\\mathrm{cm}$ |\n| Beton: $\\lambda $, $\\rho $, $c$ | 1,4 W/(m K), 2300 kg/m³, 870 J/(kg K) |\n| Anfang und Raumluft | $20\\,\\mathrm{^{\\circ}C}$ |\n| $\\alpha $ auf der Raumseite | $10\\,\\mathrm{W/(m^2\\ K)}$ |\n\n**Auszug aus dem Klausuranhang, Tabelle 1**\n\n| ξ | erfc ξ |\n|---|---|\n| 0,35 | 0,62062 |\n| 0,40 | 0,57161 |\n| 0,45 | 0,52452 |\n| 0,50 | 0,47950 |\n\na) Nach welcher Zeit hat der Stahl 500 °C? Nenne den Ansatz und begründe ihn. (4 P)\n\nb) Zeige, dass der Ansatz zu diesem Zeitpunkt noch gültig ist. Bis wann gilt er ungefähr? (2 P)\n\nc) Das Feuer brennt sehr lange. Berechne für den stationären Endzustand die Wärmestromdichte, die Temperatur der Raumseite und die Temperatur am Stahl. (4 P)\n\nd) Skizziere das Temperaturprofil in der Wand für $t_0=0$, $t_1$ (kurz), $t_2$ (später) und $t\\to \\infty $. Nenne die Randbedingungen mit Art. (4 P)\n\ne) Auf die Feuerseite kommen 15 mm Schutzputz ($\\lambda =0{,}25\\,\\mathrm{W/(m\\ K)}$). Hält der Stahl dann auf Dauer? Was bringt der Putz wirklich? (3 P)",
+     "ergebnis": "a) $t=1588\\,\\mathrm{s}\\approx 26\\,\\mathrm{min}$ ($\\xi =0{,}45$)\nb) gültig bis etwa 74 min\nc) $\\dot{q}=3788\\,\\mathrm{W/m^2}$, Raumseite 399 °C, Stahl 859 °C\ne) nein, 693 °C; der Putz bringt nur Zeit",
+     "loesung": [
+      {
+       "titel": "a) Zeit bis 500 °C am Stahl (4 P)",
+       "text": "**Kurzzeitlösung**, RB 1. Art (1 P). Grund: Der Stahl liegt nah an der heißen Seite, 3 cm von 20 cm. Bis dahin hat die Raumseite noch nichts gemerkt, die Wand wirkt halbunendlich (1 P).\n\n$$\\text{erfc}\\,\\xi =\\frac{500-20}{940-20}=0{,}522$$\n\nNächster Wert $0{,}525$, also $\\xi =0{,}45$ (1 P).\n\n$$a=\\frac{1{,}4}{2300\\cdot 870}=7{,}00\\cdot10^{-7}\\,\\mathrm{m^2/s}$$\n\n$$t=\\frac{(x/\\xi )^2}{4a}=\\frac{(0{,}03/0{,}45)^2}{4\\cdot 7{,}00\\cdot10^{-7}}=1588\\,\\mathrm{s}$$\n\n(1 P) Nach rund **26 Minuten**."
+      },
+      {
+       "titel": "b) Gültigkeit (2 P)",
+       "text": "Geprüft wird an der Stelle, die zuletzt etwas merkt: an der Raumseite, $x=0{,}20\\,\\mathrm{m}$.\n\n$$\\xi =\\frac{0{,}20}{2\\sqrt{7{,}00\\cdot10^{-7}\\cdot 1588}}=3{,}00$$\n\nGrößer als 1,8, gültig (1 P). Die Grenze liegt bei $\\xi =1{,}8$:\n\n$$t=\\frac{(0{,}20/1{,}8)^2}{4a}=4411\\,\\mathrm{s}\\approx 74\\,\\mathrm{min}$$\n\n(1 P)"
+      },
+      {
+       "titel": "c) Stationärer Endzustand (4 P)",
+       "text": "Jetzt ist es eine normale Wärmedurchgangsaufgabe: Wand und Übergang in Reihe (1 P).\n\n$$\\dot{q}=\\frac{940-20}{\\frac{0{,}20}{1{,}4}+\\frac{1}{10}}=\\frac{920}{0{,}243}=3788\\,\\mathrm{W/m^2}$$\n\n(1 P)\n\n$$\\vartheta_{\\mathrm{Raumseite}}=20+\\frac{3788}{10}=399\\,\\mathrm{^{\\circ}C}$$\n\n(1 P)\n\n$$\\vartheta_{\\mathrm{Stahl}}=940-3788\\cdot \\frac{0{,}03}{1{,}4}=859\\,\\mathrm{^{\\circ}C}$$\n\n(1 P) Der Stahl versagt also lange, bevor der Endzustand erreicht ist."
+      },
+      {
+       "titel": "d) Skizze und Randbedingungen (4 P)",
+       "text": "![Temperaturprofile in der Wand vom Anlauf bis zum Endzustand](img/erk-brandwand.svg)\n\n**Muss erkennbar sein:**\n\n- $t_0$: waagerecht bei 20 °C; heiße Seite ab $t>0$ fest bei 940 °C (1 P)\n- $t_1$: steil am Rand, rechts noch 20 °C waagerecht (1 P)\n- $t_2$: Raumseite steigt, dort **kein** Nullgradient, weil Wärme an die Luft geht; $t\\to \\infty $: Gerade (1 P)\n\nRandbedingungen (1 P): links $\\vartheta (0,t)=940\\,\\mathrm{^{\\circ}C}$, **1. Art**. Rechts $-\\lambda \\frac{\\partial \\vartheta}{\\partial x}\\Big|_\\delta =\\alpha (\\vartheta (\\delta ,t)-\\vartheta_L)$, **3. Art**."
+      },
+      {
+       "titel": "e) Schutzputz (3 P)",
+       "text": "Dritter Widerstand in Reihe: $\\frac{0{,}015}{0{,}25}=0{,}0600\\,\\mathrm{m^2\\ K/W}$ (1 P).\n\n$$\\dot{q}=\\frac{920}{0{,}303}=3038\\,\\mathrm{W/m^2}$$\n\n$$\\begin{aligned}\\vartheta_{\\mathrm{Stahl}}&=940-3038\\cdot \\left(0{,}0600+\\frac{0{,}03}{1{,}4}\\right)\\\\&=693\\,\\mathrm{^{\\circ}C}\\end{aligned}$$\n\n(1 P) **Auf Dauer hält der Stahl nicht**, er liegt weiter über 500 °C. Der Putz bremst aber den Anlauf und verschafft Zeit für Flucht und Löschen (1 P). Brandschutz wird deshalb in Minuten angegeben, nicht in Grad."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Kurzzeitlösung → Gültigkeitsgrenze → stationärer Wärmedurchgang.** Dieselbe Wand, zwei Rechenmodelle. Welches gilt, entscheidet die Zeit.\n\n**Typisch falsch:** Die Geraden-Formel aus c) schon nach ein paar Minuten benutzen. Der Endzustand braucht Zeiten um $\\delta^2/a\\approx 16\\,\\mathrm{h}$. Als Endprofil eine Waagerechte zeichnen: Die gäbe es nur bei isolierter Raumseite.\n\n**Plausibel?** $\\frac{\\Delta \\vartheta_{\\mathrm{Beton}}}{\\Delta \\vartheta_{\\mathrm{Luft}}}=\\frac{0{,}143}{0{,}1}$: Der größere Widerstand bekommt den größeren Abfall, 541 K gegen 379 K."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Diffusion aus der Platte speist die Raumluft",
+     "aufgabe": "**Neue Möbel dünsten aus (17 P, 29 min)**\n\nHolzplatten enthalten gleichmäßig verteilt einen flüchtigen Stoff A. Er diffundiert an beide Oberflächen und wird von der Raumluft mitgenommen. Die Lüftung trägt ihn hinaus.\n\n![Platte im Raum mit Lüftung](img/erk-platte-raum.svg)\n\n| Größe | Wert |\n|---|---|\n| Plattendicke | $16\\,\\mathrm{mm}$ |\n| Oberfläche aller Platten, beide Seiten zusammen | $A=20\\,\\mathrm{m^2}$ |\n| Anfangsgehalt | $\\rho_{A,0}=13\\,\\mathrm{g/m^3}$ |\n| Diffusionskoeffizient in der Platte | $D=5{,}0\\cdot 10^{-11}\\,\\mathrm{m^2/s}$ |\n| Raum | $V=30\\,\\mathrm{m^3}$ |\n| Frischluft | $\\dot{V}=15\\,\\mathrm{m^3/h}$ |\n| Richtwert Raumluft | $0{,}10\\,\\mathrm{mg/m^3}$ |\n\n**Annahmen:** Der Widerstand liegt ganz in der Platte ($Bi_D\\to \\infty $). In der Platte ist die Konzentration an der Oberfläche praktisch null. Raumluft ideal durchmischt, Frischluft ohne A.\n\n**Klausuranhang, Tabelle 2, Platte, Bi → ∞:** $\\mu_1=1{,}5708$, $C_1=1{,}2732$, $D_1=0{,}8106$\n\na) Gib Anfangs- und Randbedingungen für eine Platte mit Art an. (3 P)\n\nb) Zeige mit dem ersten Reihenglied, dass für die Stromdichte an der Oberfläche gilt: $\\dot{m}_A=\\frac{2D\\rho_{A,0}}{R}\\cdot e^{-\\mu_1^2t^+}$. Was ist hier $R$? (4 P)\n\nc) Wie groß ist die Konzentration in der Raumluft nach 7 Tagen? Wird der Richtwert eingehalten? (5 P)\n\nd) Warum darf die Raumluft zu jedem Zeitpunkt stationär bilanziert werden? (1 P)\n\ne) Nach wie vielen Tagen ist der Richtwert erreicht, und wie viel Prozent von A stecken dann noch in der Platte? (4 P)",
+     "ergebnis": "c) $0{,}24\\,\\mathrm{mg/m^3}$, Richtwert überschritten\ne) nach 12 Tagen, noch 10 % in der Platte",
+     "loesung": [
+      {
+       "titel": "a) Bedingungen (3 P)",
+       "text": "$x=0$ in der Plattenmitte, $R$ ist die halbe Dicke:\n\n- AB: $\\rho_A(x,0)=\\rho_{A,0}$ (1 P)\n- Mitte: $\\frac{\\partial \\rho_A}{\\partial x}\\Big|_{x=0}=0$, 2. Art (Symmetrie) (1 P)\n- Oberfläche: $\\rho_A(x=R,t)=0$, 1. Art. Grund: $Bi_D\\to \\infty $, aus der 3. Art wird die 1. Art. (1 P)"
+      },
+      {
+       "titel": "b) Stromdichte an der Oberfläche (4 P)",
+       "text": "$R=8\\,\\mathrm{mm}$, die **halbe** Dicke, weil A nach beiden Seiten hinausgeht (1 P). Erstes Glied:\n\n$$\\rho_A=\\rho_{A,0}\\cdot C_1\\cos\\left(\\mu_1\\frac xR\\right)e^{-\\mu_1^2t^+}$$\n\nFick an der Oberfläche (1 P) und ableiten (1 P):\n\n$$\\begin{aligned}\\dot{m}_A&=-D\\frac{\\partial \\rho_A}{\\partial x}\\Big|_{x=R}\\\\&=\\frac{D\\rho_{A,0}}{R}C_1\\mu_1\\sin\\mu_1\\cdot e^{-\\mu_1^2t^+}\\end{aligned}$$\n\nMit $\\mu_1=\\frac\\pi 2$ ist $\\sin\\mu_1=1$ und $C_1\\mu_1=\\frac4\\pi \\cdot \\frac\\pi 2=2$. Das gibt die Formel (1 P).\n\n$$\\begin{aligned}\\dot{m}_{A,1}&=\\frac{2\\cdot 5\\cdot 10^{-11}\\cdot 0{,}013}{0{,}008}\\\\&=1{,}62\\cdot10^{-10}\\,\\mathrm{kg/(m^2\\ s)}\\end{aligned}$$"
+      },
+      {
+       "titel": "c) Raumluft nach 7 Tagen (5 P)",
+       "text": "$t=7\\cdot 86\\,400=6{,}05\\cdot10^{5}\\,\\mathrm{s}$:\n\n$$t^+=\\frac{Dt}{R^2}=\\frac{5\\cdot 10^{-11}\\cdot 6{,}05\\cdot10^{5}}{0{,}008^2}=0{,}473$$\n\nGrößer als 0,2, das erste Glied genügt (1 P).\n\n$$\\begin{aligned}\\dot{m}_A&=1{,}62\\cdot10^{-10}\\cdot e^{-2{,}467\\cdot 0{,}473}\\\\&=5{,}06\\cdot10^{-11}\\,\\mathrm{kg/(m^2\\ s)}\\end{aligned}$$\n\n(1 P) **Jetzt wechselt der Bilanzraum.** Raumluft, stationär: Was aus den Platten kommt, trägt die Lüftung hinaus (1 P):\n\n$$0=\\dot{m}_AA-\\dot{V}\\rho_{A,\\mathrm{Raum}}$$\n\n$\\dot{V}=15/3600=4{,}17\\cdot10^{-3}\\,\\mathrm{m^3/s}$\n\n$$\\begin{aligned}\\rho_{A,\\mathrm{Raum}}&=\\frac{5{,}06\\cdot10^{-11}\\cdot 20}{4{,}17\\cdot10^{-3}}\\\\&=2{,}43\\cdot10^{-7}\\,\\mathrm{kg/m^3}\\end{aligned}$$\n\n(1 P) Das sind $0{,}24\\,\\mathrm{mg/m^3}$, der Richtwert 0,10 wird **überschritten** (1 P)."
+      },
+      {
+       "titel": "d) Quasistationär (1 P)",
+       "text": "Die Raumluft wird in $\\tau =\\frac{V}{\\dot{V}}=2\\,\\mathrm{h}$ ausgetauscht. Die Abgabe der Platten klingt mit $\\frac{R^2}{\\mu_1^2D}=5{,}19\\cdot10^{5}\\,\\mathrm{s}\\approx 6{,}0$ Tagen ab. Die Luft passt sich also sofort an, ihr Speicherterm ist vernachlässigbar (1 P)."
+      },
+      {
+       "titel": "e) Zeit bis zum Richtwert, Rest in der Platte (4 P)",
+       "text": "Erlaubte Stromdichte rückwärts aus der Raumbilanz (1 P):\n\n$$\\dot{m}_{A,\\mathrm{soll}}=\\frac{\\dot{V}\\cdot 10^{-7}}{A}=2{,}08\\cdot10^{-11}\\,\\mathrm{kg/(m^2\\ s)}$$\n\nNach der e-Funktion auflösen (1 P):\n\n$$\\begin{aligned}&e^{-\\mu_1^2t^+}=\\frac{2{,}08\\cdot10^{-11}}{1{,}62\\cdot10^{-10}}=0{,}128\\\\&\\Rightarrow\\;t^+=\\frac{-\\ln 0{,}128}{2{,}467}=0{,}833\\end{aligned}$$\n\n$$\\begin{aligned}t&=t^+\\frac{R^2}{D}=0{,}833\\cdot 1{,}28\\cdot 10^6\\\\&=1{,}07\\cdot10^{6}\\,\\mathrm{s}\\approx 12\\,\\mathrm{Tage}\\end{aligned}$$\n\n(1 P) Rest in der Platte, mit dem Mittelwert:\n\n$$\\frac{\\bar{\\rho}_A}{\\rho_{A,0}}=D_1e^{-\\mu_1^2t^+}=0{,}8106\\cdot 0{,}128=0{,}104$$\n\nAlso noch **10 %** (1 P)."
+      },
+      {
+       "titel": "Was hier zusammenspielt, typische Fehler",
+       "text": "**Langzeitlösung (Platte, Diffusion) + Ableitung am Rand + stationäre Raumbilanz + $D_1$.** Die Platte ist langsam und instationär, die Luft schnell und quasistationär. Der Vergleich der Zeitkonstanten in d) erlaubt die Trennung.\n\n**Was hilft?** Doppelt lüften halbiert den Wert in der Luft sofort. An der Abgabe der Platte ändert es nichts, denn $Bi_D$ ist schon unendlich.\n\n**Typisch falsch:** $R=16\\,\\mathrm{mm}$ einsetzen, dann dauert alles viermal so lang. $A$ doppelt zählen. g, mg und kg mischen: $1\\,\\mathrm{mg/m^3}=10^{-6}\\,\\mathrm{kg/m^3}$."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

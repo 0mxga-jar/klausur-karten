@@ -145,7 +145,8 @@
     "Luft: zwei gleich lange Gegenpfeile",
     "$|j_W|=|j_{Lu}|$",
     "$\\dot n_W$ in beiden Höhen gleich",
-    "oben: Konvektion des Dampfs kürzer, Diffusion länger"
+    "oben: Konvektion des Dampfs kürzer, Diffusion länger",
+    "unten: $u\\,c_{Lu}$ länger als $u\\,c_W$, weil $c_{Lu}>c_W$ (denn $p_{Lu}=p-p_{\\text{sat}}>p_{\\text{sat}}$)"
    ],
    "fehler": [
     "Einen Pfeil für $\\dot n_{Lu}$ zeichnen. Er ist null."

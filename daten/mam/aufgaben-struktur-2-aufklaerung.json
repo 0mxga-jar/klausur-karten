@@ -522,6 +522,832 @@
        "text": "**Kontrolle:** C₁₀H₁₄O und DBÄ 4 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** Säße die Isopropenylgruppe an einem anderen Ring-C, wäre das CH nicht mehr Nachbar von **beiden** CH₂. Säße das CH₃ am β-C statt am α-C, gäbe es ein Singulett für das α-H bei etwa 5,9 ppm. Hier liegt das =CH bei 6,75 ppm und koppelt mit einem CH₂: Es ist das β-H.\n\n**Typischer Fehler:** Der Reflex „DBÄ 4 = Benzolring“. Erst sp²-C zählen. Danach: 6, 8 und 5, 7 als vier CH gelesen. Das HSQC zeigt, dass es nur zwei C sind.\n\n**So kommen die Punkte:** Struktur 5,5 P, dazu 0,5 P je richtig zugeordnetem Signal (10 ¹H + 10 ¹³C = 10 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** DBÄ-Verteilung, Konjugation, Diastereotopie und Ringschluss über das HMBC."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Salz in DMSO: OH und NH₃⁺ als ein Signal",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (8 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (6 P).\n\n**Summenformel C₈H₁₁NO**, gemessen in DMSO-d₆\n\nHinweis: Die Signale 1 und 2 gehören zu austauschbaren H. Du musst sie nur grob zuordnen.\n\nRichtzeit 25–30 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern und Integralen](img/struktur-2-t01-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-t01-hz.svg)\n\n| ¹H | δ in ppm | Int. | Linien in Hz |\n|---|---|---|---|\n| 1/2 | 9,35/7,95 | 4,2 | ein breiter Bereich |\n| 3 | 7,02 | 2,0 | 3514,2 · 3505,8 |\n| 4 | 6,72 | 2,0 | 3364,2 · 3355,8 |\n| 5 | 2,93 | 2,0 | 1472,8 · 1465,0 · 1457,2 |\n| 6 | 2,76 | 2,0 | 1387,8 · 1380,0 · 1372,2 |\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-t01-c.svg)\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 156,4 | fehlt |\n| B | 129,6 | nach oben |\n| C | 127,3 | fehlt |\n| D | 115,5 | nach oben |\n| E | 40,2 | nach unten (nur hier sichtbar) |\n| F | 32,3 | nach unten |\n\n**3. H,H-COSY**\n\n![H,H-COSY mit Kreuzpeaks](img/struktur-2-t01-cosy.svg)\n\nKreuzpeaks: 3–4, 5–6.\n\n**4. H,C-HSQC**\n\n![H,C-HSQC mit Kreuzpeaks](img/struktur-2-t01-hsqc.svg)\n\nKreuzpeaks: 3–B, 4–D, 5–E, 6–F. Ohne Kreuzpeak: ¹H-Signale 1 und 2.\n\n**5. H,C-HMBC**\n\n![H,C-HMBC mit Kreuzpeaks](img/struktur-2-t01-hmbc.svg)\n\n| ¹H | Kreuzpeaks zu ¹³C |\n|---|---|\n| 1 (9,35) | – |\n| 2 (7,95) | – |\n| 3 (7,02) | A, B, F |\n| 4 (6,72) | C, D |\n| 5 (2,93) | C, F |\n| 6 (2,76) | B, C, E |\n\nWerte gerundet und modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte eingetragen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**4-(2-Aminoethyl)phenol**\n\n![Strukturformel mit Zuordnung](img/struktur-2-t01-struktur.svg)\n\nStruktur 8 P, Zuordnung 6 P (12 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "**Doppelbindungsäquivalente** (DBÄ, im MS-Teil heißen sie DBE) zählen Ringe und π-Bindungen. O zählt nicht mit, N zählt plus 1.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 + n(\\mathrm{N}) - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 8 + 2 + 1 - 11}{2} = \\mathbf{4} \\end{aligned}$$\n\n4 DBÄ: genau ein Benzolring. Kein C=O (nichts über 160 ppm), kein weiterer Ring."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "Geh das ¹³C von links nach rechts durch. Das DEPT sagt, **wie viele H** am C sitzen (oben CH oder CH₃, unten CH₂, fehlt = kein H). Das HSQC sagt, **welches ¹H-Signal** dazugehört. CH oder CH₃ klärt das Integral.\n\n| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 156,4 | Ring-C mit O |\n| 3 · 7,02 | 2 H, d, 8,4 Hz | B · 129,6 | 2 × CH im Ring |\n| – | – | C · 127,3 | Ring-C mit C-Rest |\n| 4 · 6,72 | 2 H, d, 8,4 Hz | D · 115,5 | 2 × CH im Ring, neben C–O |\n| 5 · 2,93 | 2 H, t, 7,8 Hz | E · 40,2 | CH₂ am N |\n| 6 · 2,76 | 2 H, t, 7,8 Hz | F · 32,3 | CH₂ am Ring |\n| 1/2 · 9,35/7,95 | 4,2 H, breit | kein Punkt | OH und NH₃⁺ |\n\nJ ist bei einfachen Multipletts (d, t, q …) der Abstand zweier Nachbarlinien in Hz.\n\n**Es fehlt ein C.** Im ¹³C stehen nur 5 Signale. Das sechste, E (40,2), verschwindet im Fuß des DMSO-Septetts. DEPT und HSQC zeigen es, weil DMSO-d₆ dort unsichtbar ist.\n\nDer Bereich 1/2 ist breit und hat keinen HSQC-Punkt: H an O und N. Breit werden solche Signale, weil die H ständig den Platz wechseln."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 6 Signale für 8 C. B steht für 2 gleiche C (2 H, je 1 H pro C) und D steht für 2 gleiche C (2 H, je 1 H pro C). Summe: 1 + 2 + 1 + 2 + 1 + 1 = 8. Stimmt.\n\n**H:** am C 2 + 2 + 2 + 2 = 8. Die Formel hat 11 H, also sind 3 austauschbar.\n\n**Warum 4,2 H statt 3?** Laut Formel sind es OH (1) und NH₂ (2), zusammen 3. Gemessen wurde aber das **Salz** (Hydrochlorid): Das Amin hat ein H⁺ aufgenommen, aus NH₂ ist NH₃⁺ geworden. 1 + 3 = 4 H. Breite Signale lassen sich nur ungenau integrieren, deshalb 4,2. Die Summenformel im Text ist wie in der Klausur die des **freien Amins**.\n\n**Bausteine:** C₆H₄, CH₂, CH₂, OH, NH₂."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 3–4 und 5–6.\n\n- 3 (7,02) und 4 (6,72): zwei Dubletts mit je 2 H (8,4 Hz), ***para*-Ring** mit zwei verschiedenen Resten.\n- **CH₂(5)–CH₂(6)**: Beide sind Tripletts, auf beiden Seiten sitzt also ein Atom ohne H (oder eines, das austauscht)."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**, auch über O, N und C=O hinweg. Drei Punkte entscheiden:\n\n1. 6 (2,76) → B (129,6) und C (127,3): Das CH₂ bei 2,76 sieht das Ring-C und die *ortho*-CH. Die Kette hängt mit **F** am Ring, E trägt das N. Das passt auch zu den Verschiebungen: CH₂ am N liegt bei etwa 40 ppm.\n2. 3 (7,02) → F (32,3) und 3 (7,02) → A (156,4): H 3 steht neben der Kette (³J zum CH₂) und sieht gegenüber das C mit dem O.\n3. 4 (6,72) → C (127,3): H 4 steht neben dem C–OH und sieht gegenüber das C mit der Kette. *para* ist damit doppelt belegt."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₈H₁₁NO und DBÄ 4 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **4-(1-Aminoethyl)phenol** (CH₃–CH(NH₂)– am Ring) hätte ein CH₃-Dublett und ein CH, im DEPT beide nach oben. Hier zeigen beide Ketten-C nach unten. **4-Methoxybenzylamin** hätte ein OCH₃-Singulett mit 3 H.\n\n**Typischer Fehler:** An der Formel zweifeln, weil 4,2 H nicht zu 3 passen. Merke: Breit, ohne HSQC-Punkt und in DMSO heißt „austauschbar“, das Integral ist dann nur ein Richtwert. „1/2 = OH und NH₂“ reicht für die Punkte.\n\n**So kommen die Punkte:** Struktur 8 P, dazu 0,5 P je richtig zugeordnetem Signal (6 ¹H + 6 ¹³C = 6 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Salzform, C unter dem Lösungsmittel, *para*-Muster (verkleinerte Fassung der Klausuraufgabe 25/26)."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "C≡C mit Fernkopplung im COSY (SoSe 22)",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (8 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (6 P).\n\n**Summenformel C₆H₁₀O**, gemessen in CDCl₃\n\nRichtzeit 25–30 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern und Integralen](img/struktur-2-n10-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-n10-hz.svg)\n\n| ¹H | δ in ppm | Int. | Linien in Hz |\n|---|---|---|---|\n| 1 | 3,67 | 2,0 | 1841,4 · 1835,0 · 1828,6 |\n| 2 | 2,24 | 2,0 | 1128,2 · 1125,6 · 1121,3 · 1118,7 · 1114,4 · 1111,8 |\n| 3 | 1,95 | 1,0 | 977,6 · 975,0 · 972,4 |\n| 4 | 1,80 | 1,0 | breites Signal |\n| 5 | 1,69 | 2,0 | Multiplett (m) |\n| 6 | 1,62 | 2,0 | Multiplett (m) |\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-n10-c.svg)\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 84,3 | fehlt |\n| B | 68,6 | nach oben |\n| C | 62,2 | nach unten |\n| D | 31,7 | nach unten |\n| E | 24,8 | nach unten |\n| F | 18,2 | nach unten |\n\n**3. H,H-COSY**\n\n![H,H-COSY mit Kreuzpeaks](img/struktur-2-n10-cosy.svg)\n\nKreuzpeaks: 1–5, 2–3 (schwach), 2–6, 5–6.\n\n**4. H,C-HSQC**\n\n![H,C-HSQC mit Kreuzpeaks](img/struktur-2-n10-hsqc.svg)\n\nKreuzpeaks: 1–C, 2–F, 3–B, 5–D, 6–E. Ohne Kreuzpeak: ¹H-Signal 4.\n\n**5. H,C-HMBC**\n\n![H,C-HMBC mit Kreuzpeaks](img/struktur-2-n10-hmbc.svg)\n\n| ¹H | Kreuzpeaks zu ¹³C |\n|---|---|\n| 1 (3,67) | D, E |\n| 2 (2,24) | A, B, D, E |\n| 3 (1,95) | A, F |\n| 4 (1,80) | – |\n| 5 (1,69) | C, E, F |\n| 6 (1,62) | A, C, D, F |\n\nWerte gerundet und modelliert. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**Hex-5-in-1-ol**\n\n![Strukturformel mit Zuordnung](img/struktur-2-n10-struktur.svg)\n\nStruktur 8 P, Zuordnung 6 P (12 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "**Doppelbindungsäquivalente** (DBÄ, im MS-Teil heißen sie DBE) zählen Ringe und π-Bindungen. O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 6 + 2 - 10}{2} = \\mathbf{2} \\end{aligned}$$\n\n2 DBÄ, aber kein einziges C über 100 ppm: keine C=O, keine C=C. Zwei DBÄ auf einmal gibt es dann nur als **C≡C** (65–90 ppm)."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "Geh das ¹³C von links nach rechts durch. Das DEPT sagt, **wie viele H** am C sitzen (oben CH oder CH₃, unten CH₂, fehlt = kein H). Das HSQC sagt, **welches ¹H-Signal** dazugehört. CH oder CH₃ klärt das Integral.\n\n| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 84,3 | C≡ ohne H |\n| 3 · 1,95 | 1 H, t, 2,6 Hz | B · 68,6 | ≡CH |\n| 1 · 3,67 | 2 H, t, 6,4 Hz | C · 62,2 | CH₂ am O |\n| 5 · 1,69 | 2 H, m | D · 31,7 | CH₂ in der Kette |\n| 6 · 1,62 | 2 H, m | E · 24,8 | CH₂ in der Kette |\n| 2 · 2,24 | 2 H, td, 6,9/2,6 Hz | F · 18,2 | CH₂ an der C≡C |\n| 4 · 1,80 | 1 H, br | kein Punkt | OH |\n\n**J aus den Hz-Werten:**\n\n- Signal 2 (td): 1. − 2. Linie = 2,6 Hz, 1. − 3. Linie = 6,9 Hz. 6 Linien, das große J ist ein Triplett.\n- Bei d, t, q … ist J einfach der Abstand zweier Nachbarlinien.\n\nB (68,6) steht im DEPT (nach oben, also CH), A (84,3) fehlt dort: eine C≡C **am Kettenende**, H–C≡C–. Beide liegen in dem Bereich, in dem auch C–O stehen kann. Es gibt aber nur **ein** O, und das braucht C (62,2)."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 6 Signale für 6 C, jedes C hat sein eigenes Signal.\n\n**H:** am C 2 + 2 + 1 + 2 + 2 = 9, dazu 1 austauschbar. Zusammen 10 von 10.\n\nDas O und das austauschbare H 4 (1,80) bilden ein **OH**. Bausteine: HC≡C–, 4 × CH₂, OH. Das ergibt eine unverzweigte Kette mit zwei Enden."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 1–5, 5–6, 2–6 und schwach 2–3.\n\n- Kette: **CH₂(1)–CH₂(5)–CH₂(6)–CH₂(2)**.\n- 2–3 geht über **vier** Bindungen, über die C≡C hinweg (⁴J = 2,6 Hz). Deshalb ist Signal 2 ein td: 6,9 Hz zu den 2 H von Signal 6 (Triplett), 2,6 Hz zum ≡C–H (Dublett)."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**, auch über O, N und C=O hinweg. Drei Punkte entscheiden:\n\n1. 3 (1,95) → F (18,2): Das ≡C–H sieht das CH₂ auf der anderen Seite der C≡C (H–C≡C–**C**, ³J). F sitzt also an der C≡C.\n2. 2 (2,24) → A (84,3) und B (68,6): Dasselbe CH₂ sieht beide Alkin-C.\n3. 1 (3,67) → D (31,7) und E (24,8): Vom anderen Ende her sieht HO–CH₂ die beiden mittleren CH₂."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₆H₁₀O und DBÄ 2 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **Hex-3-in-1-ol** und **Hex-4-in-1-ol** (C≡C innen) haben dieselbe Formel, aber ein CH₃ und **kein** ≡C–H. Im DEPT fehlten dann beide Alkin-C. Hier zeigt B nach oben, und ein CH₃ gibt es nicht.\n\n**Typischer Fehler:** D und E geraten. Das COSY legt die Reihenfolge fest: 5 (1,69) koppelt mit dem OCH₂, 6 (1,62) mit dem CH₂ am Alkin. Zweiter Fehler: den schwachen Punkt 2–3 als „direkte Nachbarn“ gelesen.\n\n**So kommen die Punkte:** Struktur 8 P, dazu 0,5 P je richtig zugeordnetem Signal (6 ¹H + 6 ¹³C = 6 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** DBÄ ohne sp²-C, td aus ³J und ⁴J (Aufgabe 3 der Klausur), Kette aus dem COSY."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Gekoppeltes ¹³C und kein HMBC zugleich",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (7 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (7 P).\n\n**Summenformel C₇H₁₂O₂**, gemessen in CDCl₃\n\nRichtzeit 25–30 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern und Integralen](img/struktur-2-n09-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-n09-hz.svg)\n\n| ¹H | δ in ppm | Int. | Linien in Hz |\n|---|---|---|---|\n| 1 | 5,92 | 1,0 | 2979,5 · 2973,8 · 2968,6 · 2963,0 · 2957,0 · 2951,4 · 2946,2 · 2940,5 |\n| 2 | 5,31 | 1,0 | 2664,3 · 2662,9 · 2647,1 · 2645,7 |\n| 3 | 5,23 | 1,0 | 2620,9 · 2619,5 · 2610,5 · 2609,1 |\n| 4 | 4,57 | 2,0 | 2287,9 · 2282,2 |\n| 5 | 2,32 | 2,0 | 1167,4 · 1160,0 · 1152,6 |\n| 6 | 1,67 | 2,0 | 853,5 · 846,1 · 838,7 · 831,3 · 823,9 · 816,5 |\n| 7 | 0,96 | 3,0 | 487,4 · 480,0 · 472,6 |\n\n**2. ¹³C{¹H}-NMR und gekoppeltes ¹³C-NMR**\n\n![¹³C-NMR-Spektrum, darunter das gekoppelte ¹³C-Spektrum](img/struktur-2-n09-ck.svg)\n\n| ¹³C | δ in ppm | gekoppeltes ¹³C |\n|---|---|---|\n| A | 173,3 | 1 Linie |\n| B | 132,4 | 2 Linien |\n| C | 118,1 | 3 Linien |\n| D | 65,0 | 3 Linien |\n| E | 36,2 | 3 Linien |\n| F | 18,5 | 3 Linien |\n| G | 13,7 | 4 Linien |\n\n**3. H,H-COSY**\n\n![H,H-COSY mit Kreuzpeaks](img/struktur-2-n09-cosy.svg)\n\nKreuzpeaks: 1–2, 1–3, 1–4, 2–3, 5–6, 6–7.\n\n**4. H,C-HSQC**\n\n![H,C-HSQC mit Kreuzpeaks](img/struktur-2-n09-hsqc.svg)\n\nKreuzpeaks: 1–B, 2–C, 3–C, 4–D, 5–E, 6–F, 7–G.\n\n**5. H,C-HMBC**\n\nEin HMBC wurde nicht gemessen. Es geht auch ohne.\n\nWerte gerundet und modelliert. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**Butansäureallylester**\n\n![Strukturformel mit Zuordnung](img/struktur-2-n09-struktur.svg)\n\nStruktur 7 P, Zuordnung 7 P (14 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "**Doppelbindungsäquivalente** (DBÄ, im MS-Teil heißen sie DBE) zählen Ringe und π-Bindungen. O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 7 + 2 - 12}{2} = \\mathbf{2} \\end{aligned}$$\n\n2 DBÄ: ein C=O (173,3 ppm, Ester) und eine C=C (132,4 und 118,1 ppm). Kein Ring."
+      },
+      {
+       "titel": "2. Bausteine aus gekoppeltem ¹³C und HSQC",
+       "text": "Geh das ¹³C von links nach rechts durch. Das gekoppelte ¹³C sagt, **wie viele H** am C sitzen, das HSQC sagt, **welches ¹H-Signal** dazugehört.\n\n| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 173,3 | C=O im Ester |\n| 1 · 5,92 | 1 H, ddt, 17,2/10,4/5,7 Hz | B · 132,4 | =CH– |\n| 2 · 5,31 | 1 H, dd, 17,2/1,4 Hz | C · 118,1 | =CH₂, zwei H-Signale |\n| 3 · 5,23 | 1 H, dd, 10,4/1,4 Hz | C · 118,1 | dasselbe C |\n| 4 · 4,57 | 2 H, d, 5,7 Hz | D · 65,0 | CH₂ am O |\n| 5 · 2,32 | 2 H, t, 7,4 Hz | E · 36,2 | CH₂ neben C=O |\n| 6 · 1,67 | 2 H, sext, 7,4 Hz | F · 18,5 | CH₂ in der Kette |\n| 7 · 0,96 | 3 H, t, 7,4 Hz | G · 13,7 | CH₃ am Kettenende |\n\n**J aus den Hz-Werten:**\n\n- Signal 1 (ddt): 1. − 2. Linie = 5,7 Hz. Gesamtbreite 39,0 Hz = 17,2 + 10,4 + 2 · 5,7 Hz.\n- Signal 2 (dd): 1. − 2. Linie = 1,4 Hz, 1. − 3. Linie = 17,2 Hz.\n- Signal 3 (dd): 1. − 2. Linie = 1,4 Hz, 1. − 3. Linie = 10,4 Hz.\n- Bei d, t, q … ist J einfach der Abstand zweier Nachbarlinien.\n\n**Gekoppeltes ¹³C lesen:** 1 Linie = C ohne H, 2 = CH, 3 = CH₂, 4 = CH₃. C (118,1) hat 3 Linien und im HSQC zwei Punkte: **=CH₂** mit zwei verschiedenen H.\n\n17,2 Hz ist *trans*, 10,4 Hz *cis*, 1,4 Hz geminal. Das dritte J im ddt von Signal 1 (5,92) (5,7 Hz) kommt von den 2 H des CH₂ 4 (4,57)."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 7 Signale für 7 C, jedes C hat sein eigenes Signal.\n\n**H:** am C 1 + 1 + 1 + 2 + 2 + 2 + 3 = 12. Zusammen 12 von 12.\n\n2 O und kein austauschbares H: Ester –CO–O–."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 1–2, 1–3, 1–4, 2–3, 5–6, 6–7.\n\n- **CH₂(4)–CH(1)=CH₂(2/3)**: ein Allylrest.\n- **CH₂(5)–CH₂(6)–CH₃(7)**: eine Propylkette."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen (ohne HMBC)",
+       "text": "Ohne HMBC zählst du **offene Bindungen** und nutzt die Verschiebungen:\n\n1. Offene Enden: Allyl 1, Propyl 1, –CO–O– 2. Es gibt also nur zwei Möglichkeiten: Allyl am O oder Propyl am O.\n2. D (65,0) liegt bei 65,0 ppm, sein H bei 4,57: ein **O–CH₂**. Und Signal 4 ist ein Dublett, sein Nachbar ist das =CH. **Allyl hängt am O.**\n3. E (36,2) liegt bei 36,2 ppm, sein H bei 2,32: ein CH₂ neben C=O. Die Propylkette sitzt am C=O."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₇H₁₂O₂ und DBÄ 2 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **But-3-ensäurepropylester** (Allyl am C=O, Propyl am O) hat dieselben Bausteine und dasselbe COSY-Bild. Dort wäre das OCH₂ ein **Triplett** bei etwa 4,1/66 ppm und das CH₂ neben der C=C läge bei etwa 3,1/39 ppm.\n\n**Typischer Fehler:** Das ddt nicht zerlegt und deshalb das CH₂ 4 (4,57) übersehen. Das COSY zeigt es direkt: Signal 1 hat **drei** Partner. Zweiter Fehler: =CH₂ als zwei CH gezählt.\n\n**So kommen die Punkte:** Struktur 7 P, dazu 0,5 P je richtig zugeordnetem Signal (7 ¹H + 7 ¹³C = 7 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Gekoppeltes ¹³C, ddt einer Allylgruppe, Verschiebung und Multiplizität ersetzen das HMBC (Klausurform 23/24)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MSA17",
+   "titel": "2D-Spektren ablesen",
+   "gruppe": "Strukturaufklärung",
+   "info": "Vorübung zur Aufgabe 4, 4–10 min",
+   "rezept": "MSR15",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "COSY: Diagonale weglassen, Kette lesen",
+     "aufgabe": "Das COSY eines Esters in CDCl₃. Du brauchst nur dieses eine Bild.\n\n![H,H-COSY, Konturplot](img/struktur-2-n01-acosy.svg)\n\na) Schreib alle Kreuzpeaks auf.\n\nb) In welcher Reihenfolge hängen die Signale an der Kette? Welches Signal gehört nicht dazu?\n\nRichtzeit 4 min. Werte gerundet, Spektrum modelliert.",
+     "ergebnis": "a) 1–4, 3–4, 3–5. b) Kette 1 – 4 – 3 – 5, Signal 2 steht allein",
+     "loesung": [
+      {
+       "titel": "a) Diagonale streichen",
+       "text": "Von links unten nach rechts oben liegen fünf Punkte auf der Diagonalen. Jedes Signal trifft dort sich selbst. Sie sagen nichts über Nachbarn."
+      },
+      {
+       "titel": "a) Einen Punkt ablesen",
+       "text": "Such dir einen Punkt **neben** der Diagonalen. Geh senkrecht nach oben zum ersten Signal und waagerecht nach links zum zweiten. Beispiel: ganz links oben trifft die Spalte von Signal 1 auf die Zeile von Signal 4."
+      },
+      {
+       "titel": "a) Liste",
+       "text": "**COSY:** 1–4, 3–4, 3–5. Punkte auf der Diagonalen zählen nicht.\n\nJeder Kreuzpeak steht **zweimal** da, gespiegelt an der Diagonalen. Schreib ihn nur einmal auf und benutze das Spiegelbild als Kontrolle: Fehlt es, hast du dich verlesen.\n\nDie Signale 3 und 4 liegen dicht beieinander, ihr Kreuzpeak sitzt deshalb direkt neben der Diagonalen. Genau solche Punkte übersieht man.\n\n![Lösung COSY: jedes Signal hat eine eigene Linie](img/struktur-2-n01-lcosy.svg)"
+      },
+      {
+       "titel": "b) Kette",
+       "text": "Fang bei einem Signal mit nur **einem** Partner an: 1 (4,09). Dann 1–4, weiter 3–4, weiter 3–5. Kette: **1 – 4 – 3 – 5**. 2 (2,04) hat keinen Kreuzpeak, also keinen H-Nachbarn: Dieses Signal gehört zu einer Gruppe, die von der Kette getrennt ist."
+      },
+      {
+       "titel": "Merken",
+       "text": "Ein Kreuzpeak heißt: Die beiden H sitzen an **benachbarten** C (³J). Signale mit einem Partner sind Enden, Signale mit zwei Partnern liegen mitten in der Kette."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "COSY-Ausschnitt: vier H im ortho-Ring",
+     "aufgabe": "Der Aromatenbereich eines COSY. Der Benzolring trägt zwei verschiedene Reste, jedes Signal steht für 1 H.\n\n![H,H-COSY, Ausschnitt](img/struktur-2-n13-acosyz.svg)\n\na) Welche Kreuzpeaks sind kräftig, welche schwach?\n\nb) In welcher Reihenfolge stehen die vier H um den Ring?\n\nc) Wie stehen die beiden Reste zueinander?\n\nRichtzeit 5 min. Werte gerundet, Spektrum modelliert.",
+     "ergebnis": "a) Kräftig 2–5, 3–4, 3–5, schwach 2–3 und 4–5. b) 2 – 5 – 3 – 4. c) ortho",
+     "loesung": [
+      {
+       "titel": "a) Kräftig oder schwach",
+       "text": "**COSY:** 2–3 (schwach), 2–5, 3–4, 3–5, 4–5 (schwach). Punkte auf der Diagonalen zählen nicht.\n\nKräftige Punkte haben mehrere dicht gedrängte Höhenlinien und einen schwarzen Kern. Schwache haben nur ein bis zwei äußere Linien. Im Aromaten heißt das:\n\n- kräftig: ***ortho*-Nachbarn** (³J, 7–9 Hz)\n- schwach: ***meta*-Nachbarn** (⁴J, 1–3 Hz)\n\n![Lösung COSY: jedes Signal hat eine eigene Linie](img/struktur-2-n13-lcosy.svg)"
+      },
+      {
+       "titel": "b) Reihenfolge",
+       "text": "Nimm nur die kräftigen Punkte. 2 (7,83) und 4 (6,98) haben je **einen** kräftigen Partner, sie sind die Enden. Von 2 zu 5 (2–5), von 5 zu 3 (3–5), von 3 zu 4 (3–4). Reihe: **2 – 5 – 3 – 4**."
+      },
+      {
+       "titel": "b) Probe mit den schwachen Punkten",
+       "text": "*meta*-Nachbarn stehen zwei Plätze auseinander. In der Reihe 2 – 5 – 3 – 4 sind das 2 und 3 sowie 5 und 4. Genau diese beiden Punkte sind schwach: 2–3, 4–5. Passt."
+      },
+      {
+       "titel": "c) Stellung der Reste",
+       "text": "Vier H stehen lückenlos in einer Reihe. Für die beiden Reste bleiben die zwei Plätze daneben, und die liegen **nebeneinander**: ***ortho***. Bei *meta* stünde ein H allein und hätte keinen kräftigen Kreuzpeak."
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "Schwache Punkte wie kräftige behandelt. Dann hat Signal 3 plötzlich drei Nachbarn, und die Reihe geht nicht auf."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Gedrehtes HSQC, zwei H an einem C",
+     "aufgabe": "HSQC einer Verbindung C₆H₁₂O₃ in CDCl₃. Das Bild ist gedreht wie in den Klausuren 22/23 und 23/24: ¹³C waagerecht, ¹H senkrecht.\n\n![H,C-HSQC, Konturplot](img/struktur-2-n17-ahsqc.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-n17-ahsqcz.svg)\n\nDas DEPT zeigt B, E und F nach oben, C und D nach unten.\n\na) Ordne jedem ¹H-Signal sein C zu.\n\nb) Welche zwei ¹H-Signale sitzen am selben C, und was bedeutet das?\n\nc) Welches ¹H-Signal hat keinen Punkt?\n\nRichtzeit 5 min. Werte gerundet, Spektrum modelliert.",
+     "ergebnis": "a) 1–B, 2–C, 4–D, 5–D, 6–F, 7–E. b) 4 und 5 an D: ein CH₂ mit zwei verschiedenen H. c) Signal 3 (OH)",
+     "loesung": [
+      {
+       "titel": "a) Richtung klären",
+       "text": "Such zuerst die Achsen. Unten stehen Buchstaben, dort ist das **¹³C**. Links stehen Zahlen, dort ist das **¹H**. Vom Punkt gehst du also nach unten zum C und nach links zum H."
+      },
+      {
+       "titel": "a) Liste",
+       "text": "**HSQC:** 1–B, 2–C, 4–D, 5–D, 6–F, 7–E. Ohne Kreuzpeak: ¹H-Signal 3.\n\nDie Signale 1 und 2 liegen nur 0,03 ppm auseinander. In der Übersicht sieht man zwei Punkte fast auf gleicher Höhe, aber in verschiedenen Spalten. Der Ausschnitt zeigt sicher: 1 gehört zu B, 2 zu C. Genauso trennt er 6 (F) und 7 (E)."
+      },
+      {
+       "titel": "b) Zwei Punkte in einer Spalte",
+       "text": "Über D (42,8) liegen **zwei** Punkte, bei 4 (2,49) und 5 (2,41). Ein C mit zwei verschiedenen H, im DEPT nach unten: ein **CH₂ mit zwei diastereotopen H**. Es bleibt **ein** C, nicht zwei. So etwas sieht man neben einem Chiralitätszentrum oder beim =CH₂."
+      },
+      {
+       "titel": "c) Signal ohne Punkt",
+       "text": "3 (3,00) taucht im HSQC nicht auf. Dieses H sitzt nicht an C, sondern an O oder N. Mit den O in der Formel ist es ein **OH**."
+      },
+      {
+       "titel": "Merken",
+       "text": "HSQC = Adressliste. Ein Punkt sagt: Dieses H sitzt **direkt** an diesem C. Mit den Nachbarn hat das nichts zu tun, dafür sind COSY und HMBC da."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "HMBC mit Störpunkten (¹J-Rest)",
+     "aufgabe": "HMBC einer Verbindung C₇H₁₂O₃ in CDCl₃. A und B sind zwei C=O (A ein Keton, B ein Ester). D und F sind CH₂, E ist ein CH₃, G das CH₃ einer Ethylgruppe.\n\n![H,C-HMBC, Konturplot](img/struktur-2-n08-ahmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-n08-ahmbcz.svg)\n\nDas HSQC gibt 1–C, 2–D, 3–F, 4–E, 5–G.\n\na) Lies alle Kreuzpeaks ab.\n\nb) Zwei Punkte sind Störungen. Welche, und woran erkennst du sie?\n\nc) Welcher einzelne Punkt zeigt, welches CH₂ neben dem Keton sitzt?\n\nRichtzeit 7 min. Werte gerundet, Spektrum modelliert.",
+     "ergebnis": "b) Die zwei Punkte links und rechts von Signal 4 in Zeile E (¹J-Rest). c) 4 → D: D sitzt neben dem Keton",
+     "loesung": [
+      {
+       "titel": "a) Reihenfolge beim Ablesen",
+       "text": "Geh Spalte für Spalte vor, also je ¹H-Signal von oben nach unten, und schreib die Buchstaben auf. Lies zuerst in der Übersicht, dann im Ausschnitt: Die Zeilen D, E und F liegen dort weit genug auseinander."
+      },
+      {
+       "titel": "a) Liste",
+       "text": "**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (4,13) | B, G |\n| 2 (2,75) | A, B, E, F |\n| 3 (2,57) | A, B, D |\n| 4 (2,19) | A, D (dazu ¹J-Rest in Zeile E) |\n| 5 (1,25) | C |\n\n![Lösung HMBC: jedes Signal hat eine eigene Linie](img/struktur-2-n08-lhmbc.svg)"
+      },
+      {
+       "titel": "b) Störpunkte",
+       "text": "In der Zeile E (29,9) stehen im Ausschnitt zwei kleinere Punkte **links und rechts** von Signal 4 (2,19), gleich weit von ihm entfernt. E ist das **eigene** C von Signal 4 (HSQC). Das ist ein Rest der direkten Kopplung ¹J und keine Verknüpfung. Prüfe immer beides: eigenes C **und** symmetrisch um das Signal."
+      },
+      {
+       "titel": "c) Der entscheidende Punkt",
+       "text": "4 (2,19) → A (206,7) und D (37,9): Das CH₃ hängt am Keton und sieht über drei Bindungen (H–C–C(=O)–**C**) das CH₂ auf der anderen Seite. Also sitzt D (37,9) neben dem Keton, F (28,0) neben dem Ester.\n\nDie Signale 2 und 3 helfen nicht: Beide sehen **beide** C=O."
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "Die Störpunkte als Verknüpfung aufgeschrieben. In der Klausur 21/22 standen sie ohne jeden Hinweis im Bild."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "HMBC-Ausschnitt: sechs C auf 10 ppm",
+     "aufgabe": "HMBC, Aromatenbereich. Der Ring trägt drei Reste, jedes Signal steht für 1 H. C und F sind nur 3 ppm auseinander, dazwischen liegen D und E.\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-a06-ahmbcz.svg)\n\nAus dem HSQC weißt du: 1–D, 2–G, 3–E. B, C und F tragen kein H.\n\na) Welche C sieht jedes der drei H?\n\nb) Eine Zeile bleibt leer. Welche, und warum ist das kein Fehler?\n\nc) H 3 hat einen kräftigen Punkt bei F, aber keinen bei G. Wo steht F im Ring, von H 3 aus gesehen?\n\nRichtzeit 6 min. Werte gerundet, Spektrum modelliert.",
+     "ergebnis": "a) 1: B, G · 2: B, D · 3: C, F. b) E bleibt leer. c) F liegt zwei Plätze neben H 3 (³J)",
+     "loesung": [
+      {
+       "titel": "a) Zeilen trennen",
+       "text": "Leg auf dem Papier ein Lineal an, auf dem Handy vergrößere und folge der Zeile bis zum linken Rand. E (130,5) und F (130,0) liegen 0,5 ppm auseinander: Der Punkt unter Signal 3 sitzt auf der **oberen** der beiden Linien, also F."
+      },
+      {
+       "titel": "a) Liste",
+       "text": "**HMBC** (nur der Ausschnitt):\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (8,12) | B, G |\n| 2 (7,87) | B, D |\n| 3 (7,53) | C, F |"
+      },
+      {
+       "titel": "b) Die leere Zeile",
+       "text": "E (130,5) wird von keinem H getroffen. E ist das C, das H 3 selbst trägt. Seine *ortho*-Nachbarin H 2 sieht es nur über ²J (sehr schwach), und H 1 steht *para* dazu, das wären vier Bindungen. Ein leeres C ist also nichts Ungewöhnliches."
+      },
+      {
+       "titel": "c) Entfernung zählen",
+       "text": "Im Aromaten bedeutet ein kräftiger Punkt ³J, also **zwei Plätze weiter**: H–C–C–**C**. Von H 3 aus liegen genau zwei C so: F auf der einen Seite und C auf der anderen. G ist das direkte Nachbar-C (²J), deshalb fehlt dort der Punkt."
+      },
+      {
+       "titel": "Ganzes Bild",
+       "text": "Es ist 3,4-Dichlorbenzoesäuremethylester: F trägt den Ester, B und C die beiden Cl.\n\n![Strukturformel mit Zuordnung](img/struktur-2-a06-ganz.svg)"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Fremde Ableseliste prüfen",
+     "aufgabe": "Ein Kommilitone hat das HMBC einer Verbindung C₈H₈O₃ (DMSO-d₆) abgelesen. Signal 1 ist ein breites OH. Aus dem HSQC kennt ihr 2–A, 3–E, 4–G, 5–F, 6–H.\n\n![H,C-HMBC, Konturplot](img/struktur-2-n14-ahmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-n14-ahmbcz.svg)\n\nWelche Einträge sind **falsch** abgelesen? (Mehrere möglich)\n\nRichtzeit 5 min. Werte gerundet, Spektrum modelliert.",
+     "ergebnis": "Falsch sind die Einträge zu Signal 3 (richtig: A, B, G) und zu Signal 6 (nur C)",
+     "loesung": [
+      {
+       "titel": "Signal 3 prüfen",
+       "text": "Im Ausschnitt liegt der Punkt unter Signal 3 bei etwa 153 ppm, also auf der Linie **B**, nicht C. In der Übersicht liegen B und C nur wenige Pixel auseinander, daher der Fehler. Richtig: 3 (7,42) → A (191,0), B (153,1) und G (110,8)."
+      },
+      {
+       "titel": "Signal 6 prüfen",
+       "text": "In der Zeile H stehen zwei Punkte links und rechts von 6 (3,84). H ist das **eigene** C des OCH₃: ein ¹J-Rest, keine Verknüpfung. Richtig ist nur 6 (3,84) → C (148,2)."
+      },
+      {
+       "titel": "Die übrigen Einträge stimmen",
+       "text": "**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 2 (9,77) | D, E, G |\n| 3 (7,42) | A, B, G |\n| 4 (7,39) | A, B, E |\n| 5 (6,96) | C, D |\n| 6 (3,84) | C (dazu ¹J-Rest in Zeile H) |\n\nSignal 1 hat keinen Punkt, weil das OH breit ist. Das ist normal.\n\n![Lösung HMBC: jedes Signal hat eine eigene Linie](img/struktur-2-n14-lhmbc.svg)"
+      },
+      {
+       "titel": "Was hätte der Fehler gekostet?",
+       "text": "Aus „3 sieht C“ folgt, dass das C mit dem OCH₃ gegenüber dem CHO liegt. Damit wären OH und OCH₃ vertauscht: falsches Isomer. **Ein** verrutschter Punkt kann also die ganze Struktur kosten."
+      },
+      {
+       "titel": "Merken",
+       "text": "Kreuzpeaks, die über ein Isomer entscheiden, liest du zweimal: einmal in der Übersicht, einmal im Ausschnitt."
+      }
+     ],
+     "auswahl": [
+      "Signal 1: kein Punkt",
+      "Signal 2: D, E, G",
+      "Signal 3: A, C, G",
+      "Signal 4: A, B, E",
+      "Signal 5: C, D",
+      "Signal 6: C, H"
+     ],
+     "richtig": [
+      2,
+      5
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Umkehr: Punkte aus der Struktur vorhersagen",
+     "aufgabe": "Hier ist die Struktur mit allen Nummern gegeben. Sag voraus, wo in den 2D-Spektren Punkte liegen.\n\n![Strukturformel mit Zuordnung](img/struktur-2-n05-struktur.svg)\n\na) COSY: welche Paare?\n\nb) HSQC: welche Paare? Welches Signal fehlt?\n\nc) HMBC: Welche C sieht jedes H? Nimm im Ring nur ³J, sonst ²J und ³J.\n\nZeichne dir für das HMBC ein leeres Raster (oben 1–5, links A–G von unten nach oben) und trag die Punkte ein. Richtzeit 8 min.",
+     "ergebnis": "a) 1–2, 3–5. b) 1–C, 2–E, 3–F, 5–G, Signal 4 fehlt. c) 1: A, B, C · 2: D, E · 3: A, G · 5: F",
+     "loesung": [
+      {
+       "titel": "a) COSY",
+       "text": "**COSY:** 1–2, 3–5. Punkte auf der Diagonalen zählen nicht.\n\n1 und 2 sind *ortho*-Nachbarn im Ring, 3 und 5 bilden die Ethylgruppe. Das NH₂ (4) ist in CDCl₃ breit und zeigt keinen Punkt."
+      },
+      {
+       "titel": "b) HSQC",
+       "text": "**HSQC:** 1–C, 2–E, 3–F, 5–G. Ohne Kreuzpeak: ¹H-Signal 4.\n\nDas NH₂ sitzt nicht an C."
+      },
+      {
+       "titel": "c) HMBC zählen",
+       "text": "Zähl vom H aus die Bindungen.\n\n- 1 (7,85): H–C–C–**C** nach beiden Seiten: B (gegenüber) und das gleiche C auf der anderen Ringseite (C). Dazu über den Ester-Platz hinweg das C=O A.\n- 2 (6,63): D gegenüber und das gleiche C auf der anderen Ringseite (E).\n- 3 (4,31): G (²J) und über das O hinweg A (³J).\n- 5 (1,36): F (²J). Bis A wären es vier Bindungen, also kein Punkt."
+      },
+      {
+       "titel": "c) Liste und Bild",
+       "text": "**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (7,85) | A, B, C |\n| 2 (6,63) | D, E |\n| 3 (4,31) | A, G |\n| 5 (1,36) | F |\n\nSo sieht das im Spektrum aus:\n\n![H,C-HMBC, Konturplot](img/struktur-2-n05-ahmbc.svg)\n\n![Lösung HMBC: jedes Signal hat eine eigene Linie](img/struktur-2-n05-lhmbc.svg)"
+      },
+      {
+       "titel": "Wozu die Umkehr?",
+       "text": "Genau diese Probe machst du am Ende jeder Strukturaufgabe: Aus deiner fertigen Struktur folgt, welche Punkte da sein **müssen**. Fehlt ein ³J-Punkt oder gibt es einen zu viel, stimmt die Struktur nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Enges Spinsystem mit zwei CH₂",
+     "aufgabe": "Eine Ringverbindung C₁₀H₁₄O in CDCl₃, 600 MHz. Fünf Signale liegen zwischen 2,2 und 2,8 ppm.\n\n![H,H-COSY, Konturplot](img/struktur-2-n23-acosy.svg)\n\n![H,H-COSY, Ausschnitt](img/struktur-2-n23-acosyz.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-n23-ahsqcz.svg)\n\na) Lies alle COSY-Kreuzpeaks ab.\n\nb) Welche Paare sitzen laut HSQC am selben C? Was sagt ihr COSY-Punkt dann aus?\n\nc) Wie lautet die Kette, wenn du bei Signal 1 anfängst?\n\nRichtzeit 10 min. Werte gerundet, Spektrum modelliert, Fernkopplungen sind weggelassen.",
+     "ergebnis": "b) 5/7 an F und 6/8 an H: geminale Paare. c) CH(1) – CH₂(6/8) – CH(4) – CH₂(5/7)",
+     "loesung": [
+      {
+       "titel": "a) Liste",
+       "text": "**COSY:** 1–6, 1–8, 2–3, 4–5, 4–6, 4–7, 4–8, 5–7, 6–8. Punkte auf der Diagonalen zählen nicht.\n\nIm Ausschnitt gehst du Zeile für Zeile vor. Signal 4 hat vier Partner, das ist der volle Streifen.\n\n![Lösung COSY: jedes Signal hat eine eigene Linie](img/struktur-2-n23-lcosy.svg)"
+      },
+      {
+       "titel": "b) Paare am selben C",
+       "text": "**HSQC:** im Ausschnitt 4–G, 5–F, 7–F, 6–H, 8–H. In den Zeilen F und H stehen je **zwei** Punkte: zwei CH₂ mit verschiedenen H. Die Kreuzpeaks 5–7 und 6–8 sind also **geminale** Kopplungen (²J, beide H am selben C). Sie sagen nichts über Nachbar-C. Genauso 2–3: die beiden H eines =CH₂."
+      },
+      {
+       "titel": "c) Kette",
+       "text": "Streich die geminalen Punkte. Übrig bleiben 1–6, 1–8 und 4–5, 4–6, 4–7, 4–8. Fasse 6/8 und 5/7 je zu einem CH₂ zusammen:\n\n**CH(1) – CH₂(6/8) – CH(4) – CH₂(5/7)**\n\nDas CH₂(5/7) koppelt nur mit 4. Dahinter muss ein C ohne H kommen."
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "Ohne HSQC angefangen. Dann sieht es aus, als lägen fünf CH durcheinander. Reihenfolge immer: **erst HSQC, dann COSY**. Das HSQC sagt dir, welche COSY-Punkte geminal sind."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MSA16",
+   "titel": "Aufklärung nur aus Spektren",
+   "gruppe": "Strukturaufklärung",
+   "info": "Form der Klausur · 11–15,5 P",
+   "rezept": "MSR15",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Einstieg ins Ablesen: Ester ohne Aromat",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (5,5 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (5,5 P).\n\n**Summenformel C₇H₁₄O₂**, gemessen in CDCl₃\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 20 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p01-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p01-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p01-c.svg)\n\n![Ausschnitte aus ¹³C- und DEPT-Spektrum](img/struktur-2-p01-cz.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p01-cosy.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p01-hsqc.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-p01-hsqcz.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p01-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p01-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**Propansäure-(2-methylpropyl)ester**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p01-struktur.svg)\n\nStruktur 5,5 P, Zuordnung 5,5 P (11 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 3,86 | 2,0 | d, J = 6,7 Hz |\n| 2 | 2,34 | 2,0 | q, J = 7,6 Hz |\n| 3 | 1,93 | 1,0 | Multiplett (m) |\n| 4 | 1,15 | 3,0 | t, J = 7,6 Hz |\n| 5 | 0,94 | 6,0 | d, J = 6,7 Hz |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 174,5 | fehlt |\n| B | 70,4 | nach unten |\n| C | 27,8 | nach oben |\n| D | 27,6 | nach unten |\n| E | 19,1 | nach oben |\n| F | 9,2 | nach oben |"
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 1–3, 2–4, 3–5. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p01-lcosy.svg)\n\n**HSQC:** 1–B, 2–D, 3–C, 4–F, 5–E.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (3,86) | A, C, E |\n| 2 (2,34) | A, F |\n| 3 (1,93) | B, E |\n| 4 (1,15) | A, D |\n| 5 (0,94) | B, C, E |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p01-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\n**Zwei ¹³C dicht beieinander:** C (27,8) und D (27,6) liegen nur 0,2 ppm auseinander. In der Übersicht sind sie ein Strich. Im Ausschnitt trennt sie das DEPT: C nach oben, D nach unten.\n\nIm HSQC liegen die Punkte unter Signal 2 und 3 fast auf gleicher Höhe. Im Ausschnitt siehst du: Signal 3 trifft die Linie C, Signal 2 die Linie D.\n\nAlle Punkte auf der Diagonalen des COSY gehören zu den Signalen selbst und zählen nicht."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 7 + 2 - 14}{2} = \\mathbf{1} \\end{aligned}$$\n\n1 DBÄ: eine C=O, eine C=C oder ein Ring. Das Signal bei 174,5 ppm ist ein C=O im Esterbereich, damit ist sie vergeben."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 174,5 | C=O im Ester |\n| 1 · 3,86 | 2 H, d, 6,7 Hz | B · 70,4 | CH₂ am O |\n| 3 · 1,93 | 1 H, m | C · 27,8 | CH in der Kette |\n| 2 · 2,34 | 2 H, q, 7,6 Hz | D · 27,6 | CH₂ neben C=O |\n| 5 · 0,94 | 6 H, d, 6,7 Hz | E · 19,1 | 2 × CH₃, gleich |\n| 4 · 1,15 | 3 H, t, 7,6 Hz | F · 9,2 | CH₃ der Ethylgruppe |\n\n5 (0,94) hat 6 H in **einem** Dublett: zwei gleiche CH₃ an einem CH, ein verzweigtes Kettenende. 1 (3,86) ist ein Dublett mit 2 H: ein O–CH₂ mit genau **einem** Nachbar-H."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 6 Signale für 7 C. E steht für 2 gleiche C (6 H, je 3 H pro C). Summe: 1 + 1 + 1 + 1 + 2 + 1 = 7. Stimmt.\n\n**H:** am C 2 + 2 + 1 + 3 + 6 = 14. Zusammen 14 von 14.\n\n2 O und kein austauschbares H: Ester –CO–O–."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 1–3, 3–5, 2–4.\n\n- **O–CH₂(1)–CH(3)(CH₃)₂(5)**: eine Kette. Signal 3 hat 2 + 6 = 8 Nachbar-H und ist deshalb ein Multiplett.\n- **CH₂(2)–CH₃(4)**: Quartett und Triplett mit 7,6 Hz, eine Ethylgruppe."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 1 (3,86) → A (174,5): Das OCH₂ sieht das Ester-C über das O hinweg. Die verzweigte Kette hängt am **O**.\n2. 2 (2,34) → A (174,5) und 4 (1,15) → A (174,5): Die Ethylgruppe sitzt auf der anderen Seite, direkt am C=O.\n3. 5 (0,94) → B (70,4) und C (27,8): Die CH₃ sehen CH und OCH₂. Das bestätigt –O–CH₂–CH(CH₃)₂."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₇H₁₄O₂ und DBÄ 1 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **2-Methylpropansäurepropylester** (Verzweigung am C=O, Propyl am O) hat dieselbe Formel. Dort wäre das OCH₂ ein **Triplett**, und das CH läge als Septett bei etwa 2,5 ppm. Hier ist das OCH₂ ein Dublett.\n\n**Typischer Fehler:** C und D vertauscht oder gar nicht bemerkt, dass es zwei Signale sind. Zähl zuerst die ¹³C-Signale: 7 C in der Formel, davon 2 gleiche CH₃, also müssen es 6 sein.\n\n**So kommen die Punkte:** Struktur 5,5 P, dazu 0,5 P je richtig zugeordnetem Signal (5 ¹H + 6 ¹³C = 5,5 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Zwei fast gleiche ¹³C mit DEPT trennen, COSY-Ketten, HMBC über das O."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "para-Ring mit zwei C=O (Form 21/22)",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (8 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (5,5 P).\n\n**Summenformel C₉H₈O₃**, gemessen in CDCl₃\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p02-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p02-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p02-c.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p02-cosy.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p02-hsqc.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-p02-hsqcz.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p02-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p02-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte zu sehen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**4-Formylbenzoesäuremethylester**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p02-struktur.svg)\n\nStruktur 8 P, Zuordnung 5,5 P (11 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 10,10 | 1,0 | Singulett |\n| 2 | 8,20 | 2,0 | d, J = 8,3 Hz |\n| 3 | 7,95 | 2,0 | d, J = 8,3 Hz |\n| 4 | 3,96 | 3,0 | Singulett |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 191,6 | nach oben |\n| B | 166,1 | fehlt |\n| C | 139,1 | fehlt |\n| D | 135,1 | fehlt |\n| E | 130,2 | nach oben |\n| F | 129,5 | nach oben |\n| G | 52,6 | nach oben |"
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 2–3. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p02-lcosy.svg)\n\n**HSQC:** 1–A, 2–E, 3–F, 4–G.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (10,10) | C, F |\n| 2 (8,20) | B, C, E |\n| 3 (7,95) | A, D, F |\n| 4 (3,96) | B |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p02-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\n**Ausschnitt nötig:** E (130,2) und F (129,5) fallen in der Übersicht zusammen. Im HSQC-Ausschnitt trifft Signal 2 die Linie E und Signal 3 die Linie F.\n\nIm HMBC haben die Signale 2 und 3 je einen Punkt in der Zeile des **eigenen** C. Das ist keine Störung: Beim *para*-Ring sieht das H das gleiche C auf der anderen Ringseite (³J).\n\nDas CHO-H liegt bei 10,10 ppm ganz links am Rand. Sein Punkt bei C und der bei F sind leicht zu übersehen."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 9 + 2 - 8}{2} = \\mathbf{6} \\end{aligned}$$\n\n6 DBÄ: Benzolring (4) und zwei weitere. Zwei Signale liegen über 160 ppm: **zwei C=O**. Damit ist alles vergeben."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| 1 · 10,10 | 1 H, s | A · 191,6 | CHO, Aldehyd |\n| – | – | B · 166,1 | C=O im Ester |\n| – | – | C · 139,1 | Ring-C ohne H |\n| – | – | D · 135,1 | Ring-C ohne H |\n| 2 · 8,20 | 2 H, d, 8,3 Hz | E · 130,2 | 2 × CH im Ring |\n| 3 · 7,95 | 2 H, d, 8,3 Hz | F · 129,5 | 2 × CH im Ring |\n| 4 · 3,96 | 3 H, s | G · 52,6 | OCH₃ |\n\nA (191,6) zeigt im DEPT nach oben: Am C=O sitzt ein H, also ein **Aldehyd**. B (166,1) fehlt im DEPT und liegt im Esterbereich. 4 (3,96) ist ein Singulett mit 3 H bei 3,96 ppm: **OCH₃**."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 7 Signale für 9 C. E steht für 2 gleiche C (2 H, je 1 H pro C) und F steht für 2 gleiche C (2 H, je 1 H pro C). Summe: 1 + 1 + 1 + 1 + 2 + 2 + 1 = 9. Stimmt.\n\n**H:** am C 1 + 2 + 2 + 3 = 8. Zusammen 8 von 8.\n\n3 O: eines im CHO, zwei im Ester. Kein austauschbares H, also keine Säure."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Einziger Kreuzpeak: 2–3. Zwei Dubletts mit je 2 H und J = 8,3 Hz: ***para*-disubstituierter Ring** mit zwei verschiedenen Resten."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 4 (3,96) → B (166,1): Das OCH₃ hängt am Ester-C. Das ist ein **Methylester**, keine Methoxygruppe am Ring.\n2. 1 (10,10) → C (139,1) und F (129,5): Das CHO-H sieht sein Ring-C und die *ortho*-CH. CHO sitzt an C, daneben stehen die CH mit Signal 3.\n3. 2 (8,20) → B (166,1) und C (139,1) und 3 (7,95) → A (191,6) und D (135,1): Signal 2 steht neben dem Ester und sieht quer durch den Ring das C mit dem CHO. Signal 3 steht neben dem CHO und sieht gegenüber D, das C mit dem Ester.\n\n**Genau hier ging in 21/22 der einzige Punkt verloren:** C und D sind beide Ring-C ohne H. Zuordnen darfst du sie nur über ³J. Das H neben dem Ester sieht das C **gegenüber**, nicht das C nebenan."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₉H₈O₃ und DBÄ 6 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **4-Acetylbenzoesäure** (CH₃–CO– und COOH am Ring) hat dieselbe Formel. Dort läge das CH₃ bei etwa 2,6 und 27 ppm, es gäbe ein Säure-H und kein CHO. **3-Formylbenzoesäuremethylester** (*meta*) hätte vier Ring-CH mit je 1 H.\n\n**Typischer Fehler:** C und D nach „Nähe“ zugeordnet: „Signal 2 steht neben dem Ester und sieht C, also trägt C den Ester.“ Falsch. Im Aromaten zählt ³J, also zwei Plätze weiter.\n\n**So kommen die Punkte:** Struktur 8 P, dazu 0,5 P je richtig zugeordnetem Signal (4 ¹H + 7 ¹³C = 5,5 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** DEPT am C=O, *para*-Muster, ³J im HMBC."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Amin als Salz in DMSO (Form 25/26)",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (5,5 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (8,5 P).\n\n**Summenformel C₉H₁₃NO₂**, gemessen in DMSO-d₆\n\nHinweis: Die Signale 1 und 2 gehören zu austauschbaren H. Du musst sie nur grob zuordnen.\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p03-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p03-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p03-c.svg)\n\n![Ausschnitte aus ¹³C- und DEPT-Spektrum](img/struktur-2-p03-cz.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p03-cosy.svg)\n\n![H,H-COSY, Ausschnitt](img/struktur-2-p03-cosyz.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p03-hsqc.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-p03-hsqcz.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p03-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p03-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte zu sehen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**4-(2-Aminoethyl)-2-methoxyphenol**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p03-struktur.svg)\n\nStruktur 5,5 P, Zuordnung 8,5 P (17 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1/2 | 8,92/8,02 | 4,2 | ein breiter Bereich |\n| 3 | 6,83 | 1,0 | d, J = 1,9 Hz |\n| 4 | 6,73 | 1,0 | d, J = 8,0 Hz |\n| 5 | 6,61 | 1,0 | dd, J = 8,0; 1,9 Hz |\n| 6 | 3,76 | 3,0 | Singulett |\n| 7 | 2,97 | 2,0 | t, J = 7,8 Hz |\n| 8 | 2,77 | 2,0 | t, J = 7,8 Hz |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 147,7 | fehlt |\n| B | 145,4 | fehlt |\n| C | 128,0 | fehlt |\n| D | 120,8 | nach oben |\n| E | 115,5 | nach oben |\n| F | 112,9 | nach oben |\n| G | 55,7 | nach oben |\n| H | 40,2 | nach unten (nur hier sichtbar) |\n| I | 32,6 | nach unten |\n\n- Signal 5 (dd): 1. − 2. Linie = 1,9 Hz, 1. − 3. Linie = 8,0 Hz."
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 3–5 (schwach), 4–5, 7–8. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p03-lcosy.svg)\n\n**HSQC:** 3–F, 4–E, 5–D, 6–G, 7–H, 8–I. Ohne Kreuzpeak: ¹H-Signale 1 und 2.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 3 (6,83) | B, D, I |\n| 4 (6,73) | A, C |\n| 5 (6,61) | B, F, I |\n| 6 (3,76) | A (dazu ¹J-Rest in Zeile G) |\n| 7 (2,97) | C, I |\n| 8 (2,77) | C, D, F, H |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie, Kreuze sind der ¹J-Rest](img/struktur-2-p03-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\n- **COSY-Ausschnitt:** Auf der Diagonalen liegen 3, 4 und 5 selbst. Daneben ein kräftiger Punkt 4–5 und ein schwacher (nur äußere Linien) 3–5.\n- **HSQC-Ausschnitt:** Signal 3 trifft F, 4 trifft E, 5 trifft D. Im ¹H stehen sie in der Reihenfolge 3, 4, 5, im ¹³C genau umgekehrt.\n- **HMBC:** In der Übersicht verschmelzen A und B fast. Im Ausschnitt: Signal 4 trifft **A**, die Signale 3 und 5 treffen **B**.\n- In der Zeile G stehen in der Übersicht zwei kleine Punkte links und rechts von Signal 6: der ¹J-Rest des OCH₃, keine Verknüpfung."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit, N zählt plus 1.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 + n(\\mathrm{N}) - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 9 + 2 + 1 - 13}{2} = \\mathbf{4} \\end{aligned}$$\n\n4 DBÄ: genau ein Benzolring. Kein C=O (nichts über 150 ppm), keine weitere C=C."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 147,7 | Ring-C mit O |\n| – | – | B · 145,4 | Ring-C mit O |\n| – | – | C · 128,0 | Ring-C mit C-Rest |\n| 5 · 6,61 | 1 H, dd, 8,0/1,9 Hz | D · 120,8 | CH im Ring |\n| 4 · 6,73 | 1 H, d, 8,0 Hz | E · 115,5 | CH im Ring |\n| 3 · 6,83 | 1 H, d, 1,9 Hz | F · 112,9 | CH im Ring |\n| 6 · 3,76 | 3 H, s | G · 55,7 | OCH₃ |\n| 7 · 2,97 | 2 H, t, 7,8 Hz | H · 40,2 | CH₂ am N |\n| 8 · 2,77 | 2 H, t, 7,8 Hz | I · 32,6 | CH₂ am Ring |\n| 1/2 · 8,92/8,02 | 4,2 H, breit | kein Punkt | OH und NH₃⁺ |\n\n**Es fehlt ein C:** Die Formel hat 9 C, im ¹³C stehen nur 8 Signale. Das DEPT zeigt das neunte nach unten: H (40,2) verschwindet im Fuß des DMSO-Septetts (39,0 bis 40,0 ppm). DMSO-d₆ trägt kein H und fehlt im DEPT, deshalb taucht H dort auf. Im HSQC gehört Signal 7 (2,97) dazu.\n\nDer Bereich **1/2** ist breit und hat keinen HSQC-Punkt: austauschbare H an O und N."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 9 Signale für 9 C, jedes C hat sein eigenes Signal.\n\n**H:** am C 1 + 1 + 1 + 3 + 2 + 2 = 10. Die Formel hat 13 H, also sind 3 austauschbar.\n\n**Warum 4,2 H statt 3?** Nach der Formel sind 3 H austauschbar: OH und NH₂. Gemessen wurde das **Salz** (Hydrochlorid): Aus NH₂ ist NH₃⁺ geworden, zusammen mit dem OH sind es 4 H. Breite Signale integrieren ungenau, deshalb 4,2. Die angegebene Formel ist die des freien Amins, wie in der Klausur.\n\n2 O: eines im OCH₃ 6 (3,76), eines im OH. Drei Ring-CH und drei Ring-C ohne H: **drei Reste** am Ring."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 4–5, schwach 3–5, 7–8.\n\n- 4 (6,73) d 8,0 Hz, 3 (6,83) d 1,9 Hz, 5 (6,61) dd 8,0/1,9 Hz: das **1,2,4-Muster**. 4 und 5 sind *ortho*-Nachbarn, 3 steht allein zwischen zwei Resten.\n- **CH₂(7)–CH₂(8)**: zwei Tripletts mit gleichem J."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 8 (2,77) → C (128,0), D (120,8) und F (112,9): Das CH₂ bei 2,77 sieht das Ring-C C und **beide** Nachbar-CH. Die Kette sitzt an C, zwischen H 3 und H 5. Das andere CH₂ (40,2 ppm) trägt dann das N.\n2. 6 (3,76) → A (147,7): Das OCH₃ hängt an A. Also trägt B das OH.\n3. 3 (6,83) → B (145,4) und 5 (6,61) → B (145,4), aber 4 (6,73) → A (147,7): B liegt der Kette gegenüber (*para*), H 3 und H 5 sehen es beide über ³J. A liegt neben H 3 (*meta* zur Kette)."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₉H₁₃NO₂ und DBÄ 4 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **5-(2-Aminoethyl)-2-methoxyphenol** (OH und OCH₃ getauscht) hat dasselbe ¹H-Muster. Dort läge das C mit dem OCH₃ *para* zur Kette und würde von H 3 und H 5 gesehen. 5 (6,61) → A (147,7) fehlt, also ausgeschlossen.\n\n**Typischer Fehler:** An der Formel zweifeln, weil 4,2 H nicht zu 3 passen, oder A und B raten. „1/2 = OH und NH₂“ genügt für die 2 × 0,5 P. Für A und B brauchst du 6 (3,76) → A (147,7).\n\n**So kommen die Punkte:** Struktur 5,5 P, dazu 0,5 P je richtig zugeordnetem Signal (8 ¹H + 9 ¹³C = 8,5 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Salzform und Austausch, C unter dem Lösungsmittel, 1,2,4-Muster, ³J im Aromaten: alles, was 25/26 in einer Aufgabe steckte."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "ortho-Ring, viel Wasser, gedrehte Karten",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (6 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (8 P).\n\n**Summenformel C₉H₁₂O₂**, gemessen in DMSO-d₆\n\nAchtung: In der Probe ist Wasser. Sein Signal hat keine Nummer.\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (600 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p04-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p04-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p04-c.svg)\n\n![Ausschnitte aus ¹³C- und DEPT-Spektrum](img/struktur-2-p04-cz.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p04-cosy.svg)\n\n![H,H-COSY, Ausschnitt](img/struktur-2-p04-cosyz.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot, ¹³C waagerecht](img/struktur-2-p04-hsqc.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-p04-hsqcz.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot, ¹³C waagerecht](img/struktur-2-p04-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p04-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte zu sehen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**2-(2-Methoxyphenyl)ethan-1-ol**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p04-struktur.svg)\n\nStruktur 6 P, Zuordnung 8 P (16 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 7,17 | 1,0 | t, J = 7,8 Hz |\n| 2 | 7,12 | 1,0 | d, J = 7,4 Hz |\n| 3 | 6,92 | 1,0 | d, J = 8,1 Hz |\n| 4 | 6,85 | 1,0 | t, J = 7,5 Hz |\n| 5 | 3,76 | 3,0 | Singulett |\n| 6 | 3,53 | 2,0 | t, J = 7,2 Hz |\n| 7 | 2,69 | 2,0 | t, J = 7,2 Hz |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 157,3 | fehlt |\n| B | 130,4 | nach oben |\n| C | 127,4 | nach oben |\n| D | 127,2 | fehlt |\n| E | 120,2 | nach oben |\n| F | 110,7 | nach oben |\n| G | 60,7 | nach unten |\n| H | 55,3 | nach oben |\n| I | 33,8 | nach unten |"
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 1–3, 1–4, 2–4, 6–7. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p04-lcosy.svg)\n\n**HSQC:** 1–C, 2–B, 3–F, 4–E, 5–H, 6–G, 7–I.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (7,17) | A, B |\n| 2 (7,12) | A, C, I |\n| 3 (6,92) | D, E |\n| 4 (6,85) | D, F |\n| 5 (3,76) | A |\n| 6 (3,53) | D, I |\n| 7 (2,69) | A, B, D, G |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p04-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\n**Gedrehte Karten (wie 22/23):** Hier liegt das ¹³C waagerecht und das ¹H senkrecht. Geh vom Punkt nach **links** zum ¹H und nach **unten** zum ¹³C.\n\nC (127,4) und D (127,2) liegen 0,2 ppm auseinander. Das DEPT zeigt nur C: C ist ein CH, D ein C ohne H. Im HMBC-Ausschnitt helfen die gestrichelten Linien: Signal 2 trifft **C**, die Signale 3, 4, 6 und 7 treffen **D**.\n\nGanz rechts die Spalte A (157,3): Sie wird von 1, 2 und 7 getroffen, dazu in der Übersicht von 5 (OCH₃).\n\nDer Riese bei 3,36 ppm mit dem Integral 12,6 ist **Wasser**."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 9 + 2 - 12}{2} = \\mathbf{4} \\end{aligned}$$\n\n4 DBÄ: genau ein Benzolring. Kein C=O (Ring-C–O bei 157 ppm), kein zweiter Ring."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 157,3 | Ring-C mit O |\n| 2 · 7,12 | 1 H, d, 7,4 Hz | B · 130,4 | CH im Ring |\n| 1 · 7,17 | 1 H, t, 7,8 Hz | C · 127,4 | CH im Ring |\n| – | – | D · 127,2 | Ring-C mit C-Rest |\n| 4 · 6,85 | 1 H, t, 7,5 Hz | E · 120,2 | CH im Ring |\n| 3 · 6,92 | 1 H, d, 8,1 Hz | F · 110,7 | CH im Ring, neben C–O |\n| 6 · 3,53 | 2 H, t, 7,2 Hz | G · 60,7 | CH₂ am O |\n| 5 · 3,76 | 3 H, s | H · 55,3 | OCH₃ |\n| 7 · 2,69 | 2 H, t, 7,2 Hz | I · 33,8 | CH₂ am Ring |\n\n**Vier Ring-CH mit je 1 H** und zwei Ring-C ohne H: zwei verschiedene Reste, nicht *para*. Die Formen entscheiden: 1 (7,17) und 4 (6,85) haben **zwei** große J (t), 2 (7,12) und 3 (6,92) nur eines (d). Vier H in einer Reihe, also ***ortho***. Bei *meta* gäbe es ein H ganz ohne großes J.\n\nDie kleinen *meta*-Kopplungen sind hier nicht aufgelöst, genau wie 22/23."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 9 Signale für 9 C, jedes C hat sein eigenes Signal.\n\n**H:** 1 + 1 + 1 + 1 + 3 + 2 + 2 = 11 von 12. **Ein H fehlt im Spektrum.**\n\n2 O: eines steckt im OCH₃ 5 (3,76), eines ist übrig. Dazu das fehlende H: ein **OH**. Sein Signal verschwindet unter dem Wasser, weil OH und H₂O schnell H austauschen. Schreib es an die Struktur: „OH, unter H₂O“. Eine Nummer gibt es dafür nicht, also kostet es auch keine Punkte."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 1–3, 1–4, 2–4, 6–7.\n\n- Ring: **2 – 4 – 1 – 3**. Das ist die Reihenfolge der vier H. 2 und 3 sind die Enden (Dubletts), 4 und 1 liegen innen (Tripletts).\n- **CH₂(6)–CH₂(7)**. Das OCH₃ 5 (3,76) hat keinen Partner."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 7 (2,69) → A (157,3), B (130,4) und D (127,2): Das CH₂ bei 2,69 sieht **drei** Ring-C: sein eigenes (D) und die beiden daneben. Eines davon ist das CH B, das andere ist A, das C mit dem O. **Kette und O sitzen *ortho* zueinander.**\n2. 5 (3,76) → A (157,3): Das OCH₃ hängt an A, also am Ring.\n3. 2 (7,12) → I (33,8): H 2 sieht das CH₂ über ³J und steht direkt neben der Kette. Damit liegt der Ring fest: D (Kette) – B (2) – E (4) – C (1) – F (3) – A (OCH₃).\n\nProbe mit „zwei Plätze weiter“: 1 (7,17) → A (157,3) und B (130,4), 4 (6,85) → D (127,2) und F (110,7) und 3 (6,92) → D (127,2) und E (120,2). Alles passt."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₉H₁₂O₂ und DBÄ 4 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **2-(2-Methoxyethyl)phenol** (OCH₃ an der Kette, OH am Ring) hat dieselbe Formel. Dort sähe das OCH₃ das CH₂ bei etwa 72 ppm statt ein Ring-C. Hier gilt 5 (3,76) → A (157,3). **2-(4-Methoxyphenyl)ethanol** hätte nur zwei Ring-CH-Signale mit je 2 H.\n\n**Typischer Fehler:** Das Wasser in die H-Summe gezählt oder als OH beschriftet. Zweiter Klassiker: C und D vertauscht, weil sie in der Übersicht ein Punkt sind.\n\n**So kommen die Punkte:** Struktur 6 P, dazu 0,5 P je richtig zugeordnetem Signal (7 ¹H + 9 ¹³C = 8 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** *ortho*-Muster, Wasser in DMSO, ³J im Aromaten, gedrehte Achsen: die Aufgabe 22/23 in neuer Form."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Vinyl, gekoppeltes ¹³C, kein HMBC (23/24)",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (7 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (7 P).\n\n**Summenformel C₇H₁₂O₂**, gemessen in CDCl₃\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (600 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p05-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p05-hz.svg)\n\n**2. ¹³C{¹H}-NMR und gekoppeltes ¹³C-NMR**\n\n![¹³C-NMR-Spektrum, darunter das gekoppelte ¹³C-Spektrum](img/struktur-2-p05-c.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p05-cosy.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot, ¹³C waagerecht](img/struktur-2-p05-hsqc.svg)\n\nEin HMBC wurde nicht gemessen. Es geht auch ohne.\n\nWerte gerundet, Spektren modelliert. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**Pentansäurevinylester**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p05-struktur.svg)\n\nStruktur 7 P, Zuordnung 7 P (14 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, gekoppeltes ¹³C",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 7,29 | 1,0 | dd, J = 14,0; 6,3 Hz |\n| 2 | 4,88 | 1,0 | dd, J = 14,0; 1,5 Hz |\n| 3 | 4,56 | 1,0 | dd, J = 6,3; 1,5 Hz |\n| 4 | 2,39 | 2,0 | t, J = 7,5 Hz |\n| 5 | 1,65 | 2,0 | quint, J = 7,5 Hz |\n| 6 | 1,37 | 2,0 | sext, J = 7,4 Hz |\n| 7 | 0,93 | 3,0 | t, J = 7,4 Hz |\n\n**¹³C** und gekoppeltes ¹³C:\n\n| ¹³C | δ in ppm | gekoppeltes ¹³C |\n|---|---|---|\n| A | 170,9 | 1 Linie |\n| B | 141,3 | 2 Linien |\n| C | 97,5 | 3 Linien |\n| D | 33,7 | 3 Linien |\n| E | 26,7 | 3 Linien |\n| F | 22,3 | 3 Linien |\n| G | 13,8 | 4 Linien |\n\n- Signal 1 (dd): 1. − 2. Linie = 6,3 Hz, 1. − 3. Linie = 14,0 Hz.\n- Signal 2 (dd): 1. − 2. Linie = 1,5 Hz, 1. − 3. Linie = 14,0 Hz.\n- Signal 3 (dd): 1. − 2. Linie = 1,5 Hz, 1. − 3. Linie = 6,3 Hz."
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC",
+       "text": "**COSY:** 1–2, 1–3, 2–3, 4–5, 5–6, 6–7. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p05-lcosy.svg)\n\n**HSQC:** 1–B, 2–C, 3–C, 4–D, 5–E, 6–F, 7–G.\n\nEin HMBC gibt es in dieser Aufgabe nicht.\n\n**Darauf kam es beim Ablesen an**\n\n**Gekoppeltes ¹³C:** Zähl je Buchstabe die Linien. 1 = C ohne H, 2 = CH, 3 = CH₂, 4 = CH₃.\n\n**HSQC gedreht (wie 23/24):** vom Punkt nach unten zum ¹³C, nach links zum ¹H. In der Spalte C stehen **zwei** Punkte, bei 2 und 3: zwei verschiedene H an einem C.\n\n**COSY:** drei Punkte zwischen 1, 2 und 3, dazu eine Treppe 4–5–6–7 rechts oben. Der Punkt 2–3 liegt dicht neben der Diagonalen.\n\nDas Restsignal CHCl₃ (7,26) liegt unter Signal 1 und ist deshalb nicht einzeln zu sehen."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 7 + 2 - 12}{2} = \\mathbf{2} \\end{aligned}$$\n\n2 DBÄ: ein C=O (170,9 ppm) und eine C=C (141,3 und 97,5 ppm). Kein Ring."
+      },
+      {
+       "titel": "2. Bausteine aus gekoppeltem ¹³C und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 170,9 | C=O im Ester |\n| 1 · 7,29 | 1 H, dd, 14,0/6,3 Hz | B · 141,3 | =CH am O |\n| 2 · 4,88 | 1 H, dd, 14,0/1,5 Hz | C · 97,5 | =CH₂, zwei H-Signale |\n| 3 · 4,56 | 1 H, dd, 6,3/1,5 Hz | C · 97,5 | dasselbe C |\n| 4 · 2,39 | 2 H, t, 7,5 Hz | D · 33,7 | CH₂ neben C=O |\n| 5 · 1,65 | 2 H, quint, 7,5 Hz | E · 26,7 | CH₂ in der Kette |\n| 6 · 1,37 | 2 H, sext, 7,4 Hz | F · 22,3 | CH₂ in der Kette |\n| 7 · 0,93 | 3 H, t, 7,4 Hz | G · 13,8 | CH₃ am Kettenende |\n\n1 (7,29), 2 (4,88) und 3 (4,56) sind ein **Vinylrest –CH=CH₂**. 14,0 Hz ist *trans*, 6,3 Hz *cis*, 1,5 Hz geminal. Die üblichen Werte (16 und 10 Hz) werden kleiner, wenn ein **O an der C=C** hängt. Das ist schon ein erster Hinweis."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 7 Signale für 7 C, jedes C hat sein eigenes Signal.\n\n**H:** am C 1 + 1 + 1 + 2 + 2 + 2 + 3 = 12. Zusammen 12 von 12.\n\n2 O, kein austauschbares H: **Ester**. Bausteine: CH=CH₂, –CO–O–, CH₂–CH₂–CH₂–CH₃."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 1–2, 1–3, 2–3, 4–5, 5–6, 6–7.\n\n- **CH(1)=CH₂(2/3)**: ein abgeschlossenes System. Der Vinylrest hängt an einem Atom ohne H.\n- **CH₂(4)–CH₂(5)–CH₂(6)–CH₃(7)**: eine Butylkette. Signal 4 ist ein Triplett, auf seiner anderen Seite sitzt also auch ein Atom ohne H."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen (ohne HMBC)",
+       "text": "Ohne HMBC zählst du **offene Bindungen** und nutzt die Verschiebungen:\n\n1. Offene Enden: Vinyl 1, Butyl 1, –CO–O– 2. Es gibt nur zwei Möglichkeiten: Vinyl am O und Butyl am C=O oder umgekehrt.\n2. **Butylseite:** D (33,7) und 4 (2,39) (2,39 ppm) passen zu einem CH₂ neben C=O. Ein O–CH₂ läge bei 60–70 ppm und etwa 4,1 ppm. Butyl hängt am **C=O**.\n3. **Vinylseite:** B (141,3) liegt weit links, sein H bei 7,29: ein =CH am **O**. Das =CH₂ C (97,5) liegt auffällig weit rechts, weil das O über +M Elektronen dorthin schiebt. Am C=O lägen beide C bei etwa 130 ppm."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₇H₁₂O₂ und DBÄ 2 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **Acrylsäurebutylester** (Klausur 23/24) ist genau die andere Möglichkeit: gleiche Formel, gleiche Bausteine, gleiches COSY-Bild. Nur die Verschiebungen trennen die beiden: dort OCH₂ bei 4,15/64,5 und C=C bei 130,5/128,8 ppm.\n\n**Typischer Fehler:** Aus „Vinyl + Ester + Butyl“ wird aus Gewohnheit das Acrylat gezeichnet. Ohne HMBC **musst** du mit der Verschiebung entscheiden, welche Seite am O hängt.\n\n**So kommen die Punkte:** Struktur 7 P, dazu 0,5 P je richtig zugeordnetem Signal (7 ¹H + 7 ¹³C = 7 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Gekoppeltes ¹³C, *cis*/*trans*-Kopplung, Verschiebung statt HMBC: die drei Hürden von 23/24 zusammen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "CH und C nur 0,2 ppm auseinander",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (7,5 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (6,5 P).\n\n**Summenformel C₁₀H₁₂O₂**, gemessen in CDCl₃\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p06-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p06-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p06-c.svg)\n\n![Ausschnitte aus ¹³C- und DEPT-Spektrum](img/struktur-2-p06-cz.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p06-cosy.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p06-hsqc.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p06-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p06-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte zu sehen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**1-(4-Methoxyphenyl)propan-1-on**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p06-struktur.svg)\n\nStruktur 7,5 P, Zuordnung 6,5 P (13 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 7,95 | 2,0 | d, J = 8,9 Hz |\n| 2 | 6,93 | 2,0 | d, J = 8,9 Hz |\n| 3 | 3,87 | 3,0 | Singulett |\n| 4 | 2,96 | 2,0 | q, J = 7,3 Hz |\n| 5 | 1,22 | 3,0 | t, J = 7,3 Hz |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 199,5 | fehlt |\n| B | 163,3 | fehlt |\n| C | 130,2 | nach oben |\n| D | 130,0 | fehlt |\n| E | 113,7 | nach oben |\n| F | 55,4 | nach oben |\n| G | 31,5 | nach unten |\n| H | 8,5 | nach oben |"
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 1–2, 4–5. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p06-lcosy.svg)\n\n**HSQC:** 1–C, 2–E, 3–F, 4–G, 5–H.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (7,95) | A, B, C |\n| 2 (6,93) | D, E |\n| 3 (3,87) | B (dazu ¹J-Rest in Zeile F) |\n| 4 (2,96) | A, D, H |\n| 5 (1,22) | A, G |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie, Kreuze sind der ¹J-Rest](img/struktur-2-p06-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\n**Der kritische Punkt:** C (130,2) und D (130,0) liegen 0,2 ppm auseinander. Im DEPT steht nur C, also ist D ein Ring-C ohne H.\n\nIm HMBC-Ausschnitt sind beide Zeilen gestrichelt: Signal 1 trifft **C** (das gleiche CH auf der anderen Ringseite, ³J), die Signale 2 und 4 treffen **D**.\n\nIn der Übersicht stehen in der Zeile F zwei kleine Punkte links und rechts von Signal 3: der ¹J-Rest des OCH₃."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 10 + 2 - 12}{2} = \\mathbf{5} \\end{aligned}$$\n\n5 DBÄ: Benzolring (4) und eine C=O (199,5 ppm)."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 199,5 | C=O, Keton |\n| – | – | B · 163,3 | Ring-C mit O |\n| 1 · 7,95 | 2 H, d, 8,9 Hz | C · 130,2 | 2 × CH im Ring |\n| – | – | D · 130,0 | Ring-C mit C=O |\n| 2 · 6,93 | 2 H, d, 8,9 Hz | E · 113,7 | 2 × CH im Ring, neben C–O |\n| 3 · 3,87 | 3 H, s | F · 55,4 | OCH₃ |\n| 4 · 2,96 | 2 H, q, 7,3 Hz | G · 31,5 | CH₂ neben C=O |\n| 5 · 1,22 | 3 H, t, 7,3 Hz | H · 8,5 | CH₃ der Ethylgruppe |\n\nA (199,5) fehlt im DEPT: kein H am C=O, also ein **Keton**.\n\nB (163,3) liegt nach der Tabelle im Esterbereich. Ein Ester geht aber nicht: Neben dem Keton bleibt nur **ein** O übrig. Ein Ring-C–O, das *para* zu einem C=O steht, liegt durch dessen −M-Effekt so weit links."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 8 Signale für 10 C. C steht für 2 gleiche C (2 H, je 1 H pro C) und E steht für 2 gleiche C (2 H, je 1 H pro C). Summe: 1 + 1 + 2 + 1 + 2 + 1 + 1 + 1 = 10. Stimmt.\n\n**H:** am C 2 + 2 + 3 + 2 + 3 = 12. Zusammen 12 von 12.\n\n2 O: eines im Keton, eines im OCH₃ 3 (3,87). Kein austauschbares H."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 1–2 und 4–5.\n\n- zwei Dubletts mit je 2 H, 8,9 Hz: ***para*-Ring**\n- **CH₂(4)–CH₃(5)**, Quartett und Triplett mit 7,3 Hz: Ethylgruppe"
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 3 (3,87) → B (163,3): Das OCH₃ hängt an B, also am Ring.\n2. 4 (2,96) → A (199,5) und 5 (1,22) → A (199,5): Die Ethylgruppe sitzt am Keton: –CO–CH₂–CH₃.\n3. 1 (7,95) → A (199,5) und B (163,3): H 1 steht neben dem C=O und sieht gegenüber das C mit dem OCH₃. Dazu 4 (2,96) → D (130,0) und 2 (6,93) → D (130,0): D trägt das C=O. Damit ist *para* belegt."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₁₀H₁₂O₂ und DBÄ 5 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **1-(4-Ethoxyphenyl)ethan-1-on** (Ethyl am O, CH₃ am C=O) hat dieselbe Formel. Dort wäre das Quartett ein OCH₂ bei 4,1/64 ppm und das CH₃-Singulett läge bei etwa 2,5 ppm. Hier liegt das Singulett bei 3,87 (OCH₃).\n\n**Typischer Fehler:** Im HMBC die Zeile C statt D gelesen. Dann sieht es so aus, als sähe das CH₂ ein Ring-CH, und die Struktur geht nicht auf. Bei zwei fast gleichen ¹³C immer den Ausschnitt groß ziehen.\n\n**So kommen die Punkte:** Struktur 7,5 P, dazu 0,5 P je richtig zugeordnetem Signal (5 ¹H + 8 ¹³C = 6,5 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Fast gleiche ¹³C, Formelabgleich gegen Verschiebungstabelle, ³J im Aromaten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "C≡C neben CDCl₃, Fernkopplung im COSY",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (8 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (6 P).\n\n**Summenformel C₇H₁₀O₂**, gemessen in CDCl₃\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p07-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p07-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p07-c.svg)\n\n![Ausschnitte aus ¹³C- und DEPT-Spektrum](img/struktur-2-p07-cz.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p07-cosy.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p07-hsqc.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p07-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p07-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**Butansäureprop-2-in-1-ylester**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p07-struktur.svg)\n\nStruktur 8 P, Zuordnung 6 P (12 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 4,67 | 2,0 | d, J = 2,5 Hz |\n| 2 | 2,46 | 1,0 | t, J = 2,5 Hz |\n| 3 | 2,34 | 2,0 | t, J = 7,4 Hz |\n| 4 | 1,68 | 2,0 | sext, J = 7,4 Hz |\n| 5 | 0,96 | 3,0 | t, J = 7,4 Hz |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 172,7 | fehlt |\n| B | 77,9 | fehlt |\n| C | 74,7 | nach oben |\n| D | 51,7 | nach unten |\n| E | 35,8 | nach unten |\n| F | 18,4 | nach unten |\n| G | 13,6 | nach oben |"
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 1–2 (schwach), 3–4, 4–5. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p07-lcosy.svg)\n\n**HSQC:** 1–D, 2–C, 3–E, 4–F, 5–G.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (4,67) | A, B, C |\n| 2 (2,46) | B, D |\n| 3 (2,34) | A, F, G |\n| 4 (1,68) | A, E, G |\n| 5 (0,96) | E, F |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p07-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\n**¹³C-Ausschnitt:** B (77,9) steht direkt links neben dem CDCl₃-Signal. Die drei gleich hohen Linien (77,4 · 77,2 · 76,9) gehören zum Lösungsmittel. C (74,7) liegt rechts davon und zeigt im DEPT nach oben, B fehlt im DEPT.\n\n**COSY:** Der kleine Punkt 1–2 liegt weit weg von der Diagonalen und ist schwach. Das ist eine Fernkopplung, keine direkte Nachbarschaft.\n\n**HMBC:** Ob Signal 1 zwei oder nur einen Punkt bei 75–78 ppm hat, siehst du erst im Ausschnitt: zwei, bei B und bei C."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 7 + 2 - 10}{2} = \\mathbf{3} \\end{aligned}$$\n\n3 DBÄ: ein C=O (172,7 ppm, Ester) und zwei weitere. Zwischen 90 und 160 ppm steht **kein** Signal, also keine C=C. Zwei DBÄ auf einmal: eine **C≡C** (65–90 ppm)."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 172,7 | C=O im Ester |\n| – | – | B · 77,9 | C≡ ohne H |\n| 2 · 2,46 | 1 H, t, 2,5 Hz | C · 74,7 | ≡CH |\n| 1 · 4,67 | 2 H, d, 2,5 Hz | D · 51,7 | CH₂ am O |\n| 3 · 2,34 | 2 H, t, 7,4 Hz | E · 35,8 | CH₂ neben C=O |\n| 4 · 1,68 | 2 H, sext, 7,4 Hz | F · 18,4 | CH₂ in der Kette |\n| 5 · 0,96 | 3 H, t, 7,4 Hz | G · 13,6 | CH₃ am Kettenende |\n\n2 (2,46) hat 1 H und nur J = 2,5 Hz, 1 (4,67) hat dasselbe J. So kleine Kopplungen über **vier** Bindungen sieht man über eine C≡C hinweg.\n\nD (51,7) liegt niedriger als ein normales O–CH₂ (60–70 ppm): Die C≡C daneben schiebt es nach rechts. 4,67 ppm im ¹H passt zu O–CH₂ neben einer Mehrfachbindung."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 7 Signale für 7 C, jedes C hat sein eigenes Signal.\n\n**H:** am C 2 + 1 + 2 + 2 + 3 = 10. Zusammen 10 von 10.\n\n2 O, kein austauschbares H: Ester –CO–O–."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: schwach 1–2, dazu 3–4 und 4–5.\n\n- **CH₂(3)–CH₂(4)–CH₃(5)**: t, sext, t mit 7,4 Hz, eine Propylkette\n- **CH₂(1)–C≡C–H(2)**: nur die Fernkopplung ⁴J"
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 1 (4,67) → A (172,7): Das CH₂ bei 4,67 sieht das C=O über das O hinweg. Es hängt am **O** des Esters.\n2. 1 (4,67) → B (77,9) und C (74,7): Dasselbe CH₂ sieht beide Alkin-C: –O–CH₂–C≡C–H.\n3. 3 (2,34) → A (172,7) und 4 (1,68) → A (172,7): Die Propylkette sitzt auf der C=O-Seite."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₇H₁₀O₂ und DBÄ 3 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **Propinsäurebutylester** (HC≡C–CO–O–C₄H₉) hat dieselbe Formel. Dort läge das C=O bei etwa 153 ppm, das OCH₂ wäre ein **Triplett** bei etwa 4,2 ppm, und das ≡C–H hätte keinen Kopplungspartner.\n\n**Typischer Fehler:** B für eine Linie des CDCl₃ gehalten. Zählen hilft: 7 C in der Formel, nur 6 gefunden, eines fehlt. Zweiter Fehler: 77,9 und 74,7 als C–O gedeutet, dafür fehlen die O.\n\n**So kommen die Punkte:** Struktur 8 P, dazu 0,5 P je richtig zugeordnetem Signal (5 ¹H + 7 ¹³C = 6 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** DBÄ ohne C=C, Signal neben dem Lösungsmittel, ⁴J (Klausurform SoSe 22)."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Viele gleiche Kerne, Integrale halbiert",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (8 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (5 P).\n\n**Summenformel C₁₄H₁₅N**, gemessen in CDCl₃\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (700 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p08-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p08-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p08-c.svg)\n\n![Ausschnitte aus ¹³C- und DEPT-Spektrum](img/struktur-2-p08-cz.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p08-cosy.svg)\n\n![H,H-COSY, Ausschnitt](img/struktur-2-p08-cosyz.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p08-hsqc.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-p08-hsqcz.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p08-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p08-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte zu sehen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**Dibenzylamin**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p08-struktur.svg)\n\nStruktur 8 P, Zuordnung 5 P (10 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 7,35 | 2,0 | d, J = 7,5 Hz |\n| 2 | 7,31 | 2,0 | t, J = 7,5 Hz |\n| 3 | 7,24 | 1,0 | t, J = 7,4 Hz |\n| 4 | 3,81 | 2,0 | Singulett |\n| 5 | 1,64 | 0,5 | breit |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 140,3 | fehlt |\n| B | 128,4 | nach oben |\n| C | 128,2 | nach oben |\n| D | 127,0 | nach oben |\n| E | 53,2 | nach unten |"
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 1–2, 2–3. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p08-lcosy.svg)\n\n**HSQC:** 1–C, 2–B, 3–D, 4–E. Ohne Kreuzpeak: ¹H-Signal 5.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (7,35) | C, D, E |\n| 2 (7,31) | A, B |\n| 3 (7,24) | C |\n| 4 (3,81) | A, C, E |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p08-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\n**Integrale:** 2 : 2 : 1 : 2 : 0,5. Halbe H gibt es nicht. Die Summe ist 7,5, die Formel hat 15 H: alles **mal 2**.\n\nB (128,4) und C (128,2) liegen 0,2 ppm auseinander, die Signale 1 und 2 nur 0,04 ppm. Im HSQC-Ausschnitt trifft Signal 1 die Linie **C** und Signal 2 die Linie **B**: Das höhere ¹H gehört hier zum niedrigeren ¹³C.\n\n**HMBC:** Die Signale 1, 2 und 4 haben je einen Punkt auf dem **eigenen** C. Ein ¹J-Rest wären zwei Punkte **neben** dem Signal. Ein einzelner Punkt genau auf dem Signal ist ³J zum gleichen C auf der anderen Seite."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit, N zählt plus 1.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 + n(\\mathrm{N}) - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 14 + 2 + 1 - 15}{2} = \\mathbf{8} \\end{aligned}$$\n\n8 DBÄ: **zwei** Benzolringe (2 · 4), sonst nichts. Für 14 C gibt es nur 5 ¹³C-Signale: Das Molekül ist symmetrisch."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 140,3 | 2 × Ring-C ohne H |\n| 2 · 7,31 | 4 H, t, 7,5 Hz | B · 128,4 | 4 × CH im Ring (*meta*) |\n| 1 · 7,35 | 4 H, d, 7,5 Hz | C · 128,2 | 4 × CH im Ring (*ortho*) |\n| 3 · 7,24 | 2 H, t, 7,4 Hz | D · 127,0 | 2 × CH im Ring (*para*) |\n| 4 · 3,81 | 4 H, s | E · 53,2 | 2 × CH₂ am N |\n| 5 · 1,64 | 1 H, br | kein Punkt | NH |\n\nRing-H im Verhältnis 2 : 2 : 1, das ist ein **einfach substituierter** Ring. 1 (7,35) ist ein Dublett, hat also nur einen Nachbarn: *ortho*. 3 (7,24) hat halb so viele H: *para*. Für 2 (7,31) bleibt *meta*.\n\n5 (1,64) ist breit und hat keinen HSQC-Punkt. N ist das einzige Heteroatom: ein **NH**."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 5 Signale für 14 C. A steht für 2 gleiche C, B steht für 4 gleiche C (4 H, je 1 H pro C), C steht für 4 gleiche C (4 H, je 1 H pro C), D steht für 2 gleiche C (2 H, je 1 H pro C) und E steht für 2 gleiche C (4 H, je 2 H pro C). Summe: 2 + 4 + 4 + 2 + 2 = 14. Stimmt.\n\n**H:** am C 4 + 4 + 2 + 4 = 14, dazu 1 austauschbar. Zusammen 15 von 15.\n\nZwei C₆H₅, zwei CH₂ und ein NH ergeben genau C₁₄H₁₅N."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 1–2 und 2–3: *ortho*–*meta*–*para*. 4 (3,81) ist ein Singulett, seine Nachbarn tragen also kein H oder ein austauschendes (NH)."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 4 (3,81) → A (140,3) und C (128,2): Das CH₂ sieht das Ring-C und die *ortho*-CH. Es hängt direkt am Ring: **C₆H₅–CH₂–**.\n2. 4 (3,81) → E (53,2): Das CH₂ sieht ein C mit derselben Verschiebung. Das ist das **andere** CH₂, über das N hinweg (H–C–N–C, ³J). Beide Gruppen hängen am selben N.\n3. 1 (7,35) → E (53,2) und 2 (7,31) → A (140,3): Die *ortho*-H sehen das CH₂, die *meta*-H das Ring-C. Damit sind B und C sicher zugeordnet."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₁₄H₁₅N und DBÄ 8 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** ***N*-Methyl-diphenylmethanamin**, (C₆H₅)₂CH–NH–CH₃, hat dieselbe Formel und auch zwei gleiche Ringe. Dort gäbe es ein CH mit 1 H und ein CH₃ mit 3 H, im DEPT beide nach oben. Hier zeigt E nach unten und steht für 4 H.\n\n**Typischer Fehler:** Nur das halbe Molekül gezeichnet. Die Daten passen auch zu einem „C₇-Stück“, erst die Formel verlangt alles doppelt. Zweiter Fehler: B und C vertauscht.\n\n**So kommen die Punkte:** Struktur 8 P, dazu 0,5 P je richtig zugeordnetem Signal (5 ¹H + 5 ¹³C = 5 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Symmetrie, Integrale als Verhältnis, HSQC-Ausschnitt (Klausurform SoSe 20)."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Diastereotopes CH₂ am Phenylether",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (8 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (7,5 P).\n\n**Summenformel C₉H₁₂O₂**, gemessen in CDCl₃\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (600 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p09-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p09-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p09-c.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p09-cosy.svg)\n\n![H,H-COSY, Ausschnitt](img/struktur-2-p09-cosyz.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p09-hsqc.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-p09-hsqcz.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p09-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p09-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte zu sehen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**1-Phenoxypropan-2-ol**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p09-struktur.svg)\n\nStruktur 8 P, Zuordnung 7,5 P (15 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 7,29 | 2,0 | t, J = 7,8 Hz |\n| 2 | 6,97 | 1,0 | t, J = 7,5 Hz |\n| 3 | 6,92 | 2,0 | d, J = 7,9 Hz |\n| 4 | 4,20 | 1,0 | Multiplett (m) |\n| 5 | 3,95 | 1,0 | dd, J = 9,3; 3,2 Hz |\n| 6 | 3,80 | 1,0 | dd, J = 9,3; 7,7 Hz |\n| 7 | 2,30 | 1,0 | breit |\n| 8 | 1,29 | 3,0 | d, J = 6,4 Hz |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 158,6 | fehlt |\n| B | 129,5 | nach oben |\n| C | 121,1 | nach oben |\n| D | 114,6 | nach oben |\n| E | 73,3 | nach unten |\n| F | 66,3 | nach oben |\n| G | 18,8 | nach oben |\n\n- Signal 5 (dd): 1. − 2. Linie = 3,2 Hz, 1. − 3. Linie = 9,3 Hz.\n- Signal 6 (dd): 1. − 2. Linie = 7,7 Hz, 1. − 3. Linie = 9,3 Hz."
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 1–2, 1–3, 4–5, 4–6, 4–8, 5–6. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p09-lcosy.svg)\n\n**HSQC:** 1–B, 2–C, 3–D, 4–F, 5–E, 6–E, 8–G. Ohne Kreuzpeak: ¹H-Signal 7.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (7,29) | A, B |\n| 2 (6,97) | D |\n| 3 (6,92) | C, D |\n| 4 (4,20) | E, G |\n| 5 (3,95) | A, F, G |\n| 6 (3,80) | A, F, G |\n| 8 (1,29) | E, F |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p09-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\n**HSQC:** In der Zeile E stehen **zwei** Punkte, bei 5 und bei 6. Im DEPT zeigt E nach unten: ein CH₂ mit zwei verschiedenen H.\n\n**COSY-Ausschnitt:** Er hat vier Felder, weil beide Achsen unterbrochen sind. Links unten koppeln die Ring-H, rechts oben 4, 5 und 6 untereinander. Die beiden anderen Felder sind leer: zwei getrennte Spinsysteme. Der Punkt 4–8 steht nur in der Übersicht.\n\n**HMBC-Ausschnitt:** Die Signale 2 und 3 liegen 0,05 ppm auseinander. 2 trifft D, 3 trifft C."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 9 + 2 - 12}{2} = \\mathbf{4} \\end{aligned}$$\n\n4 DBÄ: genau ein Benzolring. Kein C=O, kein weiterer Ring."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 158,6 | Ring-C mit O |\n| 1 · 7,29 | 2 H, t, 7,8 Hz | B · 129,5 | 2 × CH im Ring (*meta*) |\n| 2 · 6,97 | 1 H, t, 7,5 Hz | C · 121,1 | 1 × CH im Ring (*para*) |\n| 3 · 6,92 | 2 H, d, 7,9 Hz | D · 114,6 | 2 × CH im Ring (*ortho*) |\n| 5 · 3,95 | 1 H, dd, 9,3/3,2 Hz | E · 73,3 | CH₂ am O, zwei H-Signale |\n| 6 · 3,80 | 1 H, dd, 9,3/7,7 Hz | E · 73,3 | dasselbe C |\n| 4 · 4,20 | 1 H, m | F · 66,3 | CH am O |\n| 8 · 1,29 | 3 H, d, 6,4 Hz | G · 18,8 | CH₃ an einem CH |\n| 7 · 2,30 | 1 H, br | kein Punkt | OH |\n\n5 (3,95) und 6 (3,80) haben das gemeinsame J = 9,3 Hz: geminale Kopplung an E (73,3). Die beiden H sind **diastereotop**, weil daneben ein Chiralitätszentrum sitzt.\n\nA (158,6) liegt weit links, D (114,6) weit rechts: typisch für einen Ring mit **O** (+M schiebt Elektronen nach *ortho* und *para*)."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 7 Signale für 9 C. B steht für 2 gleiche C (2 H, je 1 H pro C) und D steht für 2 gleiche C (2 H, je 1 H pro C). Summe: 1 + 2 + 1 + 2 + 1 + 1 + 1 = 9. Stimmt.\n\n**H:** am C 2 + 1 + 2 + 1 + 1 + 1 + 3 = 11, dazu 1 austauschbar. Zusammen 12 von 12.\n\n2 O: eines im OH (Signal 7 (2,30), breit, kein HSQC-Punkt), eines als Ether."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 1–2, 1–3, 4–5, 4–6, 4–8, 5–6.\n\n- Ring: 3 (d, 2 H) – 1 (t, 2 H) – 2 (t, 1 H): einfach substituiert.\n- **CH₃(8)–CH(4)–CH₂(5/6)**. 5–6 ist die geminale Kopplung."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 5 (3,95) → A (158,6) und 6 (3,80) → A (158,6): Das CH₂ sieht das Ring-C über ein O hinweg (H–C–O–C): **C₆H₅–O–CH₂–**.\n2. 8 (1,29) → E (73,3) und F (66,3): Das CH₃ sieht CH und CH₂. Kette: –CH₂–CH–CH₃.\n3. Am CH F (66,3) bleibt eine Bindung frei, und es liegt im Bereich C–O. Dort sitzt das **OH**."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₉H₁₂O₂ und DBÄ 4 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **2-Phenoxypropan-1-ol** (O–Phenyl am CH, OH am CH₂) hat dieselben Bausteine. Dort müsste das CH das Ring-C sehen. 4 (4,20) → A (158,6) fehlt, dafür gibt es 5 (3,95) → A (158,6). Ein **Methoxybenzol** scheidet aus: Es gibt kein OCH₃-Singulett.\n\n**Typischer Fehler:** 5 und 6 auf zwei verschiedene C verteilt. Dann hat das Molekül ein C zu viel. Im DEPT zeigt E nach unten, und im HSQC stehen beide Punkte in **einer** Zeile.\n\n**So kommen die Punkte:** Struktur 8 P, dazu 0,5 P je richtig zugeordnetem Signal (8 ¹H + 7 ¹³C = 7,5 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Diastereotopie (Aufgabe 3), ³J über ein O, +M-Effekt am Ring."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "N im Ring, CH und C 0,2 ppm auseinander",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (8 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (6,5 P).\n\n**Summenformel C₈H₉NO₂**, gemessen in CDCl₃\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p10-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p10-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p10-c.svg)\n\n![Ausschnitte aus ¹³C- und DEPT-Spektrum](img/struktur-2-p10-cz.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p10-cosy.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p10-hsqc.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p10-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p10-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte zu sehen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**6-Methylpyridin-3-carbonsäuremethylester**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p10-struktur.svg)\n\nStruktur 8 P, Zuordnung 6,5 P (13 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 9,11 | 1,0 | d, J = 2,2 Hz |\n| 2 | 8,17 | 1,0 | dd, J = 8,1; 2,2 Hz |\n| 3 | 7,23 | 1,0 | d, J = 8,1 Hz |\n| 4 | 3,93 | 3,0 | Singulett |\n| 5 | 2,61 | 3,0 | Singulett |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 166,0 | fehlt |\n| B | 162,9 | fehlt |\n| C | 150,2 | nach oben |\n| D | 137,1 | nach oben |\n| E | 123,1 | nach oben |\n| F | 122,9 | fehlt |\n| G | 52,3 | nach oben |\n| H | 24,8 | nach oben |\n\n- Signal 2 (dd): 1. − 2. Linie = 2,2 Hz, 1. − 3. Linie = 8,1 Hz."
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 1–2 (schwach), 2–3. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p10-lcosy.svg)\n\n**HSQC:** 1–C, 2–D, 3–E, 4–G, 5–H.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (9,11) | A, B, D |\n| 2 (8,17) | A, B, C |\n| 3 (7,23) | F, H |\n| 4 (3,93) | A |\n| 5 (2,61) | B, E (dazu ¹J-Rest in Zeile H) |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie, Kreuze sind der ¹J-Rest](img/struktur-2-p10-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\nE (123,1) und F (122,9) liegen 0,2 ppm auseinander. Das DEPT zeigt nur E. Im HMBC-Ausschnitt trifft Signal 3 die Linie **F** und Signal 5 die Linie **E**.\n\nAuch A und B liegen eng zusammen (unteres Feld im Ausschnitt): Die Signale 1 und 2 treffen **beide** Linien, Signal 5 nur B. Das OCH₃ (Signal 4) ist im Ausschnitt nicht dabei, seinen Punkt zu A findest du in der Übersicht.\n\nIn der Zeile H stehen zwei kleine Punkte links und rechts von Signal 5: ¹J-Rest.\n\n**COSY:** 2–3 kräftig, 1–2 nur schwach (⁴J). CHCl₃ (7,26) liegt an Signal 3."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit, N zählt plus 1.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 + n(\\mathrm{N}) - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 8 + 2 + 1 - 9}{2} = \\mathbf{5} \\end{aligned}$$\n\n5 DBÄ: ein aromatischer Ring (4) und eine C=O (166,0 ppm). Es muss kein Benzolring sein, das N könnte im Ring sitzen."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 166,0 | C=O im Ester |\n| – | – | B · 162,9 | Ring-C neben N, ohne H |\n| 1 · 9,11 | 1 H, d, 2,2 Hz | C · 150,2 | CH neben N |\n| 2 · 8,17 | 1 H, dd, 8,1/2,2 Hz | D · 137,1 | CH im Ring |\n| 3 · 7,23 | 1 H, d, 8,1 Hz | E · 123,1 | CH im Ring |\n| – | – | F · 122,9 | Ring-C mit C=O |\n| 4 · 3,93 | 3 H, s | G · 52,3 | OCH₃ |\n| 5 · 2,61 | 3 H, s | H · 24,8 | CH₃ am Ring |\n\nFür den Ring bleiben nur **fünf** C (B bis F), nicht sechs. C (150,2) ist ein CH mit H bei 9,11 ppm: So tief liegt nur ein CH **direkt neben einem N im Ring**. B (162,9) hat kein H und ist kein zweites C=O, dafür fehlt das O: Es ist das andere C neben dem N."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 8 Signale für 8 C, jedes C hat sein eigenes Signal.\n\n**H:** am C 1 + 1 + 1 + 3 + 3 = 9. Zusammen 9 von 9.\n\nAlle 9 H sitzen an C: kein NH, kein NH₂. Das N muss im Ring stecken: ein **Pyridinring** (5 C + N). Die 2 O sind im Ester, 4 (3,93) ist OCH₃."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 2–3 und schwach 1–2.\n\n- 3 (7,23) d 8,1 Hz, 2 (8,17) dd 8,1/2,2 Hz, 1 (9,11) d 2,2 Hz. Das sieht aus wie das 1,2,4-Muster am Benzolring.\n- 1 hat **keinen** *ortho*-Nachbarn. Es steht zwischen dem N und einem C mit Rest."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 4 (3,93) → A (166,0): Das OCH₃ hängt am C=O: **Methylester**.\n2. 1 (9,11) → A (166,0) und 2 (8,17) → A (166,0): Beide H stehen neben dem C mit dem Ester (³J zum C=O). Der Ester sitzt an F, zwischen H 1 und H 2.\n3. 5 (2,61) → B (162,9) und E (123,1): Das CH₃ hängt an B, dem C neben dem N, und sieht daneben das CH E. Umgekehrt 3 (7,23) → F (122,9) und H (24,8).\n\nReihenfolge um den Ring: N – C (1) – F (Ester) – D (2) – E (3) – B (CH₃) – N. Probe mit „zwei Plätze weiter“: 1 (9,11) → B (162,9) und D (137,1) und 2 (8,17) → B (162,9) und C (150,2). Die Kopplung 1 → B läuft über das N hinweg."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₈H₉NO₂ und DBÄ 5 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **2-Methylpyridin-3-carbonsäuremethylester**: Dort lägen die drei Ring-H in einer Reihe, jedes hätte einen *ortho*-Nachbarn. Ein Dublett mit nur 2,2 Hz gäbe es nicht. **4-Aminobenzoesäuremethylester** (auch C₈H₉NO₂) hätte zwei Dubletts mit je 2 H und ein NH₂.\n\n**Typischer Fehler:** 162,9 ppm als zweites C=O gedeutet, obwohl beide O schon im Ester stecken. Und: E und F vertauscht, weil das ¹³C sie in der Übersicht nicht trennt.\n\n**So kommen die Punkte:** Struktur 8 P, dazu 0,5 P je richtig zugeordnetem Signal (5 ¹H + 8 ¹³C = 6,5 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Heteroaromat, Formelabgleich, ³J über N, fast gleiche ¹³C."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zweiter Ring, zwei CH 0,2 ppm auseinander",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (8 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (7,5 P).\n\n**Summenformel C₉H₆O₂**, gemessen in CDCl₃\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (600 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p11-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p11-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p11-c.svg)\n\n![Ausschnitte aus ¹³C- und DEPT-Spektrum](img/struktur-2-p11-cz.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p11-cosy.svg)\n\n![H,H-COSY, Ausschnitt](img/struktur-2-p11-cosyz.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p11-hsqc.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-p11-hsqcz.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p11-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p11-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte zu sehen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**2H-Chromen-2-on (Cumarin)**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p11-struktur.svg)\n\nStruktur 8 P, Zuordnung 7,5 P (15 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 7,71 | 1,0 | d, J = 9,5 Hz |\n| 2 | 7,54 | 1,0 | t, J = 7,9 Hz |\n| 3 | 7,48 | 1,0 | d, J = 7,7 Hz |\n| 4 | 7,34 | 1,0 | d, J = 8,2 Hz |\n| 5 | 7,27 | 1,0 | t, J = 7,6 Hz |\n| 6 | 6,42 | 1,0 | d, J = 9,5 Hz |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 160,8 | fehlt |\n| B | 154,1 | fehlt |\n| C | 143,4 | nach oben |\n| D | 131,8 | nach oben |\n| E | 127,9 | nach oben |\n| F | 124,4 | nach oben |\n| G | 118,8 | fehlt |\n| H | 116,9 | nach oben |\n| I | 116,7 | nach oben |"
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 1–6, 2–4, 2–5, 3–5. Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p11-lcosy.svg)\n\n**HSQC:** 1–C, 2–D, 3–E, 4–H, 5–F, 6–I.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 1 (7,71) | A, B, E |\n| 2 (7,54) | B, E |\n| 3 (7,48) | B, C, D |\n| 4 (7,34) | F, G |\n| 5 (7,27) | G, H |\n| 6 (6,42) | G |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p11-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\nH (116,9) und I (116,7) sind **beide CH**, das DEPT hilft also nicht. Hier entscheidet der HSQC-Ausschnitt: Signal 4 trifft **H**, Signal 6 trifft **I**. Im ¹H liegen 4 und 6 weit auseinander, deshalb ist das trotz 0,2 ppm eindeutig.\n\n**COSY:** Der Punkt 1–6 steht in der Übersicht weit weg von der Diagonalen. Im Ausschnitt 7,2 bis 7,6 ppm findest du 2–4, 2–5 und 3–5. Ein Punkt 3–4 **fehlt**, und auch das ist eine Information.\n\n**HMBC:** Signal 5 trifft die Linie H, nicht I. CHCl₃ (7,26) liegt unter Signal 5."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 9 + 2 - 6}{2} = \\mathbf{7} \\end{aligned}$$\n\n7 DBÄ: Benzolring (4), C=O (1) und C=C (1) sind erst 6. Es bleibt **eine** übrig: ein **zweiter Ring**."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 160,8 | C=O im Ester, konjugiert |\n| – | – | B · 154,1 | Ring-C mit O |\n| 1 · 7,71 | 1 H, d, 9,5 Hz | C · 143,4 | =CH, β zum C=O |\n| 2 · 7,54 | 1 H, t, 7,9 Hz | D · 131,8 | CH im Ring |\n| 3 · 7,48 | 1 H, d, 7,7 Hz | E · 127,9 | CH im Ring |\n| 5 · 7,27 | 1 H, t, 7,6 Hz | F · 124,4 | CH im Ring |\n| – | – | G · 118,8 | Ring-C ohne H |\n| 4 · 7,34 | 1 H, d, 8,2 Hz | H · 116,9 | CH im Ring, neben C–O |\n| 6 · 6,42 | 1 H, d, 9,5 Hz | I · 116,7 | =CH, α zum C=O |\n\nIm DEPT zeigt nichts nach unten: **kein CH₂**, und kein Integral hat 3 H: kein CH₃. Alle 9 C sind sp².\n\n1 (7,71) und 6 (6,42) koppeln nur miteinander, J = 9,5 Hz: **CH=CH**, *cis* (etwa 10 Hz). *trans* wären 16 Hz. In einem Sechsring geht nur *cis*."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 9 Signale für 9 C, jedes C hat sein eigenes Signal.\n\n**H:** am C 1 + 1 + 1 + 1 + 1 + 1 = 6. Zusammen 6 von 6.\n\n2 O und kein austauschbares H. A (160,8) liegt am unteren Rand des Esterbereichs, weil das C=O konjugiert ist. B (154,1) ist ein Ring-C–O. Beide O stecken also in –CO–**O**–Ring."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 1–6, 2–4, 2–5, 3–5.\n\n- **CH(1)=CH(6)**\n- Vier Ring-H in einer Reihe: **3 – 5 – 2 – 4** (d, t, t, d). Das ist das ***ortho*-Muster**: Der Benzolring trägt zwei Reste nebeneinander."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 1 (7,71) → A (160,8), B (154,1) und E (127,9): Das =CH 1 sieht das C=O, das Ring-C mit dem O und das Ring-CH E. Es hängt also direkt am Benzolring, und das C–O sitzt daneben.\n2. 3 (7,48) → C (143,4): Ring-H 3 sieht umgekehrt das =CH. 3 steht neben dem C, das die C=C trägt.\n3. 6 (6,42) → G (118,8): Das =CH 6 sieht G über drei Bindungen (H–C=C–**C**). Die C=C hängt an G, und 6 sitzt am C=O.\n\nJetzt sind noch zwei Enden offen: das O am Ring-C B und das C=O. Verbinden: G–CH=CH–CO–O–B. So schließt sich der **zweite Ring** (sechs Glieder). Probe im Benzolring: 2 (7,54) → B (154,1) und E (127,9), 4 (7,34) → F (124,4) und G (118,8) und 5 (7,27) → G (118,8) und H (116,9), immer zwei Plätze weiter."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₉H₆O₂ und DBÄ 7 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **Isocumarin** (C=O direkt am Benzolring, O am =CH) hätte kein Ring-C–O bei 154 ppm, dafür ein =CH–O bei etwa 145, und ein Ring-H müsste das C=O sehen. 3 (7,48) → A (160,8) und 4 (7,34) → A (160,8) fehlen. **Chromon** hätte ein Keton bei etwa 177 ppm.\n\n**Typischer Fehler:** Den zweiten Ring vergessen. Dann bleibt eine DBÄ übrig, und am C=O und am O fehlt je ein Partner. Zweiter Fehler: 9,5 Hz als *ortho*-Kopplung gelesen und 1 und 6 in den Benzolring gesteckt.\n\n**So kommen die Punkte:** Struktur 8 P, dazu 0,5 P je richtig zugeordnetem Signal (6 ¹H + 9 ¹³C = 7,5 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** DBÄ-Rest als Ring, *cis*-Kopplung, *ortho*-Muster, fast gleiche ¹³C über das ¹H trennen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei C–O trennen, CH₂ unter DMSO",
+     "aufgabe": "Leite die Struktur der unbekannten Verbindung aus den NMR-Spektren her (7,5 P). Zeichne die Strukturformel und ordne alle ¹H-Signale (Zahlen) und ¹³C-Signale (Buchstaben) so genau wie möglich zu (8 P).\n\n**Summenformel C₉H₁₀O₄**, gemessen in DMSO-d₆\n\nHinweis: Die Signale 1 und 2 gehören zu austauschbaren H. Du musst sie nur grob zuordnen.\n\nWie in der Klausur bekommst du **nur die Spektren**. Lies die Kreuzpeaks selbst ab und schreib sie auf. Bild antippen, dann mit zwei Fingern vergrößern. Die Verschiebungstabellen stehen unter Rezepte: „Das liegt in der Klausur bei“.\n\nRichtzeit 30 min.\n\n**1. ¹H-NMR (500 MHz)**\n\n![¹H-NMR-Spektrum mit Signalnummern, Verschiebungen und Integralen](img/struktur-2-p12-h.svg)\n\n![Ausschnitte der aufgespaltenen ¹H-Signale mit Linien in Hz](img/struktur-2-p12-hz.svg)\n\n**2. ¹³C{¹H}-NMR und DEPT**\n\n![¹³C-NMR-Spektrum, darunter das DEPT-Spektrum](img/struktur-2-p12-c.svg)\n\n![Ausschnitte aus ¹³C- und DEPT-Spektrum](img/struktur-2-p12-cz.svg)\n\n**3. H,H-COSY**\n\n![H,H-COSY, Konturplot](img/struktur-2-p12-cosy.svg)\n\n![H,H-COSY, Ausschnitt](img/struktur-2-p12-cosyz.svg)\n\n**4. H,C-HSQC**\n\n![H,C-HSQC, Konturplot](img/struktur-2-p12-hsqc.svg)\n\n![H,C-HSQC, Ausschnitt](img/struktur-2-p12-hsqcz.svg)\n\n**5. H,C-HMBC**\n\n![H,C-HMBC, Konturplot](img/struktur-2-p12-hmbc.svg)\n\n![H,C-HMBC, Ausschnitt](img/struktur-2-p12-hmbcz.svg)\n\nWerte gerundet, Spektren modelliert. Im Aromaten sind nur die deutlichen HMBC-Punkte zu sehen. Signale ohne Nummer: Lösungsmittel oder Wasser.",
+     "ergebnis": "**(3,4-Dihydroxyphenyl)essigsäuremethylester**\n\n![Strukturformel mit Zuordnung](img/struktur-2-p12-struktur.svg)\n\nStruktur 7,5 P, Zuordnung 8 P (16 Signale zu je 0,5 P)",
+     "loesung": [
+      {
+       "titel": "Ablesen: ¹H, ¹³C, DEPT",
+       "text": "Vergleiche zuerst deine Tabelle mit dieser, bevor du weiterliest.\n\n**¹H** (J aus den Hz-Ausschnitten):\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1/2 | 8,90/8,72 | 1,9 | ein breiter Bereich |\n| 3 | 6,65 | 1,0 | d, J = 8,0 Hz |\n| 4 | 6,62 | 1,0 | d, J = 2,1 Hz |\n| 5 | 6,48 | 1,0 | dd, J = 8,0; 2,1 Hz |\n| 6 | 3,58 | 3,0 | Singulett |\n| 7 | 3,46 | 2,0 | Singulett |\n\n**¹³C** und DEPT:\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 172,1 | fehlt |\n| B | 145,2 | fehlt |\n| C | 144,2 | fehlt |\n| D | 125,1 | fehlt |\n| E | 120,1 | nach oben |\n| F | 116,7 | nach oben |\n| G | 115,6 | nach oben |\n| H | 51,6 | nach oben |\n| I | 39,7 | nach unten (nur hier sichtbar) |\n\n- Signal 5 (dd): 1. − 2. Linie = 2,1 Hz, 1. − 3. Linie = 8,0 Hz."
+      },
+      {
+       "titel": "Ablesen: COSY, HSQC, HMBC",
+       "text": "**COSY:** 3–5, 4–5 (schwach). Punkte auf der Diagonalen zählen nicht.\n\n![Lösung COSY: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p12-lcosy.svg)\n\n**HSQC:** 3–G, 4–F, 5–E, 6–H, 7–I. Ohne Kreuzpeak: ¹H-Signale 1 und 2.\n\n**HMBC:**\n\n| ¹H | trifft ¹³C |\n|---|---|\n| 3 (6,65) | B, D |\n| 4 (6,62) | C, E, I |\n| 5 (6,48) | C, F, I |\n| 6 (3,58) | A |\n| 7 (3,46) | A, D, E, F |\n\n![Lösung HMBC: dieselben Punkte schematisch, jedes Signal hat eine eigene Linie](img/struktur-2-p12-lhmbc.svg)\n\n**Darauf kam es beim Ablesen an**\n\n**DEPT-Ausschnitt:** Unter dem DMSO-Septett zeigt sich I (39,7) nach unten.\n\n**COSY- und HSQC-Ausschnitt:** Die Signale 3 (d, 8,0 Hz) und 4 (d, 2,1 Hz) liegen nur 0,03 ppm auseinander. 3 trifft G, 4 trifft F, 5 trifft E.\n\n**HMBC:** B und C sind in der Übersicht ein Punkt. Im Ausschnitt trifft Signal 3 **B**, die Signale 4 und 5 treffen **C**.\n\nBei 3,33 ppm steht Wasser, direkt rechts neben Signal 7."
+      },
+      {
+       "titel": "1. DBÄ berechnen",
+       "text": "O zählt nicht mit.\n\n$$\\begin{aligned} \\text{DBÄ} &= \\frac{2\\,n(\\mathrm{C}) + 2 - n(\\mathrm{H})}{2} \\\\[4pt] &= \\frac{2\\cdot 9 + 2 - 10}{2} = \\mathbf{5} \\end{aligned}$$\n\n5 DBÄ: Benzolring (4) und ein C=O (172,1 ppm, Ester oder Säure)."
+      },
+      {
+       "titel": "2. Bausteine aus DEPT und HSQC",
+       "text": "| ¹H | Int., Form, J | ¹³C | Baustein |\n|---|---|---|---|\n| – | – | A · 172,1 | C=O im Ester |\n| – | – | B · 145,2 | Ring-C mit O |\n| – | – | C · 144,2 | Ring-C mit O |\n| – | – | D · 125,1 | Ring-C mit C-Rest |\n| 5 · 6,48 | 1 H, dd, 8,0/2,1 Hz | E · 120,1 | CH im Ring |\n| 4 · 6,62 | 1 H, d, 2,1 Hz | F · 116,7 | CH im Ring |\n| 3 · 6,65 | 1 H, d, 8,0 Hz | G · 115,6 | CH im Ring |\n| 6 · 3,58 | 3 H, s | H · 51,6 | OCH₃ |\n| 7 · 3,46 | 2 H, s | I · 39,7 | CH₂ zwischen Ring und C=O |\n| 1/2 · 8,90/8,72 | 1,9 H, breit | kein Punkt | OH |\n\nIm ¹³C stehen nur 8 Signale, die Formel hat 9 C. Das fehlende I (39,7) zeigt das DEPT: ein CH₂ unter dem Lösungsmittel.\n\n7 (3,46) ist ein **Singulett** mit 2 H: kein H-Nachbar. Der Bereich 1/2 ist breit, hat zusammen 1,9 H und keinen HSQC-Punkt: **zwei OH**."
+      },
+      {
+       "titel": "3. Mit der Summenformel abgleichen",
+       "text": "**C:** 9 Signale für 9 C, jedes C hat sein eigenes Signal.\n\n**H:** am C 1 + 1 + 1 + 3 + 2 = 8, dazu 2 austauschbar. Zusammen 10 von 10.\n\n4 O: zwei OH, zwei im Ester. Drei Ring-CH und drei Ring-C ohne H: drei Reste am Ring, nämlich OH, OH und CH₂."
+      },
+      {
+       "titel": "4. Spinsysteme aus dem COSY",
+       "text": "Kreuzpeaks: 3–5 und schwach 4–5. Das **1,2,4-Muster**: 3 (6,65) d 8,0 Hz, 4 (6,62) d 2,1 Hz, 5 (6,48) dd 8,0/2,1 Hz. 3 und 5 sind *ortho*-Nachbarn, 4 steht allein zwischen zwei Resten."
+      },
+      {
+       "titel": "5. Bausteine verknüpfen mit dem HMBC",
+       "text": "Das HMBC zeigt Kopplungen über **zwei oder drei Bindungen**. Diese Punkte entscheiden:\n\n1. 7 (3,46) → A (172,1), D (125,1), E (120,1) und F (116,7): Das CH₂ sieht das C=O **und** drei Ring-C. Es sitzt zwischen Ring und Ester, am Ring an D zwischen H 4 und H 5.\n2. 6 (3,58) → A (172,1): Das OCH₃ hängt am C=O. **Methylester**, kein OCH₃ am Ring.\n3. 4 (6,62) → C (144,2) und 5 (6,48) → C (144,2), aber 3 (6,65) → B (145,2): C liegt der Kette gegenüber (*para*), B liegt neben H 4 (*meta* zur Kette).\n\nWelches der beiden OH-Signale zu welchem C gehört, lässt sich nicht sagen und wird nicht verlangt. „1/2 = beide OH“ genügt."
+      },
+      {
+       "titel": "6. Kontrolle, Alternative, Punkte",
+       "text": "**Kontrolle:** C₉H₁₀O₄ und DBÄ 5 passen, jedes Signal ist genau einmal vergeben.\n\n**Alternative ausschließen:** **(4-Hydroxy-3-methoxyphenyl)essigsäure** hat dieselbe Formel: OCH₃ am Ring, Säure statt Ester. Dort sähe das OCH₃ ein Ring-C bei etwa 148 ppm, und es gäbe ein Säure-H bei etwa 12 ppm. Hier gilt 6 (3,58) → A (172,1).\n\n**Typischer Fehler:** B und C geraten. Sie liegen 1 ppm auseinander, in der Übersicht ist es ein Punkt. Ohne den Ausschnitt verschenkst du zweimal 0,5 P.\n\n**So kommen die Punkte:** Struktur 7,5 P, dazu 0,5 P je richtig zugeordnetem Signal (7 ¹H + 9 ¹³C = 8 P). Es zählt die nummerierte Strukturformel, eine Herleitung wird nicht verlangt.\n\n**Hier kam zusammen:** Alles von 25/26 (C unter DMSO, zwei C–O, enges 1,2,4-Muster), dazu ein Ester."
+      }
+     ]
     }
    ]
   },
@@ -1277,6 +2103,38 @@
        "text": "Zwei Signale um 150 ppm: 153,6 **ohne** H (Platz 2, trägt den Rest) und 149,0 **mit** H (Platz 6). In 3-Stellung wären beide CH. Das DEPT reicht also schon zum Entscheiden.\n\n**1-(Pyridin-2-yl)ethan-1-on**\n\n![Strukturformel mit zugeordneten Signalen](img/struktur-2-a09-struktur.svg)"
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "1,2,4 eng gedrängt (Form 25/26)",
+     "aufgabe": "Am Benzolring sitzen eine CH₃-Gruppe und zwei OH (¹H 500 MHz, DMSO-d₆). Alle Ring-H liegen innerhalb von 0,2 ppm. Du siehst nur diesen Ausschnitt.\n\n![Ausschnitt des ¹H-Spektrums: drei eng benachbarte Ring-Signale mit Linien in Hz](img/struktur-2-q02-arom.svg)\n\nIntegrale: 3: 1,0 · 4: 1,0 · 5: 1,0\n\n¹³C im Ring, 6 Signale: 145,0 (C), 142,9 (C), 127,9 (C), 119,5 (CH), 116,4 (CH), 115,5 (CH) ppm.\n\na) Bestimme Multiplizität und J der drei Signale.\n\nb) Welches Muster ist es? Ordne die H zu. Die beiden OH stehen nebeneinander.\n\nRichtzeit 7 min. Werte gerundet und modelliert.",
+     "ergebnis": "a) 3: d, 8,0 Hz · 4: d, 2,0 Hz · 5: dd, 8,0/2,0 Hz. b) 1,2,4\n\n![Strukturformel mit zugeordneten Signalen](img/struktur-2-q02-struktur.svg)",
+     "loesung": [
+      {
+       "titel": "a) Linien den Signalen zuordnen",
+       "text": "Acht Linien, drei Signale. Teile sie nach den Lücken auf:\n\n| ¹H | Linien in Hz | Abstände |\n|---|---|---|\n| 3 | 3309,0 · 3301,0 | 8,0 |\n| 4 | 3281,0 · 3279,0 | 2,0 |\n| 5 | 3210,0 · 3208,0 · 3202,0 · 3200,0 | 2,0 und 8,0 |"
+      },
+      {
+       "titel": "a) Die Falle: das kleine Dublett",
+       "text": "4 (6,56) sieht auf den ersten Blick wie ein **Singulett** aus, weil 2,0 Hz im Bild kaum zu trennen sind. Die zwei Hz-Werte verraten es. Wer es als s liest, findet kein passendes Muster: Das dd von 5 (6,41) braucht einen Partner mit 2,0 Hz."
+      },
+      {
+       "titel": "b) Muster",
+       "text": "d (groß), d (klein), dd (groß + klein), je 1 H: **1,2,4**. Dass die Signale dicht beieinander liegen, ändert daran nichts. Entscheidend sind die J, nicht die Abstände in ppm."
+      },
+      {
+       "titel": "b) H zuordnen",
+       "text": "3 (6,61) und 5 (6,41) haben das gemeinsame J = 8,0 Hz: *ortho*-Nachbarn. 4 (6,56) und 5 (6,41) haben das gemeinsame J = 2,0 Hz: *meta*. Also steht 4 (6,56) **allein** zwischen zwei Resten, und 5 (6,41) liegt *meta* dazu.\n\nDie zwei OH stehen nebeneinander. Das einzelne H 4 (6,56) liegt deshalb zwischen einem OH und dem CH₃, 5 (6,41) auf der anderen Seite des CH₃, 3 (6,61) neben dem zweiten OH."
+      },
+      {
+       "titel": "b) Warum alle so weit rechts?",
+       "text": "OH ist ein Donor (+M) und schiebt Elektronen in *ortho*- und *para*-Stellung. Bei zwei OH ist jedes Ring-H betroffen, alle rutschen auf 6,4 bis 6,6 ppm. Benzol selbst läge bei 7,3."
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "Die acht Linien als **ein** Multiplett gelesen. Das Integral hilft: drei Stufen mit je 1 H. In der Klausur 25/26 standen die Signale genauso eng (6,68 / 6,62 / 6,47)."
+      }
+     ]
     }
    ]
   },
@@ -1633,6 +2491,34 @@
       {
        "titel": "Was du mitnimmst",
        "text": "Geht die DBÄ der fertigen Struktur nicht auf, fehlt fast immer ein **Ring**. Und „nicht sichtbar“ ist nur dann ein Argument, wenn in der H-Summe wirklich ein H fehlt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Schwacher ²J-Punkt als ³J gelesen",
+     "aufgabe": "Eine Verbindung **C₇H₆O₃** (DMSO-d₆). Die Struktur stimmt, aber zwei C sind vertauscht.\n\n![Strukturformel mit der zu prüfenden Zuordnung](img/struktur-2-q01-fehler.svg)\n\nDie Begründung des Kommilitonen: „H 6 hat einen Punkt bei B. Im Aromaten ist das ³J, also liegt B zwei Plätze von H 6 entfernt.“\n\n| ¹H | δ in ppm | Int. | Form |\n|---|---|---|---|\n| 1 | 10,10 | 1,0 | breit |\n| 2 | 9,70 | 1,0 | Singulett |\n| 3 | 9,50 | 1,0 | breit |\n| 4 | 7,28 | 1,0 | dd, J = 8,0; 2,0 Hz |\n| 5 | 7,22 | 1,0 | d, J = 2,0 Hz |\n| 6 | 6,90 | 1,0 | d, J = 8,0 Hz |\n\n| ¹³C | δ in ppm | DEPT |\n|---|---|---|\n| A | 191,0 | nach oben |\n| B | 152,1 | fehlt |\n| C | 145,8 | fehlt |\n| D | 128,8 | fehlt |\n| E | 124,4 | nach oben |\n| F | 115,5 | nach oben |\n| G | 114,3 | nach oben |\n\n![H,C-HMBC, Ausschnitt: kräftige und schwache Punkte](img/struktur-2-q01-ahmbcz.svg)\n\n| ¹H | kräftige Punkte | schwache Punkte |\n|---|---|---|\n| 2 (9,70) | D, E, G | – |\n| 4 (7,28) | A, B, G | – |\n| 5 (7,22) | A, B, E | C |\n| 6 (6,90) | C, D | B |\n\na) Was hat er übersehen?\n\nb) Beweise die richtige Zuordnung mit zwei kräftigen Punkten.\n\nc) Passt auch die Verschiebung dazu?\n\nRichtzeit 7 min. Werte gerundet und modelliert.",
+     "ergebnis": "B und C sind vertauscht. Der Punkt 6 → B ist schwach (²J). B (152,1) liegt gegenüber dem CHO, C (145,8) daneben",
+     "loesung": [
+      {
+       "titel": "a) Stärke ansehen, nicht nur den Ort",
+       "text": "Im Bild gibt es zwei Sorten Punkte: kräftige mit schwarzem Kern und vielen Höhenlinien, schwache mit nur ein oder zwei dünnen Linien. 6 → B und 5 → C sind **schwach**.\n\nIm Aromaten gilt: ³J (zwei Plätze weiter) ist groß, 7–8 Hz, und gibt kräftige Punkte. ²J (das Nachbar-C) ist klein, 1–3 Hz. Meist sieht man nichts, manchmal einen schwachen Punkt. Er hat ihn wie einen kräftigen behandelt."
+      },
+      {
+       "titel": "b) H 6 richtig lesen",
+       "text": "H 6 hat zwei kräftige Punkte: 6 (6,90) → C (145,8) und D (128,8). Beide liegen zwei Plätze von H 6 entfernt, einer nach links, einer nach rechts. D trägt das CHO, also ist **C** das C–O auf der anderen Seite: das, das **nicht** direkt neben H 6 steht. Der schwache Punkt zu B passt dazu: B ist das Nachbar-C von H 6."
+      },
+      {
+       "titel": "b) Zweiter Beweis",
+       "text": "4 (7,28) → B (152,1) und 5 (7,22) → B (152,1), beide kräftig. H 4 und H 5 stehen links und rechts vom CHO. Das C, das beide über ³J sehen, liegt dem CHO **gegenüber** (*para*). Das ist **B**."
+      },
+      {
+       "titel": "c) Verschiebung",
+       "text": "CHO zieht Elektronen (−M) aus *ortho* und *para*. Das C–O in *para*-Stellung verliert Elektronen und liegt deshalb weiter links: 152,1 statt 145,8 ppm. Auch das spricht für B gegenüber dem CHO. Als einziges Argument reicht es nicht, als Probe ist es gut."
+      },
+      {
+       "titel": "Korrektur",
+       "text": "**Richtige Zuordnung:**\n\n![Strukturformel mit Zuordnung](img/struktur-2-q01-struktur.svg)\n\n**Regel:** Widersprechen sich zwei HMBC-Punkte im Ring, gewinnt der kräftige. Schwache Punkte nie als einziges Argument benutzen."
       }
      ]
     }

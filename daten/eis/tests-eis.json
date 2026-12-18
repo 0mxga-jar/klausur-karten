@@ -253,10 +253,9 @@
     },
     {
      "typen": [
-      "ER06",
-      "ER05"
+      "ER31"
      ],
-     "punkte": 14,
+     "punkte": 16,
      "stufe": [
       2
      ]
@@ -274,7 +273,7 @@
      "typen": [
       "ER23"
      ],
-     "punkte": 12,
+     "punkte": 10,
      "stufe": [
       2
      ]
@@ -290,28 +289,30 @@
    "slots": [
     {
      "typen": [
-      "ER02"
+      "ER02",
+      "ER32"
      ],
-     "punkte": 13,
+     "punkte": 14,
      "stufe": [
       2
      ]
     },
     {
      "typen": [
-      "ER03"
+      "ER03",
+      "ER33"
      ],
      "punkte": 15,
      "stufe": [
-      2,
-      3
+      2
      ]
     },
     {
      "typen": [
-      "ER22"
+      "ER22",
+      "ER34"
      ],
-     "punkte": 17,
+     "punkte": 16,
      "stufe": [
       2,
       3
@@ -337,7 +338,8 @@
    "slots": [
     {
      "typen": [
-      "ER07"
+      "ER07",
+      "ER33"
      ],
      "punkte": 13,
      "stufe": [
@@ -346,18 +348,20 @@
     },
     {
      "typen": [
-      "ER04"
+      "ER04",
+      "ER08"
      ],
-     "punkte": 12,
+     "punkte": 13,
      "stufe": [
       2
      ]
     },
     {
      "typen": [
-      "ER22"
+      "ER22",
+      "ER34"
      ],
-     "punkte": 15,
+     "punkte": 14,
      "stufe": [
       2
      ]
@@ -370,6 +374,43 @@
      "punkte": 12,
      "stufe": [
       2
+     ]
+    }
+   ],
+   "gruppe": "Teil 2: Rechnen"
+  },
+  {
+   "id": "EP7",
+   "titel": "Schwer und verknüpft",
+   "minuten": 90,
+   "hinweis": "Drei Kombi-Aufgaben über dem Niveau der Klausur. Wer hier die Hälfte schafft, ist für Teil 2 gut vorbereitet. 52 Punkte. Taschenrechner, dein A4-Blatt und der Klausuranhang. 1,7 min je Punkt. Hat die gezogene Aufgabe eine andere Punktzahl, rechne anteilig um.",
+   "slots": [
+    {
+     "typen": [
+      "ER31",
+      "ER33"
+     ],
+     "punkte": 17,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ER32"
+     ],
+     "punkte": 17,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "ER34"
+     ],
+     "punkte": 18,
+     "stufe": [
+      3
      ]
     }
    ],

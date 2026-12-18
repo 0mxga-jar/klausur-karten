@@ -140,6 +140,43 @@
    "info": "Vorlesung 6 · Klausur WS13/14"
   },
   {
+   "id": "DA38",
+   "gruppe": "Welche Methode passt?",
+   "frage": "Beim Produktansatz bleibt übrig:\n\n$$X''=\\lambda X$$\n\nWelche drei Fälle gibt es, und welcher ist „periodisch und nicht konstant“?",
+   "antwort": "| $\\lambda$ | $X(x)$ | periodisch? |\n|---|---|---|\n| $<0$ | $c_1\\cos\\omega x+c_2\\sin\\omega x$ | ja |\n| $=0$ | $c_1+c_2x$ | nur konstant |\n| $>0$ | $c_1e^{\\sqrt\\lambda x}+c_2e^{-\\sqrt\\lambda x}$ | nie |\n\nDabei ist $\\omega=\\sqrt{-\\lambda}$.\n\n**Warum?** Es ist das charakteristische Polynom $\\mu^2=\\lambda$. Negative rechte Seite gibt $\\mu=\\pm i\\omega$, also Schwingung. Positive gibt reelle $\\mu$, also e-Funktionen.\n\n**Satz für die Klausur:** „Periodisch und nicht konstant ist $X$ nur für $\\lambda<0$. Setze $\\lambda=-\\omega^2$ mit $\\omega>0$.“\n\n**Mit Rändern $X(0)=X(L)=0$** bleibt auch nur $\\lambda<0$ übrig: Eine Gerade oder eine Summe zweier e-Funktionen ist nicht an zwei Stellen null, außer sie ist überall null.",
+   "fehler": [
+    "$X''=-\\omega^2X$ direkt hinschreiben, ohne die anderen Fälle zu nennen. Für die Begründung gibt es eigene Punkte."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wann bleibt $\\lambda=0$ übrig?",
+     "a": "Wenn ein Rand konstant und nicht null ist, z. B. $u(0,t)=0$, $u(1,t)=5$: $X=c_1+c_2x$, hier $u=5x$. Oder bei $u_x=0$ an beiden Enden, dann ist die Konstante erlaubt."
+    }
+   ],
+   "info": "wie Klausur WS17/18 · kommt noch"
+  },
+  {
+   "id": "DA39",
+   "gruppe": "Welche Methode passt?",
+   "frage": "Dreimal steht $e^{-x}$ in der DGL. Was ist jeweils der erste Schritt?\n\na) $x'=2t\\,e^{-x}$\n\nb) $x'=2t\\,(1+e^{-x})$\n\nc) $x'=1+2t\\,e^{-x}$",
+   "antwort": "**a) Separabel, $e^{x}$ nach links:**\n\n$$e^{x}\\,dx=2t\\,dt\\;\\Rightarrow\\;x=\\ln(t^2+C)$$\n\n**b) Auch separabel** (Produkt aus $2t$ und einer Klammer nur mit $x$). Der Bruch links wird mit $e^{x}$ erweitert:\n\n$$\\frac{1}{1+e^{-x}}=\\frac{e^{x}}{e^{x}+1}\\;\\Rightarrow\\;\\ln(e^{x}+1)=t^2+C$$\n\n**c) Nicht separabel**, die $1$ steht allein. Substitution $u=e^{x}$:\n\n$$u'=e^{x}x'=e^{x}+2t=u+2t$$\n\nDas ist linear: Variation der Konstanten, am Ende $x=\\ln u$.\n\n**Prüffrage:** Lässt sich rechts etwas **nur mit $t$** ausklammern, sodass der Rest nur $x$ enthält? Ja: trennen. Nein, aber $e^{-x}$ kommt vor: $u=e^{x}$ versuchen.",
+   "fehler": [
+    "$\\frac1{1+e^{-x}}=1+e^{x}$. Brüche mit einer Summe im Nenner darf man nicht so zerlegen.",
+    "Bei c) den Startwert nicht umrechnen: $u(0)=e^{x(0)}$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und $x'=e^{t-x}$?",
+     "a": "Separabel: $e^{t-x}=e^t\\cdot e^{-x}$, also $e^x=e^t+C$."
+    },
+    {
+     "f": "Und $x'=e^{x}+1$?",
+     "a": "Separabel (nur $x$). $\\int\\frac{dx}{e^x+1}$ mit $e^{-x}$ erweitern: $\\int\\frac{e^{-x}}{1+e^{-x}}dx=-\\ln(1+e^{-x})$."
+    }
+   ],
+   "info": "e-Funktion verschachtelt"
+  },
+  {
    "id": "DA13",
    "gruppe": "Ansatz und Resonanz",
    "frage": "$$x''-3x'+2x=4e^{3t}$$\n\nWelcher Ansatz für $x_p$? Gibt es Resonanz?",
@@ -308,9 +345,9 @@
   {
    "id": "DA30",
    "gruppe": "Sehen statt rechnen",
-   "frage": "$$\\vec x\\,'=\\begin{pmatrix}4&0&0\\\\0&1&0\\\\3&0&4\\end{pmatrix}\\vec x$$\n\nWelche Form hat die Lösung? (Ohne die Vektoren auszurechnen.)",
-   "antwort": "**Dreiecksmatrix:** Eigenwerte stehen auf der Diagonalen: $4$ (doppelt) und $1$.\n\n**Genug Eigenvektoren zu $4$?** $A-4I$ hat die Zeilen $(0,0,0)$, $(0,-3,0)$, $(3,0,0)$. Rang $2$, also nur **ein** Eigenvektor. Hauptvektor nötig, ein Faktor $t$ kommt vor:\n\n$$\\vec x=c_1e^{4t}\\vec v+c_2e^{4t}(\\vec h+t\\vec v)+c_3e^{t}\\vec w$$\n\n**Noch schneller:** Die zweite Zeile ist entkoppelt, $x_2'=x_2$, also $x_2=c_3e^t$. Und $x_1'=4x_1$ treibt $x_3'=3x_1+4x_3$ im eigenen Takt. Daher das $t$.\n\n**Vektoren, falls gefragt:** $\\vec v=(0,0,1)$, $\\vec h=(\\frac13,0,0)$, $\\vec w=(0,1,0)$.",
-   "info": "Klausur 2022 · 6 P"
+   "frage": "$$\\vec x\\,'=\\begin{pmatrix}-2&0&5\\\\0&1&0\\\\0&0&-2\\end{pmatrix}\\vec x$$\n\nWelche Form hat die Lösung? (Ohne die Vektoren auszurechnen.)",
+   "antwort": "**Dreiecksmatrix:** Eigenwerte stehen auf der Diagonalen: $-2$ (doppelt) und $1$.\n\n**Genug Eigenvektoren zu $-2$?** $A+2I$ hat die Zeilen $(0,0,5)$, $(0,3,0)$, $(0,0,0)$. Rang $2$, also nur **ein** Eigenvektor. Hauptvektor nötig, ein Faktor $t$ kommt vor:\n\n$$\\vec x=c_1e^{-2t}\\vec v+c_2e^{-2t}(\\vec h+t\\vec v)+c_3e^{t}\\vec w$$\n\n**Noch schneller:** Die zweite Zeile ist entkoppelt, $x_2'=x_2$, also $x_2=c_3e^t$. Und $x_3'=-2x_3$ treibt $x_1'=-2x_1+5x_3$ im eigenen Takt. Daher das $t$.\n\n**Vektoren, falls gefragt:** $\\vec v=(1,0,0)$, $\\vec h=(0,0,\\frac15)$, $\\vec w=(0,1,0)$.",
+   "info": "Bauart wie Klausur 2022 · 6 P"
   },
   {
    "id": "DA31",
@@ -373,6 +410,30 @@
     }
    ],
    "info": "kommt voraussichtlich noch"
+  },
+  {
+   "id": "DA37",
+   "gruppe": "Sehen statt rechnen",
+   "frage": "Welche homogene lineare DGL 3. Ordnung mit konstanten Koeffizienten hat\n\n$$x(t)=(5t^2-t+2)\\,e^{2t}$$\n\nals Lösung? Ohne abzuleiten.",
+   "antwort": "**Rückwärts lesen:** Polynom vom Grad $2$ mal $e^{2t}$ kommt von der Nullstelle $2$, und zwar **dreifach** (Grad plus eins).\n\n$$(\\lambda-2)^3=\\lambda^3-6\\lambda^2+12\\lambda-8$$\n\n$$x'''-6x''+12x'-8x=0$$\n\nDie Zahlen $5$, $-1$, $2$ sind egal. Sie gehören zu den Anfangswerten, nicht zur DGL.\n\n**Merkzeile:** $(a-b)^3=a^3-3a^2b+3ab^2-b^3$\n\n**Allgemein:** $t^k$ im Polynom heißt, die Nullstelle kommt $(k+1)$-mal vor. Sinus und Kosinus bringen immer das Paar $\\alpha\\pm i\\omega$ mit.",
+   "fehler": [
+    "$(\\lambda-2)^2$, weil im Polynom ein Quadrat steht. Zu Grad $2$ gehört die Vielfachheit $3$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Welche kleinste Ordnung braucht $t\\sin2t$?",
+     "a": "Ordnung $4$: $\\pm2i$, beide doppelt. $(\\lambda^2+4)^2=\\lambda^4+8\\lambda^2+16$, also $x^{(4)}+8x''+16x=0$."
+    },
+    {
+     "f": "Und $e^{-t}+e^{-t}\\cos t$?",
+     "a": "Ordnung $3$: $-1$ und $-1\\pm i$. $(\\lambda+1)(\\lambda^2+2\\lambda+2)=\\lambda^3+3\\lambda^2+4\\lambda+2$."
+    },
+    {
+     "f": "Wie bekommst du das quadratische Polynom zu $\\alpha\\pm i\\omega$?",
+     "a": "$(\\lambda-\\alpha)^2+\\omega^2$. Für $-1\\pm i$: $(\\lambda+1)^2+1=\\lambda^2+2\\lambda+2$."
+    }
+   ],
+   "info": "wie Klausur 2022 · 4 P"
   }
  ]
 }

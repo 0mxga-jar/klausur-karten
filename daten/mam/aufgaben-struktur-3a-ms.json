@@ -350,6 +350,102 @@
        "text": "Isotopenmuster (Aufgabe 7), σ-Spaltung (Aufgabe 6) und die Zuordnung von Signalen (Aufgabe 8). Typischer Fehler: das Muster des Fragments ignorieren und das falsche Halogen abspalten."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "σ-Spaltung und Isotopologe in einer Aufgabe",
+     "aufgabe": "2-Bromheptan (C₇H₁₅Br) wird mit EI ionisiert. Die C–Br-Bindung bricht auf zwei Arten.\n\na) Zeichne beide Spaltungen mit Ion und Neutralteilchen und benenne sie genau. Lege dich bei jeder Struktur fest, wo Ladung und ungepaartes Elektron sitzen.\n\nb) Liste für M•⁺ und für beide Fragment-Ionen alle Isotopologe mit Formel, m/z und relativer Intensität auf (höchstens ein ¹³C, eine Nachkommastelle).\n\nc) Zeichne das Spektrum aus diesen drei Signalgruppen. Welche Gruppe ist die höchste?\n\nIE(sekundäre Alkylradikale) ≈ 7,3 eV, IE(Br•) = 11,81 eV. ⁷⁹Br 50,69 %, ⁸¹Br 49,31 %",
+     "ergebnis": "a) 99: C₇H₁₅⁺ + Br• (heterolytisch); 79/81: Br⁺ + C₇H₁₅• (homolytisch).\n\nb) 178 / 179 / 180 / 181 = 100 / 7,7 / 97,3 / 7,5; 99 / 100 = 100 / 7,7; 79 / 81 = 100 / 97,3.\n\nc) höchste Gruppe: 99/100",
+     "loesung": [
+      {
+       "titel": "a) Zwei Verteilungen, eine Bindung",
+       "text": "Das Elektron fehlt am Br (freies Elektronenpaar). Beim Bruch der C–Br-Bindung gibt es zwei Möglichkeiten:\n\n- **heterolytisch:** beide Elektronen gehen zum Br, die Ladung wandert auf das C\n- **homolytisch:** je ein Elektron, die Ladung bleibt am Br\n\n![Beide σ-Spaltungen von 2-Bromheptan mit Elektronenpfeilen](img/struktur-3a-s13.svg)"
+      },
+      {
+       "titel": "a) Probe",
+       "text": "99 + 79 = 178 und 79 + 99 = 178. Beide Male ist es dieselbe Bindung, deshalb sind die Massen nur vertauscht."
+      },
+      {
+       "titel": "b) Molekül-Ion: zwei Br-Isotope mal ¹³C",
+       "text": "Vier Isotopologe, denn jedes Br-Isotop kommt einmal ohne und einmal mit ¹³C vor:\n\n- ⁸¹Br gegen ⁷⁹Br: 49,31/50,69 = **97,3 %**, 2 u weiter rechts\n- ¹³C: 7 · 1,1 = **7,7 %**, 1 u weiter rechts\n- beides: 97,3 · 0,077 = **7,5 %**, 3 u weiter rechts\n\n| Isotopolog | m/z | rel. Int. |\n|---|---|---|\n| [¹²C₇H₁₅⁷⁹Br]•⁺ | 178 | 100 |\n| [¹³C¹²C₆H₁₅⁷⁹Br]•⁺ | 179 | 7,7 |\n| [¹²C₇H₁₅⁸¹Br]•⁺ | 180 | 97,3 |\n| [¹³C¹²C₆H₁₅⁸¹Br]•⁺ | 181 | 7,5 |\n\nDer Punkt gehört nur ans Molekül-Ion. Die Fragmente sind geschlossenschalig."
+      },
+      {
+       "titel": "b) Die Fragmente",
+       "text": "**C₇H₁₅⁺** enthält kein Br mehr: nur zwei Signale.\n\n| Isotopolog | m/z | rel. Int. |\n|---|---|---|\n| [¹²C₇H₁₅]⁺ | 99 | 100 |\n| [¹³C¹²C₆H₁₅]⁺ | 100 | 7,7 |\n\n**Br⁺** enthält kein C: kein ¹³C-Signal, aber beide Br-Isotope.\n\n| Isotopolog | m/z | rel. Int. |\n|---|---|---|\n| [⁷⁹Br]⁺ | 79 | 100 |\n| [⁸¹Br]⁺ | 81 | 97,3 |"
+      },
+      {
+       "titel": "c) Spektrum zeichnen",
+       "text": "Stevenson: Sekundäres Alkylradikal ca. 7,3 eV, Br• 11,81 eV. Die Ladung bleibt am Kohlenstoff, also ist **99** die höchste Gruppe, 79/81 bleibt klein. Innerhalb jeder Gruppe gelten die Verhältnisse aus b).\n\n![Gezeichnetes EI-Spektrum von 2-Bromheptan mit drei Signalgruppen](img/struktur-3a-s13-spektrum.svg)"
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Aufgabe 6a (σ-Spaltung, Stevenson) und Aufgabe 7 (Isotopologe) der Klausur an einem Molekül. Merke dir die Logik: **Jedes Ion bekommt sein eigenes Muster**, je nachdem, ob es noch Br und wie viele C es enthält."
+      },
+      {
+       "titel": "Typische Fehler",
+       "text": "- Br-Muster auch bei 99 gezeichnet (99/101)\n- bei Br⁺ ein ¹³C-Signal eingetragen\n- 7,7 statt 7,5 beim vierten Isotopolog: Dort ist der Bezugswert 97,3, nicht 100"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Vier Signale werden zu zwei",
+     "aufgabe": "Chlorcyclohexan (C₆H₁₁Cl) zeigt im EI-Spektrum das Molekül-Ion und ein Fragment, das durch Bruch der C–Cl-Bindung entsteht.\n\n![Molekül-Ion von Chlorcyclohexan mit leeren Kästchen](img/struktur-3a-s14-leer.svg)\n\na) Vervollständige das Schema mit dem Ion höherer Intensität und seinem m/z. Lege dich bei jeder Struktur fest, wo Ladung und ungepaartes Elektron sitzen.\n\nb) Wie viele Isotopensignale hat das Molekül-Ion, wie viele das Fragment? Gib m/z und relative Intensitäten an (höchstens ein ¹³C).\n\nc) Woran siehst du im Spektrum auch ohne Struktur, dass beim Zerfall das Cl abgegangen ist?\n\nIE(sekundäre Alkylradikale) ≈ 7,3 eV, IE(Cl•) = 12,97 eV. ³⁵Cl 75,76 %, ³⁷Cl 24,24 %",
+     "ergebnis": "a) C₆H₁₁⁺ (m/z 83) + Cl•, σ-Spaltung, heterolytisch.\n\nb) M•⁺ vier: 118 / 119 / 120 / 121 = 100 / 6,6 / 32,0 / 2,1; Fragment zwei: 83 / 84 = 100 / 6,6.\n\nc) Das Muster 3 : 1 im Abstand 2 fehlt beim Fragment.",
+     "loesung": [
+      {
+       "titel": "a) Wer bekommt die Ladung?",
+       "text": "•⁺ sitzt am Cl. Es bricht C–Cl. Nach der Stevenson-Regel bleibt die Ladung beim Teil mit der kleineren Ionisierungsenergie: ca. 7,3 eV (Cyclohexylradikal) gegen 12,97 eV (Cl•). Also Cyclohexylkation und Cl•, **σ-Spaltung, heterolytisch**, ein ganzer Pfeil. Der Ring bleibt ganz.\n\n![Heterolytische σ-Spaltung von Chlorcyclohexan](img/struktur-3a-s14.svg)\n\nProbe: 83 + 35 = 118."
+      },
+      {
+       "titel": "b) Molekül-Ion: vier Signale",
+       "text": "Mit ³⁵Cl: 6·12 + 11 + 35 = 118. ³⁷Cl: + 2, Höhe 24,24/75,76 = 32,0 %. ¹³C: + 1, Höhe 6 · 1,1 = 6,6 %. Beides: 32,0 · 0,066 = 2,1 %.\n\n| Isotopolog | m/z | rel. Int. |\n|---|---|---|\n| [¹²C₆H₁₁³⁵Cl]•⁺ | 118 | 100 |\n| [¹³C¹²C₅H₁₁³⁵Cl]•⁺ | 119 | 6,6 |\n| [¹²C₆H₁₁³⁷Cl]•⁺ | 120 | 32,0 |\n| [¹³C¹²C₅H₁₁³⁷Cl]•⁺ | 121 | 2,1 |"
+      },
+      {
+       "titel": "b) Fragment: zwei Signale",
+       "text": "Kein Cl mehr, aber immer noch 6 C:\n\n| Isotopolog | m/z | rel. Int. |\n|---|---|---|\n| [¹²C₆H₁₁]⁺ | 83 | 100 |\n| [¹³C¹²C₅H₁₁]⁺ | 84 | 6,6 |"
+      },
+      {
+       "titel": "c) Muster lesen",
+       "text": "Das Molekül-Ion hat bei 118/120 das Verhältnis 3 : 1. Beim Fragment steht bei 83 nichts 2 u weiter rechts. Das Cl ist also weg. Die Differenz 118 − 83 = 35 bestätigt das."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "In der letzten Klausur war das Brom-Analogon dran, dort war allerdings **m/z 79** vorgegeben und damit die homolytische Spaltung gefragt. Lies deshalb immer zuerst das m/z unter dem Kästchen. Hier steht keins. Gefragt ist das Ion höherer Intensität, also entscheidet Stevenson.\n\nIm echten Spektrum gibt es zusätzlich ein starkes Signal bei 82 (Verlust von HCl, 36 u). Danach ist hier nicht gefragt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "m/z 79: Br⁺ oder ein Kohlenwasserstoff?",
+     "aufgabe": "1-Brom-1-phenylethan (M = 184 mit ⁷⁹Br) zeigt dieses EI-Spektrum (modelliert). Bei m/z 81 ist kein Signal.\n\n![EI-Massenspektrum, modelliert](img/struktur-3a-s15-spektrum.svg)\n\na) Welches Ion steckt hinter m/z 105? Zeichne es mit Neutralteilchen und benenne die Spaltung.\n\nb) Jemand deutet m/z 79 als Br⁺. Widerlege das mit dem Spektrum.\n\nc) Welche Formel hat 79 wirklich, und woraus entsteht es?\n\nd) Was wäre bei m/z 79 anders, wenn es doch Br⁺ wäre? Zeichne diese Spaltung.",
+     "ergebnis": "a) C₈H₉⁺ + Br•, σ-Spaltung, heterolytisch.\n\nb) Br⁺ müsste bei 81 einen gleich hohen Partner haben.\n\nc) C₆H₇⁺, aus 105 durch Verlust von C₂H₂ (26 u).\n\nd) zwei gleich hohe Signale 79/81, σ-Spaltung, homolytisch",
+     "loesung": [
+      {
+       "titel": "a) m/z 105",
+       "text": "184 − 105 = 79: Br• ist abgegangen. Übrig bleibt CH₃–CH⁺–C₆H₅, ein Kation direkt neben dem Ring und deshalb sehr stabil. Die Ladung saß am Br und ist jetzt am C: **heterolytisch**.\n\nAchtung: 105 ist hier **nicht** C₆H₅CO⁺, im Molekül gibt es kein O. Es ist C₈H₉⁺: 8·12 + 9 = 105."
+      },
+      {
+       "titel": "b) Das Isotopenmuster entscheidet",
+       "text": "Brom besteht zu fast gleichen Teilen aus ⁷⁹Br und ⁸¹Br. Br⁺ erscheint deshalb **immer** als Paar 79/81 mit 100 : 97. Bei 81 steht aber nichts. Also enthält das Ion bei 79 kein Brom, obwohl die Masse passt.\n\nDas Ion 79 ist zu Br⁺ **isobar**: gleiche Nominalmasse, andere Zusammensetzung."
+      },
+      {
+       "titel": "c) Die richtige Formel",
+       "text": "Differenzen zwischen den Fragmenten suchen: 105 − 79 = 26 = **C₂H₂**. Aus C₈H₉⁺ wird **C₆H₇⁺** (6·12 + 7 = 79). Das ist derselbe Verlust wie bei 91 → 65. Die 77 daneben ist das Phenylkation C₆H₅⁺."
+      },
+      {
+       "titel": "d) So sähe Br⁺ aus",
+       "text": "Dann bräche die C–Br-Bindung homolytisch, mit zwei halben Pfeilen, und die Ladung bliebe am Br:\n\n![Heterolytische und homolytische Spaltung von 1-Brom-1-phenylethan](img/struktur-3a-s15.svg)\n\nDas ist hier sehr ungünstig: IE(Br•) = 11,81 eV, das benzylische Radikal liegt bei nur etwa 7 eV."
+      },
+      {
+       "titel": "Merke",
+       "text": "Eine passende Masse ist noch kein Beweis. Bei 79 und 35 immer zuerst nach dem Partner bei + 2 schauen. In der letzten Klausur war 79 tatsächlich Br⁺, dort stand es aber in der Aufgabe."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Stevenson-Regel, Isotopenmuster, der Begriff „isobar“ und eine Sekundärfragmentierung mit Ethin. Typischer Fehler: m/z-Werte auswendig deuten (79 = Br⁺, 105 = Benzoyl), ohne das Molekül anzusehen."
+      }
+     ]
     }
    ]
   },
@@ -735,6 +831,110 @@
        "text": "Dipentylamin (C₁₀H₂₃N) kann durch α-Spaltung nur C₄H₉• verlieren: 157 − 57 = 100. Weder 86 noch 128 wären erklärbar. Isomere Amine unterscheidet man also an den **ersten** Verlusten, nicht an M."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zwei N: 30 u gehen als •CH₂NH₂ ab",
+     "aufgabe": "*N,N*-Dipropylethan-1,2-diamin enthält **zwei** N. Vervollständige die Kästchen mit Strukturen, m/z und Reaktionsnamen. Lege dich bei jeder Struktur fest, wo Ladung und ungepaartes Elektron sitzen.\n\n![Leeres Fragmentierungsschema von N,N-Dipropylethan-1,2-diamin](img/struktur-3a-e17-leer.svg)\n\nZusatz: M ist gerade, obwohl das Molekül Stickstoff enthält. Erkläre das. Warum zeichnest du •⁺ an das tertiäre N und nicht an die NH₂-Gruppe?",
+     "ergebnis": "EI: 144 → 114 (α, − •CH₂NH₂) → 86 (McLafferty) und 72 (Onium); 144 → 115 (α, − C₂H₅•). ESI: 145 → INC → PBC → 103 + Propen",
+     "loesung": [
+      {
+       "titel": "a) Masse und Stickstoffregel",
+       "text": "C₈H₂₀N₂: 8·12 + 20 + 2·14 = **144**. Die Stickstoffregel sagt: ungerade Masse = **ungerade Zahl** an N. Bei zwei N ist die Masse gerade. „Gerade Masse, also kein N“ ist deshalb falsch, es können auch 2 oder 4 sein."
+      },
+      {
+       "titel": "Wo sitzt •⁺?",
+       "text": "Beide N haben ein freies Elektronenpaar. Am tertiären N hängen drei Alkylreste, sie schieben Elektronendichte zum N. Sein Elektronenpaar sitzt dadurch **lockerer** und wird zuerst ionisiert. Also •⁺ an das tertiäre N."
+      },
+      {
+       "titel": "Zwei α-Spaltungen",
+       "text": "Vom tertiären N gehen zwei Sorten Ketten aus: zweimal Propyl und einmal CH₂–CH₂–NH₂.\n\n| geht ab | Rechnung | Ion |\n|---|---|---|\n| •CH₂NH₂ | 144 − 30 | **m/z 114** |\n| C₂H₅• | 144 − 29 | **m/z 115** |\n\n**30 u ist hier kein Alkylradikal**, sondern •CH₂NH₂ (12 + 2 + 14 + 2 = 30). Dieses Radikal ist durch das N stabilisiert und geht leicht ab, deshalb ist 114 das stärkere Signal."
+      },
+      {
+       "titel": "N-Regel bei den Fragmenten",
+       "text": "Beide Ionen sind geschlossenschalig:\n\n- 114 enthält **ein** N → gerade\n- 115 enthält noch **beide** N → ungerade\n\n115 ist also kein ¹³C-Signal von 114. Das wäre nur 7 · 1,1 % = 7,7 % hoch."
+      },
+      {
+       "titel": "Folgereaktionen",
+       "text": "114 ist CH₂=N⁺(C₃H₇)₂, dasselbe Ion, das auch Tripropylamin liefert. Eine Propylkette reagiert weiter:\n\n| aus | Weg | geht ab | m/z |\n|---|---|---|---|\n| 114 | McLafferty | C₂H₄, 28 u | 114 − 28 = **86** |\n| 114 | Onium | C₃H₆, 42 u | 114 − 42 = **72** |\n\n![EI-Schema von N,N-Dipropylethan-1,2-diamin, ausgefüllt](img/struktur-3a-e17-ei.svg)"
+      },
+      {
+       "titel": "b) ESI-Ast",
+       "text": "MH⁺ = **145**, jetzt ungerade. Auch beim Proton gilt: tertiäres N zuerst.\n\n**INC:** Die Bindung zur Kette bricht heterolytisch, das Elektronenpaar bleibt am N. Es liegen nebeneinander: Propylkation (43 u) und *N*-Propylethan-1,2-diamin (102 u). Zusammen immer noch m/z 145, denn es ist nichts weggeflogen.\n\n**PBC:** Das Carbenium-Ion gibt ein H⁺ vom β-C ab und wird zu Propen. Beide Neutralteilchen halten das Proton gemeinsam fest. Auch das ist noch m/z 145.\n\n**Zerfall:** Das Amin ist eine viel stärkere Base als das Alken. Das Proton geht mit: 145 − 42 = **m/z 103**, und Propen bleibt neutral.\n\n![ESI-Schema von N,N-Dipropylethan-1,2-diamin, ausgefüllt](img/struktur-3a-e17-esi.svg)"
+      },
+      {
+       "titel": "Kontrolle und Punkte",
+       "text": "114 + 30 = 144, 115 + 29 = 144, 103 + 42 = 145. Ein Diamin dieser Art stand in WiSe 23/24. Schließt du dort aus der geraden Masse auf „kein N“, stimmt schon die Zuordnung nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "58 als Ion und 58 als Neutralteilchen",
+     "aufgabe": "*N*-Benzyl-*N'*,*N'*-dimethyl-*N*-phenylethan-1,2-diamin (M = 254) hat zwei sehr verschiedene N-Atome. Vervollständige die Kästchen mit Strukturen, m/z und Reaktionsnamen. Lege dich bei jeder Struktur fest, wo Ladung und ungepaartes Elektron sitzen.\n\n![Leeres Fragmentierungsschema von N-Benzyl-N',N'-dimethyl-N-phenylethan-1,2-diamin](img/struktur-3a-e18-leer.svg)\n\nZusatz: m/z 58 und m/z 196 entstehen durch Bruch **derselben** Bindung. Welches ist der Basispeak und warum? Warum gibt es im ESI-Ast keinen PBC?",
+     "ergebnis": "EI: 58 (α, Ladung am aliphatischen N, Basispeak), 196 (α, Ladung am anderen N), 91 (Benzylspaltung) → 65. ESI: 255 → INC → 91, kein PBC",
+     "loesung": [
+      {
+       "titel": "a) Welches N wird ionisiert?",
+       "text": "- **N(CH₃)₂**, aliphatisch: Das freie Elektronenpaar gehört ihm allein.\n- **N mit Phenyl und Benzyl:** Das Elektronenpaar ist in den Phenylring hinein verteilt und deshalb weniger basisch.\n\nDas Molekül-Ion zeichnest du mit •⁺ am **aliphatischen** N. Für 196 und 91 startet die Reaktion am anderen N oder am Ring, denn bei EI entstehen Molekül-Ionen mit der Lücke an verschiedenen Stellen."
+      },
+      {
+       "titel": "Dieselbe Bindung, zwei Ionen",
+       "text": "Zwischen den beiden N liegt N–CH₂–**|**–CH₂–N. Bricht die Bindung in der Mitte, entstehen zwei Teile:\n\n| geht ab | Rechnung | Ion |\n|---|---|---|\n| C₁₄H₁₄N• | 254 − 196 | **m/z 58** |\n| C₃H₈N• | 254 − 58 | **m/z 196** |\n\nJeder Teil kann die Ladung behalten, der andere geht als Radikal. Deshalb taucht 58 einmal als **Ion** und einmal als **Neutralteilchen** auf: 58 + 196 = 254."
+      },
+      {
+       "titel": "Wer gewinnt?",
+       "text": "58 ist CH₂=N⁺(CH₃)₂. Die zwei Methylgruppen stabilisieren das Plus am N. Bei 196 konkurriert der Phenylring um das Elektronenpaar, das Iminium-Ion ist ungünstiger. Also ist **58 der Basispeak**. Das gilt für fast alle Verbindungen mit –CH₂–N(CH₃)₂ am Ende, darunter viele Arzneistoffe."
+      },
+      {
+       "titel": "Benzylspaltung",
+       "text": "Am zweiten N hängt CH₂–C₆H₅. 254 − 163 = **91**, das Benzylkation. Danach 91 − 26 (C₂H₂) = **65**, und weiter 65 − 26 = 39.\n\n![EI-Schema von N-Benzyl-N',N'-dimethyl-N-phenylethan-1,2-diamin, ausgefüllt](img/struktur-3a-e18-ei.svg)"
+      },
+      {
+       "titel": "b) ESI-Ast ohne PBC",
+       "text": "MH⁺ = **255**. Das Proton sitzt zuerst am basischsten N, also am N(CH₃)₂. Beim Stoß wird es beweglich und kann zum anderen N wandern. Dann bricht die Bindung zum Benzylrest.\n\n**INC:** Die Bindung zur Kette bricht heterolytisch, das Elektronenpaar bleibt am N. Es liegen nebeneinander: Benzylkation (91 u) und *N*,*N*-Dimethyl-*N'*-phenylethan-1,2-diamin (164 u). Zusammen immer noch m/z 255, denn es ist nichts weggeflogen.\n\nDas Benzylkation hat **kein β-H**: Das Nachbar-C gehört zum Ring und trägt kein H. Es kann kein Alken bilden, also gibt es **keinen PBC**. Die Ladung bleibt am Benzyl.\n\n![ESI-Schema von N-Benzyl-N',N'-dimethyl-N-phenylethan-1,2-diamin, ausgefüllt](img/struktur-3a-e18-esi.svg)"
+      },
+      {
+       "titel": "Kontrolle und Punkte",
+       "text": "M = 254 gerade, zwei N. 58 und 196 haben ein N und sind gerade, 91 hat keins und ist ungerade. Verbindungen dieser Bauart (Antihistaminika) standen in SoSe 20 und SoSe 22. Typischer Fehler: 58 als C₃H₆O•⁺ (McLafferty) deuten. Das Molekül hat kein O."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verzweigtes α-C: am N bleibt Ethyl",
+     "aufgabe": "Im *N*-Methyl-*N*-propylhexan-2-amin ist ein α-C **verzweigt**. Vervollständige die Kästchen mit Strukturen, m/z und Reaktionsnamen. Lege dich bei jeder Struktur fest, wo Ladung und ungepaartes Elektron sitzen.\n\n![Leeres Fragmentierungsschema von N-Methyl-N-propylhexan-2-amin](img/struktur-3a-e19-leer.svg)\n\nZusatz: Aus m/z 100 entsteht m/z 72 durch eine McLafferty-Umlagerung von Onium-Ionen. Welcher Rest bleibt am N zurück, und warum ist es diesmal kein Methyl?",
+     "ergebnis": "EI: 100 (− C₄H₉•), 128 (− C₂H₅•), 142 (− CH₃•); 100 → 72 (McLafferty, Ethyl bleibt am N) und 58 (Onium). ESI: 158 → 74 + Hexen",
+     "loesung": [
+      {
+       "titel": "a) α-C-Atome durchgehen",
+       "text": "M = **157**, ein N, •⁺ am N. Am N hängen drei Reste:\n\n- **CH₃:** kein β-C, keine α-Spaltung\n- **Propyl:** ein Nachbar am α-C, es geht C₂H₅• ab\n- **Hexan-2-yl:** Das α-C trägt **zwei** C-Reste, CH₃ und C₄H₉. Beide können abgehen."
+      },
+      {
+       "titel": "α-Spaltungen",
+       "text": "| geht ab | Rechnung | Ion |\n|---|---|---|\n| C₄H₉• | 157 − 57 | **m/z 100** |\n| C₂H₅• | 157 − 29 | **m/z 128** |\n| CH₃• | 157 − 15 | **m/z 142** |\n\nReihenfolge nach der Größe des Radikals: C₄H₉• vor C₂H₅• vor CH₃•. Also ist **100** das stärkste Signal."
+      },
+      {
+       "titel": "Das Ion 100 genau ansehen",
+       "text": "Das verzweigte α-C behält seine Methylgruppe. Das Ion ist deshalb **nicht** CH₂=N⁺, sondern **CH₃–CH=N⁺**(CH₃)C₃H₇. Wer hier CH₂=N⁺ zeichnet, hat ein C zu wenig und kommt auf 86."
+      },
+      {
+       "titel": "Folgereaktionen",
+       "text": "Am N⁺ hängt noch Propyl:\n\n| aus | Weg | geht ab | m/z |\n|---|---|---|---|\n| 100 | McLafferty | C₂H₄, 28 u | 100 − 28 = **72** |\n| 100 | Onium | C₃H₆, 42 u | 100 − 42 = **58** |\n\nBei der McLafferty-Umlagerung wandert das H vom γ-C an das C der C=N⁺-Bindung. Sonst wird aus CH₂= ein CH₃. Hier wird aus CH₃–**CH**= ein CH₃–**CH₂**–, also **Ethyl**. Ergebnis: CH₂=N⁺(CH₃)C₂H₅, m/z 72.\n\nBei der Onium-Reaktion bleibt die Doppelbindung, wo sie ist: CH₃–CH=N⁺H–CH₃, m/z 58.\n\n![EI-Schema von N-Methyl-N-propylhexan-2-amin, ausgefüllt](img/struktur-3a-e19-ei.svg)"
+      },
+      {
+       "titel": "Faustregel anpassen",
+       "text": "„McLafferty lässt ein CH₃ am N“ gilt nur, wenn das Ion mit CH₂=N⁺ beginnt. Allgemein: **Am N bleibt das C der Doppelbindung mit einem H mehr.** Die zweite Hälfte der Regel gilt immer: Das Alken hat ein C weniger als die Kette."
+      },
+      {
+       "titel": "b) ESI-Ast",
+       "text": "MH⁺ = 158.\n\n**INC:** Die Bindung zur Kette bricht heterolytisch, das Elektronenpaar bleibt am N. Es liegen nebeneinander: Hexan-2-yl-Kation (85 u) und *N*-Methylpropylamin (73 u). Zusammen immer noch m/z 158, denn es ist nichts weggeflogen.\n\n**PBC:** Das Carbenium-Ion gibt ein H⁺ vom β-C ab und wird zu Hex-1-en. Beide Neutralteilchen halten das Proton gemeinsam fest. Auch das ist noch m/z 158.\n\n**Zerfall:** Das Amin ist eine viel stärkere Base als das Alken. Das Proton geht mit: 158 − 84 = **m/z 74**, und Hex-1-en bleibt neutral.\n\nDas sekundäre Kation hat β-H auf **beiden** Seiten, es kann also auch Hex-2-en entstehen. Masse und Ion bleiben gleich, beide Antworten sind richtig.\n\n![ESI-Schema von N-Methyl-N-propylhexan-2-amin, ausgefüllt](img/struktur-3a-e19-esi.svg)"
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Verzweigung, drei α-Spaltungen und die richtige Buchführung beim H. In 21/22 ging genau so etwas schief: Dort musste das Ion CH₃CH=O⁺ heißen, wer es anders zeichnete, konnte den nächsten Schritt nicht mehr erklären. Kontrolle: alle Fragmente haben ein N und sind gerade: 100, 72, 58, 128, 142, 74."
+      }
+     ]
     }
    ]
   },
@@ -934,6 +1134,38 @@
       {
        "titel": "Kontrolle und Punkte",
        "text": "131 + 71 = 143 + 59 = 202. Alle Fragmente ungerade (kein N, geschlossenschalig).\n\nVerknüpft sind hier α-Spaltung mit Alkyl- und Alkoxy-Verlust, mehrfache Onium-Reaktion und der INC mit einem stabilisierten Kation. In 21/22 war ein ähnliches Acetal dran, dort begann der Weg mit dem Verlust von H•."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: Acetal aus −31 und −99",
+     "aufgabe": "Ein Acetal R–CH(OR')₂ mit unverzweigten Resten hat M = 174. Im EI-Spektrum fehlt M•⁺, du siehst:\n\n| Methode | Signale |\n|---|---|\n| EI | 75 (100 %), 143 (30 %) |\n| ESI, MS/MS von 175 | 143 |\n\nFolgefragmente von m/z 75 durch Onium-Reaktion findest du **nicht**.\n\na) Bestimme R' aus dem Verlust zu m/z 143.\n\nb) Bestimme R und die Summenformel.\n\nc) Erkläre, warum 75 keine Onium-Reaktion zeigt.\n\nd) Im EI geht 31 u ab, im ESI 32 u. Beide Ionen haben m/z 143. Wie passt das zusammen?",
+     "ergebnis": "a) R' = CH₃. b) R = C₇H₁₅, C₁₀H₂₂O₂, 1,1-Dimethoxyoctan. c) Methyl hat kein β-H. d) EI: M•⁺ verliert CH₃O•, ESI: MH⁺ verliert CH₃OH",
+     "loesung": [
+      {
+       "titel": "a) Das Alkoxy-Radikal",
+       "text": "Aus dem Acetal geht bei EI gern ein Alkoxy-Radikal R'O• ab, das ist eine α-Spaltung. 174 − 143 = **31** = 12 + 3 + 16 = CH₃O•. Also R' = **CH₃**."
+      },
+      {
+       "titel": "b) Der andere Rest am Acetal-C",
+       "text": "Am Acetal-C hängen H, R und zweimal OCH₃. Die zweite α-Spaltung wirft R• hinaus: 174 − 75 = **99**. Alkylreste haben die Masse 14n + 1, also n = 7: R = C₇H₁₅.\n\nGegenprobe mit dem Ion: CH(OCH₃)₂⁺ = 12 + 1 + 2 · 31 = 75. Diese 75 ist das Erkennungszeichen **aller** Dimethylacetale von Aldehyden."
+      },
+      {
+       "titel": "b) Zusammensetzen",
+       "text": "C₇H₁₅–CH(OCH₃)₂: 99 + 13 + 62 = 174. Das ist **1,1-Dimethoxyoctan**, C₁₀H₂₂O₂ (Dimethylacetal des Octanals).\n\n![EI-Schema von 1,1-Dimethoxyoctan, ausgefüllt](img/struktur-3a-e20-ei.svg)"
+      },
+      {
+       "titel": "c) Keine Onium-Reaktion",
+       "text": "Bei der Onium-Reaktion bricht die Bindung O–C, und der Rest geht als **Alken** ab. Dafür braucht er mindestens zwei C und ein β-H. Methyl hat nur ein C. Das Ion 75 trägt nur Methylgruppen am O, hier ist Schluss.\n\nBei Ethyl- oder Propylacetalen sähest du dagegen − 28 oder − 42. **Fehlende** Signale sind also auch eine Information."
+      },
+      {
+       "titel": "d) 31 und 32",
+       "text": "- **EI:** M•⁺ (174) ist ein Radikalkation und verliert das Radikal CH₃O• (31 u).\n- **ESI:** MH⁺ (175) ist geschlossenschalig und verliert das Molekül CH₃OH (32 u).\n\nDas Proton macht den Unterschied von 1 u wieder wett: 174 − 31 = 175 − 32 = 143. Es ist dasselbe Oxonium-Ion C₇H₁₅–CH=O⁺–CH₃.\n\n![ESI-Schema von 1,1-Dimethoxyoctan, ausgefüllt](img/struktur-3a-e20-esi.svg)"
+      },
+      {
+       "titel": "Kontrolle und Punkte",
+       "text": "M gerade, kein N. Bei einem Acetal rechnest du immer mit zwei α-Spaltungen: Alkoxy-Radikal weg oder Kette weg. Typischer Fehler: 99 als C₅H₇O₂ oder 75 als C₆H₃⁺ deuten. Das Ion muss zum Molekül passen."
       }
      ]
     }
@@ -1357,6 +1589,78 @@
        "text": "Isotopenrechnung, Begriff „isobar“ und σ-Spaltung. Typische Fehler: das höchste Signal (192) für M halten, oder die zwei Beiträge bei 192 nicht addieren."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "EI und ESI am selben Diamin",
+     "aufgabe": "1,4-Diethylpiperazin (C₈H₁₈N₂) wird einmal mit EI und einmal mit ESI untersucht.\n\n![Strukturformel 1,4-Diethylpiperazin](img/struktur-3a-d7.svg)\n\na) Zeichne das Molekül-Ion M•⁺ (EI), MH⁺ und [M+2H]²⁺ (beide ESI) mit Ladungsort.\n\nb) Im EI-Spektrum steht neben M•⁺ ein starkes Signal bei m/z 127. Zeichne seine Bildung mit Elektronenpfeilen.\n\nc) Stelle die Isotopologen-Tabelle für alle vier Ionen auf (höchstens ein ¹³C, eine Nachkommastelle).\n\nd) Bei welchem der vier Ionen ändert sich die Intensität des ¹³C-Signals und warum?",
+     "ergebnis": "a) •⁺ an einem N, H⁺ an einem N, je ein H⁺ an beiden N:\n\n![Molekül-Ion, einfach und zweifach protoniertes 1,4-Diethylpiperazin mit Ladungsort](img/struktur-3a-d7-ionen.svg)\n\nb) α-Spaltung, − CH₃•:\n\n![α-Spaltung von 1,4-Diethylpiperazin](img/struktur-3a-d7-alpha.svg)\n\nc) M•⁺: 142 / 143 (100 / 8,8); M − CH₃: 127 / 128 (100 / 7,7); MH⁺: 143 / 144 (100 / 8,8); [M+2H]²⁺: 72 / 72,5 (100 / 8,8).\n\nd) Nur beim Fragment 127, es hat 7 statt 8 C",
+     "loesung": [
+      {
+       "titel": "a) Drei Ionen aus einem Molekül",
+       "text": "M = 8·12 + 18 + 2·14 = **142**, gerade, weil zwei N.\n\n- **M•⁺:** ein Elektron weniger, •⁺ an **einem** N, m/z 142\n- **MH⁺:** ein Proton an einem N, m/z 143\n- **[M+2H]²⁺:** je ein Proton an **beiden** N, (142 + 2)/2 = 72\n\n![Molekül-Ion, einfach und zweifach protoniertes 1,4-Diethylpiperazin mit Ladungsort](img/struktur-3a-d7-ionen.svg)\n\nAn dasselbe N passen keine zwei Protonen. Beide N sind gleichwertig, es ist egal, welches du bei M•⁺ und MH⁺ nimmst."
+      },
+      {
+       "titel": "b) α-Spaltung",
+       "text": "142 − 127 = 15 = CH₃•. An jedem N hängt eine Ethylgruppe: α-C ist das CH₂, β-C ist das CH₃. Die Bindung dazwischen bricht.\n\n![α-Spaltung von 1,4-Diethylpiperazin mit drei halben Pfeilen](img/struktur-3a-d7-alpha.svg)\n\nBricht stattdessen eine Ringbindung, öffnet sich nur der Ring und die Masse bleibt 142."
+      },
+      {
+       "titel": "c) Tabelle",
+       "text": "| Isotopolog | m/z | rel. Int. |\n|---|---|---|\n| [¹²C₈H₁₈N₂]•⁺ | 142 | 100 |\n| [¹³C¹²C₇H₁₈N₂]•⁺ | 143 | 8,8 |\n| [¹²C₇H₁₅N₂]⁺ | 127 | 100 |\n| [¹³C¹²C₆H₁₅N₂]⁺ | 128 | 7,7 |\n| [¹²C₈H₁₉N₂]⁺ | 143 | 100 |\n| [¹³C¹²C₇H₁₉N₂]⁺ | 144 | 8,8 |\n| [¹²C₈H₂₀N₂]²⁺ | 72 | 100 |\n| [¹³C¹²C₇H₂₀N₂]²⁺ | 72,5 | 8,8 |\n\nBeachte die Schreibweise: M•⁺ hat **18** H und den Radikalpunkt, MH⁺ hat 19 H, das Dikation 20 H und 2+."
+      },
+      {
+       "titel": "c) Rechenweg",
+       "text": "- m/z: M•⁺ = 142, MH⁺ = 143, Dikation = 144/2 = 72\n- Abstand: 1 bei z = 1, **0,5** beim Dikation\n- Intensität: 8 C · 1,1 = **8,8 %**, beim Fragment 7 C · 1,1 = **7,7 %**"
+      },
+      {
+       "titel": "d) Wovon hängt die Intensität ab?",
+       "text": "Nur von der Zahl der C-Atome im Ion. Ionisierungsmethode, Protonen und Ladung ändern daran nichts. Erst wenn ein C-haltiges Stück abgeht, wird der Wert kleiner: CH₃• nimmt ein C mit."
+      },
+      {
+       "titel": "Vorsicht bei m/z 143",
+       "text": "Im EI-Spektrum ist 143 das ¹³C-Signal von M•⁺ (8,8 %). Im ESI-Spektrum ist 143 das Ion MH⁺ selbst (100 %). Gleiches m/z, andere Bedeutung: Schau immer zuerst, welche Methode benutzt wurde."
+      },
+      {
+       "titel": "Punkte",
+       "text": "Diese Mischung aus EI und ESI ist naheliegend, weil Aufgabe 6 und Aufgabe 7 beide Methoden verwenden. Verloren gehen Punkte für fehlende Ladungen in der Formel, für den fehlenden Punkt bei M•⁺ und für 144/145 statt 72/72,5."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Fertige Tabelle: finde die Fehler",
+     "aufgabe": "*N*-Pentyl-1-methylpiperidin-4-amin (C₁₁H₂₄N₂, M = 184) bildet ein zweifach protoniertes Dikation. Es zerfällt in zwei Monokationen mit m/z 115 und m/z 71.\n\n![Strukturformel N-Pentyl-1-methylpiperidin-4-amin](img/struktur-3a-d8.svg)\n\nEin Kommilitone gibt diese Tabelle ab:\n\n| Isotopolog | m/z | rel. Int. |\n|---|---|---|\n| [¹²C₁₁H₂₄N₂]⁺ | 93 | 100 |\n| [¹³C¹²C₁₀H₂₄N₂]⁺ | 94 | 13,1 |\n| [¹²C₆H₁₅N₂]⁺ | 115 | 100 |\n| [¹³C¹²C₅H₁₅N₂]⁺ | 116 | 12,1 |\n| [¹²C₅H₁₁]⁺ | 71 | 100 |\n| [¹³C¹²C₄H₁₁]⁺ | 72 | 5,5 |\n\na) Finde alle Fehler und begründe sie.\n\nb) Schreibe die richtige Tabelle.\n\nc) Zeichne beide Monokationen mit Ladungsort.",
+     "ergebnis": "a) Fünf Fehler: zwei H fehlen, Ladung 2+ fehlt, 94 statt 93,5, 13,1 statt 12,1, 12,1 statt 6,6.\n\nb)\n\n| Isotopolog | m/z | rel. Int. |\n|---|---|---|\n| [¹²C₁₁H₂₆N₂]²⁺ | 93 | 100 |\n| [¹³C¹²C₁₀H₂₆N₂]²⁺ | 93,5 | 12,1 |\n| [¹²C₆H₁₅N₂]⁺ | 115 | 100 |\n| [¹³C¹²C₅H₁₅N₂]⁺ | 116 | 6,6 |\n| [¹²C₅H₁₁]⁺ | 71 | 100 |\n| [¹³C¹²C₄H₁₁]⁺ | 72 | 5,5 |\n\nc) Proton am tertiären Ring-N (115), Plus am C der Pentylgruppe (71)",
+     "loesung": [
+      {
+       "titel": "a) Zeile für Zeile prüfen",
+       "text": "Geh bei jeder Zeile dieselben vier Fragen durch: Stimmt die **H-Zahl**? Stimmt die **Ladung**? Stimmt der **Abstand**? Stimmt die **C-Zahl** hinter der Intensität?"
+      },
+      {
+       "titel": "a) Fehler 1 und 2: die Formel des Dikations",
+       "text": "Zweifach protoniert heißt **zwei H mehr**: H₂₆ statt H₂₄. Außerdem gehört **2+** an die Klammer, nicht +. Beides wird getrennt gewertet."
+      },
+      {
+       "titel": "a) Fehler 3: der Abstand",
+       "text": "Das m/z der ersten Zeile stimmt: (184 + 2)/2 = 93. Das ¹³C-Isotopolog hat die Masse 187, also 187/2 = **93,5**, nicht 94. Abstand = 1/z = 0,5."
+      },
+      {
+       "titel": "a) Fehler 4 und 5: die Intensitäten",
+       "text": "- Dikation: 11 C · 1,1 = **12,1**, nicht 13,1. Ein reiner Rechenfehler, der in einer echten Klausur genau so vorkam.\n- m/z 116: Die 12,1 gehört zum Dikation. Das Fragment hat nur noch 6 C: 6 · 1,1 = **6,6**.\n\nDie letzte Zeile ist richtig: 5 C · 1,1 = 5,5. Das hilft bei der Kontrolle: 6,6 + 5,5 = 12,1, denn die C-Atome verteilen sich auf beide Fragmente."
+      },
+      {
+       "titel": "b) Richtige Tabelle",
+       "text": "| Isotopolog | m/z | rel. Int. |\n|---|---|---|\n| [¹²C₁₁H₂₆N₂]²⁺ | 93 | 100 |\n| [¹³C¹²C₁₀H₂₆N₂]²⁺ | 93,5 | 12,1 |\n| [¹²C₆H₁₅N₂]⁺ | 115 | 100 |\n| [¹³C¹²C₅H₁₅N₂]⁺ | 116 | 6,6 |\n| [¹²C₅H₁₁]⁺ | 71 | 100 |\n| [¹³C¹²C₄H₁₁]⁺ | 72 | 5,5 |"
+      },
+      {
+       "titel": "c) Strukturen",
+       "text": "Das verbliebene Proton sitzt am basischeren N, dem **tertiären** Ring-N. Die NH₂-Gruppe ist neutral. Beim Pentylkation steht das Plus an einem bestimmten C (als primäres oder nach H-Wanderung als sekundäres Kation).\n\n![Dikation und Fragment-Ionen mit Ladungsort](img/struktur-3a-d8-cid.svg)"
+      },
+      {
+       "titel": "Merke",
+       "text": "Die Dikation-Tabelle kam in WiSe 23/24 und 25/26 dran und ist reine Buchführung. Nimm dir am Ende 30 Sekunden für zwei Proben: Massen der Fragmente = 2 · m/z des Dikations, Intensitäten der Fragmente = Intensität des Dikations."
+      }
+     ]
     }
    ]
   },
@@ -1584,6 +1888,74 @@
       {
        "titel": "Was hier zusammenkommt",
        "text": "Ladung aus dem Isotopenabstand, Molmasse, Massen- und Ladungsbilanz. Dasselbe Schema hilft bei Peptiden mit b- und y-Ionen: b + y = M + 2 bei zwei Ladungen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Vorläufer und Fragment beide bei 151",
+     "aufgabe": "Ein Ion mit m/z 151 wird isoliert und mit Stoßgas beschossen. Danach steht im CID-Spektrum wieder nur ein Signal bei m/z 151. Ein Mitschüler meint: „Das Ion ist nicht zerfallen.“ Die vergrößerten Isotopenmuster vor und nach dem Stoß:\n\n![Isotopenmuster bei m/z 151 vor und nach CID](img/struktur-3a-cid-151.svg)\n\na) Widerlege den Mitschüler.\n\nb) Bestimme Ladung, Masse des Vorläufer-Ions und M.\n\nc) Wie viele C haben Vorläufer und Fragmente?\n\nd) Wie ist es möglich, dass nur **ein** Fragment-Signal auftaucht?",
+     "ergebnis": "a) Abstand und Höhe des ¹³C-Signals haben sich geändert. b) z = 2, 302 u, M = 300. c) 18 und 9. d) Es entstehen zwei einfach geladene Ionen mit derselben Nominalmasse 151",
+     "loesung": [
+      {
+       "titel": "a) Nicht nur auf m/z schauen",
+       "text": "| | vorher | nachher |\n|---|---|---|\n| Abstand | 0,5 | 1,0 |\n| ¹³C-Signal | 19,8 % | 9,9 % |\n\nAndere Ladung und andere C-Zahl: Es ist ein **anderes Ion**, nur zufällig mit demselben m/z."
+      },
+      {
+       "titel": "b) Vorläufer-Ion",
+       "text": "Abstand 0,5 → z = **2**. Gesamtmasse 2 · 151 = **302 u**. Zwei Protonen abziehen: M = **300**."
+      },
+      {
+       "titel": "c) C-Zahlen",
+       "text": "$$n(\\mathrm{C}) = \\frac{19{,}8}{100\\cdot 0{,}011} = 18 \\qquad \\frac{9{,}9}{100\\cdot 0{,}011} = 9$$\n\nDas Fragment hat genau halb so viele C wie der Vorläufer."
+      },
+      {
+       "titel": "d) Bilanz aufstellen",
+       "text": "Masse und Ladung müssen sich auf die Bruchstücke verteilen:\n\n- Masse: 302 = 151 + 151\n- Ladung: 2 = 1 + 1\n- C-Atome: 18 = 9 + 9\n\nBeide Bruchstücke liegen bei m/z 151 und fallen im Spektrum zusammen. Man sieht ein Signal, es sind aber **zwei** Ionen."
+      },
+      {
+       "titel": "Ein passendes Molekül",
+       "text": "Zum Beispiel *N*-(3,4-Dimethoxybenzyl)-*N*-methyl-3-(pyridin-3-yl)propan-1-amin, C₁₈H₂₄N₂O₂. Ein Proton sitzt am aliphatischen N, eines am Pyridin-N. Die Bindung zum Benzylrest bricht: Es entstehen ein Benzylkation C₉H₁₁O₂⁺ und ein protoniertes Amin C₉H₁₅N₂⁺, beide 151 u. Sie sind **isobar**.\n\n![Dikation zerfällt in zwei isobare Ionen mit m/z 151](img/struktur-3a-cid-151-mol.svg)"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Auf der Achse steht m/z. Ob ein Ion zerfallen ist, zeigen Abstand und Höhe der Isotopensignale. Typischer Fehler: M = 150 angeben, weil 151 wie MH⁺ aussieht. Der Abstand 0,5 schließt das aus."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Neutralverlust am Dikation: 8,5 statt 17",
+     "aufgabe": "Das Ion bei m/z 300 (Isotopenabstand 0,50) wird mit CID untersucht. Im Spektrum (modelliert) stehen:\n\n| m/z | Isotopenabstand |\n|---|---|\n| 450 | 1,00 |\n| 300 | 0,50 (Rest des Vorläufers) |\n| 291,5 | 0,50 |\n| 283 | 0,50 |\n| 150 | 1,00 |\n\n![CID-Spektrum eines Dikations mit Fragmenten bei 150, 283, 291,5 und 450](img/struktur-3a-cid-neutral.svg)\n\na) Bestimme M.\n\nb) Bei welchen Fragmenten geht etwas **Neutrales** ab, und welche Masse hat es?\n\nc) Welches Molekül ist es vermutlich? Warum kann es nicht •OH sein?\n\nd) Deute die beiden übrigen Signale.",
+     "ergebnis": "a) M = 598. b) 291,5: − 17 u; 283: − 34 u (zweimal 17). c) NH₃, Even-Electron-Rule. d) 450 und 150 sind Partner: zusammen 600, Ladung 1 + 1",
+     "loesung": [
+      {
+       "titel": "a) Vorläufer-Ion",
+       "text": "Abstand 0,50 → z = 2. Masse des Ions: 2 · 300 = 600 u. Minus zwei Protonen: M = **598**."
+      },
+      {
+       "titel": "b) Woran erkennt man Neutralverlust?",
+       "text": "Der Abstand ist bei 291,5 und 283 immer noch 0,50. Diese Fragmente tragen also **beide** Ladungen. Das abgespaltene Teilchen muss neutral sein."
+      },
+      {
+       "titel": "b) Masse des Neutralteilchens",
+       "text": "Erst in Massen umrechnen, dann abziehen:\n\n- 2 · 291,5 = 583, also 600 − 583 = **17 u**\n- 2 · 283 = 566, also 600 − 566 = **34 u**\n\nAuf der Achse sind es nur 8,5 und 17. Regel: **Bei z = 2 verschiebt sich das Signal um die halbe Masse.** Wer 300 − 283 = 17 rechnet und „einmal NH₃“ schreibt, hat die Ladung vergessen."
+      },
+      {
+       "titel": "c) Welches Teilchen?",
+       "text": "17 u sind NH₃ oder •OH. Das Dikation ist geschlossenschalig (protoniert, kein ungepaartes Elektron). Nach der **Even-Electron-Rule** gehen nur ganze Moleküle ab: **NH₃**. 34 u sind zwei NH₃, also hat das Molekül wohl zwei Aminogruppen."
+      },
+      {
+       "titel": "d) Das Paar",
+       "text": "450 und 150 haben den Abstand 1,00, also je eine Ladung. 450 + 150 = 600: genau die Masse des Vorläufers. Das Dikation ist in zwei geladene Teile zerfallen. 450 liegt **rechts** vom Vorläufer, das geht nur, weil er zweifach geladen war."
+      },
+      {
+       "titel": "Zwei Sorten Zerfall",
+       "text": "| | Neutralverlust | Ladungstrennung |\n|---|---|---|\n| Ladung des Fragments | bleibt 2+ | 1+ und 1+ |\n| Isotopenabstand | 0,5 | 1,0 |\n| Lage | links vom Vorläufer | links **und** rechts |\n\nDamit kannst du jedes CID-Spektrum eines Dikations sortieren, bevor du über Strukturen nachdenkst."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Ladung aus dem Isotopenabstand, Massenbilanz und die 17-u-Frage aus Aufgabe 5. Bisher wurden in Klausuren nur Ladungstrennungen gefragt (Dikation in zwei Monokationen). Ein Neutralverlust wäre der naheliegende nächste Schritt."
       }
      ]
     }
@@ -1821,6 +2193,78 @@
       {
        "titel": "Probe und Lehre",
        "text": "6·12 + 4 + 158 = 234. Reihenfolge merken: erst Muster (welche Halogene?), dann M festlegen (kleinstes m/z der Gruppe), dann n(C) aus M+1 **geteilt durch M**, dann H."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "M+2 nur 4,5 %: Schwefel",
+     "aufgabe": "Das EI-Spektrum einer Verbindung aus C, H und **einem** weiteren Element zeigt das Molekül-Ion bei\n\n| m/z | rel. Int. |\n|---|---|\n| 146 | 100 |\n| 147 | 8,8 |\n| 148 | 4,5 |\n\nWichtige Fragmente: 103, 61, 57 und 47.\n\na) Welches Element steckt dahinter? Schließe Cl und Br aus.\n\nb) Bestimme Summenformel und DBÄ.\n\nc) Leite aus m/z 103 die Struktur ab (die Ketten sind unverzweigt) und erkläre 61, 57 und 47.\n\nIsotope: ³²S 94,99 %, ³⁴S 4,25 %",
+     "ergebnis": "a) ein S. b) C₈H₁₈S, DBÄ 0. c) Dibutylsulfid: 103 = α (− C₃H₇•), 61 = McLafferty am Onium (− C₃H₆), 47 = Onium (− C₄H₈), 57 = C₄H₉⁺ (σ heterolytisch)",
+     "loesung": [
+      {
+       "titel": "a) Das M+2-Signal",
+       "text": "Ein Cl gäbe 32 %, ein Br 97 %. 4,5 % passt zu **Schwefel**: 4,25/94,99 = 4,5 %. Ohne S, Cl oder Br wäre bei M+2 praktisch nichts zu sehen, denn zwei ¹³C im selben Molekül sind sehr selten (hier rund 0,3 %)."
+      },
+      {
+       "titel": "b) Zahl der C",
+       "text": "$$n(\\mathrm{C}) = \\frac{8{,}8}{100\\cdot 0{,}011} = 8{,}0$$"
+      },
+      {
+       "titel": "b) Summenformel",
+       "text": "146 − 32 (S) − 8·12 = **18** → 18 H: **C₈H₁₈S**. Gerade Masse, kein N.\n\nS zählt bei der DBÄ nicht mit (zweibindig wie O):\n\n$$\\mathrm{DB\\ddot{A}} = \\frac{2\\cdot 8 - 18 + 2}{2} = 0$$\n\nAlso keine Ringe, keine Doppelbindungen: ein Thiol oder ein Sulfid."
+      },
+      {
+       "titel": "c) Struktur aus der α-Spaltung",
+       "text": "146 − 103 = **43** = C₃H₇•. Schwefel verhält sich wie N und O: Es bricht die Bindung zwischen α- und β-C. Der Rest am S hat ein CH₂ mehr als das Radikal, also **Butyl**. Es gibt nur **eine** α-Spaltung, also sind beide Ketten gleich: **Dibutylsulfid**. Probe: 2 · 57 + 32 = 146.\n\nEin Thiol scheidet aus: Octan-1-thiol würde C₇H₁₅• verlieren und nur 47 liefern. Propylpentylsulfid hätte zwei verschiedene α-Spaltungen (117 und 89)."
+      },
+      {
+       "titel": "c) Die übrigen Fragmente",
+       "text": "103 ist CH₂=S⁺–C₄H₉, die zweite Butylkette hängt noch dran:\n\n| aus | Weg | geht ab | m/z |\n|---|---|---|---|\n| 103 | McLafferty | C₃H₆, 42 u | **61** |\n| 103 | Onium | C₄H₈, 56 u | **47** |\n| 146 | σ heterolytisch | C₄H₉S•, 89 u | **57** |\n\n61 = CH₂=S⁺–CH₃, 47 = CH₂=S⁺–H. Genau dieselben Reaktionen wie bei den Aminen."
+      },
+      {
+       "titel": "Gegenprobe im Muster",
+       "text": "103, 61 und 47 enthalten noch S und haben jeweils einen kleinen Partner 2 u höher (4,5 %). 57 hat keinen. Im Spektrum ist das kaum zu sehen, beim Molekül-Ion reicht es aber zum Erkennen."
+      },
+      {
+       "titel": "Merke",
+       "text": "M+2-Signale: **4,5 % S, 32 % Cl, 97 % Br.** 146 kann auch Dichlorbenzol sein (100 : 64 : 10). Gleiche Nominalmasse, völlig anderes Muster. Deshalb bei jeder Summenformel-Aufgabe zuerst M+2 ansehen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "MS und IR zusammen: drei isomere Amide",
+     "aufgabe": "Eine Verbindung zeigt im EI-Spektrum das Molekül-Ion\n\n| m/z | rel. Int. |\n|---|---|\n| 169 | 100 |\n| 170 | 8,8 |\n| 171 | 32,0 |\n| 172 | 2,8 |\n\nund die Fragmente 139 (100 %, Partner 141 mit 32 %) und 111 (Partner 113). Im IR-Spektrum gibt es oberhalb von 3100 cm⁻¹ **eine** Bande (3320 cm⁻¹) und eine starke Bande bei 1640 cm⁻¹.\n\nZur Wahl stehen 4-Chlor-*N*-methylbenzamid, 4-Chloracetanilid und 2-(4-Chlorphenyl)acetamid.\n\na) Leite die Summenformel und die DBÄ her.\n\nb) Welchen Kandidaten schließt das IR-Spektrum aus?\n\nc) Welcher Kandidat bleibt nach dem Massenspektrum übrig? Sage für jeden das Hauptfragment voraus.\n\nd) Wie viele ¹H- und ¹³C-Signale erwartest du für die Lösung? (N–H zählt mit.)",
+     "ergebnis": "a) C₈H₈ClNO, DBÄ 5. b) 2-(4-Chlorphenyl)acetamid (NH₂ hätte zwei Banden). c) 4-Chlor-N-methylbenzamid: 139 = − •NHCH₃ (30 u), 111 = − CO. d) 4 ¹H- und 6 ¹³C-Signale",
+     "loesung": [
+      {
+       "titel": "a) Formel aus dem Muster",
+       "text": "- **Ungerade** Masse: ungerade Zahl an N, also eins\n- M+2 = 32 %: ein Cl\n\n$$n(\\mathrm{C}) = \\frac{8{,}8}{100\\cdot 0{,}011} = 8{,}0$$\n\n169 − 35 (Cl) − 14 (N) − 96 (8 C) = 24. Das sind 8 H + 16 (O): **C₈H₈ClNO**. (24 H wären viel zu viele für 8 C.)\n\n$$\\mathrm{DB\\ddot{A}} = \\frac{2\\cdot 8 + 1 - 8 - 1 + 2}{2} = 5$$\n\nBenzolring (4) und eine C=O-Gruppe (1)."
+      },
+      {
+       "titel": "b) IR: wie viele N–H?",
+       "text": "| Gruppe | Banden um 3300 |\n|---|---|\n| –CO–NH₂ | zwei (νas, νs) |\n| –CO–NH–R | eine |\n| –CO–NR₂ | keine |\n\nHier ist es **eine**. Damit fällt 2-(4-Chlorphenyl)acetamid weg, es hat eine NH₂-Gruppe. 1640 cm⁻¹ ist die C=O-Streckschwingung des Amids, sie liegt tiefer als beim Keton oder Ester."
+      },
+      {
+       "titel": "c) Für jeden Kandidaten vorhersagen",
+       "text": "| Kandidat | geht ab | Hauptfragment |\n|---|---|---|\n| 4-Chlor-*N*-methylbenzamid | •NHCH₃, 30 u | **139** |\n| 4-Chloracetanilid | C₂H₂O, 42 u | **127** |\n| 2-(4-Chlorphenyl)acetamid | •CONH₂, 44 u | **125** |\n\n- *N*-Methylamid: α-Spaltung am Carbonyl, •NHCH₃ geht ab. Übrig bleibt Cl–C₆H₄–C≡O⁺.\n- Acetanilid: Keten geht ab, ein H bleibt beim Chloranilin-Ion.\n- Arylacetamid: Benzylspaltung zum Chlorbenzylkation."
+      },
+      {
+       "titel": "c) Entscheidung",
+       "text": "Gemessen sind **139** und **111**. 169 − 139 = **30 u** = •NHCH₃ (14 + 1 + 15). Dann 139 − 28 (CO) = 111, das Chlorphenylkation. Beide mit Cl-Partner, das Cl sitzt am Ring. Also **4-Chlor-*N*-methylbenzamid**."
+      },
+      {
+       "titel": "Die Reihe der Amide und Ester",
+       "text": "Am Carbonyl neben dem Ring geht immer der Rest als Radikal ab. Die Differenz verrät ihn: 16 = •NH₂, 17 = •OH, **30 = •NHCH₃**, 31 = CH₃O•, 45 = C₂H₅O•. Das Ion 139 ist jedes Mal dasselbe."
+      },
+      {
+       "titel": "d) Signalzahl",
+       "text": "¹H: CH₃, N–H und zwei Sorten Ring-H (*para*-disubstituiert) = **4**. ¹³C: CH₃, C=O und vier Ring-C = **6**."
+      },
+      {
+       "titel": "Was hier zusammenkommt",
+       "text": "Isotopenmuster, Stickstoffregel, IR-Banden, α-Spaltung und Signalzahl. In der Klausur stehen diese Themen in getrennten Aufgaben. Wenn du sie hier verbinden kannst, sitzt jedes für sich."
       }
      ]
     }

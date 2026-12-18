@@ -1554,7 +1554,7 @@
     {
      "stufe": 3,
      "spielart": "Falle: Falschlicht im Gerät",
-     "aufgabe": "In einem Photometer erreicht 1,0 % des Lichts den Detektor, ohne durch die Probe zu gehen (Falschlicht, bezogen auf I₀).\n\na) Eine Lösung hat wirklich E = 2,00. Was zeigt das Gerät?\n\nb) Und bei E = 0,50?\n\nc) Was folgt für die Wahl der Konzentration?",
+     "aufgabe": "In einem Photometer erreicht 1,0 % des Lichts den Detektor, ohne durch die Probe zu gehen (Falschlicht, 1,0 % von I₀). Es fällt bei der Messung der Probe und bei der Referenzmessung ohne Probe gleich stark auf den Detektor.\n\na) Eine Lösung hat wirklich E = 2,00. Was zeigt das Gerät?\n\nb) Und bei E = 0,50?\n\nc) Was folgt für die Wahl der Konzentration?",
      "ergebnis": "a) 1,70, b) 0,491, c) bei kleiner Extinktion messen (etwa 0,1 bis 1)",
      "loesung": [
       {

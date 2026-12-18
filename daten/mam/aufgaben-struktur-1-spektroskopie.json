@@ -446,6 +446,74 @@
        "text": "C hat auch zwei Ringe und sieht B ähnlich. Entscheidend ist die Brücke: **CH=CH** leitet die Konjugation weiter, **CH₂–CH₂** nicht."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zweiteilig, b) zwei Diagramme (Form 25/26)",
+     "aufgabe": "Ordne die Spektren zu und gib an, warum sie sich unterscheiden.\n\na) Cyclohexa-1,3-dien (A) und Cyclohexa-1,4-dien (B), beide Kurven in **einem** Diagramm.\n\n![Strukturformeln von Cyclohexa-1,3-dien (A) und Cyclohexa-1,4-dien (B)](img/struktur-1-uv15-mol.svg)\n\n![UV-Spektrum mit zwei Kurven: Kurve 1 fällt ab 200 nm nur noch ab, Kurve 2 hat ein Maximum bei 256 nm](img/struktur-1-uv15.svg)\n\nb) Methoxybenzol (C) und 1-Methoxy-4-nitrobenzol (D), jedes Spektrum in einem **eigenen** Diagramm.\n\n![Strukturformeln von Methoxybenzol (C) und 1-Methoxy-4-nitrobenzol (D)](img/struktur-1-uv15-mol2.svg)\n\n![UV-Spektrum, Diagramm I: log ε gegen λ von 250 bis 400 nm](img/struktur-1-uv15b-1.svg)\n\n![UV-Spektrum, Diagramm II: log ε gegen λ von 230 bis 290 nm](img/struktur-1-uv15b-2.svg)\n\n*Kurven modelliert, λmax gerundet.*",
+     "ergebnis": "a) Kurve 1 = B (isoliert), Kurve 2 = A (konjugiert, 256 nm). b) Diagramm I = D (305 nm), Diagramm II = C (269 nm)",
+     "loesung": [
+      {
+       "titel": "a) Konjugiert oder isoliert?",
+       "text": "Beide sind Isomere C₆H₈ mit zwei C=C.\n\n- **A:** C=C–C=C, die vier p-Orbitale überlappen durchgehend: **konjugiert**.\n- **B:** Zwischen den C=C liegt auf beiden Seiten eine CH₂-Gruppe: **isoliert**. Jede C=C absorbiert für sich, unter 200 nm."
+      },
+      {
+       "titel": "a) Zuordnen und begründen",
+       "text": "Das größere konjugierte System hat den kleineren HOMO–LUMO-Abstand (467 kJ/mol bei 256 nm gegen 643 kJ/mol bei 186 nm). Es absorbiert **längerwellig**: Kurve 2 = A. Von Kurve 1 siehst du nur den Ausläufer: B."
+      },
+      {
+       "titel": "b) Zuerst die Achsen lesen",
+       "text": "Die beiden Kurven sehen fast gleich aus: ein Berg in der Mitte. **Das ist die Falle.** Verglichen wird nicht die Form, sondern die Zahl unter dem Maximum:\n\n| Diagramm | Achse von … bis | Maximum |\n|---|---|---|\n| I | 250–400 nm | ca. 305 nm |\n| II | 230–290 nm | ca. 270 nm |\n\nAuch die senkrechten Achsen sind verschieden: I reicht bis log ε = 4,1, II nur bis 3,2. Die Bande in I ist rund achtmal stärker."
+      },
+      {
+       "titel": "b) Zuordnen und begründen",
+       "text": "Beide haben den Benzolring und das OCH₃ (Auxochrom, freies Elektronenpaar). D hat **zusätzlich NO₂**. Diese Gruppe ist mit dem Ring konjugiert und zieht Elektronen (−M): Das π-System wird größer. Gegenüber sitzt der Donor OCH₃ (+M). Beides verkleinert den HOMO–LUMO-Abstand. Also: **Diagramm I (305 nm) = D, Diagramm II (270 nm) = C**."
+      },
+      {
+       "titel": "So schreibst du es hin",
+       "text": "„a) In A sind die Doppelbindungen konjugiert, in B isoliert. Das größere π-System hat den kleineren HOMO–LUMO-Abstand, der π→π∗-Übergang ist bathochrom verschoben.\n\nb) Die Nitrogruppe erweitert das konjugierte System (−M), OCH₃ wirkt als Donor. Dadurch sinkt der HOMO–LUMO-Abstand, die Absorption verschiebt sich bathochrom.“"
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "In WiSe 25/26 gab es für beide Teile zusammen 4 P: je Paar 1 P für die Zuordnung und 1 P für die Begründung. Typisch falsch: bei b) nach der Höhe oder Form der Kurve entscheiden, ohne die Zahlen an der Achse zu lesen. Oder „zu kürzerwelligem Licht“ schreiben. Kleinerer Abstand heißt **längere** Welle."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zweiteilig: Enon, dann Donor-Akzeptor",
+     "aufgabe": "Ordne die Spektren zu und gib an, warum sie sich unterscheiden.\n\na) 4-Methylpent-3-en-2-on (A) und Hex-5-en-2-on (B), beide C₆H₁₀O, in **einem** Diagramm.\n\n![Strukturformeln von 4-Methylpent-3-en-2-on (A) und Hex-5-en-2-on (B)](img/struktur-1-uv16-mol.svg)\n\n![UV-Spektrum mit zwei Kurven: Kurve 1 mit starkem Maximum bei 237 nm, Kurve 2 nur mit sehr schwacher Bande bei 275 nm](img/struktur-1-uv16.svg)\n\nb) Anilin (C) und 4-Nitroanilin (D), jedes Spektrum in einem **eigenen** Diagramm.\n\n![Strukturformeln von Anilin (C) und 4-Nitroanilin (D)](img/struktur-1-uv16-mol2.svg)\n\n![UV-Spektrum, Diagramm I: log ε gegen λ von 250 bis 320 nm](img/struktur-1-uv16b-1.svg)\n\n![UV-Spektrum, Diagramm II: log ε gegen λ von 300 bis 460 nm](img/struktur-1-uv16b-2.svg)\n\nc) Welche der vier Verbindungen ist farbig?\n\n*Kurven modelliert, λmax gerundet.*",
+     "ergebnis": "a) Kurve 1 = A (Enon, 237 nm), Kurve 2 = B. b) I = C (280 nm), II = D (375 nm). c) nur D (gelb)",
+     "loesung": [
+      {
+       "titel": "a) Konjugation mit C=O",
+       "text": "Auch C=O zählt zum konjugierten System.\n\n- **A:** C=C direkt neben C=O, ein **Enon**: vier p-Orbitale in einer Reihe.\n- **B:** Zwischen C=C und C=O liegen zwei CH₂-Gruppen. Beide Gruppen absorbieren für sich."
+      },
+      {
+       "titel": "a) Was zeigt Kurve 2 noch?",
+       "text": "Die winzige Bande bei 275 nm ist der **n→π∗**-Übergang der einzelnen C=O-Gruppe. Er ist verboten und rund hundertmal schwächer. Sie liegt zwar bei größerer Wellenlänge als das Maximum von Kurve 1, aber man vergleicht immer **Gleiches mit Gleichem**: die starken π→π∗-Banden. Die von B liegt unter 200 nm."
+      },
+      {
+       "titel": "a) Zuordnen",
+       "text": "**Kurve 1 = A** (π→π∗ bei 237 nm, konjugiert), **Kurve 2 = B**."
+      },
+      {
+       "titel": "b) Achsen lesen",
+       "text": "| Diagramm | Achse von … bis | Maximum | log ε |\n|---|---|---|---|\n| I | 250–320 nm | 280 nm | 3,2 |\n| II | 300–460 nm | 375 nm | 4,2 |\n\nOhne die Achsen sehen beide Bilder gleich aus. Der Unterschied ist fast 100 nm."
+      },
+      {
+       "titel": "b) Zuordnen und begründen",
+       "text": "Beide haben NH₂ am Ring (Auxochrom, +M). D hat zusätzlich **NO₂** gegenüber. NO₂ erweitert das konjugierte System und zieht Elektronen (−M), NH₂ schiebt: ein Donor-Akzeptor-System mit besonders kleinem HOMO–LUMO-Abstand. **I = C, II = D**."
+      },
+      {
+       "titel": "c) Farbe",
+       "text": "Farbig ist ein Stoff, wenn er im Sichtbaren (ab 400 nm) absorbiert. Die Bande von D hat ihr Maximum bei 375 nm und reicht bis über 430 nm: Sie nimmt violettes und blaues Licht weg, D ist **gelb**. Die anderen drei absorbieren nur im UV."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "In WiSe 25/26 gab es für beide Teile zusammen 4 P: je Paar 1 P für die Zuordnung und 1 P für die Begründung. Typisch falsch: Kurve 2 in a) der konjugierten Verbindung geben, weil dort bei 275 nm „das längerwellige Maximum“ liegt. Immer zuerst die **Stärke** der Bande ansehen."
+      }
+     ]
     }
    ]
   },
@@ -1010,6 +1078,51 @@
        "text": "Auswahlregel (wer ist stark?), Lage der Niveaus und Wasserstoffbrücken. Typischer Fehler: nur mit einer Bande argumentieren und die andere als Widerspruch lesen."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Farbstoffreihe mit Farbtabelle (Form 23/24)",
+     "aufgabe": "Vier Azofarbstoffe A bis D, vier Kurven 1 bis 4.\n\n![Strukturformeln von vier Azofarbstoffen mit NH₂ oder N(CH₃)₂ als Donor, zwei davon mit NO₂](img/struktur-1-ux11-mol.svg)\n\n![UV-Vis-Spektrum mit vier Kurven, Maxima bei 385 nm (1), 408 nm (2), 443 nm (3) und 480 nm (4)](img/struktur-1-ux11.svg)\n\na) Ordne die Kurven 1–4 den Farbstoffen zu.\n\nb) Welche Zeile der Farbtabelle stimmt? Kreuze an.\n\nc) Erkläre die Verschiebungen 1 → 2, 1 → 3 und 3 → 4, jede mit dem passenden Fachwort.\n\n*Kurven modelliert, λmax gerundete Literaturwerte.*",
+     "auswahl": [
+      "1 rot · 2 orange · 3 gelb · 4 hellgelb",
+      "1 hellgelb · 2 gelb · 3 orange · 4 rot",
+      "1 violett · 2 violett · 3 blau · 4 blaugrün",
+      "1 farblos · 2 farblos · 3 gelb · 4 orange"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "a) 1 = B, 2 = D, 3 = C, 4 = A. b) hellgelb – gelb – orange – rot. c) 1 → 2 und 3 → 4: CH₃ am N (Hyperkonjugation, +I); 1 → 3: NO₂ erweitert das π-System (−M)",
+     "loesung": [
+      {
+       "titel": "a) Nach Wirkung sortieren",
+       "text": "Alle vier haben denselben Grundkörper: zwei Ringe und N=N, durchgehend konjugiert. Es gibt nur zwei Unterschiede: NO₂ ja/nein und CH₃ am N ja/nein.\n\n- Die **Nitrogruppe** hat die größere Wirkung, sie vergrößert das konjugierte System.\n- **CH₃** am N wirkt schwächer.\n\n| Kurve | λmax | Farbstoff | NO₂ | CH₃ |\n|---|---|---|---|---|\n| 1 | 385 nm | B | – | – |\n| 2 | 408 nm | D | – | ja |\n| 3 | 443 nm | C | ja | – |\n| 4 | 480 nm | A | ja | ja |"
+      },
+      {
+       "titel": "b) Farben über die Reihenfolge",
+       "text": "Wandert die Absorption von 380 Richtung 500 nm, ändert sich die gesehene Farbe in fester Reihenfolge: **hellgelb → gelb → orange → rot**. Danach sortierst du, und es passt nur eine Zeile.\n\nVerlass dich nicht auf die Tabelle der Komplementärfarben mit dem Wert von λmax allein. Für 480 nm steht dort „orange“. Die Banden solcher Farbstoffe sind aber sehr breit und reichen bis 550 nm: Grün fehlt auch noch, der Stoff wirkt **rot**. In WiSe 23/24 wurde genau diese Reihenfolge gewertet."
+      },
+      {
+       "titel": "b) Warum die anderen Zeilen falsch sind",
+       "text": "- „rot … hellgelb“ ist die Reihe rückwärts.\n- „violett, blau, …“ nennt das **verschluckte** Licht statt der Farbe des Stoffs.\n- „farblos, farblos, …“: 385 und 408 nm liegen an der Grenze, die Ausläufer reichen weit ins Sichtbare. Beide Stoffe sind gelb."
+      },
+      {
+       "titel": "c) 1 → 2 und 3 → 4: CH₃ am Stickstoff",
+       "text": "+23 nm und +37 nm. CH₃ bringt kein neues π-System und kein freies Elektronenpaar. Es schiebt Elektronen zum N (+I, **Hyperkonjugation**). Das freie Elektronenpaar des N liegt dadurch höher, der Donor wird stärker, das HOMO steigt: **bathochrom**. Das Wort **Hyperkonjugation** muss fallen, sonst fehlen 0,5 P."
+      },
+      {
+       "titel": "c) 1 → 3: NO₂ kommt dazu",
+       "text": "+58 nm. NO₂ enthält eine N=O-Doppelbindung, die mit dem Ring konjugiert ist: Das **π-System wird größer**. Außerdem zieht NO₂ Elektronen ab (−M) und senkt das LUMO. Zusammen mit dem Donor am anderen Ende ist der HOMO–LUMO-Abstand klein: **bathochrom**."
+      },
+      {
+       "titel": "So schreibst du es hin",
+       "text": "„1 → 2: CH₃-Gruppen wirken durch Hyperkonjugation auxochrom, leichte bathochrome Verschiebung. 1 → 3: Die Nitrogruppe vergrößert das konjugierte π-System, der HOMO–LUMO-Abstand sinkt. 3 → 4: wie 1 → 2.“"
+      },
+      {
+       "titel": "Und eine zweite Azogruppe?",
+       "text": "In WiSe 23/24 war der große Schritt keine Nitrogruppe, sondern eine zweite N=N-Einheit mit Ring (Disazofarbstoff). Die Begründung ist dieselbe: größeres konjugiertes System, kleinerer HOMO–LUMO-Abstand."
+      }
+     ]
     }
    ]
   },
@@ -1046,7 +1159,7 @@
       },
       {
        "titel": "Tabelle",
-       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 3330 | O–H (Alkohol, H-Brücken) | ja | O–H |\n| 2960–2870 | CH₃ und CH₂ | ja | C–H |\n| 1070 | C–O (Alkohol) | ja | C–O |\n\nPfeile: immer **längs** der Bindung, bei O–H also auf der Linie zwischen O und H, voneinander weg oder aufeinander zu."
+       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 3330 | O–H (Alkohol, H-Brücken) | ja | O–H |\n| 2960–2870 | CH₃ und CH₂ | ja | C–H |\n| 1070 | C–O (Alkohol) | ja | C–O |\n\nPfeile: immer **längs** der Bindung, bei O–H also auf der Linie zwischen O und H, voneinander weg oder aufeinander zu.\n\nSo zeichnest du die Pfeile (Valenz heißt immer: **längs** der Bindung):\n\n![Pfeile der O–H- und der C–O-Valenzschwingung](img/struktur-1-ir-pf-oh.svg)"
       },
       {
        "titel": "Warum ist die O–H-Bande so breit?",
@@ -1112,7 +1225,7 @@
       },
       {
        "titel": "Tabelle",
-       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 3311 | ≡C–H (Alkin) | ja | C–H |\n| 2960–2870 | CH₃ und CH₂ | ja | C–H |\n| 2120 | C≡C | ja | C≡C |"
+       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 3311 | ≡C–H (Alkin) | ja | C–H |\n| 2960–2870 | CH₃ und CH₂ | ja | C–H |\n| 2120 | C≡C | ja | C≡C |\n\nSo zeichnest du die Pfeile (Valenz heißt immer: **längs** der Bindung):\n\n![Pfeile der C–H- und der C≡C-Valenzschwingung am Alkin](img/struktur-1-ir-pf-alkin.svg)"
       },
       {
        "titel": "Warum liegt ≡C–H höher als normales C–H?",
@@ -1154,7 +1267,7 @@
       },
       {
        "titel": "Tabelle",
-       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 2970–2880 | CH₃ und CH₂ | ja | C–H |\n| 2250 | C≡N (Nitril) | ja | C≡N |\n| 1465 | CH₂/CH₃ | **nein** (δ) | – |\n\nBei „nein“ bleibt die letzte Spalte leer. So ist die Tabelle in der Klausur gemeint."
+       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 2970–2880 | CH₃ und CH₂ | ja | C–H |\n| 2250 | C≡N (Nitril) | ja | C≡N |\n| 1465 | CH₂/CH₃ | **nein** (δ) | – |\n\nBei „nein“ bleibt die letzte Spalte leer. So ist die Tabelle in der Klausur gemeint.\n\nSo zeichnest du die Pfeile (Valenz heißt immer: **längs** der Bindung):\n\n![Pfeile der C≡N- und der C–H-Valenzschwingung](img/struktur-1-ir-pf-cn.svg)"
       },
       {
        "titel": "Punkte und typische Fehler",
@@ -1192,7 +1305,7 @@
       },
       {
        "titel": "Tabelle",
-       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 2985 | CH₃ und CH₂ | ja | C–H |\n| 1742 | C=O (Ester) | ja | C=O |\n| 1240 | C–O (Ester) | ja | C–O |\n\nPfeile bei C=O: C und O bewegen sich auf der Bindungslinie gegeneinander."
+       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 2985 | CH₃ und CH₂ | ja | C–H |\n| 1742 | C=O (Ester) | ja | C=O |\n| 1240 | C–O (Ester) | ja | C–O |\n\nPfeile bei C=O: C und O bewegen sich auf der Bindungslinie gegeneinander.\n\nSo zeichnest du die Pfeile (Valenz heißt immer: **längs** der Bindung):\n\n![Pfeile der C=O- und der C–O-Valenzschwingung](img/struktur-1-ir-pf-ester.svg)"
       },
       {
        "titel": "Warum liegt der Ester höher als das Keton?",
@@ -1340,7 +1453,7 @@
       },
       {
        "titel": "Tabelle",
-       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 3065 | =C–H am Aromaten | ja | C–H |\n| 2230 | C≡N (Nitril) | ja | C≡N |\n| 758/688 | Aromat, 5 H nebeneinander | **nein** (δ) | – |\n\nZwei starke Banden bei 770–730 und 710–685 heißen: fünf benachbarte H, also **monosubstituierter** Aromat."
+       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 3065 | =C–H am Aromaten | ja | C–H |\n| 2230 | C≡N (Nitril) | ja | C≡N |\n| 758/688 | Aromat, 5 H nebeneinander | **nein** (δ) | – |\n\nZwei starke Banden bei 770–730 und 710–685 heißen: fünf benachbarte H, also **monosubstituierter** Aromat.\n\nSo zeichnest du die Pfeile (Valenz heißt immer: **längs** der Bindung):\n\n![Pfeile der C≡N- und der C–H-Valenzschwingung](img/struktur-1-ir-pf-cn.svg)"
       },
       {
        "titel": "Punkte und typische Fehler",
@@ -1535,6 +1648,48 @@
       {
        "titel": "Typische Fehler",
        "text": "C≡C vergessen, weil sie schwach ist, oder bei 1700 „zur Sicherheit“ eine Bande einzeichnen. Ohne C=O darf dort nichts stehen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "δ(NH₂) in der Klausurform (25/26)",
+     "aufgabe": "Von welcher Verbindung stammt dieses IR-Spektrum? Kreuze an. Fülle dann auf Papier die Tabelle aus: Von welchem Strukturmotiv kommt die Bande (Motiv)? Ist sie eine reine Valenz-Grundschwingung? Wenn ja, nenne Atome und Bindung und zeichne Pfeile in Richtung der Schwingung.\n\n![Strukturformeln der Kandidaten: A Butan, B Butan-2-amin, C But-1-en, D Butanon, E But-1-in](img/struktur-1-ir15-mol.svg)\n\n![Modelliertes IR-Spektrum mit den markierten Banden a 3360/3290 · b 2960–2870 · c 1610](img/struktur-1-ir15.svg)\n\n*Spektrum modelliert, Bandenlagen gerundete Literaturwerte. Achse wie in der Klausur ab 2000 cm⁻¹ gespreizt.*\n\n| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 3360/3290 | ? | ? | ? |\n| 2960–2870 | ? | ? | ? |\n| 1610 | ? | ? | ? |",
+     "auswahl": [
+      "A: Butan",
+      "B: Butan-2-amin",
+      "C: But-1-en",
+      "D: Butanon",
+      "E: But-1-in"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "B, Butan-2-amin. 3360/3290 N–H-Valenz (νas, νs), 2960–2870 C–H-Valenz, 1610 NH₂-Deformation (keine Valenz)",
+     "loesung": [
+      {
+       "titel": "Links anfangen",
+       "text": "**Zwei** schmale Banden bei 3360 und 3290. Über 3100 kommen O–H, N–H und ≡C–H infrage:\n\n- O–H: eine einzige, sehr breite Bande\n- ≡C–H: eine einzige, scharfe Bande bei 3300\n- **NH₂: zwei** Banden, weil zwei gleiche N–H-Bindungen am selben N koppeln\n\nAlso eine NH₂-Gruppe."
+      },
+      {
+       "titel": "Kandidaten ausschließen",
+       "text": "Nur **B** enthält N. Zur Sicherheit:\n\n- **A Butan:** nur C–H, oben wäre nichts.\n- **C But-1-en:** C=C bei 1640, scharf, und =C–H bei 3080. Beides fehlt.\n- **D Butanon:** sehr starke C=O-Bande bei 1715.\n- **E But-1-in:** C≡C bei 2120 und **eine** scharfe Bande bei 3300."
+      },
+      {
+       "titel": "Die Bande bei 1610",
+       "text": "In diesem Bereich liegen C=C und δ(NH₂). B hat keine C=C, oben stehen zwei N–H-Banden: Es ist die **NH₂-Deformation** (Schere). Hier ändert sich der Winkel H–N–H, nicht die Länge einer Bindung. Deshalb „nein“ bei der Frage nach der Valenz-Grundschwingung, und die letzte Spalte bleibt leer.\n\n![Drei Schwingungen der NH₂-Gruppe mit Pfeilen: symmetrische und asymmetrische Valenzschwingung, Deformation](img/struktur-1-ir-nh2.svg)"
+      },
+      {
+       "titel": "Tabelle",
+       "text": "| cm⁻¹ | Motiv | Valenz? | Bindung |\n|---|---|---|---|\n| 3360/3290 | NH₂ (νas und νs) | ja | N–H |\n| 2960–2870 | CH₃, CH₂, CH | ja | C–H |\n| 1610 | NH₂ | **nein** (δ) | – |\n\nPfeile: bei N–H und C–H **längs** der Bindung."
+      },
+      {
+       "titel": "Hinweis zur ausgeteilten Tabelle",
+       "text": "In der IR-Tabelle der Klausur steht bei 1650–1550 nur „N–H, Amine, Amide, Imine“. Das klingt nach einer Valenzschwingung, gemeint ist die Deformation. Die N–H-Valenz steht eine eigene Zeile höher bei 3500–3100."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "In der Klausur gab es 0,5 P je Tabellenfeld. Neun Felder, zusammen 4,5 P. Der teuerste Fehler in 25/26: 3368/3282 als „nicht rein“ und 1608 als Valenz eingetragen. Das kostete 1,5 P. **Oben strecken, unten biegen.**"
       }
      ]
     }
@@ -1788,6 +1943,42 @@
       {
        "titel": "Welche Themen hier zusammenkommen",
        "text": "Normalschwingungen, Oberton, Bedingung der Fermiresonanz und Federmodell. Typischer Fehler: Fermiresonanz auswendig hinschreiben, weil sie beim Nachbarmolekül vorkam. Erst rechnen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Kästchenraster mit A, B, C (Form 23/24)",
+     "aufgabe": "Kohlendioxid O=C=O ist linear und hat vier Normalschwingungen. Tipp: Zwei davon sind fast gleich, sie unterscheiden sich nur in der Raumrichtung.\n\na) Zeichne in jedes Kästchen die Pfeile und schreib die Art der Schwingung darunter.\n\n![Vier leere Kästchen mit dem linearen Molekül O=C=O ohne Pfeile](img/struktur-1-nv-raster.svg)\n\nb) Unten stehen zwei Spektren, oben IR, unten Raman. Ordne zu:\n\n| Bande | Frage |\n|---|---|\n| A (2349) | Welche Schwingung? |\n| B (1388 und 1285) | Doppelbande durch **Fermiresonanz**: Welche Grundschwingung und welcher Oberton gehören dazu? |\n| C (667) | Welche zwei Schwingungen? |\n\n![Zwei modellierte Spektren von CO₂: IR mit Banden bei 2349 (A) und 667 (C), Raman mit zwei Linien bei 1388 und 1285 (B)](img/struktur-1-nv-co2-abc.svg)\n\nc) Warum fehlt die Schwingung hinter B im IR-Spektrum?\n\n*Spektrum modelliert, Bandenlagen gerundete Literaturwerte. Achse wie in der Klausur ab 2000 cm⁻¹ gespreizt.*",
+     "ergebnis": "a) νs, νas, zwei entartete δ. b) A = νas, B = νs (Grundschwingung) mit Oberton 2 · δ, C = beide δ. c) νs ändert das Dipolmoment nicht",
+     "loesung": [
+      {
+       "titel": "a) Zahl prüfen",
+       "text": "Linear, drei Atome:\n\n$$3N-5 = 3\\cdot3-5 = 4$$\n\nZwei Valenzschwingungen (so viele wie Bindungen), der Rest sind zwei Deformationen."
+      },
+      {
+       "titel": "a) Pfeile einzeichnen",
+       "text": "![Vier Normalschwingungen von CO₂ mit Pfeilen: symmetrische und asymmetrische Streckung, zwei Deformationen](img/struktur-1-nv-co2-raster.svg)\n\n- **1, νs:** beide O nach außen, C bleibt stehen.\n- **2, νas:** beide O in dieselbe Richtung, C entgegen.\n- **3 und 4, δ:** O–C–O knickt, einmal in der Zeichenebene, einmal senkrecht dazu (+ zu dir hin, − von dir weg).\n\nBei der Deformation muss das **mittlere Atom entgegengesetzt** zu den beiden äußeren schwingen (↑ ↓ ↑ oder + − +). Sonst würde sich das ganze Molekül verschieben oder drehen, und das wäre keine Schwingung. Genau dafür gab es in der Klausur 1 P Abzug."
+      },
+      {
+       "titel": "b) A und C",
+       "text": "Valenz liegt über Deformation. **A** (2349) ist die Valenzschwingung, die im IR sichtbar ist: **νas (Schwingung 2)**. **C** (667) sind **beide** Deformationen (3 und 4). Sie haben dieselbe Energie (entartet) und geben zusammen nur **eine** Bande."
+      },
+      {
+       "titel": "b) B ist Fermiresonanz",
+       "text": "Übrig bleibt Schwingung 1. Sie müsste **eine** Linie geben, gemessen werden zwei. Such den Partner unter den Obertönen:\n\n$$2\\cdot 667 = 1334\\ \\text{cm}^{-1}$$\n\nDas liegt fast genau dort, wo νs liegen sollte. Grundschwingung und Oberton koppeln und schieben sich auseinander.\n\n- **Grundschwingung:** νs (Schwingung 1)\n- **Oberton:** 2 · δ (aus Schwingung 3 und 4)"
+      },
+      {
+       "titel": "c) Auswahlregel",
+       "text": "Im IR sieht man nur Schwingungen, bei denen sich das **Dipolmoment ändert**. Bei νs zeigen die beiden C=O-Dipole immer genau gegeneinander und heben sich auf. Im Raman zählt die Änderung der **Polarisierbarkeit**, und die ändert sich, wenn das Molekül als Ganzes länger und kürzer wird."
+      },
+      {
+       "titel": "Unterschied zum Klausurmolekül",
+       "text": "In WiSe 23/24 war es ClCN. Es ist unsymmetrisch, deshalb sind dort alle vier Schwingungen IR-aktiv und die Doppelbande steht im IR-Spektrum selbst. Der Weg ist derselbe: zählen, Dreifach- oder Doppelbindung oben, Deformation unten, dann 2 · δ mit der verbleibenden Valenzschwingung vergleichen."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "6 P: vier Kästchen zu je 1 P (Pfeile und Art), der Rest für A, B und C. Abzug gab es, wenn bei den Deformationen das C nicht gegenläufig schwingt, und wenn bei B nur **ein** Partner genannt wurde. Verlangt sind beide: Grundschwingung **und** Oberton."
       }
      ]
     }
@@ -2750,6 +2941,122 @@
        "text": "2 P für ein Molekül: 1 P für ¹H, 1 P für ¹³C. Ein Rechenweg ist nicht verlangt, nur die zwei Zahlen. Alle OH zusammenwerfen oder die CH₂-H als gleich ansehen, „weil kein Chiralitätszentrum da ist“."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Heterocyclus mit NH, kondensierter Aromat",
+     "aufgabe": "Wie viele Signale mit unterschiedlicher chemischer Verschiebung erwartest du im ¹H-NMR- und im ¹³C{¹H}-NMR-Spektrum (ohne Kopplungen)? Berücksichtige Symmetrie und schnelle innermolekulare Bewegungen. Austauschbare H an O und N bleiben sitzen und zählen mit.\n\n![Strukturformel: Morpholin, Naphthalin](img/struktur-1-sz21.svg)\n\nMorpholin: ¹H: ___   ¹³C: ___\n\nNaphthalin: ¹H: ___   ¹³C: ___",
+     "ergebnis": "Morpholin: ¹H 3, ¹³C 2; Naphthalin: ¹H 2, ¹³C 3",
+     "loesung": [
+      {
+       "titel": "Morpholin: Symmetrie",
+       "text": "Eine Spiegelebene geht durch O und N. Sie macht die linke Hälfte gleich der rechten. Der Ring klappt schnell um, axiale und äquatoriale H werden gemittelt.\n\n![Strukturformel mit Buchstaben für gleichwertige C-Atome: Morpholin, Naphthalin](img/struktur-1-sz21-l.svg)"
+      },
+      {
+       "titel": "Morpholin: warum nur ein Signal je CH₂?",
+       "text": "Beim Cyclohexan mit einem Rest zählt jedes CH₂ doppelt, weil ein H *cis* und das andere *trans* zum Rest steht. Hier sitzt an keinem Ring-**C** ein Rest. Das H am N zählt nicht als solcher: Das N klappt schnell um, es gibt kein festes Oben und Unten. Also je CH₂-Sorte **ein** Signal."
+      },
+      {
+       "titel": "Morpholin: zählen",
+       "text": "| ¹³C | welches C | Anzahl C |\n|---|---|---|\n| A | OCH₂ | 2 |\n| B | NCH₂ | 2 |\n\n| ¹H | welche H | Anzahl H |\n|---|---|---|\n| 1 | OCH₂ | 4 |\n| 2 | NCH₂ | 4 |\n| 3 | NH | 1 |\n\nDas **NH zählt mit**, weil die Aufgabe sagt, dass H an O und N sitzen bleiben."
+      },
+      {
+       "titel": "Naphthalin: Symmetrie",
+       "text": "Zwei Spiegelebenen senkrecht zum Ringsystem: eine durch die mittlere Bindung, eine quer dazu. Sie bilden die vier H neben der Mitte aufeinander ab und ebenso die vier äußeren."
+      },
+      {
+       "titel": "Naphthalin: zählen",
+       "text": "| ¹³C | welches C | Anzahl C |\n|---|---|---|\n| A | C-1, 4, 5, 8 (neben der Mitte) | 4 |\n| B | C-2, 3, 6, 7 (außen) | 4 |\n| C | C ohne H (Mitte) | 2 |\n\n| ¹H | welche H | Anzahl H |\n|---|---|---|\n| 1 | H-1, 4, 5, 8 | 4 |\n| 2 | H-2, 3, 6, 7 | 4 |\n\nDie beiden C in der Mitte gehören zu beiden Ringen und tragen **kein** H. Sie geben ein eigenes ¹³C-Signal, aber kein ¹H-Signal."
+      },
+      {
+       "titel": "Probe",
+       "text": "Morpholin: H: 4 + 4 + 1 = 9, C: 2 + 2 = 4. Das passt zu C₄H₉NO.\n\nNaphthalin: H: 4 + 4 = 8, C: 4 + 4 + 2 = 10. Das passt zu C₁₀H₈."
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "2 P für ein Molekül: 1 P für ¹H, 1 P für ¹³C. Ein Rechenweg ist nicht verlangt, nur die zwei Zahlen. Beim Naphthalin die mittleren C vergessen (2 statt 3) oder jeden Ring einzeln als Phenyl zählen. Beim Morpholin das NH vergessen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Falle: zwei Ringe, aber verschieden",
+     "aufgabe": "Wie viele Signale mit unterschiedlicher chemischer Verschiebung erwartest du im ¹H-NMR- und im ¹³C{¹H}-NMR-Spektrum (ohne Kopplungen)? Berücksichtige Symmetrie und schnelle innermolekulare Bewegungen. Austauschbare H an O und N bleiben sitzen und zählen mit.\n\n![Strukturformel: 4-Chlorbiphenyl](img/struktur-1-sz22.svg)\n\n¹H: ___   ¹³C: ___",
+     "ergebnis": "¹H 5, ¹³C 8",
+     "loesung": [
+      {
+       "titel": "Sind die Ringe gleich?",
+       "text": "Das ist bei zwei Benzolringen immer die erste Frage. Hier trägt nur **einer** das Cl. Die Ringe sind verschieden, jeder wird für sich gezählt.\n\n![Strukturformel mit Buchstaben für gleichwertige C-Atome: 4-Chlorbiphenyl](img/struktur-1-sz22-l.svg)"
+      },
+      {
+       "titel": "Symmetrie innerhalb der Ringe",
+       "text": "Die Achse durch Cl und beide Ringe ist die Symmetrieachse. Links und rechts davon ist alles gleich. Die Bindung zwischen den Ringen ist drehbar."
+      },
+      {
+       "titel": "Ring mit Cl",
+       "text": "*para*-disubstituiert, zwei verschiedene Reste (Cl und Phenyl): **2** ¹H- und **4** ¹³C-Signale."
+      },
+      {
+       "titel": "Phenylring",
+       "text": "Ein Rest: **3** ¹H- und **4** ¹³C-Signale."
+      },
+      {
+       "titel": "Zusammen",
+       "text": "| ¹H | welche H | Anzahl H |\n|---|---|---|\n| 1 | neben C–Cl | 2 |\n| 2 | neben der Ringbindung | 2 |\n| 3 | ortho, Phenyl | 2 |\n| 4 | meta, Phenyl | 2 |\n| 5 | para, Phenyl | 1 |\n\n| ¹³C | welches C | Anzahl C |\n|---|---|---|\n| A | C–Cl | 1 |\n| B | CH neben C–Cl | 2 |\n| C | CH neben der Ringbindung | 2 |\n| D | C ohne H, Ring mit Cl | 1 |\n| E | C ohne H, Phenyl | 1 |\n| F | ortho, Phenyl | 2 |\n| G | meta, Phenyl | 2 |\n| H | para, Phenyl | 1 |\n\n¹H: 2 + 3 = **5**, ¹³C: 4 + 4 = **8**."
+      },
+      {
+       "titel": "Probe",
+       "text": "H: 2 + 2 + 2 + 2 + 1 = 9, C: 1 + 2 + 2 + 1 + 1 + 2 + 2 + 1 = 12. Das passt zu C₁₂H₉Cl."
+      },
+      {
+       "titel": "Vergleich",
+       "text": "Biphenyl ohne Cl ist symmetrisch: beide Ringe gleich, nur 3 und 4 Signale. Mit je einem Cl an beiden Enden (4,4′-Dichlorbiphenyl) sind es 2 und 4. Ein einziger Rest verändert also die Zahl für **beide** Ringe."
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "2 P für ein Molekül: 1 P für ¹H, 1 P für ¹³C. Ein Rechenweg ist nicht verlangt, nur die zwei Zahlen. Die Ringe zusammenfassen wie beim 1,1-Diphenylbutan-2-on aus der Klausur. Dort sind die Ringe wirklich gleich, hier nicht."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Cyclohexan mit tert-Butyl und OH",
+     "aufgabe": "Wie viele Signale mit unterschiedlicher chemischer Verschiebung erwartest du im ¹H-NMR- und im ¹³C{¹H}-NMR-Spektrum (ohne Kopplungen)? Berücksichtige Symmetrie und schnelle innermolekulare Bewegungen. Austauschbare H an O und N bleiben sitzen und zählen mit.\n\n![Strukturformel: trans-4-tert-Butylcyclohexanol](img/struktur-1-sz23.svg)\n\n¹H: ___   ¹³C: ___",
+     "ergebnis": "¹H 8, ¹³C 6",
+     "loesung": [
+      {
+       "titel": "Spiegelebene finden",
+       "text": "Sie geht durch C-1 (mit OH) und C-4 (mit *tert*-Butyl), senkrecht zum Ring. C-2 wird gleich C-6, C-3 gleich C-5.\n\n![Strukturformel mit Buchstaben für gleichwertige C-Atome: trans-4-tert-Butylcyclohexanol](img/struktur-1-sz23-l.svg)"
+      },
+      {
+       "titel": "¹³C zählen",
+       "text": "| ¹³C | welches C | Anzahl C |\n|---|---|---|\n| A | CH₃ | 3 |\n| B | C ohne H | 1 |\n| C | C-4 (CH mit *tert*-Butyl) | 1 |\n| D | C-3, C-5 | 2 |\n| E | C-2, C-6 | 2 |\n| F | C-1 (CH–OH) | 1 |\n\nDie *tert*-Butylgruppe ist frei drehbar: drei gleiche CH₃, dazu das C ohne H. Zusammen 2 + 4 = **6**."
+      },
+      {
+       "titel": "Die CH₂-Gruppen im Ring",
+       "text": "**Ersatzprobe:** Ersetze in Gedanken erst das eine, dann das andere H durch ein anderes Atom. Entstehen gleiche Moleküle oder Spiegelbilder, ist es **ein** Signal. Entstehen Diastereomere, sind es **zwei**.\n\nAn C-2 steht ein H auf der Seite des OH (*cis*), das andere gegenüber (*trans*). Ersetzt man sie, entstehen Diastereomere: **zwei** Signale. Dasselbe an C-3. Vier Signale aus zwei CH₂-Sorten."
+      },
+      {
+       "titel": "¹H zählen",
+       "text": "| ¹H | welche H | Anzahl H |\n|---|---|---|\n| 1 | CH₃ | 9 |\n| 2 | CH mit tert-Butyl | 1 |\n| 3 | CH–OH | 1 |\n| 4 | OH | 1 |\n| 5 | C-3/5, cis zum OH | 2 |\n| 6 | C-3/5, trans zum OH | 2 |\n| 7 | C-2/6, cis zum OH | 2 |\n| 8 | C-2/6, trans zum OH | 2 |\n\nDazu CH₃, zweimal CH und das OH: **8**."
+      },
+      {
+       "titel": "Probe",
+       "text": "H: 9 + 1 + 1 + 1 + 2 + 2 + 2 + 2 = 20, C: 3 + 1 + 1 + 2 + 2 + 1 = 10. Das passt zu C₁₀H₂₀O."
+      },
+      {
+       "titel": "Wäre es beim cis-Isomer anders?",
+       "text": "Nein, die Zahl ist dieselbe (8 und 6), auch dort bleibt die Spiegelebene. Die **Verschiebungen** sind aber verschieden: *cis* und *trans* sind Diastereomere, also zwei verschiedene Stoffe."
+      },
+      {
+       "titel": "Und die Ringinversion?",
+       "text": "*tert*-Butyl ist so groß, dass es praktisch immer äquatorial steht. Der Ring klappt hier kaum noch um. Für die Zählung ändert das nichts, denn *cis*/*trans* bleibt sowieso erhalten. Man sieht dafür schöne Multipletts: Das axiale H am C–OH hat zwei große und zwei kleine Kopplungen (tt)."
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "2 P für ein Molekül: 1 P für ¹H, 1 P für ¹³C. Ein Rechenweg ist nicht verlangt, nur die zwei Zahlen. Jedes Ring-CH₂ als ein Signal zählen (6 statt 8) oder das OH vergessen."
+      }
+     ]
     }
    ]
   },
@@ -3435,6 +3742,86 @@
        "text": "Den ppm-Abstand als J hinschreiben (0,0148) oder durch die Messfrequenz teilen statt zu multiplizieren. Kontrolle: J liegt fast immer zwischen 1 und 20 Hz."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Messwerte streuen: Abstände mitteln (td)",
+     "aufgabe": "Analysiere das Kopplungsmuster. Benenne die Multiplizität, gib die Kopplungskonstanten J an und schreib dahinter die Kernspinquantenzahl I der Nachbarkerne und die Anzahl der Nachbarspins, die diese Aufspaltung verursachen.\n\n![Multiplett mit 6 Linien, beschriftet in Hz](img/struktur-1-mu19.svg)\n\nAlle Angaben in Hz. Das sind **gemessene** Werte, sie streuen um 0,1 bis 0,2 Hz.\n\n| Multiplizität | J in Hz | I | Nachbarn |\n|---|---|---|---|\n| ? | ? | ? | ? |",
+     "ergebnis": "td: J = 6,9 Hz (I = ½, 2 Nachbarn), J = 3,1 Hz (I = ½, 1 Nachbar)",
+     "loesung": [
+      {
+       "titel": "Form erkennen",
+       "text": "6 Linien in drei Paaren, das mittlere Paar ist doppelt so hoch: 1 : 1 : 2 : 2 : 1 : 1. Drei Gruppen mit 1 : 2 : 1 sind ein Triplett, jede Gruppe ist ein Dublett."
+      },
+      {
+       "titel": "Kleine Kopplung: alle Abstände ausrechnen",
+       "text": "- 1198,3 − 1195,3 = 3,0\n- 1191,6 − 1188,4 = 3,2\n- 1184,6 − 1181,5 = 3,1\n\nMittelwert: (3,0 + 3,2 + 3,1)/3 = **3,1 Hz**. Dublett, 1 Nachbar."
+      },
+      {
+       "titel": "Große Kopplung: alle Abstände ausrechnen",
+       "text": "Immer gleiche Linien in benachbarten Gruppen vergleichen:\n\n- 1198,3 − 1191,6 = 6,7\n- 1191,6 − 1184,6 = 7,0\n- 1195,3 − 1188,4 = 6,9\n- 1188,4 − 1181,5 = 6,9\n\nMittelwert: 6,88, gerundet **6,9 Hz**. Triplett, 2 Nachbarn. Die große Kopplung kommt zuerst: **td**.\n\n![Aufspaltungsbaum des td](img/struktur-1-mu19-b.svg)"
+      },
+      {
+       "titel": "Warum sind die Abstände nicht gleich?",
+       "text": "Ein echtes Spektrum besteht aus einzelnen Messpunkten. Die Spitze einer Linie wird auf den nächsten Punkt gelegt, das gibt 0,1 bis 0,2 Hz Unsicherheit. In WiSe 25/26 stand 1375,4 – 1368,3 = 7,1 und 1368,3 – 1361,0 = 7,3: **ein** J, kein zweites. Erst Unterschiede ab etwa 0,5 Hz bedeuten verschiedene Kopplungen."
+      },
+      {
+       "titel": "Hinschreiben",
+       "text": "| Multiplizität | J in Hz | I | Nachbarn |\n|---|---|---|---|\n| td | 6,9 | ½ | 2 |\n|  | 3,1 | ½ | 1 |\n\nJ auf **eine** Nachkommastelle angeben, genauer ist die Messung nicht."
+      },
+      {
+       "titel": "Probe",
+       "text": "Äußerste Linien: 1198,3 − 1181,5 = 16,8 Hz. Aus den J: 2 · 6,9 + 1 · 3,1 = 16,9 Hz. Abweichung 0,1 Hz, das liegt in der Streuung."
+      },
+      {
+       "titel": "Was steckt dahinter?",
+       "text": "6,9 Hz zu zwei gleichen Nachbarn: eine CH₂-Gruppe nebenan, frei drehbar. 3,1 Hz zu einem H ist für ³J an einer frei drehbaren Kette zu klein. So etwas sieht man bei einer Fernkopplung über eine C≡C oder bei einem H in fester Stellung."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Für diese Aufgabe gibt es 4 P: Multiplizität, beide J, beide I und beide Anzahlen. Typischer Fehler hier: zwei verschiedene große J angeben, weil die Abstände nicht genau gleich sind, und das Muster „ddd“ nennen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Messwerte streuen: Abstände mitteln (dt)",
+     "aufgabe": "Analysiere das Kopplungsmuster. Benenne die Multiplizität, gib die Kopplungskonstanten J an und schreib dahinter die Kernspinquantenzahl I der Nachbarkerne und die Anzahl der Nachbarspins, die diese Aufspaltung verursachen.\n\n![Multiplett mit 6 Linien, beschriftet in Hz](img/struktur-1-mu20.svg)\n\nAlle Angaben in Hz. Das sind **gemessene** Werte, sie streuen um 0,1 bis 0,2 Hz.\n\n| Multiplizität | J in Hz | I | Nachbarn |\n|---|---|---|---|\n| ? | ? | ? | ? |",
+     "ergebnis": "dt: J = 10,7 Hz (I = ½, 1 Nachbar), J = 3,9 Hz (I = ½, 2 Nachbarn)",
+     "loesung": [
+      {
+       "titel": "Form erkennen",
+       "text": "6 Linien, aber andere Höhen als beim td: 1 : 2 : 1 : 1 : 2 : 1. Zwei gleiche Gruppen nebeneinander (Dublett), jede mit 1 : 2 : 1 (Triplett).\n\nAchtung: Die dritte und die vierte Linie liegen nur 3,0 Hz auseinander. Das ist **keine** Kopplung, sondern die Lücke zwischen den beiden Tripletts."
+      },
+      {
+       "titel": "Kleine Kopplung: alle Abstände ausrechnen",
+       "text": "- 1549,3 − 1545,3 = 4,0\n- 1545,3 − 1541,5 = 3,8\n- 1538,5 − 1534,7 = 3,8\n- 1534,7 − 1530,7 = 4,0\n\nMittelwert: (4,0 + 3,8 + 3,8 + 4,0)/4 = **3,9 Hz**. Triplett, 2 Nachbarn."
+      },
+      {
+       "titel": "Große Kopplung: alle Abstände ausrechnen",
+       "text": "Immer gleiche Linien in benachbarten Gruppen vergleichen:\n\n- 1549,3 − 1538,5 = 10,8\n- 1545,3 − 1534,7 = 10,6\n- 1541,5 − 1530,7 = 10,8\n\nMittelwert: 10,73, gerundet **10,7 Hz**. Dublett, 1 Nachbar. Das große J gehört zum Dublett: **dt**.\n\n![Aufspaltungsbaum des dt](img/struktur-1-mu20-b.svg)"
+      },
+      {
+       "titel": "Warum sind die Abstände nicht gleich?",
+       "text": "Ein echtes Spektrum besteht aus einzelnen Messpunkten. Die Spitze einer Linie wird auf den nächsten Punkt gelegt, das gibt 0,1 bis 0,2 Hz Unsicherheit. In WiSe 25/26 stand 1375,4 – 1368,3 = 7,1 und 1368,3 – 1361,0 = 7,3: **ein** J, kein zweites. Erst Unterschiede ab etwa 0,5 Hz bedeuten verschiedene Kopplungen."
+      },
+      {
+       "titel": "Hinschreiben",
+       "text": "| Multiplizität | J in Hz | I | Nachbarn |\n|---|---|---|---|\n| dt | 10,7 | ½ | 1 |\n|  | 3,9 | ½ | 2 |\n\nJ auf **eine** Nachkommastelle angeben, genauer ist die Messung nicht."
+      },
+      {
+       "titel": "Probe",
+       "text": "Äußerste Linien: 1549,3 − 1530,7 = 18,6 Hz. Aus den J: 1 · 10,7 + 2 · 3,9 = 18,5 Hz. Abweichung 0,1 Hz, das liegt in der Streuung."
+      },
+      {
+       "titel": "Was steckt dahinter?",
+       "text": "Ein großes J um 11 Hz und zwei kleine um 4 Hz: typisch für ein axiales H im Cyclohexan mit **einem** axialen (ax–ax etwa 10 Hz) und **zwei** äquatorialen Nachbarn (ax–eq 3 bis 5 Hz)."
+      },
+      {
+       "titel": "Punkte und typische Fehler",
+       "text": "Für diese Aufgabe gibt es 4 P: Multiplizität, beide J, beide I und beide Anzahlen. Typischer Fehler hier: zwei verschiedene große J angeben, weil die Abstände nicht genau gleich sind, und das Muster „ddd“ nennen."
+      }
+     ]
     }
    ]
   },
@@ -3650,6 +4037,46 @@
       {
        "titel": "Typischer Fehler",
        "text": "Für CH „Triplett“ und für CH₂ „Dublett“ schreiben. Das gilt nur, wenn die beiden H gleich sind."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Cyclohexan-H: tt aus ax–ax und ax–eq",
+     "aufgabe": "Bromcyclohexan bei tiefer Temperatur: Der Ring klappt nicht mehr um, das Br steht äquatorial, H-1 (am C–Br) also **axial**. Signal bei 3,97 ppm, Messfrequenz 400 MHz.\n\n![Sesselform von Bromcyclohexan mit axialem H-1, äquatorialem Br und den vier Nachbar-H](img/struktur-1-vh07-mol.svg)\n\nFaustwerte: J(ax–ax) = 11,5 Hz, J(ax–eq) = 4,0 Hz, J(eq–eq) = 3 Hz.\n\na) Multiplizität, J, I und Anzahl der Nachbarspins für H-1\n\nb) Lage und Höhe aller Linien in Hz\n\nc) Ein kleiner Teil der Moleküle hat das Br axial und H-1 **äquatorial** (4,79 ppm). Wie sieht dieses Signal aus, und woran unterscheidest du die beiden sofort?",
+     "ergebnis": "a) tt: 11,5 Hz (2 Nachbarn) und 4,0 Hz (2 Nachbarn), I = ½. b) 9 Linien von 1603,5 bis 1572,5 Hz, 1:2:1:2:4:2:1:2:1. c) schmales Signal, nur kleine J, 12 bis 14 Hz breit statt 31 Hz",
+     "loesung": [
+      {
+       "titel": "a) Nachbarn sammeln",
+       "text": "Neben C-1 sitzen zwei CH₂-Gruppen (C-2 und C-6). Jede hat ein axiales und ein äquatoriales H. H-1 hat also **vier** Nachbarn, aber zwei Sorten:\n\n- 2 × axial: H–C–C–H stehen sich genau gegenüber (180°). Große Kopplung, **11,5 Hz**.\n- 2 × äquatorial: Winkel etwa 60°. Kleine Kopplung, **4,0 Hz**."
+      },
+      {
+       "titel": "a) Benennen",
+       "text": "2 gleiche Nachbarn = Triplett, und das zweimal: **tt**.\n\n| Multiplizität | J in Hz | I | Nachbarn |\n|---|---|---|---|\n| tt | 11,5 | ½ | 2 |\n|  | 4,0 | ½ | 2 |\n\n![Aufspaltungsbaum tt](img/struktur-1-vh07-b.svg)"
+      },
+      {
+       "titel": "b) Linien ausrechnen",
+       "text": "Mitte: 3,97 · 400 = 1588,0 Hz. Erst das große Triplett (± 11,5), dann jede Linie noch einmal ± 4,0:\n\n| Linie (Hz) | rel. Höhe |\n|---|---|\n| 1603,5 | 1 |\n| 1599,5 | 2 |\n| 1595,5 | 1 |\n| 1592,0 | 2 |\n| 1588,0 | 4 |\n| 1584,0 | 2 |\n| 1580,5 | 1 |\n| 1576,5 | 2 |\n| 1572,5 | 1 |\n\n![Vorhergesagtes Signal: Triplett von Tripletts mit neun Linien](img/struktur-1-vh07.svg)"
+      },
+      {
+       "titel": "b) Probe",
+       "text": "Abstand der äußersten Linien = Summe aller Aufspaltungen:\n\n1603,5 − 1572,5 = **31,0 Hz**\n\n2 · 11,5 + 2 · 4,0 = **31,0 Hz**"
+      },
+      {
+       "titel": "c) Das äquatoriale H",
+       "text": "Steht H-1 äquatorial, gibt es kein H, das ihm mit 180° gegenübersteht. Alle vier Nachbarn haben einen Winkel um 60°: zwei eq–ax (4 Hz) und zwei eq–eq (3 Hz). Weil beide J fast gleich sind, sieht man ein schmales, quintettähnliches Signal. Gesamtbreite etwa 2 · 4 + 2 · 3 = 14 Hz.\n\nMit einem gemittelten J von 3,1 Hz:\n\n![Vorhergesagtes Signal des äquatorialen H: schmales Quintett](img/struktur-1-vh07e.svg)"
+      },
+      {
+       "titel": "c) Woran erkennst du es?",
+       "text": "An der **Breite**. Axiales H: 2 · 11,5 + 2 · 4,0 = **31 Hz**. Äquatoriales H: rund **12 bis 14 Hz**. Merksatz: **Breit = axial, schmal = äquatorial.** Dafür musst du das Multiplett nicht einmal auflösen."
+      },
+      {
+       "titel": "Welche Themen hier zusammenkommen",
+       "text": "Das tt aus Aufgabe 3 der Klausur 23/24 (dort 7,1 und 2,4 Hz), die Sesselform und die Faustwerte für J. Bei Raumtemperatur klappt der Ring schnell um. Dann misst du einen Mittelwert, der nah am axialen H liegt, weil Br meist äquatorial steht."
+      },
+      {
+       "titel": "Typischer Fehler",
+       "text": "Vier Nachbarn = Quintett schreiben. Das gilt nur, wenn alle vier **gleich stark** koppeln. Zwei Sorten J geben zwei Aufspaltungen nacheinander."
       }
      ]
     }

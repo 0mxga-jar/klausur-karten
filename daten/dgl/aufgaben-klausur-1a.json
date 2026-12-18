@@ -1412,7 +1412,7 @@
       },
       {
        "titel": "a) Probe",
-       "text": "$x_p=2t^2-1+e^t$ hat $x_p''=4+e^t$. Dann ist\n\n$$x_p''+4x_p=4+e^t+8t^2-4+4e^t=8t^2+5e^t$$"
+       "text": "$x_p=2t^2-1+e^t$ hat $x_p''=4+e^t$. Dann ist\n\n$$\\begin{aligned}x_p''+4x_p&=4+e^t+8t^2-4+4e^t\\\\&=8t^2+5e^t\\end{aligned}$$"
       },
       {
        "titel": "b) Homogene Lösung und Ansatz",
@@ -1436,11 +1436,11 @@
      "stufe": 3,
      "spielart": "t²·e⁻ᵗ·cos t: erst die e-Funktion abspalten",
      "aufgabe": "Gegeben ist\n\n$$x''+2x'+x=t^2e^{-t}\\cos t$$\n\na) Wie sähe der Ansatz vom Typ der rechten Seite aus? Liegt Resonanz vor? (2 P)\n\nb) Zeige: Mit $x(t)=u(t)\\,e^{-t}$ wird aus der DGL $u''=t^2\\cos t$. (3 P)\n\nc) Bestimme die allgemeine Lösung. (4 P)\n\nd) Bestimme die Lösung mit $x(0)=0$, $x'(0)=0$ und ihren Grenzwert für $t\\to\\infty$. (2 P)",
-     "ergebnis": "a) $x_p=e^{-t}\\left[(At^2+Bt+C)\\cos t+(Dt^2+Et+F)\\sin t\\right]$, keine Resonanz\n\nc) $$\\begin{aligned}x(t)=e^{-t}\\big(&c_1+c_2t-t^2\\cos t\\\\&+4t\\sin t+6\\cos t\\big)\\end{aligned}$$\n\nd) $$\\begin{aligned}x(t)=e^{-t}\\big(&-6-t^2\\cos t\\\\&+4t\\sin t+6\\cos t\\big)\\end{aligned}$$ Grenzwert $0$",
+     "ergebnis": "a) keine Resonanz, der Ansatz wäre\n\n$$\\begin{aligned}x_p=e^{-t}\\big[&(At^2+Bt+C)\\cos t\\\\&+(Dt^2+Et+F)\\sin t\\big]\\end{aligned}$$\n\nc) $$\\begin{aligned}x(t)=e^{-t}\\big(&c_1+c_2t-t^2\\cos t\\\\&+4t\\sin t+6\\cos t\\big)\\end{aligned}$$\n\nd) $$\\begin{aligned}x(t)=e^{-t}\\big(&-6-t^2\\cos t\\\\&+4t\\sin t+6\\cos t\\big)\\end{aligned}$$ Grenzwert $0$",
      "loesung": [
       {
        "titel": "a) Ansatz und Resonanz",
-       "text": "**Hier spielen zusammen:** Polynom, e-Funktion und Schwingung in einem Produkt, dazu eine Substitution und zweimal partielle Integration.\n\nZu $t^2e^{-t}\\cos t$ gehören die Zahlen $-1\\pm i$. Das Polynom der DGL ist $\\lambda^2+2\\lambda+1=(\\lambda+1)^2$, die einzige Nullstelle ist $-1$. Das ist **nicht** $-1\\pm i$, also keine Resonanz.\n\nAnsatz: volles Polynom vom Grad 2 vor dem Kosinus und vor dem Sinus, $e^{-t}$ gemeinsam davor:\n\n$$e^{-t}\\left[(At^2+Bt+C)\\cos t+(Dt^2+Et+F)\\sin t\\right]$$\n\nSechs Konstanten. Deshalb gibt die Aufgabe einen besseren Weg vor."
+       "text": "**Hier spielen zusammen:** Polynom, e-Funktion und Schwingung in einem Produkt, dazu eine Substitution und zweimal partielle Integration.\n\nZu $t^2e^{-t}\\cos t$ gehören die Zahlen $-1\\pm i$. Das Polynom der DGL ist $\\lambda^2+2\\lambda+1=(\\lambda+1)^2$, die einzige Nullstelle ist $-1$. Das ist **nicht** $-1\\pm i$, also keine Resonanz.\n\nAnsatz: volles Polynom vom Grad 2 vor dem Kosinus und vor dem Sinus, $e^{-t}$ gemeinsam davor:\n\n$$\\begin{aligned}x_p=e^{-t}\\big[&(At^2+Bt+C)\\cos t\\\\&+(Dt^2+Et+F)\\sin t\\big]\\end{aligned}$$\n\nSechs Konstanten. Deshalb gibt die Aufgabe einen besseren Weg vor."
       },
       {
        "titel": "b) x = u·e⁻ᵗ ableiten",
@@ -1897,7 +1897,7 @@
      "loesung": [
       {
        "titel": "Nullstellen",
-       "text": "$$\\lambda^2-2\\lambda+5=0\\;\\Rightarrow\\;\\lambda=1\\pm\\sqrt{1-5}=1\\pm2i$$\n\nBeide einfach."
+       "text": "$$\\begin{aligned}\\lambda^2-2\\lambda+5&=0\\\\\\lambda=1\\pm\\sqrt{1-5}&=1\\pm2i\\end{aligned}$$\n\nBeide einfach."
       },
       {
        "titel": "Den ersten Term zerlegen",
@@ -2630,7 +2630,7 @@
      "loesung": [
       {
        "titel": "a) Trennen und integrieren",
-       "text": "$e^{-3x}$ ist nie null. Mit $e^{3x}$ malnehmen und integrieren:\n\n$$\\int e^{3x}\\,dx=\\int\\sin t\\,dt\\;\\Rightarrow\\;\\tfrac13e^{3x}=-\\cos t+C$$\n\nMal $3$, und $3C$ heißt jetzt $K$:\n\n$$e^{3x}=K-3\\cos t$$\n\n$$x(t)=\\tfrac13\\ln(K-3\\cos t)$$"
+       "text": "$e^{-3x}$ ist nie null. Mit $e^{3x}$ malnehmen und integrieren:\n\n$$\\int e^{3x}\\,dx=\\int\\sin t\\,dt$$\n\n$$\\tfrac13e^{3x}=-\\cos t+C$$\n\nMal $3$, und $3C$ heißt jetzt $K$:\n\n$$e^{3x}=K-3\\cos t$$\n\n$$x(t)=\\tfrac13\\ln(K-3\\cos t)$$"
       },
       {
        "titel": "b) Bedingung aufstellen",

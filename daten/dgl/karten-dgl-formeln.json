@@ -214,6 +214,17 @@
    "info": "Klausur: 10 von 13"
   },
   {
+   "id": "DF35",
+   "gruppe": "Stabilität",
+   "frage": "Parameter in einer $3\\times3$-Dreiecksmatrix: Wie untersuchst du $\\vec x\\,'=\\begin{pmatrix}\\alpha-3&2&0\\\\0&\\alpha-3&1\\\\0&0&-2\\end{pmatrix}\\vec x$?",
+   "antwort": "**1. Eigenwerte ablesen:** $\\alpha-3$ (doppelt) und $-2$.\n\n**2. Vorzeichenwechsel suchen:** bei $\\alpha=3$.\n\n| Fall | Stabilität von $\\vec0$ |\n|---|---|\n| $\\alpha<3$ | asymptotisch stabil |\n| $\\alpha>3$ | instabil |\n| $\\alpha=3$ | Eigenvektoren zählen |\n\n**3. Grenzfall:** Für $\\alpha=3$ ist $0$ doppelt. Rang von $A$ ist $2$, also $3-2=1$ Eigenvektor. $m_g=1<2=m_a$: **instabil**.\n\n**Gegenbeispiel:** Bei der Diagonalmatrix mit $\\alpha-3$, $\\alpha-3$, $-2$ ist der Rang im Grenzfall nur $1$. Zwei Eigenvektoren, also **stabil** (nicht asymptotisch).\n\n**Nur im Grenzfall zählst du Eigenvektoren.** Bei negativem Realteil ist es egal, ob einer fehlt.",
+   "fehler": [
+    "„Eigenwert $0$, also stabil.“ Das entscheidet erst die Anzahl der Eigenvektoren.",
+    "Für $\\alpha<3$ wegen des fehlenden Eigenvektors „instabil“ schreiben. $t\\,e^{(\\alpha-3)t}$ geht trotzdem gegen $0$."
+   ],
+   "info": "wie Klausur April 2018 · 9 P"
+  },
+  {
    "id": "DF21",
    "gruppe": "Laplace-Tabelle",
    "frage": "Laplace: Definition, und was ist $\\mathcal{L}[e^{at}]$?",

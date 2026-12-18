@@ -170,6 +170,38 @@
        "text": "- **1,5 P** Skizze mit Achsen und gleichem Startwert 271\n- **1,5 P** KOH: α = 1, Kohlrausch\n- **1,5 P** NH₃: α < 1, Ostwald, Gleichgewicht\n- **0,5 P** Unterschied liegt in der Form\n\n**Typische Fehler**\n\n- Die Kurve von NH₃ unterhalb von KOH beginnen lassen."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Λ∞ der Essigsäure über einen Umweg",
+     "aufgabe": "Für Natriumacetat (NaAc) misst man Λ = 83,5 bei 0,0100 mol/L und Λ = 76,0 bei 0,0400 mol/L (S·cm²/mol). Bekannt sind außerdem Λ∞(HCl) = 426 und Λ∞(NaCl) = 126.\n\na) Bestimme Λ∞(NaAc) mit dem Kohlrausch-Gesetz.\n\nb) Berechne daraus Λ∞ der **Essigsäure** (HAc).\n\nc) HAc hat bei 0,0100 mol/L Λ = 16,3 und bei 0,0400 mol/L Λ = 8,2. Berechne α und K bei 0,0100 mol/L.\n\nd) Warum darf man Λ∞(HAc) nicht wie bei NaAc durch Verlängern der beiden Messwerte bestimmen? Was käme heraus? **(5 P)**",
+     "ergebnis": "Λ∞(NaAc) = 91,0, Λ∞(HAc) = 391 S·cm²/mol, α = 4,17 %, K = 1,8·10⁻⁵ mol/L. Direktes Verlängern ergäbe nur 24,4.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Beide Kurven aus der Klausurskizze werden **gleichzeitig gebraucht**: Beim starken Elektrolyten liest man Λ∞ ab, beim schwachen geht das nicht, und man nimmt einen Umweg."
+      },
+      {
+       "titel": "a) Starker Elektrolyt: verlängern",
+       "text": "Nach Kohlrausch ist Λ linear in **√c**: $\\Lambda = \\Lambda_\\infty - k\\sqrt{c}$.\n\n√0,0100 = 0,100 und √0,0400 = 0,200.\n\n$$k = \\frac{83{,}5 - 76{,}0}{0{,}200 - 0{,}100} = 75{,}0$$\n\n$$\\Lambda_\\infty = 83{,}5 + 75{,}0\\cdot0{,}100 = \\underline{91{,}0}$$"
+      },
+      {
+       "titel": "b) Ionen zusammensetzen",
+       "text": "Bei unendlicher Verdünnung wandert jedes Ion unabhängig von den anderen. Λ∞ ist deshalb eine **Summe von Ionenwerten**, und die kann man umsortieren:\n\n$$\\begin{aligned} &\\Lambda_\\infty(\\mathrm{HCl}) = \\Lambda(\\mathrm{H_3O^+}) + \\Lambda(\\mathrm{Cl^-}) \\\\ +\\ &\\Lambda_\\infty(\\mathrm{NaAc}) = \\Lambda(\\mathrm{Na^+}) + \\Lambda(\\mathrm{Ac^-}) \\\\ -\\ &\\Lambda_\\infty(\\mathrm{NaCl}) = \\Lambda(\\mathrm{Na^+}) + \\Lambda(\\mathrm{Cl^-}) \\end{aligned}$$\n\nNa⁺ und Cl⁻ fallen heraus, übrig bleiben H₃O⁺ und Ac⁻:\n\n$$\\Lambda_\\infty(\\mathrm{HAc}) = 426 + 91 - 126 = \\underline{391}$$"
+      },
+      {
+       "titel": "c) Dissoziationsgrad und K",
+       "text": "$$\\alpha = \\frac{\\Lambda}{\\Lambda_\\infty} = \\frac{16{,}3}{391} = 0{,}0417$$\n\nalso 4,17 %. Ostwald:\n\n$$K = \\frac{\\alpha^2}{1-\\alpha}\\cdot c = \\underline{1{,}8\\cdot10^{-5}\\,\\mathrm{mol/L}}$$"
+      },
+      {
+       "titel": "d) Warum nicht direkt?",
+       "text": "Die gerade Verlängerung ergäbe\n\n$$2\\cdot16{,}3 - 8{,}2 = 24{,}4$$\n\nstatt 391, also einen völlig falschen Wert.\n\n![Gerade bei Natriumacetat, steile Kurve bei Essigsäure](img/g2-elektrolyte-extrapolation.svg)\n\nBeim schwachen Elektrolyten ändert sich beim Verdünnen der **Dissoziationsgrad** α. Λ steigt erst bei extrem kleiner Konzentration steil auf 391, diesen Teil der Kurve kann man nicht messen. Das Kohlrausch-Gesetz gilt nur für **starke** Elektrolyte."
+      },
+      {
+       "titel": "Punkteverteilung (5 P)",
+       "text": "- **1 P** Extrapolation gegen √c\n- **1,5 P** Summe und Differenz der Ionenwerte\n- **1,5 P** α und K\n- **1 P** Begründung: α hängt von c ab, kein √c-Gesetz\n\n**Typische Fehler**\n\n- Gegen c statt gegen √c verlängern. Das ergäbe bei NaAc 86,0 statt 91,0.\n- Beim Zusammensetzen NaCl addieren statt abziehen."
+      }
+     ]
     }
    ]
   },
@@ -321,6 +353,78 @@
       {
        "titel": "Punkteverteilung (4 P)",
        "text": "- **1,5 P** edleres Metall zuerst, Potentiale begründet\n- **1,5 P** beide Massen mit richtigem z\n- **1 P** konstanter Strom: Potential verschiebt sich, Mitabscheidung\n\n**Typische Fehler**\n\n- Bei Cu z = 1 einsetzen.\n- Aus „doppelte Ladung“ auf „doppelte Stoffmenge“ schließen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Messwerte: I₀, Zeitkonstante und Q",
+     "aufgabe": "Bei der potentiostatischen Abscheidung von Cu²⁺ hat man das Einschalten verpasst. Bekannt sind nur zwei Stromwerte:\n\n![Exponentiell fallende Kurve mit zwei Messpunkten](img/g2-coulometrie-zwei-punkte.svg)\n\nEs gilt $I(t) = I_0\\cdot e^{-t/\\tau}$ mit $\\tau = \\frac{\\delta V}{A D}$.\n\na) Berechne die Zeitkonstante τ.\n\nb) Berechne I₀ und die gesamte Ladung Q bis zum vollständigen Umsatz.\n\nc) Welche Masse Kupfer war in der Lösung (M = 63,55 g/mol), und wie viel Prozent davon sind nach 180 s abgeschieden? **(4 P)**",
+     "ergebnis": "τ = 75,0 s, I₀ = 150 mA, Q = 11,25 C, m = 3,70 mg, nach 180 s 90,9 % abgeschieden",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Weder I₀ noch die Geräteparameter sind gegeben. Zwei Themen greifen ineinander: die **e-Funktion** (zwei Punkte legen sie fest) und das **Faradaysche Gesetz**."
+      },
+      {
+       "titel": "a) Trick: durcheinander teilen",
+       "text": "Du hast zwei Gleichungen mit zwei Unbekannten (I₀ und τ):\n\n$$67{,}4 = I_0\\,e^{-60/\\tau}$$\n\n$$13{,}6 = I_0\\,e^{-180/\\tau}$$\n\nTeilst du die erste durch die zweite, **fällt I₀ weg**. Beim Teilen von e-Funktionen werden die Exponenten abgezogen:\n\n$$\\frac{67{,}4}{13{,}6} = e^{\\frac{180-60}{\\tau}} = e^{120/\\tau}$$"
+      },
+      {
+       "titel": "Logarithmus nehmen",
+       "text": "ln holt den Exponenten herunter, weil $\\ln e^x = x$:\n\n$$\\ln 4{,}956 = 1{,}601 = \\frac{120\\,\\mathrm{s}}{\\tau}$$\n\n$$\\tau = \\frac{120\\,\\mathrm{s}}{1{,}601} = \\underline{75{,}0\\,\\mathrm{s}}$$\n\nAchtung: Nicht $\\ln 67{,}4/\\ln 13{,}6$ rechnen. Erst teilen, **dann** ln."
+      },
+      {
+       "titel": "b) Zurück zu I₀",
+       "text": "In die erste Gleichung einsetzen und nach I₀ auflösen. Aus $e^{-x}$ wird auf der anderen Seite $e^{+x}$:\n\n$$I_0 = 67{,}4\\cdot e^{60/75{,}0} = \\underline{150\\,\\mathrm{mA}}$$\n\nPlausibel: I₀ muss größer sein als der Wert bei 60 s."
+      },
+      {
+       "titel": "Gesamte Ladung",
+       "text": "Q ist die Fläche unter der Kurve:\n\n$$Q = \\int_0^\\infty I_0\\,e^{-t/\\tau}\\,dt = I_0\\cdot\\tau$$\n\n$$Q = 0{,}150\\,\\mathrm{A}\\cdot75{,}0\\,\\mathrm{s} = \\underline{11{,}25\\,\\mathrm{C}}$$\n\nDas Integral ist einfach: Die Stammfunktion ist $-\\tau\\,e^{-t/\\tau}$, oben kommt 0 heraus, unten −τ."
+      },
+      {
+       "titel": "c) Masse nach Faraday",
+       "text": "Cu²⁺ braucht z = 2 Elektronen:\n\n$$n = \\frac{Q}{zF} = \\frac{11{,}25}{2\\cdot96\\,485} = 5{,}83\\cdot10^{-5}\\,\\mathrm{mol}$$\n\n$$m = n\\cdot63{,}55\\,\\mathrm{g/mol} = \\underline{3{,}70\\,\\mathrm{mg}}$$"
+      },
+      {
+       "titel": "Umsatz nach 180 s",
+       "text": "Der Strom ist proportional zur Konzentration, die noch da ist. Der Rest in der Lösung ist also einfach\n\n$$\\frac{I(180)}{I_0} = \\frac{13{,}6}{150} = 0{,}0906$$\n\nEs fehlen noch 9,1 %, abgeschieden sind **90,9 %**. Dasselbe sagt $1 - e^{-180/75}$."
+      },
+      {
+       "titel": "Punkteverteilung (4 P)",
+       "text": "- **1,5 P** Quotient, Logarithmus, τ mit Einheit\n- **1 P** I₀ und Q = I₀·τ\n- **1 P** n und m mit z = 2\n- **0,5 P** Umsatz nach 180 s\n\n**Typische Fehler**\n\n- Zwischen beiden Punkten eine Gerade annehmen: Dann käme I₀ = 94 mA heraus, viel zu wenig.\n- mA nicht in A umrechnen. Dann ist die Ladung tausendmal zu groß."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verknüpft: Nernst, Restgehalt und Dauer",
+     "aufgabe": "Eine Lösung enthält je 0,10 mol/L Ag⁺ (E⁰ = +0,80 V) und Cu²⁺ (E⁰ = +0,34 V). Das Silber soll potentiostatisch abgeschieden werden, bis nur noch 10⁻⁶ mol/L übrig sind. Kupfer soll dabei in Lösung bleiben.\n\n$$E = E^0 + \\frac{0{,}059\\,\\mathrm{V}}{z}\\cdot\\lg c$$\n\na) In welchem Bereich muss das Katodenpotential liegen?\n\nb) Die Zeitkonstante δV/(AD) beträgt 80 s. Wie lange dauert die Abscheidung bis 10⁻⁶ mol/L?\n\nc) Reicht es, bei I = 0,1 % von I₀ aufzuhören? **(4 P)**",
+     "ergebnis": "a) zwischen 0,31 V und 0,45 V. b) 921 s. c) Nein, dann sind noch 10⁻⁴ mol/L Ag⁺ da.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Bei der Aufgabe mit zwei Metallen waren die Potentiale **vorgegeben**. Hier legst du sie mit **Nernst** selbst fest und verbindest sie mit der e-Funktion der Coulometrie."
+      },
+      {
+       "titel": "a) Wie negativ muss es für Silber sein?",
+       "text": "Während der Elektrolyse sinkt [Ag⁺], und nach Nernst sinkt damit sein Potential. Entscheidend ist der **Endwert** bei 10⁻⁶ mol/L (z = 1, lg 10⁻⁶ = −6):\n\n$$E_\\mathrm{Ag} = 0{,}80 + 0{,}059\\cdot(-6) = \\underline{+0{,}446\\,\\mathrm{V}}$$\n\nDas Katodenpotential muss **negativer** als dieser Wert sein, sonst bleibt mehr Silber übrig."
+      },
+      {
+       "titel": "Ab wann kommt Kupfer mit?",
+       "text": "Kupfer liegt mit 0,10 mol/L vor (z = 2, lg 0,10 = −1):\n\n$$E_\\mathrm{Cu} = 0{,}34 + \\frac{0{,}059}{2}\\cdot(-1) = \\underline{+0{,}3105\\,\\mathrm{V}}$$\n\nErst bei einem Potential **unter** diesem Wert wird Cu²⁺ reduziert. Das Fenster ist also\n\n$$+0{,}31\\,\\mathrm{V} < E < +0{,}45\\,\\mathrm{V}$$\n\netwa 0,14 V breit. Das genügt, zum Beispiel +0,38 V. (Überspannungen sind hier vernachlässigt, bei Metallen sind sie klein.)"
+      },
+      {
+       "titel": "b) Dauer",
+       "text": "Der Strom und die Konzentration fallen mit derselben e-Funktion:\n\n$$\\frac{c(t)}{c_0} = e^{-t/\\tau} = \\frac{10^{-6}}{10^{-1}} = 10^{-5}$$\n\nln auf beiden Seiten, und $\\ln 10^{5} = 5\\cdot\\ln 10 = 11{,}51$:\n\n$$t = \\tau\\cdot\\ln 10^5 = 80\\,\\mathrm{s}\\cdot11{,}51 = \\underline{921\\,\\mathrm{s}}$$"
+      },
+      {
+       "titel": "c) Abbruch bei 0,1 %",
+       "text": "0,1 % von I₀ heißt auch 0,1 % von c₀:\n\n$$c = 10^{-3}\\cdot0{,}10 = 10^{-4}\\,\\mathrm{mol/L}$$\n\nDas ist **100-mal zu viel**. Nach 80 s · 6,908 = 553 s wäre man bei 0,1 %, für die zwei weiteren Zehnerpotenzen braucht man noch einmal 2·ln 10·80 s = 368 s. Für eine normale Gehaltsbestimmung reichen 0,1 %, für eine **Trennung** nicht."
+      },
+      {
+       "titel": "Punkteverteilung (4 P)",
+       "text": "- **1,5 P** beide Potentiale mit Nernst, Fenster angegeben\n- **1,5 P** Zeit aus c/c₀ = 10⁻⁵\n- **1 P** 0,1 % entspricht 10⁻⁴ mol/L, Beurteilung\n\n**Typische Fehler**\n\n- Für Silber die Anfangskonzentration einsetzen (+0,74 V). Dort **beginnt** die Abscheidung nur.\n- Bei Cu²⁺ das z = 2 vergessen."
       }
      ]
     }
@@ -516,6 +620,46 @@
        "text": "- **1,5 P** Skizze mit Minimum nahe null und zwei Endpunkten\n- **1,5 P** Ionengleichungen mit BaSO₄↓\n- **1 P** Begründung je Bereich, scharfer Knick\n\n**Typische Fehler**\n\n- BaSO₄ vergessen und Ba²⁺ in Lösung lassen. Dann fiele L nicht bis fast null."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Eine Säure mit zwei Protonen: Oxalsäure",
+     "aufgabe": "25,0 mL **Oxalsäure** H₂C₂O₄ werden mit NaOH (0,100 mol/L) titriert, Endpunkt konduktometrisch. Das erste Proton ist stark sauer (pK₁ = 1,3), das zweite schwach (pK₂ = 4,3).\n\na) Gib beide Reaktionen in Ionenform an, skizziere die Kurve und begründe den Verlauf.\n\nb) Die Knicke liegen bei 6,0 und 12,0 mL. Berechne die Konzentration der Oxalsäure.\n\nc) Auch HCl + Essigsäure gibt „fällt, steigt, steigt steil“. Woran erkennst du an den Volumina, dass es **eine** zweiprotonige Säure sein kann?\n\nΛ∞ in S·cm²/mol (je Ladung): H₃O⁺ 350, Na⁺ 50, OH⁻ 197, HC₂O₄⁻ 40, C₂O₄²⁻ 74 **(4 P)**",
+     "ergebnis": "Fällt steil (−300), steigt mäßig (+158), steigt steil (+247). c = 24,0 mmol/L. Beide Abschnitte sind gleich lang: V₂ = 2·V₁.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Bisher kamen zwei Knicke von **zwei Stoffen**. Hier gibt **ein** Stoff zwei Protonen nacheinander ab. Außerdem ist die schwache Säure im zweiten Bereich selbst schon ein Ion, das sich auflädt."
+      },
+      {
+       "titel": "a) Bereich 1: erstes Proton",
+       "text": "Wegen pK₁ = 1,3 ist H₂C₂O₄ in dieser verdünnten Lösung zum größten Teil in H₃O⁺ und HC₂O₄⁻ zerfallen. Der Rest zerfällt nach, sobald H₃O⁺ verbraucht wird. Es reagiert also H₃O⁺ wie bei einer starken Säure:\n\n$$\\mathrm{H_3O^+ + Na^+ + OH^- \\to 2\\,H_2O + Na^+}$$\n\nH₃O⁺ (350) wird durch Na⁺ (50) ersetzt: 50 − 350 = **−300**. L **sinkt steil**. HC₂O₄⁻ bleibt unverändert."
+      },
+      {
+       "titel": "Bereich 2: zweites Proton",
+       "text": "$$\\begin{aligned} &\\mathrm{HC_2O_4^- + Na^+ + OH^-} \\\\ &\\to \\mathrm{C_2O_4^{2-} + Na^+ + H_2O} \\end{aligned}$$\n\n- HC₂O₄⁻ verschwindet: −40\n- C₂O₄²⁻ entsteht, es trägt **zwei** Ladungen: +2·74 = +148\n- Na⁺ kommt dazu: +50\n\nSumme: **+158**. L **steigt mäßig**."
+      },
+      {
+       "titel": "Bereich 3: NaOH im Überschuss",
+       "text": "Na⁺ und OH⁻ bleiben übrig: 50 + 197 = **+247**. L **steigt steil**."
+      },
+      {
+       "titel": "Skizze",
+       "text": "![Steil fallend, mäßig steigend, steil steigend](img/g2-kond-oxalsaeure.svg)\n\nIn echt beginnt die Kurve tiefer und fällt etwas flacher, weil die Säure nicht ganz vollständig dissoziiert ist, und der erste Knick ist etwas rund, weil HC₂O₄⁻ selbst ein wenig H₃O⁺ abgibt. Deshalb bestimmt man die Endpunkte als **Schnittpunkte der Geraden**."
+      },
+      {
+       "titel": "b) Konzentration",
+       "text": "Am **zweiten** Knick sind beide Protonen verbraucht. Auf ein Oxalsäure-Molekül kommen dann 2 OH⁻:\n\n$$n = \\frac{12{,}0\\,\\mathrm{mL}\\cdot0{,}100\\,\\mathrm{mol/L}}{2} = 0{,}600\\,\\mathrm{mmol}$$\n\n$$c = \\frac{0{,}600\\,\\mathrm{mmol}}{25{,}0\\,\\mathrm{mL}} = \\underline{24{,}0\\,\\mathrm{mmol/L}}$$\n\nProbe mit dem ersten Knick: 6,0 mL · 0,100 mol/L = 0,600 mmol, dieselbe Stoffmenge."
+      },
+      {
+       "titel": "c) Eine Säure oder zwei?",
+       "text": "Bei einer zweiprotonigen Säure braucht das zweite Proton **genau so viel** NaOH wie das erste: Der zweite Knick liegt beim **doppelten** Volumen (6,0 und 12,0 mL). Bei einem Gemisch aus zwei Säuren hängen die Abschnitte von zwei unabhängigen Konzentrationen ab und sind nur zufällig gleich lang.\n\n**Und Phosphorsäure?** Gleiches Bild: erstes Proton fällt, zweites steigt. Das dritte ist so schwach (pK₃ um 12), dass es keinen brauchbaren dritten Knick gibt."
+      },
+      {
+       "titel": "Punkteverteilung (4 P)",
+       "text": "- **1,5 P** Skizze mit drei Bereichen und beide Ionengleichungen\n- **1 P** Begründung je Bereich mit Λ∞, C₂O₄²⁻ doppelt gezählt\n- **1 P** Konzentration mit Faktor 2 am zweiten Knick\n- **0,5 P** gleich lange Abschnitte, V₂ = 2·V₁\n\n**Typische Fehler**\n\n- Mit 12,0 mL rechnen und den Faktor 2 vergessen (ergäbe 48 mmol/L).\n- C₂O₄²⁻ nur einmal zählen, obwohl der Wert **je Ladung** gilt."
+      }
+     ]
     }
    ]
   },
@@ -629,8 +773,8 @@
     {
      "stufe": 3,
      "spielart": "Amperometrisch statt konduktometrisch",
-     "aufgabe": "Pb²⁺ wird wieder mit CrO₄²⁻ gefällt, der Endpunkt wird aber **amperometrisch** bestimmt. Pb²⁺ liefert ab −0,4 V einen Grenzstrom, CrO₄²⁻ erst ab −0,84 V.\n\na) Skizziere die Kurven für −0,40 V und für −0,84 V.\n\nb) Begründe den Verlauf. Warum spielen Λ∞-Werte hier keine Rolle? **(3 P)**",
-     "ergebnis": "−0,40 V: linear fallend, dann waagerecht bei etwa null. −0,84 V: linear fallend, dann linear steigend (V-Form).",
+     "aufgabe": "Pb²⁺ wird wieder mit CrO₄²⁻ gefällt, der Endpunkt wird aber **amperometrisch** an einer Quecksilberelektrode bestimmt. CrO₄²⁻ wird schon bei 0 V reduziert, Pb²⁺ erst bei Spannungen unterhalb von etwa −0,4 V.\n\na) Skizziere die Kurven (Strom gegen zugegebenes Volumen) für **0 V** und für **−1,0 V**.\n\nb) Begründe den Verlauf. Warum spielen Λ∞-Werte hier keine Rolle? **(3 P)**",
+     "ergebnis": "0 V: Strom etwa null, ab dem Äquivalenzpunkt linear steigend. −1,0 V: linear fallend, dann linear steigend (V-Form).",
      "loesung": [
       {
        "titel": "Was ist hier anders als im Original?",
@@ -645,12 +789,12 @@
        "text": "![Amperometrische Titrationskurven bei zwei Spannungen](img/g2-amperometrisch-pb.svg)"
       },
       {
-       "titel": "b) Begründung bei −0,40 V",
-       "text": "Nur **Pb²⁺** wird reduziert. Es fällt als PbCrO₄ aus, seine Konzentration sinkt linear: I **fällt linear**. Nach dem Äquivalenzpunkt ist kein Pb²⁺ mehr da, überschüssiges Chromat reagiert bei dieser Spannung nicht: I bleibt **bei etwa null**."
+       "titel": "b) Begründung bei 0 V",
+       "text": "Nur **CrO₄²⁻** wird reduziert, Pb²⁺ bei dieser Spannung noch nicht. Vor dem Äquivalenzpunkt fällt jedes zugegebene Chromat sofort als PbCrO₄ aus, in der Lösung ist nichts, was reagieren kann: I bleibt **bei etwa null**. Nach dem Äquivalenzpunkt bleibt Chromat in Lösung, seine Konzentration wächst mit jeder Zugabe: I **steigt linear**. Der Endpunkt ist der Knick, an dem der Strom abhebt."
       },
       {
-       "titel": "Begründung bei −0,84 V",
-       "text": "Jetzt reagieren **Pb²⁺ und CrO₄²⁻**. Vor dem Äquivalenzpunkt sinkt der Strom wie oben (jedes zugegebene Chromat fällt sofort aus). Danach bleibt Chromat in Lösung und wird reduziert: I **steigt linear**. Es entsteht ein **V**, der Endpunkt ist das Minimum."
+       "titel": "Begründung bei −1,0 V",
+       "text": "Jetzt werden **Pb²⁺ und CrO₄²⁻** reduziert. Am Anfang liefert Pb²⁺ den Strom. Es fällt als PbCrO₄ aus, seine Konzentration sinkt linear: I **fällt linear**. Nach dem Äquivalenzpunkt ist kein Pb²⁺ mehr da, aber überschüssiges Chromat wird reduziert: I **steigt linear**. Es entsteht ein **V**, der Endpunkt ist das Minimum.\n\nIn beiden Fällen bestimmt man den Endpunkt als **Schnittpunkt der beiden Geraden**."
       },
       {
        "titel": "Punkteverteilung (3 P)",
@@ -715,6 +859,42 @@
       {
        "titel": "Punkteverteilung (3 P)",
        "text": "- **1 P** Ionengleichung\n- **1,5 P** Ersatz Pb²⁺ → Ca²⁺ mit Werten, L steigt\n- **0,5 P** Ca²⁺ und CrO₄²⁻ nach dem Endpunkt\n\n**Typische Fehler**\n\n- Die Werte gar nicht erwähnen. Sie stehen in der Aufgabe, damit man sie **vergleicht**."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei K⁺ für ein Pb²⁺, je Ladung rechnen",
+     "aufgabe": "Eine PbCl₂-Lösung wird mit **K₂CrO₄**-Maßlösung gefällt, Endpunkt konduktometrisch.\n\na) Skizziere und begründe die Titrationskurve (Ionengleichung).\n\nb) Ein Kommilitone rechnet: „Zwei K⁺ ersetzen ein Pb²⁺, also 2·74 − 70 = +78. L steigt schon vor dem Endpunkt kräftig.“ Wo steckt der Fehler?\n\nΛ∞ in S·cm²/mol (je Ladung): **Pb²⁺ 70, K⁺ 74**, Cl⁻ 76, CrO₄²⁻ 85 **(3 P)**",
+     "ergebnis": "Erst **fast waagerecht** (+4 je Äquivalent), dann steil steigend (+159). Fehler: 70 gilt für ½ Pb²⁺, ein ganzes Pb²⁺ zählt 140.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Drei Dinge auf einmal: andere Maßlösung (K⁺ statt Ca²⁺), **zwei** einwertige Ionen ersetzen **ein** zweiwertiges, und die Zahlenwerte liegen fast gleichauf. Wer Teilchen und Ladungen mischt, zeichnet eine falsche Steigung."
+      },
+      {
+       "titel": "a) Ionengleichung",
+       "text": "$$\\begin{aligned} &\\mathrm{Pb^{2+} + 2\\,Cl^- + 2\\,K^+ + CrO_4^{2-}} \\\\ &\\to \\mathrm{PbCrO_4\\!\\downarrow + 2\\,K^+ + 2\\,Cl^-} \\end{aligned}$$\n\nCl⁻ ist nur Zuschauer und bleibt die ganze Zeit in Lösung."
+      },
+      {
+       "titel": "Vor dem Äquivalenzpunkt",
+       "text": "Pb²⁺ fällt als PbCrO₄ aus, dafür bleibt K⁺ in Lösung. Die Werte sind **je Ladung** angegeben. Also vergleichst du auch je Ladung: Eine positive Ladung, die vorher ½ Pb²⁺ trug, trägt jetzt ein K⁺.\n\n$$74 - 70 = +4$$\n\nDie Lösung hatte am Anfang 70 + 76 = 146 Einheiten je Äquivalent. +4 sind weniger als 3 %: L steigt **kaum merklich**, fast waagerecht."
+      },
+      {
+       "titel": "Nach dem Äquivalenzpunkt",
+       "text": "Nichts fällt mehr aus. K⁺ und CrO₄²⁻ kommen beide **zusätzlich** in die Lösung: 74 + 85 = +159 je Äquivalent. L **steigt steil**."
+      },
+      {
+       "titel": "Skizze",
+       "text": "![Fast waagerecht, danach steiler Anstieg](img/g2-kond-pb-k2cro4.svg)\n\nDer Endpunkt ist der Knick. Er ist gut zu sehen, obwohl es kein Minimum gibt."
+      },
+      {
+       "titel": "b) Der Fehler",
+       "text": "Die 70 gehört zu **½ Pb²⁺** (eine Ladung), die 2·74 zu **zwei** K⁺ (zwei Ladungen). Das sind verschiedene Mengen. Zwei richtige Wege:\n\n- **je Ladung:** 74 − 70 = +4\n- **je Pb²⁺-Teilchen:** 2·74 − 2·70 = 148 − 140 = +8, verteilt auf zwei Ladungen wieder +4\n\nFaustregel: Wegen der Elektroneutralität ersetzen sich Ionen immer **Ladung gegen Ladung**. Mit Λ∞-Werten je Ladung brauchst du die 2 aus der Reaktionsgleichung nicht."
+      },
+      {
+       "titel": "Punkteverteilung (3 P)",
+       "text": "- **1 P** Ionengleichung mit Niederschlag\n- **1 P** Vergleich je Ladung, fast waagerecht\n- **0,5 P** steiler Anstieg durch K⁺ und CrO₄²⁻, Knick = Endpunkt\n- **0,5 P** Fehler benannt: 70 gilt für ½ Pb²⁺\n\n**Typische Fehler**\n\n- Den Faktor 2 aus K₂CrO₄ nur auf einer Seite berücksichtigen.\n- Ein Minimum zeichnen, obwohl K⁺ besser leitet als Pb²⁺."
       }
      ]
     }
@@ -850,6 +1030,42 @@
        "text": "- **2 P** beide Ströme erklärt\n- **1,5 P** Anfang: kapazitiver Strom überdeckt das Signal\n- **1,5 P** Tropfenende: Oberfläche konstant\n- **1 P** Vergleich\n\n**Typische Fehler**\n\n- Den kapazitiven Strom für das Signal halten, weil er anfangs größer ist."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Standardaddition im Polarogramm",
+     "aufgabe": "20,0 mL einer Probe ergeben die durchgezogene Kurve. Dann gibt man **1,00 mL** Cd²⁺-Standardlösung (1,00·10⁻² mol/L) dazu und misst noch einmal (gestrichelt):\n\n![Zwei polarographische Stufen mit Grundstrom 0,3 µA und Plateaus bei 4,5 und 6,6 µA](img/g2-polaro-standardaddition.svg)\n\nHalbstufenpotentiale: Pb²⁺ −0,40 V, Cd²⁺ −0,60 V, Zn²⁺ −1,00 V.\n\na) Welches Metall ist es? Warum verschiebt sich die Stufe durch den Zusatz nicht?\n\nb) Wie groß sind die beiden Diffusionsgrenzströme?\n\nc) Berechne die Konzentration in der Probe. Beachte das geänderte Volumen.\n\nd) Wozu der Aufwand? Warum nimmt man nicht einfach eine Kalibriergerade aus reinem Wasser? **(6 P)**",
+     "ergebnis": "Cd²⁺, Stufenhöhen 4,2 und 6,3 µA, c = 8,70·10⁻⁴ mol/L",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Zwei Themen in einer Aufgabe: die **Stufenhöhe** aus der Polarographie und die **Standardaddition** aus der Kalibrierung. Zwei Fallen sind eingebaut: der Grundstrom und die Volumenänderung."
+      },
+      {
+       "titel": "a) Was ist es?",
+       "text": "Das **Halbstufenpotential** liegt bei −0,60 V: **Cd²⁺**. Es hängt nur vom Stoff (und vom Grundelektrolyten) ab, nicht von der Konzentration. Mehr Cd²⁺ macht die Stufe höher, aber sie bleibt an derselben Stelle."
+      },
+      {
+       "titel": "b) Stufenhöhen",
+       "text": "Der Diffusionsgrenzstrom ist die **Höhe der Stufe**, gemessen ab dem Grundstrom (0,3 µA), nicht ab null:\n\n- Probe: 4,5 − 0,3 = **4,2 µA**\n- nach Zusatz: 6,6 − 0,3 = **6,3 µA**"
+      },
+      {
+       "titel": "c) Zwei Gleichungen",
+       "text": "Der Grenzstrom ist proportional zur Konzentration, $i = K\\cdot c$. Nach dem Zusatz ist das Volumen 21,0 mL:\n\n$$4{,}2 = K\\cdot c$$\n\n$$6{,}3 = K\\cdot\\frac{20{,}0\\cdot c + 1{,}00\\cdot c_S}{21{,}0}$$\n\nDurcheinander teilen, dann fällt K weg:\n\n$$\\frac{6{,}3}{4{,}2} = 1{,}5 = \\frac{20{,}0\\,c + 1{,}00\\,c_S}{21{,}0\\,c}$$"
+      },
+      {
+       "titel": "Nach c auflösen",
+       "text": "Mit 21,0·c multiplizieren: 31,5·c = 20,0·c + 1,00·c(S), also 11,5·c = c(S):\n\n$$c = \\frac{1{,}00\\cdot10^{-2}}{11{,}5} = \\underline{8{,}70\\cdot10^{-4}\\,\\mathrm{mol/L}}$$\n\nFehler durch die beiden Fallen: ohne Abzug des Grundstroms 9,26·10⁻⁴ mol/L (+6 %), ohne Volumenänderung 1,00·10⁻³ mol/L (+15 %)."
+      },
+      {
+       "titel": "d) Warum Standardaddition?",
+       "text": "K hängt von der Diffusionsgeschwindigkeit ab, und die wird von der **Matrix** beeinflusst: Viskosität, andere Salze, Komplexbildner. In reinem Wasser hätte K einen anderen Wert. Bei der Standardaddition misst man Probe und Standard in **derselben Matrix**, K ist in beiden Messungen gleich und kürzt sich heraus."
+      },
+      {
+       "titel": "Punkteverteilung (6 P)",
+       "text": "- **1 P** Cd²⁺ über das Halbstufenpotential, unabhängig von c\n- **1 P** Grundstrom abgezogen\n- **2,5 P** Ansatz mit Verdünnung, Ergebnis mit Einheit\n- **1,5 P** Matrixeffekt, K gleich\n\n**Typische Fehler**\n\n- Plateauströme 4,5 und 6,6 µA statt der Stufenhöhen einsetzen.\n- Das neue Volumen 21,0 mL vergessen."
+      }
+     ]
     }
    ]
   },
@@ -981,6 +1197,38 @@
       {
        "titel": "Punkteverteilung (4 P)",
        "text": "- **1 P** Elektrodenreaktionen\n- **1,5 P** Rest und Differenz\n- **1 P** Faktor 3\n- **0,5 P** langsame Reaktion\n\n**Typische Fehler**\n\n- Die zurücktitrierte Menge für den Analyten halten."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verknüpft: Endpunkt photometrisch finden",
+     "aufgabe": "Sb³⁺ (M = 121,75 g/mol) wird coulometrisch mit Br₂ titriert, das aus KBr erzeugt wird (I = 10,0 mA, 25,0 mL Lösung). Den Endpunkt verfolgt man **photometrisch** bei einer Wellenlänge, bei der nur Br₂ absorbiert (d = 1,0 cm):\n\n| t in s | E |\n|---|---|\n| 100 | 0,000 |\n| 200 | 0,000 |\n| 260 | 0,060 |\n| 290 | 0,120 |\n| 320 | 0,180 |\n\na) Skizziere E gegen t und erkläre beide Abschnitte mit Reaktionsgleichungen.\n\nb) Bestimme die Zeit bis zum Äquivalenzpunkt.\n\nc) Berechne die Masse Antimon.\n\nd) Berechne aus der Steigung den Extinktionskoeffizienten von Br₂ bei dieser Wellenlänge. **(4 P)**",
+     "ergebnis": "t(Äq) = 230 s, m(Sb) = 1,45 mg, ε ≈ 960 L/(mol·cm)",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Drei Klausurthemen in einem Versuch: **Faraday** liefert den Titranten, **Lambert-Beer** zeigt ihn an, und der Endpunkt ist wie bei jeder photometrischen Titration ein **Knick**. Auf der x-Achse steht die Zeit statt des Volumens."
+      },
+      {
+       "titel": "a) Zwei Abschnitte",
+       "text": "Anode: $\\mathrm{2\\,Br^- \\to Br_2 + 2\\,e^-}$\n\nSekundärreaktion: $\\mathrm{Br_2 + Sb^{3+} \\to 2\\,Br^- + Sb^{5+}}$\n\n- **Bis zum Äquivalenzpunkt:** Jedes Br₂ wird sofort von Sb³⁺ verbraucht. In der Lösung ist kein Br₂: **E = 0**.\n- **Danach:** Kein Sb³⁺ mehr da. Br₂ sammelt sich an, bei konstantem Strom gleichmäßig: E **steigt linear**.\n\n![Extinktion null bis 230 s, danach linear steigend](img/g2-coul-photometrisch.svg)"
+      },
+      {
+       "titel": "b) Äquivalenzpunkt",
+       "text": "Keiner der Messpunkte liegt genau auf dem Knick. Verlängere die steigende Gerade bis E = 0.\n\nSteigung: $\\frac{0{,}180 - 0{,}060}{320 - 260} = 0{,}0020\\,\\mathrm{s^{-1}}$\n\n$$t = 260 - \\frac{0{,}060}{0{,}0020} = 260 - 30 = \\underline{230\\,\\mathrm{s}}$$"
+      },
+      {
+       "titel": "c) Masse Antimon",
+       "text": "Sb³⁺ → Sb⁵⁺, also z = 2:\n\n$$Q = 0{,}0100\\,\\mathrm{A}\\cdot230\\,\\mathrm{s} = 2{,}30\\,\\mathrm{C}$$\n\n$$n = \\frac{2{,}30}{2\\cdot96\\,485} = 1{,}19\\cdot10^{-5}\\,\\mathrm{mol}$$\n\n$$m = n\\cdot121{,}75\\,\\mathrm{g/mol} = \\underline{1{,}45\\,\\mathrm{mg}}$$"
+      },
+      {
+       "titel": "d) Extinktionskoeffizient",
+       "text": "Nach dem Äquivalenzpunkt wächst c(Br₂) in jeder Sekunde um\n\n$$\\begin{aligned} \\frac{I}{z\\,F\\,V} &= \\frac{0{,}0100}{2\\cdot96\\,485\\cdot0{,}0250} \\\\ &= 2{,}07\\cdot10^{-6}\\,\\frac{\\mathrm{mol}}{\\mathrm{L\\,s}} \\end{aligned}$$\n\nE wächst in jeder Sekunde um 0,0020. Nach Lambert-Beer ist ΔE = ε·d·Δc:\n\n$$\\varepsilon = \\frac{0{,}0020}{1{,}0\\cdot2{,}07\\cdot10^{-6}} = \\underline{960\\,\\frac{\\mathrm{L}}{\\mathrm{mol\\,cm}}}$$"
+      },
+      {
+       "titel": "Punkteverteilung (4 P)",
+       "text": "- **1 P** Skizze und Gleichungen\n- **1 P** Extrapolation auf 230 s\n- **1 P** Masse mit z = 2\n- **1 P** ε aus der Steigung\n\n**Typische Fehler**\n\n- 200 s oder 260 s als Endpunkt nehmen. Gesucht ist der **Schnittpunkt** beider Geraden.\n- Das Volumen in mL einsetzen."
       }
      ]
     }
@@ -1140,6 +1388,42 @@
        "text": "- **2 P** MWG mit α aufgestellt und gelöst\n- **1,5 P** Elektronendruck durch Puffer festgelegt, α neu berechnet\n- **1,5 P** Folge: mehr Atome, E größer, kein Minderbefund\n\n**Typische Fehler**\n\n- In b) wieder p(e⁻) = p(M⁺) setzen. Mit Puffer stammen die Elektronen vom Caesium."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Chemische Störung oder Ionisation?",
+     "aufgabe": "Calcium wird in einer phosphatreichen Probe mit der Flammen-AAS bestimmt. Dieselbe Probe wird mit verschiedenen Zusätzen und in zwei Flammen gemessen (Extinktion):\n\n| Zusatz | Luft/Acetylen, 2300 °C | Lachgas/Acetylen, 2750 °C |\n|---|---|---|\n| keiner | 0,150 | 0,174 |\n| CsCl | 0,153 | 0,290 |\n| LaCl₃ | 0,250 | nicht gemessen |\n\na) Welche Störung überwiegt in welcher Flamme? Begründe mit den Zahlen.\n\nb) Erkläre, wie LaCl₃ und wie CsCl wirkt.\n\nc) Wie groß ist der Minderbefund ohne Zusatz in jeder Flamme?\n\nd) Warum hilft „einfach heißer machen“ allein nicht? **(5 P)**",
+     "ergebnis": "Luft/Acetylen: chemische Störung durch Phosphat (La hilft). Lachgas/Acetylen: Ionisation (Cs hilft). Minderbefund je 40 %.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Beide Störungen machen das Signal **zu klein**. Am Minderbefund allein siehst du nicht, welche es ist. Erst der **Zusatz, der hilft**, verrät die Ursache."
+      },
+      {
+       "titel": "a) Luft/Acetylen",
+       "text": "- CsCl ändert fast nichts (0,150 → 0,153): Ionisation spielt kaum eine Rolle.\n- LaCl₃ hebt E stark an (0,150 → 0,250): Es fehlten **freie Atome**, nicht ungeladene.\n\nEs überwiegt die **chemische Störung**: Calcium und Phosphat bilden beim Eintrocknen der Tröpfchen Calciumphosphat. Bei 2300 °C zerfällt es nicht vollständig, ein Teil des Calciums wird **nie atomisiert**."
+      },
+      {
+       "titel": "Lachgas/Acetylen",
+       "text": "CsCl hebt E stark an (0,174 → 0,290). Hier überwiegt die **Ionisation**:\n\n$$\\mathrm{Ca \\rightleftharpoons Ca^+ + e^-}$$\n\nDie Ionen absorbieren bei einer anderen Wellenlänge, dort gibt es keine HKL-Linie. Das Phosphat stört nicht mehr, weil es bei 2750 °C zerfällt."
+      },
+      {
+       "titel": "b) Wirkung von LaCl₃ und CsCl",
+       "text": "**LaCl₃ ist ein Freisetzungsmittel.** La³⁺ bindet das Phosphat fester als Calcium:\n\n$$\\mathrm{La^{3+} + PO_4^{3-} \\to LaPO_4}$$\n\nDas Calcium bleibt frei und wird atomisiert.\n\n**CsCl ist ein Ionisationspuffer.** Caesium wird sehr leicht ionisiert und liefert viele Elektronen. Nach **Le Chatelier** verschiebt sich das Gleichgewicht zum ungeladenen Ca-Atom."
+      },
+      {
+       "titel": "c) Minderbefund",
+       "text": "Maßstab ist der Wert mit dem passenden Zusatz:\n\n$$1 - \\frac{0{,}150}{0{,}250} = 0{,}40 = \\underline{40\\,\\%}$$\n\n$$1 - \\frac{0{,}174}{0{,}290} = 0{,}40 = \\underline{40\\,\\%}$$\n\nGleich großer Fehler, aber zwei völlig verschiedene Ursachen."
+      },
+      {
+       "titel": "d) Nur heißer?",
+       "text": "Die heißere Flamme zerlegt das Phosphat, aber sie ionisiert mehr Calcium. Man **tauscht eine Störung gegen die andere**. Richtig ist eine der beiden Kombinationen:\n\n- Luft/Acetylen **mit LaCl₃**\n- Lachgas/Acetylen **mit CsCl**\n\nDen Zusatz immer in **Probe und Standards** geben."
+      },
+      {
+       "titel": "Punkteverteilung (5 P)",
+       "text": "- **1,5 P** Zuordnung mit den Zahlen begründet\n- **1,5 P** Wirkung von La (Freisetzung) und Cs (Le Chatelier)\n- **1 P** beide Minderbefunde\n- **1 P** heißere Flamme: weniger chemische Störung, mehr Ionisation\n\n**Typische Fehler**\n\n- Jeden Minderbefund mit Ionisation erklären.\n- LaCl₃ als Ionisationspuffer bezeichnen. Seine Hauptaufgabe ist, das Phosphat zu binden."
+      }
+     ]
     }
    ]
   },
@@ -1265,7 +1549,7 @@
     {
      "stufe": 3,
      "spielart": "Temperaturkurven im Graphitrohr zuordnen",
-     "aufgabe": "Die Skizze zeigt drei Temperaturverläufe beim schnellen Aufheizen eines Graphitrohrs mit L'vov-Plattform.\n\n![Drei Temperaturkurven 1, 2 und 3](img/g2-plattform-blind.svg)\n\na) Ordne zu: Gasphase, Plattform, Rohrwand. Begründe die Reihenfolge.\n\nb) Die Probe verdampft, sobald ihre Unterlage die gestrichelte Temperatur erreicht. Vergleiche an der Skizze: Probe auf der Wand und Probe auf der Plattform.\n\nc) Was passiert mit dem Vorteil der Plattform, wenn man das Rohr nur **sehr langsam** aufheizt? **(5 P)**",
+     "aufgabe": "Die Skizze zeigt drei Temperaturverläufe beim schnellen Aufheizen eines Graphitrohrs mit L'vov-Plattform.\n\n![Drei Temperaturkurven 1, 2 und 3](img/g2-plattform-blind.svg)\n\na) Ordne zu: Gasphase, Plattform, Rohrwand. Begründe die Reihenfolge.\n\nb) Die Probe verdampft, sobald ihre Unterlage die Temperatur der waagerechten gestrichelten Linie erreicht. Vergleiche an der Skizze: Probe auf der Wand und Probe auf der Plattform.\n\nc) Was passiert mit dem Vorteil der Plattform, wenn man das Rohr nur **sehr langsam** aufheizt? **(5 P)**",
      "ergebnis": "1 = Rohrwand, 2 = Gasphase, 3 = Plattform. Von der Plattform verdampft der Analyt in heißeres Gas. Bei langsamem Heizen verschwindet der Vorteil.",
      "loesung": [
       {
@@ -1289,6 +1573,38 @@
        "text": "- **1,5 P** Zuordnung mit Begründung der Heizung\n- **2 P** Wand: Verdampfen in kälteres Gas; Plattform: in heißeres Gas, atomar\n- **1,5 P** langsam: Kurven gleichen sich an, Vorteil weg\n\n**Typische Fehler**\n\n- Plattform und Gasphase vertauschen. Die Plattform muss **zuletzt** heiß werden, sonst hat sie keinen Sinn."
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "σ selbst aus zehn Blindwerten berechnen",
+     "aufgabe": "Eine Blindlösung wurde mit der Graphitrohr-AAS zehnmal gemessen. Extinktionen:\n\n0,0042 · 0,0051 · 0,0038 · 0,0046 · 0,0049 · 0,0040 · 0,0053 · 0,0044 · 0,0047 · 0,0050\n\nDie Kalibriergerade hat die Steigung 0,0250 je µg/L.\n\na) Definiere „Nachweisgrenze“.\n\nb) Berechne Mittelwert und Standardabweichung der Blindwerte.\n\nc) Berechne Nachweisgrenze und Bestimmungsgrenze in µg/L.\n\nd) Eine Probe ergibt E = 0,0070. Darfst du einen Gehalt angeben? **(5 P)**",
+     "ergebnis": "I₀ = 0,0046, σ = 4,94·10⁻⁴, NWG 0,059 µg/L, BG 0,20 µg/L. Die Probe (0,096 µg/L) ist nachweisbar, aber nicht sicher bestimmbar.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Sonst ist σ gegeben. In der Praxis bekommst du nur die **Messwerte**. Du brauchst die Standardabweichung mit **n − 1** und musst danach noch eine Entscheidung treffen."
+      },
+      {
+       "titel": "a) Definition",
+       "text": "Die Nachweisgrenze ist die **kleinste Konzentration** des Analyten, deren Messsignal sich noch **statistisch signifikant vom Untergrundsignal** unterscheidet:\n\n$$I_\\mathrm{NWG} = I_0 + 3\\sigma$$\n\nI₀ ist der Mittelwert des Untergrunds, σ seine Standardabweichung."
+      },
+      {
+       "titel": "b) Mittelwert und σ",
+       "text": "$$I_0 = \\frac{0{,}0460}{10} = \\underline{0{,}0046}$$\n\nFür σ: jede Abweichung vom Mittelwert quadrieren, addieren, durch **n − 1 = 9** teilen, Wurzel ziehen.\n\n$$\\sigma = \\sqrt{\\frac{\\sum(E_i - I_0)^2}{n-1}} = \\sqrt{\\frac{2{,}20\\cdot10^{-6}}{9}}$$\n\n$$\\underline{\\sigma = 4{,}94\\cdot10^{-4}}$$\n\nAm Taschenrechner: Statistikmodus, Taste $s_x$ oder $\\sigma_{n-1}$. Durch n − 1 teilt man, weil der Mittelwert schon aus denselben Daten stammt."
+      },
+      {
+       "titel": "c) Beide Grenzen",
+       "text": "$$\\begin{aligned} c_\\mathrm{NWG} &= \\frac{3\\sigma}{m} \\\\ &= \\frac{3\\cdot4{,}94\\cdot10^{-4}}{0{,}0250} \\\\ &= \\underline{0{,}059\\,\\mathrm{\\mu g/L}} \\end{aligned}$$\n\nDie Bestimmungsgrenze verlangt 10σ:\n\n$$c_\\mathrm{BG} = \\frac{10\\sigma}{m} = \\underline{0{,}20\\,\\mathrm{\\mu g/L}}$$\n\nI₀ taucht hier nicht auf, weil man ihn vor dem Teilen durch m abzieht."
+      },
+      {
+       "titel": "d) Entscheidung",
+       "text": "$$c = \\frac{0{,}0070 - 0{,}0046}{0{,}0250} = 0{,}096\\,\\mathrm{\\mu g/L}$$\n\n0,059 < 0,096 < 0,20: Der Analyt ist **nachgewiesen**, aber der Wert ist noch zu unsicher. Angabe: „nachweisbar, unter der Bestimmungsgrenze von 0,20 µg/L“."
+      },
+      {
+       "titel": "Punkteverteilung (5 P)",
+       "text": "- **1 P** Definition mit „kleinste“ und „statistisch signifikant“\n- **1,5 P** Mittelwert und σ mit n − 1\n- **1,5 P** NWG und BG mit Einheit\n- **1 P** Entscheidung begründet\n\n**Typische Fehler**\n\n- Durch n statt n − 1 teilen (σ = 4,69·10⁻⁴): Die Nachweisgrenze sieht dann besser aus, als sie ist.\n- Den Mittelwert der Blindwerte für σ halten."
+      }
+     ]
     }
    ]
   },
@@ -1302,28 +1618,28 @@
     {
      "stufe": 3,
      "spielart": "Dritte Quelle: Halogenlampe (Kontinuum)",
-     "aufgabe": "Warum eignet sich eine **Halogenlampe** nicht als Strahlungsquelle für ein normales AAS-Gerät?\n\nGegeben: spektrale Bandbreite des Monochromators 0,1 nm, Breite der Absorptionslinie des Analyten etwa 10⁻⁴ nm.\n\na) Erkläre mit diesen Zahlen.\n\nb) Wie groß kann die Extinktion höchstens werden?\n\nc) Vergleiche mit dem Plasma als Quelle: Was ist gleich, was ist anders? **(4 P)**",
-     "ergebnis": "Nur 0,1 % des durchgelassenen Lichts kann absorbiert werden. E(max) ≈ 4,3·10⁻⁴, praktisch nicht messbar.",
+     "aufgabe": "Warum eignet sich eine **Halogenlampe** nicht als Strahlungsquelle für ein normales AAS-Gerät?\n\nGegeben: spektrale Bandbreite des Monochromators 0,5 nm, Breite der Absorptionslinie des Analyten etwa 10⁻⁴ nm.\n\na) Erkläre mit diesen Zahlen.\n\nb) Wie groß kann die Extinktion höchstens werden?\n\nc) Vergleiche mit dem Plasma als Quelle: Was ist gleich, was ist anders? **(4 P)**",
+     "ergebnis": "Nur 0,02 % des durchgelassenen Lichts kann absorbiert werden. E(max) ≈ 8,7·10⁻⁵, praktisch nicht messbar.",
      "loesung": [
       {
        "titel": "Was ist hier anders als im Original?",
-       "text": "Neue Quelle: Sie ist hell genug (anders als die Flamme) und sendet überall (anders als HKL und Plasma). Das Argument der **Linienbreite** aus dem Plasma-Teil wird auf die Spitze getrieben, mit Zahlen."
+       "text": "Neue Quelle: Sie ist hell genug (anders als die Flamme) und sendet ein lückenloses Kontinuum statt einzelner Linien (anders als HKL und Plasma). Das Argument der **Linienbreite** aus dem Plasma-Teil wird auf die Spitze getrieben, mit Zahlen."
       },
       {
        "titel": "a) Was kommt am Detektor an?",
-       "text": "Die Halogenlampe sendet ein **kontinuierliches Spektrum**. Der Monochromator lässt davon ein 0,1 nm breites Stück durch. Der Analyt absorbiert nur auf seiner extrem schmalen Linie:\n\n$$\\frac{10^{-4}\\,\\mathrm{nm}}{0{,}1\\,\\mathrm{nm}} = 10^{-3} = 0{,}1\\,\\%$$\n\n99,9 % des Lichts können vom Analyten **gar nicht absorbiert** werden und treffen immer den Detektor. Die Strahlung ist nicht monochromatisch im Vergleich zur Absorptionslinie."
+       "text": "Die Halogenlampe sendet ein **kontinuierliches Spektrum**. Der Monochromator lässt davon ein 0,5 nm breites Stück durch. Der Analyt absorbiert nur auf seiner extrem schmalen Linie:\n\n$$\\frac{10^{-4}\\,\\mathrm{nm}}{0{,}5\\,\\mathrm{nm}} = 2\\cdot10^{-4} = 0{,}02\\,\\%$$\n\n99,98 % des Lichts können vom Analyten **gar nicht absorbiert** werden und treffen immer den Detektor. Die Strahlung ist nicht monochromatisch im Vergleich zur Absorptionslinie."
       },
       {
        "titel": "b) Größte mögliche Extinktion",
-       "text": "Selbst wenn die Linie ganz geschluckt wird, bleiben 99,9 % übrig:\n\n$$E_\\mathrm{max} = \\lg\\frac{I_0}{I} = \\lg\\frac{1}{0{,}999} = \\underline{4{,}3\\cdot10^{-4}}$$\n\nDas geht im Rauschen unter. Außerdem ist E nicht proportional zu c: **Lambert-Beer gilt nicht**."
+       "text": "Selbst wenn die Linie ganz geschluckt wird, bleiben 99,98 % übrig:\n\n$$E_\\mathrm{max} = \\lg\\frac{I_0}{I} = \\lg\\frac{1}{0{,}9998} = \\underline{8{,}7\\cdot10^{-5}}$$\n\nDas geht im Rauschen unter. Außerdem ist E nicht proportional zu c: **Lambert-Beer gilt nicht**."
       },
       {
        "titel": "c) Vergleich mit dem Plasma",
-       "text": "**Gleich:** Die Emission ist breiter als die Absorptionslinie, es gibt eine Abweichung vom Lambert-Beerschen Gesetz.\n\n**Anders:** Beim Plasma kommt die Breite von der hohen Temperatur (Doppler, Druck). Die Halogenlampe ist von Natur aus ein Kontinuumstrahler. Die Intensität reicht bei beiden aus, das unterscheidet sie von der Flamme.\n\nMit einer sehr hellen Lampe und einem extrem hoch auflösenden Monochromator (Echelle) ginge es doch. Dann wählt der Monochromator und nicht die Lampe die schmale Linie aus."
+       "text": "**Gleich:** Die Emission ist breiter als die Absorptionslinie, es gibt eine Abweichung vom Lambert-Beerschen Gesetz.\n\n**Anders:** Beim Plasma kommt die Breite von der hohen Temperatur (Doppler, Druck). Die Halogenlampe ist von Natur aus ein Kontinuumstrahler. Die Intensität reicht bei beiden aus, das unterscheidet sie von der Flamme. (Nur im UV unter etwa 350 nm sendet die Halogenlampe kaum noch, dort käme dieses zweite Problem dazu.)\n\nMit einer sehr hellen Lampe und einem extrem hoch auflösenden Monochromator (Echelle, Bandbreite z. B. 0,002 nm) ginge es doch: Dann sind 5 % des Lichts absorbierbar, E(max) steigt auf 0,022. Dort wählt der Monochromator und nicht die Lampe die schmale Linie aus."
       },
       {
        "titel": "Punkteverteilung (4 P)",
-       "text": "- **1,5 P** Bandbreite gegen Linienbreite, 0,1 % absorbierbar\n- **1 P** E(max) berechnet\n- **0,5 P** Abweichung von Lambert-Beer\n- **1 P** Vergleich mit dem Plasma\n\n**Typische Fehler**\n\n- „Die Lampe ist zu schwach“: falsche Begründung, die Breite ist das Problem.\n- Die D₂-Lampe als Gegenbeispiel nennen. Sie dient in der AAS nur der **Untergrundkorrektur**."
+       "text": "- **1,5 P** Bandbreite gegen Linienbreite, 0,02 % absorbierbar\n- **1 P** E(max) berechnet\n- **0,5 P** Abweichung von Lambert-Beer\n- **1 P** Vergleich mit dem Plasma\n\n**Typische Fehler**\n\n- „Die Lampe ist zu schwach“ als Grund nennen: Im Sichtbaren ist sie hell genug, das Problem ist die Breite.\n- Die D₂-Lampe als Gegenbeispiel nennen. Sie dient in der AAS nur der **Untergrundkorrektur**."
       }
      ]
     },
@@ -2147,6 +2463,38 @@
        "text": "- **1 P** beide Werte, Deutung\n- **1 P** interner Standard\n- **1 P** Nachteil: Rauschen, Nachweisgrenze\n\n**Typische Fehler**\n\n- „Im Plasma gilt Boltzmann nicht.“ Doch, aber bei hohem T ist die relative Änderung kleiner."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Umkehr: Wie ruhig muss die Flamme sein?",
+     "aufgabe": "Das Emissionssignal von Natrium (589,0 nm) darf bei 2500 K höchstens um **2 %** schwanken.\n\na) Um wie viel Kelvin darf die Flammentemperatur höchstens schwanken? (h·c/k = 1,4388·10⁷ nm·K)\n\nb) Und bei Zink (213,9 nm)?\n\nc) Wie stark ändert sich bei derselben Schwankung das **Absorptionssignal** von Natrium? (p(i)/p(0) = 2) **(3 P)**",
+     "ergebnis": "a) Natrium etwa 5,1 K. b) Zink nur 1,8 K. c) Absorption praktisch unverändert (0,011 % der Atome sind überhaupt angeregt).",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Im Original **erklärst** du, dass die Emission empfindlicher ist. Hier drehst du die Boltzmann-Gleichung um und rechnest aus, **welche Anforderung** das an die Flamme stellt."
+      },
+      {
+       "titel": "a) Verhältnis ansetzen",
+       "text": "Das Signal soll auf das 1,02-Fache steigen. Im Verhältnis kürzen sich Vorfaktor und N₀:\n\n$$1{,}02 = \\frac{N_i(T_2)}{N_i(T_1)} = e^{\\frac{hc}{\\lambda k}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)}$$\n\nFür Natrium: $\\frac{hc}{\\lambda k} = \\frac{1{,}4388\\cdot10^7}{589{,}0} = 24\\,430$ K"
+      },
+      {
+       "titel": "Nach T₂ auflösen",
+       "text": "ln nehmen, ln 1,02 = 0,0198:\n\n$$\\frac{1}{T_2} = \\frac{1}{2500} - \\frac{0{,}0198}{24\\,430}$$\n\n$$T_2 = 2505\\,\\mathrm{K} \\Rightarrow \\underline{\\Delta T \\approx 5{,}1\\,\\mathrm{K}}$$\n\nSchneller Überschlag: $\\Delta T \\approx \\frac{0{,}02\\cdot T^2}{hc/(\\lambda k)} = \\frac{0{,}02\\cdot2500^2}{24\\,430} \\approx 5$ K. Das sind nur 0,2 % von 2500 K."
+      },
+      {
+       "titel": "b) Zink",
+       "text": "$\\frac{hc}{\\lambda k} = \\frac{1{,}4388\\cdot10^7}{213{,}9} = 67\\,260$ K, gut 2,7-mal so groß. Die erlaubte Schwankung ist entsprechend kleiner: **1,8 K**. Kurze Wellenlänge heißt große Anregungsenergie, und die steht im Exponenten."
+      },
+      {
+       "titel": "c) Absorption",
+       "text": "Absorbieren können die Atome im **Grundzustand**. Angeregt ist nur der Anteil\n\n$$\\frac{N_i}{N_0} = 2\\cdot e^{-24\\,430/2500} = 1{,}1\\cdot10^{-4}$$\n\nSteigt dieser Anteil um 2 %, fehlen dem Grundzustand nur 2 % von 1,1·10⁻⁴, also etwa 2 von einer Million Atomen. Das ist **nicht messbar**. Deshalb muss die Flamme bei der AAS viel weniger ruhig sein als bei der Flammenemission."
+      },
+      {
+       "titel": "Punkteverteilung (3 P)",
+       "text": "- **1,5 P** Verhältnis, ln, ΔT für Natrium\n- **0,5 P** Zink empfindlicher, weil ΔE größer\n- **1 P** Grundzustand praktisch unverändert\n\n**Typische Fehler**\n\n- 2 % von 2500 K = 50 K als Antwort geben. T steht im **Exponenten**, nicht davor."
+      }
+     ]
     }
    ]
   },
@@ -2302,6 +2650,38 @@
       {
        "titel": "Punkteverteilung (4 P)",
        "text": "- **1,5 P** Untergrundkorrektur mit E(HKL) – E(D₂)\n- **1,5 P** Bandbreite 0,1 nm gegen Linienbreite 10⁻⁴ nm\n- **1 P** kein Ersatz, Abweichung von Lambert-Beer\n\n**Typische Fehler**\n\n- Die Entstehung des Kontinuums erklären, obwohl danach nicht gefragt ist."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zwei Korrekturen an echten Signalen",
+     "aufgabe": "Eine Flammen-AAS mit Wechsellicht und Deuteriumlampe liefert diese Detektorsignale (willkürliche Einheiten):\n\n| Lampe | ohne Probe | mit Probe |\n|---|---|---|\n| keine | 8 | 8 |\n| Hohlkatodenlampe | 108 | 33 |\n| Deuteriumlampe | 108 | 78 |\n\nDie Kalibriergerade lautet E = 0,0900·c (c in mg/L).\n\na) Woher kommt das Signal 8, wenn keine Lampe an ist? Wie rechnet man es heraus?\n\nb) Berechne die Extinktionen, die HKL und D₂-Lampe sehen. Was sagt jede aus?\n\nc) Berechne die Extinktion des Analyten und seine Konzentration.\n\nd) Was käme ohne beide Korrekturen heraus? **(4 P)**",
+     "ergebnis": "E(HKL) = 0,602, E(D₂) = 0,155, E(Analyt) = 0,447, c = 4,97 mg/L. Ohne Korrektur 5,72 mg/L.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Wechsellichtverfahren und D₂-Korrektur stehen sonst als zwei Merksätze nebeneinander. Hier wendest du sie **nacheinander** auf dieselben Messwerte an. Die Reihenfolge ist wichtig: erst Intensitäten korrigieren, dann logarithmieren."
+      },
+      {
+       "titel": "a) Eigenemission der Flamme",
+       "text": "Auch ohne Lampe leuchtet die **Flamme** selbst. Dieses Licht trifft immer mit auf den Detektor. Beim **Wechsellichtverfahren** wird die Lampe periodisch ein- und ausgeschaltet. Bei „aus“ misst man nur die Flamme, das zieht man von **jeder** Intensität ab:\n\n- HKL: I₀ = 108 − 8 = 100, I = 33 − 8 = 25\n- D₂: I₀ = 108 − 8 = 100, I = 78 − 8 = 70"
+      },
+      {
+       "titel": "b) Beide Extinktionen",
+       "text": "$$E_\\mathrm{HKL} = \\lg\\frac{100}{25} = \\underline{0{,}602}$$\n\n$$E_{\\mathrm{D_2}} = \\lg\\frac{100}{70} = \\underline{0{,}155}$$\n\nDie **HKL** sieht Analyt **und** Untergrund: Ihre schmale Linie wird von beiden geschwächt. Die **D₂-Lampe** sieht praktisch nur den **Untergrund** (Moleküle, Streuung): Ihr Licht ist im Vergleich zur Analytlinie viel zu breit, der Analyt nimmt davon fast nichts weg."
+      },
+      {
+       "titel": "c) Analyt",
+       "text": "Extinktionen addieren sich, also darf man sie abziehen:\n\n$$E_\\mathrm{Analyt} = 0{,}602 - 0{,}155 = \\underline{0{,}447}$$\n\n$$c = \\frac{0{,}447}{0{,}0900} = \\underline{4{,}97\\,\\mathrm{mg/L}}$$"
+      },
+      {
+       "titel": "d) Ohne Korrektur",
+       "text": "$$E = \\lg\\frac{108}{33} = 0{,}515 \\Rightarrow c = 5{,}72\\,\\mathrm{mg/L}$$\n\nDas sind 15 % zu viel. Die beiden Fehler wirken gegeneinander: Der Untergrund macht E **zu groß**, die Flammenemission macht E **zu klein** (mehr Licht am Detektor). Hier überwiegt der Untergrund."
+      },
+      {
+       "titel": "Punkteverteilung (4 P)",
+       "text": "- **1 P** Flammenemission, Wechsellicht, Abzug von jeder Intensität\n- **1,5 P** beide Extinktionen, Bedeutung\n- **1 P** Differenz und Konzentration\n- **0,5 P** Fehler ohne Korrektur\n\n**Typische Fehler**\n\n- Intensitäten von HKL und D₂ voneinander abziehen. Nur **Extinktionen** sind additiv.\n- Die 8 nur bei I abziehen und bei I₀ vergessen."
       }
      ]
     }
@@ -2666,6 +3046,42 @@
        "text": "- **1 P** Start bei null\n- **1 P** Anstieg statt Abfall\n- **1 P** Bi vor Cu wegen Stabilität\n- **1 P** richtige Skizze mit konstantem Ende\n\n**Typische Fehler**\n\n- Nur die Reihenfolge verbessern und die Kurve fallend lassen."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verdünnung: Warum sind die Äste krumm?",
+     "aufgabe": "50,0 mL einer farblosen Metallsalzlösung werden mit EDTA (0,0100 mol/L) titriert. Nur der entstehende 1:1-Komplex absorbiert. Gemessen wurde:\n\n| V(EDTA) in mL | E gemessen |\n|---|---|\n| 2,5 | 0,143 |\n| 5,0 | 0,273 |\n| 10,0 | 0,400 |\n| 15,0 | 0,369 |\n\na) Nach dem Endpunkt reagiert nichts mehr. Warum wird E trotzdem **kleiner**? Warum steigt E vorher nicht ganz linear?\n\nb) Korrigiere die Werte mit\n\n$$E_\\mathrm{korr} = E\\cdot\\frac{V_0 + V}{V_0}$$\n\nund bestimme den Endpunkt und die Metallkonzentration.\n\nc) Wie vermeidet man das Problem bei der Messung? **(4 P)**",
+     "ergebnis": "Ursache ist die Verdünnung. Endpunkt 8,0 mL, c = 1,60 mmol/L. Ohne Korrektur läge er bei etwa 7,6 mL.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "In der Klausur darfst du die Verdünnung vernachlässigen und gerade Linien zeichnen. Hier sind 15 mL zu 50 mL dazugekommen, das ist zu viel: Die Kurve ist **krumm**, und du musst sie erst gerade rechnen."
+      },
+      {
+       "titel": "a) Verdünnung",
+       "text": "E ist nach Lambert-Beer proportional zur **Konzentration**, nicht zur Stoffmenge. Mit jeder Zugabe wächst das Volumen von V₀ auf V₀ + V.\n\n- **Vor dem Endpunkt:** Die Stoffmenge des Komplexes wächst linear, verteilt sich aber auf immer mehr Volumen. E bleibt immer weiter hinter der Geraden zurück, die Kurve krümmt sich nach unten.\n- **Nach dem Endpunkt:** Die Stoffmenge ist konstant, das Volumen wächst weiter. E **sinkt**."
+      },
+      {
+       "titel": "b) Korrigieren",
+       "text": "Der Faktor (V₀ + V)/V₀ rechnet auf das Anfangsvolumen zurück:\n\n| V in mL | Faktor | E korrigiert |\n|---|---|---|\n| 2,5 | 1,05 | 0,150 |\n| 5,0 | 1,10 | 0,300 |\n| 10,0 | 1,20 | 0,480 |\n| 15,0 | 1,30 | 0,480 |\n\nJetzt liegt der erste Teil auf einer Geraden durch null, der zweite ist waagerecht."
+      },
+      {
+       "titel": "Endpunkt als Schnittpunkt",
+       "text": "Steigende Gerade: $E = \\frac{0{,}300}{5{,}0}\\cdot V = 0{,}0600\\cdot V$ (V in mL)\n\nWaagerechte: E = 0,480\n\n$$V = \\frac{0{,}480}{0{,}0600} = \\underline{8{,}0\\,\\mathrm{mL}}$$\n\n![Gemessene krumme Kurve und korrigierte Geraden](img/g2-photo-verduennung.svg)"
+      },
+      {
+       "titel": "Konzentration",
+       "text": "EDTA bindet 1:1:\n\n$$\\begin{aligned} c &= \\frac{8{,}0\\,\\mathrm{mL}\\cdot0{,}0100\\,\\mathrm{mol/L}}{50{,}0\\,\\mathrm{mL}} \\\\ &= \\underline{1{,}60\\,\\mathrm{mmol/L}} \\end{aligned}$$\n\nMit unkorrigierten Werten (Gerade durch den Punkt bei 5,0 mL, zweite Gerade durch 10 und 15 mL) käme man auf etwa 7,6 mL, also rund 5 % zu wenig."
+      },
+      {
+       "titel": "c) Praxis",
+       "text": "Man nimmt eine **konzentrierte Maßlösung** in einer Mikrobürette: Bei 0,100 mol/L wären es nur 0,80 mL auf 50 mL, der Fehler läge unter 2 %. Dann darf man die Verdünnung vernachlässigen, so wie in der Klausuraufgabe."
+      },
+      {
+       "titel": "Punkteverteilung (4 P)",
+       "text": "- **1 P** Verdünnung als Ursache, beide Bereiche erklärt\n- **1 P** Werte korrigiert\n- **1,5 P** Schnittpunkt und Konzentration\n- **0,5 P** konzentriertere Maßlösung\n\n**Typische Fehler**\n\n- Den Endpunkt am Messpunkt mit dem größten E ablesen (10 mL). Der Endpunkt ist der **Schnittpunkt** der beiden Geraden.\n- Durch (V₀ + V)/V₀ teilen statt multiplizieren."
+      }
+     ]
     }
    ]
   },
@@ -2843,6 +3259,42 @@
        "text": "- **2,5 P** drei vertauschte Zeilen erkannt\n- **2 P** Begründung über die Ordnung\n- **2 P** Auflösung definiert, von Dispersion unterschieden\n- **1,5 P** Skizzen\n\n**Typische Fehler**\n\n- Alle fünf Zeilen für vertauscht halten."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Auflösung gegen Dispersion: Wer begrenzt?",
+     "aufgabe": "Zwei Monochromatoren bei 300 nm:\n\n| | Echelette | Echelle |\n|---|---|---|\n| Auflösung λ/Δλ | 62 400 | 763 000 |\n| reziproke Lineardispersion | 1,6 nm/mm | 0,15 nm/mm |\n\nBeide haben einen Austrittsspalt von **50 µm**. Der Spalt lässt den Bereich „reziproke Lineardispersion mal Spaltbreite“ durch.\n\na) Definiere „Auflösung“ in Worten und als Formel. Was ist im Unterschied dazu die Dispersion?\n\nb) Welchen kleinsten Wellenlängenunterschied könnte jedes **Gitter** trennen?\n\nc) Welchen Wellenlängenbereich lässt der **Spalt** durch? Was begrenzt die Geräte wirklich?\n\nd) Welches Gerät trennt zwei Emissionslinien im Abstand von 0,010 nm? Welches reicht für die AAS mit Hohlkatodenlampe?\n\ne) Warum macht man den Spalt nicht einfach so schmal, dass das Gitter voll ausgenutzt wird? **(8 P)**",
+     "ergebnis": "b) 0,0048 und 0,00039 nm. c) 0,080 und 0,0075 nm: In beiden Geräten begrenzt der Spalt. d) Nur das Echelle-Gerät trennt 0,010 nm, für die AAS reicht das Echelette-Gerät. e) zu wenig Licht.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "„Auflösung = n·N“ beschreibt nur das **Gitter**. Im echten Gerät sitzt noch ein Spalt dahinter. Ob man die Auflösung auch nutzen kann, entscheidet die **Dispersion**."
+      },
+      {
+       "titel": "a) Zwei Begriffe",
+       "text": "**Auflösung:** der kleinste Wellenlängenunterschied Δλ, bei dem zwei benachbarte Linien noch als **getrennt** zu erkennen sind, bezogen auf λ:\n\n$$R = \\frac{\\lambda}{\\Delta\\lambda} = n\\cdot N$$\n\nn = Beugungsordnung, N = Zahl der beleuchteten Striche.\n\n**Dispersion:** wie weit zwei Wellenlängen am Austrittsspalt **räumlich auseinanderliegen**. Die reziproke Lineardispersion sagt, wie viele nm auf 1 mm passen. **Kleine Zahl = weit aufgefächert.**"
+      },
+      {
+       "titel": "b) Was das Gitter könnte",
+       "text": "$$\\Delta\\lambda_\\mathrm{Echelette} = \\frac{300\\,\\mathrm{nm}}{62\\,400} = \\underline{0{,}0048\\,\\mathrm{nm}}$$\n\n$$\\Delta\\lambda_\\mathrm{Echelle} = \\frac{300\\,\\mathrm{nm}}{763\\,000} = \\underline{3{,}9\\cdot10^{-4}\\,\\mathrm{nm}}$$"
+      },
+      {
+       "titel": "c) Was der Spalt durchlässt",
+       "text": "50 µm = 0,050 mm:\n\n$$\\text{Echelette: }1{,}6\\cdot0{,}050 = \\underline{0{,}080\\,\\mathrm{nm}}$$\n\n$$\\text{Echelle: }0{,}15\\cdot0{,}050 = \\underline{0{,}0075\\,\\mathrm{nm}}$$\n\nDer Spalt lässt bei beiden Geräten einen rund 17- bis 19-mal so breiten Bereich durch, wie das Gitter trennen könnte. **Der Spalt begrenzt**, nicht das Gitter. Das Echelle-Gerät ist trotzdem etwa zehnmal besser, weil es die Wellenlängen weiter auffächert."
+      },
+      {
+       "titel": "d) Wofür reicht es?",
+       "text": "- **0,010 nm Abstand (ICP-OES):** Echelle mit 0,0075 nm **ja**, Echelette mit 0,080 nm **nein**. Das Plasma liefert ein linienreiches Spektrum, hier braucht man das Echelle-Gerät.\n- **AAS:** Echelette **reicht**. Die schmale Linie kommt schon aus der Hohlkatodenlampe. Der Monochromator muss nur ihre Resonanzlinie von den anderen Lampenlinien trennen, dafür genügt eine Bandbreite um 0,1 nm."
+      },
+      {
+       "titel": "e) Schmalerer Spalt?",
+       "text": "Um das Gitter auszunutzen, dürfte der Spalt nur so breit sein:\n\n$$\\frac{0{,}0048}{1{,}6}\\,\\mathrm{mm} \\approx 3\\,\\mathrm{\\mu m}$$\n\n(Echelle: ebenfalls etwa 3 µm). Dann käme kaum noch **Licht** am Detektor an. Kleines Signal bei gleichem Rauschen heißt: schlechtes Signal/Rausch-Verhältnis und **schlechtere Nachweisgrenze**. Man wählt den Spalt so breit wie möglich und so schmal wie nötig."
+      },
+      {
+       "titel": "Punkteverteilung (8 P)",
+       "text": "- **2,5 P** Auflösung in Worten und Formel, Dispersion abgegrenzt\n- **1,5 P** Δλ beider Gitter\n- **2 P** Spaltbandbreiten, Spalt begrenzt\n- **1 P** Einsatz ICP-OES und AAS\n- **1 P** Intensität und Nachweisgrenze\n\n**Typische Fehler**\n\n- 50 µm als 0,5 mm umrechnen.\n- Die größere reziproke Lineardispersion für die bessere halten."
+      }
+     ]
     }
    ]
   },
@@ -2953,7 +3405,7 @@
       },
       {
        "titel": "b) Isosbestischer Punkt",
-       "text": "So eine Wellenlänge heißt **isosbestischer Punkt**: Alle Spektren bei verschiedenen pH-Werten schneiden sich dort.\n\nMeist wandelt sich ein Teilchen in **ein** anderes um, dann müssen beide ε gleich sein. Hier werden aus **zwei** Chromat **ein** Dichromat. Damit sich nichts ändert, muss ein Dichromat so stark absorbieren wie zwei Chromat: ε(Cr₂O₇²⁻) = 2·ε(CrO₄²⁻). Je Cr-Atom sind die ε gleich."
+       "text": "So eine Wellenlänge heißt **isosbestischer Punkt**: Alle Spektren bei verschiedenen pH-Werten schneiden sich dort.\n\nMeist wandelt sich ein Teilchen in **ein** anderes um, dann müssen beide ε gleich sein. Hier werden aus **zwei** Chromat **ein** Dichromat. Damit sich nichts ändert, muss ein Dichromat so stark absorbieren wie zwei Chromat: ε(Cr₂O₇²⁻) = 2·ε(CrO₄²⁻). Je Cr-Atom sind die ε gleich.\n\n![Schematische Spektren bei pH 4, 5,6 und 8 schneiden sich in einem Punkt](img/g2-isosbestisch-spektren.svg)\n\nAlle drei Lösungen enthalten gleich viel Chrom: bei pH 8 fast nur Chromat, bei pH 4 fast nur Dichromat. Links vom Schnittpunkt ist Dichromat je Cr-Atom stärker, rechts Chromat. Beim Ansäuern fallen die Kurven rechts und steigen links, nur im Schnittpunkt bleibt E stehen."
       },
       {
        "titel": "c) Gehalt",
@@ -2978,7 +3430,7 @@
      "stufe": 2,
      "spielart": "Drei Isothermen drei Stoffen zuordnen",
      "aufgabe": "N₂-Physisorption an drei Pulvern: **unporöses Magnesiumoxid**, **Zeolith** (Poren 0,7 nm) und **mesoporöses SiO₂** (Poren 6 nm).\n\n![Drei Isothermen A, B und C](img/g2-isothermen-drei.svg)\n\na) Ordne A, B und C zu und begründe.\n\nb) Für welche Probe bestimmt man die Oberfläche nach BET ohne Bedenken? An welchem Punkt?\n\nc) Welche Information liefert nur Isotherme C? **(5 P)**",
-     "ergebnis": "A = Zeolith, B = unporöses MgO, C = mesoporöses SiO₂. BET passt für B und C (Punkt B, Monoschicht). Nur C hat eine Hysterese: Mesoporen.",
+     "ergebnis": "A = Zeolith, B = unporöses MgO, C = mesoporöses SiO₂. BET passt für die Proben B und C (abgelesen am „Punkt B“, der vollen Monoschicht). Nur C hat eine Hysterese: Mesoporen.",
      "loesung": [
       {
        "titel": "Was ist hier anders als im Original?",
@@ -2990,7 +3442,7 @@
       },
       {
        "titel": "b) Oberfläche nach BET",
-       "text": "Für **B und C**. Man wählt das Volumen am Ende des ersten steilen Anstiegs (**Punkt B**, p/p₀ ≈ 0,1): Dort ist die **Monoschicht** gerade vollständig. Genau bekommt man V(m) aus der BET-Geraden im Bereich 0,05 bis 0,35.\n\nBeim Zeolithen füllt sich die Pore, statt dass sich Schichten bilden. Das BET-Modell passt nicht, man erhält nur eine „scheinbare“ Oberfläche."
+       "text": "Für die **Proben B und C**. Man wählt das Volumen am Ende des ersten steilen Anstiegs (er heißt in jeder Isotherme „**Punkt B**“, das hat nichts mit Kurve B zu tun; p/p₀ ≈ 0,1): Dort ist die **Monoschicht** gerade vollständig. Genau bekommt man V(m) aus der BET-Geraden im Bereich 0,05 bis 0,35.\n\nBeim Zeolithen füllt sich die Pore, statt dass sich Schichten bilden. Das BET-Modell passt nicht, man erhält nur eine „scheinbare“ Oberfläche."
       },
       {
        "titel": "c) Hysterese",
@@ -3042,7 +3494,7 @@
       },
       {
        "titel": "a) Oberfläche",
-       "text": "Entscheidend ist die Höhe am Ende des ersten Anstiegs (Punkt B, p/p₀ ≈ 0,1), dort ist die **Monoschicht** voll. Bei Probe 1 liegt sie bei etwa 100 cm³/g, bei Probe 2 nur bei etwa 40 cm³/g. Probe 1 hat rund die **2,5-fache** Oberfläche.\n\nDass Probe 2 bei hohem Druck mehr aufnimmt, spielt dafür keine Rolle: Das ist Porenvolumen."
+       "text": "Entscheidend ist die Höhe am Ende des ersten Anstiegs (Punkt B, p/p₀ ≈ 0,1), dort ist die **Monoschicht** voll. Bei Probe 1 liegt sie bei etwa 100 cm³/g, bei Probe 2 nur bei etwa 40 cm³/g. Probe 1 hat rund die **2,5-fache** Oberfläche.\n\nDass Probe 2 in der Hysterese den größeren Sprung macht (etwa 160 gegen 90 cm³/g), spielt dafür keine Rolle: Das ist Porenvolumen, nicht Oberfläche."
       },
       {
        "titel": "b) Porengröße",
@@ -3083,6 +3535,78 @@
       {
        "titel": "Punkteverteilung (5 P)",
        "text": "- **2 P** Rechnung mit σ(Kr) und Einwaage\n- **1 P** Fehler durch falsches σ\n- **2 P** Physisorption gegen Chemisorption, Langmuir gegen BET\n\n**Typische Fehler**\n\n- Einwaage vergessen.\n- Die Zahl 16,4 einsetzen, ohne das Gas zu lesen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "BET-Gerade zeichnen und C deuten",
+     "aufgabe": "N₂-Physisorption an 1 g eines Feststoffs (Volumen bei Normbedingungen):\n\n| p/p₀ | V(ads) in cm³/g |\n|---|---|\n| 0,10 | 22,2 |\n| 0,20 | 37,5 |\n| 0,30 | 51,4 |\n\n$$\\frac{p}{V_\\mathrm{ads}(p_0-p)} = \\frac{C-1}{C\\,V_m}\\cdot\\frac{p}{p_0} + \\frac{1}{C\\,V_m}$$\n\na) Berechne die y-Werte, zeichne die BET-Gerade und bestimme V(m) und C.\n\nb) Berechne die spezifische Oberfläche (σ(N₂) = 16,4 Å², 22 414 cm³/mol).\n\nc) Was sagt der kleine Wert von C aus? Würdest du „Punkt B“ in dieser Isotherme finden? **(5 P)**",
+     "ergebnis": "V(m) = 50,0 cm³/g, C ≈ 6,0, A = 220 m²/g. Kleines C: kein Knick, Punkt B nicht ablesbar.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Du liest das Monoschichtvolumen nicht an der Isotherme ab, sondern gehst den ganzen Weg über die **Gerade**. Neu ist die Frage, was die zweite Größe C bedeutet."
+      },
+      {
+       "titel": "a) y-Werte",
+       "text": "Zähler und Nenner durch p₀ teilen, dann steht nur noch x = p/p₀ da:\n\n$$y = \\frac{x}{V_\\mathrm{ads}\\,(1-x)}$$\n\n| x | y in g/cm³ |\n|---|---|\n| 0,10 | 5,01·10⁻³ |\n| 0,20 | 6,67·10⁻³ |\n| 0,30 | 8,34·10⁻³ |\n\nDie Abstände sind gleich groß, die Punkte liegen also auf einer Geraden."
+      },
+      {
+       "titel": "Steigung und Achsenabschnitt",
+       "text": "![BET-Gerade durch drei Punkte](img/g2-bet-gerade-drei.svg)\n\n$$a = \\frac{8{,}34\\cdot10^{-3} - 5{,}01\\cdot10^{-3}}{0{,}20} = 1{,}67\\cdot10^{-2}$$\n\n$$b = 5{,}01\\cdot10^{-3} - 0{,}10\\cdot a = 3{,}34\\cdot10^{-3}$$"
+      },
+      {
+       "titel": "V(m) und C",
+       "text": "Addierst du Steigung und Achsenabschnitt, kürzt sich C heraus:\n\n$$a + b = \\frac{C-1}{C\\,V_m} + \\frac{1}{C\\,V_m} = \\frac{1}{V_m}$$\n\n$$V_m = \\frac{1}{2{,}00\\cdot10^{-2}} = \\underline{50{,}0\\,\\mathrm{cm^3/g}}$$\n\nTeilst du sie, kürzt sich V(m) heraus: $\\frac{a}{b} = C - 1$, also\n\n$$C = 1 + \\frac{1{,}67\\cdot10^{-2}}{3{,}34\\cdot10^{-3}} = \\underline{6{,}0}$$"
+      },
+      {
+       "titel": "b) Oberfläche",
+       "text": "$$A = \\frac{50{,}0}{22\\,414}\\cdot6{,}022\\cdot10^{23}\\cdot1{,}64\\cdot10^{-19}$$\n\n$$\\underline{A = 220\\,\\mathrm{m^2/g}}$$"
+      },
+      {
+       "titel": "c) Was bedeutet C?",
+       "text": "C vergleicht, wie viel stärker die **erste** Schicht gebunden ist als die folgenden. Großes C (um 100): Erst wird die Monoschicht fertig, dann kommt die nächste. Die Isotherme hat einen **scharfen Knick**, den Punkt B.\n\nC = 6 ist **klein**: Die erste Schicht hält kaum besser als die zweite. Die zweite Schicht beginnt, bevor die erste voll ist. Es gibt **keinen Knick**, Punkt B ist nicht ablesbar.\n\n![Isothermen mit gleichem V(m), aber verschiedenem C](img/g2-bet-c-vergleich.svg)\n\nBeide Kurven haben dasselbe V(m). Das Ergebnis aus der Geraden ist bei kleinem C **unsicher**, weil es die scharf abgegrenzte Monoschicht gar nicht gibt. Auch die Einpunktmethode versagt: $V_m \\approx V(1-x)$ ergäbe bei x = 0,30 nur 36 statt 50 cm³/g."
+      },
+      {
+       "titel": "Punkteverteilung (5 P)",
+       "text": "- **1 P** y-Werte und Zeichnung\n- **1,5 P** V(m) aus a + b, C aus a/b\n- **1 P** Oberfläche mit Einheit\n- **1,5 P** C gedeutet, kein Knick, Ergebnis unsicher\n\n**Typische Fehler**\n\n- V(m) als Kehrwert nur der Steigung berechnen. Das geht nur bei **großem** C, weil dann der Achsenabschnitt fast null ist.\n- p/p₀ im Nenner vergessen: Es muss (1 − x) heißen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verknüpft: Oberfläche und Korngröße",
+     "aufgabe": "Zwei Oxidpulver werden mit N₂-Physisorption untersucht.\n\n- **MgO** (ρ = 3,58 g/cm³): V(m) = 15,0 cm³/g (Normbedingungen), keine Hysterese\n- **SiO₂** (ρ = 2,2 g/cm³): BET-Oberfläche 800 m²/g\n\nFür massive Kugeln mit Durchmesser D gilt: Oberfläche pro Masse = 6/(ρ·D).\n\na) Berechne die spezifische Oberfläche des MgO (σ = 16,4 Å², 22 414 cm³/mol) und daraus seinen mittleren Korndurchmesser.\n\nb) Im Elektronenmikroskop sind die SiO₂-Körner etwa 1 µm groß. Welche **äußere** Oberfläche haben sie?\n\nc) Wo stecken die 800 m²/g? Was erwartest du für die Isotherme? **(5 P)**",
+     "ergebnis": "MgO: 66,1 m²/g, D ≈ 25 nm. SiO₂: außen nur 2,7 m²/g, der Rest ist innere Oberfläche in Poren. Isotherme mit Hysterese.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Die BET-Rechnung endet sonst bei m²/g. Hier **deutest** du die Zahl: Eine große Oberfläche kann von sehr kleinen Körnern oder von Poren kommen. Erst Isotherme und Mikroskop zusammen entscheiden das."
+      },
+      {
+       "titel": "a) Oberfläche MgO",
+       "text": "$$A = \\frac{15{,}0}{22\\,414}\\cdot6{,}022\\cdot10^{23}\\cdot1{,}64\\cdot10^{-19}$$\n\n$$\\underline{A = 66{,}1\\,\\mathrm{m^2/g}}$$"
+      },
+      {
+       "titel": "Woher kommt 6/(ρD)?",
+       "text": "Kugel: Oberfläche $\\pi D^2$, Volumen $\\frac{\\pi}{6}D^3$, Masse = ρ · Volumen.\n\n$$\\frac{\\text{Oberfläche}}{\\text{Masse}} = \\frac{\\pi D^2}{\\rho\\cdot\\frac{\\pi}{6}D^3} = \\frac{6}{\\rho\\,D}$$\n\nKleine Körner haben also viel Oberfläche pro Gramm."
+      },
+      {
+       "titel": "Korndurchmesser MgO",
+       "text": "Einheiten zuerst: 3,58 g/cm³ = 3,58·10⁶ g/m³.\n\n$$D = \\frac{6}{\\rho\\,A} = \\frac{6}{3{,}58\\cdot10^6\\cdot66{,}1}\\,\\mathrm{m}$$\n\n$$\\underline{D = 2{,}5\\cdot10^{-8}\\,\\mathrm{m} \\approx 25\\,\\mathrm{nm}}$$\n\nKeine Hysterese heißt: keine Mesoporen. Die Oberfläche kommt allein von den **winzigen Körnern** (Nanopulver)."
+      },
+      {
+       "titel": "b) Äußere Oberfläche SiO₂",
+       "text": "$$A = \\frac{6}{2{,}2\\cdot10^6\\cdot1\\cdot10^{-6}} = \\underline{2{,}7\\,\\mathrm{m^2/g}}$$"
+      },
+      {
+       "titel": "c) Innere Oberfläche",
+       "text": "Gemessen sind 800 m²/g, außen liegen nur 2,7 m²/g. Über **99 %** der Oberfläche stecken im **Inneren**, also in **Poren**. Massive Kugeln mit 800 m²/g hätten nur 3,4 nm Durchmesser, das widerspricht dem Mikroskopbild.\n\nErwartete Isotherme: hohe Monoschicht, dann ein steiler Anstieg durch **Kapillarkondensation** und eine **Hysterese**, wenn die Poren Mesoporen (2 bis 50 nm) sind. Aus ihr bekommt man Porengröße, Porengrößenverteilung und Porenform."
+      },
+      {
+       "titel": "Punkteverteilung (5 P)",
+       "text": "- **1 P** Oberfläche MgO\n- **1,5 P** Korndurchmesser mit richtigen Einheiten\n- **1 P** äußere Oberfläche SiO₂\n- **1,5 P** Poren, Kapillarkondensation, Hysterese\n\n**Typische Fehler**\n\n- Dichte in g/cm³ mit Oberfläche in m²/g mischen. 1 g/cm³ = 10⁶ g/m³.\n- Aus großer Oberfläche immer auf Poren schließen. Beim MgO sind es nur kleine Körner."
       }
      ]
     }
@@ -3246,6 +3770,74 @@
        "text": "- **1 P** Bedeutung beider Abkürzungen\n- **4 P** vier Entscheidungen mit Begründung (je 1)\n- **1 P** Funktionsweise FID\n\n**Typische Fehler**\n\n- Bei 3 den FID nennen, weil er mit H₂ betrieben wird."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Rechnen: k, α und Auflösung R(S)",
+     "aufgabe": "Dasselbe Gemisch wurde auf zwei Säulen mit gleicher stationärer Phase getrennt. Ein Stoff ohne Wechselwirkung (Methan) kommt bei beiden nach **60 s**.\n\n![Chromatogramm Säule 1 mit zwei schmalen Peaks](img/g2-chromatogramm-1.svg)\n\n![Chromatogramm Säule 2 mit breitem Doppelpeak](img/g2-chromatogramm-2.svg)\n\nBasisbreiten: Säule 1: 2,9 s und 3,1 s. Säule 2: 22 s und 24 s.\n\n$$k = \\frac{t_R - t_0}{t_0} \\qquad \\alpha = \\frac{k_2}{k_1}$$\n\n$$R_S = \\frac{2\\,(t_{R2} - t_{R1})}{w_1 + w_2}$$\n\na) Berechne die Retentionsfaktoren k und den Trennfaktor α.\n\nb) Berechne R(S) für beide Säulen. Bei welcher liegt eine Basislinientrennung vor (R(S) ≥ 1,5)?\n\nc) Säule 2 ist 3,0 m lang. Wie lang müsste sie für R(S) = 1,5 sein? (R(S) wächst mit √N.) **(6 P)**",
+     "ergebnis": "k = 3,17 und 3,47, α = 1,09. R(S): Säule 1 6,0, Säule 2 0,78. Säule 2 müsste etwa 11 m lang sein.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Statt Phasen und Säulen zu beschreiben, wertest du ein **Chromatogramm** aus. Dabei trennst du zwei Dinge: was die **Chemie** macht (k, α) und was die **Säule** macht (Peakbreite)."
+      },
+      {
+       "titel": "a) Retentionsfaktoren",
+       "text": "t₀ ist die **Totzeit**: So lange braucht jeder Stoff allein für den Weg durch die Säule. Nur der Rest ist Aufenthalt in der stationären Phase.\n\n$$k_1 = \\frac{250 - 60}{60} = \\underline{3{,}17}$$\n\n$$k_2 = \\frac{268 - 60}{60} = \\underline{3{,}47}$$\n\nStoff 1 hält sich also gut dreimal so lange in der stationären wie in der mobilen Phase auf."
+      },
+      {
+       "titel": "Trennfaktor",
+       "text": "$$\\alpha = \\frac{k_2}{k_1} = \\frac{208}{190} = \\underline{1{,}09}$$\n\nα = 1 hieße: gar keine Trennung. k und α sind bei beiden Säulen **gleich**, denn die Retentionszeiten und die stationäre Phase sind gleich."
+      },
+      {
+       "titel": "b) Auflösung",
+       "text": "Abstand der Peaks, geteilt durch die mittlere Basisbreite:\n\n$$R_{S,1} = \\frac{2\\cdot18}{2{,}9 + 3{,}1} = \\underline{6{,}0}$$\n\n$$R_{S,2} = \\frac{2\\cdot18}{22 + 24} = \\underline{0{,}78}$$\n\n**Säule 1:** weit über 1,5, das Signal geht zwischen den Peaks auf null zurück (**Basislinientrennung**). **Säule 2:** unter 1,5, die Peaks überlappen. Die Peakflächen sind nicht sauber zu bestimmen, der Gehalt wird unsicher."
+      },
+      {
+       "titel": "c) Längere Säule",
+       "text": "R(S) wächst mit √N, und N = L/H wächst mit L. Also $R_S\\sim\\sqrt{L}$:\n\n$$\\frac{L_\\mathrm{neu}}{L} = \\left(\\frac{1{,}5}{0{,}783}\\right)^2 = 3{,}67$$\n\n$$L_\\mathrm{neu} = 3{,}0\\,\\mathrm{m}\\cdot3{,}67 = \\underline{11\\,\\mathrm{m}}$$\n\nBei einer gepackten Säule ist das unpraktisch: Der Druckabfall wird zu groß. Deshalb nimmt man für schwierige Trennungen eine Kapillarsäule."
+      },
+      {
+       "titel": "Punkteverteilung (6 P)",
+       "text": "- **1,5 P** beide k mit Totzeit\n- **0,5 P** α, für beide Säulen gleich\n- **2 P** beide R(S)\n- **1 P** Basislinientrennung beurteilt, Folge für den Gehalt\n- **1 P** Länge über √L\n\n**Typische Fehler**\n\n- Die Totzeit nicht abziehen: 268/250 = 1,07 ist nicht α.\n- R(S) linear mit der Länge wachsen lassen. Doppelte Länge bringt nur den Faktor 1,4.\n- „Auflösung“ mit dem Auflösungsvermögen eines Gitters (λ/Δλ) verwechseln."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verknüpft: interner Standard in der GC",
+     "aufgabe": "Bei der Gaschromatographie spritzt man etwa 1 µL ein. Diese Menge schwankt von Hand leicht um 10 %. Deshalb gibt man einen **internen Standard (IS)** dazu. Messwerte:\n\n| | c(A) | c(IS) | S(A) | S(IS) |\n|---|---|---|---|---|\n| Kalibrierung | 2,00 | 1,00 | 36 000 | 24 000 |\n| Probe, 1. Mal | ? | 0,500 | 19 800 | 11 000 |\n| Probe, 2. Mal | ? | 0,500 | 17 820 | 9 900 |\n\nA = Analyt, c in mg/mL, S = Peakfläche (FID).\n\n$$R_f = \\frac{S_\\mathrm{IS}/c_\\mathrm{IS}}{S_A/c_A} \\qquad c_A = R_f\\cdot c_\\mathrm{IS}\\cdot\\frac{S_A}{S_\\mathrm{IS}}$$\n\na) Berechne den Responsefaktor und c(Analyt) aus beiden Einspritzungen.\n\nb) Was käme ohne internen Standard heraus, also nur über Fläche/Konzentration der Kalibrierlösung?\n\nc) Warum heben sich die Schwankungen auf? Nenne drei Anforderungen an den internen Standard.\n\nd) Warum ist R(f) nicht 1? **(6 P)**",
+     "ergebnis": "R(f) = 1,333, c = 1,20 mg/mL in beiden Fällen. Ohne IS: 1,10 und 0,990 mg/mL.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Chromatogramm (**Peakfläche = Menge**) und Kalibrierverfahren werden verbunden. Du rechnest mit **Verhältnissen** von Flächen, nicht mit den Flächen selbst."
+      },
+      {
+       "titel": "a) Responsefaktor",
+       "text": "$$R_f = \\frac{24\\,000/1{,}00}{36\\,000/2{,}00} = \\frac{24\\,000}{18\\,000} = \\underline{1{,}333}$$"
+      },
+      {
+       "titel": "Probe auswerten",
+       "text": "Erste Einspritzung:\n\n$$c = 1{,}333\\cdot0{,}500\\cdot\\frac{19\\,800}{11\\,000} = \\underline{1{,}20\\,\\mathrm{mg/mL}}$$\n\nZweite Einspritzung:\n\n$$c = 1{,}333\\cdot0{,}500\\cdot\\frac{17\\,820}{9\\,900} = \\underline{1{,}20\\,\\mathrm{mg/mL}}$$\n\nBeide Male dasselbe, obwohl die Flächen um 10 % verschieden sind."
+      },
+      {
+       "titel": "b) Ohne internen Standard",
+       "text": "Die Kalibrierlösung liefert 36 000/2,00 = 18 000 Flächeneinheiten je mg/mL:\n\n- erste Einspritzung: 19 800/18 000 = **1,10 mg/mL**\n- zweite Einspritzung: 17 820/18 000 = **0,990 mg/mL**\n\nZwei verschiedene und beide falsche Werte. Es wurde jeweils weniger eingespritzt als bei der Kalibrierung."
+      },
+      {
+       "titel": "c) Warum es funktioniert",
+       "text": "Wird 10 % weniger eingespritzt, sind **beide** Flächen 10 % kleiner. Im Verhältnis S(A)/S(IS) kürzt sich das heraus. Dasselbe gilt für Verluste bei der Probenvorbereitung, wenn man den Standard vorher zugibt.\n\nAnforderungen:\n\n1. **nicht** in der Probe enthalten\n2. dem Analyten chemisch **ähnlich**, damit die Matrix beide gleich beeinflusst\n3. **gleichzeitig** messbar, in der GC also ein eigener, getrennter Peak\n4. immer in **bekannter, gleicher Konzentration** zugegeben"
+      },
+      {
+       "titel": "d) Responsefaktor ungleich 1",
+       "text": "Der FID gibt für verschiedene Stoffe bei gleicher Masse **verschieden große Signale**, je nachdem, wie viele C-Atome mit C–H-Bindungen das Molekül enthält. Deshalb sind „Flächenprozent“ keine Massenprozent. R(f) gleicht diesen Unterschied aus."
+      },
+      {
+       "titel": "Punkteverteilung (6 P)",
+       "text": "- **2 P** R(f) und beide Konzentrationen\n- **1 P** Werte ohne internen Standard\n- **2 P** Verhältnis kürzt die Menge, drei Anforderungen\n- **1 P** Detektor reagiert stoffabhängig\n\n**Typische Fehler**\n\n- c(IS) der Kalibrierlösung (1,00) statt der Probe (0,500) einsetzen.\n- Den Analyten selbst als internen Standard nehmen. Das wäre eine Standardaddition."
+      }
+     ]
     }
    ]
   },
@@ -3405,6 +3997,38 @@
       {
        "titel": "Punkteverteilung (5 P)",
        "text": "- **1,5 P** C ändert sich, B nicht, begründet\n- **2 P** beide Wertepaare\n- **1,5 P** Verschiebung und Anwendung\n\n**Typische Fehler**\n\n- C nur verdoppeln. In der Aufgabe steht „Quadrat“."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verknüpft: R(S), Geschwindigkeit und Länge",
+     "aufgabe": "Zwei Stoffe werden auf einer Kapillarsäule (L = 30 m) bei v = 75 cm/s getrennt. Die Auflösung ist nur R(S) = 1,25, gebraucht wird **1,5** (Basislinientrennung). Für die Säule gilt B = 2,7 mm·cm/s und C = 0,0030 mm·s/cm. R(S) ist proportional zu √N.\n\na) Berechne die Bodenhöhe bei 75 cm/s und bei der optimalen Geschwindigkeit. Welcher Term der van-Deemter-Gleichung stört bei 75 cm/s?\n\nb) **Weg 1:** gleiche Säule, optimale Geschwindigkeit. Reicht die Auflösung?\n\nc) **Weg 2:** gleiche Geschwindigkeit, längere Säule. Wie lang?\n\nd) Welcher Weg ist schneller? Vergleiche die Totzeiten t₀ = L/v. **(5 P)**",
+     "ergebnis": "a) H = 0,261 und 0,180 mm (Massentransfer). b) R(S) = 1,51, reicht. c) 43,2 m. d) Weg 2: 58 s statt 100 s.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Die van-Deemter-Kurve endet sonst beim Minimum. Hier fragst du weiter: Was bringt das für die **Trennung**, und gibt es einen anderen Weg zum selben Ziel?"
+      },
+      {
+       "titel": "a) Bodenhöhen",
+       "text": "Kapillarsäule, also A = 0: $H = \\frac{B}{v} + C\\,v$\n\n75 cm/s:\n\n$$\\begin{aligned} H &= \\frac{2{,}7}{75} + 0{,}0030\\cdot75 \\\\ &= 0{,}036 + 0{,}225 \\\\ &= 0{,}261\\,\\mathrm{mm} \\end{aligned}$$\n\nDer größte Teil kommt von **C·v**, dem **Massentransfer**: Das Gas ist zu schnell, das Gleichgewicht mit der stationären Phase stellt sich nicht ein.\n\nOptimum: $v = \\sqrt{2{,}7/0{,}0030} = 30$ cm/s\n\n$$H = 0{,}090 + 0{,}090 = 0{,}180\\,\\mathrm{mm}$$"
+      },
+      {
+       "titel": "b) Weg 1: langsamer",
+       "text": "N = L/H, bei gleicher Länge gilt also $R_S\\sim\\sqrt{1/H}$:\n\n$$R_S = 1{,}25\\cdot\\sqrt{\\frac{0{,}261}{0{,}180}} = \\underline{1{,}51}$$\n\nDas **reicht** knapp."
+      },
+      {
+       "titel": "c) Weg 2: längere Säule",
+       "text": "Bei gleicher Geschwindigkeit bleibt H gleich, N wächst mit L, also $R_S\\sim\\sqrt{L}$:\n\n$$L = 30\\,\\mathrm{m}\\cdot\\left(\\frac{1{,}5}{1{,}25}\\right)^2 = \\underline{43{,}2\\,\\mathrm{m}}$$"
+      },
+      {
+       "titel": "d) Zeitvergleich",
+       "text": "Weg 1: $t_0 = \\frac{3000\\,\\mathrm{cm}}{30\\,\\mathrm{cm/s}} = 100$ s\n\nWeg 2: $t_0 = \\frac{4320\\,\\mathrm{cm}}{75\\,\\mathrm{cm/s}} = 58$ s\n\nAlle Retentionszeiten sind Vielfache der Totzeit. **Weg 2 ist fast doppelt so schnell**, braucht aber eine neue Säule und einen höheren Vordruck. Das Minimum der Kurve gibt die beste Trennung **pro Meter Säule**, nicht die schnellste Analyse."
+      },
+      {
+       "titel": "Punkteverteilung (5 P)",
+       "text": "- **1,5 P** beide Bodenhöhen, Massentransfer benannt\n- **1 P** R(S) bei v(opt) über √(1/H)\n- **1,5 P** Länge über √L\n- **1 P** Zeitvergleich mit Bewertung\n\n**Typische Fehler**\n\n- R(S) proportional zu N statt zu √N setzen.\n- „Minimum = immer die beste Wahl“, ohne an die Analysenzeit zu denken."
       }
      ]
     }
@@ -3665,6 +4289,34 @@
        "text": "- **1 P** höhere Temperatur, Kinetik\n- **1 P** höhere Peaks bei großer Heizrate\n- **1 P** Massenverlust konstant\n\n**Typische Fehler**\n\n- Nur „umgekehrt“ schreiben, ohne Begründung."
       }
      ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Verknüpft: TG-Stufen, DTA und Gasraum",
+     "aufgabe": "TG von Calciumoxalat-Monohydrat CaC₂O₄·H₂O (M = 146,1 g/mol) an Luft:\n\n![TG-Kurve mit drei Stufen](img/g2-tg-calciumoxalat.svg)\n\na) Welches Gas geht in Stufe 1, 2 und 3 weg? Belege es mit der Stufenhöhe (M: H₂O 18,0 · CO 28,0 · CO₂ 44,0 g/mol).\n\nb) In der DTA an Luft ist **eine** der drei Stufen exotherm, obwohl Zersetzungen sonst endotherm sind. Welche und warum? Was sieht man in Stickstoff?\n\nc) Welche Stufe verschiebt sich zu höherer Temperatur, wenn man statt Luft **CO₂** durch den Ofen leitet oder den Tiegel schließt? **(3 P)**",
+     "ergebnis": "1 = H₂O (12,3 %), 2 = CO (19,2 %), 3 = CO₂ (30,1 %). Exotherm an Luft: Stufe 2, CO verbrennt. CO₂-Atmosphäre verschiebt Stufe 3.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "In der Klausur ging es bisher nur um die **Heizrate**. Hier ist die Kurve selbst auszuwerten: Stöchiometrie, Vergleich mit der DTA und der Einfluss der Atmosphäre."
+      },
+      {
+       "titel": "a) Stufen rechnen",
+       "text": "Massenverlust in % = M(Gas)/M(Probe)·100:\n\n- **Stufe 1:** 18,0/146,1 = 12,3 % → **H₂O** (Kristallwasser)\n- **Stufe 2:** 28,0/146,1 = 19,2 % → **CO**\n- **Stufe 3:** 44,0/146,1 = 30,1 % → **CO₂**\n\n$$\\mathrm{CaC_2O_4\\cdot H_2O \\to CaC_2O_4 + H_2O}$$\n\n$$\\mathrm{CaC_2O_4 \\to CaCO_3 + CO}$$\n\n$$\\mathrm{CaCO_3 \\rightleftharpoons CaO + CO_2}$$\n\nProbe: Übrig bleibt CaO mit 56,1/146,1 = 38,4 %."
+      },
+      {
+       "titel": "b) Exotherm an Luft: Stufe 2",
+       "text": "Die Abspaltung von CO ist selbst endotherm. An Luft **verbrennt das CO aber sofort**:\n\n$$\\mathrm{2\\,CO + O_2 \\to 2\\,CO_2}$$\n\nDie Verbrennung gibt mehr Wärme ab, als die Zersetzung verbraucht. Die Probe wird wärmer als die Referenz: **exothermer Peak**. In **Stickstoff** fehlt der Sauerstoff, dann sind alle drei Peaks **endotherm**. Die Stufenhöhen in der TG sind in beiden Fällen gleich, denn die Probe verliert dieselben Gase."
+      },
+      {
+       "titel": "c) CO₂ im Gasraum: Stufe 3",
+       "text": "Nur Stufe 3 ist ein **Gleichgewicht, an dem CO₂ beteiligt ist**. Viel CO₂ im Gasraum verschiebt es nach **Le Chatelier** zurück zum CaCO₃. Die Zersetzung läuft erst bei höherer Temperatur.\n\nEin **geschlossener Tiegel** wirkt genauso: Das entstehende CO₂ kann nicht weg, sein Partialdruck steigt. Stufe 1 und 2 sind davon kaum betroffen."
+      },
+      {
+       "titel": "Punkteverteilung (3 P)",
+       "text": "- **1,5 P** drei Gase mit Stufenhöhe belegt\n- **1 P** CO-Verbrennung, in N₂ endotherm\n- **0,5 P** Stufe 3 über Le Chatelier\n\n**Typische Fehler**\n\n- Stufe 2 und 3 vertauschen: CO ist leichter als CO₂, die letzte Stufe ist die größte.\n- Aus der TG auf exotherm oder endotherm schließen. Die TG misst nur die **Masse**."
+      }
+     ]
     }
    ]
   },
@@ -3792,6 +4444,42 @@
       {
        "titel": "Punkteverteilung (6 P)",
        "text": "- **2 P** Energie je Photon, Elektron-Loch-Paare\n- **2 P** zwei Vorteile, ein Nachteil\n- **2 P** beide Rollen des Siliciums\n\n**Typische Fehler**\n\n- Den Detektor mit dem Monochromator verwechseln."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Moseley: unbekannte Linien zuordnen",
+     "aufgabe": "Das RFA-Spektrum eines Blechs zeigt drei starke Kα-Linien bei **5,41**, **6,40** und **7,47 keV**. Es gilt näherungsweise\n\n$$E(K_\\alpha) \\approx 10{,}2\\,\\mathrm{eV}\\cdot(Z-1)^2$$\n\nUmrechnung: λ in Å = 12,40 / (E in keV).\n\na) Welche drei Elemente sind das? Was für ein Werkstoff könnte es sein?\n\nb) Unter welchem Winkel θ findet man die Linie bei 6,40 keV mit einem Si-Kristall (d = 3,135 Å, 1. Ordnung)?\n\nc) Bei 7,06 keV liegt noch eine kleine Linie. Dein Kollege sagt: „Das ist Cobalt.“ Prüfe das.\n\nd) Zeige mit der Formel, warum Natrium (Z = 11) an diesem Kristall nicht messbar ist. **(6 P)**",
+     "ergebnis": "a) Cr (24), Fe (26), Ni (28): Edelstahl. b) θ = 18,0°. c) Nein, Co-Kα läge bei 6,90 keV; es ist Fe-Kβ. d) λ = 12,2 Å > 2d = 6,27 Å.",
+     "loesung": [
+      {
+       "titel": "Was ist hier anders als im Original?",
+       "text": "Die RFA ist zuerst eine **qualitative** Methode: Die Lage der Linie verrät das Element. Hier rechnest du von der Energie auf Z und danach weiter zum Kristall."
+      },
+      {
+       "titel": "a) Nach Z auflösen",
+       "text": "$$Z = 1 + \\sqrt{\\frac{E}{10{,}2\\,\\mathrm{eV}}}$$\n\nEnergie in **eV** einsetzen:\n\n| E in keV | Wurzel | Z | Element |\n|---|---|---|---|\n| 5,41 | 23,0 | 24 | Cr |\n| 6,40 | 25,0 | 26 | Fe |\n| 7,47 | 27,1 | 28 | Ni |\n\nZ muss ganzzahlig sein, also runden. Eisen mit Chrom und Nickel: **Edelstahl**."
+      },
+      {
+       "titel": "Warum hängt E von Z ab?",
+       "text": "Beim Kα-Übergang fällt ein Elektron aus der L- in die K-Schale. Je größer die **Kernladung**, desto fester sind die inneren Elektronen gebunden und desto größer ist der Energieabstand. Das −1 steht für das zweite K-Elektron, das den Kern etwas abschirmt. Die chemische Umgebung spielt kaum eine Rolle, weil nur **innere** Schalen beteiligt sind."
+      },
+      {
+       "titel": "b) Bragg-Winkel",
+       "text": "$$\\lambda = \\frac{12{,}40}{6{,}40} = 1{,}938\\,\\text{Å}$$\n\n$$\\sin\\theta = \\frac{n\\lambda}{2d} = \\frac{1{,}938}{2\\cdot3{,}135} = 0{,}309$$\n\n$$\\underline{\\theta = 18{,}0°}$$"
+      },
+      {
+       "titel": "c) Cobalt oder nicht?",
+       "text": "Cobalt hat Z = 27:\n\n$$E = 10{,}2\\cdot26^2 = 6895\\,\\mathrm{eV} = 6{,}90\\,\\mathrm{keV}$$\n\nDas passt **nicht** zu 7,06 keV. Die Formel gilt nur für Kα (L → K). Jedes Element hat zusätzlich eine schwächere **Kβ-Linie** (M → K) bei etwas größerer Energie. 7,06 keV ist **Fe-Kβ**. Merke: Nur wenn auch die starke Kα-Linie da ist, darfst du ein Element nennen."
+      },
+      {
+       "titel": "d) Natrium",
+       "text": "$$\\begin{aligned} E &= 10{,}2\\cdot10^2 \\\\ &= 1020\\,\\mathrm{eV} \\\\ &\\Rightarrow \\lambda = \\frac{12{,}40}{1{,}02} = 12{,}2\\,\\text{Å} \\end{aligned}$$\n\nDer Kristall kann höchstens λ = 2d = 6,27 Å beugen, sonst wäre sin θ > 1. Außerdem wird so weiche Strahlung in Luft und Probe stark absorbiert, und der Auger-Effekt überwiegt."
+      },
+      {
+       "titel": "Punkteverteilung (6 P)",
+       "text": "- **2 P** drei Elemente mit Z berechnet, Werkstoff\n- **1,5 P** λ und Bragg-Winkel\n- **1,5 P** Cobalt ausgeschlossen, Kβ von Eisen erkannt\n- **1 P** Natrium: λ > 2d\n\n**Typische Fehler**\n\n- keV statt eV unter die Wurzel setzen.\n- (Z − 1) vergessen und deshalb immer ein Element zu niedrig landen (Mn statt Fe)."
       }
      ]
     }

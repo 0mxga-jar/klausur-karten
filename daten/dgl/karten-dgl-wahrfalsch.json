@@ -120,9 +120,9 @@
   {
    "id": "DW17",
    "gruppe": "Eindeutigkeit und Verhalten",
-   "frage": "Wahr oder falsch?\n\nDas Problem $x'''+2x''-x'+3x=0$, $x(0)=1$ ist eindeutig lösbar.",
-   "antwort": "**Falsch.** Ordnung $3$ braucht **drei** Anfangswerte. Hier fehlen $x'(0)$ und $x''(0)$. Sie sind frei wählbar, also gibt es **unendlich viele** Lösungen.\n\n**Eindeutig** wäre es mit $x(0)=1$, $x'(0)=a$, $x''(0)=b$: lineare DGL mit konstanten Koeffizienten, genau eine Lösung auf $\\mathbb R$.",
-   "info": "Klausur SS18"
+   "frage": "Wahr oder falsch?\n\nDurch $x(0)=4$ und $x'(0)=-1$ ist genau eine Lösung von $x'''-5x''+2x=0$ festgelegt.",
+   "antwort": "**Falsch.** Die DGL hat Ordnung $3$ und braucht **drei** Anfangswerte an derselben Stelle. Hier fehlt $x''(0)$. Zu jeder Wahl $x''(0)=b$ gibt es genau eine Lösung, zusammen also **unendlich viele**.\n\n**Mit** $x''(0)=b$ wäre die Aussage wahr: lineare DGL mit konstanten Koeffizienten, genau eine Lösung auf ganz $\\mathbb R$.\n\n**Merke:** Ordnung = Anzahl der nötigen Anfangswerte.",
+   "info": "wie Klausur SS18"
   },
   {
    "id": "DW18",

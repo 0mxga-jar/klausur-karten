@@ -627,7 +627,7 @@
       },
       {
        "titel": "b) Zurücktransformieren",
-       "text": "Ohne $e^{-s}$: $g(t)=-1+t+e^{-t}$. Mit $e^{-s}$: $u_1(t)\\,g(t-1)$, also in **jedem** Term $t\\to t-1$:\n\n$$g(t-1)=-1+(t-1)+e^{-(t-1)}=t-2+e^{-(t-1)}$$\n\n$$\\begin{aligned}x(t)=\\;&t-1+e^{-t}\\\\&-u_1(t)\\bigl(t-2+e^{-(t-1)}\\bigr)\\end{aligned}$$"
+       "text": "Ohne $e^{-s}$: $g(t)=-1+t+e^{-t}$. Mit $e^{-s}$: $u_1(t)\\,g(t-1)$, also in **jedem** Term $t\\to t-1$:\n\n$$\\begin{aligned}g(t-1)&=-1+(t-1)+e^{-(t-1)}\\\\&=t-2+e^{-(t-1)}\\end{aligned}$$\n\n$$\\begin{aligned}x(t)=\\;&t-1+e^{-t}\\\\&-u_1(t)\\bigl(t-2+e^{-(t-1)}\\bigr)\\end{aligned}$$"
       },
       {
        "titel": "c) Für t ≥ 1 zusammenfassen",
@@ -647,7 +647,7 @@
      "stufe": 3,
      "spielart": "Sprung mal e⁻ᵗ bei komplexen Polen",
      "aufgabe": "Löse mit der Laplace-Transformation\n\n$$\\begin{aligned}&x''+2x'+5x=4\\,u_1(t)\\,e^{-t},\\\\&x(0)=0,\\ x'(0)=2.\\end{aligned}$$\n\na) Bestimme $X(s)$. (4 P)\n\nb) Bestimme $x(t)$. *Tipp:* Schreibe überall $s+1$, bevor du zerlegst. (6 P)",
-     "ergebnis": "a) $$\\begin{aligned}X(s)=\\;&\\frac{2}{(s+1)^2+4}\\\\&+e^{-1}e^{-s}\\cdot\\frac{4}{(s+1)\\bigl((s+1)^2+4\\bigr)}\\end{aligned}$$\n\nb) $$x(t)=e^{-t}\\sin(2t)+u_1(t)\\,e^{-t}\\bigl(1-\\cos(2(t-1))\\bigr)$$",
+     "ergebnis": "a) $$\\begin{aligned}X(s)=\\;&\\frac{2}{(s+1)^2+4}\\\\&+e^{-1}e^{-s}\\cdot\\frac{4}{(s+1)\\bigl((s+1)^2+4\\bigr)}\\end{aligned}$$\n\nb) $$\\begin{aligned}x(t)=\\;&e^{-t}\\sin(2t)\\\\&+u_1(t)\\,e^{-t}\\bigl(1-\\cos(2(t-1))\\bigr)\\end{aligned}$$",
      "loesung": [
       {
        "titel": "Was hier zusammenkommt",
@@ -675,7 +675,7 @@
       },
       {
        "titel": "b) Jetzt e^(−s) und die Zahl e^(−1)",
-       "text": "$e^{-s}$ macht daraus $u_1(t)\\,g(t-1)$. Die Zahl $e^{-1}$ steht noch davor:\n\n$$e^{-1}\\,e^{-(t-1)}=e^{-1-t+1}=e^{-t}$$\n\nDie beiden e-Faktoren kürzen sich also wieder zu $e^{-t}$:\n\n$$x(t)=e^{-t}\\sin(2t)+u_1(t)\\,e^{-t}\\bigl(1-\\cos(2(t-1))\\bigr)$$"
+       "text": "$e^{-s}$ macht daraus $u_1(t)\\,g(t-1)$. Die Zahl $e^{-1}$ steht noch davor:\n\n$$e^{-1}\\,e^{-(t-1)}=e^{-1-t+1}=e^{-t}$$\n\nDie beiden e-Faktoren kürzen sich also wieder zu $e^{-t}$:\n\n$$\\begin{aligned}x(t)=\\;&e^{-t}\\sin(2t)\\\\&+u_1(t)\\,e^{-t}\\bigl(1-\\cos(2(t-1))\\bigr)\\end{aligned}$$"
       },
       {
        "titel": "Proben",
@@ -1192,7 +1192,7 @@
       },
       {
        "titel": "Probe",
-       "text": "$y'(t)=-t\\,e^{-t}$. Das Integral: Ziehe $e^{-2t}$ heraus,\n\n$$e^{-2t}\\int_0^te^{2\\tau}(1+\\tau)\\,e^{-\\tau}\\,d\\tau=e^{-2t}\\int_0^t(1+\\tau)\\,e^{\\tau}\\,d\\tau$$\n\nStammfunktion von $(1+\\tau)e^{\\tau}$ ist $\\tau e^{\\tau}$. Also $e^{-2t}\\cdot t\\,e^{t}=t\\,e^{-t}$. Zusammen $-t\\,e^{-t}+t\\,e^{-t}=0$. Stimmt."
+       "text": "$y'(t)=-t\\,e^{-t}$. Das Integral: Ziehe $e^{-2t}$ heraus,\n\n$$\\begin{aligned}&e^{-2t}\\int_0^te^{2\\tau}(1+\\tau)\\,e^{-\\tau}\\,d\\tau\\\\&=e^{-2t}\\int_0^t(1+\\tau)\\,e^{\\tau}\\,d\\tau\\end{aligned}$$\n\nStammfunktion von $(1+\\tau)e^{\\tau}$ ist $\\tau e^{\\tau}$. Also $e^{-2t}\\cdot t\\,e^{t}=t\\,e^{-t}$. Zusammen $-t\\,e^{-t}+t\\,e^{-t}=0$. Stimmt."
       },
       {
        "titel": "Punkte und typische Fehler",
@@ -1212,7 +1212,7 @@
       },
       {
        "titel": "b) Erste Faltung",
-       "text": "$a=-1$, $f=1$, $g=\\cos t$:\n\n$$h_1=e^{-t}\\,(1*\\cos t)=e^{-t}\\int_0^t\\cos\\tau\\,d\\tau=e^{-t}\\sin t$$"
+       "text": "$a=-1$, $f=1$, $g=\\cos t$:\n\n$$\\begin{aligned}h_1&=e^{-t}\\,(1*\\cos t)\\\\&=e^{-t}\\int_0^t\\cos\\tau\\,d\\tau=e^{-t}\\sin t\\end{aligned}$$"
       },
       {
        "titel": "b) Zweite Faltung",
@@ -1248,7 +1248,7 @@
       },
       {
        "titel": "a) Green'sche Funktion",
-       "text": "$$K(t)=\\mathcal{L}^{-1}\\left[\\frac{1}{s^2+2s+1}\\right]=\\mathcal{L}^{-1}\\left[\\frac{1}{(s+1)^2}\\right]=t\\,e^{-t}$$"
+       "text": "$$\\frac{1}{s^2+2s+1}=\\frac{1}{(s+1)^2}$$\n\nDas ist die Transformierte von $t\\,e^{-t}$. Also $K(t)=t\\,e^{-t}$."
       },
       {
        "titel": "b) Faltung hinschreiben",
@@ -1264,7 +1264,7 @@
       },
       {
        "titel": "Probe mit x = u·e^(−t)",
-       "text": "Für $x=u\\,e^{-t}$ wird die linke Seite zu $u''\\,e^{-t}$. Hier ist $u=(1+t)\\ln(1+t)-t$:\n\n$$u'=\\ln(1+t)+1-1=\\ln(1+t),\\quad u''=\\frac{1}{1+t}$$\n\nPasst zur rechten Seite. Und $u(0)=0$, $u'(0)=0$."
+       "text": "Für $x=u\\,e^{-t}$ wird die linke Seite zu $u''\\,e^{-t}$. Hier ist $u=(1+t)\\ln(1+t)-t$:\n\n$$\\begin{aligned}u'&=\\ln(1+t)+1-1=\\ln(1+t)\\\\u''&=\\frac{1}{1+t}\\end{aligned}$$\n\nPasst zur rechten Seite. Und $u(0)=0$, $u'(0)=0$."
       },
       {
        "titel": "Punkte und typische Fehler",
@@ -1841,7 +1841,7 @@
       },
       {
        "titel": "a) Eigenwerte",
-       "text": "$$(\\alpha-\\lambda)^2+1=0\\;\\Rightarrow\\;\\lambda-\\alpha=\\pm i\\;\\Rightarrow\\;\\lambda=\\alpha\\pm i$$\n\nDer Realteil ist genau $\\alpha$."
+       "text": "$$(\\alpha-\\lambda)^2+1=0\\;\\Rightarrow\\;\\lambda=\\alpha\\pm i$$\n\nDer Realteil ist genau $\\alpha$."
       },
       {
        "titel": "a) Drei Fälle",
@@ -1849,7 +1849,7 @@
       },
       {
        "titel": "b) Zweiter GGP",
-       "text": "Aus $y'=0$ folgt $x=-\\alpha y$. In die erste Gleichung einsetzen:\n\n$$-\\alpha^2y-y-\\alpha y^2=0\\;\\Rightarrow\\;-y\\,(\\alpha^2+1+\\alpha y)=0$$\n\n$y=0$ gibt wieder $(0,0)$. Sonst $\\alpha y=-(\\alpha^2+1)$, und weil $\\alpha\\neq0$ ist, darf man teilen:\n\n$$y=-\\frac{\\alpha^2+1}{\\alpha},\\qquad x=-\\alpha y=\\alpha^2+1$$\n\nFür $\\alpha=0$ gibt es diesen Punkt nicht."
+       "text": "Aus $y'=0$ folgt $x=-\\alpha y$. In die erste Gleichung einsetzen:\n\n$$\\begin{aligned}-\\alpha^2y-y-\\alpha y^2&=0\\\\-y\\,(\\alpha^2+1+\\alpha y)&=0\\end{aligned}$$\n\n$y=0$ gibt wieder $(0,0)$. Sonst $\\alpha y=-(\\alpha^2+1)$, und weil $\\alpha\\neq0$ ist, darf man teilen:\n\n$$y=-\\frac{\\alpha^2+1}{\\alpha},\\qquad x=-\\alpha y=\\alpha^2+1$$\n\nFür $\\alpha=0$ gibt es diesen Punkt nicht."
       },
       {
        "titel": "b) Determinante statt Eigenwerte",
@@ -2358,11 +2358,11 @@
       },
       {
        "titel": "b) Die anderen vier ausschließen",
-       "text": "- **A:** gerade Bahnen nach außen, ein Knoten. Dafür bräuchte man zwei positive **reelle** Eigenwerte.\n- **B:** Strudel nach außen, aber im Uhrzeigersinn. Links unten müsste eine negative Zahl stehen.\n- **C:** ein Sattel. Dafür bräuchte man reelle Eigenwerte mit verschiedenem Vorzeichen, also $\\det A<0$.\n- **E:** geschlossene Bahnen, ein Zentrum. Dafür müsste der Realteil 0 sein, also die Spur 0.\n\nTempo-Tipp: Erst die Sorte (dreht es sich?), dann innen oder außen, zuletzt der Drehsinn. Nach zwei Schritten sind meist nur noch zwei Bilder übrig."
+       "text": "- **A:** Alle Bahnen laufen ohne Drehung nach außen, ein Knoten. Dafür bräuchte man zwei positive **reelle** Eigenwerte.\n- **B:** Strudel nach außen, aber im Uhrzeigersinn. Links unten müsste eine negative Zahl stehen.\n- **C:** ein Sattel. Dafür bräuchte man reelle Eigenwerte mit verschiedenem Vorzeichen, also $\\det A<0$.\n- **E:** geschlossene Bahnen, ein Zentrum. Dafür müsste der Realteil 0 sein, also die Spur 0.\n\nTempo-Tipp: Erst die Sorte (dreht es sich?), dann innen oder außen, zuletzt der Drehsinn. Nach zwei Schritten sind meist nur noch zwei Bilder übrig."
       },
       {
        "titel": "c) Drehsinn umkehren",
-       "text": "Vertauschst du das Vorzeichen bei **beiden** Einträgen neben der Diagonalen, bleiben Spur 2 und Determinante 5 gleich, also auch die Eigenwerte. Links unten steht dann $-1$:\n\n$$\\begin{pmatrix}2&5\\\\-1&0\\end{pmatrix}$$\n\nNur ein Vorzeichen zu ändern geht nicht: Dann wird die Determinante $-5$, und es entsteht ein Sattel."
+       "text": "Drehst du das Vorzeichen bei **beiden** Einträgen neben der Diagonalen um, bleiben Spur 2 und Determinante 5 gleich, also auch die Eigenwerte. Links unten steht dann $-1$:\n\n$$\\begin{pmatrix}2&5\\\\-1&0\\end{pmatrix}$$\n\nNur ein Vorzeichen zu ändern geht nicht: Dann wird die Determinante $-5$, und es entsteht ein Sattel."
       },
       {
        "titel": "Punkte und typische Fehler",

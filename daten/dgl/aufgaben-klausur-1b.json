@@ -940,7 +940,7 @@
       },
       {
        "titel": "a) Integrieren, aber nur für α ≠ −2",
-       "text": "$$C(t)=\\frac{1}{\\alpha+2}\\,e^{(\\alpha+2)t}+C$$\n\nHier wird durch $\\alpha+2$ geteilt. **Genau deshalb** steht in der Aufgabe $\\alpha\\neq-2$.\n\n$$x(t)=\\frac{e^{(\\alpha+2)t}}{\\alpha+2}\\,e^{-2t}+C\\,e^{-2t}=\\frac{e^{\\alpha t}}{\\alpha+2}+C\\,e^{-2t}$$\n\n$x(0)=0$ gibt $C=-\\frac1{\\alpha+2}$:\n\n$$x(t)=\\frac{e^{\\alpha t}-e^{-2t}}{\\alpha+2}$$"
+       "text": "$$C(t)=\\frac{1}{\\alpha+2}\\,e^{(\\alpha+2)t}+C$$\n\nHier wird durch $\\alpha+2$ geteilt. **Genau deshalb** steht in der Aufgabe $\\alpha\\neq-2$.\n\n$$\\begin{aligned}x(t)&=\\frac{e^{(\\alpha+2)t}}{\\alpha+2}\\,e^{-2t}+C\\,e^{-2t}\\\\&=\\frac{e^{\\alpha t}}{\\alpha+2}+C\\,e^{-2t}\\end{aligned}$$\n\n$x(0)=0$ gibt $C=-\\frac1{\\alpha+2}$:\n\n$$x(t)=\\frac{e^{\\alpha t}-e^{-2t}}{\\alpha+2}$$"
       },
       {
        "titel": "b) Der Sonderfall",
@@ -1348,7 +1348,7 @@
     {
      "stufe": 2,
      "spielart": "Konstante Matrix 3·I: kein t trotz doppelt",
-     "aufgabe": "Gegeben sind\n\n$$\\vec x\\,'=\\begin{pmatrix}3&0\\\\0&3\\end{pmatrix}\\vec x,\\qquad \\vec x_1=e^{3t}\\begin{pmatrix}1\\\\2\\end{pmatrix},\\quad \\vec x_2=e^{3t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}.$$\n\na) Zeige, dass $\\vec x_1$ und $\\vec x_2$ ein Fundamentalsystem bilden. (3 P)\n\nb) $3$ ist doppelter Eigenwert. Warum taucht trotzdem kein Term mit $t\\,e^{3t}$ auf? (1 P)\n\nc) Löse das Anfangswertproblem mit $\\vec x(0)=\\begin{pmatrix}4\\\\-1\\end{pmatrix}$. (1 P)",
+     "aufgabe": "Gegeben sind das System\n\n$$\\vec x\\,'=\\begin{pmatrix}3&0\\\\0&3\\end{pmatrix}\\vec x$$\n\nund die Funktionen\n\n$$\\vec x_1=e^{3t}\\begin{pmatrix}1\\\\2\\end{pmatrix},\\qquad \\vec x_2=e^{3t}\\begin{pmatrix}1\\\\-1\\end{pmatrix}.$$\n\na) Zeige, dass $\\vec x_1$ und $\\vec x_2$ ein Fundamentalsystem bilden. (3 P)\n\nb) $3$ ist doppelter Eigenwert. Warum taucht trotzdem kein Term mit $t\\,e^{3t}$ auf? (1 P)\n\nc) Löse das Anfangswertproblem mit $\\vec x(0)=\\begin{pmatrix}4\\\\-1\\end{pmatrix}$. (1 P)",
      "ergebnis": "a) Einsetzen, $\\det W(t)=-3e^{6t}\\neq0$, zwei Lösungen bei Dimension 2\n\nb) Jeder Vektor ist Eigenvektor, es fehlt keiner.\n\nc) $\\vec x(t)=e^{3t}\\begin{pmatrix}4\\\\-1\\end{pmatrix}$",
      "loesung": [
       {
@@ -1357,7 +1357,7 @@
       },
       {
        "titel": "a) Lineare Unabhängigkeit und Anzahl",
-       "text": "$$\\det W(t)=\\det\\begin{pmatrix}e^{3t}&e^{3t}\\\\2e^{3t}&-e^{3t}\\end{pmatrix}=-e^{6t}-2e^{6t}=-3e^{6t}$$\n\nDas ist nie null. Es hätte auch gereicht, $t=0$ einzusetzen: $\\det W(0)=-3\\neq0$.\n\n**Satz zum Hinschreiben:** „Beide sind Lösungen (eingesetzt), sie sind linear unabhängig ($\\det W(0)\\neq0$), und es sind zwei bei Dimension 2. Also ein Fundamentalsystem.“"
+       "text": "$$\\begin{aligned}\\det W(t)&=\\det\\begin{pmatrix}e^{3t}&e^{3t}\\\\2e^{3t}&-e^{3t}\\end{pmatrix}\\\\&=-e^{6t}-2e^{6t}=-3e^{6t}\\end{aligned}$$\n\nDas ist nie null. Es hätte auch gereicht, $t=0$ einzusetzen: $\\det W(0)=-3\\neq0$.\n\n**Satz zum Hinschreiben:** „Beide sind Lösungen (eingesetzt), sie sind linear unabhängig ($\\det W(0)\\neq0$), und es sind zwei bei Dimension 2. Also ein Fundamentalsystem.“"
       },
       {
        "titel": "b) Warum kein Hauptvektor?",
@@ -1385,7 +1385,7 @@
       },
       {
        "titel": "a) Wronski-Determinante",
-       "text": "$$\\det W=\\det\\begin{pmatrix}e^{-t}&t\\,e^{-t}\\\\0&e^{-2t}\\end{pmatrix}=e^{-t}\\cdot e^{-2t}=e^{-3t}$$\n\nNie null, also linear unabhängig. Zwei unabhängige Lösungen bei Dimension 2: Fundamentalsystem."
+       "text": "$$\\begin{aligned}\\det W&=\\det\\begin{pmatrix}e^{-t}&t\\,e^{-t}\\\\0&e^{-2t}\\end{pmatrix}\\\\&=e^{-t}\\cdot e^{-2t}=e^{-3t}\\end{aligned}$$\n\nNie null, also linear unabhängig. Zwei unabhängige Lösungen bei Dimension 2: Fundamentalsystem."
       },
       {
        "titel": "b) Den falschen Kandidaten prüfen",
