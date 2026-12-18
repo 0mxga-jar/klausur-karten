@@ -23,14 +23,15 @@
   }
 
   /* ---------- Karten ---------- */
-  /* note: 0 falsch, 1 unsicher, 2 richtig. Eintrag: {s: Stufe, f: fällig am Tag, l: letzte Note, t: Zeit, n: Anzahl}
+  /* note: 0 falsch, 1 unsicher, 2 richtig. Eintrag: {s: Stufe, f: fällig am Tag, l: letzte Note, t: Zeit, n: Anzahl, e: Tag der ersten Bewertung}
      wdh: zweiter Durchgang derselben Karte in der Sitzung, ändert den Termin „morgen“ nicht mehr */
   function bewerte(alt, note, heute, jetzt, wdh) {
-    var s = alt ? alt.s : 0, n = (alt ? alt.n : 0) + 1;
-    if (note === 0) return { s: 0, f: heute + 1, l: 0, t: jetzt, n: n };
-    if (wdh) return { s: s, f: heute + 1, l: note, t: jetzt, n: n };
-    if (note === 1) return { s: s, f: heute + 2, l: 1, t: jetzt, n: n };
-    return { s: Math.min(s + 1, ABSTAND.length), f: heute + ABSTAND[Math.min(s, ABSTAND.length - 1)], l: 2, t: jetzt, n: n };
+    var s = alt ? alt.s : 0, r = { s: s, f: heute + 1, l: note, t: jetzt, n: (alt ? alt.n : 0) + 1, e: alt ? alt.e : heute };
+    if (note === 0) r.s = 0;
+    else if (wdh) return r;
+    else if (note === 1) r.f = heute + 2;
+    else { r.s = Math.min(s + 1, ABSTAND.length); r.f = heute + ABSTAND[Math.min(s, ABSTAND.length - 1)]; }
+    return r;
   }
   function istFaellig(p, heute) { return !!p && p.f <= heute; }
   function istFehler(p) { return !!p && p.l === 0; }
@@ -39,11 +40,13 @@
     for (var i = r.length - 1; i > 0; i--) { var j = Math.floor(z() * (i + 1)), t = r[i]; r[i] = r[j]; r[j] = t; }
     return r;
   }
-  function waehleKarten(ids, fort, modus, heute) {
+  /* Modus „faellig“: fällige Karten, dann die ersten neuFrei noch nie bewerteten in Deck-Reihenfolge */
+  function waehleKarten(ids, fort, modus, heute, neuFrei) {
     if (modus === "fehler") return ids.filter(function (id) { return istFehler(fort[id]); });
-    if (modus === "faellig") return ids.filter(function (id) { return istFaellig(fort[id], heute); });
+    if (modus === "faellig") return ids.filter(function (id) { return istFaellig(fort[id], heute); }).concat(ids.filter(function (id) { return !fort[id]; }).slice(0, neuFrei || 0));
     return ids;
   }
+  function neuAm(ids, fort, heute) { return ids.filter(function (id) { return fort[id] && fort[id].e === heute; }).length; }
   /* Bewertet die aktuelle Karte der Sitzung {reihe:[{id,w}], pos, log} und rückt weiter */
   function schritt(sitzung, fort, note, heute, jetzt) {
     var e = sitzung.reihe[sitzung.pos], alt = fort[e.id] || null, ein = -1;
@@ -73,23 +76,61 @@
     var da = stufen(typ);
     return (REIHENFOLGE[wunsch] || REIHENFOLGE[2]).filter(function (s) { return da.indexOf(s) >= 0; })[0];
   }
-  /* Erst ungesehene Varianten (zufällig), danach die am längsten zurückliegende; nie die eben gezeigte */
-  function ziehe(varianten, gesehen, ausser, zufall) {
-    var z = zufall || Math.random; gesehen = gesehen || {};
+  /* Reihenfolge: ungesehen mit neuer Spielart, sonst ungesehen (je zufällig), zuletzt nicht geschafft,
+     am längsten zurückliegend; nie die eben gezeigte. alle: Varianten des ganzen Typs (für gesehene Spielarten) */
+  function ziehe(varianten, gesehen, ausser, zufall, alle) {
+    var z = zufall || Math.random, arten = {}; gesehen = gesehen || {};
     var c = varianten.filter(function (v) { return v.key !== ausser; });
     if (!c.length) c = varianten;
-    var neu = c.filter(function (v) { return !gesehen[v.key]; });
+    (alle || varianten).forEach(function (v) { if (gesehen[v.key] && v.spielart) arten[v.spielart] = 1; });
+    var neu = c.filter(function (v) { return !gesehen[v.key]; }), neueArt = neu.filter(function (v) { return v.spielart && !arten[v.spielart]; });
+    if (neueArt.length) neu = neueArt;
     if (neu.length) return neu[Math.floor(z() * neu.length)];
-    return c.slice().sort(function (a, b) { return gesehen[a.key].t - gesehen[b.key].t; })[0];
+    return c.slice().sort(function (a, b) { var x = gesehen[a.key], y = gesehen[b.key]; return (y.r === 0) - (x.r === 0) || x.t - y.t; })[0];
   }
   function zieheVariante(typ, wunsch, gesehen, ausser, zufall) {
     var s = passendeStufe(typ, wunsch);
-    return ziehe(typ.varianten.filter(function (v) { return v.stufe === s; }), gesehen, ausser, zufall);
+    return ziehe(typ.varianten.filter(function (v) { return v.stufe === s; }), gesehen, ausser, zufall, typ.varianten);
   }
   function stand(typ, gesehen) {
-    var r = { alle: typ.varianten.length, gesehen: 0, geschafft: 0 };
-    typ.varianten.forEach(function (v) { var g = gesehen && gesehen[v.key]; if (g) { r.gesehen++; if (g.r === 1) r.geschafft++; } });
+    var r = { alle: typ.varianten.length, gesehen: 0, geschafft: 0, fehler: 0, arten: 0, artenGesehen: 0 }, arten = {};
+    typ.varianten.forEach(function (v) {
+      var g = gesehen && gesehen[v.key]; if (g) { r.gesehen++; if (g.r === 1) r.geschafft++; if (g.r === 0) r.fehler++; }
+      if (v.spielart) arten[v.spielart] = arten[v.spielart] || !!g;
+    });
+    Object.keys(arten).forEach(function (a) { r.arten++; if (arten[a]) r.artenGesehen++; });
     return r;
+  }
+  /* „Nur Fehler“: alle zuletzt nicht geschafften Varianten, älteste zuerst */
+  function fehlerAufgaben(typen, fortAuf) {
+    var aus = [];
+    typen.forEach(function (t) { var g = fortAuf[t.id]; if (g) t.varianten.forEach(function (v) { if (g[v.key] && g[v.key].r === 0) aus.push({ typ: t.id, key: v.key, t: g[v.key].t }); }); });
+    return aus.sort(function (a, b) { return a.t - b.t; });
+  }
+  /* Schwächen: Anteil der Fehler, leicht zur Mitte gezogen, damit 3 von 4 vor 1 von 1 steht */
+  function schlechteste(liste) { return liste.filter(function (x) { return x.fehl > 0; }).sort(function (a, b) { return (b.fehl + 1) / (b.n + 2) - (a.fehl + 1) / (a.n + 2) || b.fehl - a.fehl; }); }
+  function schwacheTypen(typen, fortAuf) {
+    return schlechteste(typen.map(function (t) { var s = stand(t, fortAuf[t.id]); return { typ: t, fehl: s.fehler, n: s.fehler + s.geschafft }; }));
+  }
+  function schwacheGruppen(decks, fort, aus) {
+    var m = {}, r = [];
+    decks.forEach(function (d) { d.karten.forEach(function (k) {
+      var p = fort[k.id], s = d.id + "\u0001" + (k.gruppe || ""); if (!p || aus[k.id]) return;
+      if (!m[s]) r.push(m[s] = { deck: d, gruppe: k.gruppe || "", falsch: 0, unsicher: 0, n: 0, ids: [] });
+      var g = m[s]; g.n++; if (p.l === 0) g.falsch++; if (p.l === 1) g.unsicher++; if (p.l < 2) g.ids.push(k.id);
+    }); });
+    r.forEach(function (g) { g.fehl = g.falsch + g.unsicher / 2; });
+    return schlechteste(r);
+  }
+  /* Lösungsschritte „a) …“, „b) …“ zu Teilaufgaben bündeln; Schritte ohne Buchstaben gehören zur laufenden Teilaufgabe */
+  function gliedere(loesung) {
+    var aus = [], teil = null;
+    (loesung || []).forEach(function (s) {
+      var m = /^\s*(?:Teil(?:aufgabe)?\s+)?\(?([a-l])\)\s*(?!und\b|bis\b)(\S[\s\S]*)$/i.exec(s.titel || ""), b = m ? m[1].toLowerCase() : null;
+      if (!teil || (b && b !== teil.teil)) aus.push(teil = { teil: b, schritte: [] });
+      teil.schritte.push({ titel: m ? m[2] : s.titel, text: s.text });
+    });
+    return aus;
   }
   /* Gemischt üben: zufällig aus der Hälfte der Typen, die am längsten nicht dran waren */
   function naechsterTyp(ids, fortAuf, ausser, zufall) {
@@ -118,7 +159,7 @@
       var vs = typ.varianten.filter(function (v) { return (slot.stufe || [passendeStufe(typ, 2)]).indexOf(v.stufe) >= 0; });
       if (!vs.length) vs = typ.varianten;
       var uebrig = vs.filter(function (v) { return !benutzt[typ.id + "|" + v.key]; });
-      var v = ziehe(uebrig.length ? uebrig : vs, fortAuf[typ.id], null, z); benutzt[typ.id + "|" + v.key] = 1;
+      var v = ziehe(uebrig.length ? uebrig : vs, fortAuf[typ.id], null, z, typ.varianten); benutzt[typ.id + "|" + v.key] = 1;
       return { typ: typ.id, key: v.key, punkte: slot.punkte };
     }).filter(Boolean);
   }
@@ -139,7 +180,8 @@
   }
 
   return { tagNr: tagNr, tagAusIso: tagAusIso, naechsterTermin: naechsterTermin, sortiereFaecher: sortiereFaecher, bewerte: bewerte,
-    istFaellig: istFaellig, istFehler: istFehler, mische: mische, waehleKarten: waehleKarten, schritt: schritt, zurueck: zurueck,
+    istFaellig: istFaellig, istFehler: istFehler, mische: mische, waehleKarten: waehleKarten, neuAm: neuAm, schritt: schritt, zurueck: zurueck,
     schluessel: schluessel, stufen: stufen, passendeStufe: passendeStufe, zieheVariante: zieheVariante, stand: stand,
+    fehlerAufgaben: fehlerAufgaben, schwacheTypen: schwacheTypen, schwacheGruppen: schwacheGruppen, gliedere: gliedere,
     naechsterTyp: naechsterTyp, zieheTest: zieheTest, gleicheMenge: gleicheMenge, vereinige: vereinige };
 });

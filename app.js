@@ -14,124 +14,104 @@
     karten: lade("karten", {}),     // Karten-ID -> {s,f,l,t,n}
     aufgaben: lade("aufgaben", {}), // Typ-ID -> {Schlüssel der Variante: {t, r}}; r: 1 geschafft, 0 nicht, null nur gesehen
     verlauf: lade("verlauf", []),   // Probetests
-    einst: lade("einst", {}),       // je Fach: Decks, ausgeschaltete Karten, Modus, Stufe, angekreuzte Typen
-    sitzung: lade("sitzung", {}),   // je Fach: laufender Kartenstapel
-    uebung: lade("uebung", {}),     // offene Aufgabe je Typ bzw. „mix:<fach>“
+    einst: lade("einst", {}),       // je Fach: Decks, ausgeschaltete Karten, Modus, Stufe, angekreuzte Typen, neue Karten pro Tag
+    sitzung: lade("sitzung", {}),   // je Fach: laufender Kartenstapel; „<fach>/schwach“: Stapel aus „Schwächen“
+    uebung: lade("uebung", {}),     // offene Aufgabe: „typ:<id>“, „mix:<fach>“, „fehler:<fach>“
     lauf: lade("lauf", null),       // laufender Probetest
     meldung: ""
   };
   function einst(f) {
     var e = S.einst[f] || (S.einst[f] = {});
     e.decks = e.decks || {}; e.aus = e.aus || {}; e.typen = e.typen || {};
-    e.modus = e.modus || "alle"; if (e.mischen === undefined) e.mischen = true; e.stufe = e.stufe || 2;
+    e.auf = e.auf || {}; if (e.neu === undefined) e.neu = 20; if (e.mischen === undefined) e.mischen = true; e.stufe = e.stufe || 2;
     return e;
   }
 
   /* ========== 2 Inhalte laden ==========
-     daten/index.json nennt jede Datei mit Hash. Dateien liegen im Cache „kk-daten“ unter daten/<datei>?h=<hash>.
-     Start: gespeicherter Stand sofort, danach im Hintergrund Geändertes nachladen. */
-  var D = { faecher: [], fach: {}, typ: {}, karte: {}, rezept: {}, bild: {}, stand: "", komplett: false, laedt: false, text: "" };
-  var INDEX = "daten/index.json";
+     daten/index.json nennt jede Datei mit Hash. Den Cache „kk-daten“ füllt der Service Worker im Hintergrund (sw.js, lade()).
+     Hier: Start mit dem gespeicherten Index, JSON je Fach erst beim Öffnen des Fachs lesen, Bilder erst bei Anzeige. */
+  var D = { idx: null, faecher: [], fach: {}, typ: {}, karte: {}, rezept: {}, bild: {}, stand: "", komplett: false, laedt: false, prozent: 0, fehlt: 0, netz: true };
+  var INDEX = "daten/index.json", neuerIndex = null, unterwegs = {};
   var speicher = window.caches ? caches.open("kk-daten").catch(function () { return null; }) : Promise.resolve(null);
   function adresse(e) { return "daten/" + e.datei + "?h=" + e.hash; }
-  function pruefsumme(buf) {
-    if (!window.crypto || !crypto.subtle) return Promise.resolve(null);
-    return crypto.subtle.digest("SHA-256", buf).then(function (h) {
-      return Array.prototype.map.call(new Uint8Array(h), function (b) { return (b + 256).toString(16).slice(1); }).join("").slice(0, 12);
-    });
+  function alsJson(r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }
+  function liesJson(e) {
+    return speicher.then(function (c) { return c ? c.match(adresse(e)) : null; }).then(function (r) { return r || fetch(adresse(e)); }).then(alsJson).catch(function () { return null; });
   }
-  function holeDatei(c, e) {
-    return (c ? c.match(adresse(e)) : Promise.resolve(null)).then(function (da) {
-      if (da) return;
-      return fetch(adresse(e), { cache: c ? "reload" : "default" }).then(function (r) {
-        if (!r.ok) throw new Error(e.datei + ": HTTP " + r.status);
-        return r.arrayBuffer().then(function (buf) {
-          return pruefsumme(buf).then(function (h) {
-            if (h && h !== e.hash) throw new Error(e.datei + ": noch alter Stand auf dem Server");
-            var typ = /\.svg$/.test(e.datei) ? "image/svg+xml" : /\.json$/.test(e.datei) ? "application/json" : r.headers.get("Content-Type") || "";
-            if (c) return c.put(adresse(e), new Response(buf, { headers: { "Content-Type": typ } }));
-          });
-        });
-      });
-    });
-  }
-  function liesJson(c, e) {
-    return (c ? c.match(adresse(e)) : Promise.resolve(null)).then(function (r) { return r || fetch(adresse(e)); })
-      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function (j) { return { e: e, j: j }; }).catch(function () { return null; });
-  }
+  function gespeicherterIndex() { return speicher.then(function (c) { return c ? c.match(INDEX) : null; }).then(function (r) { return r ? r.json() : null; }).catch(function () { return null; }); }
   function nachReihenfolge(a, b) { return (a.reihenfolge || 99) - (b.reihenfolge || 99) || (a.id < b.id ? -1 : 1); }
 
-  /* Aus den Dateien die Nachschlagetabellen bauen */
-  function baueDaten(idx, teile) {
-    var N = { faecher: [], fach: {}, typ: {}, karte: {}, rezept: {}, bild: {} };
-    (idx.bilder || []).forEach(function (b) { N.bild[b.datei] = b.hash; });
-    teile.forEach(function (x) { if (x && x.j.faecher) N.faecher = x.j.faecher; });
-    N.faecher.forEach(function (f) { N.fach[f.id] = { karten: [], aufgaben: [], rezepte: [], tests: [], weglassen: [] }; });
-    teile.forEach(function (x) {
-      var j = x && x.j, f = x && x.e.fach, F = N.fach[f];
-      if (!F || !F[j.art]) return;
+  function uebernimm(idx) {
+    return liesJson(idx.dateien.filter(function (e) { return e.art === "faecher"; })[0]).then(function (j) {
+      if (!j) throw new Error("Fächerliste fehlt");
+      D.idx = idx; D.faecher = j.faecher; D.stand = idx.stand || ""; D.komplett = !!idx.komplett;
+      D.fach = {}; D.typ = {}; D.karte = {}; D.rezept = {}; D.bild = {};
+      (idx.bilder || []).forEach(function (b) { D.bild[b.datei] = b; });
+    });
+  }
+  function ladeFach(f) {
+    if (D.fach[f]) return Promise.resolve();
+    if (unterwegs[f]) return unterwegs[f];
+    var idx = D.idx;
+    return (unterwegs[f] = Promise.all(idx.dateien.filter(function (e) { return e.fach === f; }).map(liesJson)).then(function (teile) {
+      delete unterwegs[f];
+      if (D.idx !== idx) return ladeFach(f);
+      baueFach(f, teile);
+    }));
+  }
+  /* Aus den Dateien eines Fachs die Nachschlagetabellen bauen */
+  function baueFach(f, teile) {
+    var F = D.fach[f] = { karten: [], aufgaben: [], rezepte: [], tests: [], weglassen: [], fehlt: 0 };
+    teile.forEach(function (j) {
+      if (!j) { F.fehlt++; return; }
+      if (!Array.isArray(F[j.art])) return;
       F[j.art].push(j);
-      if (j.art === "karten") { j.karten = j.karten || []; j.karten.forEach(function (k) { k.deck = j.id; k.fach = f; N.karte[k.id] = k; }); }
-      if (j.art === "rezepte") { j.rezepte = j.rezepte || []; j.rezepte.forEach(function (r) { r.fach = f; N.rezept[r.id] = r; }); }
+      if (j.art === "karten") { j.karten = j.karten || []; j.karten.forEach(function (k) { k.deck = j.id; k.fehlerTitel = j.fehlerTitel || "Typische Fehler"; D.karte[k.id] = k; }); }
+      if (j.art === "rezepte") { j.rezepte = j.rezepte || []; j.rezepte.forEach(function (r) { D.rezept[r.id] = r; }); }
       if (j.art === "aufgaben") {
         j.typen = (j.typen || []).filter(function (t) { return t.varianten && t.varianten.length; });
-        j.typen.forEach(function (t) { t.fach = f; t.datei = j.id; t.varianten.forEach(function (v) { v.key = L.schluessel(v); }); N.typ[t.id] = t; });
+        j.typen.forEach(function (t) { t.varianten.forEach(function (v) { v.key = L.schluessel(v); }); D.typ[t.id] = t; });
       }
     });
-    Object.keys(N.fach).forEach(function (f) { Object.keys(N.fach[f]).forEach(function (a) { N.fach[f][a].sort(nachReihenfolge); }); });
-    ["faecher", "fach", "typ", "karte", "rezept", "bild"].forEach(function (k) { D[k] = N[k]; });
-    D.stand = idx.stand || ""; D.version = idx.version;
+    ["karten", "aufgaben", "rezepte", "tests", "weglassen"].forEach(function (a) { F[a].sort(nachReihenfolge); });
   }
-  function ladeAus(c, idx) {
-    return Promise.all(idx.dateien.map(function (e) { return liesJson(c, e); })).then(function (teile) { baueDaten(idx, teile); });
+  function vergissUnvollstaendige() { Object.keys(D.fach).forEach(function (f) { if (D.fach[f].fehlt) delete D.fach[f]; }); }
+
+  /* ----- Gespräch mit dem Service Worker ----- */
+  var zuletztGehoert = 0, zuletztGeprueft = 0;
+  function stosseAn() {
+    if (!("serviceWorker" in navigator)) return;
+    navigator.serviceWorker.ready.then(function (r) {
+      if (!r.active) return;
+      zuletztGehoert = zuletztGeprueft = Date.now();
+      if (!D.komplett) { D.laedt = true; zeigeStatus(); if (r.sync) r.sync.register("lade").catch(function () {}); }
+      r.active.postMessage("lade");
+    });
   }
-  function ladeGespeichert() {
-    return speicher.then(function (c) {
-      return c ? c.match(INDEX).then(function (r) { return r ? r.json() : null; }).then(function (idx) {
-        if (!idx) return null;
-        return ladeAus(c, idx).then(function () { D.komplett = !!idx.komplett; return idx; });
-      }) : null;
-    }).catch(function () { return null; });
+  function nachricht(m) {
+    if (!m || !m.art) return;
+    zuletztGehoert = Date.now();
+    if (m.art === "stand") { D.laedt = true; D.prozent = m.prozent; zeigeStatus(); }
+    if (m.art !== "fertig") return;
+    D.laedt = false; D.fehlt = m.fehlt || 0; D.netz = m.netz !== false; zeigeStatus();
+    if (m.komplett) gespeicherterIndex().then(function (idx) {
+      if (!idx || !idx.komplett) return;
+      if (D.idx && D.idx.version === idx.version) { // nur der Rest ist dazugekommen
+        var war = D.komplett; D.komplett = true; zeigeStatus(); if (war) return;
+        vergissUnvollstaendige();
+      } else neuerIndex = idx;
+      if (!beschaeftigt()) zeige(true);
+    });
   }
-  function aktualisiere(alt) {
-    if (D.laedt) return Promise.resolve();
-    D.laedt = true; D.text = ""; zeigeStatus();
-    return speicher.then(function (c) {
-      return fetch(INDEX, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (idx) {
-        var liste = idx.dateien.concat(idx.bilder || []), fertig = 0, fehlt = [], i = 0;
-        function arbeiter() {
-          if (i >= liste.length) return Promise.resolve();
-          var e = liste[i++];
-          return holeDatei(c, e).catch(function (err) { fehlt.push(err.message || e.datei); }).then(function () {
-            fertig++; D.text = "Lädt " + fertig + " von " + liste.length; zeigeStatus(); return arbeiter();
-          });
-        }
-        return Promise.all([1, 2, 3, 4, 5, 6].map(arbeiter)).then(function () {
-          D.text = fehlt.length ? fehlt.length + (fehlt.length === 1 ? " Datei fehlt" : " Dateien fehlen") + " noch, nächster Versuch beim nächsten Öffnen" : "";
-          // Unvollständig geladen: alten vollständigen Stand behalten
-          if (fehlt.length && alt && alt.komplett) return;
-          idx.komplett = !fehlt.length;
-          var neu = !alt || alt.version !== idx.version || !alt.komplett;
-          return (c ? c.put(INDEX, new Response(JSON.stringify(idx), { headers: { "Content-Type": "application/json" } })) : Promise.resolve()).then(function () {
-            if (c && idx.komplett) return raeumeAuf(c, liste);
-          }).then(function () { return neu ? ladeAus(c, idx) : null; }).then(function () {
-            D.komplett = idx.komplett && !!c;
-            if (neu) { D.laedt = false; if (!beschaeftigt()) zeige(true); }
-          });
-        });
-      });
-    }).catch(function () {
-      if (!D.faecher.length) D.text = "Beim ersten Öffnen braucht die App eine Internetverbindung.";
-    }).then(function () { D.laedt = false; zeigeStatus(); if (!D.faecher.length) zeige(true); });
+  /* Läuft gerade Karte, Aufgabe oder Test? Dann die Inhalte nicht unter den Fingern austauschen. */
+  function beschaeftigt() { var m = /^#\/([^/]+)\/(lernen|aufgabe|gemischt|fehler|testlauf)(\/|$)/.exec(location.hash); return !!m && !!D.fach[m[1]] && !D.fach[m[1]].fehlt; }
+  function starte() {
+    D.text = "";
+    return gespeicherterIndex().then(function (idx) { if (!idx) throw new Error("noch nichts da"); return uebernimm(idx); })
+      .catch(function () { return fetch(INDEX, { cache: "no-store" }).then(alsJson).then(function (idx) { idx.komplett = false; return uebernimm(idx); }); })
+      .catch(function () { D.text = "Beim ersten Öffnen braucht die App eine Internetverbindung."; })
+      .then(function () { zeige(); stosseAn(); });
   }
-  function raeumeAuf(c, liste) {
-    var gut = {}; liste.forEach(function (e) { gut[new URL(adresse(e), location.href).href] = 1; });
-    gut[new URL(INDEX, location.href).href] = 1;
-    return c.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return !gut[k.url]; }).map(function (k) { return c.delete(k); })); });
-  }
-  /* Läuft gerade Karte, Aufgabe oder Test? Dann die Ansicht nicht unter den Fingern austauschen. */
-  function beschaeftigt() { return /\/(lernen|aufgabe|gemischt|testlauf)(\/|$)/.test(location.hash); }
 
   /* ========== 3 Hilfen ========== */
   function h(tag, attr) {
@@ -151,10 +131,13 @@
     return e;
   }
   function optionen(fach) {
-    return { katex: window.katex, bild: function (p) { var d = fach + "/" + p; return "daten/" + d + (D.bild[d] ? "?h=" + D.bild[d] : ""); } };
+    function eintrag(p) { return D.bild[fach + "/" + p]; }
+    return { katex: window.katex, bild: function (p) { var e = eintrag(p); return e ? adresse(e) : "daten/" + fach + "/" + p; }, mass: function (p) { return (eintrag(p) || {}).v; } };
   }
   function md(text, fach, klasse) { return h("div", { "class": "text " + (klasse || ""), html: T.rendere(text, optionen(fach)) }); }
   function zeile(text, fach, tag, klasse) { return h(tag || "span", { "class": klasse, html: T.rendereZeile(text, optionen(fach)) }); }
+  /* Graue Info-Zeile: „·“ und „4 P“ nie allein in die nächste Zeile rutschen lassen */
+  function info(text, fach, tag, klasse) { return text ? zeile(text.replace(/ · /g, "\u00a0· ").replace(/(\d) P(?![\wäöü])/g, "$1\u00a0P"), fach, tag || "span", klasse || "neben") : null; }
   function knopf(text, fn, klasse, attr) { return h("button", Object.assign({ type: "button", "class": klasse, onclick: fn }, attr || {}), text); }
   function reihe() { return h("div", { "class": "reihe" }, Array.prototype.slice.call(arguments)); }
   function kopf(links, mitte, rechts) {
@@ -191,8 +174,31 @@
     var i = h("input", { type: "search", placeholder: "Suchen", "aria-label": "Suchen", autocomplete: "off", oninput: function () { fn(i.value.trim().toLowerCase()); } });
     return i;
   }
+  /* Einzeilig, was einzeilig geht: Überschriften (bis 18 px) und Knopfreihen (bis 80 %) etwas verkleinern.
+     Alle Knöpfe einer Reihe bekommen dieselbe Größe. Erst alles messen, dann alles setzen. */
+  function textbreite(e) { var g = document.createRange(); g.selectNodeContents(e); return g.getBoundingClientRect().width; }
+  function passeZeilenAn(w) {
+    var titel = w.querySelectorAll("h1"), reihen = w.querySelectorAll(".reihe, .leiste, .segment"), setzen = [];
+    titel.forEach(function (t) { t.style.fontSize = ""; }); reihen.forEach(function (x) { x.style.removeProperty("--kf"); });
+    w.classList.add("messen");
+    titel.forEach(function (t) {
+      var p = t.clientWidth / (textbreite(t) + 1), g = parseFloat(getComputedStyle(t).fontSize) * p;
+      if (p < 1 && g >= 18) setzen.push(function () { t.style.fontSize = Math.floor(g * 10) / 10 + "px"; });
+    });
+    reihen.forEach(function (x) {
+      var p = 1;
+      Array.prototype.forEach.call(x.children, function (k) {
+        if (!/^(BUTTON|A)$/.test(k.tagName) || !k.clientWidth) return;
+        var st = getComputedStyle(k); p = Math.min(p, (k.clientWidth - parseFloat(st.paddingLeft) - parseFloat(st.paddingRight)) / (textbreite(k) + 1));
+      });
+      if (p < 1 && p >= 0.8) setzen.push(function () { x.style.setProperty("--kf", Math.floor(p * 100) / 100); });
+    });
+    w.classList.remove("messen");
+    setzen.forEach(function (f) { f(); });
+  }
   /* Breite Formeln: erst bis 80 % verkleinern, danach im eigenen Kasten scrollen */
   function passeAn(w) {
+    passeZeilenAn(w || app);
     (w || app).querySelectorAll(".fd, .fi").forEach(function (f) {
       var k = f.firstChild; if (!k || !f.parentNode.clientWidth) return;
       if (f.className.indexOf("fi") === 0) {
@@ -208,6 +214,8 @@
     });
     // Grauer Rand nur dort, wo es wirklich weitergeht
     (w || app).querySelectorAll(".fd, .fi.breit, .tabelle").forEach(function (k) { k.classList.toggle("weiter", k.scrollWidth > k.clientWidth + 1); });
+    // Breite Tabelle: erste Spalte bleibt beim Schieben stehen, wenn sie höchstens den halben Kasten braucht
+    (w || app).querySelectorAll(".tabelle").forEach(function (k) { var z = k.querySelector("tr > *"); k.classList.toggle("fix", k.classList.contains("weiter") && !!z && z.offsetWidth <= k.clientWidth / 2); });
   }
 
   /* ========== 4 Ansichten ========== */
@@ -227,13 +235,19 @@
   /* Bleibt dieselbe Adresse, zeichnet die Ansicht neu (bleibeOben=false behält die Rollposition) */
   function zeige(bleibe) {
     clearInterval(uhr); uhr = null; tasten = null;
+    if (neuerIndex && !beschaeftigt()) { var idx = neuerIndex; neuerIndex = null; uebernimm(idx).catch(function () {}).then(function () { zeige(true); }); return; }
     var hash = location.hash || "#/", teile = hash.slice(2).split("/").map(decodeURIComponent).filter(Boolean);
     var y = window.scrollY;
+    if (teile[0] && fachVon(teile[0]) && !D.fach[teile[0]]) {
+      var warten = setTimeout(function () { setze(kopf(zurKnopf("Fächer", "#/")), h("p", { "class": "grau" }, "Lädt …")); }, 250);
+      ladeFach(teile[0]).then(function () { clearTimeout(warten); if ((location.hash || "#/") === hash) zeige(bleibe); });
+      return;
+    }
     if (letzte !== hash) offen = false;
     if (letzte !== null && letzte !== hash) rollen[letzte] = rollen["y"] || 0;
     var f = teile[0] && fachVon(teile[0]), ansicht = f && (teile[1] ? ANSICHTEN[teile[1]] : zeigeFach);
     if (!teile.length || !f || !ansicht) { zeigeStart(); document.title = "Klausur-Karten"; }
-    else { ansicht(f.id, teile[2], f); document.title = f.kurz + " · Klausur-Karten"; }
+    else { ansicht(f.id, teile.slice(2).join("/"), f); document.title = f.kurz + " · Klausur-Karten"; }
     window.scrollTo(0, bleibe ? y : (!vorwaerts && letzte !== hash && rollen[hash]) || 0);
     letzte = hash; vorwaerts = false;
   }
@@ -242,19 +256,21 @@
   /* ----- Start ----- */
   function zeigeStart() {
     if (neuLaden) { neuLaden = false; location.reload(); return; }
-    var heute = L.tagNr();
-    var listeF = L.sortiereFaecher(D.faecher, heute).map(function (x) {
-      return h("a", { "class": "zeile hoch", href: "#/" + x.f.id },
-        h("span", { "class": "haupt" }, h("span", { "class": "titel" }, x.f.name),
-          h("span", { "class": "neben" }, x.t ? x.t.was + " · " + datum(x.t.datum) : "Alle Termine vorbei")),
-        h("span", { "class": "rand" }, x.t ? inTagen(x.t.tage) : ""));
+    vergissUnvollstaendige();
+    var nachTermin = L.sortiereFaecher(D.faecher, L.tagNr()).map(function (x) { return x.f; });
+    var listeF = nachTermin.filter(function (f) { return !f.klein; }).map(function (f) {
+      return h("a", { "class": "zeile hoch", href: "#/" + f.id }, h("span", { "class": "haupt" }, h("span", { "class": "titel" }, f.name)), h("span", { "class": "pfeil" }, "›"));
     });
+    // Kleine Bereiche (nur Karten, keine Termine) stehen unauffällig ganz unten
+    var kleine = nachTermin.filter(function (f) { return f.klein && D.idx.dateien.some(function (e) { return e.fach === f.id; }); });
     var datei = h("input", { type: "file", accept: ".json,application/json", hidden: true, onchange: function () { if (datei.files[0]) ladeFortschritt(datei.files[0]); } });
     setze(h("header", { "class": "kopf" }, h("h1", {}, "Klausur-Karten")),
-      listeF.length ? h("nav", { "class": "liste" }, listeF) : h("p", { "class": "grau" }, D.laedt ? "Inhalte werden geladen …" : D.text || "Keine Inhalte gefunden."),
-      !listeF.length && !D.laedt && reihe(knopf("Erneut versuchen", function () { aktualisiere(null); })),
+      S.lauf && fachVon(S.lauf.fach) && reihe(knopf(S.lauf.fertig ? "Auswertung fortsetzen" : "Probetest fortsetzen", function () { geh("#/" + S.lauf.fach + "/testlauf"); }, "primaer")),
+      listeF.length ? h("nav", { "class": "liste" }, listeF) : h("p", { "class": "grau" }, D.text || "Inhalte werden geladen …"),
+      !listeF.length && !!D.text && reihe(knopf("Erneut versuchen", starte)),
       h("footer", {}, reihe(knopf("Fortschritt sichern", sichereFortschritt), knopf("Fortschritt laden", function () { datei.click(); })), datei,
-        h("p", { id: "meldung", "class": "neben", role: "status" }, S.meldung), h("p", { id: "status", "class": "neben", role: "status" })));
+        h("p", { id: "meldung", "class": "neben", role: "status" }, S.meldung), h("p", { id: "status", "class": "neben", role: "status" }),
+        kleine.map(function (f) { return h("p", {}, h("a", { "class": "klein", href: "#/" + f.id + "/karten" }, f.name)); })));
     S.meldung = "";
     zeigeStatus();
   }
@@ -263,9 +279,10 @@
     var s = document.getElementById("status"); if (!s) return;
     var t = [];
     if (D.stand) t.push("Stand: " + datum(D.stand));
-    if (D.laedt && D.text) t.push(D.text);
+    if (D.laedt) t.push("Lade Inhalte …" + (D.prozent ? " " + D.prozent + " %" : ""));
     else if (D.komplett && huelleBereit) t.push("offline bereit");
-    if (!D.laedt && D.text && D.faecher.length) t.push(D.text);
+    else if (D.idx && D.fehlt) t.push(mehr(D.fehlt, "Datei fehlt", "Dateien fehlen") + " noch");
+    else if (D.idx && !D.netz) t.push("Laden geht mit Internet weiter");
     s.textContent = t.join(" · ");
   }
   function sichereFortschritt() {
@@ -288,13 +305,16 @@
   function melde(t) { var m = document.getElementById("meldung"); if (m) m.textContent = t; }
 
   /* ----- Fach ----- */
+  function kartenVon(f) { return [].concat.apply([], D.fach[f].karten.map(function (d) { return d.karten; })); }
+  function schwaechen(f) { return { typen: L.schwacheTypen(typenVon(f), S.aufgaben), gruppen: L.schwacheGruppen(D.fach[f].karten, S.karten, einst(f).aus) }; }
   function zeigeFach(f, _, F) {
+    if (F.klein) { location.replace("#/" + f + "/karten"); return; }
     var d = D.fach[f], heute = L.tagNr(), bereiche = [];
-    var karten = [].concat.apply([], d.karten.map(function (k) { return k.karten; })), typen = typenVon(f), rez = rezepteVon(f), tests = testsVon(f);
+    var karten = kartenVon(f), typen = typenVon(f), rez = rezepteVon(f), tests = testsVon(f), schwach = schwaechen(f), anzahl = schwach.typen.length + schwach.gruppen.length;
     function bereich(name, ziel, text) { bereiche.push(h("a", { "class": "zeile hoch", href: "#/" + f + "/" + ziel }, h("span", { "class": "haupt" }, h("span", { "class": "titel" }, name), h("span", { "class": "neben" }, text)), h("span", { "class": "pfeil" }, "›"))); }
     if (karten.length) {
-      var fl = karten.filter(function (k) { return L.istFaellig(S.karten[k.id], heute); }).length;
-      bereich("Karten", "karten", mehr(karten.length, "Karte", "Karten") + (fl ? " · " + fl + " fällig" : ""));
+      var z = faelligText(f, heute);
+      bereich("Karten", "karten", mehr(karten.length, "Karte", "Karten") + (z ? " · " + z : ""));
     }
     if (typen.length) {
       var g = typen.filter(function (t) { return L.stand(t, S.aufgaben[t.id]).geschafft > 0; }).length;
@@ -302,13 +322,28 @@
     }
     if (rez.length) bereich("Rezepte", "rezepte", mehr(rez.length, "Rezept", "Rezepte") + " zum Nachschlagen");
     if (tests.length) bereich("Probetest", "tests", S.lauf && S.lauf.fach === f ? "läuft gerade" : mehr(tests.length, "Test", "Tests") + " auf Zeit");
-    setze(kopf(zurKnopf("Fächer", "#/")), h("h1", {}, F.name),
-      h("dl", { "class": "termine" }, (F.termine || []).map(function (t) {
+    if (anzahl) bereich("Schwächen", "schwaechen", [schwach.typen.length && mehr(schwach.typen.length, "Aufgabentyp", "Aufgabentypen"), schwach.gruppen.length && mehr(schwach.gruppen.length, "Kartengruppe", "Kartengruppen")].filter(Boolean).join(" · "));
+    setze(h("div", { "class": "fuellt" }, kopf(zurKnopf("Fächer", "#/")), h("h1", {}, F.name),
+      bereiche.length ? h("nav", { "class": "liste" }, bereiche) : h("p", { "class": "leer" }, d.fehlt ? "" : "Kommt noch"),
+      d.fehlt > 0 && h("p", { "class": "neben" }, mehr(d.fehlt, "Datei fehlt", "Dateien fehlen") + " noch und " + (d.fehlt === 1 ? "wird" : "werden") + " mit Internet nachgeladen."),
+      d.weglassen.length > 0 && h("p", {}, h("a", { href: "#/" + f + "/weglassen" }, "Kannst du weglassen"))),
+      h("footer", { "class": "termine neben" }, (F.termine || []).slice().sort(function (a, b) { return a.datum < b.datum ? -1 : 1; }).map(function (t) {
         var n = L.tagAusIso(t.datum) - heute;
-        return h("div", { "class": t.optional ? "optional" : "" }, h("dt", {}, t.was), h("dd", {}, datum(t.datum)), h("dd", {}, n < 0 ? "vorbei" : inTagen(n)));
-      })),
-      bereiche.length ? h("nav", { "class": "liste" }, bereiche) : h("p", { "class": "leer" }, "Kommt noch"),
-      d.weglassen.length > 0 && h("p", {}, h("a", { href: "#/" + f + "/weglassen" }, "Kannst du weglassen")));
+        return h("p", {}, [t.was, datum(t.datum), n < 0 ? "vorbei" : inTagen(n)].join(" · "));
+      })));
+  }
+  function zeigeSchwaechen(f, _, F) {
+    var x = schwaechen(f);
+    setze(kopf(zurKnopf(F.kurz, "#/" + f)), h("h1", {}, "Schwächen"), h("p", { "class": "neben" }, x.typen.length + x.gruppen.length ? "Schlechteste zuerst. Antippen zum Üben." : "Gerade gibt es keine."),
+      x.typen.length > 0 && h("section", {}, h("h2", {}, "Aufgaben"), h("nav", { "class": "liste eng" }, x.typen.slice(0, 12).map(function (s) {
+        return h("a", { "class": "zeile", href: "#/" + f + "/aufgabe/" + s.typ.id, onclick: function () { // Schon bewertete Aufgabe nicht noch einmal zeigen
+          var u = S.uebung["typ:" + s.typ.id]; if (u && u.note !== null) { delete S.uebung["typ:" + s.typ.id]; sichere("uebung"); }
+        } }, h("span", { "class": "haupt" }, zeile(s.typ.titel, f, "span", "typ"), h("span", { "class": "neben" }, s.fehl + " von " + s.n + " nicht geschafft")), h("span", { "class": "pfeil" }, "›"));
+      }))),
+      x.gruppen.length > 0 && h("section", {}, h("h2", {}, "Karten"), h("nav", { "class": "liste eng" }, x.gruppen.slice(0, 12).map(function (g) {
+        return h("a", { "class": "zeile", href: "#/" + f + "/lernen/schwach", onclick: function () { starteStapel(f + "/schwach", L.mische(g.ids)); } },
+          h("span", { "class": "haupt" }, h("span", { "class": "typ" }, g.gruppe || g.deck.name), h("span", { "class": "neben" }, [g.falsch && g.falsch + " falsch", g.unsicher && g.unsicher + " unsicher"].filter(Boolean).join(", ") + (g.gruppe ? "\u00a0· " + g.deck.name : ""))), h("span", { "class": "pfeil" }, "›"));
+      }))));
   }
   function zeigeWeglassen(f, _, F) {
     setze(kopf(zurKnopf(F.kurz, "#/" + f)), h("h1", {}, "Kannst du weglassen"),
@@ -326,48 +361,83 @@
     D.fach[f].karten.forEach(function (d) { if (deckAn(f, d)) d.karten.forEach(function (k) { if (!aus[k.id]) ids.push(k.id); }); });
     return ids;
   }
+  /* „Fällige“ ist Standard, sobald eine Karte bewertet ist. Eine andere Wahl gilt für den Tag. */
+  function modusVon(f) {
+    var w = einst(f).wahl, los = kartenVon(f).some(function (k) { return S.karten[k.id]; });
+    return w && w.t === L.tagNr() && w.los === los ? w.m : los ? "faellig" : "alle";
+  }
+  function setzeModus(f, m) { einst(f).wahl = { m: m, t: L.tagNr(), los: kartenVon(f).some(function (k) { return S.karten[k.id]; }) }; }
+  function neuHeute(f, heute) { return L.neuAm(kartenVon(f).map(function (k) { return k.id; }), S.karten, heute); }
+  function neuFrei(f, heute) { var n = einst(f).neu; return n ? Math.max(0, n - neuHeute(f, heute)) : Infinity; }
+  function waehle(f, modus, heute) { return L.waehleKarten(kartenIds(f), S.karten, modus, heute, neuFrei(f, heute)); }
+  function faelligText(f, heute, beide) {
+    var ids = waehle(f, "faellig", heute), neu = ids.filter(function (id) { return !S.karten[id]; }).length;
+    return [beide || ids.length - neu ? ids.length - neu + " fällig" : "", beide || neu ? neu + " neu" : ""].filter(Boolean).join(", ");
+  }
+  function starteStapel(schluessel, ids, modus) {
+    S.sitzung[schluessel] = { reihe: ids.map(function (id) { return { id: id }; }), pos: 0, log: [], modus: modus }; sichere("sitzung");
+  }
+  /* Ab 6 Decks: nach dem Teil vor dem Doppelpunkt gruppieren („Teil 1: Klausurfragen“) */
+  function deckGruppen(decks) {
+    var aus = [], m = {};
+    decks.forEach(function (d) {
+      var t = decks.length > 5 && /^([^:]{1,30}):\s*(.+)$/.exec(d.name), g = t ? t[1] : "";
+      if (!m[g]) aus.push(m[g] = { name: g, decks: [] });
+      m[g].decks.push({ d: d, name: t ? t[2] : d.name });
+    });
+    aus.forEach(function (g) { if (!g.name && aus.length > 1) g.name = "Weitere"; });
+    return aus;
+  }
   function zeigeKarten(f, _, F) {
-    var e = einst(f), heute = L.tagNr(), ids = kartenIds(f), s = S.sitzung[f];
-    function n(m) { return L.waehleKarten(ids, S.karten, m, heute).length; }
+    var e = einst(f), heute = L.tagNr(), ids = kartenIds(f), s = S.sitzung[f], modus = modusVon(f);
+    function n(m) { return waehle(f, m, heute).length; }
     function neu() { sichere("einst"); zeige(true); }
-    var anzahl = n(e.modus);
-    setze(kopf(zurKnopf(F.kurz, "#/" + f)), h("h1", {}, "Karten"),
+    function deckZeile(x) {
+      var d = x.d, fl = d.karten.filter(function (k) { return L.istFaellig(S.karten[k.id], heute); }).length, aus = d.karten.filter(function (k) { return e.aus[k.id]; }).length;
+      return h("div", { "class": "zeile" }, haken(deckAn(f, d), function (an) { e.decks[d.id] = an; neu(); }, null, "wahl"),
+        h("a", { "class": "oeffnen", href: "#/" + f + "/deck/" + d.id }, h("span", { "class": "haupt" }, h("span", { "class": "typ" }, x.name),
+          h("span", { "class": "neben" }, mehr(d.karten.length, "Karte", "Karten") + (aus ? " · " + aus + " aus" : "") + (fl ? " · " + fl + " fällig" : ""))), h("span", { "class": "pfeil" }, "›")));
+    }
+    var anzahl = n(modus), heuteNeu = neuHeute(f, heute), gruppen = deckGruppen(D.fach[f].karten);
+    setze(kopf(F.klein ? zurKnopf("Fächer", "#/") : zurKnopf(F.kurz, "#/" + f)), h("h1", {}, F.klein ? F.name : "Karten"),
       s && s.pos < s.reihe.length && reihe(knopf("Fortsetzen (" + (s.pos + 1) + " von " + s.reihe.length + ")", function () { geh("#/" + f + "/lernen"); }, "primaer")),
-      h("section", {}, h("h2", {}, "Decks"), D.fach[f].karten.map(function (d) {
-        var fl = d.karten.filter(function (k) { return L.istFaellig(S.karten[k.id], heute); }).length, aus = d.karten.filter(function (k) { return e.aus[k.id]; }).length;
-        return h("div", { "class": "zeile" }, haken(deckAn(f, d), function (an) { e.decks[d.id] = an; neu(); }, null, "wahl"),
-          h("a", { "class": "oeffnen", href: "#/" + f + "/deck/" + d.id }, h("span", { "class": "haupt" }, h("span", {}, d.name),
-            h("span", { "class": "neben" }, mehr(d.karten.length, "Karte", "Karten") + (aus ? " · " + aus + " aus" : "") + (fl ? " · " + fl + " fällig" : ""))), h("span", { "class": "pfeil" }, "›")));
+      h("section", {}, gruppen.length < 2 && h("h2", {}, "Decks"), gruppen.map(function (g) {
+        if (gruppen.length < 2) return g.decks.map(deckZeile);
+        return h("div", { "class": "block" }, h("div", { "class": "zeile kopfzeile" }, haken(g.decks.every(function (x) { return deckAn(f, x.d); }), function (an) {
+          g.decks.forEach(function (x) { e.decks[x.d.id] = an; }); neu();
+        }, null, "wahl"), h("h2", {}, g.name)), g.decks.map(deckZeile));
       })),
       h("section", {}, h("h2", {}, "Modus"),
-        segment("Modus", [["alle", "Alle", true, n("alle")], ["fehler", "Nur Fehler", true, n("fehler")], ["faellig", "Fällige", true, n("faellig")]], e.modus, function (m) { e.modus = m; neu(); }),
+        segment("Modus", [["alle", "Alle", true, n("alle")], ["fehler", "Nur Fehler", true, n("fehler")], ["faellig", "Fällige", true, n("faellig")]], modus, function (m) { setzeModus(f, m); neu(); }),
+        modus === "faellig" && [h("p", {}, faelligText(f, heute, true) + (heuteNeu ? " · heute schon " + heuteNeu + " neue" : "")),
+          h("h3", { "class": "abstand" }, "Neue Karten pro Tag"),
+          segment("Neue Karten pro Tag", [[10, "10"], [20, "20"], [30, "30"], [0, "alle"]], e.neu, function (x) { e.neu = x; neu(); })],
         haken(e.mischen, function (an) { e.mischen = an; sichere("einst"); }, "Mischen")),
       reihe(knopf("Start", function () {
-        var w = L.waehleKarten(kartenIds(f), S.karten, e.modus, heute); if (!w.length) return;
-        S.sitzung[f] = { reihe: (e.mischen ? L.mische(w) : w).map(function (id) { return { id: id }; }), pos: 0, log: [], modus: e.modus };
-        sichere("sitzung"); geh("#/" + f + "/lernen");
+        var w = waehle(f, modus, heute); if (!w.length) return;
+        starteStapel(f, e.mischen ? L.mische(w) : w, modus); geh("#/" + f + "/lernen");
       }, "primaer", { disabled: !anzahl })),
-      !anzahl && h("p", { "class": "neben" }, !ids.length ? "Kreuze mindestens ein Deck an." : e.modus === "faellig" ? "Heute ist nichts fällig. Neue Karten lernst du über „Alle“." : "Keine Karte zuletzt falsch beantwortet."));
+      !anzahl && h("p", { "class": "neben" }, !ids.length ? "Kreuze mindestens ein Deck an." : modus === "faellig" ? "Für heute bist du durch. Weiter üben kannst du über „Alle“." : "Keine Karte zuletzt falsch beantwortet."));
   }
 
   /* ----- Karten: Lernen ----- */
   function kartenRueckseite(k, f, nachfragen) {
-    return [md(k.antwort, f, "antwort"), liste("Muss drinstehen", k.pflicht, f), liste("Dafür gab es Abzug", k.fehler, f),
+    return [md(k.antwort, f, "antwort"), liste("Muss drinstehen", k.pflicht, f), liste(k.fehlerTitel, k.fehler, f),
       nachfragen && (k.nachfragen || []).length > 0 && h("section", { "class": "abschnitt" }, h("h3", {}, "Nachfragen"), k.nachfragen.map(function (n) {
         return h("details", {}, zeile(n.f, f, "summary"), md(n.a, f));
       }))];
   }
   var tasten = null, offen = false;
-  function zeigeLernen(f) {
-    var s = S.sitzung[f]; if (!s) { location.replace("#/" + f + "/karten"); return; }
+  function zeigeLernen(f, art) {
+    var ziel = "#/" + f + (art ? "/schwaechen" : "/karten"), s = S.sitzung[art ? f + "/" + art : f]; if (!s) { location.replace(ziel); return; }
     while (s.pos < s.reihe.length && !D.karte[s.reihe[s.pos].id]) s.reihe.splice(s.pos, 1); // Karte gibt es nicht mehr
-    var zur = zurKnopf("Übersicht", "#/" + f + "/karten"), vorige = knopf("‹ Vorige", function () {
+    var zur = zurKnopf("Übersicht", ziel), vorige = knopf("‹ Vorige", function () {
       if (L.zurueck(s, S.karten)) { sichere("karten"); sichere("sitzung"); offen = false; zeige(); }
     }, "", { disabled: !s.log.length });
     if (s.pos >= s.reihe.length) {
       var erst = s.log.filter(function (l) { return !l.w; }), z = [0, 1, 2].map(function (n) { return erst.filter(function (l) { return l.note === n; }).length; });
       setze(kopf(zur, "", vorige), h("h1", {}, "Stapel durch"), h("p", {}, z[2] + " richtig · " + z[1] + " unsicher · " + z[0] + " falsch"),
-        reihe(h("a", { "class": "knopf primaer", href: "#/" + f + "/karten", "data-zurueck": true }, "Zur Übersicht")));
+        reihe(h("a", { "class": "knopf primaer", href: ziel, "data-zurueck": true }, "Zur Übersicht")));
       return;
     }
     var e = s.reihe[s.pos], k = D.karte[e.id];
@@ -377,7 +447,7 @@
     }
     function auf() { if (offen) return; offen = true; zeichne(); }
     function zeichne() {
-      var frage = h("div", { "class": "frageblock", onclick: auf }, md(k.frage, f, "frage"), k.info && zeile(k.info, f, "p", "neben"));
+      var frage = h("div", { "class": "frageblock", onclick: auf }, md(k.frage, f, "frage"), info(k.info, f, "p", "neben"));
       setze(kopf(zur, (s.pos + 1) + " / " + s.reihe.length, vorige), h("article", {}, e.w && h("p", { "class": "neben" }, "Wiederholung"), frage,
         offen ? [kartenRueckseite(k, f, true)] : knopf("Tippen für Antwort", auf, "tippflaeche")),
         offen && h("div", { "class": "unten" }, reihe(knopf("Falsch", function () { bewerte(0); }), knopf("Unsicher", function () { bewerte(1); }), knopf("Richtig", function () { bewerte(2); }))),
@@ -425,43 +495,72 @@
     var d = D.fach[f].karten.filter(function (x) { return x.id === k.deck; })[0], i = d.karten.indexOf(k), e = einst(f);
     function nach(n) { return function () { vorwaerts = true; location.replace("#/" + f + "/karte/" + d.karten[i + n].id); }; }
     setze(kopf(zurKnopf("Deck", "#/" + f + "/deck/" + d.id), (i + 1) + " / " + d.karten.length),
-      h("article", {}, md(k.frage, f, "frage"), k.info && zeile(k.info, f, "p", "neben"), kartenRueckseite(k, f, true)),
+      h("article", {}, md(k.frage, f, "frage"), info(k.info, f, "p", "neben"), kartenRueckseite(k, f, true)),
       haken(!e.aus[id], function (an) { if (an) delete e.aus[id]; else e.aus[id] = 1; sichere("einst"); }, "Diese Karte abfragen"),
       reihe(knopf("‹ Vorige", nach(-1), "", { disabled: i === 0 }), knopf("Nächste ›", nach(1), "", { disabled: i === d.karten.length - 1 })));
   }
 
   /* ----- Aufgaben: Liste ----- */
+  function fehlerVon(f) { return L.fehlerAufgaben(typenVon(f), S.aufgaben); }
   function gewaehlteTypen(f) {
     var e = einst(f), alle = typenVon(f).map(function (t) { return t.id; }), w = alle.filter(function (id) { return e.typen[id]; });
     return w.length ? w : alle;
   }
+  var LANG = 15; // ab so vielen Typen: Suche und eingeklappte Gruppen
+  function nachGruppe(typen) {
+    var aus = [], m = {};
+    typen.forEach(function (t) { var g = t.gruppe || ""; if (!m[g]) aus.push(m[g] = { name: g, typen: [] }); m[g].typen.push(t); });
+    return aus;
+  }
   function zeigeAufgaben(f, _, F) {
-    var e = einst(f), mix = h("button", { type: "button", "class": "primaer", onclick: function () { delete S.uebung["mix:" + f]; geh("#/" + f + "/gemischt"); } });
+    var e = einst(f), typen = typenVon(f), lang = typen.length > LANG, box = h("div"), abgleich = [], merker = "a:" + f;
+    var mix = knopf("", function () { delete S.uebung["mix:" + f]; geh("#/" + f + "/gemischt"); }, "primaer");
+    var nurFehler = knopf("", function () { delete S.uebung["fehler:" + f]; geh("#/" + f + "/fehler"); });
     function beschrifte() {
-      var n = typenVon(f).filter(function (t) { return e.typen[t.id]; }).length;
-      mix.textContent = "Gemischt üben (" + (n ? mehr(n, "Typ", "Typen") : "alle Typen") + ")";
+      var n = fehlerVon(f).length;
+      mix.textContent = "Gemischt (" + gewaehlteTypen(f).length + ")"; nurFehler.textContent = "Nur Fehler (" + n + ")"; nurFehler.disabled = !n;
     }
-    beschrifte();
+    /* Häkchen für einen oder mehrere Typen; alle Häkchen der Liste gleichen sich danach ab */
+    function wahl(ts, was) {
+      var w = haken(false, function (an) { ts.forEach(function (t) { if (an) e.typen[t.id] = 1; else delete e.typen[t.id]; }); sichere("einst"); beschrifte(); abgleich.forEach(function (a) { a(); }); }, null, "wahl");
+      w.firstChild.setAttribute("aria-label", was);
+      function stimmt() { w.firstChild.checked = ts.every(function (t) { return e.typen[t.id]; }); }
+      abgleich.push(stimmt); stimmt(); return w;
+    }
+    function typZeile(t) {
+      var s = L.stand(t, S.aufgaben[t.id]);
+      return h("div", { "class": "zeile" }, wahl([t], "Mitmischen"), h("a", { "class": "oeffnen", href: "#/" + f + "/aufgabe/" + t.id },
+        h("span", { "class": "haupt" }, zeile(t.titel, f, "span", "typ"),
+          h("span", { "class": "typinfo" }, info(t.info, f, "span", "info") || h("span"), h("span", { "aria-label": s.geschafft + " von " + s.alle + " geschafft" }, s.geschafft + "/" + s.alle)))));
+    }
+    function gruppe(a, g, sucht) {
+      if (!g.name) return g.typen.map(typZeile);
+      if (!lang) return [h("h3", { "class": "gruppe" }, g.name), g.typen.map(typZeile)];
+      var key = a.id + "|" + g.name, inhalt = h("div", { "class": "klappinhalt" }), kn = h("button", { type: "button", "class": "klapp", onclick: function () {
+        if (e.auf[key]) delete e.auf[key]; else e.auf[key] = 1; sichere("einst"); stelle();
+      } }, h("span", { "class": "dreieck" }), h("span", { "class": "haupt" }, g.name), h("span", { "class": "neben" }, String(g.typen.length)));
+      function stelle() {
+        var auf = sucht || !!e.auf[key]; kn.setAttribute("aria-expanded", String(auf)); inhalt.hidden = !auf;
+        if (auf && !inhalt.firstChild) g.typen.map(typZeile).forEach(function (z) { inhalt.appendChild(z); });
+      }
+      stelle();
+      return [h("div", { "class": "zeile" }, wahl(g.typen, "Gruppe mitmischen"), kn), inhalt];
+    }
+    function fuelle() {
+      var q = suche[merker] || ""; box.textContent = ""; abgleich = [];
+      D.fach[f].aufgaben.forEach(function (a) {
+        var ts = a.typen.filter(function (t) { return !q || T.klartext([t.titel, t.gruppe || "", t.info || "", a.name].join(" ")).toLowerCase().indexOf(q) >= 0; });
+        if (ts.length) box.appendChild(h("section", {}, h("div", { "class": "zeile kopfzeile" }, wahl(ts, "Alle mitmischen"), h("h2", {}, a.name)), nachGruppe(ts).map(function (g) { return gruppe(a, g, !!q); })));
+      });
+      if (!box.firstChild) box.appendChild(h("p", { "class": "grau" }, "Keine Treffer."));
+    }
+    var such = suchfeld(function (q) { suche[merker] = q; fuelle(); }); such.value = suche[merker] || "";
+    beschrifte(); fuelle();
     var offenMix = S.uebung["mix:" + f];
-    setze(kopf(zurKnopf(F.kurz, "#/" + f)), h("h1", {}, "Aufgaben"), reihe(mix),
+    setze(kopf(zurKnopf(F.kurz, "#/" + f)), h("h1", {}, "Aufgaben"), reihe(mix, nurFehler),
       offenMix && D.typ[offenMix.typ] && reihe(knopf("Gemischte Übung fortsetzen", function () { geh("#/" + f + "/gemischt"); })),
-      h("p", { "class": "neben" }, "Häkchen: nur diese Typen mischen. Titel antippen: gezielt üben."),
-      D.fach[f].aufgaben.map(function (a) {
-        var kaesten = [];
-        var alle = haken(a.typen.length && a.typen.every(function (t) { return e.typen[t.id]; }), function (an) {
-          a.typen.forEach(function (t, i) { if (an) e.typen[t.id] = 1; else delete e.typen[t.id]; kaesten[i].firstChild.checked = an; }); sichere("einst"); beschrifte();
-        }, null, "wahl");
-        return h("section", {}, h("div", { "class": "zeile kopfzeile" }, alle, h("h2", {}, a.name)), gruppiert(a.typen, function (t) {
-          var s = L.stand(t, S.aufgaben[t.id]), w = haken(!!e.typen[t.id], function (an) {
-            if (an) e.typen[t.id] = 1; else delete e.typen[t.id]; sichere("einst"); beschrifte();
-            alle.firstChild.checked = a.typen.every(function (x) { return e.typen[x.id]; });
-          }, null, "wahl");
-          kaesten.push(w);
-          return h("div", { "class": "zeile" }, w, h("a", { "class": "oeffnen", href: "#/" + f + "/aufgabe/" + t.id },
-            h("span", { "class": "haupt" }, zeile(t.titel, f), t.info && zeile(t.info, f, "span", "neben")),
-            h("span", { "class": "rand neben" }, h("span", {}, s.gesehen + " von " + s.alle + " gesehen"), h("span", {}, s.geschafft + " geschafft"))));
-        }));
-      }));
+      h("p", { "class": "neben" }, "Häkchen: nur diese Typen mischen. Zahl rechts: geschafft von allen."),
+      lang && reihe(such), box);
   }
 
   /* ----- Aufgaben: eine Aufgabe -----
@@ -482,13 +581,30 @@
   function zeigeGemischt(f) {
     aufgabe(f, "mix:" + f, function (letzter) { return L.naechsterTyp(gewaehlteTypen(f), S.aufgaben, letzter); });
   }
-  function aufgabe(f, schluessel, naechster) {
-    var mix = schluessel.indexOf("mix:") === 0, e = einst(f), u = S.uebung[schluessel];
-    if (!u || !variante(D.typ[u.typ], u.key) || (!mix && u.wunsch !== e.stufe && u.phase === 0)) { u = zieheNeu(schluessel, naechster(null), e.stufe); sichere("uebung"); }
-    var t = D.typ[u.typ], v = variante(t, u.key), da = L.stufen(t);
+  /* Nur Fehler: zuletzt nicht geschaffte Varianten, älteste zuerst */
+  function zeigeFehler(f) {
+    var key = "fehler:" + f;
+    function naechste(ausser) {
+      var l = fehlerVon(f), x = l.filter(function (a) { return a.key !== ausser; })[0] || l[0];
+      if (x) S.uebung[key] = { typ: x.typ, key: x.key, phase: 0, wahl: [], note: null }; else delete S.uebung[key];
+      sichere("uebung"); return !!x;
+    }
+    var u = S.uebung[key];
+    if ((!u || !variante(D.typ[u.typ], u.key)) && !naechste(null)) {
+      setze(kopf(zurKnopf("Aufgaben", "#/" + f + "/aufgaben")), h("h1", {}, "Nur Fehler"), h("p", {}, "Keine Fehler mehr offen."),
+        reihe(h("a", { "class": "knopf primaer", href: "#/" + f + "/aufgaben", "data-zurueck": true }, "Zur Übersicht")));
+      return;
+    }
+    aufgabe(f, key, null, naechste);
+  }
+  function aufgabe(f, schluessel, naechster, naechsteFeste) {
+    var mix = schluessel.indexOf("typ:") !== 0, e = einst(f), u = S.uebung[schluessel];
+    if (!naechsteFeste && (!u || !variante(D.typ[u.typ], u.key) || (!mix && u.wunsch !== e.stufe && u.phase === 0))) { u = zieheNeu(schluessel, naechster(null), e.stufe); sichere("uebung"); }
+    var t = D.typ[u.typ], v = variante(t, u.key), da = L.stufen(t), st = L.stand(t, S.aufgaben[t.id]);
     function speichern() { sichere("uebung"); }
     function neu() {
       if (u.phase === 0) merke(u.typ, u.key);
+      if (naechsteFeste) { naechsteFeste(u.key); zeige(); return; }
       var n = naechster(u.typ); zieheNeu(schluessel, n, e.stufe, n === u.typ ? u.key : null); speichern(); zeige();
     }
     function bewerte(r) { u.note = r; merke(u.typ, u.key, r); speichern(); zeige(true); }
@@ -500,8 +616,9 @@
     }
     var rez = t.rezept && D.rezept[t.rezept];
     setze(kopf(zurKnopf("Aufgaben", "#/" + f + "/aufgaben"), "", rez && h("a", { "class": "knopf", href: "#/" + f + "/rezept/" + t.rezept }, "Rezept")),
-      h("h1", { "class": "klein", html: T.rendereZeile(t.titel, optionen(f)) }), t.info && zeile(t.info, f, "p", "neben"),
-      segment("Stufe", [1, 2, 3].map(function (s) { return [s, STUFE[s], da.indexOf(s) >= 0]; }), v.stufe, function (s) {
+      h("h1", { "class": "klein", html: T.rendereZeile(t.titel, optionen(f)) }), info(t.info, f, "p", "neben dicht"),
+      h("p", { "class": "neben dicht" }, "Gesehen " + st.gesehen + " von " + st.alle + (st.arten > 1 ? " · Spielarten " + st.artenGesehen + " von " + st.arten : "") + (naechsteFeste ? " · " + STUFE[v.stufe] : "")),
+      !naechsteFeste && segment("Stufe", [1, 2, 3].map(function (s) { return [s, STUFE[s], da.indexOf(s) >= 0]; }), v.stufe, function (s) {
         if (s === v.stufe) return; e.stufe = s; sichere("einst"); zieheNeu(schluessel, u.typ, s); speichern(); zeige(true);
       }),
       h("article", {}, md(v.aufgabe, f, "aufgabe"), v.auswahl && auswahl(v, f, u.wahl, mehrfach(t), u.phase > 0, function (w) { u.wahl = w; speichern(); })),
@@ -529,14 +646,25 @@
     }
     zeichne(); return box;
   }
+  /* Schritt-Inhalt erst beim Aufklappen setzen: lange Lösungswege mit vielen Formeln bleiben so schnell */
+  function klappe(titel, text, f) {
+    var d = h("details", { "class": "schritt", ontoggle: function () { if (d.open && d.children.length < 2) { d.appendChild(md(text, f)); passeAn(d); } } }, zeile(titel, f, "summary"));
+    return d;
+  }
   function loesungsweg(v, f) {
-    var schritte = v.loesung.map(function (s, i) {
-      return h("details", { "class": "schritt" }, zeile((i + 1) + ". " + (s.titel || "Schritt"), f, "summary"), md(s.text, f));
+    var schritte = [], teile = L.gliedere(v.loesung), gegliedert = teile.some(function (t) { return t.teil; });
+    var inhalt = teile.map(function (t) {
+      var k = t.schritte.map(function (s, i) {
+        var d = klappe((gegliedert && t.schritte.length === 1 ? "" : (i + 1) + ". ") + (s.titel || "Schritt"), s.text, f); schritte.push(d); return d;
+      });
+      return t.teil ? h("section", { "class": "teil" }, h("h4", {}, "Teilaufgabe " + t.teil + ")"), k) : k;
     });
-    if (schritte.length === 1) { schritte[0].open = true; return h("section", { "class": "weg" }, h("h3", {}, "Lösungsweg"), schritte); }
-    return h("section", { "class": "weg" }, h("h3", {}, "Lösungsweg"), schritte, reihe(knopf("Nächster Schritt", function () {
-      var n = schritte.filter(function (s) { return !s.open; })[0]; if (n) n.open = true;
-    }), knopf("Alle Schritte", function () { var zu = schritte.some(function (s) { return !s.open; }); schritte.forEach(function (s) { s.open = zu; }); })));
+    if (schritte.length === 1) schritte[0].open = true;
+    return h("section", { "class": "weg" }, h("h3", {}, "Lösungsweg"),
+      v.spielart && h("p", { "class": "neben besonders" }, "Besonderheit: " + (v.spielart === "Standard" ? "keine, Standardfall" : v.spielart)), inhalt,
+      schritte.length > 1 && reihe(knopf("Nächster Schritt", function () {
+        var n = schritte.filter(function (s) { return !s.open; })[0]; if (n) n.open = true;
+      }), knopf("Alle Schritte", function () { var zu = schritte.some(function (s) { return !s.open; }); schritte.forEach(function (s) { s.open = zu; }); })));
   }
 
   /* ----- Rezepte ----- */
@@ -551,7 +679,7 @@
         });
         n += treffer.length; if (!treffer.length) return;
         box.appendChild(h("section", {}, dateien.length > 1 && h("h2", {}, d.name), h("div", { "class": "liste" }, gruppiert(treffer, function (r) {
-          return h("a", { "class": "zeile", href: "#/" + f + "/rezept/" + r.id }, h("span", { "class": "haupt" }, zeile(r.titel, f), r.info && zeile(r.info, f, "span", "neben")), h("span", { "class": "pfeil" }, "›"));
+          return h("a", { "class": "zeile", href: "#/" + f + "/rezept/" + r.id }, h("span", { "class": "haupt" }, zeile(r.titel, f), info(r.info, f)), h("span", { "class": "pfeil" }, "›"));
         }))));
       });
       if (!n) box.appendChild(h("p", { "class": "grau" }, "Keine Treffer."));
@@ -563,13 +691,17 @@
     var r = D.rezept[id]; if (!r) { location.replace("#/" + f + "/rezepte"); return; }
     var alle = rezepteVon(f), i = alle.indexOf(r), typen = typenVon(f).filter(function (t) { return t.rezept === id; });
     function nach(n) { return function () { vorwaerts = true; location.replace("#/" + f + "/rezept/" + alle[i + n].id); }; }
-    setze(kopf(zurKnopf("Rezepte", "#/" + f + "/rezepte"), (i + 1) + " / " + alle.length), zeile(r.titel, f, "h1"), r.info && zeile(r.info, f, "p", "neben"), h("article", {}, md(r.text, f)),
+    setze(kopf(zurKnopf("Rezepte", "#/" + f + "/rezepte"), (i + 1) + " / " + alle.length), zeile(r.titel, f, "h1"), info(r.info, f, "p", "neben"), h("article", {}, md(r.text, f)),
       typen.map(function (t) { return reihe(h("a", { "class": "knopf primaer", href: "#/" + f + "/aufgabe/" + t.id }, typen.length === 1 ? "Aufgabe dazu" : zeile("Aufgabe dazu: " + t.titel, f))); }),
       reihe(knopf("‹ Voriges", nach(-1), "", { disabled: i === 0 }), knopf("Nächstes ›", nach(1), "", { disabled: i === alle.length - 1 })));
   }
 
   /* ----- Probetest -----
-     lauf = {fach, test, aufgaben: [{typ,key | karte, punkte, wahl, p}], rest (s, wenn angehalten), ende (Zeitpunkt, wenn läuft), start, fertig, dauer} */
+     lauf = {fach, test, aufgaben: [{typ,key | karte, punkte, wahl, p, ueb}], rest (s, wenn angehalten), ende (Zeitpunkt, wenn läuft),
+             puls (App zuletzt offen), start, fertig, dauer}. Alles liegt im Speicher, nach dem Schließen der App geht es weiter. */
+  var frisch = true; // App gerade erst geöffnet
+  function puls() { var l = S.lauf; if (l && !l.fertig && l.rest === null && !frisch) { l.puls = Date.now(); sichere("lauf"); } }
+  document.addEventListener("visibilitychange", puls); window.addEventListener("pagehide", puls);
   function summe(t) { return t.slots.reduce(function (s, x) { return s + (x.punkte || 0); }, 0); }
   function testVon(f, id) { return testsVon(f).filter(function (t) { return t.id === id; })[0]; }
   function verlaufZeilen(f, id) {
@@ -597,8 +729,8 @@
       h("p", { "class": "neben" }, "Du rechnest auf Papier. Nach dem Abgeben siehst du Ergebnisse und Lösungswege und trägst deine Punkte selbst ein."),
       reihe(knopf("Start", function () {
         if (S.lauf && !confirm("Es läuft noch ein anderer Test. Verwerfen und neu starten?")) return;
-        S.lauf = { fach: f, test: id, aufgaben: a, start: Date.now(), ende: Date.now() + t.minuten * 60000, rest: null, fertig: false };
-        sichere("lauf"); geh("#/" + f + "/testlauf");
+        S.lauf = { fach: f, test: id, aufgaben: a, start: Date.now(), puls: Date.now(), ende: Date.now() + t.minuten * 60000, rest: null, fertig: false };
+        frisch = false; sichere("lauf"); geh("#/" + f + "/testlauf");
       }, "primaer", { disabled: !a.length })),
       alt.length > 0 && h("section", {}, h("h2", {}, "Letzte Versuche"), h("div", { "class": "tabelle" }, h("table", { "class": "verlauf" }, h("tbody", {}, alt.slice(0, 10))))));
   }
@@ -607,6 +739,8 @@
     var l = S.lauf, t = l && l.fach === f && testVon(f, l.test);
     if (!t) { location.replace("#/" + f + "/tests"); return; }
     if (l.fertig) { auswertung(f, l, t); return; }
+    if (frisch && l.rest === null && l.puls && Date.now() - l.puls > 60000) { zeigeWiedereinstieg(f, l, t); return; }
+    frisch = false;
     function rest() { return l.rest !== null ? l.rest : Math.round((l.ende - Date.now()) / 1000); }
     var anz = h("span", { "class": "uhr", role: "timer" });
     function tick() { var r = rest(); anz.textContent = (r < 0 ? "Zeit um " : "") + zeitText(r); }
@@ -622,10 +756,18 @@
       sichere("lauf"); zeige();
     }, "primaer"))),
       h("h1", {}, t.titel), t.hinweis && md(t.hinweis, f, "neben"),
-      pause ? h("p", { "class": "leer" }, "Pause. Die Aufgaben sind ausgeblendet, die Uhr steht.") : l.aufgaben.map(function (a, i) {
+      pause ? h("p", { "class": "leer" }, "Pause: Uhr steht, Aufgaben verdeckt.") : l.aufgaben.map(function (a, i) {
         return h("section", { "class": "testaufgabe" }, testkopf(i, a), testtext(f, a, false));
       }), reihe(knopf("Verwerfen", verwerfe)));
-    tick(); uhr = setInterval(tick, 500);
+    tick(); uhr = setInterval(function () { tick(); if (!document.hidden && Date.now() - (l.puls || 0) > 10000) puls(); }, 500);
+  }
+  /* App war während des Tests zu: Uhr weiterlaufen lassen oder dort weitermachen, wo sie zuging */
+  function zeigeWiedereinstieg(f, l, t) {
+    var d = new Date(l.puls), jetzt = Math.round((l.ende - Date.now()) / 1000), damals = Math.round((l.ende - l.puls) / 1000);
+    function weiter(r) { l.ende = Date.now() + r * 1000; frisch = false; puls(); zeige(); }
+    setze(kopf(zurKnopf("Probetests", "#/" + f + "/tests")), h("h1", {}, t.titel), h("p", {}, "Die App war seit " + ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2) + " Uhr geschlossen."),
+      reihe(knopf("Ab da weitermachen (Rest " + zeitText(damals) + ")", function () { weiter(damals); }, "primaer")),
+      reihe(knopf(jetzt > 0 ? "Uhr lief weiter (Rest " + zeitText(jetzt) + ")" : "Uhr lief weiter (Zeit ist um)", function () { weiter(jetzt); })));
   }
   function testkopf(i, a) { return h("div", { "class": "testkopf" }, h("h2", {}, "Aufgabe " + (i + 1)), h("span", { "class": "neben" }, zahl(a.punkte) + " P")); }
   function testtext(f, a, geprueft) {
@@ -638,11 +780,21 @@
     function rechne() { var p = l.aufgaben.reduce(function (s, a) { return s + (a.p || 0); }, 0); sum.textContent = zahl(p) + " / " + zahl(max) + " P · " + Math.round(100 * p / max) + " %"; return p; }
     function punkte(a) {
       var wert = h("output", {}, "");
-      function setz(p) { a.p = Math.max(0, Math.min(a.punkte, p)); wert.textContent = zahl(a.p) + " P"; sichere("lauf"); rechne(); }
+      function setz(p) { a.p = Math.max(0, Math.min(a.punkte, p)); wert.textContent = zahl(a.p) + " P"; sichere("lauf"); rechne(); beschrifte(); }
       wert.textContent = a.p === undefined ? "– P" : zahl(a.p) + " P";
       return h("div", {}, h("h3", {}, "Deine Punkte"), h("div", { "class": "reihe punkte" }, knopf("0", function () { setz(0); }, "", { "aria-label": "Keine Punkte" }), knopf("−½", function () { setz((a.p || 0) - 0.5); }, "", { "aria-label": "Halber Punkt weniger" }), wert,
         knopf("+½", function () { setz((a.p || 0) + 0.5); }, "", { "aria-label": "Halber Punkt mehr" }), knopf("Alle", function () { setz(a.punkte); }, "", { "aria-label": "Volle Punktzahl" })));
     }
+    /* Nicht geschafft = weniger als die Hälfte der Punkte */
+    function offeneFehler() { return l.aufgaben.filter(function (a) { return a.p !== undefined && a.p < a.punkte / 2 && !a.ueb && (a.karte ? D.karte[a.karte] : variante(D.typ[a.typ], a.key)); }); }
+    var ueb = knopf("", function () {
+      offeneFehler().forEach(function (a) {
+        a.ueb = 1; if (a.karte) S.karten[a.karte] = L.bewerte(S.karten[a.karte], 0, L.tagNr(), Date.now()); else merke(a.typ, a.key, 0);
+      });
+      sichere("karten"); sichere("lauf"); beschrifte();
+    });
+    function beschrifte() { var n = offeneFehler().length, da = l.aufgaben.some(function (a) { return a.ueb; }); ueb.textContent = n || !da ? "In „Nur Fehler“ übernehmen (" + n + ")" : "In „Nur Fehler“ übernommen"; ueb.disabled = !n; }
+    beschrifte();
     setze(kopf(zurKnopf("Probetests", "#/" + f + "/tests")), h("h1", {}, "Auswertung"), h("p", { "class": "neben" }, t.titel + " · " + Math.max(1, Math.round(l.dauer / 60)) + " von " + t.minuten + " min"),
       l.aufgaben.map(function (a, i) {
         var k = a.karte && D.karte[a.karte], v = a.typ && variante(D.typ[a.typ], a.key), rez = v && D.typ[a.typ].rezept;
@@ -651,16 +803,17 @@
           v && h("div", { "class": "ergebnis" }, h("h3", {}, "Ergebnis"), md(v.ergebnis, f)), v && loesungsweg(v, f),
           rez && D.rezept[rez] && h("p", {}, h("a", { href: "#/" + f + "/rezept/" + rez }, "Rezept dazu")), punkte(a));
       }),
+      h("section", {}, h("h2", {}, "Nicht geschafft"), h("p", { "class": "neben" }, "Alle Aufgaben mit weniger als der Hälfte der Punkte. Du findest sie danach unter „Nur Fehler“ bei Aufgaben und Karten."), reihe(ueb)),
       h("div", { "class": "unten" }, h("div", { "class": "reihe" }, sum, knopf("Speichern", function () {
         var p = rechne();
         S.verlauf.unshift({ t: Date.now(), fach: f, id: t.id, titel: t.titel, punkte: p, max: max, dauer: l.dauer });
-        l.aufgaben.forEach(function (a) { if (a.typ && a.p !== undefined) merke(a.typ, a.key, a.p >= a.punkte / 2 ? 1 : 0); });
+        l.aufgaben.forEach(function (a) { if (a.typ && a.p !== undefined && a.p >= a.punkte / 2) merke(a.typ, a.key, 1); });
         S.lauf = null; sichere("verlauf"); sichere("lauf"); location.replace("#/" + f + "/test/" + t.id);
       }, "primaer"))));
     rechne();
   }
 
-  var ANSICHTEN = { karten: zeigeKarten, lernen: zeigeLernen, deck: zeigeDeck, karte: zeigeKarte, aufgaben: zeigeAufgaben, aufgabe: zeigeAufgabe, gemischt: zeigeGemischt,
+  var ANSICHTEN = { karten: zeigeKarten, lernen: zeigeLernen, deck: zeigeDeck, karte: zeigeKarte, aufgaben: zeigeAufgaben, aufgabe: zeigeAufgabe, gemischt: zeigeGemischt, fehler: zeigeFehler, schwaechen: zeigeSchwaechen,
     rezepte: zeigeRezepte, rezept: zeigeRezept, tests: zeigeTests, test: zeigeTest, testlauf: zeigeTestlauf, weglassen: zeigeWeglassen };
 
   /* ========== 5 Vollbild für Bilder: −/+, zwei Finger, Doppeltipp ========== */
@@ -712,19 +865,23 @@
   var neuLaden = false;
   if ("serviceWorker" in navigator) {
     var hatteSw = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener("message", function (e) { nachricht(e.data); });
     navigator.serviceWorker.register("sw.js").then(function () { return navigator.serviceWorker.ready; }).then(function (r) {
       huelleBereit = true; zeigeStatus(); if (r.active) r.active.postMessage("pruefe");
       return r.update(); // sofort nach einer neuen App-Fassung sehen
     }).catch(function () {});
     // Neue App-Fassung: auf der Startseite sofort neu laden, sonst beim nächsten Besuch der Startseite
     navigator.serviceWorker.addEventListener("controllerchange", function () {
+      stosseAn();
       if (!hatteSw) { hatteSw = true; return; }
       neuLaden = true; if (!location.hash || location.hash === "#/") zeigeStart();
     });
   }
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
 
-  var gespeichert = null;
-  ladeGespeichert().then(function (idx) { gespeichert = idx; if (idx) zeige(); return aktualisiere(idx); });
-  window.addEventListener("online", function () { if (!D.komplett || D.text) aktualisiere(D.komplett ? gespeichert : null); });
+  starte();
+  window.addEventListener("online", function () { if (D.idx) stosseAn(); else starte(); });
+  document.addEventListener("visibilitychange", function () { if (!document.hidden && D.idx && (!D.komplett || Date.now() - zuletztGeprueft > 18e5)) stosseAn(); });
+  // Android beendet den Service Worker manchmal mitten im Laden: dann neu anstoßen, er macht dort weiter
+  setInterval(function () { if (D.laedt && !document.hidden && Date.now() - zuletztGehoert > 2e4) stosseAn(); }, 5000);
 })();

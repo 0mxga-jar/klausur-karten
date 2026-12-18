@@ -1,0 +1,253 @@
+{
+ "art": "karten",
+ "id": "mathe-integrieren",
+ "name": "Ableiten und Integrieren",
+ "reihenfolge": 2,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MA030",
+   "gruppe": "Ableiten",
+   "frage": "Woran erkennst du, welche Ableitungsregel du brauchst?",
+   "antwort": "**Frag dich: Was wäre der letzte Rechenschritt, wenn du eine Zahl einsetzt? Der bestimmt die Regel.**\n\n| letzter Schritt | Regel |\n|---|---|\n| $+$ oder $-$ | einzeln ableiten |\n| Mal | Produktregel |\n| Geteilt | Quotientenregel |\n| Funktion anwenden | Kettenregel |\n\n**Warum?** Regeln gelten immer für die **äußerste** Struktur. Innen geht es danach mit der nächsten Regel weiter.\n\n**Beispiele:**\n\n- $x^2e^{3x}$: zuletzt malnehmen, also Produktregel (darin Kettenregel für $e^{3x}$): $(2x+3x^2)\\,e^{3x}$\n- $\\sin(x^2)$: zuletzt Sinus nehmen, also Kettenregel: $2x\\cos(x^2)$\n- $\\sin^2x$: zuletzt quadrieren, also Kettenregel: $2\\sin x\\cos x$\n\n**Brauchst du bei:** allem. Die meisten Fehler sind keine Rechenfehler, sondern die falsche Regel.",
+   "fehler": [
+    "$x\\cdot\\sin x$ mit der Kettenregel ableiten. Da steht ein Mal, keine Verschachtelung."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie lautet die Quotientenregel?",
+     "a": "$$\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}$$ Reihenfolge beachten: Zähler zuerst ableiten. Beispiel: $\\left(\\frac{x}{1+x^2}\\right)'=\\frac{1-x^2}{(1+x^2)^2}$."
+    }
+   ]
+  },
+  {
+   "id": "MA031",
+   "gruppe": "Ableiten",
+   "frage": "Warum ist $(f\\cdot g)'$ nicht einfach $f'\\cdot g'$?",
+   "antwort": "**Weil ein Produkt eine Fläche ist. Wächst eine Seite, kommt ein Streifen mit der Länge der anderen Seite dazu:**\n\n$$(f\\,g)'=f'\\,g+f\\,g'$$\n\n![Produktregel als Rechteck](img/ma-produktregel.svg)\n\n**Warum genau zwei Streifen?** Die Seiten $f$ und $g$ wachsen um $df$ und $dg$. Dazu kommen der Streifen $g\\cdot df$ und der Streifen $f\\cdot dg$. Die kleine Ecke $df\\cdot dg$ ist winzig mal winzig und fällt weg.\n\n**Gegenbeispiel zur falschen Regel:** $x\\cdot x=x^2$ hat die Ableitung $2x$. „$f'g'$“ gäbe $1\\cdot1=1$.\n\n**Beispiel:** $(x^2\\sin x)'=2x\\sin x+x^2\\cos x$.\n\n**Brauchst du bei:** Variation der Konstanten. Aus $x=C(t)\\,e^{-t}$ wird $x'=C'e^{-t}-C\\,e^{-t}$, und der zweite Teil hebt sich in der DGL weg.",
+   "fehler": [
+    "Beim Produkt mit einer Konstanten die Produktregel bemühen. $(5f)'=5f'$ reicht, denn $5'=0$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und bei drei Faktoren?",
+     "a": "Jeder darf einmal abgeleitet werden: $(fgh)'=f'gh+fg'h+fgh'$."
+    }
+   ]
+  },
+  {
+   "id": "MA032",
+   "gruppe": "Ableiten",
+   "frage": "Warum wird bei der Kettenregel multipliziert?",
+   "antwort": "**Weil sich Umrechnungsfaktoren multiplizieren.**\n\n$$\\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}$$\n\n**Warum?** Wie bei Zahnrädern: Dreht sich $u$ dreimal so schnell wie $x$ und $y$ doppelt so schnell wie $u$, dann dreht sich $y$ sechsmal so schnell wie $x$.\n\n**Beispiel aus der Praxis:** Temperatur $T$ sinkt mit der Höhe um 6,5 K pro km. Du steigst 2 km pro Stunde. Dann ändert sich $T$ um\n\n$$-6{,}5\\,\\tfrac{\\mathrm K}{\\mathrm{km}}\\cdot2\\,\\tfrac{\\mathrm{km}}{\\mathrm h}=-13\\,\\tfrac{\\mathrm K}{\\mathrm h}$$\n\nDie Einheiten kürzen sich wie Brüche. Das ist auch die beste Kontrolle.\n\n**Rechenbeispiel:** $\\left((1+x^2)^5\\right)'=5(1+x^2)^4\\cdot2x$.\n\n**Brauchst du bei:** Substitution, Trennung der Variablen, Kettenregel in mehreren Variablen.",
+   "fehler": [
+    "Innen und außen gleichzeitig ableiten: $5(2x)^4$. Das Innere bleibt in der äußeren Ableitung stehen."
+   ],
+   "nachfragen": [
+    {
+     "f": "$\\left(\\sqrt{1+x^2}\\right)'$?",
+     "a": "$\\dfrac{2x}{2\\sqrt{1+x^2}}=\\dfrac{x}{\\sqrt{1+x^2}}$."
+    }
+   ]
+  },
+  {
+   "id": "MA033",
+   "gruppe": "Stammfunktionen",
+   "frage": "Welche Stammfunktionen musst du auswendig können?",
+   "antwort": "**Diese zehn. Fast alles andere führt man durch Umformen darauf zurück.**\n\n| $f(x)$ | $F(x)$ |\n|---|---|\n| $x^n$, $n\\ne-1$ | $\\frac{x^{n+1}}{n+1}$ |\n| $\\frac1x$ | $\\ln\\lvert x\\rvert$ |\n| $e^{ax}$ | $\\frac1ae^{ax}$ |\n| $\\sin ax$ | $-\\frac1a\\cos ax$ |\n| $\\cos ax$ | $\\frac1a\\sin ax$ |\n| $\\frac{1}{\\cos^2x}$ | $\\tan x$ |\n| $\\frac{1}{x^2+a^2}$ | $\\frac1a\\arctan\\frac xa$ |\n| $\\frac{1}{\\sqrt{a^2-x^2}}$ | $\\arcsin\\frac xa$, $a>0$ |\n| $\\ln x$ | $x\\ln x-x$ |\n| $\\frac{f'}{f}$ | $\\ln\\lvert f\\rvert$ |\n\n**Verborgene Potenzen** zuerst umschreiben: $\\sqrt x=x^{1/2}$ und $\\frac{1}{x^2}=x^{-2}$. Also $\\int\\frac{1}{x^2}dx=-\\frac1x$ und $\\int\\frac{1}{\\sqrt x}dx=2\\sqrt x$.\n\n**Steht innen etwas Lineares** ($ax+b$), teilst du durch $a$.\n\n**Brauchst du bei:** Trennung der Variablen. Dort entstehen fast nur $\\ln$, $\\arctan$ und Potenzen.",
+   "fehler": [
+    "$\\int\\frac{1}{x^2}dx=\\ln(x^2)$. Der $\\ln$ kommt nur bei $\\frac1x$ (und bei $\\frac{f'}{f}$).",
+    "Vorzeichen bei Sinus und Kosinus. Kontrolle: $(-\\cos x)'=+\\sin x$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum steht bei $\\ln|x|$ ein Betrag?",
+     "a": "$\\frac1x$ gibt es auch für negative $x$, $\\ln x$ nicht. Mit dem Betrag passt es auf beiden Seiten: Für $x<0$ ist $(\\ln(-x))'=\\frac{-1}{-x}=\\frac1x$."
+    }
+   ]
+  },
+  {
+   "id": "MA034",
+   "gruppe": "Stammfunktionen",
+   "frage": "Wann kommt beim Integrieren eines Bruchs ein $\\ln$ heraus?",
+   "antwort": "**Wenn oben die Ableitung von unten steht:**\n\n$$\\int\\frac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+C$$\n\n**Warum?** $(\\ln f)'=\\frac{f'}{f}$, einfach die Kettenregel rückwärts.\n\n**Beispiele:**\n\n- $\\int\\frac{2x}{x^2+1}dx=\\ln(x^2+1)+C$\n- $\\int\\frac{x}{x^2+1}dx=\\frac12\\ln(x^2+1)+C$ (Zahl anpassen)\n- $\\int\\tan x\\,dx=-\\ln|\\cos x|+C$, denn $\\tan x=\\frac{\\sin x}{\\cos x}$\n\n$\\frac{f'}{f}$ hat auch eine Bedeutung: die **relative** Änderung („um wie viel Prozent pro Einheit“). Bei $e^{kt}$ ist sie konstant $k$.\n\n**Brauchst du bei:** Trennung der Variablen, Clausius-Clapeyron ($\\frac{dp}{p}$), Integralen nach Partialbruchzerlegung.",
+   "fehler": [
+    "$\\int\\frac{1}{x^2+1}dx=\\ln(x^2+1)$. Oben fehlt $2x$. Richtig ist $\\arctan x$.",
+    "Fehlendes $x$ hineinmogeln. Nur Zahlen dürfen vor das Integral."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie hilft $\\frac{f'}{f}$ beim Ableiten von Produkten?",
+     "a": "Logarithmisch ableiten: Für $f=\\frac{x^2}{\\sqrt{1+x}}$ ist $\\ln f=2\\ln x-\\frac12\\ln(1+x)$, also $\\frac{f'}{f}=\\frac2x-\\frac{1}{2(1+x)}$. Das spart die Quotientenregel."
+    }
+   ]
+  },
+  {
+   "id": "MA035",
+   "gruppe": "Integrationsmethoden",
+   "frage": "Du siehst ein unbekanntes Integral. In welcher Reihenfolge probierst du die Methoden?",
+   "antwort": "**Vom Billigen zum Teuren:**\n\n1. **Vereinfachen:** ausmultiplizieren, Bruch aufteilen, Wurzel als Potenz schreiben.\n2. **Grundintegral?** Auch mit linearem Innerem $ax+b$.\n3. **Innere Ableitung daneben?** Dann Substitution (Sonderfall $\\frac{f'}{f}$).\n4. **Produkt aus zwei verschiedenen Sorten** (Polynom mal $e$, $\\sin$, $\\ln$)? Dann partiell.\n5. **Bruch aus Polynomen?** Partialbruchzerlegung.\n6. **$\\sin^2$, $\\cos^2$?** Doppelwinkelformel.\n\n**Warum diese Ordnung?** Die ersten drei kosten Sekunden. Vieles, was wild aussieht, ist nach Schritt 1 ein Grundintegral.\n\n**Beispiel:** $\\int\\frac{x^2+1}{x}dx=\\int\\left(x+\\frac1x\\right)dx=\\frac{x^2}{2}+\\ln|x|+C$. Nur aufgeteilt, keine Methode nötig.\n\n**Probe:** Ergebnis ableiten. Das geht immer und dauert meist unter einer Minute.",
+   "fehler": [
+    "Einen Bruch falsch aufteilen: $\\frac{1}{x+x^2}\\ne\\frac1x+\\frac1{x^2}$. Aufteilen geht nur im **Zähler**."
+   ],
+   "nachfragen": [
+    {
+     "f": "Welche Methode für $\\int x\\ln x\\,dx$?",
+     "a": "Partiell, und $\\ln x$ ableiten: $\\frac{x^2}{2}\\ln x-\\int\\frac{x^2}{2}\\cdot\\frac1xdx=\\frac{x^2}{2}\\ln x-\\frac{x^2}{4}+C$."
+    }
+   ]
+  },
+  {
+   "id": "MA036",
+   "gruppe": "Integrationsmethoden",
+   "frage": "Was genau machst du bei der Substitution, und was passiert mit den Grenzen?",
+   "antwort": "**Du misst mit einem neuen Maßstab $u$. Dann musst du alles umrechnen: Funktion, $dx$ und Grenzen.**\n\n**Beispiel:** $\\int_0^1x\\sqrt{1+x^2}\\,dx$ mit $u=1+x^2$.\n\n1. Umrechnen: $\\frac{du}{dx}=2x$, also $x\\,dx=\\frac12du$\n2. Grenzen: $x=0$ wird $u=1$, $x=1$ wird $u=2$\n3. Rechnen:\n\n$$\\begin{aligned}\\tfrac12\\int_1^2\\sqrt u\\,du&=\\tfrac12\\cdot\\tfrac23\\left[u^{3/2}\\right]_1^2\\\\&=\\tfrac13\\left(2\\sqrt2-1\\right)\\approx0{,}609\\end{aligned}$$\n\n**Warum muss $dx$ mit?** $dx$ ist die Breite der Streifen. Im neuen Maßstab sind die Streifen anders breit, und zwar um den Faktor $\\frac{du}{dx}$.\n\n**Wahl von $u$:** das Innere, dessen Ableitung schon dasteht.\n\n**Brauchst du bei:** dimensionslosen Größen im Wärmetransport. $\\xi=x/L$ ist nichts anderes als eine Substitution.",
+   "fehler": [
+    "Mit $u$ rechnen, aber die alten $x$-Grenzen einsetzen.",
+    "$dx$ einfach durch $du$ ersetzen, ohne Faktor."
+   ],
+   "nachfragen": [
+    {
+     "f": "Muss ich zurück substituieren?",
+     "a": "Bei bestimmten Integralen nicht, wenn du die Grenzen umgerechnet hast. Bei unbestimmten schon, denn das Ergebnis soll von $x$ abhängen."
+    }
+   ]
+  },
+  {
+   "id": "MA037",
+   "gruppe": "Integrationsmethoden",
+   "frage": "Partielle Integration: Welchen Faktor leitest du ab, welchen integrierst du?",
+   "antwort": "**Ableiten, was dabei einfacher wird. Integrieren, was dabei nicht schlimmer wird.**\n\nReihenfolge fürs **Ableiten** (der erste, der vorkommt, wird $u$):\n\n1. $\\ln x$, $\\arctan x$\n2. Polynome $x^n$\n3. $e^x$, $\\sin x$, $\\cos x$\n\n**Warum?** $\\ln$ wird beim Ableiten zu $\\frac1x$, Polynome verlieren einen Grad. $e^x$ und $\\sin x$ bleiben beim Integrieren gleich kompliziert.\n\nDahinter steckt die umgestellte Produktregel:\n\n$$\\int u\\,v'=u\\,v-\\int u'\\,v$$\n\n**Beispiel mit Trick:** $\\int\\ln x\\,dx$ ist $\\int\\ln x\\cdot1\\,dx$ mit $u=\\ln x$, $v'=1$:\n\n$$x\\ln x-\\int x\\cdot\\tfrac1x\\,dx=x\\ln x-x+C$$\n\n**Brauchst du bei:** Laplace-Transformation (Ableitungsregel!), $x\\cos x$, $t\\,e^{-st}$, Fourier-Koeffizienten.",
+   "fehler": [
+    "Bei $x\\ln x$ das Polynom ableiten, weil es „immer so war“. Hier geht der $\\ln$ vor."
+   ],
+   "nachfragen": [
+    {
+     "f": "$\\int x\\cos x\\,dx$?",
+     "a": "$u=x$, $v'=\\cos x$: $x\\sin x-\\int\\sin x\\,dx=x\\sin x+\\cos x+C$."
+    }
+   ]
+  },
+  {
+   "id": "MA038",
+   "gruppe": "Partialbruchzerlegung",
+   "frage": "Welche Ansätze gibt es bei der Partialbruchzerlegung? (alle Fälle)",
+   "antwort": "**Jeder Faktor im Nenner bekommt seine eigenen Brüche:**\n\n| Faktor im Nenner | Ansatz |\n|---|---|\n| einfach $(x-a)$ | $\\frac{A}{x-a}$ |\n| doppelt $(x-a)^2$ | $\\frac{A}{x-a}+\\frac{B}{(x-a)^2}$ |\n| $x^2+px+q$ ohne reelle Nullstelle | $\\frac{Bx+C}{x^2+px+q}$ |\n\n**Vorher prüfen:** Ist der Zählergrad kleiner als der Nennergrad? Wenn nicht, erst Polynomdivision.\n\n**Warum so?** Es ist Bruchrechnen rückwärts. Die Zahl der Unbekannten muss gleich dem Nennergrad sein. Deshalb braucht die doppelte Nullstelle zwei Brüche und das Quadrat oben $Bx+C$.\n\n**Beispiel:**\n\n$$\\frac{\\dots}{x\\,(x+1)^2(x^2+4)}$$\n\n$$=\\frac Ax+\\frac{B}{x+1}+\\frac{C}{(x+1)^2}+\\frac{Dx+E}{x^2+4}$$\n\nNennergrad 5, fünf Unbekannte. Passt.\n\n**Brauchst du bei:** der Laplace-Rücktransformation, dort in fast jeder Aufgabe, und bei $y'=y(1-y)$.",
+   "fehler": [
+    "Bei doppelter Nullstelle nur $\\frac{B}{(x-a)^2}$ ansetzen. Der einfache Bruch fehlt dann.",
+    "Über $x^2+4$ nur eine Zahl schreiben."
+   ],
+   "nachfragen": [
+    {
+     "f": "$\\frac{x^2}{x^2-1}$, was zuerst?",
+     "a": "Grad oben gleich unten, also dividieren: $1+\\frac{1}{x^2-1}=1+\\frac{1/2}{x-1}-\\frac{1/2}{x+1}$."
+    }
+   ]
+  },
+  {
+   "id": "MA039",
+   "gruppe": "Partialbruchzerlegung",
+   "frage": "Wie bekommst du bei einfachen Nullstellen $A$ und $B$ im Kopf?",
+   "antwort": "**Zuhaltemethode: Faktor im Nenner zuhalten und seine Nullstelle in den Rest einsetzen.**\n\n**Beispiel:**\n\n$$\\frac{3x+1}{(x-1)(x+3)}=\\frac{A}{x-1}+\\frac{B}{x+3}$$\n\n- $A$: $(x-1)$ zuhalten, $x=1$ einsetzen: $\\frac{3+1}{1+3}=1$\n- $B$: $(x+3)$ zuhalten, $x=-3$ einsetzen: $\\frac{-9+1}{-3-1}=2$\n\nAlso $\\frac{1}{x-1}+\\frac{2}{x+3}$.\n\n**Warum geht das?** Multipliziere alles mit $(x-1)$ und setze $x=1$. Dann steht rechts nur noch $A$, denn vor $B$ steht der Faktor $(x-1)=0$.\n\n**Schnelle Probe:** $x=0$ einsetzen. Links $\\frac{1}{-3}$, rechts $-1+\\frac23=-\\frac13$. Stimmt.\n\n**Brauchst du bei:** Laplace. $\\frac{1}{s(s+2)}=\\frac{1/2}{s}-\\frac{1/2}{s+2}$ ist so in zehn Sekunden erledigt.",
+   "fehler": [
+    "Die Nullstelle mit falschem Vorzeichen einsetzen. Zu $(x+3)$ gehört $x=-3$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was bei doppelter Nullstelle $(x-a)^2$?",
+     "a": "Zuhalten liefert nur den Bruch mit der **höchsten** Potenz. Den anderen bekommst du, indem du eine bequeme Zahl einsetzt, z. B. $x=0$."
+    },
+    {
+     "f": "Beispiel: $\\frac{x}{(x+1)^2}$?",
+     "a": "$x=(x+1)-1$, also $\\frac{1}{x+1}-\\frac{1}{(x+1)^2}$. Oft reicht geschicktes Ergänzen im Zähler."
+    }
+   ]
+  },
+  {
+   "id": "MA040",
+   "gruppe": "Partialbruchzerlegung",
+   "frage": "Im Nenner steht $x^2+2x+5$ ohne reelle Nullstellen. Wie integrierst du $\\frac{2x+5}{x^2+2x+5}$?",
+   "antwort": "**In einen $\\ln$-Teil und einen $\\arctan$-Teil zerlegen.**\n\n1. Ableitung des Nenners ist $2x+2$. Zähler passend aufteilen: $2x+5=(2x+2)+3$\n2. Nenner quadratisch ergänzen: $x^2+2x+5=(x+1)^2+4$\n\n$$\\begin{aligned}&\\int\\frac{2x+2}{x^2+2x+5}dx+\\int\\frac{3}{(x+1)^2+2^2}dx\\\\&=\\ln(x^2+2x+5)+\\tfrac32\\arctan\\tfrac{x+1}{2}+C\\end{aligned}$$\n\n**Warum genau diese zwei?** Der $x$-Anteil oben kann nur aus der Ableitung des Nenners kommen ($\\ln$). Der konstante Rest über „Quadrat plus Zahl“ ist das $\\arctan$-Grundintegral.\n\n**Bei Laplace dasselbe Prinzip:** $s^2+2s+5=(s+1)^2+4$. Der Zähler wird in $(s+1)$ und Rest zerlegt. Daraus werden $e^{-t}\\cos2t$ und $e^{-t}\\sin2t$.",
+   "fehler": [
+    "Den Faktor $\\frac1a$ vor dem $\\arctan$ vergessen: $\\int\\frac{dx}{x^2+4}=\\frac12\\arctan\\frac x2$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was wird aus $\\frac{2s+5}{s^2+2s+5}$ bei Laplace?",
+     "a": "$2s+5=2(s+1)+3$, also $2e^{-t}\\cos2t+\\frac32e^{-t}\\sin2t$."
+    }
+   ]
+  },
+  {
+   "id": "MA041",
+   "gruppe": "Hauptsatz und Flächen",
+   "frage": "Warum ist das Integrieren die Umkehrung vom Ableiten?",
+   "antwort": "**Weil die Fläche unter $f$ an jeder Stelle genau mit der Geschwindigkeit $f(x)$ wächst:**\n\n$$\\frac{d}{dx}\\int_a^xf(t)\\,dt=f(x)$$\n\n![Hauptsatz als Flächenzuwachs](img/ma-hauptsatz.svg)\n\n**Warum?** Rückst du ein Stück $dx$ weiter, kommt ein Streifen dazu. Er ist $f(x)$ hoch und $dx$ breit. Flächenzuwachs pro $dx$ ist also $f(x)$.\n\nDaraus folgt die Rechenregel\n\n$$\\int_a^bf(x)\\,dx=F(b)-F(a)$$\n\n**Beispiel:** Volumenstrom $\\dot V(t)$ ist die Ableitung des Volumens. Das Integral über $\\dot V$ ist das, was insgesamt geflossen ist.\n\n**Brauchst du bei:** Bilanzen. Aus „Änderung pro Zeit“ wird durch Integrieren „Gesamtänderung“, plus Anfangswert.",
+   "fehler": [
+    "Das $+C$ als Formsache ansehen. Es steht für den Anfangswert, und der ist bei DGL entscheidend."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie schreibt man $x(t)$, wenn $x'=f(t)$ und $x(0)=x_0$?",
+     "a": "$x(t)=x_0+\\int_0^tf(s)\\,ds$. Anfangswert plus alles, was dazukam."
+    }
+   ]
+  },
+  {
+   "id": "MA042",
+   "gruppe": "Hauptsatz und Flächen",
+   "frage": "Wie leitest du $\\displaystyle\\int_0^{x^2}e^{-t^2}dt$ nach $x$ ab, obwohl es keine Stammfunktion gibt?",
+   "antwort": "**Obere Grenze einsetzen, mal Ableitung der Grenze. Die Stammfunktion braucht man gar nicht:**\n\n$$\\frac{d}{dx}\\int_0^{x^2}e^{-t^2}dt=e^{-(x^2)^2}\\cdot2x=2x\\,e^{-x^4}$$\n\n**Warum?** Das Integral ist $F(x^2)-F(0)$, mit $F'(t)=e^{-t^2}$. Kettenregel: $F'(x^2)\\cdot2x$. Der feste Teil $F(0)$ verschwindet beim Ableiten.\n\nAllgemein, wenn beide Grenzen von $x$ abhängen:\n\n$$\\begin{aligned}&\\frac{d}{dx}\\int_{a(x)}^{b(x)}f(t)\\,dt\\\\&\\quad=f(b)\\,b'-f(a)\\,a'\\end{aligned}$$\n\n**Brauchst du bei:** Ableiten der Fehlerfunktion (Wärmeleitung), Lösungsformeln, in denen ein Integral stehen bleibt.",
+   "fehler": [
+    "Die innere Ableitung der Grenze vergessen.",
+    "$e^{-x^2}$ statt $e^{-x^4}$ schreiben. Für $t$ wird die ganze Grenze $x^2$ eingesetzt."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was, wenn $x$ **im** Integranden steht?",
+     "a": "Bei festen Grenzen darf man hineinziehen: $\\frac{d}{dx}\\int_a^bf(x,t)dt=\\int_a^b\\frac{\\partial f}{\\partial x}dt$. Beispiel: $\\frac{d}{ds}\\int_0^\\infty e^{-st}dt=-\\int_0^\\infty t\\,e^{-st}dt$. So folgt aus $\\mathcal L\\{1\\}=\\frac1s$ sofort $\\mathcal L\\{t\\}=\\frac{1}{s^2}$."
+    }
+   ]
+  },
+  {
+   "id": "MA043",
+   "gruppe": "Hauptsatz und Flächen",
+   "frage": "Wie kann eine unendlich lange Fläche einen endlichen Wert haben?",
+   "antwort": "**Wenn die Funktion schnell genug abfällt. Grenze ist $\\frac1x$: Das reicht gerade nicht.**\n\n![1 durch x und 1 durch x Quadrat](img/ma-uneigentlich.svg)\n\n$$\\begin{aligned}\\int_1^\\infty\\frac{dx}{x^2}&=\\lim_{b\\to\\infty}\\left(1-\\tfrac1b\\right)=1\\\\ \\int_1^\\infty\\frac{dx}{x}&=\\lim_{b\\to\\infty}\\ln b=\\infty\\end{aligned}$$\n\n**Warum?** Bei $\\frac1x$ hat jeder Abschnitt von $1$ bis $2$, $2$ bis $4$, $4$ bis $8$ dieselbe Fläche $\\ln2$. Das hört nie auf. Bei $\\frac{1}{x^2}$ halbiert sich die Fläche jedes Mal: $\\frac12+\\frac14+\\dots=1$.\n\n**Regel** für $\\frac{1}{x^p}$: bis $\\infty$ endlich bei $p>1$. Von 0 an endlich bei $p<1$.\n\n**So rechnen:** $\\infty$ durch $b$ ersetzen, integrieren, dann $b\\to\\infty$.\n\n**Brauchst du bei:** Laplace. $\\int_0^\\infty e^{-st}dt=\\frac1s$ für $s>0$.",
+   "fehler": [
+    "„Die Funktion geht gegen 0, also ist das Integral endlich.“ $\\frac1x$ ist das Gegenbeispiel.",
+    "Über eine Polstelle hinweg integrieren: $\\int_{-1}^1\\frac{dx}{x^2}=-2$ ist Unsinn, das Integral ist unendlich."
+   ],
+   "nachfragen": [
+    {
+     "f": "$\\int_0^1\\frac{dx}{\\sqrt x}$?",
+     "a": "$\\left[2\\sqrt x\\right]_0^1=2$. Die Funktion geht bei 0 gegen unendlich, die Fläche ist trotzdem endlich ($p=\\frac12<1$)."
+    }
+   ]
+  },
+  {
+   "id": "MA044",
+   "gruppe": "Hauptsatz und Flächen",
+   "frage": "Warum kann ein Integral null sein, obwohl die Kurve Fläche einschließt?",
+   "antwort": "**Das Integral zählt mit Vorzeichen: oberhalb der x-Achse plus, unterhalb minus.**\n\n**Beispiel:** $\\int_0^{2\\pi}\\sin x\\,dx=0$. Bauch oben $+2$, Bauch unten $-2$. Die echte Fläche ist 4.\n\n**Symmetrie spart Arbeit** bei Grenzen von $-a$ bis $a$:\n\n- **ungerade** Funktion ($f(-x)=-f(x)$), z. B. $x^3$, $\\sin x$, $x\\,e^{-x^2}$: Integral ist 0\n- **gerade** Funktion ($f(-x)=f(x)$), z. B. $x^2$, $\\cos x$, $e^{-x^2}$: zweimal das Integral von $0$ bis $a$\n\n**Beispiel:**\n\n$$\\int_{-3}^{3}x^5\\cos x\\;e^{-x^2}dx=0$$\n\nUngerade mal gerade mal gerade ist ungerade. Kein Rechnen nötig.\n\n**Warum das Vorzeichen sinnvoll ist:** Fließt erst Wärme hinein und dann gleich viel heraus, ist die Bilanz null.\n\n**Brauchst du bei:** Fourierreihen, Bilanzen, Kreisprozessen.",
+   "fehler": [
+    "Nach „Fläche“ gefragt und einfach durchintegriert. Für die echte Fläche an den Nullstellen aufteilen und Beträge nehmen."
+   ]
+  },
+  {
+   "id": "MA045",
+   "gruppe": "Hauptsatz und Flächen",
+   "frage": "Was ist der Mittelwert einer Funktion auf $[a,b]$?",
+   "antwort": "**Integral geteilt durch Länge. Also die Höhe des Rechtecks mit gleicher Fläche:**\n\n$$\\bar f=\\frac{1}{b-a}\\int_a^bf(x)\\,dx$$\n\n**Warum?** Der normale Durchschnitt ist „alles zusammenzählen, durch die Anzahl teilen“. Das Integral ist das Zusammenzählen, $b-a$ ist die „Anzahl“.\n\n**Beispiel:** Wärmekapazität $c(T)=a+bT$ zwischen $T_1$ und $T_2$:\n\n$$\\bar c=a+b\\,\\frac{T_1+T_2}{2}$$\n\nBei linearen Funktionen ist der Mittelwert also einfach der Wert in der Mitte. Bei gekrümmten nicht.\n\n**Zum Merken:** Der Mittelwert von $\\sin^2x$ über eine Periode ist $\\frac12$, weil $\\sin^2x+\\cos^2x=1$ und beide gleich viel beitragen.\n\n**Brauchst du bei:** mittlerer Wärmekapazität, mittlerer Geschwindigkeit im Rohr, thermodynamischer Mitteltemperatur.",
+   "fehler": [
+    "Nur Anfangs- und Endwert mitteln. Das stimmt nur, wenn die Funktion linear ist."
+   ],
+   "nachfragen": [
+    {
+     "f": "Mittelwert von $e^{-t}$ auf $[0,1]$?",
+     "a": "$1-e^{-1}\\approx0{,}632$. Zum Vergleich: Das Mittel aus Anfang und Ende wäre $0{,}684$, also zu hoch, weil die Kurve durchhängt."
+    }
+   ]
+  }
+ ]
+}

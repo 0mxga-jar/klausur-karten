@@ -1,0 +1,174 @@
+{
+ "art": "karten",
+ "id": "mathe-funktionen",
+ "name": "Funktionen und Skizzen",
+ "reihenfolge": 3,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MA046",
+   "gruppe": "Kurven verstehen",
+   "frage": "Wie verändern $f(x-2)$, $f(x)+2$, $2f(x)$ und $f(2x)$ den Graphen von $f$?",
+   "antwort": "**Außen wirkt in y-Richtung und so, wie man es erwartet. Innen wirkt in x-Richtung und genau andersherum.**\n\n![Verschieben und Stauchen](img/ma-verschieben.svg)\n\n- $f(x)+2$: 2 nach oben\n- $2f(x)$: doppelt so hoch\n- $f(x-2)$: 2 nach **rechts**\n- $f(2x)$: auf die Hälfte **gestaucht**\n\n**Warum innen andersherum?** Bei $f(x-2)$ musst du $x$ um 2 größer wählen, damit innen dasselbe steht wie vorher. Alles passiert also 2 später. Bei $f(2x)$ läuft das Innere doppelt so schnell, alles ist früher fertig.\n\n**Beispiel:** $3-2e^{-x/4}$: $e^{-x}$ vierfach gestreckt, gespiegelt, verdoppelt, um 3 gehoben. Start bei 1, Ende bei 3.\n\n**Brauchst du bei:** Verschiebungssätzen der Laplace-Transformation. $f(t-a)$ heißt „beginnt um $a$ später“.",
+   "fehler": [
+    "$f(x-2)$ nach links schieben."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie wird aus $f(2x-6)$ eine Verschiebung?",
+     "a": "Erst ausklammern: $f(2(x-3))$. Also auf die Hälfte gestaucht und um **3** nach rechts, nicht um 6."
+    }
+   ]
+  },
+  {
+   "id": "MA047",
+   "gruppe": "Kurven verstehen",
+   "frage": "Was sagen $f'$ und $f''$ über die Form einer Kurve?",
+   "antwort": "**$f'$ sagt, ob es hoch oder runter geht. $f''$ sagt, ob das schneller oder langsamer wird.**\n\n![Vier Kurvenformen](img/ma-kruemmung.svg)\n\n- $f'>0$: steigt, $f'<0$: fällt\n- $f''>0$: Linkskurve, hohl nach oben (wie eine Schüssel)\n- $f''<0$: Rechtskurve (wie ein Hügel)\n- $f''$ wechselt das Vorzeichen: Wendepunkt\n\n**Warum?** $f''$ ist die Ableitung der Steigung. $f''>0$ heißt: Die Steigung nimmt zu.\n\n**Beispiel:** $e^{-x}$ hat $f'<0$ und $f''>0$. Es fällt, aber immer langsamer. $1-e^{-x}$ steigt ($f'>0$), aber immer langsamer ($f''<0$).\n\n**Brauchst du bei:** DGL ohne Lösung verstehen. Aus $y'=y(1-y)$ liest du ab: zwischen 0 und 1 steigt jede Lösung.",
+   "fehler": [
+    "„$f''<0$, also fällt $f$.“ Nein, die **Steigung** fällt. Die Kurve selbst kann dabei steigen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie erkennst du im Alltag $f''$?",
+     "a": "„Die Inflation sinkt“ heißt: Preise steigen weiter ($f'>0$), aber langsamer ($f''<0$)."
+    }
+   ]
+  },
+  {
+   "id": "MA048",
+   "gruppe": "Kurven verstehen",
+   "frage": "Ist bei $f'(x_0)=0$ immer ein Maximum oder Minimum?",
+   "antwort": "**Nein. $f'=0$ heißt nur „waagerechte Tangente“. Entscheidend ist, ob $f'$ das Vorzeichen wechselt.**\n\n- $f'$ von $+$ nach $-$: Maximum\n- $f'$ von $-$ nach $+$: Minimum\n- kein Wechsel: Sattelpunkt, es geht danach gleich weiter\n\n**Beispiel:** $x^3$ hat $f'=3x^2$. Bei 0 ist die Tangente waagerecht, aber $f'$ ist links **und** rechts positiv. Kein Extremum.\n\n**Der schnelle Test:** $f''(x_0)>0$ gibt Minimum, $f''(x_0)<0$ gibt Maximum. Bei $f''(x_0)=0$ sagt der Test **nichts**. $x^4$ hat bei 0 trotzdem ein Minimum.\n\n**Nicht vergessen:** Auf einem Intervall $[a,b]$ kann der größte Wert auch am Rand liegen, und dort muss $f'$ nicht 0 sein.\n\n**Brauchst du bei:** Optimierung, Extrema mit mehreren Variablen (dort ist der Sattelpunkt der Normalfall).",
+   "fehler": [
+    "Randwerte und Stellen ohne Ableitung (Knicke) nicht prüfen. $|x|$ hat bei 0 ein Minimum, aber keine Ableitung."
+   ]
+  },
+  {
+   "id": "MA049",
+   "gruppe": "Kurven verstehen",
+   "frage": "Wie skizzierst du eine Kurve wie $\\dfrac{4x}{1+x^2}$ in einer Minute, fast ohne Rechnen?",
+   "antwort": "**Vier Fragen: Wo null? Wo nicht definiert? Was passiert weit außen? Welche Symmetrie? Danach nur noch verbinden.**\n\n1. **Null:** nur $x=0$.\n2. **Lücken:** keine, der Nenner ist mindestens 1.\n3. **Außen:** $x^2$ im Nenner gewinnt, also wie $\\frac4x\\to0$.\n4. **Symmetrie:** ungerade, also punktsymmetrisch.\n\nRechts der Null ist die Kurve positiv und geht am Ende auf 0. Also muss dazwischen ein Maximum sein.\n\n$$f'=\\frac{4(1-x^2)}{(1+x^2)^2}=0\\;\\Rightarrow\\;x=\\pm1$$\n\nHöhe: $f(1)=2$, $f(-1)=-2$.\n\n**Nahe 0** ist $f\\approx4x$, damit kennst du auch die Anfangssteigung.\n\n**Warum das reicht:** Eine glatte Kurve hat zwischen diesen Punkten keinen Grund, noch etwas anderes zu tun.\n\n**Brauchst du bei:** Diagrammen in jeder Klausur und um Ergebnisse zu prüfen.",
+   "fehler": [
+    "Sofort drei Ableitungen rechnen. Die ersten vier Fragen liefern schon fast das ganze Bild."
+   ]
+  },
+  {
+   "id": "MA050",
+   "gruppe": "Kurven verstehen",
+   "frage": "Wie liest du bei $\\dfrac{2x+1}{x-1}$ Pol und Asymptote direkt ab?",
+   "antwort": "**Teilen: Dann stehen Asymptote und Pol einzeln da.**\n\n$$\\frac{2x+1}{x-1}=2+\\frac{3}{x-1}$$\n\n![Pol und Asymptote](img/ma-asymptote.svg)\n\n- Weit außen verschwindet der Bruch: Asymptote $y=2$.\n- Bei $x=1$ explodiert er: Pol. Rechts davon $+\\infty$, links $-\\infty$.\n\n**Warum?** Der Bruch ist einfach $\\frac3x$, um 1 nach rechts und 2 nach oben geschoben.\n\n**Regel für weit außen** (nur höchste Potenzen zählen):\n\n- Grad oben kleiner: geht gegen 0\n- gleicher Grad: Verhältnis der Vorfaktoren, hier $\\frac21$\n- Grad oben größer: geht gegen $\\pm\\infty$\n\n**Brauchst du bei:** Plausibilität. Auch eine Lösung einer DGL kann einen Pol haben: $y'=y^2$ mit $y(0)=1$ gibt $y=\\frac{1}{1-t}$, und bei $t=1$ ist Schluss.",
+   "fehler": [
+    "Nullstelle des Nenners immer als Pol ansehen. Bei $\\frac{x^2-1}{x-1}=x+1$ kürzt sie sich weg, es bleibt nur eine Lücke."
+   ]
+  },
+  {
+   "id": "MA051",
+   "gruppe": "Grenzwerte",
+   "frage": "Welche Ausdrücke sind unbestimmt, und welche kannst du sofort hinschreiben?",
+   "antwort": "**Unbestimmt heißt: Zwei Kräfte ziehen in verschiedene Richtungen, und es kommt darauf an, wer stärker ist.**\n\n**Unbestimmt** (umformen nötig):\n\n$$\\frac00,\\;\\frac\\infty\\infty,\\;0\\cdot\\infty,\\;\\infty-\\infty,\\;1^\\infty,\\;0^0,\\;\\infty^0$$\n\n**Sofort klar:**\n\n- $\\frac{1}{\\infty}\\to0$\n- $\\frac{0}{\\infty}\\to0$ (beide ziehen nach 0)\n- $\\infty+\\infty$ und $\\infty\\cdot\\infty\\to\\infty$\n- $\\frac10\\to\\pm\\infty$ (Vorzeichen prüfen)\n- **beschränkt mal 0** geht gegen 0, z. B. $e^{-x}\\sin x$\n\n**Beispiel für „kommt darauf an“**, alle vom Typ $\\frac\\infty\\infty$ für $x\\to\\infty$:\n\n$$\\frac{x}{x^2}\\to0,\\quad\\frac{3x}{x}\\to3,\\quad\\frac{x^2}{x}\\to\\infty$$\n\n**Brauchst du bei:** Langzeitverhalten, uneigentlichen Integralen, Grenzfällen in Formeln.",
+   "fehler": [
+    "$\\infty-\\infty=0$ setzen. Beispiel: $(x^2)-(x)\\to\\infty$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie macht man aus $0\\cdot\\infty$ einen Bruch?",
+     "a": "Einen Faktor als Kehrwert in den Nenner: $x\\ln x=\\frac{\\ln x}{1/x}$. Dann ist l'Hospital möglich."
+    },
+    {
+     "f": "Und aus $1^\\infty$?",
+     "a": "Auf $e$ umschreiben: $f^g=e^{g\\ln f}$. Dann steht im Exponenten $\\infty\\cdot0$."
+    }
+   ]
+  },
+  {
+   "id": "MA052",
+   "gruppe": "Grenzwerte",
+   "frage": "Wann darfst du l'Hospital benutzen, und warum funktioniert es?",
+   "antwort": "**Nur bei $\\frac00$ oder $\\frac\\infty\\infty$. Dann Zähler und Nenner getrennt ableiten:**\n\n$$\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}$$\n\n**Warum?** Nahe der Stelle sieht jede glatte Funktion aus wie ihre Tangente. Sind beide dort 0, bleibt nur das Verhältnis der Steigungen übrig. Wer startet schneller?\n\n**Beispiel** (zweimal nötig):\n\n$$\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}=\\lim_{x\\to0}\\frac{\\sin x}{2x}=\\lim_{x\\to0}\\frac{\\cos x}{2}=\\frac12$$\n\n**Nach jedem Schritt prüfen**, ob es noch $\\frac00$ ist. Wenn nicht, aufhören und einsetzen.\n\nOft geht es mit Taylor schneller: $1-\\cos x\\approx\\frac{x^2}{2}$, also sofort $\\frac12$.\n\n**Brauchst du bei:** Grenzfällen von Formeln, in denen plötzlich $\\frac00$ steht, etwa beim logarithmischen Mittel zweier gleicher Temperaturdifferenzen.",
+   "fehler": [
+    "Die Quotientenregel benutzen. Hier wird oben und unten **getrennt** abgeleitet.",
+    "Anwenden, obwohl nichts unbestimmt ist: $\\lim_{x\\to0}\\frac{x+1}{x+2}=\\frac12$, nicht $\\frac11$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist das logarithmische Mittel, wenn $a=b$?",
+     "a": "$\\frac{a-b}{\\ln a-\\ln b}$ wird $\\frac00$. L'Hospital nach $a$: $\\frac{1}{1/a}=a$. Also einfach der gemeinsame Wert, wie es sein muss."
+    }
+   ]
+  },
+  {
+   "id": "MA053",
+   "gruppe": "Taylor",
+   "frage": "Wozu braucht man Taylor überhaupt?",
+   "antwort": "**Um eine komplizierte Funktion in der Nähe eines Punktes durch ein einfaches Polynom zu ersetzen.**\n\n![Taylor von Sinus](img/ma-taylor.svg)\n\n$$f(x_0+h)\\approx f(x_0)+f'(x_0)\\,h+\\frac{f''(x_0)}{2}h^2$$\n\n**Warum genau diese Zahlen?** Das Polynom soll bei $x_0$ denselben Wert, dieselbe Steigung und dieselbe Krümmung haben. Die 2 im Nenner kommt daher, dass $h^2$ zweimal abgeleitet 2 ergibt.\n\n**Beispiel:** $\\sin x\\approx x-\\frac{x^3}{6}$. Für $x=0{,}5$: $0{,}4792$, exakt $0{,}4794$.\n\n**Wo es dir begegnet:**\n\n- **Linearisieren:** $\\sin\\varphi\\approx\\varphi$ macht aus der Pendelgleichung eine lösbare DGL.\n- **Stabilität:** Nahe dem Gleichgewicht zählt nur die erste Ableitung.\n- **Numerik:** Ein Euler-Schritt ist Taylor bis zur ersten Ordnung.",
+   "fehler": [
+    "Die Näherung weit weg vom Entwicklungspunkt benutzen. $\\sin3\\approx3$ ist Unsinn."
+   ],
+   "nachfragen": [
+    {
+     "f": "Linearisiere $\\sqrt{1+x}$ für kleine $x$.",
+     "a": "$f(0)=1$, $f'(0)=\\frac12$, also $\\sqrt{1+x}\\approx1+\\frac x2$. Test: $\\sqrt{1{,}1}\\approx1{,}05$, exakt $1{,}0488$."
+    }
+   ]
+  },
+  {
+   "id": "MA054",
+   "gruppe": "Taylor",
+   "frage": "Welche Reihen solltest du kennen, und wie bekommst du daraus neue?",
+   "antwort": "**Fünf Reihen reichen. Neue bekommst du durch Einsetzen, fast nie durch Ableiten.**\n\n$$\\begin{aligned}e^x&=1+x+\\tfrac{x^2}{2}+\\tfrac{x^3}{6}+\\dots\\\\ \\sin x&=x-\\tfrac{x^3}{6}+\\tfrac{x^5}{120}-\\dots\\\\ \\cos x&=1-\\tfrac{x^2}{2}+\\tfrac{x^4}{24}-\\dots\\\\ \\tfrac{1}{1-x}&=1+x+x^2+\\dots\\\\ \\ln(1+x)&=x-\\tfrac{x^2}{2}+\\tfrac{x^3}{3}-\\dots\\end{aligned}$$\n\nDie letzten beiden gelten nur für $|x|<1$.\n\n**Beispiel:** $e^{-x^2}$: In $e^u$ setzt du $u=-x^2$:\n\n$$e^{-x^2}=1-x^2+\\tfrac{x^4}{2}-\\dots$$\n\n**Zusammenhang:** Leite die Reihe von $e^x$ gliedweise ab. Jedes Glied rutscht eins nach links, und es kommt dieselbe Reihe heraus. Deshalb ist $(e^x)'=e^x$.\n\n**Brauchst du bei:** Grenzwerten, Näherungen, Euler-Formel, Matrixexponential $e^{At}$.",
+   "fehler": [
+    "Fakultäten vergessen. Bei $\\ln$ und $\\frac{1}{1-x}$ stehen dagegen keine."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie schätzt man den Fehler ab?",
+     "a": "Lagrange-Restglied: höchstens $\\frac{M}{(n+1)!}|h|^{n+1}$, mit $M$ als größtem Betrag der nächsten Ableitung. Beispiel $e^{0{,}1}\\approx1+0{,}1+0{,}005=1{,}105$: Fehler höchstens $\\frac{e^{0{,}1}}{6}\\cdot0{,}001\\approx0{,}0002$."
+    },
+    {
+     "f": "Wie folgt die Euler-Formel?",
+     "a": "$x=i\\varphi$ in $e^x$ einsetzen. Glieder ohne $i$ ergeben $\\cos\\varphi$, Glieder mit $i$ ergeben $\\sin\\varphi$."
+    }
+   ]
+  },
+  {
+   "id": "MA055",
+   "gruppe": "Umkehrfunktionen",
+   "frage": "Wie hängen eine Funktion und ihre Umkehrfunktion zusammen, auch bei der Ableitung?",
+   "antwort": "**$x$ und $y$ tauschen die Rollen. Der Graph wird an der Diagonalen gespiegelt, und aus der Steigung wird ihr Kehrwert:**\n\n$$(f^{-1})'(y)=\\frac{1}{f'(x)}\\quad\\text{mit }y=f(x)$$\n\n**Warum?** Steigung ist „hoch durch rüber“. Beim Spiegeln wird „rüber durch hoch“ daraus. Wie bei $\\frac{dx}{dy}=1\\big/\\frac{dy}{dx}$.\n\n**Beispiel 1:** $y=e^x$ hat die Steigung $e^x=y$. Also hat $\\ln y$ die Steigung $\\frac1y$. Daher kommt $(\\ln x)'=\\frac1x$.\n\n**Beispiel 2:** $y=\\tan x$ hat die Steigung $1+\\tan^2x=1+y^2$. Also\n\n$$(\\arctan y)'=\\frac{1}{1+y^2}$$\n\n**Bedingung:** $f$ muss streng monoton sein, sonst gibt es zu einem $y$ mehrere $x$. $x^2$ musst du erst auf $x\\ge0$ einschränken.\n\n**Brauchst du bei:** Thermodynamik, z. B. $\\left(\\frac{\\partial T}{\\partial S}\\right)_V=1\\big/\\left(\\frac{\\partial S}{\\partial T}\\right)_V$.",
+   "fehler": [
+    "$f^{-1}(x)$ mit $\\frac{1}{f(x)}$ verwechseln. $\\sin^{-1}$ auf dem Taschenrechner ist $\\arcsin$, nicht $\\frac{1}{\\sin}$."
+   ]
+  },
+  {
+   "id": "MA056",
+   "gruppe": "Umkehrfunktionen",
+   "frage": "Warum liefert $\\arctan$ nur Werte zwischen $-\\frac\\pi2$ und $\\frac\\pi2$?",
+   "antwort": "**Weil $\\tan$ sich alle $\\pi$ wiederholt. Für eine Umkehrung muss man sich auf ein Stück festlegen.**\n\n![Arkustangens](img/ma-arctan.svg)\n\n- $\\arctan0=0$, $\\arctan1=\\frac\\pi4$\n- $\\arctan x\\to\\pm\\frac\\pi2$ für $x\\to\\pm\\infty$\n- Ableitung $\\frac{1}{1+x^2}$, also überall steigend\n\nGenauso: $\\arcsin$ liefert Werte von $-\\frac\\pi2$ bis $\\frac\\pi2$, $\\arccos$ von $0$ bis $\\pi$.\n\n**Folge:** Die Gleichung $\\tan x=1$ hat unendlich viele Lösungen: $x=\\frac\\pi4+k\\pi$. Der Taschenrechner zeigt nur eine.\n\n**Beispiel DGL:** $y'=1+y^2$, $y(0)=0$ gibt $\\arctan y=t$, also $y=\\tan t$. Weil $\\arctan$ nie $\\frac\\pi2$ erreicht, lebt die Lösung nur bis $t=\\frac\\pi2$.\n\n**Brauchst du bei:** $\\int\\frac{dx}{1+x^2}$ und beim Winkel komplexer Zahlen. Dort musst du den Quadranten selbst prüfen.",
+   "fehler": [
+    "Mit Grad statt Bogenmaß rechnen. Alle Ableitungs- und Integralformeln gelten nur im **Bogenmaß**."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist $\\arctan(\\tan\\frac{3\\pi}{4})$?",
+     "a": "$-\\frac\\pi4$, nicht $\\frac{3\\pi}4$. $\\tan\\frac{3\\pi}4=-1$, und $\\arctan$ antwortet immer aus seinem eigenen Bereich."
+    }
+   ]
+  },
+  {
+   "id": "MA057",
+   "gruppe": "Stetig und differenzierbar",
+   "frage": "Was ist der Unterschied zwischen stetig und differenzierbar? Und warum interessiert das bei DGL?",
+   "antwort": "**Stetig: kein Sprung. Differenzierbar: kein Sprung, kein Knick und keine senkrechte Tangente.**\n\n- $|x|$ ist bei 0 stetig, hat aber einen Knick: links Steigung $-1$, rechts $+1$.\n- $x^{1/3}$ und $x^{2/3}$ sind bei 0 stetig, aber die Steigung wird dort unendlich.\n\n**Warum?** Differenzierbar heißt: Stark herangezoomt sieht die Kurve wie eine nicht senkrechte Gerade aus. Ein Knick bleibt beim Zoomen ein Knick.\n\n**Bei DGL $x'=f(t,x)$:**\n\n- $f$ stetig: Es gibt durch jeden Startpunkt mindestens eine Lösung.\n- $f$ zusätzlich stetig nach $x$ differenzierbar: Es gibt genau eine (nahe dem Startpunkt).\n\n**Beispiel:** $x'=3x^{2/3}$, $x(0)=0$. Die rechte Seite hat bei $x=0$ unendliche Steigung. Tatsächlich gibt es mehrere Lösungen: $x=0$ und $x=t^3$.\n\n**Brauchst du bei:** Fragen „Existiert genau eine Lösung?“.",
+   "fehler": [
+    "„Nicht differenzierbar, also sicher nicht eindeutig.“ Der Satz **garantiert** dann nur nichts mehr."
+   ],
+   "nachfragen": [
+    {
+     "f": "Welche Richtung gilt immer?",
+     "a": "Differenzierbar heißt immer auch stetig. Umgekehrt nicht."
+    }
+   ]
+  }
+ ]
+}

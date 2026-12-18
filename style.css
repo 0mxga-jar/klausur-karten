@@ -13,6 +13,10 @@ main { max-width: 720px; margin: 0 auto; padding: max(16px, env(safe-area-inset-
 h1 { font-size: 1.6rem; font-weight: 600; line-height: 1.25; margin: 24px 0 8px; }
 h1.klein { font-size: 1.3rem; }
 h2 { font-size: 1.1rem; font-weight: 600; line-height: 1.3; margin: 0 0 8px; }
+h1 + .neben.dicht { margin-top: 0; }
+.dicht { margin: 0 0 4px; }
+.text + .neben { margin-top: 12px; }
+.abstand { margin-top: 24px; }
 h3 { font-size: 0.95rem; font-weight: 600; margin: 0 0 8px; color: var(--grau); }
 p { margin: 0 0 12px; }
 a { color: inherit; text-underline-offset: 3px; }
@@ -25,7 +29,7 @@ section { margin: 32px 0; }
 /* ---------- Knöpfe ---------- */
 button, .knopf {
   display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-width: 0; min-height: var(--hoehe); margin: 0; padding: 8px;
-  font-family: inherit; font-size: 1rem; line-height: 1.25; text-align: center; text-decoration: none;
+  font-family: inherit; font-size: calc(1rem * var(--kf, 1)); line-height: 1.25; text-align: center; text-decoration: none;
   color: var(--schwarz); background: var(--weiss); border: 1px solid var(--schwarz); border-radius: 6px; cursor: pointer;
   -webkit-tap-highlight-color: transparent; touch-action: manipulation;
 }
@@ -36,6 +40,7 @@ button:disabled { opacity: 0.35; cursor: default; }
 :focus-visible { outline: 2px solid var(--schwarz); outline-offset: 2px; }
 .reihe { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); align-items: stretch; gap: 8px; margin: 16px 0; }
 .reihe + .reihe { margin-top: -8px; }
+.messen h1, .messen button, .messen .knopf { white-space: nowrap; }
 input[type="search"] { width: 100%; min-height: var(--hoehe); font: inherit; padding: 8px 12px; border: 1px solid var(--hellgrau); border-radius: 6px; background: var(--weiss); color: inherit; -webkit-appearance: none; appearance: none; }
 
 /* Kopfleiste: drei gleiche Spalten */
@@ -51,12 +56,12 @@ input[type="search"] { width: 100%; min-height: var(--hoehe); font: inherit; pad
 
 /* Auswahl nebeneinander */
 .segment { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin: 16px 0; }
-.segment button { border-radius: 0; margin-left: -1px; gap: 6px; }
+.segment button { border-radius: 0; margin-left: -1px; gap: 5px; padding: 8px 4px; }
 .segment button:first-child { border-radius: 6px 0 0 6px; margin-left: 0; }
 .segment button:last-child { border-radius: 0 6px 6px 0; }
 .segment button[aria-checked="true"] { background: var(--schwarz); color: var(--weiss); }
 .segment button:disabled { opacity: 1; color: #a8a8a8; }
-.segment .zahl { color: var(--grau); font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+.segment .zahl { color: var(--grau); font-size: 0.88em; font-variant-numeric: tabular-nums; }
 .segment [aria-checked="true"] .zahl { color: #ccc; }
 
 /* ---------- Listen ---------- */
@@ -67,6 +72,11 @@ a.zeile.hoch { min-height: 80px; }
 a.zeile:active, .oeffnen:active { background: var(--flaeche); }
 .haupt { display: flex; flex-direction: column; min-width: 0; flex: 1; }
 .titel { font-size: 1.15rem; line-height: 1.35; }
+/* Aufgabentyp: Titel über die ganze Breite, darunter Info und rechts „geschafft/alle“ */
+.typ { font-size: 0.95rem; text-wrap: balance; }
+.typinfo { display: flex; justify-content: space-between; gap: 10px; color: var(--grau); font-size: 0.82rem; line-height: 1.4; }
+.typinfo > :last-child { flex: none; font-variant-numeric: tabular-nums; }
+h1, button, .knopf { text-wrap: balance; }
 .rand { flex: none; text-align: right; display: flex; flex-direction: column; font-variant-numeric: tabular-nums; }
 .pfeil { flex: none; color: var(--grau); font-size: 1.3rem; line-height: 1; }
 .wahl { flex: none; width: 40px; display: flex; align-items: center; cursor: pointer; }
@@ -78,11 +88,20 @@ input[type="checkbox"] { flex: none; width: 22px; height: 22px; margin: 0; accen
 .kopfzeile h2 { margin: 0; align-self: center; }
 .gruppe { margin: 24px 0 0; padding-bottom: 8px; border-bottom: 1px solid var(--hellgrau); }
 .kopfzeile + .gruppe { margin-top: 16px; }
-.termine { margin: 0 0 24px; }
-.termine div { display: grid; grid-template-columns: minmax(0, 1fr) auto 7em; gap: 16px; padding: 4px 0; }
-.termine .optional { color: var(--grau); }
-.termine dd { margin: 0; font-variant-numeric: tabular-nums; }
-.termine dd:last-child { text-align: right; }
+/* Termine: klein, ganz unten am Bildschirmrand */
+main:has(> .termine) { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; padding-bottom: 24px; }
+.fuellt { flex: 1; }
+.termine { font-variant-numeric: tabular-nums; }
+.termine p { margin: 0 0 4px; }
+a.klein { display: inline-block; padding: 12px 0; font-size: 0.88rem; color: var(--grau); }
+.liste.eng { margin: 0; }
+.block + .block { margin-top: 24px; }
+/* Einklappbare Gruppe in langen Listen */
+.klapp { flex: 1; width: auto; justify-content: flex-start; text-align: left; border: none; border-radius: 0; padding: 8px 0; min-height: 56px; font-weight: 600; }
+.klapp .neben { flex: none; font-weight: 400; }
+.dreieck::before { content: "▸"; display: inline-block; width: 16px; color: var(--grau); font-weight: 400; }
+[aria-expanded="true"] .dreieck::before { content: "▾"; }
+.klappinhalt .zeile > .oeffnen { padding-left: 24px; }
 .weglassen { list-style: none; padding: 0; margin: 0; }
 .weglassen li { padding: 12px 0; border-bottom: 1px solid var(--hellgrau); }
 .weglassen strong { font-weight: 600; }
@@ -95,6 +114,7 @@ ul, ol { padding-left: 1.4em; }
 li { margin-bottom: 4px; }
 .text h4 { font-size: 1rem; margin: 20px 0 8px; }
 .katex { font-size: 1.08em; }
+.satz { font-family: var(--serif); font-size: 0.926em; }
 .fd { display: block; overflow-x: auto; overflow-y: hidden; padding: 8px 0; margin: 4px 0; }
 .fd .katex-display { margin: 0; text-align: left; }
 .fd .katex-display > .katex { text-align: left; }
@@ -107,10 +127,15 @@ li { margin-bottom: 4px; }
     linear-gradient(to left, rgba(0,0,0,0.16), rgba(0,0,0,0)) right / 12px 100% no-repeat scroll;
 }
 .tabelle { overflow-x: auto; max-width: 100%; }
-table { border-collapse: collapse; font-size: 0.94rem; }
-th, td { border: 1px solid var(--hellgrau); padding: 6px 10px; text-align: left; vertical-align: top; min-width: 3em; }
+/* separate statt collapse: sonst verliert die stehende erste Spalte beim Schieben ihre Linien */
+table { border-collapse: separate; border-spacing: 0; font-size: 0.94rem; border: 0 solid var(--hellgrau); border-width: 1px 0 0 1px; }
+th, td { border: 0 solid var(--hellgrau); border-width: 0 1px 1px 0; padding: 6px 10px; text-align: left; vertical-align: top; min-width: 3em; }
+.wert, .wert .katex { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.fix tr > :first-child { position: sticky; left: 0; z-index: 1; box-shadow: 1px 0 0 #a8a8a8; }
+.fix td:first-child { background: var(--weiss); }
 th { font-weight: 600; background: var(--flaeche); }
 .mitte { text-align: center; } .rechts { text-align: right; }
+.verlauf { border: none; }
 .verlauf td { border-width: 0 0 1px; padding: 8px 12px 8px 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
 figure.bild { margin: 16px 0; }
 figure.bild img { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; cursor: zoom-in; }
@@ -118,6 +143,7 @@ code { font-size: 0.9em; }
 
 /* ---------- Karte ---------- */
 .frageblock { margin: 24px 0; }
+article > .frage { margin-top: 24px; }
 .frage { font-size: 1.2rem; line-height: 1.45; margin-bottom: 8px; }
 .tippflaeche { min-height: 120px; border: 1px dashed #a8a8a8; color: var(--grau); }
 .antwort { border-top: 1px solid var(--schwarz); padding-top: 16px; }
@@ -137,7 +163,11 @@ details > .text { padding: 0 0 16px 24px; }
 .ergebnis .antwort { margin-top: 0; }
 .weg { margin: 24px 0; }
 .weg > h3 { margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--hellgrau); }
+.besonders { margin: 8px 0; }
 .schritt summary { font-weight: 600; }
+/* Teilaufgaben a), b) … im Lösungsweg */
+.teil { margin: 24px 0 0; border-top: 1px solid var(--schwarz); }
+.teil h4 { margin: 0; padding: 12px 0; font-size: 1rem; border-bottom: 1px solid var(--hellgrau); background: var(--flaeche); padding-left: 8px; }
 .auswahl { display: grid; gap: 8px; margin: 16px 0; }
 .auswahl p { margin: 0; }
 .option { justify-content: flex-start; text-align: left; gap: 12px; padding: 8px 12px; border-color: #a8a8a8; line-height: 1.4; }

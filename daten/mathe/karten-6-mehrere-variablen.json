@@ -1,0 +1,155 @@
+{
+ "art": "karten",
+ "id": "mathe-mehrere",
+ "name": "Mehrere Variablen",
+ "reihenfolge": 6,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MA083",
+   "gruppe": "Partielle Ableitungen",
+   "frage": "Was ist eine partielle Ableitung anschaulich?",
+   "antwort": "**Die Steigung, wenn du nur in eine Richtung gehst und alles andere festhältst.**\n\n**Warum so?** Stell dir eine Berglandschaft $f(x,y)$ vor. Gehst du genau nach Osten, spürst du $\\frac{\\partial f}{\\partial x}$. Gehst du genau nach Norden, spürst du $\\frac{\\partial f}{\\partial y}$. Beides kann völlig verschieden sein.\n\n**Rechnen:** Die anderen Variablen wie Zahlen behandeln.\n\n**Beispiel:** $f=x^2y+e^{xy}$\n\n$$\\begin{aligned}f_x&=2xy+y\\,e^{xy}\\\\ f_y&=x^2+x\\,e^{xy}\\end{aligned}$$\n\nBei $f_x$ ist $y$ im Exponenten nur ein Faktor, wie die 3 in $e^{3x}$.\n\n**Satz von Schwarz:** Die Reihenfolge ist egal (bei glatten Funktionen), $f_{xy}=f_{yx}$. Hier beide Male $2x+(1+xy)\\,e^{xy}$.\n\n**Brauchst du bei:** Wärmeleitung ($\\frac{\\partial T}{\\partial t}$ und $\\frac{\\partial^2T}{\\partial x^2}$ sind verschiedene Dinge), Thermodynamik, Extrema.",
+   "fehler": [
+    "Einen Summanden, der $x$ nicht enthält, stehen lassen. Er ist beim Ableiten nach $x$ eine Konstante, also 0.",
+    "Einen **Faktor** ohne $x$ auf 0 setzen. Faktoren bleiben stehen."
+   ]
+  },
+  {
+   "id": "MA084",
+   "gruppe": "Partielle Ableitungen",
+   "frage": "Warum schreibt man in der Thermodynamik $\\left(\\frac{\\partial p}{\\partial T}\\right)_V$ mit Index?",
+   "antwort": "**Weil das Ergebnis davon abhängt, was du festhältst. In der Thermodynamik kann man die Variablen frei wählen, also muss man es dazusagen.**\n\n**Rechenbeispiel:** $f=x^2+y$, und außerdem sei $u=x+y$.\n\n- $y$ fest: $\\left(\\frac{\\partial f}{\\partial x}\\right)_y=2x$\n- $u$ fest: Dann ist $y=u-x$, also $f=x^2+u-x$ und $\\left(\\frac{\\partial f}{\\partial x}\\right)_u=2x-1$\n\nGleiche Funktion, gleiche Variable, zwei Ergebnisse.\n\n**Warum?** Im ersten Fall bleibt $y$ liegen. Im zweiten muss $y$ kleiner werden, wenn $x$ wächst, und das ändert $f$ mit.\n\n**Physikalisch:** Erwärmst du ein Gas bei festem Volumen, geht alle Wärme in die innere Energie. Bei festem Druck dehnt es sich zusätzlich aus und braucht mehr. Deshalb ist $c_p>c_v$.\n\n**Beispiel ideales Gas** ($p=nRT/V$): $\\left(\\frac{\\partial p}{\\partial T}\\right)_V=\\frac{nR}V=\\frac pT$.\n\n**Brauchst du bei:** allen Zustandsgleichungen.",
+   "fehler": [
+    "Ableiten, bevor die Formel nur noch die richtigen Variablen enthält. Erst umstellen auf $p(T,V)$, dann ableiten."
+   ]
+  },
+  {
+   "id": "MA085",
+   "gruppe": "Partielle Ableitungen",
+   "frage": "Was sagt das totale Differential $df=f_x\\,dx+f_y\\,dy$?",
+   "antwort": "**Kleine Änderungen addieren sich: Steigung in x-Richtung mal Schritt, plus Steigung in y-Richtung mal Schritt.**\n\n**Warum?** Ganz nah herangezoomt ist jede glatte Fläche eben. Auf einer schiefen Ebene kannst du erst nach Osten und dann nach Norden gehen, die Höhen addieren sich.\n\n**Beispiel ideales Gas:** $V=\\frac{nRT}p$. Durch $V$ geteilt wird es besonders schön:\n\n$$\\frac{dV}V=\\frac{dT}T-\\frac{dp}p$$\n\n$T$ steigt um 1 %, $p$ steigt um 2 %: $V$ sinkt um etwa 1 %. Ohne Taschenrechner.\n\n**Das Muster dahinter:** Bei Produkten und Potenzen addieren sich die **relativen** Änderungen, weil der $\\ln$ aus Mal ein Plus macht.\n\n**Brauchst du bei:** erstem Hauptsatz ($du=c_v\\,dT$ für das ideale Gas), Fehlerrechnung, exakten DGL.",
+   "fehler": [
+    "Das Minus bei $\\frac{dp}p$ vergessen. Druck steht im Nenner, mehr Druck heißt weniger Volumen.",
+    "Für große Änderungen benutzen. Das Differential gilt nur für kleine Schritte, sonst integrieren."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist bei der Fehlerrechnung anders?",
+     "a": "Dort nimmt man Beträge: $|f_x|\\Delta x+|f_y|\\Delta y$. Im schlimmsten Fall ziehen alle Fehler in dieselbe Richtung."
+    }
+   ]
+  },
+  {
+   "id": "MA086",
+   "gruppe": "Partielle Ableitungen",
+   "frage": "Wie leitest du $f(x(t),y(t))$ nach $t$ ab?",
+   "antwort": "**Jeder Weg von $t$ zu $f$ zählt. Entlang eines Weges multiplizieren, über die Wege addieren:**\n\n$$\\frac{df}{dt}=f_x\\,\\dot x+f_y\\,\\dot y$$\n\n**Warum?** Das ist das totale Differential durch $dt$ geteilt.\n\n**Beispiel zum Fühlen:** Ein Boot fährt mit 3 km/h flussabwärts. Das Wasser wird flussabwärts um 2 K pro km kälter. Gleichzeitig wärmt die Sonne überall um 1 K pro Stunde. An Bord misst du\n\n$$\\frac{dT}{dt}=\\underbrace{1}_{\\text{Sonne}}+\\underbrace{3\\cdot(-2)}_{\\text{Fahrt}}=-5\\ \\tfrac{\\mathrm K}{\\mathrm h}$$\n\nHier ist $T(t,x)$. Der erste Teil ist $\\frac{\\partial T}{\\partial t}$, der zweite $v\\cdot\\frac{\\partial T}{\\partial x}$.\n\n**Genau das** ist der Konvektionsterm im Wärme- und Stofftransport. Er ist nur die Kettenregel.\n\n**Rechenbeispiel:** $f=x^2y$, $x=\\cos t$, $y=\\sin t$:\n$\\dot f=-2\\sin^2t\\cos t+\\cos^3t$.\n\n**Brauchst du bei:** Erhaltungsgrößen prüfen ($\\dot E=0$ entlang der Lösung).",
+   "fehler": [
+    "$\\frac{\\partial T}{\\partial t}$ und $\\frac{dT}{dt}$ gleichsetzen. Partiell: du stehst am Ufer. Total: du fährst mit."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie prüfst du, ob $E=x^2+y^2$ bei $\\dot x=-y$, $\\dot y=x$ erhalten ist?",
+     "a": "$\\dot E=2x\\cdot(-y)+2y\\cdot x=0$. Ja, die Lösungen laufen auf Kreisen."
+    }
+   ]
+  },
+  {
+   "id": "MA087",
+   "gruppe": "Gradient und Transport",
+   "frage": "Wohin zeigt der Gradient, und wie liegt er zu den Höhenlinien?",
+   "antwort": "**Er zeigt in die Richtung des steilsten Anstiegs, steht senkrecht auf den Höhenlinien, und seine Länge ist die Steigung dort.**\n\n![Gradient senkrecht auf Höhenlinien](img/ma-gradient.svg)\n\n$$\\nabla f=\\binom{f_x}{f_y}$$\n\n**Warum?** Die Änderung in Richtung $\\vec e$ (Länge 1) ist $\\nabla f\\cdot\\vec e=|\\nabla f|\\cos\\alpha$. Am größten bei $\\alpha=0$, also in Gradientenrichtung. Null bei 90°, und dort verläuft die Höhenlinie.\n\n**Beispiel:** $f=x^2+4y^2$ bei $(2,1)$: $\\nabla f=\\binom48$. Steigung in dieser Richtung $\\sqrt{80}\\approx8{,}94$. In Richtung $\\frac15\\binom34$ nur $\\frac{12+32}5=8{,}8$.\n\n**Wärme fließt bergab:**\n\n$$\\vec q=-\\lambda\\,\\nabla T$$\n\nDas Minus sagt: vom Warmen zum Kalten, also gegen den Gradienten. Gleiches Muster bei Diffusion (Fick).\n\n**Brauchst du bei:** Wärme- und Stofftransport, Extrema ($\\nabla f=0$).",
+   "fehler": [
+    "Bei Richtungsableitungen den Richtungsvektor nicht auf Länge 1 bringen."
+   ]
+  },
+  {
+   "id": "MA088",
+   "gruppe": "Gradient und Transport",
+   "frage": "Was bedeuten $\\operatorname{grad}$, $\\operatorname{div}$ und $\\Delta$, jeweils in einem Satz?",
+   "antwort": "- **$\\operatorname{grad}T$**: Wohin wird es am schnellsten wärmer? (Zahl rein, Vektor raus)\n- **$\\operatorname{div}\\vec q$**: Fließt aus einem Punkt mehr heraus als hinein? (Vektor rein, Zahl raus)\n- **$\\Delta T=\\operatorname{div}\\operatorname{grad}T$**: Ist es hier kälter als im Mittel ringsum? (Zahl rein, Zahl raus)\n\n**Zusammen ergeben sie die Wärmeleitungsgleichung** (feste Stoffwerte, keine Quellen):\n\n1. Wärme fließt bergab: $\\vec q=-\\lambda\\operatorname{grad}T$\n2. Was nicht abfließt, erwärmt: $\\rho c\\,\\frac{\\partial T}{\\partial t}=-\\operatorname{div}\\vec q$\n3. Einsetzen:\n\n$$\\frac{\\partial T}{\\partial t}=\\frac{\\lambda}{\\rho c}\\,\\Delta T$$\n\n**Rechnen in kartesischen Koordinaten:**\n\n$$\\begin{aligned}\\operatorname{div}\\vec q&=\\frac{\\partial q_x}{\\partial x}+\\frac{\\partial q_y}{\\partial y}+\\frac{\\partial q_z}{\\partial z}\\\\ \\Delta T&=T_{xx}+T_{yy}+T_{zz}\\end{aligned}$$\n\n**Beispiel:** $T=3x^2-y$: $\\operatorname{grad}T=\\binom{6x}{-1}$, $\\Delta T=6$.\n\n**Brauchst du bei:** Wärme- und Stofftransport. Für Stoffe steht $c$ statt $T$ und $D$ statt $\\lambda/(\\rho c)$.",
+   "fehler": [
+    "$\\operatorname{div}$ von einer Zahl bilden. Divergenz gibt es nur für Vektorfelder."
+   ]
+  },
+  {
+   "id": "MA089",
+   "gruppe": "Gradient und Transport",
+   "frage": "Warum heißt es in Polarkoordinaten $r\\,dr\\,d\\varphi$ und nicht $dr\\,d\\varphi$?",
+   "antwort": "**Weil dasselbe Winkelstück außen länger ist als innen. Die Breite ist $r\\,d\\varphi$.**\n\n![Flächenelement in Polarkoordinaten](img/ma-polar.svg)\n\n**Warum?** Ein kleines Stück ist fast ein Rechteck: $dr$ lang und $r\\,d\\varphi$ breit (Bogenlänge = Radius mal Winkel).\n\n**Allgemein** ist der Faktor der Betrag der Determinante der **Jacobi-Matrix** (alle partiellen Ableitungen):\n\n$$\\det\\begin{pmatrix}\\cos\\varphi&-r\\sin\\varphi\\\\ \\sin\\varphi&r\\cos\\varphi\\end{pmatrix}=r$$\n\nDas passt zur Bedeutung der Determinante: Flächenfaktor.\n\n**Beispiel Kreisfläche:**\n\n$$\\int_0^{2\\pi}\\!\\!\\int_0^Rr\\,dr\\,d\\varphi=2\\pi\\cdot\\frac{R^2}2=\\pi R^2$$\n\nZylinder ebenso $r\\,dr\\,d\\varphi\\,dz$. Kugel: $r^2\\sin\\vartheta\\,dr\\,d\\vartheta\\,d\\varphi$.\n\n**Brauchst du bei:** Rohrströmung (Volumenstrom = Integral über $v(r)\\cdot2\\pi r\\,dr$), Wärmeleitung im Rohr.",
+   "fehler": [
+    "Mittlere Geschwindigkeit im Rohr ohne das $r$ berechnen. Außen ist viel mehr Fläche als innen, das muss ins Gewicht."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie kommt man damit auf $\\int e^{-x^2}dx=\\sqrt\\pi$?",
+     "a": "Integral quadrieren und polar rechnen: $\\int_0^{2\\pi}\\!\\int_0^\\infty e^{-r^2}r\\,dr\\,d\\varphi=2\\pi\\cdot\\frac12=\\pi$. Das $r$ liefert genau die fehlende innere Ableitung."
+    }
+   ]
+  },
+  {
+   "id": "MA090",
+   "gruppe": "Zustand und Prozess",
+   "frage": "Wann ist $P\\,dx+Q\\,dy$ das Differential einer Funktion?",
+   "antwort": "**Wenn die gemischten Ableitungen übereinstimmen:**\n\n$$\\frac{\\partial P}{\\partial y}=\\frac{\\partial Q}{\\partial x}$$\n\n(auf Gebieten ohne Löcher). Das heißt **Integrabilitätsbedingung**.\n\n**Warum?** Gäbe es $F$ mit $F_x=P$ und $F_y=Q$, dann wären beide Seiten gleich $F_{xy}$. Und die Reihenfolge beim Ableiten ist egal.\n\n**Beispiel:** $(2xy+1)\\,dx+(x^2+2y)\\,dy$\n\n- Test: $P_y=2x$, $Q_x=2x$. Passt.\n- $P$ nach $x$ integrieren: $F=x^2y+x+g(y)$\n- Mit $Q$ vergleichen: $x^2+g'=x^2+2y$, also $g=y^2$\n\n$$F=x^2y+x+y^2$$\n\n**Gegenbeispiel:** $y\\,dx-x\\,dy$: $1\\ne-1$. Keine Stammfunktion.\n\n**Brauchst du bei:** exakten DGL (Lösung ist $F=\\text{konst.}$) und den Maxwell-Relationen der Thermodynamik. Die sind nichts anderes als dieser Test.",
+   "fehler": [
+    "$P$ nach $x$ ableiten statt nach $y$. Merke: **über Kreuz** ableiten.",
+    "Beim Integrieren nach $x$ ein $C$ statt $g(y)$ schreiben."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie folgt eine Maxwell-Relation?",
+     "a": "$du=T\\,ds-p\\,dv$ ist exakt. Über Kreuz: $\\left(\\frac{\\partial T}{\\partial v}\\right)_s=-\\left(\\frac{\\partial p}{\\partial s}\\right)_v$."
+    }
+   ]
+  },
+  {
+   "id": "MA091",
+   "gruppe": "Zustand und Prozess",
+   "frage": "Was ist mathematisch der Unterschied zwischen Zustandsgröße und Prozessgröße?",
+   "antwort": "**Zustandsgröße: Nur Start und Ziel zählen. Prozessgröße: Der Weg zählt.**\n\n![Zwei Wege im p-V-Diagramm](img/ma-pv.svg)\n\n**Mathematisch:** Eine Zustandsgröße hat ein exaktes Differential. Ihr Integral ist $F(2)-F(1)$, und über einen geschlossenen Weg 0.\n\n**Beispiel** von (1 m³, 4 bar) nach (4 m³, 1 bar). Arbeit ist die Fläche unter dem Weg:\n\n- oben herum: $4\\,\\text{bar}\\cdot3\\,\\mathrm{m^3}=1200$ kJ\n- unten herum: $1\\,\\text{bar}\\cdot3\\,\\mathrm{m^3}=300$ kJ\n\nGleicher Start, gleiches Ziel, viermal so viel Arbeit. Die innere Energie ändert sich auf beiden Wegen gleich.\n\n**Bergbild:** Der Höhenunterschied zum Gipfel ist eine Zustandsgröße. Der Schweiß ist eine Prozessgröße.\n\n**Schreibweise:** $du$, $dh$, $ds$ mit $d$. Aber $\\delta q$, $\\delta w$ mit $\\delta$.\n\n**Brauchst du bei:** Kreisprozessen: $\\oint du=0$, aber $\\oint\\delta w\\ne0$. Davon lebt jede Wärmekraftmaschine.",
+   "fehler": [
+    "$\\Delta q$ oder $q_2-q_1$ schreiben. Wärme „hat“ man nicht in einem Zustand, sie wird übertragen: $q_{12}$."
+   ]
+  },
+  {
+   "id": "MA092",
+   "gruppe": "Zustand und Prozess",
+   "frage": "Was macht ein integrierender Faktor? (z. B. $\\frac1T$ bei der Entropie)",
+   "antwort": "**Er macht aus einem wegabhängigen Ausdruck ein exaktes Differential.**\n\n**Beispiel:** $y\\,dx-x\\,dy$ ist nicht exakt. Malgenommen mit $\\frac1{y^2}$:\n\n$$\\frac{dx}y-\\frac{x\\,dy}{y^2}=d\\!\\left(\\frac xy\\right)$$\n\nPlötzlich ist es die Quotientenregel.\n\n**In der Thermodynamik:** Beim idealen Gas ist die reversible Wärme $\\delta q=c_v\\,dT+\\frac{RT}v\\,dv$ ($R$ spezifisch). Über Kreuz: $0\\ne\\frac Rv$, also wegabhängig. Durch $T$ geteilt:\n\n$$ds=\\frac{\\delta q_\\text{rev}}T=\\frac{c_v}T\\,dT+\\frac Rv\\,dv$$\n\nÜber Kreuz: $0=0$. Exakt! Deshalb ist die Entropie eine Zustandsgröße, die Wärme nicht.\n\n**Bei linearen DGL dasselbe:** $x'+2x=b$ mal $e^{2t}$ macht die linke Seite zu $(x\\,e^{2t})'$.\n\n**Warum das hilft:** Ein exakter Ausdruck lässt sich einfach integrieren.\n\n**Brauchst du bei:** Entropie, linearen und exakten DGL.",
+   "fehler": [
+    "Die rechte Seite nicht mit malnehmen. Der Faktor gehört auf beide Seiten."
+   ]
+  },
+  {
+   "id": "MA093",
+   "gruppe": "Zustand und Prozess",
+   "frage": "Eine Kurve $F(x,y)=\\text{konst.}$ lässt sich nicht (bequem) nach $y$ auflösen. Wie bekommst du trotzdem $\\frac{dy}{dx}$?",
+   "antwort": "**Entlang der Kurve ändert sich $F$ nicht, also $F_x\\,dx+F_y\\,dy=0$:**\n\n$$\\frac{dy}{dx}=-\\frac{F_x}{F_y}$$\n\n**Beispiel:** Kreis $x^2+y^2=25$ im Punkt $(3,4)$: $\\frac{dy}{dx}=-\\frac{2x}{2y}=-\\frac34$.\n\n**Warum das Minus?** Wird $F$ durch $x$ größer, muss $y$ das ausgleichen, also in die andere Richtung gehen.\n\n**Mit drei Größen** folgt daraus die berühmte Regel\n\n$$\\left(\\frac{\\partial x}{\\partial y}\\right)_{\\!z}\\left(\\frac{\\partial y}{\\partial z}\\right)_{\\!x}\\left(\\frac{\\partial z}{\\partial x}\\right)_{\\!y}=-1$$\n\nNicht $+1$! Denn jeder der drei Schritte bringt ein Minus mit.\n\n**Test am idealen Gas:**\n\n$$\\left(-\\frac pV\\right)\\cdot\\frac VT\\cdot\\frac Tp=-1$$\n\n($\\frac{\\partial p}{\\partial V}$, $\\frac{\\partial V}{\\partial T}$, $\\frac{\\partial T}{\\partial p}$)\n\n**Brauchst du bei:** Umrechnen von Stoffgrößen (Ausdehnung, Kompressibilität), Lösungen in impliziter Form.",
+   "fehler": [
+    "Partielle Ableitungen kürzen wie Brüche. Das ergäbe $+1$. Es geht nicht, weil jedes Mal etwas anderes festgehalten wird."
+   ]
+  },
+  {
+   "id": "MA094",
+   "gruppe": "Extrema und Näherung",
+   "frage": "Wie findest und unterscheidest du Minimum, Maximum und Sattelpunkt bei $f(x,y)$?",
+   "antwort": "**Erst $\\nabla f=0$, dann die Hesse-Matrix $H$ anschauen.**\n\n![Höhenlinien von Minimum und Sattel](img/ma-sattel.svg)\n\n$$H=\\begin{pmatrix}f_{xx}&f_{xy}\\\\f_{xy}&f_{yy}\\end{pmatrix}$$\n\n- $\\det H<0$: Sattel\n- $\\det H>0$, $f_{xx}>0$: Minimum\n- $\\det H>0$, $f_{xx}<0$: Maximum\n- $\\det H=0$: keine Aussage\n\n**Warum die Determinante?** Sie ist das Produkt der Eigenwerte, also der Krümmungen in den Hauptrichtungen. Negativ heißt: in einer Richtung hoch, in der anderen runter.\n\n**Beispiel:** $f=x^3+y^3-3xy$. $\\nabla f=0$ gibt $y=x^2$ und $x=y^2$, also $(0,0)$ und $(1,1)$.\n\n- $(0,0)$: $H=\\begin{pmatrix}0&-3\\\\-3&0\\end{pmatrix}$, $\\det=-9$: Sattel\n- $(1,1)$: $H=\\begin{pmatrix}6&-3\\\\-3&6\\end{pmatrix}$, $\\det=27$: Minimum, $f=-1$\n\n**Brauchst du bei:** Optimierung, Stabilität.",
+   "fehler": [
+    "Nur $f_{xx}>0$ und $f_{yy}>0$ prüfen. $x^2+y^2-3xy$ hat beides und trotzdem einen Sattel.",
+    "Beim Lösen von $\\nabla f=0$ durch $x$ teilen und $(0,0)$ verlieren."
+   ]
+  },
+  {
+   "id": "MA095",
+   "gruppe": "Extrema und Näherung",
+   "frage": "Wie sieht Taylor mit zwei Variablen aus, und wozu brauchst du das bei DGL-Systemen?",
+   "antwort": "**Wie gewohnt: Wert, plus Steigung mal Schritt, plus halbe Krümmung mal Schritt zum Quadrat. Nur sind das jetzt Gradient und Matrix:**\n\n$$f(\\vec x_0+\\vec h)\\approx f(\\vec x_0)+\\nabla f\\cdot\\vec h+\\tfrac12\\,\\vec h^TH\\,\\vec h$$\n\n**Beispiel:** $e^x\\cos y$ um $(0,0)$: $1+x+\\frac12(x^2-y^2)$. Schneller geht es, wenn du die bekannten Reihen malnimmst und höhere Terme weglässt.\n\n**Für nichtlineare Systeme** reicht die erste Ordnung. Nahe einem Gleichgewicht verhält sich $\\dot{\\vec x}=F(\\vec x)$ wie\n\n$$\\dot{\\vec h}=J\\,\\vec h$$\n\nmit der Jacobi-Matrix $J$.\n\n**Beispiel:** $\\dot x=x-xy$, $\\dot y=xy-y$, Gleichgewicht $(1,1)$:\n\n$$J=\\begin{pmatrix}1-y&-x\\\\y&x-1\\end{pmatrix}=\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}$$\n\nEigenwerte $\\pm i$: Das linearisierte System dreht sich um den Punkt.\n\n**Warum das geht:** Der konstante Term ist im Gleichgewicht null, und quadratische Terme sind winzig.",
+   "fehler": [
+    "$J$ allgemein ausrechnen und den Punkt nicht einsetzen.",
+    "Bei Realteil 0 (wie hier) aus der Linearisierung auf Stabilität schließen. Dann entscheidet sie nichts."
+   ]
+  }
+ ]
+}

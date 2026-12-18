@@ -1,0 +1,180 @@
+{
+ "art": "karten",
+ "id": "mathe-lina",
+ "name": "Lineare Algebra",
+ "reihenfolge": 5,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MA069",
+   "gruppe": "Matrizen und Determinanten",
+   "frage": "Was macht eine Matrix anschaulich mit der Ebene?",
+   "antwort": "**Sie verschiebt das Gitter. Die Spalten sagen, wo die Einheitsvektoren landen.**\n\n$$A=\\begin{pmatrix}2&1\\\\0&1\\end{pmatrix}:\\;\\binom10\\to\\binom20,\\,\\binom01\\to\\binom11$$\n\n**Warum reicht das?** Jeder Vektor ist eine Mischung aus den Einheitsvektoren. Die Matrix behält die Mischung bei:\n\n$$A\\binom xy=x\\binom20+y\\binom11$$\n\nEin Produkt $Ax$ ist also immer eine **Mischung der Spalten**.\n\n**Beispiel:** Drehung um 90°: $\\binom10\\to\\binom01$ und $\\binom01\\to\\binom{-1}0$, also\n\n$$\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}$$\n\n**$AB$ heißt:** erst $B$, dann $A$. Deshalb ist $AB\\ne BA$. Erst Socken, dann Schuhe ist etwas anderes als umgekehrt.\n\n**Brauchst du bei:** DGL-Systemen $x'=Ax$. $A$ ordnet jedem Ort eine Geschwindigkeit zu.",
+   "fehler": [
+    "Aus $AB=AC$ auf $B=C$ schließen. Kürzen geht nur, wenn $A$ invertierbar ist.",
+    "$(AB)^{-1}=A^{-1}B^{-1}$. Richtig ist $B^{-1}A^{-1}$: Schuhe zuerst wieder aus."
+   ]
+  },
+  {
+   "id": "MA070",
+   "gruppe": "Matrizen und Determinanten",
+   "frage": "Was sagt dir die Determinante?",
+   "antwort": "**Um welchen Faktor Flächen (3D: Volumen) größer werden. Null heißt: plattgedrückt, nicht umkehrbar.**\n\n![Determinante als Fläche](img/ma-determinante.svg)\n\n$$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc$$\n\n**Warum ist $\\det=0$ so wichtig?** Werden Flächen zu Strichen, landen viele Punkte auf demselben Fleck. Zurückrechnen geht dann nicht.\n\nDiese Aussagen bedeuten alle dasselbe:\n\n- $\\det A\\ne0$\n- $A$ ist invertierbar\n- Spalten sind linear unabhängig\n- $Ax=0$ hat nur $x=0$\n\n**Beispiel:** $\\det\\begin{pmatrix}3&1\\\\1&2\\end{pmatrix}=6-1=5$. Das Einheitsquadrat wird zu einem Parallelogramm mit Fläche 5.\n\n**Regeln:** $\\det(AB)=\\det A\\cdot\\det B$. Bei Dreiecksmatrizen: Diagonale malnehmen.\n\n**Brauchst du bei:** Eigenwerten, Wronski-Determinante.",
+   "fehler": [
+    "$\\det(2A)=2\\det A$. Bei $n\\times n$ ist es $2^n\\det A$, weil jede Seite verdoppelt wird.",
+    "$\\det(A+B)=\\det A+\\det B$. Dafür gibt es keine Regel."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie invertiert man eine $2\\times2$-Matrix im Kopf?",
+     "a": "Diagonale tauschen, Nebendiagonale negativ, durch $\\det$ teilen: $$A^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$$"
+    },
+    {
+     "f": "Was heißt eine negative Determinante?",
+     "a": "Die Orientierung wird umgedreht, wie bei einer Spiegelung. Der Flächenfaktor ist der Betrag."
+    }
+   ]
+  },
+  {
+   "id": "MA071",
+   "gruppe": "Matrizen und Determinanten",
+   "frage": "Was bedeutet „linear unabhängig“ in einfachen Worten?",
+   "antwort": "**Keiner der Vektoren ist überflüssig. Jeder bringt eine neue Richtung.**\n\n**Test:** Aus\n\n$$c_1v_1+c_2v_2+\\dots+c_kv_k=0$$\n\nmuss folgen, dass **alle** $c$ null sind.\n\n**Warum dieser Test?** Gäbe es eine andere Lösung, z. B. $c_3\\ne0$, könntest du nach $v_3$ auflösen. Dann wäre $v_3$ aus den anderen baubar, also überflüssig.\n\n**Beispiel:**\n\n$$\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix},\\;\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix},\\;\\begin{pmatrix}1\\\\3\\\\4\\end{pmatrix}$$\n\nDer dritte ist die Summe der ersten beiden, also abhängig. Die drei spannen nur eine Ebene auf.\n\n**Schnell:** Zwei Vektoren sind genau dann abhängig, wenn einer ein Vielfaches des anderen ist.\n\n**Auch für Funktionen:** $e^{-2t}$ und $e^{3t}$ sind unabhängig. $e^{t}$ und $5e^{t}$ nicht.\n\n**Brauchst du bei:** Fundamentalsystemen. $n$ unabhängige Lösungen reichen, um alle zu bauen.",
+   "fehler": [
+    "„Alle $c=0$ löst die Gleichung, also unabhängig.“ Das löst sie immer. Es muss die **einzige** Lösung sein."
+   ],
+   "nachfragen": [
+    {
+     "f": "Kann man mehr als 3 unabhängige Vektoren im $\\mathbb R^3$ haben?",
+     "a": "Nein. Es gibt nur drei Richtungen, der vierte ist immer aus den anderen baubar."
+    }
+   ]
+  },
+  {
+   "id": "MA072",
+   "gruppe": "Gleichungssysteme",
+   "frage": "Was macht der Gauß-Algorithmus eigentlich, und was ist der Rang?",
+   "antwort": "**Gauß räumt auf, ohne die Lösungen zu ändern. Der Rang ist die Zahl der Zeilen, die am Ende nicht null sind: die echten Informationen.**\n\n**Erlaubt**, weil umkehrbar: Zeilen tauschen, mit einer Zahl $\\ne0$ malnehmen, Vielfaches einer Zeile zu einer anderen addieren.\n\n**Beispiel:**\n\n$$\\begin{pmatrix}1&2&1\\\\2&4&3\\\\3&6&4\\end{pmatrix}\\to\\begin{pmatrix}1&2&1\\\\0&0&1\\\\0&0&0\\end{pmatrix}$$\n\nDrei Gleichungen, aber nur zwei echte. Die dritte war erste plus zweite. Rang 2.\n\n**Warum interessiert das?** Unbekannte minus Rang gibt die Zahl der **frei wählbaren** Größen. Hier $3-2=1$.\n\n**Merke:** Zeilenrang gleich Spaltenrang. Es gibt also genauso viele unabhängige Spalten wie Zeilen.\n\n**Brauchst du bei:** Eigenvektoren (dort **muss** eine Nullzeile entstehen) und Koeffizientenvergleich.",
+   "fehler": [
+    "Bei der Determinante Zeilen mit einer Zahl malnehmen, ohne das zu notieren. Das Gleichungssystem bleibt gleich, die Determinante ändert sich.",
+    "Beim Eigenvektor keine Nullzeile bekommen und trotzdem weiterrechnen. Dann ist der Eigenwert falsch."
+   ]
+  },
+  {
+   "id": "MA073",
+   "gruppe": "Gleichungssysteme",
+   "frage": "Wie viele Lösungen kann ein lineares Gleichungssystem haben?",
+   "antwort": "**Keine, genau eine oder unendlich viele. Zwei oder fünf gibt es nie.**\n\n![Drei Fälle bei zwei Geraden](img/ma-gls.svg)\n\n**Nach Gauß abzulesen:**\n\n- Zeile $0\\;0\\;0\\,|\\,5$: Widerspruch, **keine**\n- in jeder Spalte ein Kopf (Pivot): **genau eine**\n- sonst: **unendlich viele**, freie Größen frei wählen\n\n**Warum nie genau zwei?** Hast du zwei Lösungen $x$ und $y$, dann löst auch jeder Punkt auf der Geraden durch beide das System, z. B. die Mitte:\n\n$$A\\,\\tfrac{x+y}{2}=\\tfrac{b+b}{2}=b$$\n\n**Beispiel:** $x+y=2$ und $2x+2y=4$ ist zweimal dieselbe Gerade. Mit $2x+2y=5$ sind sie parallel: keine Lösung.\n\n**Brauchst du bei:** Konstanten aus Anfangswerten bestimmen. Ist die Wronski-Determinante nicht 0, gibt es genau eine Wahl.",
+   "fehler": [
+    "$\\det A=0$ mit „keine Lösung“ gleichsetzen. Es können auch unendlich viele sein, das entscheidet $b$."
+   ]
+  },
+  {
+   "id": "MA074",
+   "gruppe": "Gleichungssysteme",
+   "frage": "Was sind Kern und Bild einer Matrix?",
+   "antwort": "**Kern: alles, was auf null fällt. Bild: alles, was herauskommen kann.**\n\n**Beispiel:**\n\n$$A=\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$$\n\n- **Bild:** Beide Spalten zeigen in Richtung $\\binom12$. Es kommt nur diese Gerade heraus.\n- **Kern:** $x+2y=0$, also alle Vielfachen von $\\binom{-2}{1}$.\n\n**Warum gehören sie zusammen?** Was in den Kern fällt, fehlt im Bild:\n\n$$\\dim\\text{Kern}+\\text{Rang}=\\text{Zahl der Spalten}$$\n\nHier $1+1=2$. Passt.\n\n**Bild heißt auch:** $Ax=b$ ist nur lösbar, wenn $b$ im Bild liegt. $b=\\binom36$ geht, $b=\\binom10$ nicht.\n\n**Brauchst du bei:** Der Eigenraum zu $\\lambda$ **ist** der Kern von $A-\\lambda I$. Und die homogene Lösung einer linearen DGL ist der Kern von „DGL links“.",
+   "fehler": [
+    "Kern leer nennen. Der Nullvektor ist immer drin. Man sagt: Der Kern ist trivial."
+   ]
+  },
+  {
+   "id": "MA075",
+   "gruppe": "Gleichungssysteme",
+   "frage": "Warum ist die Gesamtlösung immer „homogen + partikulär“?",
+   "antwort": "**Weil sich zwei Lösungen von $Ax=b$ nur um etwas unterscheiden, das $A$ auf null schickt.**\n\n![Homogene und partikuläre Lösung](img/ma-loesung.svg)\n\n**Warum?** Sind $x$ und $x_p$ beide Lösungen, dann gilt\n\n$$A(x-x_p)=b-b=0$$\n\nDer Unterschied ist also eine homogene Lösung. Umgekehrt: Addierst du zu $x_p$ etwas Homogenes, bleibt $b$ unverändert.\n\n**Beispiel LGS:** $x+y=2$: $\\binom xy=\\binom20+c\\binom{-1}1$.\n\n**Beispiel DGL:** $x'+2x=6$: $x=3+C\\,e^{-2t}$.\n\nEs ist **dieselbe Struktur**. Links steht jedes Mal etwas Lineares, und nur die Linearität wurde benutzt. Bei der DGL heißt das: Die homogene Lösung bringt die Freiheit für den Anfangswert mit. Die partikuläre erledigt die rechte Seite.\n\n**Brauchst du bei:** jeder inhomogenen linearen DGL und jedem System $x'=Ax+b$.",
+   "fehler": [
+    "$C$ schon aus der homogenen Lösung bestimmen. Anfangswerte immer erst in die **Gesamtlösung** einsetzen.",
+    "Vor die partikuläre Lösung auch ein $C$ schreiben. Dann stimmt die rechte Seite nicht mehr."
+   ],
+   "nachfragen": [
+    {
+     "f": "Ist die partikuläre Lösung eindeutig?",
+     "a": "Nein. Jeder Punkt auf der verschobenen Geraden taugt. Man nimmt die bequemste."
+    }
+   ]
+  },
+  {
+   "id": "MA076",
+   "gruppe": "Eigenwerte",
+   "frage": "Was ist ein Eigenvektor anschaulich?",
+   "antwort": "**Eine Richtung, die die Matrix nicht verdreht. Sie wird nur gestreckt, und zwar um den Eigenwert:**\n\n$$A\\,v=\\lambda\\,v$$\n\n![Eigenvektoren bleiben in ihrer Richtung](img/ma-eigenvektor.svg)\n\n**Beispiel:** $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$\n\n- $\\binom11\\to\\binom33$: gleiche Richtung, $\\lambda=3$\n- $\\binom1{-1}\\to\\binom1{-1}$: gleiche Richtung, $\\lambda=1$\n- $\\binom10\\to\\binom21$: verdreht, kein Eigenvektor\n\n**Warum ist das so nützlich?** In diesen Richtungen verhält sich die Matrix wie eine einfache **Zahl**. Ein gekoppeltes Problem zerfällt in lauter einzelne.\n\n**Für $x'=Ax$:** Startest du auf einer Eigenrichtung, bleibst du darauf, denn die Geschwindigkeit zeigt in dieselbe Richtung. Du läufst mit $e^{\\lambda t}$ nach außen oder innen.\n\n**Brauchst du bei:** DGL-Systemen, Stabilität, gekoppelten Reaktionen.",
+   "fehler": [
+    "Den Nullvektor als Eigenvektor angeben. Er zählt nicht. $\\lambda=0$ als Eigen**wert** ist dagegen erlaubt."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was bedeutet $\\lambda=0$?",
+     "a": "Diese Richtung wird auf null gedrückt, also $\\det A=0$. Der Eigenraum ist der Kern."
+    }
+   ]
+  },
+  {
+   "id": "MA077",
+   "gruppe": "Eigenwerte",
+   "frage": "Warum berechnet man Eigenwerte mit $\\det(A-\\lambda I)=0$? Und wie geht das bei $2\\times2$ im Kopf?",
+   "antwort": "**Weil $(A-\\lambda I)v=0$ eine Lösung $v\\ne0$ haben soll. Das geht nur, wenn die Matrix plattdrückt, also Determinante 0 hat.**\n\n**Kurzweg bei $2\\times2$:**\n\n$$\\lambda^2-(\\text{Spur})\\,\\lambda+\\det=0$$\n\nDie Spur ist die Summe der Diagonale.\n\n**Beispiel:** $A=\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$: Spur 7, $\\det=12-2=10$.\n\n$$\\lambda^2-7\\lambda+10=0\\;\\Rightarrow\\;\\lambda=5,\\;\\lambda=2$$\n\n**Kontrolle (immer machen):** Summe der Eigenwerte = Spur ($5+2=7$), Produkt = $\\det$ ($5\\cdot2=10$). Das gilt auch bei $3\\times3$.\n\n**Stabilität ohne Rechnen** bei $2\\times2$: Spur negativ und $\\det$ positiv heißt, beide Realteile sind negativ.\n\n**Brauchst du bei:** Systemen und auch bei $x''+px'+qx=0$: Die charakteristische Gleichung ist genau dieses Polynom.",
+   "fehler": [
+    "$\\lambda$ auch von den Einträgen neben der Diagonale abziehen. Nur von der Diagonale!"
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie sieht man Eigenwerte sofort?",
+     "a": "Bei Dreiecks- und Diagonalmatrizen stehen sie auf der Diagonale."
+    }
+   ]
+  },
+  {
+   "id": "MA078",
+   "gruppe": "Eigenwerte",
+   "frage": "Wie findest du den Eigenvektor zu einem Eigenwert bei $2\\times2$ in einer Zeile?",
+   "antwort": "**$\\lambda$ einsetzen, eine Zeile $(a\\;\\;b)$ nehmen, Einträge tauschen und bei einem das Vorzeichen ändern: $v=\\binom{b}{-a}$.**\n\n**Warum?** Die Zeile verlangt $a\\,v_1+b\\,v_2=0$. Und $a\\cdot b+b\\cdot(-a)=0$ stimmt immer. Die zweite Zeile ist ein Vielfaches der ersten und sagt nichts Neues.\n\n**Beispiel:** $A=\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$\n\n- $\\lambda=5$: $\\begin{pmatrix}-1&1\\\\2&-2\\end{pmatrix}$, Zeile $(-1\\;\\;1)$ gibt $v=\\binom11$\n- $\\lambda=2$: $\\begin{pmatrix}2&1\\\\2&1\\end{pmatrix}$, Zeile $(2\\;\\;1)$ gibt $v=\\binom1{-2}$\n\n**Probe:** $A\\binom11=\\binom55=5\\binom11$. Stimmt.\n\nJedes Vielfache ist auch richtig. $\\binom{-2}4$ ist genauso gut wie $\\binom1{-2}$.\n\n**Brauchst du bei:** $x(t)=c_1e^{5t}\\binom11+c_2e^{2t}\\binom1{-2}$.",
+   "fehler": [
+    "Bei einer Nullzeile $(0\\;\\;0)$ den Trick anwenden. Nimm die andere Zeile.",
+    "Eigenvektor zum falschen Eigenwert schreiben. Probe dauert fünf Sekunden."
+   ]
+  },
+  {
+   "id": "MA079",
+   "gruppe": "Eigenwerte",
+   "frage": "Was bringt Diagonalisieren ($A=PDP^{-1}$)?",
+   "antwort": "**Man wechselt in das Koordinatensystem der Eigenvektoren. Dort ist die Matrix nur noch eine Liste von Zahlen.**\n\n- $P$: Eigenvektoren als Spalten\n- $D$: Eigenwerte auf der Diagonale, in **gleicher** Reihenfolge\n\n**Warum praktisch?** In der Mitte kürzt sich $P^{-1}P$ weg:\n\n$$A^n=P\\,D^n\\,P^{-1},\\qquad e^{At}=P\\,e^{Dt}\\,P^{-1}$$\n\n$D^n$ und $e^{Dt}$ rechnet man einfach für jeden Eintrag einzeln.\n\n**Beispiel:** $A=\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$:\n\n$$P=\\begin{pmatrix}1&1\\\\1&-2\\end{pmatrix},\\quad D=\\begin{pmatrix}5&0\\\\0&2\\end{pmatrix}$$\n\nFür $x'=Ax$ und $y=P^{-1}x$ wird daraus $y_1'=5y_1$ und $y_2'=2y_2$. Zwei einzelne DGL, die nichts mehr voneinander wissen.\n\n**Brauchst du bei:** Matrixexponential, Entkoppeln von Systemen.",
+   "fehler": [
+    "$e^{A}$ bilden, indem man $e$ hoch jeden Eintrag rechnet. Das geht nur bei Diagonalmatrizen."
+   ]
+  },
+  {
+   "id": "MA080",
+   "gruppe": "Eigenwerte",
+   "frage": "Wann lässt sich eine Matrix nicht diagonalisieren, und was macht man dann?",
+   "antwort": "**Wenn ein mehrfacher Eigenwert zu wenige Eigenvektoren liefert.**\n\n**Beispiel:** $A=\\begin{pmatrix}3&1\\\\0&3\\end{pmatrix}$ hat $\\lambda=3$ doppelt.\n\n$A-3I=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}$ gibt nur **eine** Richtung: $v=\\binom10$.\n\n**Ausweg: Hauptvektor** $w$ aus\n\n$$(A-\\lambda I)\\,w=v$$\n\nHier $w=\\binom01$. Die zweite Lösung von $x'=Ax$ ist dann\n\n$$e^{3t}\\,(w+t\\,v)=e^{3t}\\binom t1$$\n\n**Warum das $t$?** Es ist dasselbe wie bei $x''+2x'+x=0$: Fehlt durch eine doppelte Nullstelle eine zweite Lösung, springt $t\\,e^{\\lambda t}$ ein.\n\n**Immer diagonalisierbar:** $n$ verschiedene Eigenwerte, oder eine symmetrische Matrix.\n\n**Brauchst du bei:** Systemen mit doppeltem Eigenwert.",
+   "fehler": [
+    "„Doppelter Eigenwert, also nicht diagonalisierbar.“ Nicht automatisch: $\\begin{pmatrix}3&0\\\\0&3\\end{pmatrix}$ hat zwei Eigenvektoren. Erst nachrechnen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie heißen die beiden Vielfachheiten?",
+     "a": "Algebraisch: wie oft $\\lambda$ Nullstelle ist. Geometrisch: wie viele unabhängige Eigenvektoren es gibt. Diagonalisierbar heißt, dass beide für jedes $\\lambda$ gleich sind."
+    }
+   ]
+  },
+  {
+   "id": "MA081",
+   "gruppe": "Eigenwerte",
+   "frage": "Wie kann eine reelle Matrix komplexe Eigenwerte haben? Was heißt das?",
+   "antwort": "**Sie dreht. Bei einer Drehung behält keine reelle Richtung ihre Richtung, also gibt es keinen reellen Eigenvektor.**\n\n**Beispiel:** Drehung um 90°:\n\n$$\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}:\\quad\\lambda^2+1=0,\\;\\lambda=\\pm i$$\n\nDas passt dazu, dass $i$ eine Vierteldrehung **ist**.\n\nAllgemein hat\n\n$$\\begin{pmatrix}a&-b\\\\b&a\\end{pmatrix}$$\n\ndie Eigenwerte $a\\pm ib$. Sie verhält sich wie die komplexe Zahl $a+ib$: drehen und strecken.\n\n**Für $x'=Ax$** (Phasenbild):\n\n- $\\lambda=\\pm ib$: Kreise oder Ellipsen\n- $a<0$: Spirale nach innen\n- $a>0$: Spirale nach außen\n\n**Beispiel:** $a=-1$, $b=2$: Das System umrundet die 0 alle $\\frac{2\\pi}2\\approx3{,}14$ Zeiteinheiten. Der Abstand fällt dabei wie $e^{-t}$.\n\n**Brauchst du bei:** Schwingungen, Räuber-Beute-Modellen.",
+   "fehler": [
+    "Aus komplexen Eigenwerten schließen, das System habe keine reelle Lösung. Es hat reelle, sie schwingen nur."
+   ]
+  },
+  {
+   "id": "MA082",
+   "gruppe": "Eigenwerte",
+   "frage": "Was ist an symmetrischen Matrizen so angenehm?",
+   "antwort": "**Alle Eigenwerte sind reell, die Eigenvektoren stehen senkrecht aufeinander, und man kann immer diagonalisieren.**\n\n**Warum?** Eine symmetrische Matrix dreht nicht. Sie streckt nur, und zwar entlang von Achsen, die senkrecht zueinander liegen. Aus einem Kreis wird eine Ellipse, die Eigenvektoren sind ihre Achsen.\n\n**Beispiel:** $\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$: $\\lambda=3$ mit $\\binom11$, $\\lambda=1$ mit $\\binom1{-1}$. Skalarprodukt $1-1=0$, also senkrecht.\n\n**Definit heißt:**\n\n- alle $\\lambda>0$: positiv definit, „Schüssel“\n- alle $\\lambda<0$: negativ definit, „Hügel“\n- gemischt: indefinit, „Sattel“\n\n**Schnell bei $2\\times2$:** $\\det<0$ heißt Sattel. $\\det>0$ und Eintrag oben links positiv heißt Schüssel.\n\n**Brauchst du bei:** Extrema mit zwei Variablen. Die Hesse-Matrix ist immer symmetrisch, weil man die Ableitungsreihenfolge vertauschen darf.",
+   "fehler": [
+    "Positiv definit mit „alle Einträge positiv“ verwechseln. $\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$ hat $\\lambda=3$ und $\\lambda=-1$: Sattel."
+   ]
+  }
+ ]
+}

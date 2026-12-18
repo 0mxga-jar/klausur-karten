@@ -1,0 +1,155 @@
+{
+ "art": "karten",
+ "id": "mathe-komplex",
+ "name": "Trigonometrie, komplexe Zahlen",
+ "reihenfolge": 4,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MA058",
+   "gruppe": "Sinus und Kosinus",
+   "frage": "Wie holst du dir Werte und Vorzeichen von $\\sin$ und $\\cos$ aus dem Einheitskreis?",
+   "antwort": "**Lauf auf dem Kreis mit Radius 1 um den Winkel $\\varphi$. Dann ist $\\cos\\varphi$ die x-Koordinate und $\\sin\\varphi$ die y-Koordinate.**\n\n![Einheitskreis](img/ma-einheitskreis.svg)\n\n| $\\varphi$ | $0$ | $\\frac\\pi6$ | $\\frac\\pi4$ | $\\frac\\pi3$ | $\\frac\\pi2$ |\n|---|---|---|---|---|---|\n| $\\sin$ | $\\frac{\\sqrt0}2$ | $\\frac{\\sqrt1}2$ | $\\frac{\\sqrt2}2$ | $\\frac{\\sqrt3}2$ | $\\frac{\\sqrt4}2$ |\n\nFür $\\cos$ liest du die Zeile rückwärts.\n\n**Was du am Bild sofort siehst:**\n\n- $\\sin^2\\varphi+\\cos^2\\varphi=1$ (Pythagoras)\n- $\\sin(-\\varphi)=-\\sin\\varphi$, $\\cos(-\\varphi)=\\cos\\varphi$\n- halbe Drehung: $\\cos(\\varphi+\\pi)=-\\cos\\varphi$\n- $\\sin(\\pi-\\varphi)=\\sin\\varphi$ (gleiche Höhe links)\n\n**Beispiel:** $\\cos\\frac{2\\pi}3$: links oben, also negativ, gleiche Größe wie bei $\\frac\\pi3$: $-\\frac12$.\n\n**Brauchst du bei:** Anfangswerten ($\\cos0=1$, $\\sin0=0$) und Randbedingungen ($\\sin n\\pi=0$).",
+   "fehler": [
+    "$\\cos\\frac\\pi2=1$ und $\\sin\\frac\\pi2=0$ vertauschen. Beim Winkel 90° bist du ganz oben: x ist 0, y ist 1."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie rechnest du Grad in Bogenmaß um?",
+     "a": "Mal $\\frac{\\pi}{180}$. Bogenmaß ist einfach die gelaufene Strecke auf dem Einheitskreis, einmal herum ist $2\\pi$."
+    },
+    {
+     "f": "Warum ist $(\\sin x)'=\\cos x$ nur im Bogenmaß?",
+     "a": "Weil nur dort für kleine Winkel $\\sin x\\approx x$ gilt (Höhe ist fast gleich Bogenlänge). In Grad käme ein Faktor $\\frac{\\pi}{180}$ dazu."
+    }
+   ]
+  },
+  {
+   "id": "MA059",
+   "gruppe": "Sinus und Kosinus",
+   "frage": "Was bedeuten $A$, $\\omega$ und $\\varphi$ in $A\\cos(\\omega t-\\varphi)$?",
+   "antwort": "**$A$ ist die Höhe, $\\omega$ das Tempo, $\\varphi$ die Verspätung (als Winkel).**\n\n- **Amplitude** $A$: größter Ausschlag\n- **Kreisfrequenz** $\\omega$: Winkel pro Zeit in rad/s\n- **Periode:** $T=\\frac{2\\pi}{\\omega}$, denn nach $2\\pi$ ist man einmal herum\n- **Frequenz:** $f=\\frac1T=\\frac{\\omega}{2\\pi}$\n- **Verschiebung in der Zeit:** $t_0=\\frac\\varphi\\omega$\n\n**Beispiel:** $2\\cos(3t-1{,}5)$: Ausschlag 2, Periode $\\frac{2\\pi}3\\approx2{,}09$, das Maximum kommt bei $t=0{,}5$.\n\n**Warum $t_0=\\varphi/\\omega$?** Klammere $\\omega$ aus: $\\omega\\left(t-\\frac\\varphi\\omega\\right)$. Jetzt steht die Verschiebung da, wie bei jedem $f(t-t_0)$.\n\n**Brauchst du bei:** Schwingungs-DGL. Aus $x''=-\\omega^2x$ liest du die Periode direkt ab: $x''=-9x$ hat $\\omega=3$.",
+   "fehler": [
+    "Bei $x''=-9x$ mit $\\omega=9$ rechnen. Es ist $\\omega^2=9$.",
+    "$T=\\frac{1}{\\omega}$ statt $\\frac{2\\pi}{\\omega}$."
+   ]
+  },
+  {
+   "id": "MA060",
+   "gruppe": "Sinus und Kosinus",
+   "frage": "Wie bekommst du die Additionstheoreme, ohne sie auswendig zu lernen?",
+   "antwort": "**Mit $e^{i(a+b)}=e^{ia}\\cdot e^{ib}$. Beide Seiten ausschreiben und vergleichen:**\n\n$$\\begin{aligned}&\\cos(a+b)+i\\sin(a+b)\\\\&=(\\cos a+i\\sin a)(\\cos b+i\\sin b)\\end{aligned}$$\n\nAusmultiplizieren ($i^2=-1$), dann Teile ohne $i$ und mit $i$ trennen:\n\n$$\\begin{aligned}\\cos(a+b)&=\\cos a\\cos b-\\sin a\\sin b\\\\ \\sin(a+b)&=\\sin a\\cos b+\\cos a\\sin b\\end{aligned}$$\n\n**Warum so?** Zwei Drehungen hintereinander sind eine Drehung um die Summe. Mehr sagen die Formeln nicht.\n\n**Mit $a=b$:**\n\n- $\\sin2a=2\\sin a\\cos a$\n- $\\cos2a=\\cos^2a-\\sin^2a=1-2\\sin^2a$\n\n**Beispiel:** $\\cos(x+\\frac\\pi2)=\\cos x\\cdot0-\\sin x\\cdot1=-\\sin x$.\n\n**Brauchst du bei:** Phasenverschiebungen, $\\int\\sin^2$, Umformen von Schwingungen.",
+   "fehler": [
+    "$\\sin(a+b)=\\sin a+\\sin b$. Gegenbeispiel $a=b=\\frac\\pi2$: links 0, rechts 2."
+   ]
+  },
+  {
+   "id": "MA061",
+   "gruppe": "Sinus und Kosinus",
+   "frage": "Wie integrierst du $\\sin^2x$?",
+   "antwort": "**Nicht direkt. Erst das Quadrat mit dem doppelten Winkel loswerden:**\n\n$$\\sin^2x=\\frac{1-\\cos2x}{2},\\quad\\cos^2x=\\frac{1+\\cos2x}{2}$$\n\nDann ist es ein Grundintegral:\n\n$$\\int\\sin^2x\\,dx=\\frac x2-\\frac{\\sin2x}{4}+C$$\n\n**Warum sieht das so aus?** $\\sin^2$ pendelt zwischen 0 und 1 um den Mittelwert $\\frac12$, und zwar doppelt so schnell wie $\\sin$. Der Teil $\\frac x2$ ist der Mittelwert, der Rest ist die Welle darum.\n\n**Beispiel:** Über eine ganze Periode bleibt nur der Mittelwert:\n\n$$\\int_0^{2\\pi}\\sin^2x\\,dx=\\frac12\\cdot2\\pi=\\pi$$\n\n**Bei $\\sin x\\cos x$** ist es leichter: $u=\\sin x$ gibt $\\frac12\\sin^2x+C$.\n\n**Brauchst du bei:** Fourier-Koeffizienten (dort steht immer dieses $\\pi$) und mittlerer Leistung.",
+   "fehler": [
+    "$\\int\\sin^2x\\,dx=\\frac{\\sin^3x}{3}$. Dafür müsste noch ein $\\cos x$ daneben stehen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Merkhilfe für das Vorzeichen?",
+     "a": "$x=0$ einsetzen: $\\sin^2 0=0$, also muss $1-\\cos0=0$ herauskommen. Bei $\\cos^2$ gehört deshalb das Plus hin."
+    }
+   ]
+  },
+  {
+   "id": "MA062",
+   "gruppe": "Sinus und Kosinus",
+   "frage": "Wie fasst du $3\\cos t+4\\sin t$ zu einer einzigen Schwingung zusammen?",
+   "antwort": "**$A\\cos\\omega t+B\\sin\\omega t$ ist immer eine verschobene Kosinuskurve mit Amplitude $\\sqrt{A^2+B^2}$:**\n\n$$3\\cos t+4\\sin t=5\\cos(t-0{,}927)$$\n\n![Zeigerdreieck](img/ma-zeiger.svg)\n\nAllgemein $C\\cos(\\omega t-\\varphi)$ mit\n\n$$C=\\sqrt{A^2+B^2},\\quad\\cos\\varphi=\\frac AC,\\;\\sin\\varphi=\\frac BC$$\n\n**Warum?** Multipliziere $C\\cos(\\omega t-\\varphi)$ mit dem Additionstheorem aus: $C\\cos\\varphi\\cos\\omega t+C\\sin\\varphi\\sin\\omega t$. Vergleich: $A=C\\cos\\varphi$, $B=C\\sin\\varphi$. Das ist ein rechtwinkliges Dreieck.\n\n**Beispiel:** $\\varphi=\\arctan\\frac43\\approx0{,}927$. Die Amplitude ist 5, nicht 7, weil die beiden Maxima zu verschiedenen Zeiten kommen.\n\n**Brauchst du bei:** Lösungen von Schwingungs-DGL. Erst so siehst du, wie weit es wirklich ausschlägt.",
+   "fehler": [
+    "Amplituden addieren: $3+4=7$.",
+    "$\\varphi=\\arctan\\frac BA$ auch bei $A<0$ benutzen. Dann liegt der Winkel im falschen Quadranten, $\\pi$ muss dazu."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist $-\\cos t+\\sin t$?",
+     "a": "$C=\\sqrt2$, Punkt $(-1,1)$ liegt links oben, also $\\varphi=\\frac{3\\pi}4$: $\\sqrt2\\cos\\left(t-\\frac{3\\pi}4\\right)$."
+    }
+   ]
+  },
+  {
+   "id": "MA063",
+   "gruppe": "Komplexe Zahlen",
+   "frage": "Was ist $i$ anschaulich?",
+   "antwort": "**$i$ ist eine Drehung um 90°. Zweimal drehen ist kehrtmachen, deshalb $i^2=-1$.**\n\n![Komplexe Ebene](img/ma-komplex.svg)\n\n**Warum?** Malnehmen mit $-1$ dreht auf der Zahlengeraden um 180°. Gesucht ist etwas, das zweimal angewandt dasselbe tut. Das kann nur eine Vierteldrehung sein, und dafür braucht man eine zweite Richtung: die Ebene.\n\n- $z=x+iy$: $x$ nach rechts, $y$ nach oben\n- **Betrag** $|z|=\\sqrt{x^2+y^2}$: Abstand von 0\n- **Konjugiert** $\\bar z=x-iy$: an der reellen Achse gespiegelt\n- $z\\cdot\\bar z=|z|^2$ ist immer reell\n\n**Beispiel:** $i\\cdot(3+i)=-1+3i$. Der Pfeil $(3,1)$ wird zu $(-1,3)$: um 90° gedreht, gleich lang.\n\n**Brauchst du bei:** Schwingungen und Drehungen. Überall, wo $x''=-x$ steht, steckt $i$ dahinter.",
+   "fehler": [
+    "$|3+4i|=\\sqrt{3^2+(4i)^2}$ mit $i$ rechnen. Im Betrag steht nur die Zahl **vor** dem $i$: $\\sqrt{9+16}=5$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was sind $i^3$, $i^4$ und $\\frac1i$?",
+     "a": "$i^3=-i$, $i^4=1$, $\\frac1i=-i$. Nach vier Vierteldrehungen bist du wieder am Anfang."
+    }
+   ]
+  },
+  {
+   "id": "MA064",
+   "gruppe": "Komplexe Zahlen",
+   "frage": "Wozu ist die Polarform $z=r\\,e^{i\\varphi}$ gut?",
+   "antwort": "**Zum Malnehmen, Teilen und Potenzieren. Beträge multiplizieren sich, Winkel addieren sich.**\n\n$$r_1e^{i\\varphi_1}\\cdot r_2e^{i\\varphi_2}=r_1r_2\\,e^{i(\\varphi_1+\\varphi_2)}$$\n\n**Warum?** Das sind nur die normalen Potenzregeln. Geometrisch: strecken und drehen.\n\n**Beispiel:** $(1+i)^8$ ausmultiplizieren wäre mühsam. Polar:\n\n- $r=\\sqrt2$, $\\varphi=\\frac\\pi4$\n- $(1+i)^8=(\\sqrt2)^8\\,e^{i\\cdot8\\pi/4}=16\\,e^{2\\pi i}=16$\n\n**Winkel richtig bestimmen:** Erst den Punkt skizzieren, dann rechnen. Für $-1+i$ gibt $\\arctan\\frac{1}{-1}=-\\frac\\pi4$. Der Punkt liegt aber links oben, also $\\pi$ dazu: $\\varphi=\\frac{3\\pi}4$.\n\n**Faustregel:** Plus und Minus in $x+iy$, Mal und Potenz in $r\\,e^{i\\varphi}$.\n\n**Brauchst du bei:** Wurzeln aus komplexen Zahlen, Phasenverschiebung bei angeregten Schwingungen.",
+   "fehler": [
+    "In Polarform addieren: $e^{i\\alpha}+e^{i\\beta}\\ne e^{i(\\alpha+\\beta)}$."
+   ]
+  },
+  {
+   "id": "MA065",
+   "gruppe": "Komplexe Zahlen",
+   "frage": "Wie teilst du durch eine komplexe Zahl, z. B. $\\dfrac{3+i}{1-2i}$?",
+   "antwort": "**Mit dem Konjugierten des Nenners erweitern. Dann wird der Nenner reell:**\n\n$$\\frac{3+i}{1-2i}\\cdot\\frac{1+2i}{1+2i}=\\frac{1+7i}{5}=0{,}2+1{,}4i$$\n\n**Rechnung im Zähler:** $3+6i+i+2i^2=3+7i-2=1+7i$.\n**Im Nenner:** $(1-2i)(1+2i)=1+4=5$.\n\n**Warum?** $z\\bar z=|z|^2$ ist reell. Das ist dritte Binomische Formel, nur dass aus $-(2i)^2$ ein $+4$ wird. Derselbe Trick macht Wurzeln im Nenner weg.\n\n**Kontrolle über Beträge:** $|3+i|=\\sqrt{10}$, $|1-2i|=\\sqrt5$, Quotient $\\sqrt2$. Und $\\sqrt{0{,}04+1{,}96}=\\sqrt2$. Stimmt.\n\n**Brauchst du bei:** Integralen wie $\\int e^{(1+i)x}dx=\\frac{e^{(1+i)x}}{1+i}$, Partialbrüchen mit komplexen Nullstellen.",
+   "fehler": [
+    "Im Nenner $1-4=-3$ rechnen. Es ist $1-(2i)^2=1+4$."
+   ]
+  },
+  {
+   "id": "MA066",
+   "gruppe": "Komplexe Zahlen",
+   "frage": "Was bedeutet es, wenn bei $\\lambda^2+2\\lambda+5=0$ unter der Wurzel etwas Negatives steht?",
+   "antwort": "**Es gibt zwei komplexe Lösungen, immer als Paar $a\\pm ib$:**\n\n$$\\lambda=-1\\pm\\sqrt{1-5}=-1\\pm\\sqrt{-4}=-1\\pm2i$$\n\n**Warum immer im Paar?** Bei reellen Koeffizienten kann die Gleichung $i$ nicht von $-i$ unterscheiden. Geometrisch: Die Parabel trifft die x-Achse nicht. $-1$ ist ihre Scheitelstelle, und die $2$ sagt, wie weit sie darüber liegt ($2^2=4$).\n\n**Probe ohne Einsetzen (Vieta):** Summe $=-2$ (Minus der Faktor vor $\\lambda$), Produkt $=1+4=5$ (die Zahl hinten).\n\n**In der DGL** $x''+2x'+5x=0$ heißt das: gedämpfte Schwingung mit $e^{-t}\\cos2t$ und $e^{-t}\\sin2t$.\n\n**Brauchst du bei:** charakteristischer Gleichung, Eigenwerten, Laplace-Nennern.",
+   "fehler": [
+    "$\\sqrt{-4}=-2$. Richtig: $2i$.",
+    "Nur $\\sqrt{\\dots}$ durch 2 teilen und $-\\frac p2$ vergessen, oder umgekehrt."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie viele Nullstellen hat ein Polynom vom Grad $n$?",
+     "a": "Im Komplexen genau $n$, wenn man mehrfache mitzählt. Reell können es weniger sein. Bei ungeradem Grad und reellen Koeffizienten ist mindestens eine reell."
+    }
+   ]
+  },
+  {
+   "id": "MA067",
+   "gruppe": "Komplexe Zahlen",
+   "frage": "Wie viele Lösungen hat $z^3=8$, und wo liegen sie?",
+   "antwort": "**Drei. Sie bilden ein gleichseitiges Dreieck auf dem Kreis mit Radius 2.**\n\n![Dritte Wurzeln aus 8](img/ma-wurzeln.svg)\n\n$$z_k=2\\,e^{i\\,2\\pi k/3},\\quad k=0,1,2$$\n\nalso $2$ und $-1\\pm i\\sqrt3$.\n\n**Warum mehrere?** Gesucht ist ein Winkel, der **verdreifacht** wieder in Richtung der 8 zeigt. Das tun 0°, 120° und 240°, denn $3\\cdot120°=360°$.\n\n**Rezept** für $z^n=w$:\n\n1. $w=r\\,e^{i\\varphi}$ in Polarform\n2. Betrag: $\\sqrt[n]r$\n3. Winkel: $\\frac\\varphi n$, dann immer $\\frac{2\\pi}n$ weiter\n\n**Beispiel:** $z^4=-16$: Betrag 2, erster Winkel $\\frac\\pi4$, dann in 90°-Schritten: $\\pm\\sqrt2\\pm i\\sqrt2$.\n\n**Brauchst du bei:** charakteristischen Gleichungen höherer Ordnung, z. B. $x'''=8x$.",
+   "fehler": [
+    "Nur $z=2$ angeben. Damit fehlen bei der DGL zwei von drei Lösungen."
+   ]
+  },
+  {
+   "id": "MA068",
+   "gruppe": "Komplexe Zahlen",
+   "frage": "Warum darf man aus einer komplexen Lösung einfach Real- und Imaginärteil nehmen?",
+   "antwort": "**Weil die DGL linear ist und reelle Koeffizienten hat. Dann rechnen Realteil und Imaginärteil getrennt voneinander, jeder für sich ist eine Lösung.**\n\n**Warum?** Ableiten und Addieren mischen die Teile mit und ohne $i$ nicht. Setzt du $x=u+iv$ ein, steht da\n\n$$(\\text{DGL für }u)+i\\,(\\text{DGL für }v)=0$$\n\nDas ist nur null, wenn **beide** Klammern null sind.\n\n**Beispiel:** $x''+2x'+5x=0$ mit $\\lambda=-1+2i$:\n\n$$e^{(-1+2i)t}=e^{-t}\\cos2t+i\\,e^{-t}\\sin2t$$\n\nZwei reelle Lösungen: $e^{-t}\\cos2t$ und $e^{-t}\\sin2t$.\n\nDas konjugierte $\\lambda=-1-2i$ liefert dieselben beiden noch einmal. Du brauchst also nur **eines** aus dem Paar.\n\n**Rückweg:** $\\cos\\varphi=\\frac{e^{i\\varphi}+e^{-i\\varphi}}2$ und $\\sin\\varphi=\\frac{e^{i\\varphi}-e^{-i\\varphi}}{2i}$.\n\n**Brauchst du bei:** komplexen Eigenwerten, dort mit Eigenvektor: erst ausmultiplizieren, dann trennen.",
+   "fehler": [
+    "Bei Systemen Real- und Imaginärteil von $e^{\\lambda t}$ und Eigenvektor **getrennt** nehmen. Erst das Produkt bilden, dann trennen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Klein-Beispiel: EV $\\binom1i$, $\\lambda=2i$?",
+     "a": "$$\\begin{aligned}&\\binom1i(\\cos2t+i\\sin2t)\\\\&=\\binom{\\cos2t}{-\\sin2t}+i\\binom{\\sin2t}{\\cos2t}\\end{aligned}$$ Das sind die zwei reellen Lösungen."
+    },
+    {
+     "f": "Geht das auch bei $x'=x^2$?",
+     "a": "Nein. $(u+iv)^2=u^2-v^2+2iuv$ mischt die Teile. Nichtlinear, also klappt es nicht."
+    }
+   ]
+  }
+ ]
+}

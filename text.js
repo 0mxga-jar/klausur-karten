@@ -1,5 +1,5 @@
 /* Markdown-light + KaTeX (siehe FORMAT.md). Läuft im Browser und in Node (Prüfwerkzeug, Heft).
-   KKText.rendere(text, { katex, bild: fn(pfad) -> url, strikt: fn }) liefert HTML; aller Text wird escaped. */
+   KKText.rendere(text, { katex, bild: fn(pfad) -> url, mass: fn(pfad) -> Breite/Höhe, strikt: fn }) liefert HTML; aller Text wird escaped. */
 (function (wurzel, fabrik) {
   if (typeof module === "object" && module.exports) module.exports = fabrik();
   else wurzel.KKText = fabrik();
@@ -23,13 +23,22 @@
     return { text: t, formeln: formeln };
   }
 
-  function formelHtml(f, o) {
+  /* vor, nach: Klammer, Anführungszeichen, Satzzeichen direkt an einer Formel im Text. Sie kommen in den ersten bzw. letzten
+     (unteilbaren) Formelteil, damit sie nie allein in einer Zeile stehen. */
+  function formelHtml(f, o, vor, nach) {
     var html;
     try {
       html = o.katex.renderToString(f.tex, { displayMode: f.block, throwOnError: !!o.wirf, strict: o.strikt || "ignore", output: "html", trust: false });
     } catch (e) {
       if (o.wirf) throw e;
       html = "<code>" + esc(f.tex) + "</code>";
+    }
+    var basis = '<span class="katex-base">', i = html.indexOf(basis), ende = html.length - 21; // 21 = drei schließende </span>
+    function satz(x) { return '<span class="satz">' + x + "</span>"; }
+    if (i < 0 || html.slice(ende) !== "</span></span></span>") html = (vor || "") + html + (nach || "");
+    else {
+      if (nach) html = html.slice(0, ende) + satz(nach) + html.slice(ende);
+      if (vor) html = html.slice(0, i + basis.length) + satz(vor) + html.slice(i + basis.length);
     }
     return '<span class="' + (f.block ? "fd" : "fi") + '">' + html + "</span>";
   }
@@ -39,10 +48,10 @@
       .replace(/`([^`\n]+)`/g, "<code>$1</code>")
       .replace(/\*\*(?=\S)([\s\S]+?)\*\*/g, "<strong>$1</strong>")
       .replace(/(^|[^*\w])\*(?![\s*])([^*\n]+?)\*(?![\w*])/g, "$1<em>$2</em>");
-    // kein Umbruch zwischen Formel und Satzzeichen
-    h = h.replace(new RegExp("([(„])" + A, "g"), "$1\u2060" + A).replace(new RegExp(Z + "([.,;:!?)“%])", "g"), Z + "\u2060$1");
     h = h.replace(/\n/g, "<br>");
-    h = h.replace(new RegExp(A + "(\\d+)" + Z, "g"), function (m, i) { return formelHtml(formeln[+i], o); });
+    h = h.replace(new RegExp("([(„]*)" + A + "(\\d+)" + Z + "([.,;:!?)“%]*)", "g"), function (m, vor, i, nach) {
+      return formeln[+i].block ? vor + formelHtml(formeln[+i], o) + nach : formelHtml(formeln[+i], o, vor, nach);
+    });
     return h.replace(/\uE002/g, "$");
   }
   /* Zeilenumbrüche direkt neben abgesetzten Formeln entfernen */
@@ -56,6 +65,11 @@
   var BILD = /^\s*!\[([^\]]*)\]\(([^)\s]+)\)\s*$/;
   var PUNKT = /^(\s*)([-*•]|\d+[.)])\s+(.*)$/;
   var TRENN = /^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/;
+  /* Tabellenzelle mit Zahl (und Einheit) oder kurzer Kopf („T in °C“): nicht umbrechen */
+  function istZahl(c, formeln) {
+    var t = c.replace(/\*/g, "").replace(new RegExp("^" + A + "(\\d+)" + Z), function (m, i) { return formeln[+i].tex; }).replace(/[{}]/g, "");
+    return /^[-+−–±≈<>]?\s*\d/.test(t) && t.length <= 40 && t.split(/\s+/).length <= 4;
+  }
   function einzug(z) { return z.match(/^\s*/)[0].replace(/\t/g, "    ").length; }
   function zellen(z) { return z.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(function (c) { return c.trim(); }); }
 
@@ -70,7 +84,9 @@
       if (!z.trim()) { leere(); i++; continue; }
       if ((m = z.match(BILD))) {
         leere();
-        aus.push('<figure class="bild"><img src="' + esc(o.bild ? o.bild(m[2]) : m[2]) + '" alt="' + esc(m[1]) + '"></figure>');
+        // In der App (mass vorhanden) erst laden, wenn das Bild in die Nähe kommt; das Seitenverhältnis hält den Platz frei
+        var v = o.mass && o.mass(m[2]);
+        aus.push('<figure class="bild"><img' + (o.mass ? ' loading="lazy" decoding="async"' : "") + (v ? ' style="aspect-ratio:auto ' + (+v) + '"' : "") + ' src="' + esc(o.bild ? o.bild(m[2]) : m[2]) + '" alt="' + esc(m[1]) + '"></figure>');
         i++; continue;
       }
       if ((m = z.match(/^\s*#{1,4}\s+(.*)$/))) { leere(); aus.push("<h4>" + zeile(m[1], formeln, o) + "</h4>"); i++; continue; }
@@ -79,7 +95,8 @@
         var kopf = zellen(z);
         var richtung = zellen(zeilen[i + 1]).map(function (c) { return /^:.*:$/.test(c) ? "mitte" : /:$/.test(c) ? "rechts" : ""; });
         var zelle = function (tag) { return function (c, k) {
-          return "<" + tag + (richtung[k] ? ' class="' + richtung[k] + '"' : "") + ">" + zeile(c, formeln, o) + "</" + tag + ">"; }; };
+          var kl = [richtung[k], (tag === "th" ? c.length < 10 : istZahl(c, formeln)) && "wert"].filter(Boolean).join(" ");
+          return "<" + tag + (kl ? ' class="' + kl + '"' : "") + ">" + zeile(c, formeln, o) + "</" + tag + ">"; }; };
         var t = kopf.some(function (c) { return c; }) ? "<thead><tr>" + kopf.map(zelle("th")).join("") + "</tr></thead>" : "";
         t += "<tbody>"; i += 2;
         while (i < zeilen.length && zeilen[i].trim() && zeilen[i].indexOf("|") >= 0) { t += "<tr>" + zellen(zeilen[i]).map(zelle("td")).join("") + "</tr>"; i++; }
@@ -129,11 +146,22 @@
     var t = trenne(text);
     return zeile(t.text.trim(), t.formeln, o);
   }
-  /* Für Suche und Listen: Text ohne Auszeichnung */
+  /* Für Suche und Listen: Text ohne Auszeichnung, Formeln näherungsweise in Unicode */
+  var ZEICHEN = { cdot: "·", times: "×", pm: "±", approx: "≈", neq: "≠", ne: "≠", leq: "≤", le: "≤", geq: "≥", ge: "≥", ll: "≪", gg: "≫", to: "→", rightarrow: "→", rightleftharpoons: "⇌", Rightarrow: "⇒", Leftrightarrow: "⇔", infty: "∞", partial: "∂", nabla: "∇",
+    int: "∫", sum: "Σ", prod: "Π", sqrt: "√", propto: "∝", circ: "°", in: "∈", ldots: "…", dots: "…", cdots: "…", alpha: "α", beta: "β", gamma: "γ", delta: "δ", epsilon: "ε", varepsilon: "ε", zeta: "ζ", eta: "η", theta: "θ", vartheta: "ϑ", kappa: "κ",
+    lambda: "λ", mu: "μ", nu: "ν", xi: "ξ", pi: "π", rho: "ρ", sigma: "σ", tau: "τ", varphi: "φ", phi: "φ", chi: "χ", psi: "ψ", omega: "ω", Gamma: "Γ", Delta: "Δ", Theta: "Θ", Lambda: "Λ", Pi: "Π", Sigma: "Σ", Phi: "Φ", Psi: "Ψ", Omega: "Ω", lVert: "‖", rVert: "‖" };
+  function formelText(t) {
+    return t.replace(/\\(?:d?t?frac)\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, "$1/$2").replace(/\\(dot|ddot|bar|vec|hat|tilde)\s*\{?(\\?[A-Za-z]+)\}?/g, function (m, a, x) {
+      var z = { dot: "\u0307", ddot: "\u0308", bar: "\u0304", vec: "\u20d7", hat: "\u0302", tilde: "\u0303" }[a]; x = x[0] === "\\" ? ZEICHEN[x.slice(1)] || x.slice(1) : x; return x[0] + z + x.slice(1); })
+      .replace(/\\(?:mathrm|text|mathbf|mathit|operatorname|left|right|big|Big|displaystyle|begin\{[^}]*\}|end\{[^}]*\}|underline|quad|qquad)(?![A-Za-z])/g, " ").replace(/\\[,;:! ]/g, " ").replace(/\\\\|&/g, " ")
+      .replace(/\\([A-Za-z]+)/g, function (m, n) { return ZEICHEN[n] || n; })
+      .replace(/([\^_])(?:\{([-−+\d]+)\}|(\d))/g, function (m, art, lang, kurz) { var v = art === "^" ? "⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺" : "₀₁₂₃₄₅₆₇₈₉₋₊"; return (lang || kurz).replace(/./g, function (c) { return v["0123456789-+".indexOf(c === "−" ? "-" : c)]; }); })
+      .replace(/([\^_])\{([^{}]{2,})\}/g, "$1($2)").replace(/\s*([·×])\s*/g, "$1").replace(/[{}\\]/g, "").replace(/\s+/g, " ").trim();
+  }
   function klartext(text) {
     var t = trenne(text);
     return t.text.replace(/!\[[^\]]*\]\([^)]*\)/g, "").replace(/\*\*|`/g, "").replace(/\n+/g, " ")
-      .replace(new RegExp(A + "(\\d+)" + Z, "g"), function (m, i) { return t.formeln[+i].tex.replace(/\\(mathrm|text|left|right|,|;|!)/g, "").replace(/[{}\\]/g, ""); }).trim();
+      .replace(new RegExp(A + "(\\d+)" + Z, "g"), function (m, i) { return formelText(t.formeln[+i].tex); }).replace(/\uE002/g, "$").trim();
   }
   function bilder(text) {
     var r = [], re = /!\[([^\]]*)\]\(([^)]*)\)/g, m;

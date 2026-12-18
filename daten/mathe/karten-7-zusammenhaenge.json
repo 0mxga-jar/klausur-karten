@@ -1,0 +1,183 @@
+{
+ "art": "karten",
+ "id": "mathe-zusammen",
+ "name": "Zusammenhänge und Fallen",
+ "reihenfolge": 7,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MA096",
+   "gruppe": "Warum ist das so?",
+   "frage": "Warum löst ausgerechnet der Ansatz $e^{\\lambda t}$ jede lineare DGL mit konstanten Koeffizienten?",
+   "antwort": "**Weil Ableiten bei $e^{\\lambda t}$ nur Malnehmen mit $\\lambda$ ist. Aus Analysis wird Algebra.**\n\n**Beispiel:** $x''+5x'+6x=0$ mit $x=e^{\\lambda t}$:\n\n$$(\\lambda^2+5\\lambda+6)\\,e^{\\lambda t}=0$$\n\nDer e-Faktor ist nie null, also wegteilen. Übrig bleibt eine quadratische Gleichung: $\\lambda=-2$ und $\\lambda=-3$.\n\n$$x=C_1e^{-2t}+C_2e^{-3t}$$\n\n**Der größere Zusammenhang:** $e^{\\lambda t}$ ist ein „Eigenvektor“ des Ableitens, mit $\\lambda$ als Eigenwert. Bei Matrizen gilt $Av=\\lambda v$, hier gilt $\\frac{d}{dt}e^{\\lambda t}=\\lambda e^{\\lambda t}$.\n\nDeshalb heißt die Gleichung bei DGL und bei Matrizen gleich: **charakteristische Gleichung**.\n\n**Wo es nicht klappt:** Bei Koeffizienten, die von $t$ abhängen ($t\\,x'$), kürzt sich nichts weg. Und bei nichtlinearen DGL ($x^2$) auch nicht.",
+   "fehler": [
+    "$x''$ durch $\\lambda$ statt $\\lambda^2$ ersetzen. Zweimal ableiten heißt zweimal malnehmen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Warum genau zwei Konstanten bei 2. Ordnung?",
+     "a": "Weil du Startort **und** Startgeschwindigkeit frei wählen kannst. Jede Ableitungsordnung bringt eine Freiheit."
+    }
+   ]
+  },
+  {
+   "id": "MA097",
+   "gruppe": "Warum ist das so?",
+   "frage": "Warum macht Laplace aus einer Ableitung ein „mal $s$, minus Anfangswert“?",
+   "antwort": "**Wegen der partiellen Integration: Die Ableitung wandert von $f$ auf $e^{-st}$, und dort ist Ableiten nur ein Faktor.**\n\n$$\\begin{aligned}\\int_0^\\infty f'\\,e^{-st}dt&=\\Big[f\\,e^{-st}\\Big]_0^\\infty+s\\int_0^\\infty f\\,e^{-st}dt\\\\&=-f(0)+s\\,F(s)\\end{aligned}$$\n\n- Bei $\\infty$ ist der Randterm 0, weil $e^{-st}$ gewinnt.\n- Bei $0$ bleibt $-f(0)$. Der Anfangswert kommt also von der **unteren Grenze**.\n- Das $+s$: zweimal Minus, einmal aus der Formel, einmal aus der Ableitung von $e^{-st}$.\n\n**Beispiel:** $x'=-2x$, $x(0)=3$:\n\n$$\\begin{aligned}sX-3&=-2X\\\\X&=\\frac3{s+2}\\;\\Rightarrow\\;x=3e^{-2t}\\end{aligned}$$\n\n**Zusammenhang:** Es ist derselbe Gedanke wie beim Ansatz $e^{\\lambda t}$. Die Nullstellen des Nenners **sind** die $\\lambda$. Laplace nimmt nur die Anfangswerte gleich mit.",
+   "fehler": [
+    "$-f(0)$ vergessen. Dann löst du das Problem mit Start bei 0."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und für $f''$?",
+     "a": "Zweimal anwenden: $s^2F-s\\,f(0)-f'(0)$."
+    }
+   ]
+  },
+  {
+   "id": "MA098",
+   "gruppe": "Warum ist das so?",
+   "frage": "Warum taucht bei einer doppelten Nullstelle plötzlich $t\\,e^{\\lambda t}$ auf?",
+   "antwort": "**Weil zwei fast gleiche e-Funktionen im Grenzfall genau das ergeben.**\n\nNimm zwei Nullstellen $\\lambda$ und $\\lambda+h$. Dann ist auch diese Kombination eine Lösung:\n\n$$\\frac{e^{(\\lambda+h)t}-e^{\\lambda t}}h$$\n\nLass $h\\to0$. Das ist der Differenzenquotient nach $\\lambda$, also die Ableitung von $e^{\\lambda t}$ nach $\\lambda$:\n\n$$t\\,e^{\\lambda t}$$\n\n**Beispiel:** $x''+2x'+x=0$: $(\\lambda+1)^2=0$. Lösungen: $e^{-t}$ und $t\\,e^{-t}$.\n\n**Probe:** $x=t\\,e^{-t}$: $x'=(1-t)e^{-t}$, $x''=(t-2)e^{-t}$. Summe $(t-2+2-2t+t)\\,e^{-t}=0$. Stimmt.\n\n**Dasselbe Phänomen** in drei Verkleidungen:\n\n- doppelte Nullstelle: $t\\,e^{\\lambda t}$\n- Resonanz: Ansatz mit $t$ malnehmen\n- doppelter Eigenwert mit zu wenig Eigenvektoren: Hauptvektor\n\nBei Laplace: $\\frac1{(s-\\lambda)^2}$ gehört zu $t\\,e^{\\lambda t}$.",
+   "fehler": [
+    "$C_1e^{-t}+C_2e^{-t}$ schreiben. Das ist nur eine Lösung mit der Konstante $C_1+C_2$."
+   ]
+  },
+  {
+   "id": "MA099",
+   "gruppe": "Warum ist das so?",
+   "frage": "Warum ist $\\int\\frac1x\\,dx$ ein $\\ln$, wo doch alle anderen Potenzen wieder Potenzen ergeben?",
+   "antwort": "**Weil die Potenzregel dort durch null teilt. Und wenn man sich der Stelle nähert, wird aus der Potenz tatsächlich der $\\ln$.**\n\nIntegriere $t^{h-1}$ mit ganz kleinem $h$ von 1 bis $x$:\n\n$$\\int_1^xt^{h-1}dt=\\frac{x^h-1}h\\;\\xrightarrow{h\\to0}\\;\\ln x$$\n\n**Zahlen** für $x=2$:\n\n| $h$ | $\\frac{2^h-1}h$ |\n|---|---|\n| 1 | 1 |\n| 0,1 | 0,718 |\n| 0,01 | 0,696 |\n| $\\to0$ | $\\ln2=0{,}693$ |\n\n**Warum?** $x^h=e^{h\\ln x}\\approx1+h\\ln x$ für kleines $h$.\n\nDer $\\ln$ ist also kein Fremdkörper, sondern die „Potenz null“ unter den Stammfunktionen. Das passt zu seinem Wachstum: langsamer als jede noch so kleine Potenz.\n\n**Thermo:** Polytrope Arbeit hat die Formel mit $\\frac{1}{n-1}$, aber für $n=1$ (isotherm) steht dort der $\\ln$. Genau derselbe Grund.",
+   "fehler": [
+    "$\\int x^{-1}dx=\\frac{x^0}0$. Durch null teilen geht nicht, hier beginnt der Sonderfall."
+   ]
+  },
+  {
+   "id": "MA100",
+   "gruppe": "Warum ist das so?",
+   "frage": "Warum ist „linear“ so wertvoll? Und was ist alles linear?",
+   "antwort": "**Linear heißt: Man darf ein Problem in Teile zerlegen, einzeln lösen und addieren.**\n\n$$L(a\\,f+b\\,g)=a\\,L(f)+b\\,L(g)$$\n\n**Linear sind:** Ableiten, Integrieren, Matrix mal Vektor, Laplace-Transformation, Realteil nehmen.\n\n**Nicht linear:** Quadrieren, Wurzel, Kehrwert, $\\sin$, $\\ln$, $e^x$, Betrag.\n\n**Daraus folgt sehr viel, was sonst wie Einzelregeln aussieht:**\n\n- homogen + partikulär\n- Lösungen addieren (Superposition)\n- rechte Seite $t+e^t$ in zwei Aufgaben teilen\n- Laplace-Tabelle Term für Term anwenden\n- Realteil einer komplexen Lösung nehmen\n\n**Schnelltest bei DGL:** Kommen $x$, $x'$, $x''$ nur einzeln und in erster Potenz vor? $t^2x'+e^tx=\\sin t$ ist linear. $x\\,x'$, $x^2$, $\\sin x$ sind es nicht. Was mit $t$ passiert, ist egal.\n\n**Brauchst du bei:** der ersten Entscheidung in jeder DGL-Aufgabe.",
+   "fehler": [
+    "$\\mathcal L\\{f\\cdot g\\}=F\\cdot G$. Linear heißt Summen und Zahlen, nicht Produkte. Zum Produkt $F\\cdot G$ gehört die **Faltung**."
+   ],
+   "nachfragen": [
+    {
+     "f": "Ist $f(x)=2x+3$ linear?",
+     "a": "Im strengen Sinn nicht, denn $f(0)\\ne0$. Man sagt „affin“. Deshalb ist auch $x'=Ax+b$ eine inhomogene Gleichung."
+    }
+   ]
+  },
+  {
+   "id": "MA101",
+   "gruppe": "Warum ist das so?",
+   "frage": "Warum steht in der Wärmeleitungsgleichung eine **zweite** Ableitung?\n\n$$\\frac{\\partial T}{\\partial t}=a\\,\\frac{\\partial^2T}{\\partial x^2}$$",
+   "antwort": "**Weil die zweite Ableitung misst, ob ein Punkt kälter oder wärmer ist als der Durchschnitt seiner Nachbarn.**\n\n![Zweite Ableitung als Vergleich mit den Nachbarn](img/ma-waerme.svg)\n\nFür kleine Abstände $h$ gilt\n\n$$T''\\approx\\frac2{h^2}\\left(\\text{Mittel der Nachbarn}-T\\right)$$\n\n**Beispiel:** Nachbarn 40 °C und 20 °C, du selbst 30 °C. Mittel 30, also keine Änderung, obwohl Wärme **durchfließt**. Bist du nur 25 °C warm, wirst du wärmer.\n\n**Warum nicht die erste Ableitung?** Sie gibt an, wie viel Wärme durchfließt. Aber erwärmt wird nur, wenn links mehr hereinkommt als rechts hinausgeht. Also zählt die **Änderung** des Flusses, und das ist die Ableitung der Ableitung.\n\n**Folgen:**\n\n- Beulen werden glatt, Spitzen am schnellsten.\n- Stationär und eben ($T''=0$) ist das Profil eine Gerade.\n\n**Brauchst du bei:** Wärmeleitung, Diffusion.",
+   "fehler": [
+    "„Wo Wärme fließt, ändert sich die Temperatur.“ Im stationären Zustand fließt Wärme, und $T$ bleibt überall gleich."
+   ]
+  },
+  {
+   "id": "MA102",
+   "gruppe": "Prüfen und Fallen",
+   "frage": "Wie helfen dir Einheiten, Fehler in Formeln mit $e$, $\\ln$ und $\\sin$ zu finden?",
+   "antwort": "**In $e^{\\square}$, $\\ln(\\square)$ und $\\sin(\\square)$ darf nur eine reine Zahl stehen. Kürzt sich die Einheit nicht weg, ist die Formel falsch.**\n\n**Warum?** $e^x=1+x+\\frac{x^2}2+\\dots$ Mit Metern stünde da „1 + Meter + Quadratmeter“. Das kann man nicht addieren.\n\n**Beispiele:**\n\n- $e^{-kt}$: $k$ in 1/s, $t$ in s. Gut.\n- $e^{-E_A/(RT)}$: $\\frac{\\mathrm{J/mol}}{\\mathrm{J/(mol\\,K)}\\cdot\\mathrm K}=1$. Gut.\n- $e^{-t}$ mit $t$ in s: Da fehlt ein Faktor.\n- $\\ln p$ allein ist eigentlich unsauber, gemeint ist $\\ln\\frac p{p_0}$.\n\n**Auch beim Ableiten und Integrieren:**\n\n- $\\frac{dT}{dt}$ hat K/s, $\\frac{d^2T}{dx^2}$ hat K/m²\n- $\\int\\dot Q\\,dt$ hat W·s = J\n\n**Zeitersparnis:** Erst die Einheit des Ergebnisses prüfen, dann rechnen. Das findet vertauschte Brüche sofort.",
+   "fehler": [
+    "$k$ in 1/min und $t$ in Sekunden einsetzen. Der Fehler ist ein Faktor 60 **im Exponenten**, das Ergebnis also völlig daneben.",
+    "In $e^{-E_A/(RT)}$ die Temperatur in °C einsetzen."
+   ]
+  },
+  {
+   "id": "MA103",
+   "gruppe": "Prüfen und Fallen",
+   "frage": "Du hast ein Ergebnis und keine Musterlösung. Wie prüfst du es in 30 Sekunden?",
+   "antwort": "**Extreme Werte einsetzen, Vorzeichen ansehen, Größenordnung schätzen.**\n\n**Checkliste:**\n\n1. **Anfang:** Kommt bei $t=0$ der Anfangswert heraus?\n2. **Ende:** Passiert für $t\\to\\infty$ etwas Sinnvolles?\n3. **Parameter null oder riesig:** Was, wenn keine Reibung oder keine Zufuhr da ist?\n4. **Vorzeichen:** Kühlt etwas ab? Dann muss $\\dot T<0$ sein.\n5. **Probe:** Ableiten und in die DGL einsetzen.\n\n**Beispiel:** Jemand schreibt für die Abkühlung\n\n$$T=T_U+(T_0-T_U)\\,e^{+t/\\tau}$$\n\nAnfang: $T_0$, gut. Ende: $\\infty$. Der Kaffee wird beliebig heiß. Vorzeichen falsch.\n\n**Warum das so gut wirkt:** In Grenzfällen kennst du die Antwort schon aus dem Alltag. Eine falsche Formel fällt dort fast immer auf.\n\n**Brauchst du bei:** jeder Klausur. Ein bemerkter und notierter Widerspruch ist besser als ein kommentarlos falsches Ergebnis.",
+   "fehler": [
+    "Nur noch einmal nachrechnen. Dabei wiederholt man oft denselben Fehler. Ein **anderer** Weg findet ihn."
+   ]
+  },
+  {
+   "id": "MA104",
+   "gruppe": "Prüfen und Fallen",
+   "frage": "Welche „Rechenregeln“ gibt es gar nicht?",
+   "antwort": "**Alle diese Fehler sind derselbe: Eine Funktion wird einfach in eine Summe hineingezogen. Das dürfen nur lineare Operationen.**\n\n| falsch | Gegenbeispiel |\n|---|---|\n| $(a+b)^2=a^2+b^2$ | $(1+1)^2=4$, nicht 2 |\n| $\\sqrt{a^2+b^2}=a+b$ | $\\sqrt{9+16}=5$, nicht 7 |\n| $\\frac1{a+b}=\\frac1a+\\frac1b$ | $\\frac12$, nicht 2 |\n| $e^{a+b}=e^a+e^b$ | $e^0=1$, nicht 2 |\n| $\\ln(a+b)=\\ln a+\\ln b$ | $\\ln2$, nicht 0 |\n| $\\sin2x=2\\sin x$ | bei 90°: 0, nicht 2 |\n\n**Noch einer:** $\\frac{a+b}a=b$. Richtig: $1+\\frac ba$. Kürzen darf man nur **Faktoren**, keine Summanden.\n\n**So testest du jede Regel**, bei der du unsicher bist: Einfache Zahlen einsetzen, z. B. 1 und 1. Stimmt es nicht, gibt es die Regel nicht.\n\n**Brauchst du bei:** Umformen unter Zeitdruck. Fünf Sekunden Zahlentest sparen oft die ganze Aufgabe.",
+   "fehler": [
+    "Mit $0$ testen. Da stimmt vieles zufällig, z. B. $(a+0)^2=a^2+0^2$."
+   ]
+  },
+  {
+   "id": "MA105",
+   "gruppe": "Prüfen und Fallen",
+   "frage": "Bei welchen Umformungen gehen Lösungen verloren, und wann kommen falsche dazu?",
+   "antwort": "**Teilen kann Lösungen verlieren. Quadrieren und Logarithmieren können falsche dazuerfinden.**\n\n**Verloren:** $x^2=3x$ durch $x$ teilen gibt nur $x=3$. Die Lösung $x=0$ ist weg. Besser: alles auf eine Seite und ausklammern, $x(x-3)=0$.\n\n**Bei DGL genauso:** $x'=x^2$ durch $x^2$ teilen verliert die konstante Lösung $x=0$. Also **vor** dem Trennen immer notieren, wo die rechte Seite null ist.\n\n**Dazuerfunden:** $\\sqrt{x+2}=x$ quadrieren gibt $x^2-x-2=0$, also $2$ und $-1$. Probe: $\\sqrt{1}=1\\ne-1$. Nur $x=2$ gilt.\n\n**Warum?** Teilen durch $x$ setzt heimlich $x\\ne0$ voraus. Quadrieren macht aus $-1$ und $1$ dasselbe.\n\n**Dazu gehört:** $\\sqrt{x^2}=|x|$, nicht $x$. Und aus $x^2=9$ folgt $x=\\pm3$.\n\n**Brauchst du bei:** Trennung der Variablen, Gleichgewichten, Extrema.",
+   "fehler": [
+    "$\\sqrt9=\\pm3$. Die Wurzel selbst ist immer $\\ge0$. Das $\\pm$ kommt erst beim Lösen von $x^2=9$ dazu.",
+    "Eine Ungleichung mit einer negativen Zahl malnehmen und das Zeichen nicht umdrehen."
+   ]
+  },
+  {
+   "id": "MA106",
+   "gruppe": "Spezialformeln",
+   "frage": "Wofür brauchst du die quadratische Ergänzung, außer für Parabeln?",
+   "antwort": "**Immer, wenn in einem Quadrat das gemischte Glied stört. Sie macht aus $x^2+px+q$ ein verschobenes $u^2$ plus Zahl.**\n\n**So geht es:** Hälfte von $p$ in die Klammer, ihr Quadrat wieder abziehen.\n\n$$\\begin{aligned}s^2+4s+13&=(s+2)^2-4+13\\\\&=(s+2)^2+9\\end{aligned}$$\n\n**Vier Stellen, an denen sie auftaucht:**\n\n- **Laplace:** $(s+2)^2+3^2$ gehört zu $e^{-2t}\\sin3t$ und $e^{-2t}\\cos3t$\n- **Integral:** $\\int\\frac{dx}{(x+1)^2+4}=\\frac12\\arctan\\frac{x+1}2+C$\n- **p-q-Formel:** Sie ist nichts anderes als fertig ausgerechnete quadratische Ergänzung.\n- **Glockenkurven:** $e^{-x^2+2x}=e\\cdot e^{-(x-1)^2}$\n\n**Warum hilft das?** Du verschiebst den Ursprung in die Mitte. Dort ist alles symmetrisch, und es passt auf eine Grundformel.\n\n**Am Ergebnis ablesen:** Plus Zahl hinten heißt keine reelle Nullstelle, hier $-2\\pm3i$.",
+   "fehler": [
+    "Bei $2x^2+8x$ die 2 nicht vorher ausklammern. Richtig: $2(x^2+4x)=2(x+2)^2-8$."
+   ]
+  },
+  {
+   "id": "MA107",
+   "gruppe": "Spezialformeln",
+   "frage": "Welche Grenzwert-Tricks muss man einmal gesehen haben?",
+   "antwort": "**1. Mit der dritten Binomischen Formel erweitern** bei Wurzel minus etwas:\n\n$$\\sqrt{n^2+n}-n=\\frac{n}{\\sqrt{n^2+n}+n}\\to\\frac12$$\n\n**2. Auf $e$ umschreiben** bei $1^\\infty$:\n\n$$\\left(1+\\frac an\\right)^n\\to e^a$$\n\n**3. Einschließen (Sandwich):** $-\\frac1x\\le\\frac{\\sin x}x\\le\\frac1x$, also $\\frac{\\sin x}x\\to0$ für $x\\to\\infty$.\n\n**4. Merkwerte:**\n\n- $\\frac{\\sin x}x\\to1$ für $x\\to0$\n- $\\sqrt[n]n\\to1$\n- $q^n\\to0$ für $|q|<1$\n- $\\frac{a^n}{n!}\\to0$ (Fakultät schlägt sogar $e$)\n\n**Warum bei 1. nicht 0?** Für große $n$ ist $\\sqrt{n^2+n}\\approx n+\\frac12$. Denn $(n+\\frac12)^2=n^2+n+\\frac14$. Die Wurzel „sieht“ das $+n$ als halben Schritt.\n\n**Typische Klausurfalle:** Man sieht es der Aufgabe nicht an, dass ein Trick nötig ist. Signal: Einsetzen liefert $\\infty-\\infty$ oder $1^\\infty$.",
+   "fehler": [
+    "$\\frac{\\sin x}x\\to1$ auch für $x\\to\\infty$ benutzen. Das gilt nur bei $x\\to0$."
+   ],
+   "nachfragen": [
+    {
+     "f": "$\\lim_{x\\to0}\\frac{\\sin5x}{x}$?",
+     "a": "$5\\cdot\\frac{\\sin5x}{5x}\\to5$. Innen und unten muss dasselbe stehen, den Rest zieht man als Faktor heraus."
+    }
+   ]
+  },
+  {
+   "id": "MA108",
+   "gruppe": "Spezialformeln",
+   "frage": "Welche Spezialformeln für Integrale hat man leicht nie gelernt?",
+   "antwort": "**1. Potenz mal e** (das ist zugleich die Laplace-Formel für $t^n$):\n\n$$\\int_0^\\infty x^n\\,e^{-ax}dx=\\frac{n!}{a^{n+1}}\\quad(a>0)$$\n\n**2. Glockenkurve:**\n\n$$\\int_{-\\infty}^{\\infty}e^{-ax^2}dx=\\sqrt{\\frac\\pi a}$$\n\n**3. Halbkreis statt Substitution:** $\\int_{-a}^a\\sqrt{a^2-x^2}\\,dx=\\frac{\\pi a^2}2$. Die Kurve **ist** ein Halbkreis.\n\n**4. $u=\\tan\\frac x2$**, wenn $\\sin$ und $\\cos$ im Nenner stehen:\n\n$$\\begin{aligned}\\sin x&=\\frac{2u}{1+u^2},\\quad\\cos x=\\frac{1-u^2}{1+u^2}\\\\dx&=\\frac{2\\,du}{1+u^2}\\end{aligned}$$\n\n**5. Wurzeln:** $\\sqrt{a^2-x^2}$ mit $x=a\\sin u$, $\\sqrt{x^2+a^2}$ mit $x=a\\sinh u$.\n\n**Beispiel zu 4:** $\\int\\frac{dx}{1+\\cos x}=\\int1\\,du=\\tan\\frac x2+C$.\n\n**Warum 4. klappt:** Aus jedem Bruch mit $\\sin$ und $\\cos$ wird ein Bruch aus Polynomen. Den kann man immer mit Partialbrüchen lösen.\n\n**Beispiel zu 1:** $\\int_0^\\infty x^2e^{-3x}dx=\\frac{2}{27}$.",
+   "fehler": [
+    "In Formel 1 $a^n$ statt $a^{n+1}$ schreiben. Kontrolle mit $n=0$: $\\int_0^\\infty e^{-ax}dx=\\frac1a$."
+   ]
+  },
+  {
+   "id": "MA109",
+   "gruppe": "Spezialformeln",
+   "frage": "Welche Summenformeln sollte man kennen, und wie kommt man auf die geometrische Reihe?",
+   "antwort": "**Geometrische Summe:**\n\n$$1+q+q^2+\\dots+q^n=\\frac{1-q^{n+1}}{1-q}$$\n\nFür $|q|<1$ und unendlich viele Glieder: $\\frac1{1-q}$.\n\n**Warum?** Nenne die Summe $S$. Dann ist $qS$ dieselbe Summe, eins weitergerückt. Zieh beide ab: $S-qS=1-q^{n+1}$. Alles in der Mitte fällt weg.\n\n**Beispiel:** $1+\\frac12+\\frac14+\\dots=2$.\n\n**Weitere:**\n\n- $1+2+\\dots+n=\\frac{n(n+1)}2$ (erstes und letztes paaren)\n- $\\sum_{k=0}^\\infty\\frac{x^k}{k!}=e^x$\n- $(a+b)^n=\\sum_{k=0}^n\\binom nka^{n-k}b^k$\n- Teleskop: $\\frac1{k(k+1)}=\\frac1k-\\frac1{k+1}$, also $\\sum_{k=1}^\\infty\\frac{1}{k(k+1)}=1$\n\n**Achtung:** $1+\\frac12+\\frac13+\\frac14+\\dots$ wird unendlich groß. Das ist die Reihen-Version von $\\int\\frac1xdx=\\infty$.\n\n**Brauchst du bei:** periodischen Vorgängen (Dosierung alle 8 h), Laplace periodischer Funktionen.",
+   "fehler": [
+    "„Die Glieder gehen gegen 0, also konvergiert die Reihe.“ Notwendig, aber nicht genug.",
+    "Beginnt die Summe bei $k=1$, fehlt die 1: $\\sum_{k=1}^\\infty q^k=\\frac q{1-q}$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie prüft man Konvergenz schnell?",
+     "a": "Quotientenkriterium: $\\left|\\frac{a_{k+1}}{a_k}\\right|\\to r$. Bei $r<1$ konvergiert sie, bei $r>1$ nicht, bei $r=1$ keine Aussage."
+    }
+   ]
+  },
+  {
+   "id": "MA110",
+   "gruppe": "Spezialformeln",
+   "frage": "Was sagt der Mittelwertsatz, und wozu ist er gut?",
+   "antwort": "**Wer im Schnitt 100 km/h fährt, hatte mindestens einmal genau 100 auf dem Tacho:**\n\n$$\\frac{f(b)-f(a)}{b-a}=f'(\\xi)$$\n\nfür mindestens ein $\\xi$ zwischen $a$ und $b$.\n\n**Warum?** Wärst du immer langsamer gewesen, wäre auch der Schnitt kleiner. Immer schneller geht genauso wenig.\n\n**Der eigentliche Nutzen ist die Abschätzung:**\n\n$$|f(b)-f(a)|\\le\\max|f'|\\cdot|b-a|$$\n\n**Beispiel:** $|\\sin a-\\sin b|\\le|a-b|$, weil $|\\cos|\\le1$.\n\n**Was daran hängt:**\n\n- $f'=0$ überall heißt $f$ ist konstant (deshalb genügt **ein** $+C$).\n- $f'>0$ heißt steigend.\n- **Lipschitz-Bedingung:** Ist $\\left|\\frac{\\partial f}{\\partial x}\\right|\\le L$, dann hat das AWP $x'=f(t,x)$, $x(t_0)=x_0$ genau eine Lösung (nahe $t_0$). Zwei Lösungen können dann nicht auseinanderlaufen, wenn sie am selben Punkt starten.\n- Fehlerabschätzung bei Taylor und beim Euler-Verfahren.",
+   "fehler": [
+    "Denken, dass $\\xi$ in der Mitte liegt. Der Satz sagt nur, dass es eine solche Stelle gibt."
+   ],
+   "nachfragen": [
+    {
+     "f": "Gilt er auch mit Knick?",
+     "a": "Nein. $|x|$ auf $[-1,1]$: Durchschnittssteigung 0, aber die Steigung ist überall $\\pm1$. $f$ muss im Inneren differenzierbar sein."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "art": "karten",
+ "id": "mathe-e",
+ "name": "e-Funktion und Logarithmus",
+ "reihenfolge": 1,
+ "standard": true,
+ "karten": [
+  {
+   "id": "MA001",
+   "gruppe": "Was ist e?",
+   "frage": "Was ist an $e\\approx 2{,}718$ so besonders, dass überall $e^x$ steht und nicht $2^x$?",
+   "antwort": "**Bei $e^x$ ist die Steigung an jeder Stelle genau so groß wie der Funktionswert: $(e^x)'=e^x$.**\n\n![e-Funktion mit Tangente](img/ma-e-tangente.svg)\n\n**Warum?** Jede Exponentialfunktion wächst proportional zu sich selbst, nur mit einem Vorfaktor:\n\n$$(2^x)'\\approx 0{,}693\\cdot 2^x,\\quad (3^x)'\\approx 1{,}099\\cdot 3^x$$\n\nIrgendwo zwischen 2 und 3 liegt die Basis, bei der der Vorfaktor genau 1 ist. Diese Basis heißt $e$.\n\n**Beispiel:** Bei $x=2$ ist die Höhe $e^2\\approx 7{,}39$ und die Steigung auch $7{,}39$. Die Tangente trifft deshalb die x-Achse immer genau 1 weiter links.\n\n**Brauchst du bei:** jeder DGL, in der „Änderung proportional zum Bestand“ steckt: Zerfall, Abkühlung, Reaktion 1. Ordnung.",
+   "fehler": [
+    "Potenzregel auf $e^x$ anwenden: $(e^x)'=x\\,e^{x-1}$ ist falsch. Die Potenzregel gilt für $x^n$, also wenn die Variable unten steht."
+   ],
+   "nachfragen": [
+    {
+     "f": "Welche Funktionen erfüllen $f'=f$?",
+     "a": "Nur $f(x)=C\\,e^x$. Wenn zusätzlich $f(0)=C$ bekannt ist, ist die Lösung eindeutig. Das ist schon das einfachste Anfangswertproblem."
+    }
+   ]
+  },
+  {
+   "id": "MA002",
+   "gruppe": "Was ist e?",
+   "frage": "Was bedeutet $\\left(1+\\frac1n\\right)^n\\to e$ anschaulich?",
+   "antwort": "**Wachstum in sehr vielen sehr kleinen Schritten landet bei $e$.**\n\n**Warum?** Stell dir 1 € und 100 % Zinsen im Jahr vor. Einmal verzinst: 2 €. Teilst du die Zinsen auf $n$ Termine auf, wächst der Zins schon mit:\n\n| $n$ | $(1+1/n)^n$ |\n|---|---|\n| 1 | 2 |\n| 10 | 2,594 |\n| 100 | 2,705 |\n| 1000 | 2,717 |\n\nMit einer beliebigen Rate $x$ gilt genauso\n\n$$\\left(1+\\frac{x}{n}\\right)^n\\to e^x$$\n\n**Beispiel:** $\\left(1-\\frac{2}{n}\\right)^n\\to e^{-2}\\approx 0{,}135$.\n\n**Brauchst du bei:** dem Euler-Verfahren. Für $x'=x$, $x(0)=1$ mit Schrittweite $\\frac1n$ bekommst du bei $t=1$ genau $(1+\\frac1n)^n$. Deshalb liegt Euler hier immer etwas zu tief.",
+   "fehler": [
+    "„Die Klammer geht gegen 1, also ist der Grenzwert $1^n=1$.“ Die Klammer geht zwar gegen 1, aber gleichzeitig wächst der Exponent. $1^\\infty$ ist unbestimmt."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wohin geht $\\left(1+\\frac{3}{n}\\right)^{2n}$?",
+     "a": "Gegen $e^6$. Schreibe $\\left[\\left(1+\\frac3n\\right)^n\\right]^2\\to (e^3)^2=e^6$."
+    }
+   ]
+  },
+  {
+   "id": "MA003",
+   "gruppe": "Rechenregeln",
+   "frage": "Welche davon sind gleich?\n\n$$e^{2x},\\quad (e^x)^2,\\quad e^{x^2},\\quad 2e^x$$",
+   "antwort": "**Nur $e^{2x}=(e^x)^2$. Die anderen beiden sind etwas völlig anderes.**\n\n**Warum?** $(e^x)^2$ heißt $e^x\\cdot e^x=e^{x+x}=e^{2x}$. Bei $e^{x^2}$ wird dagegen erst $x$ quadriert und dann die e-Funktion genommen.\n\n**Beispiel** mit $x=3$:\n\n- $e^{2x}=(e^x)^2=e^6\\approx 403$\n- $e^{x^2}=e^9\\approx 8103$\n- $2e^x\\approx 40{,}2$\n\nMerksatz: **Klammer hoch Zahl heißt Exponenten multiplizieren**, $(e^a)^b=e^{ab}$. Ohne Klammer wird ein Turm von oben nach unten gerechnet.\n\n**Brauchst du bei:** Substitution. $e^{2x}-3e^x$ wird mit $u=e^x$ zu $u^2-3u$. Bei $e^{x^2}$ geht das nicht.",
+   "fehler": [
+    "$e^{x}\\cdot e^{x}=e^{x^2}$ ist falsch. Beim Malnehmen werden Exponenten addiert, nicht multipliziert."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist $\\sqrt{e^{x}}$?",
+     "a": "$\\sqrt{e^x}=(e^x)^{1/2}=e^{x/2}$. Halbieren, nicht Wurzel aus $x$ ziehen."
+    },
+    {
+     "f": "Was ist $e^{3x}/e^{x}$?",
+     "a": "$e^{3x-x}=e^{2x}$. Beim Teilen werden Exponenten subtrahiert, nicht geteilt."
+    }
+   ]
+  },
+  {
+   "id": "MA004",
+   "gruppe": "Rechenregeln",
+   "frage": "Warum wird aus $e^{x+c}$ beim Lösen einer DGL plötzlich $C\\cdot e^x$?",
+   "antwort": "**Weil eine Summe im Exponenten ein Produkt ist: $e^{a+b}=e^a\\cdot e^b$.**\n\n**Warum?** Exponent heißt „wie oft wird malgenommen“. Erst $a$-mal, dann noch $b$-mal, also insgesamt $(a+b)$-mal.\n\n**Beispiel:** Nach der Integration steht oft\n\n$$\\ln|x|=-2t+c$$\n\nAuf beiden Seiten $e$ hoch:\n\n$$|x|=e^{-2t+c}=e^{c}\\cdot e^{-2t}$$\n\n$e^c$ ist einfach irgendeine positive Zahl. Mit dem Vorzeichen aus dem Betrag wird daraus\n\n$$x=C\\,e^{-2t}$$\n\nDie additive Konstante im Exponenten wird also zur **multiplikativen** Konstante davor.\n\n**Brauchst du bei:** Trennung der Variablen, Variation der Konstanten.",
+   "fehler": [
+    "$e^{-2t+c}=e^{-2t}+e^{c}$ oder $e^{-2t}+C$. Aus Plus im Exponenten wird Mal, nie Plus.",
+    "Die Konstante erst ganz am Ende dazuschreiben. Sie muss beim Integrieren dazu, sonst landet sie an der falschen Stelle."
+   ],
+   "nachfragen": [
+    {
+     "f": "Darf $C$ auch 0 oder negativ sein?",
+     "a": "Ja. $e^c$ ist zwar immer positiv, aber durch den Betrag ist auch $-e^c$ möglich. Und $C=0$ ist die konstante Lösung $x=0$, die beim Teilen durch $x$ verloren ging. Zusammen: $C\\in\\mathbb R$."
+    }
+   ]
+  },
+  {
+   "id": "MA005",
+   "gruppe": "Rechenregeln",
+   "frage": "Ist $e^{-x}$ negativ?",
+   "antwort": "**Nein. $e^{\\text{irgendwas Reelles}}$ ist immer positiv. Das Minus im Exponenten heißt „eins durch“:**\n\n$$e^{-x}=\\frac{1}{e^{x}}$$\n\n**Warum?** Es muss $e^{x}\\cdot e^{-x}=e^0=1$ gelten. Also ist $e^{-x}$ der Kehrwert.\n\nAls Bild: $e^{-x}$ ist $e^x$ an der **y-Achse** gespiegelt (fällt, bleibt oben). $-e^x$ ist an der **x-Achse** gespiegelt (liegt unten).\n\n**Beispiel:** $e^{-2}=\\frac{1}{e^2}\\approx\\frac{1}{7{,}39}\\approx 0{,}135$. Klein, aber positiv.\n\n**Praktisch:** Brüche mit $e^{-x}$ erweiterst du mit $e^x$:\n\n$$\\frac{1}{1+e^{-x}}=\\frac{e^x}{e^x+1}$$\n\n**Brauchst du bei:** Kurven skizzieren und Nullstellen. Ein Faktor $e^{\\dots}$ kann nie null werden, du darfst ihn also immer wegteilen.",
+   "fehler": [
+    "$e^x=-1$ lösen wollen. Im Reellen gibt es dafür keine Lösung."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wo ist $(x-3)\\,e^{-5x}=0$?",
+     "a": "Nur bei $x=3$. Der e-Faktor ist nie null."
+    }
+   ]
+  },
+  {
+   "id": "MA006",
+   "gruppe": "Logarithmus",
+   "frage": "Was darfst du mit $\\ln$ machen und was nicht?",
+   "antwort": "**Der $\\ln$ macht aus Mal ein Plus. Für Plus selbst hat er keine Regel.**\n\n| erlaubt | gibt es nicht |\n|---|---|\n| $\\ln(ab)=\\ln a+\\ln b$ | $\\ln(a+b)\\ne\\ln a+\\ln b$ |\n| $\\ln\\frac ab=\\ln a-\\ln b$ | $\\frac{\\ln a}{\\ln b}\\ne\\ln a-\\ln b$ |\n| $\\ln(a^n)=n\\ln a$ | $(\\ln a)^n\\ne n\\ln a$ |\n\n**Warum?** $\\ln a$ fragt: „$e$ hoch was ist $a$?“ Beim Malnehmen werden Exponenten addiert, und Exponenten sind genau das, was der $\\ln$ ausgibt.\n\n**Beispiel:** $\\ln 1+\\ln 1=0$, aber $\\ln(1+1)=\\ln 2\\approx 0{,}693$. Damit ist die „Summenregel“ widerlegt.\n\n$$\\ln\\frac{x^2}{\\sqrt{1+x}}=2\\ln x-\\tfrac12\\ln(1+x)$$\n\n**Brauchst du bei:** Entropie ($\\ln\\frac{T_2}{T_1}$), Trennung der Variablen, Ableiten von komplizierten Produkten.",
+   "fehler": [
+    "Aus $\\ln x=\\ln a+b$ wird $x=a+e^b$. Richtig ist $x=a\\cdot e^{b}$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Vereinfache $\\ln\\frac{1}{x}$.",
+     "a": "$\\ln 1-\\ln x=-\\ln x$. Kehrwert heißt Vorzeichenwechsel."
+    },
+    {
+     "f": "Was ist $\\ln(5e^{-2t})$?",
+     "a": "$\\ln 5-2t$. Eine Gerade in $t$. Darauf beruht die logarithmische Auftragung."
+    }
+   ]
+  },
+  {
+   "id": "MA007",
+   "gruppe": "Logarithmus",
+   "frage": "Vereinfache im Kopf:\n\n$$e^{2\\ln x},\\quad e^{-\\ln x},\\quad e^{\\ln x+x}$$",
+   "antwort": "**$e$ und $\\ln$ heben sich auf, aber nur, wenn nichts dazwischen steht. Also erst alles in den $\\ln$ hineinziehen.**\n\n- $e^{2\\ln x}=e^{\\ln(x^2)}=x^2$\n- $e^{-\\ln x}=e^{\\ln(x^{-1})}=\\dfrac1x$\n- $e^{\\ln x+x}=e^{\\ln x}\\cdot e^x=x\\,e^x$\n\n**Warum?** $\\ln$ und $e$ sind Umkehrfunktionen. $e^{\\ln f}=f$ gilt genau dann, wenn im Exponenten **nur** der $\\ln$ steht. Ein Vorfaktor 2 wird vorher zur Potenz.\n\n**Brauchst du bei:** linearen DGL 1. Ordnung mit variablem Koeffizienten. Für $x'=\\frac{2}{t}x$ ist\n\n$$x_h=C\\,e^{\\int \\frac2t\\,dt}=C\\,e^{2\\ln t}=C\\,t^2$$\n\nOhne diesen Schritt sieht die Lösung kompliziert aus, obwohl sie nur eine Parabel ist.",
+   "fehler": [
+    "$e^{2\\ln x}=2x$. Der Faktor 2 wird zum Exponenten, nicht zum Vorfaktor.",
+    "$e^{-\\ln x}=-x$. Das Minus macht den Kehrwert."
+   ],
+   "nachfragen": [
+    {
+     "f": "Und $e^{\\frac12\\ln(1+t^2)}$?",
+     "a": "$\\sqrt{1+t^2}$, denn $\\frac12\\ln a=\\ln\\sqrt a$."
+    },
+    {
+     "f": "Und $\\ln(e^{3x})$?",
+     "a": "Einfach $3x$. In dieser Richtung gilt es für alle reellen $x$."
+    }
+   ]
+  },
+  {
+   "id": "MA008",
+   "gruppe": "Logarithmus",
+   "frage": "Wie sieht $\\ln x$ aus, und welche Werte solltest du im Kopf haben?",
+   "antwort": "**$\\ln x$ ist $e^x$, an der Diagonalen gespiegelt. Aus „wächst rasend schnell“ wird „wächst extrem langsam“.**\n\n![e hoch x und ln x](img/ma-e-ln.svg)\n\n- nur für $x>0$ definiert\n- $\\ln 1=0$, $\\ln e=1$\n- unter 1 negativ, bei $x\\to0^+$ geht er gegen $-\\infty$\n- $\\ln 2\\approx0{,}693$, $\\ln 10\\approx2{,}303$\n\n**Warum wächst er so langsam?** Damit $\\ln x$ um 1 steigt, muss $x$ sich ver-$e$-fachen. Von 1 bis zu einer Million schafft er es nur auf $13{,}8$.\n\n**Beispiel:** $\\ln 20=\\ln 2+\\ln 10\\approx 0{,}693+2{,}303=2{,}996$.\n\n**Brauchst du bei:** Vorzeichen prüfen. Wird ein ideales Gas verdichtet, ist $\\frac{V_2}{V_1}<1$, also $\\ln\\frac{V_2}{V_1}<0$.",
+   "fehler": [
+    "$\\ln 0=0$ oder $\\ln 0 = 1$. Richtig: $\\ln 1=0$, und $\\ln 0$ gibt es nicht."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie hängen $\\ln$ und $\\lg$ zusammen?",
+     "a": "$\\lg x=\\dfrac{\\ln x}{\\ln 10}\\approx\\dfrac{\\ln x}{2{,}303}$. Daher kommt der Faktor 2,303 in vielen Chemieformeln."
+    }
+   ]
+  },
+  {
+   "id": "MA009",
+   "gruppe": "Ableiten mit e",
+   "frage": "Wie leitest du $e^{\\text{irgendwas}}$ ab?",
+   "antwort": "**Abschreiben und mal die Ableitung des Exponenten:**\n\n$$\\left(e^{f(x)}\\right)'=f'(x)\\cdot e^{f(x)}$$\n\n**Warum?** Außen steht die e-Funktion, die bleibt beim Ableiten gleich. Die Kettenregel verlangt dann noch „mal innere Ableitung“. Wie schnell der Exponent läuft, bestimmt also den Vorfaktor.\n\n**Beispiele:**\n\n- $(e^{3x})'=3\\,e^{3x}$\n- $(e^{-x^2})'=-2x\\,e^{-x^2}$\n- $(e^{\\sin x})'=\\cos x\\cdot e^{\\sin x}$\n- $(e^{\\sqrt x})'=\\dfrac{1}{2\\sqrt x}\\,e^{\\sqrt x}$\n\nDer Exponent selbst ändert sich **nie**. Wenn er nach dem Ableiten anders aussieht, ist etwas schiefgegangen.\n\n**Brauchst du bei:** Probe einer DGL-Lösung. Du setzt $x(t)=C\\,e^{-2t}$ ein und siehst sofort $x'=-2x$.",
+   "fehler": [
+    "Innere Ableitung vergessen: $(e^{3x})'=e^{3x}$.",
+    "Den Exponenten mit ableiten: $(e^{x^2})'=e^{2x}$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wie oft kannst du $e^{-2t}$ ableiten, und was passiert?",
+     "a": "Beliebig oft. Jedes Ableiten bringt nur einen Faktor $-2$: $f''=4e^{-2t}$, $f'''=-8e^{-2t}$. Ableiten ist hier also Malnehmen mit $-2$."
+    }
+   ]
+  },
+  {
+   "id": "MA010",
+   "gruppe": "Ableiten mit e",
+   "frage": "Leite $e^{\\sin(x^2)}$ im Kopf ab. Wie gehst du bei so einer Verschachtelung vor?",
+   "antwort": "**Wie bei einer Zwiebel von außen nach innen. Für jede Schicht ein Faktor, alle Faktoren malnehmen.**\n\nSchichten: $e^{\\square}$, darin $\\sin(\\square)$, darin $x^2$.\n\n1. Außen $e^{\\square}$: bleibt, also $e^{\\sin(x^2)}$\n2. Dann $\\sin(\\square)$: wird $\\cos(x^2)$\n3. Innen $x^2$: wird $2x$\n\n$$\\left(e^{\\sin(x^2)}\\right)'=2x\\,\\cos(x^2)\\,e^{\\sin(x^2)}$$\n\n**Warum malnehmen?** Jede Schicht ist ein Verstärker. Läuft das Innere doppelt so schnell, läuft alles außen auch doppelt so schnell. Verstärkungen multiplizieren sich.\n\n**Wichtig:** In jeder Schicht bleibt das Innere unverändert stehen. Der Kosinus bekommt wieder $x^2$, nicht $2x$.\n\n**Brauchst du bei:** jeder Klausuraufgabe mit „Turm“. Schreib dir die Schichten kurz untereinander, dann kann nichts verloren gehen.",
+   "fehler": [
+    "Das Innere beim Ableiten mit verändern: $\\cos(2x)$ statt $\\cos(x^2)\\cdot2x$.",
+    "Nach zwei Schichten aufhören und das $2x$ vergessen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist die Ableitung von $e^{e^x}$?",
+     "a": "$e^x\\cdot e^{e^x}=e^{x+e^x}$. Schicht außen bleibt, innen kommt $e^x$ dazu."
+    },
+    {
+     "f": "Und von $e^{-e^{-x}}$?",
+     "a": "Innere Ableitung von $-e^{-x}$ ist $+e^{-x}$ (zweimal Minus). Also $e^{-x}\\,e^{-e^{-x}}$."
+    },
+    {
+     "f": "Und von $(1+e^{2x})^3$?",
+     "a": "$3(1+e^{2x})^2\\cdot 2e^{2x}=6e^{2x}(1+e^{2x})^2$. Hier ist die Potenz außen und $e$ innen."
+    }
+   ]
+  },
+  {
+   "id": "MA011",
+   "gruppe": "Ableiten mit e",
+   "frage": "Wie sieht $x\\,e^{-x}$ aus und warum?",
+   "antwort": "**Erst gewinnt $x$ (steigt), dann gewinnt $e^{-x}$ (fällt). Dazwischen liegt ein Maximum bei $x=1$.**\n\n![x mal e hoch minus x](img/ma-x-e.svg)\n\n**Rechnung** mit Produkt- und Kettenregel:\n\n$$f'(x)=1\\cdot e^{-x}+x\\cdot(-e^{-x})=(1-x)\\,e^{-x}$$\n\n$e^{-x}$ ist nie null, also entscheidet nur $1-x=0$. Maximum bei $x=1$ mit Höhe $\\frac1e\\approx0{,}368$.\n\n**Warum fällt es am Ende auf 0?** Geht $x$ von 10 auf 11, wächst der Faktor $x$ um 10 %, aber $e^{-x}$ schrumpft auf 37 %.\n\n**Brauchst du bei:** dem aperiodischen Grenzfall ($t\\,e^{\\lambda t}$ bei doppelter Nullstelle) und bei Folgereaktionen A → B → C: B entsteht erst und verschwindet dann.",
+   "fehler": [
+    "Beim zweiten Summanden das Minus vergessen: $(1+x)\\,e^{-x}$ gehört zu $x\\,e^{x}$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wo liegt das Maximum von $t\\,e^{-t/\\tau}$?",
+     "a": "Bei $t=\\tau$. Ableitung: $\\left(1-\\frac t\\tau\\right)e^{-t/\\tau}$."
+    },
+    {
+     "f": "Wo ist der Wendepunkt von $x\\,e^{-x}$?",
+     "a": "$f''=(x-2)\\,e^{-x}$, also bei $x=2$. Jedes Ableiten bringt $e^{-x}$ mal ein neues Polynom 1. Grades."
+    }
+   ]
+  },
+  {
+   "id": "MA012",
+   "gruppe": "Ableiten mit e",
+   "frage": "Was solltest du über die Glockenkurve $e^{-x^2}$ wissen?",
+   "antwort": "**Symmetrisch, Maximum 1 bei $x=0$, fällt extrem schnell. Und: Sie hat keine Stammfunktion aus bekannten Funktionen.**\n\n![Glockenkurve](img/ma-glocke.svg)\n\n- $f'=-2x\\,e^{-x^2}$, also Maximum bei 0\n- $f''=(4x^2-2)\\,e^{-x^2}$, also Wendepunkte bei $\\pm\\frac{1}{\\sqrt2}\\approx\\pm0{,}71$\n\n**Warum schneller als $e^{-x}$?** Im Exponenten steht $x^2$. Bei $x=3$: $e^{-3}\\approx0{,}05$, aber $e^{-9}\\approx0{,}0001$.\n\nDie Gesamtfläche kennt man trotzdem exakt:\n\n$$\\int_{-\\infty}^{\\infty}e^{-x^2}\\,dx=\\sqrt\\pi\\approx1{,}77$$\n\n**Vergleich:** $\\int x\\,e^{-x^2}dx=-\\frac12e^{-x^2}+C$ geht sofort, weil das $x$ davor (bis auf einen Faktor) die innere Ableitung ist.\n\n**Brauchst du bei:** Diffusion und Wärmeleitung (Ausbreitung eines Wärmeflecks, Fehlerfunktion erf).",
+   "fehler": [
+    "$\\int e^{-x^2}dx=\\frac{e^{-x^2}}{-2x}$. Durch die innere Ableitung teilen darfst du nur, wenn sie eine **Zahl** ist.",
+    "$e^{-x^2}$ mit $(e^{-x})^2=e^{-2x}$ verwechseln."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist die Fehlerfunktion?",
+     "a": "$\\operatorname{erf}(x)=\\dfrac{2}{\\sqrt\\pi}\\displaystyle\\int_0^x e^{-u^2}du$. Man hat der fehlenden Stammfunktion einfach einen Namen gegeben. Sie läuft von 0 nach 1."
+    }
+   ]
+  },
+  {
+   "id": "MA013",
+   "gruppe": "Ableiten mit e",
+   "frage": "Was kommt heraus, wenn du „Polynom mal $e^{-x}$“ ableitest? Und warum ist das nützlich?",
+   "antwort": "**Wieder „Polynom mal $e^{-x}$“, mit höchstens gleichem Grad. Die Familie bleibt unter sich.**\n\n**Beispiel:**\n\n$$\\begin{aligned}f&=(x^2-2x)\\,e^{-x}\\\\ f'&=(2x-2)\\,e^{-x}-(x^2-2x)\\,e^{-x}\\\\&=(-x^2+4x-2)\\,e^{-x}\\end{aligned}$$\n\n**Warum ist das nützlich?**\n\n- **Extrema:** $e^{-x}$ ausklammern, dann nur noch das Polynom null setzen. Hier $x=2\\pm\\sqrt2$.\n- **Stammfunktion:** Sie gehört auch zur Familie. Du kannst also $(ax^2+bx+c)\\,e^{-x}$ ansetzen, ableiten und vergleichen.\n- **DGL:** Steht rechts $t\\,e^{-t}$, machst du genau deshalb den Ansatz $(at+b)\\,e^{-t}$.\n\nDer „Ansatz vom Typ der rechten Seite“ ist also kein Rezept aus dem Nichts. Er funktioniert, weil diese Familien beim Ableiten nicht verlassen werden.\n\n**Brauchst du bei:** inhomogenen linearen DGL.",
+   "fehler": [
+    "Nicht ausklammern und dann jeden Summanden einzeln null setzen. Immer erst $e^{\\dots}$ herausziehen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Welche anderen Familien bleiben unter sich?",
+     "a": "Polynome, $A\\cos\\omega t+B\\sin\\omega t$, $C\\,e^{at}$ und alle Produkte daraus. Das sind genau die Funktionen, für die es Ansätze gibt. $\\frac1t$ oder $\\tan t$ gehören nicht dazu."
+    }
+   ]
+  },
+  {
+   "id": "MA014",
+   "gruppe": "Ableiten mit e",
+   "frage": "$x^2$, $2^x$, $x^x$: Warum wird jede anders abgeleitet?",
+   "antwort": "**Es kommt darauf an, wo die Variable steht. Im Zweifel alles auf $e$ umschreiben: $a^b=e^{b\\ln a}$.**\n\n- **unten** ($x^2$): Potenzregel, $2x$\n- **oben** ($2^x$): $2^x=e^{x\\ln2}$, Ableitung $\\ln2\\cdot2^x$\n- **unten und oben** ($x^x$): $x^x=e^{x\\ln x}$, Ableitung $x^x\\,(\\ln x+1)$\n\n**Warum der Umweg?** $2^x$ ist nichts anderes als eine gestauchte e-Funktion. Der Faktor $\\ln 2$ ist einfach die innere Ableitung.\n\n**Beispiel $x^x$:** Innere Ableitung von $x\\ln x$ mit Produktregel: $1\\cdot\\ln x+x\\cdot\\frac1x=\\ln x+1$.\n\n**Brauchst du bei:** Temperaturabhängigkeiten (Arrhenius, $2^{\\Delta T/10}$), Halbwertszeit $2^{-t/t_{1/2}}$ und Grenzwerten wie $x^x$.",
+   "fehler": [
+    "$(2^x)'=x\\,2^{x-1}$ (Potenzregel an der falschen Stelle).",
+    "$(x^x)'=x\\cdot x^{x-1}=x^x$. Beide Regeln für sich sind hier falsch."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wohin geht $x^x$ für $x\\to0^+$?",
+     "a": "Gegen 1, denn $x\\ln x\\to0$ und $e^0=1$. Beispiel: $0{,}001^{0{,}001}\\approx0{,}993$."
+    }
+   ]
+  },
+  {
+   "id": "MA015",
+   "gruppe": "Grenzwerte mit e",
+   "frage": "Wer gewinnt für $x\\to\\infty$: $e^x$, $x^{100}$ oder $\\ln x$?",
+   "antwort": "**Immer $e^x$, dann jede Potenz, ganz hinten der $\\ln$:**\n\n$$\\ln x\\;\\ll\\;x^n\\;\\ll\\;e^x$$\n\nDamit sind die zwei wichtigsten Grenzwerte klar:\n\n$$\\lim_{x\\to\\infty}x^n e^{-x}=0,\\qquad \\lim_{x\\to\\infty}\\frac{\\ln x}{x}=0$$\n\n**Warum?** Geh einen Schritt von $x$ nach $x+1$. $e^x$ wird dabei **jedes Mal** mal $2{,}718$ genommen. $x^n$ wird mal $\\left(1+\\frac1x\\right)^n$ genommen, und dieser Faktor schrumpft gegen 1. Irgendwann holt $e^x$ also jede Potenz ein.\n\n**Beispiel:** $x^{10}$ gegen $e^x$:\n\n- $x=10$: $10^{10}$ gegen $22\\,026$ (Potenz vorn)\n- $x=100$: $10^{20}$ gegen $2{,}7\\cdot10^{43}$ ($e$ weit vorn)\n\n**Brauchst du bei:** Laplace. Damit $\\int_0^\\infty t^n e^{-st}dt$ einen Wert hat, muss $e^{-st}$ gewinnen.",
+   "fehler": [
+    "„$\\infty\\cdot0$ ist 0“ als Begründung. Das ist unbestimmt. Die Begründung ist: $e$ schlägt jede Potenz."
+   ],
+   "nachfragen": [
+    {
+     "f": "Wohin geht $x^2e^{-0{,}01x}$ für $x\\to\\infty$?",
+     "a": "Gegen 0. Auch eine ganz schwache e-Funktion gewinnt am Ende, sie braucht nur länger."
+    }
+   ]
+  },
+  {
+   "id": "MA016",
+   "gruppe": "Grenzwerte mit e",
+   "frage": "Was passiert mit $x\\ln x$ für $x\\to0^+$?",
+   "antwort": "**Es geht gegen 0. Das $x$ gewinnt gegen den $\\ln$, obwohl $\\ln x\\to-\\infty$.**\n\n**Warum?** Setze $x=e^{-u}$. Für $x\\to0^+$ läuft $u\\to\\infty$:\n\n$$x\\ln x=-u\\,e^{-u}\\to0$$\n\nDas ist also dieselbe Aussage wie „$e$ schlägt jede Potenz“, nur von der anderen Seite betrachtet.\n\n**Beispiel:** $0{,}01\\cdot\\ln0{,}01\\approx-0{,}046$ und $0{,}0001\\cdot\\ln0{,}0001\\approx-0{,}0009$.\n\n**Brauchst du bei:** Mischungsentropie $-\\sum x_i\\ln x_i$. Für $x_i\\to0$ trägt ein Stoff nichts bei, auch wenn $\\ln 0$ nicht definiert ist. Außerdem für $\\int_0^1\\ln x\\,dx=-1$.",
+   "fehler": [
+    "„$\\ln x$ geht gegen $-\\infty$, also das Ganze auch.“ Entscheidend ist, wer schneller ist."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist $\\displaystyle\\lim_{x\\to0}\\frac{e^x-1}{x}$?",
+     "a": "Gleich 1. Das ist genau die Steigung von $e^x$ bei 0 (Differenzenquotient). Deshalb gilt für kleine $x$: $e^x\\approx1+x$."
+    },
+    {
+     "f": "Wohin geht $e^{1/x}$ bei $x\\to0$?",
+     "a": "Kommt auf die Seite an: von rechts $\\frac1x\\to+\\infty$, also $\\to\\infty$. Von links $\\frac1x\\to-\\infty$, also $\\to0$."
+    }
+   ]
+  },
+  {
+   "id": "MA017",
+   "gruppe": "Grenzwerte mit e",
+   "frage": "Was macht $e^{\\lambda t}$ für $t\\to\\infty$, je nach Vorzeichen von $\\lambda$?",
+   "antwort": "**Das Vorzeichen von $\\lambda$ entscheidet alles: negativ stirbt aus, null bleibt, positiv explodiert.**\n\n![e hoch lambda t für drei Vorzeichen](img/ma-lambda.svg)\n\n**Warum?** $f'=\\lambda f$. Bei $\\lambda<0$ zeigt die Änderung immer Richtung null, bei $\\lambda>0$ immer davon weg.\n\n**Beispiel:** In einer Summe gewinnt das größte $\\lambda$.\n\n$$x(t)=2e^{-3t}+5e^{t}\\;\\approx\\;5e^{t}\\quad(t\\text{ groß})$$\n\nAuch Produkte zuerst zusammenfassen: $e^{2t}\\cdot e^{-3t}=e^{-t}\\to0$.\n\n**Brauchst du bei:** Stabilität von Gleichgewichten. Sind alle Eigenwerte (Realteile) negativ, kehrt das System zurück. Ein einziger positiver reicht zum Weglaufen.",
+   "fehler": [
+    "Auf den Vorfaktor schauen statt auf den Exponenten. $1000\\,e^{-t}$ geht trotzdem gegen 0."
+   ],
+   "nachfragen": [
+    {
+     "f": "$\\displaystyle\\lim_{x\\to\\infty}\\frac{3e^{2x}+1}{e^{2x}-4}$?",
+     "a": "Durch die stärkste Funktion $e^{2x}$ teilen: $\\frac{3+e^{-2x}}{1-4e^{-2x}}\\to3$."
+    },
+    {
+     "f": "Und derselbe Bruch für $x\\to-\\infty$?",
+     "a": "Dann ist $e^{2x}\\to0$, also $\\frac{1}{-4}=-\\frac14$. Immer neu überlegen, welche Terme verschwinden."
+    }
+   ]
+  },
+  {
+   "id": "MA018",
+   "gruppe": "Zeitverläufe",
+   "frage": "Was bedeutet die Zeitkonstante $\\tau$ in $e^{-t/\\tau}$?",
+   "antwort": "**Nach der Zeit $\\tau$ sind noch 37 % übrig. Nach $5\\tau$ ist praktisch alles vorbei.**\n\n![Zeitkonstante tau](img/ma-tau.svg)\n\n| $t$ | Rest |\n|---|---|\n| $\\tau$ | 36,8 % |\n| $2\\tau$ | 13,5 % |\n| $3\\tau$ | 5,0 % |\n| $5\\tau$ | 0,7 % |\n\n**Warum 37 %?** Weil $e^{-1}\\approx0{,}368$. Und die Tangente bei $t=0$ trifft die Null genau bei $\\tau$: Würde es mit der Anfangsgeschwindigkeit weitergehen, wäre nach $\\tau$ alles weg.\n\n**Beispiel:** $e^{-0{,}2\\,t}$ (t in s) heißt $\\frac1\\tau=0{,}2\\,\\mathrm{s^{-1}}$, also $\\tau=5\\,\\mathrm s$.\n\nHalbwertszeit: $t_{1/2}=\\tau\\ln2\\approx0{,}69\\,\\tau$.\n\n**Brauchst du bei:** Abkühlung, Reaktionskinetik, Regelung, Anlaufvorgängen. Du liest $\\tau$ ab und weißt sofort, wie lange etwas dauert.",
+   "fehler": [
+    "$\\tau$ und Halbwertszeit gleichsetzen. Die Halbwertszeit ist kürzer (Faktor 0,69)."
+   ],
+   "nachfragen": [
+    {
+     "f": "Welche Einheit hat $\\tau$?",
+     "a": "Eine Zeit. Der Exponent muss eine reine Zahl sein, also kürzt sich $t/\\tau$."
+    }
+   ]
+  },
+  {
+   "id": "MA019",
+   "gruppe": "Zeitverläufe",
+   "frage": "Wie schreibst du ohne Rechnen hin, wie sich etwas von $x_0$ an einen Endwert $x_\\infty$ annähert?",
+   "antwort": "**Endwert plus Anfangsabstand mal $e^{-t/\\tau}$:**\n\n$$x(t)=x_\\infty+(x_0-x_\\infty)\\,e^{-t/\\tau}$$\n\n![Annäherung an den Endwert](img/ma-saettigung.svg)\n\n**Warum?** Nicht $x$ selbst fällt exponentiell, sondern der **Abstand** zum Endwert. Der ist am Anfang $x_0-x_\\infty$ und schrumpft mit $e^{-t/\\tau}$.\n\n**Kontrolle:** $t=0$ gibt $x_0$. $t\\to\\infty$ gibt $x_\\infty$.\n\n**Beispiel:** Kaffee 80 °C, Raum 20 °C, $\\tau=30$ min. Nach 30 min:\n\n$$T=20+60\\cdot e^{-1}\\approx42{,}1\\ \\text{°C}$$\n\nSonderfall $x_0=0$: $x(t)=x_\\infty\\,(1-e^{-t/\\tau})$. Das ist die „Auflade-Kurve“, nach $\\tau$ bei 63 %.\n\n**Brauchst du bei:** $x'=a-bx$. Endwert aus $x'=0$, also $x_\\infty=\\frac ab$, und $\\tau=\\frac1b$. Fertig.",
+   "fehler": [
+    "$T=80\\,e^{-t/\\tau}$ schreiben. Dann würde der Kaffee auf 0 °C abkühlen statt auf Raumtemperatur."
+   ],
+   "nachfragen": [
+    {
+     "f": "Löse $x'=6-2x$, $x(0)=1$ im Kopf.",
+     "a": "Endwert $\\frac62=3$, $\\tau=\\frac12$, Anfangsabstand $1-3=-2$. Also $x=3-2e^{-2t}$."
+    }
+   ]
+  },
+  {
+   "id": "MA020",
+   "gruppe": "Zeitverläufe",
+   "frage": "Warum trägt man bei einem Zerfall $\\ln c$ gegen $t$ auf?",
+   "antwort": "**Weil aus der e-Funktion eine Gerade wird, und die Steigung ist direkt $-k$.**\n\n$$c=c_0\\,e^{-kt}\\;\\Rightarrow\\;\\ln c=\\ln c_0-k\\,t$$\n\n![Logarithmische Auftragung](img/ma-logplot.svg)\n\n**Warum?** Der $\\ln$ macht aus Mal ein Plus und holt den Exponenten herunter. Gleiche Zeitschritte bedeuten gleiche **Faktoren**. Im $\\ln$ sind das gleiche **Abstände**.\n\n**Beispiel:** $c$ fällt in 20 min von 8 auf 2 mmol/L.\n\n$$k=\\frac{\\ln8-\\ln2}{20}=\\frac{\\ln4}{20}\\approx0{,}069\\,\\mathrm{min^{-1}}$$\n\nKontrolle: Faktor 4 sind zwei Halbwertszeiten, also $t_{1/2}=10$ min. Passt zu $\\frac{\\ln2}{k}$.\n\n**Brauchst du bei:** Arrhenius ($\\ln k$ gegen $\\frac1T$), Dampfdruck ($\\ln p$ gegen $\\frac1T$), Kinetik 1. Ordnung. Immer derselbe Trick.",
+   "fehler": [
+    "$k=\\frac{8-2}{20}$ rechnen. Das wäre eine Gerade in $c$, also konstante Geschwindigkeit."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was trägst du bei $y=a\\,x^n$ auf?",
+     "a": "$\\ln y$ gegen $\\ln x$: $\\ln y=\\ln a+n\\ln x$. Die Steigung ist dann der Exponent $n$."
+    }
+   ]
+  },
+  {
+   "id": "MA021",
+   "gruppe": "Komplexe Exponenten",
+   "frage": "Was soll $e^{i\\varphi}$ bedeuten? Wie kann man $e$ „$i$-mal“ mit sich malnehmen?",
+   "antwort": "**$e^{i\\varphi}$ ist ein Punkt auf dem Einheitskreis beim Winkel $\\varphi$:**\n\n$$e^{i\\varphi}=\\cos\\varphi+i\\sin\\varphi$$\n\n**Warum?** „$i$-mal malnehmen“ ergibt keinen Sinn, aber die Eigenschaft $f'=\\lambda f$ schon. Für $f(t)=e^{it}$ ist die Geschwindigkeit $f'=i\\cdot f$. Malnehmen mit $i$ dreht um 90°. Die Geschwindigkeit steht also immer **senkrecht** zum Ort. So bewegt sich nur etwas auf einem Kreis.\n\n- reeller Exponent: wachsen oder schrumpfen\n- imaginärer Exponent: drehen\n\n**Beispiel:** $e^{i\\pi}=-1$ (halbe Drehung), $e^{i\\pi/2}=i$ (Vierteldrehung), $e^{2\\pi i}=1$ (einmal herum).\n\n**Brauchst du bei:** Schwingungen. Komplexe Eigenwerte einer DGL ergeben Sinus und Kosinus, weil $e^{i\\omega t}$ beides enthält.",
+   "fehler": [
+    "$|e^{i\\varphi}|$ für groß halten, weil $e$ drinsteckt. Der Betrag ist für reelles $\\varphi$ immer genau 1."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist $|e^{(2+3i)t}|$?",
+     "a": "$e^{2t}$. Der Imaginärteil dreht nur und ändert den Betrag nicht."
+    }
+   ]
+  },
+  {
+   "id": "MA022",
+   "gruppe": "Komplexe Exponenten",
+   "frage": "Was beschreibt $e^{(-a+i\\omega)t}$, und was sagt welcher Teil?",
+   "antwort": "**Eine gedämpfte Schwingung: Realteil = Dämpfung, Imaginärteil = Kreisfrequenz.**\n\n![Gedämpfte Schwingung](img/ma-daempfung.svg)\n\n$$e^{(-a+i\\omega)t}=e^{-at}\\,(\\cos\\omega t+i\\sin\\omega t)$$\n\n**Warum?** Plus im Exponenten wird Mal. Ein Faktor schrumpft, der andere dreht sich. Zusammen ist das eine Spirale nach innen, und von der Seite gesehen eine Schwingung, die abklingt.\n\n**Beispiel:** Eigenwerte $-0{,}5\\pm4i$:\n\n- Die Hüllkurve $e^{-0{,}5t}$ hat $\\tau=2$.\n- Die Periode ist $T=\\frac{2\\pi}{4}\\approx1{,}57$.\n- In einer Zeitkonstante passt also gut eine Schwingung hinein.\n\nReelle Lösungen: $e^{-0{,}5t}\\cos4t$ und $e^{-0{,}5t}\\sin4t$.\n\n**Brauchst du bei:** DGL 2. Ordnung, Systemen mit komplexen Eigenwerten, Laplace mit $(s+a)^2+\\omega^2$.",
+   "fehler": [
+    "Realteil in den Kosinus schreiben. Merke: Was bei $i$ steht, schwingt. Was reell ist, dämpft."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was passiert bei Realteil 0?",
+     "a": "Ungedämpfte Schwingung, die ewig gleich groß bleibt. Beispiel: $x''=-4x$ mit $\\lambda=\\pm2i$."
+    },
+    {
+     "f": "Und bei positivem Realteil?",
+     "a": "Die Schwingung schaukelt sich auf. Das Gleichgewicht ist instabil."
+    }
+   ]
+  },
+  {
+   "id": "MA023",
+   "gruppe": "Komplexe Exponenten",
+   "frage": "Leite $e^{-2t}\\cos3t$ ab. Was fällt an der Form auf?",
+   "antwort": "**Es kommt wieder $e^{-2t}$ mal (Kosinus und Sinus) heraus. Nur die Zahlen davor ändern sich.**\n\n$$\\begin{aligned}f'&=-2e^{-2t}\\cos3t-3e^{-2t}\\sin3t\\\\&=e^{-2t}\\,(-2\\cos3t-3\\sin3t)\\end{aligned}$$\n\nErster Summand: e-Funktion abgeleitet. Zweiter: Kosinus abgeleitet, mit innerer Ableitung 3.\n\n**Warum ist das so?** Dahinter steht $e^{(-2+3i)t}$. Ableiten heißt dort nur „mal $(-2+3i)$“. Reell aufgeschrieben mischt das $\\cos$ und $\\sin$.\n\n**Merkhilfe für die Vorfaktoren:**\n\n$$e^{at}\\,(A\\cos bt+B\\sin bt)$$\n\nwird zu\n\n$$e^{at}\\big((aA+bB)\\cos bt+(aB-bA)\\sin bt\\big)$$\n\n**Brauchst du bei:** Ansätzen für $e^{at}\\cos bt$ auf der rechten Seite. Deshalb muss der Ansatz **immer beide** enthalten, $\\cos$ und $\\sin$.",
+   "fehler": [
+    "Nur den Kosinus ansetzen, weil rechts nur ein Kosinus steht. Beim Ableiten entsteht sofort ein Sinus."
+   ],
+   "nachfragen": [
+    {
+     "f": "Was ist $f'(0)$ im Beispiel?",
+     "a": "$e^0(-2\\cdot1-3\\cdot0)=-2$. Bei $t=0$ fällt der Sinus immer weg, das macht Anfangswerte leicht."
+    }
+   ]
+  },
+  {
+   "id": "MA024",
+   "gruppe": "Integrieren mit e",
+   "frage": "Woran erkennst du, dass ein Integral mit $e$ durch Substitution sofort lösbar ist?",
+   "antwort": "**Neben $e^{f(x)}$ steht die innere Ableitung $f'(x)$, bis auf einen Zahlenfaktor:**\n\n$$\\int f'(x)\\,e^{f(x)}\\,dx=e^{f(x)}+C$$\n\n**Warum?** Das ist nur die Kettenregel rückwärts gelesen.\n\n**Geht sofort:**\n\n- $\\int x\\,e^{-x^2}dx=-\\frac12e^{-x^2}+C$\n- $\\int\\cos x\\;e^{\\sin x}dx=e^{\\sin x}+C$\n- $\\int\\frac{1}{x^2}\\,e^{1/x}dx=-e^{1/x}+C$\n- $\\int\\frac{e^x}{1+e^x}\\,dx=\\ln(1+e^x)+C$\n\n**Geht nicht elementar:** $\\int e^{-x^2}dx$ und $\\int\\frac{e^x}{x}dx$. Da fehlt die innere Ableitung.\n\n**Schnelltest:** Exponent im Kopf ableiten und schauen, ob das Ergebnis davorsteht. Fehlt nur eine Zahl, schreibst du sie als Kehrwert davor.\n\n**Brauchst du bei:** Variation der Konstanten. Dort steht ständig „etwas mal $e^{\\dots}$“ im Integral.",
+   "fehler": [
+    "Fehlt ein $x$, kann man es nicht „davorschreiben und wieder teilen“. Vor das Integral dürfen nur Zahlen."
+   ],
+   "nachfragen": [
+    {
+     "f": "$\\int e^{3x-1}dx$?",
+     "a": "$\\frac13e^{3x-1}+C$. Ist der Exponent linear, teilst du einfach durch den Faktor vor $x$."
+    },
+    {
+     "f": "$\\int x^3e^{-x^2}dx$, geht das?",
+     "a": "Ja. $x^3=x\\cdot x^2$, mit $u=x^2$ wird daraus $\\frac12\\int u\\,e^{-u}du$, dann partiell: $-\\frac12(x^2+1)e^{-x^2}+C$."
+    }
+   ]
+  },
+  {
+   "id": "MA025",
+   "gruppe": "Integrieren mit e",
+   "frage": "Wie integrierst du $x\\,e^{-x}$, und warum hilft hier die partielle Integration?",
+   "antwort": "**Das $x$ wird abgeleitet und verschwindet, $e^{-x}$ wird integriert und bleibt harmlos.**\n\n$$\\int u\\,v'\\,dx=u\\,v-\\int u'\\,v\\,dx$$\n\nMit $u=x$, $v'=e^{-x}$, also $u'=1$, $v=-e^{-x}$:\n\n$$\\begin{aligned}\\int x\\,e^{-x}dx&=-x\\,e^{-x}+\\int e^{-x}dx\\\\&=-(x+1)\\,e^{-x}+C\\end{aligned}$$\n\n**Probe:** Ableiten gibt $-e^{-x}+(x+1)e^{-x}=x\\,e^{-x}$. Stimmt.\n\n**Warum diese Wahl?** Andersherum ($u=e^{-x}$, $v'=x$) würde aus $x$ ein $\\frac{x^2}{2}$. Das Integral wird schlimmer statt einfacher.\n\nBei $x^2e^{-x}$ machst du es zweimal, jedes Mal sinkt der Grad um 1.\n\n**Brauchst du bei:** $\\mathcal L\\{t\\}=\\int_0^\\infty t\\,e^{-st}dt=\\frac1{s^2}$. Das ist genau diese Rechnung.",
+   "fehler": [
+    "Das Minus aus $v=-e^{-x}$ verlieren. Deshalb am Ende immer kurz ableiten und prüfen."
+   ],
+   "nachfragen": [
+    {
+     "f": "Geht es ohne partielle Integration?",
+     "a": "Ja, mit Ansatz: $F=(ax+b)e^{-x}$ ableiten gibt $(a-b-ax)e^{-x}$. Vergleich mit $x\\,e^{-x}$: $a=-1$, $b=-1$. Fertig."
+    },
+    {
+     "f": "$\\int x^2e^{-x}dx$?",
+     "a": "$-(x^2+2x+2)\\,e^{-x}+C$. Man sieht: Polynom, dann seine Ableitungen aufsummiert."
+    }
+   ]
+  },
+  {
+   "id": "MA026",
+   "gruppe": "Integrieren mit e",
+   "frage": "Wie kommt man an $\\int e^x\\sin x\\,dx$, wenn partielle Integration scheinbar nie endet?",
+   "antwort": "**Zweimal partiell integrieren. Dann steht rechts wieder das gesuchte Integral, und du löst danach auf wie nach einer Unbekannten.**\n\nNenne das Integral $I$. Immer $e^x$ integrieren und den trigonometrischen Teil ableiten:\n\n$$\\begin{aligned}I&=e^x\\sin x-\\int e^x\\cos x\\,dx\\\\&=e^x\\sin x-e^x\\cos x-I\\end{aligned}$$\n\nAlso $2I=e^x(\\sin x-\\cos x)$ und\n\n$$I=\\tfrac12\\,e^x(\\sin x-\\cos x)+C$$\n\n**Warum klappt das?** $\\sin$ wird nach zweimal Ableiten zu $-\\sin$. $e^x$ bleibt. Nach zwei Runden bist du wieder am Anfang, nur mit Minus.\n\n**Brauchst du bei:** $\\mathcal L\\{\\sin\\omega t\\}=\\frac{\\omega}{s^2+\\omega^2}$ kommt genau so zustande.",
+   "fehler": [
+    "In der zweiten Runde die Rollen tauschen. Dann rechnest du nur rückwärts und bekommst $I=I$."
+   ],
+   "nachfragen": [
+    {
+     "f": "Gibt es eine fertige Formel?",
+     "a": "$$\\int e^{ax}\\sin bx\\,dx=\\frac{e^{ax}(a\\sin bx-b\\cos bx)}{a^2+b^2}$$ Für $\\cos bx$ lautet die Klammer $(a\\cos bx+b\\sin bx)$."
+    },
+    {
+     "f": "Geht es auch mit komplexen Zahlen?",
+     "a": "Ja. $\\int e^{(1+i)x}dx=\\frac{e^{(1+i)x}}{1+i}$, davon den Imaginärteil nehmen. Kein partielles Integrieren nötig."
+    }
+   ]
+  },
+  {
+   "id": "MA027",
+   "gruppe": "Gleichungen mit e",
+   "frage": "Wie löst du $e^{2x}-3e^x+2=0$?",
+   "antwort": "**Es ist eine versteckte quadratische Gleichung. Setze $u=e^x$, dann ist $e^{2x}=u^2$:**\n\n$$u^2-3u+2=0\\;\\Rightarrow\\;u=1\\ \\text{oder}\\ u=2$$\n\nZurück: $e^x=1$ gibt $x=0$, und $e^x=2$ gibt $x=\\ln2\\approx0{,}693$.\n\n**Warum nicht gleich den $\\ln$ nehmen?** Weil $\\ln$ bei einer Summe nicht weiterhilft. $\\ln(e^{2x}-3e^x+2)$ lässt sich nicht zerlegen. Erst wenn links **ein** e-Term allein steht, kommt der $\\ln$.\n\n**Probe:** $x=\\ln2$: $e^{2\\ln2}=4$, also $4-6+2=0$. Stimmt.\n\n**Brauchst du bei:** Schnittpunkten, Zeitpunkten („Wann ist …?“) und Anfangsbedingungen.",
+   "fehler": [
+    "Bei $u=-3$ trotzdem $x=\\ln(-3)$ schreiben. Negative $u$ fallen weg, weil $e^x>0$."
+   ],
+   "nachfragen": [
+    {
+     "f": "$e^x=5\\,e^{-2x}$?",
+     "a": "Mit $e^{2x}$ malnehmen: $e^{3x}=5$, also $x=\\frac{\\ln5}{3}\\approx0{,}536$. Erst die e-Terme zusammenführen, dann $\\ln$."
+    },
+    {
+     "f": "$\\ln x+\\ln(x-3)=\\ln4$?",
+     "a": "Zusammenfassen: $x(x-3)=4$, also $x=4$ oder $x=-1$. Nur $x=4$ gilt, weil $\\ln(-1)$ nicht existiert. Bei $\\ln$-Gleichungen immer Probe machen."
+    },
+    {
+     "f": "$x^2e^{-x}=4e^{-x}$?",
+     "a": "Durch $e^{-x}$ teilen ist erlaubt (nie null): $x^2=4$, also $x=\\pm2$."
+    }
+   ]
+  },
+  {
+   "id": "MA028",
+   "gruppe": "Verwandte der e-Funktion",
+   "frage": "Was sind $\\sinh$, $\\cosh$ und $\\tanh$, und wozu braucht man sie?",
+   "antwort": "**Nur praktische Abkürzungen für Kombinationen aus $e^x$ und $e^{-x}$:**\n\n$$\\begin{aligned}\\cosh x&=\\frac{e^x+e^{-x}}{2}\\\\ \\sinh x&=\\frac{e^x-e^{-x}}{2}\\\\ \\tanh x&=\\frac{\\sinh x}{\\cosh x}\\end{aligned}$$\n\n![cosh, sinh und tanh](img/ma-hyperbel.svg)\n\n**Eigenschaften:** $\\sinh'=\\cosh$, $\\cosh'=\\sinh$ (ohne Minus!) und $\\cosh^2x-\\sinh^2x=1$.\n\n**Warum nicht einfach $e^x$?** Beide lösen $y''=y$. Aber $\\cosh$ hat bei 0 die Steigung 0 und $\\sinh$ bei 0 den Wert 0. Randbedingungen lassen sich damit direkt ablesen, ohne Gleichungssystem.\n\n**Beispiel:** $y''=y$, $y(0)=2$, $y'(0)=0$ hat sofort die Lösung $y=2\\cosh x$.\n\n**Brauchst du bei:** Wärmeleitung in Kühlrippen (dort kommt $\\cosh$ und $\\tanh$ in die Lösung), Laplace von $\\cosh at$.",
+   "fehler": [
+    "Das Minus vom Kosinus übertragen: $\\cosh'=-\\sinh$ ist falsch."
+   ],
+   "nachfragen": [
+    {
+     "f": "Woher kommt die Ähnlichkeit zu Sinus und Kosinus?",
+     "a": "$\\cos x=\\frac{e^{ix}+e^{-ix}}{2}$. Gleiche Formel, nur mit $i$. Deshalb löst $\\cos$ die Gleichung $y''=-y$ und $\\cosh$ die Gleichung $y''=y$."
+    },
+    {
+     "f": "Wohin geht $\\tanh x$ für $x\\to\\infty$?",
+     "a": "Gegen 1. Oben und unten gewinnt $e^x$, das $e^{-x}$ verschwindet. Schon $\\tanh3\\approx0{,}995$."
+    }
+   ]
+  },
+  {
+   "id": "MA029",
+   "gruppe": "Skizzen lesen",
+   "frage": "Welche Kurve gehört zu welcher Formel?\n\n$$\\begin{aligned}&1-e^{-x},\\quad x\\,e^{-x},\\\\&e^{-x}\\cos6x,\\quad e^{-x}\\end{aligned}$$\n\n![Vier Kurven A bis D](img/ma-quiz.svg)",
+   "antwort": "**A: $e^{-x}$, B: $x\\,e^{-x}$, C: $1-e^{-x}$, D: $e^{-x}\\cos6x$.**\n\n**So liest du das ab, ohne zu rechnen.** Drei Fragen reichen:\n\n1. **Start:** Was kommt bei $x=0$ heraus? ($e^0=1$, $0\\cdot1=0$, $1-1=0$)\n2. **Ende:** Was bleibt für $x\\to\\infty$? (0 oder 1)\n3. **Dazwischen:** Vorzeichenwechsel? Dann steckt $\\cos$ oder $\\sin$ drin.\n\n| Kurve | Start | Ende | Wechsel |\n|---|---|---|---|\n| A | 1 | 0 | nein |\n| B | 0 | 0 | nein |\n| C | 0 | 1 | nein |\n| D | 1 | 0 | ja |\n\n**B und C** starten beide bei 0 und beide mit Steigung 1. Erst das Ende unterscheidet sie.\n\n**Brauchst du bei:** jeder Lösung einer DGL. Wenn Start und Ende nicht zur Aufgabe passen, ist die Rechnung falsch.",
+   "nachfragen": [
+    {
+     "f": "Wie sähe $2-e^{-x}$ aus?",
+     "a": "Wie C, aber um 1 nach oben: Start bei 1, Ende bei 2."
+    },
+    {
+     "f": "Woran erkennst du $1-e^{-x^2}$ im Vergleich zu $1-e^{-x}$?",
+     "a": "Am Start: Mit $x^2$ beginnt die Kurve waagerecht (Steigung 0), weil die innere Ableitung $-2x$ bei 0 verschwindet."
+    }
+   ]
+  }
+ ]
+}
