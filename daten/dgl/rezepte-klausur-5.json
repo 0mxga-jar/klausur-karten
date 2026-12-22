@@ -1,0 +1,15 @@
+{
+ "art": "rezepte",
+ "id": "dgl-rezepte-klausur-5",
+ "name": "Klausur 5: Nur Ergebnisse",
+ "reihenfolge": 14,
+ "rezepte": [
+  {
+   "id": "DR40",
+   "titel": "Nur das Ergebnis zählt",
+   "gruppe": "Nur Ergebnisse",
+   "info": "Ankreuzen und Lücken ausfüllen",
+   "text": "So kennst du es aus Analysis I/LinA und Analysis II: ein paar Kreuze, danach Kästchen wie „$a=\\square$, $b=\\square$“. Es gibt keine Punkte für den Weg, aber auch keinen Abzug für Abkürzungen.\n\n**Was sich dadurch ändert**\n\n- **Keine Teilpunkte:** Ein Vorzeichenfehler am Anfang kostet alle Kästchen danach. Mach deshalb immer eine Probe.\n- **Jede Abkürzung ist erlaubt.** Ablesen, raten und einsetzen zählt genauso.\n- **Kein Kästchen leer lassen.** Oft ist das zweite Ergebnis ohne das erste zu haben.\n\n**Abkürzungen, die sich lohnen**\n\n| Gesucht | Kurzer Weg |\n|---|---|\n| Eigenwerte 2×2 | Spur und Determinante |\n| Stabilität 2×2 | Det < 0: instabil. Det > 0 und Spur < 0: asymptotisch stabil |\n| doppelter Eigenwert | $\\vec x=e^{\\lambda t}\\left(\\vec x_0+t(A-\\lambda I)\\vec x_0\\right)$ |\n| komplexe Eigenwerte | Cosinus aus $\\vec x(0)$, Sinus aus $\\vec x\\,'(0)$ |\n| $x_p$ zu $e^{\\mu t}$ | $B=\\dfrac{\\text{Zahl rechts}}{p(\\mu)}$ mit dem charakteristischen Polynom $p$ |\n| Partialbrüche | Faktor zuhalten, Nullstelle einsetzen |\n| PDE mit $\\sin(nx)$ | jede zweite Ableitung nach $x$ ist mal $-n^2$ |\n\nBeispiel zu $x_p$: Bei $x''+2x'+5x=13e^{2t}$ ist $p(2)=4+4+5=13$, also $B=1$. (Ist $p(\\mu)=0$, liegt Resonanz vor, dann kommt ein Faktor $t$ dazu.)\n\n**Die 20-Sekunden-Proben**\n\n1. **Startwert** in die fertige Lösung einsetzen, auch die Ableitung.\n2. **Eigenwerte:** Summe = Spur, Produkt = Determinante.\n3. **Gleichgewicht:** in **beide** Gleichungen einsetzen.\n4. **Stoß:** Bei 1. Ordnung springt $x$, bei 2. Ordnung springt $x'$, jeweils um die Zahl vor $\\delta$.\n5. **PDE:** einmal nach $t$, zweimal nach $x$ ableiten und vergleichen.\n\n**Beim Ankreuzen**\n\n- Zuerst die Antworten streichen, die beim Startwert, bei $t=0$ oder für $t\\to\\infty$ falsch liegen. Meist bleiben zwei übrig.\n- Genau eine Antwort stimmt. Zwei Kreuze geben null Punkte.\n- Falsche Kreuze kosten in den bekannten Klausuren nichts. Also immer eins setzen.\n\n**Zeit:** 90 Minuten für 60 Punkte. Eine Minute je Kreuz, 10 bis 11 Minuten je Lückenaufgabe, den Rest für Proben."
+  }
+ ]
+}

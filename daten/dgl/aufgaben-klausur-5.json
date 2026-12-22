@@ -1,0 +1,1235 @@
+{
+ "art": "aufgaben",
+ "id": "dgl-klausur-5",
+ "name": "Klausur 5: Nur Ergebnisse",
+ "reihenfolge": 14,
+ "typen": [
+  {
+   "id": "DK20",
+   "titel": "Ankreuzen: Was stimmt?",
+   "gruppe": "Nur Ergebnisse",
+   "info": "1 P je Frage",
+   "rezept": "DR40",
+   "varianten": [
+    {
+     "stufe": 1,
+     "spielart": "Konstante Lösung sehen",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWelche Funktion löst $x\\'=-3x+6$ mit $x(0)=2$?",
+     "auswahl": [
+      "$x=2$",
+      "$x=2+e^{-3t}$",
+      "$x=6-4e^{-3t}$",
+      "$x=2e^{-3t}$"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "$x=2$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Bei $x=2$ ist die rechte Seite $-6+6=0$. Der Start liegt genau auf der konstanten Lösung, und Lösungen sind hier eindeutig."
+      },
+      {
+       "titel": "Merken",
+       "text": "Erst prüfen, ob der Startwert ein Gleichgewicht ist."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Linear oder nicht",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWelche DGL ist linear, inhomogen und 2. Ordnung?",
+     "auswahl": [
+      "$x''+t^2x=\\sin t$",
+      "$x'+t^2x=\\sin t$",
+      "$x''+t\\,x'=0$",
+      "$x''+x^2=\\sin t$"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "$x''+t^2x=\\sin t$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$t^2$ als Koeffizient ist erlaubt, $x^2$ nicht. $x''+tx'=0$ ist homogen, die letzte hat nur Ordnung 1."
+      },
+      {
+       "titel": "Merken",
+       "text": "Linear bezieht sich auf x, nicht auf t."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Fundamentalsystem mit Nullstelle 0",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWelche Menge ist ein Fundamentalsystem von $x'''-x'=0$?",
+     "auswahl": [
+      "$\\{1,\\ e^t,\\ e^{-t}\\}$",
+      "$\\{1,\\ t,\\ e^t\\}$",
+      "$\\{e^t,\\ e^{-t}\\}$",
+      "$\\{1,\\ e^t,\\ t\\,e^t\\}$"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "$\\{1,\\ e^t,\\ e^{-t}\\}$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$\\lambda^3-\\lambda=\\lambda(\\lambda-1)(\\lambda+1)$: drei einfache Nullstellen $0,1,-1$."
+      },
+      {
+       "titel": "Merken",
+       "text": "Nullstelle 0 gehört zur Konstanten 1."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zu wenige Startwerte",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWie viele Lösungen hat $x'''+x=0$ mit $x(0)=1$ und $x'(0)=0$?",
+     "auswahl": [
+      "keine",
+      "unendlich viele",
+      "genau eine",
+      "genau zwei"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "Unendlich viele",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Ordnung 3 braucht drei Startwerte. $x''(0)$ ist frei wählbar, und jede Wahl gibt eine eigene Lösung."
+      },
+      {
+       "titel": "Merken",
+       "text": "Ordnung = Zahl der nötigen Startwerte."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Ansatz bei doppelter Resonanz",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWelcher Ansatz führt bei $x''+4x'+4x=e^{-2t}$ zum Ziel?",
+     "auswahl": [
+      "$A\\,e^{-2t}$",
+      "$A\\,t\\,e^{-2t}$",
+      "$(At+B)\\,e^{-2t}$",
+      "$A\\,t^2e^{-2t}$"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "$A\\,t^2e^{-2t}$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$(\\lambda+2)^2$: $-2$ ist doppelte Nullstelle. $e^{-2t}$ und $te^{-2t}$ lösen schon die homogene DGL und geben eingesetzt null."
+      },
+      {
+       "titel": "Merken",
+       "text": "Vielfachheit der Nullstelle = Potenz von t."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Ansatz: Polynom mal Schwingung",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWelcher Ansatz führt bei $x''+9x=t\\cos3t$ zum Ziel?",
+     "auswahl": [
+      "$(At+B)\\cos3t$",
+      "$t\\left[(At+B)\\cos3t+(Ct+D)\\sin3t\\right]$",
+      "$A\\,t^2\\cos3t$",
+      "$(At+B)\\cos3t+(Ct+D)\\sin3t$"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "$t\\left[(At+B)\\cos3t+(Ct+D)\\sin3t\\right]$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$\\pm3i$ sind einfache Nullstellen: ein Faktor $t$. Beim Ableiten entsteht aus $\\cos$ auch $\\sin$, deshalb beide mit vollem Polynom."
+      },
+      {
+       "titel": "Merken",
+       "text": "Immer Cosinus und Sinus, bei Resonanz mal t."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Eigenwert null im linearen System",
+     "aufgabe": "Genau eine Antwort stimmt.\n\n$\\vec x\\,'=A\\vec x$ hat die Eigenwerte $-1,\\,-2,\\,0$. Der Ursprung ist",
+     "auswahl": [
+      "instabil",
+      "asymptotisch stabil",
+      "stabil, aber nicht asymptotisch stabil",
+      "damit nicht entscheidbar"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "Stabil, aber nicht asymptotisch stabil",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Der Eigenwert $0$ ist einfach. In dieser Richtung bleibt alles stehen, es wächst nichts, geht aber auch nicht gegen null."
+      },
+      {
+       "titel": "Merken",
+       "text": "Beim linearen System darf man auch bei Realteil null urteilen."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Realteil null, nichtlinear",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nDie Jacobi-Matrix eines nichtlinearen Systems hat im Gleichgewichtspunkt die Eigenwerte $\\pm2i$. Der Stabilitätssatz sagt:",
+     "auswahl": [
+      "nichts",
+      "Der Punkt ist instabil.",
+      "Der Punkt ist asymptotisch stabil.",
+      "Der Punkt ist stabil."
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "Nichts",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Der weggelassene nichtlineare Rest entscheidet. Nur mit einer Erhaltungsgröße oder einer Abstandsrechnung kommst du weiter."
+      },
+      {
+       "titel": "Merken",
+       "text": "Realteil null und nichtlinear: keine Aussage."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Verschiebung im Bildbereich",
+     "aufgabe": "Genau eine Antwort stimmt.\n\n$\\mathcal L[t\\,e^{2t}]=$",
+     "auswahl": [
+      "$\\dfrac2{s-2}$",
+      "$\\dfrac1{(s-2)^2}$",
+      "$\\dfrac1{s^2(s-2)}$",
+      "$\\dfrac1{(s+2)^2}$"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "$\\dfrac1{(s-2)^2}$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$t$ gehört zu $\\frac1{s^2}$. Mal $e^{2t}$ heißt $s\\to s-2$."
+      },
+      {
+       "titel": "Merken",
+       "text": "e hoch at verschiebt s zu s − a."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Rücktransformation mit Sprung",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nZu $\\dfrac{e^{-3s}}{s^2}$ gehört",
+     "auswahl": [
+      "$u_3(t)\\,(t+3)$",
+      "$u_3(t)\\,t$",
+      "$u_3(t)\\,(t-3)$",
+      "$t-3$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$u_3(t)\\,(t-3)$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Ohne den Faktor wäre es $t$. $e^{-3s}$ schaltet erst ab $3$ ein und verschiebt. Ohne $u_3$ wäre die Funktion vor $t=3$ negativ statt null."
+      },
+      {
+       "titel": "Merken",
+       "text": "Sprung davor und überall t − 3."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Faltung",
+     "aufgabe": "Genau eine Antwort stimmt.\n\n$1*e^t=$",
+     "auswahl": [
+      "$e^t$",
+      "$e^t-1$",
+      "$t\\,e^t$",
+      "$e^t+1$"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "$e^t-1$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$\\int_0^te^r\\,dr=e^t-1$. Schnelltest: Von den vier Antworten sind nur zwei bei $t=0$ null, und $te^t$ gehört zu $e^t*e^t$."
+      },
+      {
+       "titel": "Merken",
+       "text": "Jede Faltung ist bei t = 0 null."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Langzeitverhalten ohne Lösen",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nDie Lösung von $x'=x^2-4$ mit $x(0)=0$ geht für $t\\to\\infty$ gegen",
+     "auswahl": [
+      "$-2$",
+      "$-\\infty$",
+      "$0$",
+      "$2$"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "$-2$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Bei $x=0$ ist $x'=-4$, es geht abwärts. Die konstante Lösung $-2$ kann nicht durchquert werden, also läuft $x$ auf sie zu."
+      },
+      {
+       "titel": "Merken",
+       "text": "Vorzeichen am Start und konstante Lösungen reichen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Intervall bei linearer DGL",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nAuf welchem größten Intervall existiert die Lösung von $x'=\\dfrac x{t^2-9}+1$, $x(0)=1$ garantiert?",
+     "auswahl": [
+      "$]-3,3[$",
+      "$\\mathbb R$",
+      "$]-3,\\infty[$",
+      "$]0,3[$"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "$]-3,3[$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Der Koeffizient hat Pole bei $\\pm3$. Das Intervall muss $t=0$ enthalten. Rechnen ist nicht nötig, weil die DGL linear ist."
+      },
+      {
+       "titel": "Merken",
+       "text": "Linear: Intervall an den Koeffizienten ablesen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Eindeutigkeit verletzt",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWie viele Lösungen hat $x'=\\sqrt{|x|}$ mit $x(0)=0$?",
+     "auswahl": [
+      "genau zwei",
+      "keine",
+      "genau eine",
+      "unendlich viele"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "Unendlich viele",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$\\sqrt{|x|}$ ist bei $0$ nicht differenzierbar. $x=0$ löst, und man kann zu jeder Zeit $c\\ge0$ mit $\\frac{(t-c)^2}4$ loslaufen."
+      },
+      {
+       "titel": "Merken",
+       "text": "Wurzel bei null: Warten erlaubt."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Zwei Euler-Schritte",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nEuler-Verfahren für $x'=t-2x$, $x(0)=1$ mit Schrittweite $\\frac12$. Nach **zwei** Schritten ist der Näherungswert",
+     "auswahl": [
+      "$-\\frac14$",
+      "$\\frac14$",
+      "$\\frac12$",
+      "$0$"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "$\\frac14$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Schritt 1: $1+\\frac12(0-2)=0$. Schritt 2 (mit $t=\\frac12$): $0+\\frac12(\\frac12-0)=\\frac14$."
+      },
+      {
+       "titel": "Merken",
+       "text": "Neuer Wert = alter Wert + h mal Tempo am alten Punkt."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Erhaltungsgröße prüfen",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWelche Größe bleibt bei $x'=2y$, $y'=-8x$ erhalten?",
+     "auswahl": [
+      "$x^2+4y^2$",
+      "$4x^2-y^2$",
+      "$4x^2+y^2$",
+      "$x^2+y^2$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$4x^2+y^2$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$8x\\cdot2y+2y\\cdot(-8x)=0$. Bei $x^2+4y^2$ bliebe $4xy-64xy\\neq0$."
+      },
+      {
+       "titel": "Merken",
+       "text": "Ableiten nach t und einsetzen muss null geben."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "Phasenporträt zuordnen",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nEine Matrix hat die Eigenwerte $2$ und $-3$. Das Phasenporträt zeigt",
+     "auswahl": [
+      "einen Knoten, alle Bahnen laufen hinein",
+      "geschlossene Bahnen",
+      "einen Sattel",
+      "einen Strudel"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "Einen Sattel",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "In einer Richtung läuft es hinaus, in der anderen hinein. Strudel und geschlossene Bahnen gibt es nur bei komplexen Eigenwerten."
+      },
+      {
+       "titel": "Merken",
+       "text": "Verschiedene Vorzeichen: Sattel."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "PDE durch Einsetzen",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWelche Funktion löst $u_t=4u_{xx}$?",
+     "auswahl": [
+      "$e^{-36t}\\sin9x$",
+      "$e^{36t}\\sin3x$",
+      "$e^{-36t}\\sin3x$",
+      "$e^{-12t}\\sin3x$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$e^{-36t}\\sin3x$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$\\sin3x$ zweimal abgeleitet gibt $-9$, mal $4$ gibt $-36$."
+      },
+      {
+       "titel": "Merken",
+       "text": "Exponent = −4 mal n²."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Richtig getrennt?",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nProduktansatz $u=X(x)T(t)$ in $u_t=t\\,u_{xx}$. Welche Gleichung ist richtig getrennt?",
+     "auswahl": [
+      "$\\dfrac{t\\,T'}T=\\dfrac{X''}X$",
+      "$\\dfrac{T'}{t\\,T}=\\dfrac{X''}X$",
+      "$\\dfrac{T'}T=\\dfrac{X''}{t\\,X}$",
+      "$\\dfrac{T'}T=\\dfrac{X''}X$"
+     ],
+     "richtig": [
+      1
+     ],
+     "ergebnis": "$\\dfrac{T'}{t\\,T}=\\dfrac{X''}X$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$XT'=t\\,X''T$. Geteilt durch $t\\,XT$ hängt die linke Seite nur von $t$ ab, die rechte nur von $x$."
+      },
+      {
+       "titel": "Merken",
+       "text": "Alles mit t auf eine Seite, auch die Koeffizienten."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zweite Lösung beim Hauptvektor",
+     "aufgabe": "Genau eine Antwort stimmt.\n\n$A$ hat den doppelten Eigenwert $3$ mit nur einem Eigenvektor $\\vec v$, und es gilt $(A-3I)\\vec h=\\vec v$. Welche Funktion löst $\\vec x\\,\\'=A\\vec x$?",
+     "auswahl": [
+      "$t\\,e^{3t}\\,\\vec h$",
+      "$t\\,e^{3t}\\,\\vec v$",
+      "$e^{3t}(\\vec h+t\\,\\vec v)$",
+      "$e^{3t}(\\vec v+t\\,\\vec h)$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$e^{3t}(\\vec h+t\\,\\vec v)$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Ableiten: $e^{3t}(3\\vec h+3t\\vec v+\\vec v)$. Und $A(\\vec h+t\\vec v)=3\\vec h+\\vec v+3t\\vec v$. Gleich."
+      },
+      {
+       "titel": "Merken",
+       "text": "t steht beim Eigenvektor."
+      }
+     ]
+    },
+    {
+     "stufe": 1,
+     "spielart": "e und ln vereinfachen",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nFür $t>0$ ist $e^{2\\ln t+3}=$",
+     "auswahl": [
+      "$2t+e^3$",
+      "$2t\\,e^3$",
+      "$e^3\\,t^2$",
+      "$t^2+e^3$"
+     ],
+     "richtig": [
+      2
+     ],
+     "ergebnis": "$e^3\\,t^2$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$e^{2\\ln t}\\cdot e^3=(e^{\\ln t})^2\\cdot e^3=t^2e^3$."
+      },
+      {
+       "titel": "Merken",
+       "text": "Plus im Exponenten wird Mal."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Summe zweier Lösungen",
+     "aufgabe": "Genau eine Antwort stimmt.\n\n$x_1$ und $x_2$ lösen $x'+x=5$. Dann löst $x_1+x_2$ die DGL",
+     "auswahl": [
+      "$x'+x=0$",
+      "$x'+x=5$",
+      "$x'+x=25$",
+      "$x'+x=10$"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "$x'+x=10$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Linke Seiten addieren gibt $5+5$. Superposition ohne Änderung gilt nur bei rechter Seite null."
+      },
+      {
+       "titel": "Merken",
+       "text": "Rechte Seiten addieren sich mit."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Grenzwert aller Lösungen",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nAlle Lösungen von $x''+2x'+x=4$ gehen für $t\\to\\infty$ gegen",
+     "auswahl": [
+      "$4$",
+      "einen Wert, der vom Start abhängt",
+      "$\\infty$",
+      "$0$"
+     ],
+     "richtig": [
+      0
+     ],
+     "ergebnis": "$4$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "Homogen: $(c_1+c_2t)e^{-t}\\to0$, auch mit dem Faktor $t$. Partikulär: $x_p=4$."
+      },
+      {
+       "titel": "Merken",
+       "text": "Dämpfung löscht den Start, übrig bleibt die partikuläre Lösung."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Randbedingung mit Ableitung",
+     "aufgabe": "Genau eine Antwort stimmt.\n\nWelche Formen $X(x)$ passen zu $X''=\\lambda X$ mit $X'(0)=X'(\\pi)=0$?",
+     "auswahl": [
+      "$\\cos\\left((n+\\frac12)x\\right)$ mit $n=0,1,2,\\dots$",
+      "$e^{nx}$ mit $n=0,1,2,\\dots$",
+      "$\\sin(nx)$ mit $n=1,2,3,\\dots$",
+      "$\\cos(nx)$ mit $n=0,1,2,\\dots$"
+     ],
+     "richtig": [
+      3
+     ],
+     "ergebnis": "$\\cos(nx)$ mit $n=0,1,2,\\dots$",
+     "loesung": [
+      {
+       "titel": "Begründung",
+       "text": "$\\cos(nx)'=-n\\sin(nx)$ ist bei $0$ und $\\pi$ null. $n=0$ gibt die Konstante, sie gehört dazu."
+      },
+      {
+       "titel": "Merken",
+       "text": "Ableitung null am Rand: Cosinus, auch n = 0."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK21",
+   "titel": "Lücken: Systeme",
+   "gruppe": "Nur Ergebnisse",
+   "info": "8 P · nur Ergebnisse",
+   "rezept": "DR20",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Zwei reelle Eigenwerte, Langzeitverhalten",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $\\vec x\\,'=\\begin{pmatrix}1&2\\\\4&3\\end{pmatrix}\\vec x$.\n\na) Die Eigenwerte sind ${\\lambda_1=\\square}$ und ${\\lambda_2=\\square}$ mit $\\lambda_1<\\lambda_2$. (2 P)\n\nb) Die allgemeine Lösung ist $\\vec x=c_1e^{\\lambda_1t}\\begin{pmatrix}1\\\\a\\end{pmatrix}+c_2e^{\\lambda_2t}\\begin{pmatrix}1\\\\b\\end{pmatrix}$ mit ${a=\\square}$ und ${b=\\square}$. (2 P)\n\nc) Für $\\vec x(0)=\\begin{pmatrix}3\\\\0\\end{pmatrix}$ ist ${c_1=\\square}$ und ${c_2=\\square}$. (2 P)\n\nd) Für große $t$ gilt dann $x_1(t)\\approx p\\,e^{qt}$ mit ${p=\\square}$ und ${q=\\square}$. (2 P)",
+     "ergebnis": "a) $\\lambda_1=-1$, $\\lambda_2=5$\n\nb) $a=-1$, $b=2$\n\nc) $c_1=2$, $c_2=1$\n\nd) $p=1$, $q=5$",
+     "loesung": [
+      {
+       "titel": "a) Spur und Determinante",
+       "text": "Spur $4$, Determinante $3-8=-5$:\n\n$$\\lambda^2-4\\lambda-5=0\\;\\Rightarrow\\;\\lambda=-1,\\;5$$"
+      },
+      {
+       "titel": "b) Eigenvektoren",
+       "text": "Die erste Komponente ist schon $1$, es fehlt nur die zweite. Erste Zeile von $(A-\\lambda I)\\vec v=\\vec0$:\n\n- $\\lambda=-1$: $2\\cdot1+2a=0$, also $a=-1$\n- $\\lambda=5$: $-4\\cdot1+2b=0$, also $b=2$"
+      },
+      {
+       "titel": "c) Startwert",
+       "text": "$$\\begin{aligned}c_1+c_2&=3\\\\-c_1+2c_2&=0\\end{aligned}$$\n\nAddieren: $3c_2=3$, also $c_2=1$ und $c_1=2$."
+      },
+      {
+       "titel": "d) Langzeitverhalten",
+       "text": "$x_1=2e^{-t}+e^{5t}$. Der Teil mit $e^{-t}$ verschwindet, übrig bleibt $1\\cdot e^{5t}$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Summe der Eigenwerte = Spur ($-1+5=4$), Produkt = Determinante ($-5$). Startwert einsetzen: $2(1,-1)+(1,2)=(3,0)$. Das dauert 20 Sekunden und rettet hier alle folgenden Punkte."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Komplexe Eigenwerte, reelle Lösung",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $\\vec x\\,'=\\begin{pmatrix}-1&-2\\\\2&-1\\end{pmatrix}\\vec x$ mit $\\vec x(0)=\\begin{pmatrix}3\\\\1\\end{pmatrix}$.\n\na) Die Eigenwerte sind $\\lambda=\\alpha\\pm i\\beta$ mit ${\\alpha=\\square}$ und ${\\beta=\\square}$ ($\\beta>0$). (2 P)\n\nb) Die Lösung ist (4 P)\n\n$$\\begin{aligned}x_1&=e^{\\alpha t}(A\\cos\\beta t+B\\sin\\beta t)\\\\x_2&=e^{\\alpha t}(C\\cos\\beta t+D\\sin\\beta t)\\end{aligned}$$\n\nmit ${A=\\square}$, ${B=\\square}$, ${C=\\square}$, ${D=\\square}$.\n\nc) Ein Umlauf um den Ursprung dauert $T=k\\pi$ mit ${k=\\square}$. (1 P)\n\nd) Der Ursprung ist $\\square$ (instabil, stabil oder asymptotisch stabil). (1 P)",
+     "ergebnis": "a) $\\alpha=-1$, $\\beta=2$\n\nb) $A=3$, $B=-1$, $C=1$, $D=3$\n\nc) $k=1$\n\nd) asymptotisch stabil",
+     "loesung": [
+      {
+       "titel": "a) Eigenwerte",
+       "text": "Spur $-2$, Determinante $1+4=5$: $\\lambda^2+2\\lambda+5=0$, also $\\lambda=-1\\pm2i$."
+      },
+      {
+       "titel": "b) Schnell ohne Eigenvektor",
+       "text": "**Cosinus-Teile** sind der Startwert, denn bei $t=0$ bleibt nur der Cosinus: $A=3$, $C=1$.\n\n**Sinus-Teile** aus der Ableitung bei $t=0$:\n\n$$\\vec x\\,'(0)=A\\vec x(0)=\\begin{pmatrix}-3-2\\\\6-1\\end{pmatrix}=\\begin{pmatrix}-5\\\\5\\end{pmatrix}$$\n\nAndererseits ist $x_1'(0)=-A+2B$ und $x_2'(0)=-C+2D$:\n\n- $-3+2B=-5$, also $B=-1$\n- $-1+2D=5$, also $D=3$"
+      },
+      {
+       "titel": "c) und d)",
+       "text": "Eine Runde ist geschafft, wenn $2t=2\\pi$ ist, also $T=\\pi$.\n\nDer Realteil ist $-1<0$: asymptotisch stabil, die Bahnen laufen als Strudel hinein."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Dieser Weg über $\\vec x(0)$ und $\\vec x\\,'(0)$ geht bei jedem $2\\times2$-System mit komplexen Eigenwerten. Du brauchst keinen komplexen Eigenvektor, und wo der Rechenweg nicht zählt, darfst du die Abkürzung nehmen."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Doppelter Eigenwert mit Hauptvektor",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $\\vec x\\,'=A\\vec x$ mit $A=\\begin{pmatrix}1&-1\\\\1&3\\end{pmatrix}$.\n\na) Der einzige Eigenwert ist ${\\lambda=\\square}$. (1 P)\n\nb) Ein Eigenvektor ist $\\vec v=\\begin{pmatrix}1\\\\a\\end{pmatrix}$ mit ${a=\\square}$. (1 P)\n\nc) Der Hauptvektor $\\vec h=\\begin{pmatrix}0\\\\b\\end{pmatrix}$ mit $(A-\\lambda I)\\vec h=\\vec v$ hat ${b=\\square}$. (2 P)\n\nd) Für $\\vec x(0)=\\begin{pmatrix}2\\\\1\\end{pmatrix}$ ist (4 P)\n\n$$\\vec x=e^{\\lambda t}\\begin{pmatrix}p+q\\,t\\\\r+s\\,t\\end{pmatrix}$$\n\nmit ${p=\\square}$, ${q=\\square}$, ${r=\\square}$, ${s=\\square}$.",
+     "ergebnis": "a) $\\lambda=2$\n\nb) $a=-1$\n\nc) $b=-1$\n\nd) $p=2$, $q=-3$, $r=1$, $s=3$",
+     "loesung": [
+      {
+       "titel": "a) bis c)",
+       "text": "$\\lambda^2-4\\lambda+4=(\\lambda-2)^2$, also $\\lambda=2$ doppelt.\n\n$$A-2I=\\begin{pmatrix}-1&-1\\\\1&1\\end{pmatrix}$$\n\nEigenvektor: $-1-a=0$, also $a=-1$.\n\nHauptvektor: $(A-2I)\\begin{pmatrix}0\\\\b\\end{pmatrix}=\\begin{pmatrix}-b\\\\b\\end{pmatrix}=\\begin{pmatrix}1\\\\-1\\end{pmatrix}$, also $b=-1$."
+      },
+      {
+       "titel": "d) Der kurze Weg",
+       "text": "Bei doppeltem Eigenwert gilt immer\n\n$$\\vec x=e^{\\lambda t}\\left(\\vec x(0)+t\\,(A-\\lambda I)\\,\\vec x(0)\\right)$$\n\n$$(A-2I)\\begin{pmatrix}2\\\\1\\end{pmatrix}=\\begin{pmatrix}-3\\\\3\\end{pmatrix}$$\n\n$$\\vec x=e^{2t}\\begin{pmatrix}2-3t\\\\1+3t\\end{pmatrix}$$\n\nDu brauchst dafür weder Eigenvektor noch Konstanten."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Der Vektor vor dem $t$ muss ein Eigenvektor sein: $(-3,3)=-3\\cdot(1,-1)$. Passt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Inhomogen mit Konstante und e-Funktion",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist\n\n$$\\begin{aligned}x_1'&=x_2\\\\x_2'&=-2x_1-3x_2+4+6e^t\\end{aligned}$$\n\na) Die Eigenwerte der Matrix sind ${\\lambda_1=\\square}$ und ${\\lambda_2=\\square}$ mit $\\lambda_1<\\lambda_2$. (2 P)\n\nb) Eine partikuläre Lösung ist $\\vec x_p=\\begin{pmatrix}p\\\\q\\end{pmatrix}+\\begin{pmatrix}r\\\\s\\end{pmatrix}e^t$ mit ${p=\\square}$, ${q=\\square}$, ${r=\\square}$, ${s=\\square}$. (4 P)\n\nc) Für $x_1(0)=4$ und $x_2(0)=0$ ist $x_1=p+r\\,e^t+C\\,e^{\\mu t}$ mit ${C=\\square}$ und ${\\mu=\\square}$. (2 P)",
+     "ergebnis": "a) $\\lambda_1=-2$, $\\lambda_2=-1$\n\nb) $p=2$, $q=0$, $r=1$, $s=1$\n\nc) $C=1$, $\\mu=-1$",
+     "loesung": [
+      {
+       "titel": "a) Eigenwerte",
+       "text": "$\\lambda^2+3\\lambda+2=0$, also $-2$ und $-1$. Du kannst sie direkt an der Begleitmatrix ablesen: Das System ist $x''+3x'+2x=4+6e^t$."
+      },
+      {
+       "titel": "b) Beide Störungen einzeln",
+       "text": "**Konstante 4:** Alles in Ruhe, also $x_2=0$ und $-2x_1+4=0$, $x_1=2$.\n\n**$6e^t$:** Ableiten ändert $e^t$ nicht. Erste Zeile: $r=s$. Zweite Zeile: $s=-2r-3s+6$, also $6r=6$ und $r=s=1$."
+      },
+      {
+       "titel": "c) Startwert",
+       "text": "Bei $t=0$ ist $\\vec x_p=(3,1)$. Es fehlt $(4,0)-(3,1)=(1,-1)$. Das ist genau der Eigenvektor zu $\\lambda=-1$, also\n\n$$x_1=2+e^t+e^{-t}$$"
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "$x_1''+3x_1'+2x_1$ für $e^{-t}$ gibt $1-3+2=0$, für $e^t$ gibt $1+3+2=6$, für $2$ gibt $4$. Alles stimmt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK22",
+   "titel": "Lücken: höhere Ordnung",
+   "gruppe": "Nur Ergebnisse",
+   "info": "8 P · nur Ergebnisse",
+   "rezept": "DR21",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Zwei Störungen und Anfangswerte",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $x''+2x'+5x=10+13e^{2t}$.\n\na) Die Nullstellen des charakteristischen Polynoms sind $\\alpha\\pm i\\beta$ mit ${\\alpha=\\square}$ und ${\\beta=\\square}$ ($\\beta>0$). (2 P)\n\nb) Eine partikuläre Lösung ist $x_p=A+B\\,e^{2t}$ mit ${A=\\square}$ (1 P) und ${B=\\square}$. (2 P)\n\nc) Für $x(0)=4$, $x'(0)=5$ ist die Lösung $x_p+e^{\\alpha t}(C\\cos\\beta t+D\\sin\\beta t)$ mit ${C=\\square}$ (1 P) und ${D=\\square}$. (2 P)",
+     "ergebnis": "a) $\\alpha=-1$, $\\beta=2$\n\nb) $A=2$, $B=1$\n\nc) $C=1$, $D=2$",
+     "loesung": [
+      {
+       "titel": "a) Nullstellen",
+       "text": "$\\lambda^2+2\\lambda+5=0$: $\\lambda=-1\\pm\\sqrt{1-5}=-1\\pm2i$."
+      },
+      {
+       "titel": "b) Partikuläre Lösung",
+       "text": "Konstante: $5A=10$.\n\n$B e^{2t}$ einsetzen: $(4+2\\cdot2+5)B=13B=13$. Der Faktor ist das charakteristische Polynom an der Stelle $2$, das spart das Ableiten."
+      },
+      {
+       "titel": "c) Anfangswerte in die ganze Lösung",
+       "text": "$x(0)=2+1+C=4$, also $C=1$.\n\n$x'(0)=2B-C+2D=2-1+2D=5$, also $D=2$.\n\nDas $-C$ kommt von der Ableitung von $e^{-t}$. Es wird am häufigsten vergessen."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Startwert einsetzen: $2+1+1=4$. Ableitung: $2-1+4=5$. Stimmen beide, stimmt fast sicher alles."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Doppelte Nullstelle, Resonanz",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $x''-4x'+4x=4t+6e^{2t}$.\n\na) Das charakteristische Polynom hat die doppelte Nullstelle ${\\lambda=\\square}$. (1 P)\n\nb) Zur Störung $6e^{2t}$ gehört $x_p=A\\,t^k e^{2t}$ mit ${k=\\square}$ (1 P) und ${A=\\square}$. (2 P)\n\nc) Zur Störung $4t$ gehört $x_p=Bt+C$ mit ${B=\\square}$ und ${C=\\square}$. (2 P)\n\nd) Für $x(0)=1$, $x'(0)=0$ ist die Lösung $(c_1+c_2t)e^{2t}+x_p$ (mit beiden Teilen von $x_p$) und ${c_1=\\square}$, ${c_2=\\square}$. (2 P)",
+     "ergebnis": "a) $\\lambda=2$\n\nb) $k=2$, $A=3$\n\nc) $B=1$, $C=1$\n\nd) $c_1=0$, $c_2=-1$",
+     "loesung": [
+      {
+       "titel": "b) Resonanz",
+       "text": "Der Exponent $2$ ist **doppelte** Nullstelle, also $k=2$. Einsetzen von $At^2e^{2t}$: Alle Terme mit $t^2$ und $t$ fallen weg, übrig bleibt $2A\\,e^{2t}=6e^{2t}$, also $A=3$.\n\n**Merke:** Bei doppelter Resonanz ist $A$ die Zahl rechts geteilt durch $2$ (wenn vor $x''$ eine $1$ steht)."
+      },
+      {
+       "titel": "c) Polynom",
+       "text": "$x_p''=0$, $x_p'=B$:\n\n$$-4B+4(Bt+C)=4t$$\n\n$t$: $4B=4$. Konstante: $-4B+4C=0$. Also $B=C=1$."
+      },
+      {
+       "titel": "d) Anfangswerte",
+       "text": "$x(0)=c_1+C=c_1+1=1$, also $c_1=0$.\n\n$x'(0)=2c_1+c_2+B=c_2+1=0$, also $c_2=-1$. Der Term $3t^2e^{2t}$ trägt bei $t=0$ nichts bei, auch nicht zur Ableitung."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Prüfe zuerst, ob der Exponent der Störung eine Nullstelle ist. Wer das übersieht, verliert hier b) und d)."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "DGL aus Lösung, Resonanzfrequenz",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\na) Die lineare homogene DGL mit konstanten reellen Koeffizienten kleinster Ordnung, die $x(t)=(3t-1)e^{-2t}+5\\cos t$ löst, hat die Ordnung ${n=\\square}$. (1 P)\n\nb) Sie lautet $x^{(4)}+a\\,x'''+b\\,x''+c\\,x'+d\\,x=0$ mit ${a=\\square}$, ${b=\\square}$, ${c=\\square}$, ${d=\\square}$. (4 P)\n\nc) Die DGL $x''+\\omega^2x=\\sin3t$ mit $\\omega>0$ hat nur für ${\\omega=\\square}$ keine beschränkte Lösung. (1 P)\n\nd) Für dieses $\\omega$ ist $x_p=A\\,t\\cos3t$ mit ${A=\\square}$. (2 P)",
+     "ergebnis": "a) $n=4$\n\nb) $a=4$, $b=5$, $c=4$, $d=4$\n\nc) $\\omega=3$\n\nd) $A=-\\frac16$",
+     "loesung": [
+      {
+       "titel": "a) und b) Nullstellen ablesen",
+       "text": "$(3t-1)e^{-2t}$: $-2$ ist doppelt. $5\\cos t$: $\\pm i$. Zusammen vier Nullstellen.\n\n$$(\\lambda+2)^2(\\lambda^2+1)=(\\lambda^2+4\\lambda+4)(\\lambda^2+1)$$\n\n$$=\\lambda^4+4\\lambda^3+5\\lambda^2+4\\lambda+4$$\n\nDie Zahlen $3$, $-1$ und $5$ spielen keine Rolle."
+      },
+      {
+       "titel": "c) und d) Resonanz",
+       "text": "Resonanz tritt auf, wenn der Antrieb $3$ gleich der eigenen Frequenz $\\omega$ ist.\n\n$x_p=At\\cos3t$: $x_p''=-6A\\sin3t-9At\\cos3t$. Also\n\n$$x_p''+9x_p=-6A\\sin3t=\\sin3t$$\n\nund $A=-\\frac16$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Beim Ausmultiplizieren $\\lambda=1$ einsetzen: links $3^2\\cdot2=18$, rechts $1+4+5+4+4=18$. Passt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Schwinger mit Dämpfung als Parameter",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nBetrachte $x''+\\gamma x'+9x=b(t)$ mit $\\gamma\\ge0$.\n\na) Der aperiodische Grenzfall (doppelte Nullstelle) tritt bei ${\\gamma=\\square}$ ein. (1 P)\n\nb) Für dieses $\\gamma$, $b=0$, $x(0)=2$ und $x'(0)=0$ ist $x=(A+Bt)e^{ct}$ mit ${A=\\square}$, ${B=\\square}$, ${c=\\square}$. (3 P)\n\nc) Für $\\gamma=10$ sind die Nullstellen ${\\lambda_1=\\square}$ und ${\\lambda_2=\\square}$ mit $\\lambda_1<\\lambda_2$. (2 P)\n\nd) Für $\\gamma=0$ und $b(t)=5\\cos2t$ ist $x_p=D\\cos2t$ mit ${D=\\square}$. (2 P)",
+     "ergebnis": "a) $\\gamma=6$\n\nb) $A=2$, $B=6$, $c=-3$\n\nc) $\\lambda_1=-9$, $\\lambda_2=-1$\n\nd) $D=1$",
+     "loesung": [
+      {
+       "titel": "a) Grenzfall",
+       "text": "$\\lambda=-\\frac\\gamma2\\pm\\sqrt{\\frac{\\gamma^2}4-9}$. Die Wurzel ist null bei $\\gamma^2=36$, also $\\gamma=6$ (wegen $\\gamma\\ge0$)."
+      },
+      {
+       "titel": "b) Doppelte Nullstelle −3",
+       "text": "$x(0)=A=2$. $x'(0)=-3A+B=0$, also $B=6$."
+      },
+      {
+       "titel": "c) und d)",
+       "text": "$\\lambda^2+10\\lambda+9=(\\lambda+1)(\\lambda+9)$.\n\n$x_p''+9x_p=(-4+9)D\\cos2t=5D\\cos2t$, also $D=1$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Produkt der Nullstellen ist immer $9$, Summe $-\\gamma$: $-9\\cdot(-1)=9$ und $-9-1=-10$. Mit starker Dämpfung wird eine der beiden sehr langsam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK23",
+   "titel": "Lücken: 1. Ordnung",
+   "gruppe": "Nur Ergebnisse",
+   "info": "8 P · nur Ergebnisse",
+   "rezept": "DR23",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Trennen mit Definitionsintervall",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\na) Das Anfangswertproblem $x'=2t\\,x^2$, $x(0)=1$ hat die Lösung $x=\\dfrac1{a+b\\,t^2}$ mit ${a=\\square}$ (1 P) und ${b=\\square}$. (2 P)\n\nb) Ihr maximales Definitionsintervall ist $]p,q[$ mit ${p=\\square}$ und ${q=\\square}$. (2 P)\n\nc) Die DGL $x'=2t\\,(x^2-9)$ hat die konstanten Lösungen ${x_1=\\square}$ und ${x_2=\\square}$ mit $x_1<x_2$. (2 P)\n\nd) Für die Lösung von c) mit $x(0)=5$ gilt überall $x(t)>c$. Das größte $c$, das du ohne Rechnung angeben kannst, ist ${c=\\square}$. (1 P)",
+     "ergebnis": "a) $a=1$, $b=-1$\n\nb) $p=-1$, $q=1$\n\nc) $x_1=-3$, $x_2=3$\n\nd) $c=3$",
+     "loesung": [
+      {
+       "titel": "a) Trennen",
+       "text": "$$\\int\\frac{dx}{x^2}=\\int2t\\,dt\\;\\Rightarrow\\;-\\frac1x=t^2+C$$\n\n$x(0)=1$ gibt $C=-1$, also $\\frac1x=1-t^2$."
+      },
+      {
+       "titel": "b) Intervall",
+       "text": "Der Nenner wird bei $t=\\pm1$ null. Das Intervall muss $t=0$ enthalten und darf keine Polstelle überqueren: $]-1,1[$."
+      },
+      {
+       "titel": "c) und d)",
+       "text": "$x^2-9=0$ gibt $x=\\pm3$.\n\nDie rechte Seite ist glatt, also kreuzen sich Lösungen nicht. Wer bei $5$ startet, bleibt über der konstanten Lösung $3$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Einsetzen: $x'=\\frac{2t}{(1-t^2)^2}=2t\\,x^2$. Und immer die konstanten Lösungen zuerst suchen, das sind geschenkte Punkte."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "e-Funktion der gesuchten Größe, dann linear",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\na) Das Anfangswertproblem $x'=3t^2e^{-x}$, $x(0)=0$ hat die Lösung $x=\\ln(a+b\\,t^k)$ mit ${a=\\square}$, ${b=\\square}$, ${k=\\square}$. (3 P)\n\nb) Sie existiert auf $]p,\\infty[$ mit ${p=\\square}$. (1 P)\n\nc) Für $t>0$ hat $x'+\\frac2t\\,x=4t$, $x(1)=3$ die Lösung $x=A\\,t^m+C\\,t^n$ mit ${A=\\square}$, ${m=\\square}$, ${C=\\square}$, ${n=\\square}$ und $m>n$. (4 P)",
+     "ergebnis": "a) $a=1$, $b=1$, $k=3$\n\nb) $p=-1$\n\nc) $A=1$, $m=2$, $C=2$, $n=-2$",
+     "loesung": [
+      {
+       "titel": "a) und b)",
+       "text": "$e^x\\,dx=3t^2\\,dt$, also $e^x=t^3+C$. $x(0)=0$ gibt $C=1$:\n\n$$x=\\ln(1+t^3)$$\n\nDer Logarithmus braucht $1+t^3>0$, also $t>-1$."
+      },
+      {
+       "titel": "c) Linear mit 2/t",
+       "text": "Homogen: $x'=-\\frac2t\\,x$, also $x_h=C\\,e^{-2\\ln t}=C\\,t^{-2}$.\n\nPartikulär: Rechts steht $4t$. $x_p=At^2$ probieren: $2At+2At=4t$, also $A=1$.\n\n$x(1)=1+C=3$, also $C=2$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "$x=t^2+2t^{-2}$: $x'=2t-4t^{-3}$ und $\\frac2t\\,x=2t+4t^{-3}$. Summe $4t$. Stimmt."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "e in e, Grenzwert und Startwert",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\na) Das Anfangswertproblem $x'=e^t\\,x$, $x(0)=1$ hat die Lösung $x=e^{a\\,e^{bt}+c}$ mit ${a=\\square}$, ${b=\\square}$, ${c=\\square}$. (3 P)\n\nb) Für $t\\to-\\infty$ geht sie gegen $e^k$ mit ${k=\\square}$. (1 P)\n\nc) Die DGL $x'=e^t\\,x+e^t$ hat die konstante Lösung ${x=\\square}$. (2 P)\n\nd) Mit $x(0)=0$ ist ihre Lösung $x=-1+e^m\\cdot e^{(e^t)}$ mit ${m=\\square}$. (2 P)",
+     "ergebnis": "a) $a=1$, $b=1$, $c=-1$\n\nb) $k=-1$\n\nc) $x=-1$\n\nd) $m=-1$",
+     "loesung": [
+      {
+       "titel": "a) und b)",
+       "text": "$\\ln|x|=e^t+C$. $x(0)=1$: $0=1+C$, also $C=-1$ und\n\n$$x=e^{e^t-1}$$\n\nFür $t\\to-\\infty$ ist $e^t\\to0$, übrig bleibt $e^{-1}$."
+      },
+      {
+       "titel": "c) und d)",
+       "text": "$e^t$ ausklammern: $x'=e^t(x+1)$. Null wird das bei $x=-1$.\n\nAllgemein ist also $x=-1+K\\,e^{(e^t)}$. $x(0)=-1+K\\,e=0$ gibt $K=e^{-1}$, also $m=-1$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Bei $t=0$ ist $e^{(e^0)}=e^1=e$, nicht $1$. Das ist die Falle bei verschachtelten e-Funktionen. Startwert einsetzen: $-1+e^{-1}\\cdot e=0$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Wie viele Lösungen, welche Schranken?",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\na) $x'=1+x^2$, $x(0)=1$ hat die Lösung $x=\\tan(t+a\\pi)$ mit ${a=\\square}$. (2 P)\n\nb) Ihr maximales Definitionsintervall ist $]p\\pi,q\\pi[$ mit ${p=\\square}$ und ${q=\\square}$. (2 P)\n\nc) $x'=3x^{2/3}$, $x(0)=0$ hat neben $x=0$ auch die Lösung $x=t^k$ mit ${k=\\square}$. (1 P) Insgesamt gibt es $\\square$ (genau zwei, unendlich viele) Lösungen. (1 P)\n\nd) Die Lösung von $x'=(t^2+1)\\sin x$, $x(0)=1$ bleibt für immer zwischen $r\\pi$ und $s\\pi$ mit ${r=\\square}$ und ${s=\\square}$ (möglichst eng). (2 P)",
+     "ergebnis": "a) $a=\\frac14$\n\nb) $p=-\\frac34$, $q=\\frac14$\n\nc) $k=3$, unendlich viele\n\nd) $r=0$, $s=1$",
+     "loesung": [
+      {
+       "titel": "a) und b)",
+       "text": "$\\arctan x=t+C$, $x(0)=1$ gibt $C=\\frac\\pi4$.\n\nDer Tangens lebt zwischen $-\\frac\\pi2$ und $\\frac\\pi2$:\n\n$$-\\frac\\pi2<t+\\frac\\pi4<\\frac\\pi2\\;\\Rightarrow\\;-\\frac{3\\pi}4<t<\\frac\\pi4$$"
+      },
+      {
+       "titel": "c) Satz verletzt",
+       "text": "$t^3$ einsetzen: $3t^2=3(t^3)^{2/3}$. Stimmt.\n\n$x^{2/3}$ ist bei $x=0$ nicht differenzierbar. Man darf beliebig lange bei $0$ warten und dann mit $(t-c)^3$ loslaufen. Jedes $c\\ge0$ gibt eine andere Lösung."
+      },
+      {
+       "titel": "d) Konstante Lösungen als Wände",
+       "text": "$\\sin x=0$ bei $x=0$ und $x=\\pi$. Der Start $1$ liegt dazwischen, und die rechte Seite ist glatt. Lösungen kreuzen sich nicht."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Intervall: Der Startzeitpunkt $0$ muss darin liegen, und die Länge ist beim Tangens immer genau $\\pi$."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK24",
+   "titel": "Lücken: Gleichgewicht, Stabilität",
+   "gruppe": "Nur Ergebnisse",
+   "info": "8 P · nur Ergebnisse",
+   "rezept": "DR33",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Zwei GGP, einmal keine Aussage",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $x'=x\\,(y-2)$, $y'=y\\,(3-x)$.\n\na) Neben $(0,0)$ gibt es den Gleichgewichtspunkt $(a,b)$ mit ${a=\\square}$ und ${b=\\square}$. (2 P)\n\nb) Die Jacobi-Matrix in $(0,0)$ hat die Eigenwerte ${\\lambda_1=\\square}$ und ${\\lambda_2=\\square}$ mit $\\lambda_1<\\lambda_2$. (2 P)\n\nc) In $(a,b)$ sind die Eigenwerte $\\pm i\\sqrt c$ mit ${c=\\square}$. (2 P)\n\nd) Nach dem Stabilitätssatz ist $(0,0)$ $\\square$ (1 P) und über $(a,b)$ sagt er: $\\square$. (1 P)\n\n(Zur Wahl: asymptotisch stabil, instabil, keine Aussage.)",
+     "ergebnis": "a) $a=3$, $b=2$\n\nb) $\\lambda_1=-2$, $\\lambda_2=3$\n\nc) $c=6$\n\nd) $(0,0)$ instabil, $(3,2)$ keine Aussage",
+     "loesung": [
+      {
+       "titel": "a) Gleichgewicht",
+       "text": "Beide Klammern null: $y=2$ und $x=3$. Mischen geht nicht: Bei $x=0$ verlangt die zweite Gleichung $3y=0$."
+      },
+      {
+       "titel": "b) und c) Jacobi-Matrix",
+       "text": "$$J=\\begin{pmatrix}y-2&x\\\\-y&3-x\\end{pmatrix}$$\n\nIn $(0,0)$: Diagonale $-2$ und $3$.\n\nIn $(3,2)$: $\\begin{pmatrix}0&3\\\\-2&0\\end{pmatrix}$, also $\\lambda^2+6=0$."
+      },
+      {
+       "titel": "d) Urteil",
+       "text": "Ein positiver Realteil genügt für instabil. Realteil null heißt beim **nichtlinearen** System: keine Aussage."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "GGP in **beide** Gleichungen einsetzen. Eigenwerte über Spur und Determinante gegenprüfen: in $(3,2)$ Spur $0$, Determinante $6$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Spur und Determinante reichen",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $x'=y-x^2$, $y'=x-y$.\n\na) Neben $(0,0)$ gibt es den Gleichgewichtspunkt $(a,b)$ mit ${a=\\square}$ und ${b=\\square}$. (2 P)\n\nb) Die Jacobi-Matrix in $(0,0)$ hat die Spur $\\square$ und die Determinante $\\square$. (2 P)\n\nc) Die Jacobi-Matrix in $(a,b)$ hat die Spur $\\square$ und die Determinante $\\square$. (2 P)\n\nd) $(0,0)$ ist $\\square$ (1 P), $(a,b)$ ist $\\square$ (asymptotisch stabil oder instabil). (1 P)",
+     "ergebnis": "a) $a=1$, $b=1$\n\nb) Spur $-1$, Determinante $-1$\n\nc) Spur $-3$, Determinante $1$\n\nd) $(0,0)$ instabil, $(1,1)$ asymptotisch stabil",
+     "loesung": [
+      {
+       "titel": "a) Einsetzen",
+       "text": "Zweite Gleichung: $y=x$. In die erste: $x-x^2=x(1-x)=0$, also $x=0$ oder $x=1$."
+      },
+      {
+       "titel": "b) und c)",
+       "text": "$$J=\\begin{pmatrix}-2x&1\\\\1&-1\\end{pmatrix}$$\n\nSpur $-2x-1$, Determinante $2x-1$. Bei $x=0$: $-1$ und $-1$. Bei $x=1$: $-3$ und $1$."
+      },
+      {
+       "titel": "d) Urteil ohne Eigenwerte",
+       "text": "- Determinante negativ: ein positiver und ein negativer Eigenwert, also Sattel, **instabil**.\n- Determinante positiv und Spur negativ: beide Realteile negativ, also **asymptotisch stabil**."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Für $2\\times2$ brauchst du die Eigenwerte selbst nur, wenn danach gefragt ist. Spur und Determinante sind schneller und weniger fehleranfällig."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Lineares System mit Parameter",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\na) $\\vec x\\,'=\\begin{pmatrix}\\alpha-1&2\\\\-2&\\alpha-1\\end{pmatrix}\\vec x$ ist genau für ${\\alpha<\\square}$ asymptotisch stabil. (2 P)\n\nb) Für ${\\alpha=\\square}$ ist es stabil, aber nicht asymptotisch stabil. (1 P)\n\nc) $x''+\\beta x'+4x=0$ ist genau für ${\\beta>\\square}$ asymptotisch stabil. (1 P)\n\nd) Genau für $p<\\beta<q$ klingt die Lösung von c) **schwingend** ab, mit ${p=\\square}$ und ${q=\\square}$. (2 P)\n\ne) Für $\\beta=0$ ist jede Lösung von c) periodisch mit der Periode $T=k\\pi$, ${k=\\square}$. (2 P)",
+     "ergebnis": "a) $\\alpha<1$\n\nb) $\\alpha=1$\n\nc) $\\beta>0$\n\nd) $p=0$, $q=4$\n\ne) $k=1$",
+     "loesung": [
+      {
+       "titel": "a) und b)",
+       "text": "Bauart $\\begin{pmatrix}r&2\\\\-2&r\\end{pmatrix}$ hat die Eigenwerte $r\\pm2i$, hier $\\alpha-1\\pm2i$.\n\n- Realteil negativ: $\\alpha<1$\n- Realteil null bei $\\alpha=1$: einfache Eigenwerte $\\pm2i$ und **lineares** System, also stabil"
+      },
+      {
+       "titel": "c) und d)",
+       "text": "$$\\lambda=-\\frac\\beta2\\pm\\sqrt{\\frac{\\beta^2}4-4}$$\n\nAbklingen verlangt $\\beta>0$. Schwingen verlangt eine negative Zahl unter der Wurzel: $\\beta^2<16$, also $\\beta<4$."
+      },
+      {
+       "titel": "e) Periode",
+       "text": "$x''+4x=0$ hat die Kreisfrequenz $2$: $2T=2\\pi$, also $T=\\pi$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Grenzfälle immer einzeln einsetzen: $\\beta=0$ (nur schwingen), $\\beta=4$ (doppelte Nullstelle, klingt ohne Schwingung ab)."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Unendlich viele GGP mit e-Funktion",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $x'=y\\,(e^x+1)$, $y'=-\\sin x-y$.\n\na) Die Gleichgewichtspunkte sind $(a\\,k\\pi,\\,b)$ mit $k\\in\\mathbb Z$, ${a=\\square}$ und ${b=\\square}$. (2 P)\n\nb) Die Jacobi-Matrix hat in jedem dieser Punkte die Spur $\\square$. (1 P)\n\nc) In $(0,b)$ ist ihre Determinante $\\square$. (1 P)\n\nd) In $(a\\pi,b)$ ist ihre Determinante $-(e^{c\\pi}+d)$ mit ${c=\\square}$ und ${d=\\square}$. (2 P)\n\ne) Für gerades $k$ ist der Punkt $\\square$ (1 P), für ungerades $k$ ist er $\\square$ (asymptotisch stabil oder instabil). (1 P)",
+     "ergebnis": "a) $a=1$, $b=0$\n\nb) Spur $-1$\n\nc) Determinante $2$\n\nd) $c=1$, $d=1$\n\ne) gerade: asymptotisch stabil, ungerade: instabil",
+     "loesung": [
+      {
+       "titel": "a) Gleichgewicht",
+       "text": "$e^x+1$ wird nie null, also $y=0$. Dann bleibt $\\sin x=0$, also $x=k\\pi$."
+      },
+      {
+       "titel": "b) bis d)",
+       "text": "$$J=\\begin{pmatrix}y\\,e^x&e^x+1\\\\-\\cos x&-1\\end{pmatrix}$$\n\nBei $y=0$ ist die linke obere Ecke null: Spur $-1$. Mit $\\cos(k\\pi)=(-1)^k$:\n\n$$\\det J=(-1)^k\\,(e^{k\\pi}+1)$$\n\n$k=0$: $1+1=2$. $k=1$: $-(e^{\\pi}+1)$."
+      },
+      {
+       "titel": "e) Urteil",
+       "text": "Gerade: Determinante positiv, Spur negativ, also asymptotisch stabil. Ungerade: Determinante negativ, also Sattel, instabil."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "e-Faktoren und Summen wie $e^x+1$ zuerst streichen, sie sind nie null. Bei $\\sin$ immer an gerade und ungerade $k$ denken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK25",
+   "titel": "Lücken: Laplace",
+   "gruppe": "Nur Ergebnisse",
+   "info": "8 P · nur Ergebnisse",
+   "rezept": "DR30",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Stoß, 1. Ordnung",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $x'+2x=4\\,\\delta_3$ mit $x(0)=5$.\n\na) Die Laplace-Transformierte ist $X(s)=\\dfrac{a+b\\,e^{-cs}}{s+d}$ mit ${a=\\square}$, ${b=\\square}$, ${c=\\square}$, ${d=\\square}$. (4 P)\n\nb) Für $t>3$ ist $x=A\\,e^{-2t}+B\\,e^{-2(t-3)}$ mit ${A=\\square}$ und ${B=\\square}$. (2 P)\n\nc) Bei $t=3$ springt $x$ um $\\square$ nach oben. (1 P)\n\nd) Für $t\\to\\infty$ geht $x$ gegen $\\square$. (1 P)",
+     "ergebnis": "a) $a=5$, $b=4$, $c=3$, $d=2$\n\nb) $A=5$, $B=4$\n\nc) um $4$\n\nd) gegen $0$",
+     "loesung": [
+      {
+       "titel": "a) Transformieren",
+       "text": "$$sX-5+2X=4e^{-3s}\\;\\Rightarrow\\;X=\\frac{5+4e^{-3s}}{s+2}$$"
+      },
+      {
+       "titel": "b) Zurück",
+       "text": "$\\frac5{s+2}$ gehört zu $5e^{-2t}$. Der Faktor $e^{-3s}$ heißt „erst ab $3$, mit $t-3$ statt $t$“:\n\n$$x=5e^{-2t}+4\\,u_3(t)\\,e^{-2(t-3)}$$"
+      },
+      {
+       "titel": "c) und d)",
+       "text": "Bei einer DGL 1. Ordnung springt $x$ um die Zahl vor dem $\\delta$. Beide e-Funktionen klingen ab."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Der Sprung bei $t=3$: $4e^{-2\\cdot0}=4$. Er muss gleich der Zahl vor $\\delta_3$ sein."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Stoß, 2. Ordnung, größter Ausschlag",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $x''+3x'+2x=\\delta_1$ mit $x(0)=x'(0)=0$.\n\na) Es ist $\\dfrac1{s^2+3s+2}=\\dfrac A{s+1}+\\dfrac B{s+2}$ mit ${A=\\square}$ und ${B=\\square}$. (2 P)\n\nb) Für $t<1$ ist ${x=\\square}$. (1 P)\n\nc) Für $t>1$ ist $x=e^{-p(t-1)}-e^{-q(t-1)}$ mit ${p=\\square}$ und ${q=\\square}$. (2 P)\n\nd) Bei $t=1$ springt $x'$ um $\\square$. (1 P)\n\ne) Der größte Wert von $x$ wird bei $t=1+\\ln c$ erreicht, mit ${c=\\square}$. (2 P)",
+     "ergebnis": "a) $A=1$, $B=-1$\n\nb) $x=0$\n\nc) $p=1$, $q=2$\n\nd) um $1$\n\ne) $c=2$",
+     "loesung": [
+      {
+       "titel": "a) Zuhalten",
+       "text": "$s^2+3s+2=(s+1)(s+2)$. Faktor $(s+1)$ zuhalten und $s=-1$ einsetzen: $A=\\frac1{-1+2}=1$. Ebenso $B=\\frac1{-2+1}=-1$."
+      },
+      {
+       "titel": "b) bis d)",
+       "text": "$$X=e^{-s}\\left(\\frac1{s+1}-\\frac1{s+2}\\right)$$\n\nVor dem Stoß herrscht Ruhe. Danach $x=e^{-(t-1)}-e^{-2(t-1)}$. Bei 2. Ordnung bleibt $x$ stetig, und $x'$ springt um die Zahl vor $\\delta$."
+      },
+      {
+       "titel": "e) Maximum",
+       "text": "Mit $r=t-1$: $x'=-e^{-r}+2e^{-2r}=0$, also $2e^{-r}=1$ und $e^r=2$, $r=\\ln2$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Bei $t=1$ muss $x=1-1=0$ herauskommen (kein Sprung) und $x'=-1+2=1$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Feder: Stoß, dann Resonanz",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nEine Feder wird durch $x''+\\gamma x'+kx=b(t)$ beschrieben.\n\na) Sei $\\gamma=4$, $k=13$, $b=6\\,\\delta_2$ und $x(0)=x'(0)=0$. Dann ist $X(s)=\\dfrac{6\\,e^{-2s}}{(s+a)^2+b^2}$ mit ${a=\\square}$ und ${b=\\square}$ ($b>0$). (2 P)\n\nb) Für $t>2$ ist $x=C\\,e^{-a(t-2)}\\sin(b\\,(t-2))$ mit ${C=\\square}$. (2 P)\n\nc) Sei nun $\\gamma=0$, $k=9$ und $b(t)=\\sin\\omega t$ mit $\\omega>0$. Nur für ${\\omega=\\square}$ gibt es keine periodische Lösung. (2 P)\n\nd) Für $\\gamma=0$, $k=9$ und $b(t)=\\cos2t$ ist $x_p=A\\cos2t$ mit ${A=\\square}$. (2 P)",
+     "ergebnis": "a) $a=2$, $b=3$\n\nb) $C=2$\n\nc) $\\omega=3$\n\nd) $A=\\frac15$",
+     "loesung": [
+      {
+       "titel": "a) Quadratisch ergänzen",
+       "text": "$s^2+4s+13=(s+2)^2+9$. Das geht immer mit der halben Zahl vor $s$."
+      },
+      {
+       "titel": "b) Auf die Sinus-Form bringen",
+       "text": "Zu $\\frac3{(s+2)^2+9}$ gehört $e^{-2t}\\sin3t$. Im Zähler steht $6=2\\cdot3$, also $C=2$."
+      },
+      {
+       "titel": "c) und d)",
+       "text": "Ohne Dämpfung schwingt die Feder mit $\\sqrt9=3$. Trifft der Antrieb diese Frequenz, wächst der Ausschlag mit $t$: Resonanz.\n\n$x_p''+9x_p=(-4+9)A\\cos2t$, also $A=\\frac15$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Bei $\\sin$ muss im Zähler die Frequenz stehen. Vergessen heißt hier: $C=6$ statt $2$."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Integralgleichung und Verschiebung",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\na) Aus $y(t)=3-4\\displaystyle\\int_0^t(t-r)\\,y(r)\\,dr$ folgt $Y(s)=\\dfrac{a\\,s}{s^2+b}$ mit ${a=\\square}$ und ${b=\\square}$. (2 P)\n\nb) Also ist $y=A\\cos(\\omega t)$ mit ${A=\\square}$ und ${\\omega=\\square}$. (2 P)\n\nc) Zu $F(s)=e^{-\\pi s}\\,\\dfrac{s+3}{s^2+2s+5}$ gehört für $t>\\pi$ die Funktion $f=e^{-(t-\\pi)}(B\\cos2t+C\\sin2t)$ mit ${B=\\square}$ und ${C=\\square}$. (2 P)\n\nd) Es ist $\\mathcal L[t\\,e^{-3t}]=\\dfrac1{(s+p)^q}$ mit ${p=\\square}$ und ${q=\\square}$. (2 P)",
+     "ergebnis": "a) $a=3$, $b=4$\n\nb) $A=3$, $\\omega=2$\n\nc) $B=1$, $C=1$\n\nd) $p=3$, $q=2$",
+     "loesung": [
+      {
+       "titel": "a) und b) Faltung",
+       "text": "Das Integral ist die Faltung $t*y$, im Bildbereich $\\frac1{s^2}\\,Y$:\n\n$$Y=\\frac3s-\\frac4{s^2}Y\\;\\Rightarrow\\;Y\\,\\frac{s^2+4}{s^2}=\\frac3s\\;\\Rightarrow\\;Y=\\frac{3s}{s^2+4}$$"
+      },
+      {
+       "titel": "c) Zerlegen und verschieben",
+       "text": "$s^2+2s+5=(s+1)^2+4$ und $s+3=(s+1)+2$. Ohne den Faktor $e^{-\\pi s}$ gehört dazu $e^{-t}(\\cos2t+\\sin2t)$.\n\nJetzt $t\\to t-\\pi$. Bei $\\cos2(t-\\pi)$ und $\\sin2(t-\\pi)$ ändert sich nichts, denn $2\\pi$ ist eine volle Periode. In der e-Funktion bleibt $t-\\pi$ stehen."
+      },
+      {
+       "titel": "d) Doppelter Pol",
+       "text": "Der Faktor $t$ macht aus $\\frac1{s+3}$ den doppelten Pol $\\frac1{(s+3)^2}$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Bei a) $t=0$ einsetzen: Das Integral ist null, also $y(0)=3$. $3\\cos0=3$ passt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DK26",
+   "titel": "Lücken: partielle DGL",
+   "gruppe": "Nur Ergebnisse",
+   "info": "8 P · nur Ergebnisse",
+   "rezept": "DR36",
+   "varianten": [
+    {
+     "stufe": 2,
+     "spielart": "Wärmeleitung mit zwei Bögen",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $u_t=3u_{xx}$ für $0\\le x\\le\\pi$ mit $u(0,t)=u(\\pi,t)=0$.\n\na) Die Produktlösungen sind $\\sin(nx)\\,e^{-a\\,n^2t}$ mit ${a=\\square}$. (2 P)\n\nb) Für $u(x,0)=2\\sin x-5\\sin4x$ ist $u=2e^{-pt}\\sin x-5e^{-qt}\\sin4x$ mit ${p=\\square}$ und ${q=\\square}$. (4 P)\n\nc) Für $t\\to\\infty$ geht $u$ gegen $\\square$. (1 P)\n\nd) Nach kurzer Zeit sieht man nur noch den Bogen $\\sin(nx)$ mit ${n=\\square}$. (1 P)",
+     "ergebnis": "a) $a=3$\n\nb) $p=3$, $q=48$\n\nc) gegen $0$\n\nd) $n=1$",
+     "loesung": [
+      {
+       "titel": "a) Produktansatz",
+       "text": "$u=X(x)T(t)$: $\\dfrac{T'}{3T}=\\dfrac{X''}X=\\lambda$. Die Randwerte lassen nur $X=\\sin(nx)$ mit $\\lambda=-n^2$ zu, also $T=e^{-3n^2t}$."
+      },
+      {
+       "titel": "b) Vergleichen",
+       "text": "$n=1$: $3\\cdot1=3$. $n=4$: $3\\cdot16=48$. Das Quadrat macht den schmalen Bogen so schnell."
+      },
+      {
+       "titel": "c) und d)",
+       "text": "Alle Exponenten sind negativ. $e^{-48t}$ ist viel schneller weg als $e^{-3t}$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Einsetzen: $u_t$ von $e^{-48t}\\sin4x$ gibt den Faktor $-48$, $3u_{xx}$ gibt $3\\cdot(-16)=-48$."
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Welle mit Auslenkung und Geschwindigkeit",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $u_{tt}=4u_{xx}$ für $0\\le x\\le\\pi$ mit $u(0,t)=u(\\pi,t)=0$, $u(x,0)=3\\sin2x$ und $u_t(x,0)=8\\sin x$.\n\nDie Lösung ist $u=3\\cos(at)\\sin2x+B\\sin(ct)\\sin x$.\n\na) ${a=\\square}$ (2 P)\n\nb) ${c=\\square}$ (2 P)\n\nc) ${B=\\square}$ (2 P)\n\nd) Die Bewegung wiederholt sich erstmals nach $T=k\\pi$ mit ${k=\\square}$. (2 P)",
+     "ergebnis": "a) $a=4$\n\nb) $c=2$\n\nc) $B=4$\n\nd) $k=1$",
+     "loesung": [
+      {
+       "titel": "a) und b) Frequenzen",
+       "text": "Zu $\\sin(nx)$ gehört $T''=-4n^2T$, also die Kreisfrequenz $2n$. $n=2$ gibt $4$, $n=1$ gibt $2$."
+      },
+      {
+       "titel": "c) Geschwindigkeit",
+       "text": "$u_t(x,0)=B\\,c\\,\\sin x=2B\\sin x=8\\sin x$, also $B=4$. Das Teilen durch die Frequenz wird oft vergessen."
+      },
+      {
+       "titel": "d) Periode",
+       "text": "$\\sin2t$ hat die Periode $\\pi$, $\\cos4t$ die Periode $\\frac\\pi2$. Gemeinsam: $\\pi$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Auslenkung am Anfang gehört zum Cosinus, Geschwindigkeit am Anfang zum Sinus."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Welle mit gemischtem Rand",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $u_{tt}=9u_{xx}$ für $0\\le x\\le\\frac\\pi2$ mit $u(0,t)=0$ und $u_x(\\frac\\pi2,t)=0$.\n\na) Die möglichen Formen sind $\\sin((ak+b)x)$ mit $k=0,1,2,\\dots$, ${a=\\square}$ und ${b=\\square}$. (2 P)\n\nb) Für $u(x,0)=0$ und $u_t(x,0)=6\\sin x-18\\sin3x$ ist (4 P)\n\n$$u=A\\sin(pt)\\sin x+B\\sin(qt)\\sin3x$$\n\nmit ${A=\\square}$, ${p=\\square}$, ${B=\\square}$, ${q=\\square}$.\n\nc) Die zweitlangsamste Schwingung dieser Saite hat die Kreisfrequenz $\\square$. (2 P)",
+     "ergebnis": "a) $a=2$, $b=1$\n\nb) $A=2$, $p=3$, $B=-2$, $q=9$\n\nc) $9$",
+     "loesung": [
+      {
+       "titel": "a) Ränder",
+       "text": "$u(0,t)=0$ lässt nur $\\sin(mx)$ zu. $u_x(\\frac\\pi2,t)=0$ verlangt $\\cos(m\\frac\\pi2)=0$, also $m$ **ungerade**: $1,3,5,\\dots=2k+1$."
+      },
+      {
+       "titel": "b) Startgeschwindigkeit",
+       "text": "Kreisfrequenz ist $3m$: $p=3$, $q=9$.\n\n$u_t(x,0)=3A\\sin x+9B\\sin3x$. Vergleichen: $3A=6$, $9B=-18$."
+      },
+      {
+       "titel": "c) Reihenfolge",
+       "text": "Frequenzen $3,\\,9,\\,15,\\dots$ Die zweite ist $9$, nicht $6$, denn $m=2$ ist verboten."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Rand prüfen: $\\cos(3\\cdot\\frac\\pi2)=0$. Ein gemischter Rand (links fest, rechts frei) war im WiSe 22/23 dran."
+      }
+     ]
+    },
+    {
+     "stufe": 3,
+     "spielart": "Zusatzterm: Was wächst, was verschwindet?",
+     "aufgabe": "Trage nur die Ergebnisse ein. Rechenwege zählen nicht.\n\nGegeben ist $u_t=u_{xx}+5u$ für $0\\le x\\le\\pi$ mit $u(0,t)=u(\\pi,t)=0$.\n\na) Die Produktlösungen sind $\\sin(nx)\\,e^{(a-n^2)t}$ mit ${a=\\square}$. (2 P)\n\nb) Sie wachsen genau für $n\\le N$ mit ${N=\\square}$. (2 P)\n\nc) Für $u(x,0)=6\\sin x\\cos x+\\sin3x$ ist $u=A\\,e^{pt}\\sin2x+e^{qt}\\sin3x$ mit ${A=\\square}$ (1 P), ${p=\\square}$ (1 P) und ${q=\\square}$. (2 P)",
+     "ergebnis": "a) $a=5$\n\nb) $N=2$\n\nc) $A=3$, $p=1$, $q=-4$",
+     "loesung": [
+      {
+       "titel": "a) Trennen",
+       "text": "$$\\frac{T'}T-5=\\frac{X''}X=-n^2\\;\\Rightarrow\\;T=e^{(5-n^2)t}$$"
+      },
+      {
+       "titel": "b) Vorzeichen",
+       "text": "$5-1=4$, $5-4=1$, $5-9=-4$. Positiv für $n=1$ und $n=2$. Lösungen, die gegen $0$ gehen, enthalten also nur Bögen mit $n\\ge3$."
+      },
+      {
+       "titel": "c) Erst umformen",
+       "text": "$\\sin2x=2\\sin x\\cos x$, also $6\\sin x\\cos x=3\\sin2x$. Dann $n=2$: Exponent $1$, $n=3$: Exponent $-4$."
+      },
+      {
+       "titel": "So prüfst du ohne Musterlösung",
+       "text": "Steht am Start ein Produkt oder eine Potenz von $\\sin$, erst in reine Bögen $\\sin(nx)$ umschreiben, dann vergleichen."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

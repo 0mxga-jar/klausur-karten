@@ -1,8 +1,8 @@
 {
  "art": "tests",
  "id": "dgl-tests-klausur",
- "name": "Klausur",
- "reihenfolge": 2,
+ "name": "Klausur: mit Rechenweg",
+ "reihenfolge": 3,
  "tests": [
   {
    "id": "DT10",
@@ -83,71 +83,7 @@
      ]
     }
    ],
-   "gruppe": "Klausur"
-  },
-  {
-   "id": "DT11",
-   "titel": "Stil 2018",
-   "minuten": 90,
-   "hinweis": "Hilfsmittel: 1 handschriftliches Blatt A4 (beidseitig), kein Taschenrechner. Bestanden ab 30 von 60 P (so war es in den Altklausuren). Stehen im Lösungsweg andere Punktzahlen, werte anteilig. Enthält den Ansatz der rechten Seite und Aussagen zu partiellen DGL. Beides kam in VL 1–10 noch nicht, der Test lohnt sich also erst danach.",
-   "slots": [
-    {
-     "typen": [
-      "DK02"
-     ],
-     "punkte": 11,
-     "stufe": [
-      2
-     ]
-    },
-    {
-     "typen": [
-      "DK06"
-     ],
-     "punkte": 8,
-     "stufe": [
-      2
-     ]
-    },
-    {
-     "typen": [
-      "DK01"
-     ],
-     "punkte": 11,
-     "stufe": [
-      2
-     ]
-    },
-    {
-     "typen": [
-      "DK12"
-     ],
-     "punkte": 9,
-     "stufe": [
-      2
-     ]
-    },
-    {
-     "typen": [
-      "DK09"
-     ],
-     "punkte": 11,
-     "stufe": [
-      2,
-      3
-     ]
-    },
-    {
-     "typen": [
-      "DK15"
-     ],
-     "punkte": 10,
-     "stufe": [
-      2
-     ]
-    }
-   ],
-   "gruppe": "Klausur"
+   "gruppe": "Klausur: mit Rechenweg"
   },
   {
    "id": "DT12",
@@ -236,11 +172,75 @@
      ]
     }
    ],
-   "gruppe": "Klausur"
+   "gruppe": "Klausur: mit Rechenweg"
+  },
+  {
+   "id": "DT11",
+   "titel": "Älter: Stil 2018",
+   "minuten": 90,
+   "hinweis": "Hilfsmittel: 1 handschriftliches Blatt A4 (beidseitig), kein Taschenrechner. Bestanden ab 30 von 60 P (so war es in den Altklausuren). Stehen im Lösungsweg andere Punktzahlen, werte anteilig. Enthält den Ansatz der rechten Seite und Aussagen zu partiellen DGL. Beides kam in VL 1–10 noch nicht, der Test lohnt sich also erst danach.",
+   "slots": [
+    {
+     "typen": [
+      "DK02"
+     ],
+     "punkte": 11,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DK06"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DK01"
+     ],
+     "punkte": 11,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DK12"
+     ],
+     "punkte": 9,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DK09"
+     ],
+     "punkte": 11,
+     "stufe": [
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK15"
+     ],
+     "punkte": 10,
+     "stufe": [
+      2
+     ]
+    }
+   ],
+   "gruppe": "Klausur: mit Rechenweg"
   },
   {
    "id": "DT13",
-   "titel": "Stil April 2018",
+   "titel": "Älter: Stil April 2018",
    "minuten": 90,
    "hinweis": "Hilfsmittel: 1 handschriftliches Blatt A4 (beidseitig), kein Taschenrechner. Bestanden ab 30 von 60 P (so war es in den Altklausuren). Stehen im Lösungsweg andere Punktzahlen, werte anteilig. Aufbau wie die Klausur vom April 2018: mehr kurze Teile, dafür jeder mit Begründung. Enthält eine partielle DGL und den Ansatz der rechten Seite, der Test lohnt sich also erst, wenn beides dran war.",
    "slots": [
@@ -317,7 +317,7 @@
      ]
     }
    ],
-   "gruppe": "Klausur"
+   "gruppe": "Klausur: mit Rechenweg"
   }
  ]
 }

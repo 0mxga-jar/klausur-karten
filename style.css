@@ -1,11 +1,19 @@
-/* Schwarz, Grau, Weiß. Serifenschrift, 8er-Raster, kein Dark Mode.
+/* Schwarz, Grau, Weiß. Serifenschrift, 8er-Raster. Dunkel: dieselben Namen, umgekehrte Werte; Bilder (alle nur Graustufen) werden umgekehrt.
    Knöpfe stehen immer in .reihe oder .leiste: gleiche Breite, gleiche Höhe (48 px), gemeinsame Linie. */
 :root {
   color-scheme: only light;
   --schwarz: #111; --grau: #636363; --hellgrau: #d9d9d9; --flaeche: #f5f5f5; --weiss: #fff;
+  --mittel: #a8a8a8; --druck: #333; --blass: #ccc; --schatten: rgba(0,0,0,0.16);
   --serif: "Iowan Old Style", "Charter", "Bitstream Charter", "Noto Serif", "Source Serif Pro", Georgia, "Times New Roman", serif;
   --hoehe: 48px;
 }
+:root[data-design="dunkel"] {
+  color-scheme: dark;
+  --schwarz: #e9e9e9; --grau: #a3a3a3; --hellgrau: #3b3b3b; --flaeche: #1f1f1f; --weiss: #121212;
+  --mittel: #6c6c6c; --druck: #cfcfcf; --blass: #444; --schatten: rgba(255,255,255,0.22);
+}
+/* 0.93: Weiß im Bild wird genau zum Hintergrund #121212 */
+:root[data-design="dunkel"] figure.bild img, :root[data-design="dunkel"] #vb-inhalt img { filter: invert(0.93); }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; background: var(--weiss); color: var(--schwarz); font-family: var(--serif); font-size: 17px; line-height: 1.5; -webkit-text-size-adjust: 100%; overflow-wrap: break-word; }
 [hidden] { display: none !important; }
@@ -35,7 +43,7 @@ button, .knopf {
 }
 button:active, .knopf:active { background: var(--flaeche); }
 button.primaer, .knopf.primaer, button.gewaehlt { background: var(--schwarz); color: var(--weiss); }
-button.primaer:active, .knopf.primaer:active { background: #333; }
+button.primaer:active, .knopf.primaer:active { background: var(--druck); }
 button:disabled { opacity: 0.35; cursor: default; }
 :focus-visible { outline: 2px solid var(--schwarz); outline-offset: 2px; }
 .reihe { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); align-items: stretch; gap: 8px; margin: 16px 0; }
@@ -60,9 +68,9 @@ input[type="search"] { width: 100%; min-height: var(--hoehe); font: inherit; pad
 .segment button:first-child { border-radius: 6px 0 0 6px; margin-left: 0; }
 .segment button:last-child { border-radius: 0 6px 6px 0; }
 .segment button[aria-checked="true"] { background: var(--schwarz); color: var(--weiss); }
-.segment button:disabled { opacity: 1; color: #a8a8a8; }
+.segment button:disabled { opacity: 1; color: var(--mittel); }
 .segment .zahl { color: var(--grau); font-size: 0.88em; font-variant-numeric: tabular-nums; }
-.segment [aria-checked="true"] .zahl { color: #ccc; }
+.segment [aria-checked="true"] .zahl { color: var(--blass); }
 
 /* ---------- Listen ---------- */
 .liste { border-top: 1px solid var(--hellgrau); margin: 24px 0; }
@@ -81,7 +89,7 @@ h1, button, .knopf { text-wrap: balance; }
 .pfeil { flex: none; color: var(--grau); font-size: 1.3rem; line-height: 1; }
 .wahl { flex: none; width: 40px; display: flex; align-items: center; cursor: pointer; }
 .oeffnen { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; min-height: 64px; text-decoration: none; }
-input[type="checkbox"] { flex: none; width: 22px; height: 22px; margin: 0; accent-color: #111; }
+input[type="checkbox"] { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--schwarz); }
 .haken { display: flex; align-items: center; gap: 18px; min-height: var(--hoehe); cursor: pointer; }
 .zeile.aus .haupt { color: var(--grau); }
 .kopfzeile { border-bottom: 1px solid var(--schwarz); min-height: var(--hoehe); align-items: stretch; }
@@ -124,15 +132,15 @@ li { margin-bottom: 4px; }
 /* Grauer Rand rechts zeigt, dass ein Kasten weitergeht */
 .fd, .tabelle, .fi.breit { scrollbar-width: thin; }
 .weiter {
-  background: linear-gradient(to left, #fff 40%, rgba(255,255,255,0)) right / 24px 100% no-repeat local,
-    linear-gradient(to left, rgba(0,0,0,0.16), rgba(0,0,0,0)) right / 12px 100% no-repeat scroll;
+  background: linear-gradient(to left, var(--weiss) 40%, transparent) right / 24px 100% no-repeat local,
+    linear-gradient(to left, var(--schatten), transparent) right / 12px 100% no-repeat scroll;
 }
 .tabelle { overflow-x: auto; max-width: 100%; }
 /* separate statt collapse: sonst verliert die stehende erste Spalte beim Schieben ihre Linien */
 table { border-collapse: separate; border-spacing: 0; font-size: 0.94rem; border: 0 solid var(--hellgrau); border-width: 1px 0 0 1px; }
 th, td { border: 0 solid var(--hellgrau); border-width: 0 1px 1px 0; padding: 6px 10px; text-align: left; vertical-align: top; min-width: 3em; }
 .wert, .wert .katex { white-space: nowrap; font-variant-numeric: tabular-nums; }
-.fix tr > :first-child { position: sticky; left: 0; z-index: 1; box-shadow: 1px 0 0 #a8a8a8; }
+.fix tr > :first-child { position: sticky; left: 0; z-index: 1; box-shadow: 1px 0 0 var(--mittel); }
 .fix td:first-child { background: var(--weiss); }
 th { font-weight: 600; background: var(--flaeche); }
 .mitte { text-align: center; } .rechts { text-align: right; }
@@ -149,7 +157,7 @@ code { font-size: 0.9em; }
 .frageblock { margin: 24px 0; }
 article > .frage { margin-top: 24px; }
 .frage { font-size: 1.2rem; line-height: 1.45; margin-bottom: 8px; }
-.tippflaeche { min-height: 120px; border: 1px dashed #a8a8a8; color: var(--grau); }
+.tippflaeche { min-height: 120px; border: 1px dashed var(--mittel); color: var(--grau); }
 .antwort { border-top: 1px solid var(--schwarz); padding-top: 16px; }
 .abschnitt { margin: 24px 0 0; padding-top: 16px; border-top: 1px solid var(--hellgrau); }
 .abschnitt ul { margin: 0; }
@@ -174,7 +182,7 @@ details > .text { padding: 0 0 16px 24px; }
 .teil h4 { margin: 0; padding: 12px 0; font-size: 1rem; border-bottom: 1px solid var(--hellgrau); background: var(--flaeche); padding-left: 8px; }
 .auswahl { display: grid; gap: 8px; margin: 16px 0; }
 .auswahl p { margin: 0; }
-.option { justify-content: flex-start; text-align: left; gap: 12px; padding: 8px 12px; border-color: #a8a8a8; line-height: 1.4; }
+.option { justify-content: flex-start; text-align: left; gap: 12px; padding: 8px 12px; border-color: var(--mittel); line-height: 1.4; }
 .option:disabled { opacity: 1; }
 .option .wort { flex: 1; min-width: 0; }
 .option .neben { flex: none; }
@@ -204,3 +212,12 @@ details > .text { padding: 0 0 16px 24px; }
 /* „Claude fragen“: leise, unter Aufgabe, Karte und Rezept */
 .fragen { margin: 16px 0 0; text-align: center; }
 button.still { border: 0; background: none; min-height: 44px; padding: 8px 12px; font-size: 0.9rem; color: var(--grau); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Startseite: Titel links, Einstellungen rechts */
+.kopf.start { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 16px 0 8px; }
+.kopf.start h1 { margin: 0; }
+.zahnrad { flex: none; display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin-right: -12px; border-radius: 50%; color: var(--grau); }
+.zahnrad:active { background: var(--flaeche); }
+.zahnrad svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.einstellung { margin: 32px 0 0; }
+.einstellung .reihe, .einstellung .segment { margin: 0 0 8px; }

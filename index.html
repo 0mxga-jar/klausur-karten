@@ -7,6 +7,19 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="Karten, Aufgaben, Rezepte und Probetests für die Klausuren im WiSe 26/27">
 <title>Klausur-Karten</title>
+<script>
+/* Hell oder dunkel setzen, bevor etwas gezeichnet wird. Gewählt wird es in den Einstellungen (app.js ruft setzeDesign auf). */
+function setzeDesign() {
+  var d = "hell"; try { d = localStorage.getItem("kk.design") || d; } catch (e) {}
+  var dunkel = d === "dunkel" || (d === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
+  document.documentElement.setAttribute("data-design", dunkel ? "dunkel" : "hell");
+  document.querySelector('meta[name="color-scheme"]').content = dunkel ? "dark" : "only light";
+  document.querySelector('meta[name="theme-color"]').content = dunkel ? "#121212" : "#ffffff";
+  return d;
+}
+setzeDesign();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", setzeDesign);
+</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">

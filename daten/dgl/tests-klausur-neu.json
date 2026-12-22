@@ -1,0 +1,398 @@
+{
+ "art": "tests",
+ "id": "dgl-tests-klausur-neu",
+ "name": "Klausur: nur Ergebnisse",
+ "reihenfolge": 2,
+ "tests": [
+  {
+   "id": "DT14",
+   "titel": "Neues Format",
+   "gruppe": "Klausur: nur Ergebnisse",
+   "minuten": 90,
+   "hinweis": "Neues Format wie in Analysis II: erst ankreuzen, dann Ergebnisse in Kästchen. Rechenwege zählen nicht. Hilfsmittel: 1 handschriftliches Blatt A4 (beidseitig), kein Taschenrechner. Bestanden ab 30 von 60 P. Je richtigem Kästchen gibt es die Punkte, die in Klammern stehen (bei mehreren Kästchen gleichmäßig geteilt).",
+   "slots": [
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK21"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DK22"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DK23"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DK24"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DK25"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2
+     ]
+    },
+    {
+     "typen": [
+      "DK26"
+     ],
+     "punkte": 8,
+     "stufe": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DT15",
+   "titel": "Neues Format, schwerer",
+   "gruppe": "Klausur: nur Ergebnisse",
+   "minuten": 90,
+   "hinweis": "Neues Format wie in Analysis II: erst ankreuzen, dann Ergebnisse in Kästchen. Rechenwege zählen nicht. Hilfsmittel: 1 handschriftliches Blatt A4 (beidseitig), kein Taschenrechner. Bestanden ab 30 von 60 P. Je richtigem Kästchen gibt es die Punkte, die in Klammern stehen (bei mehreren Kästchen gleichmäßig geteilt).",
+   "slots": [
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK20"
+     ],
+     "punkte": 1,
+     "stufe": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK21"
+     ],
+     "punkte": 8,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK22"
+     ],
+     "punkte": 8,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK23"
+     ],
+     "punkte": 8,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK24"
+     ],
+     "punkte": 8,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK25"
+     ],
+     "punkte": 8,
+     "stufe": [
+      3
+     ]
+    },
+    {
+     "typen": [
+      "DK26"
+     ],
+     "punkte": 8,
+     "stufe": [
+      3
+     ]
+    }
+   ]
+  }
+ ]
+}

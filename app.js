@@ -298,7 +298,8 @@
     if (letzte !== hash) offen = false;
     if (letzte !== null && letzte !== hash) rollen[letzte] = rollen["y"] || 0;
     var f = teile[0] && fachVon(teile[0]), ansicht = f && (teile[1] ? ANSICHTEN[teile[1]] : zeigeFach);
-    if (!teile.length || !f || !ansicht) { zeigeStart(); document.title = "Klausur-Karten"; }
+    if (teile[0] === "einstellungen") { zeigeEinstellungen(); document.title = "Einstellungen · Klausur-Karten"; }
+    else if (!teile.length || !f || !ansicht) { zeigeStart(); document.title = "Klausur-Karten"; }
     else { ansicht(f.id, teile.slice(2).join("/"), f); document.title = f.kurz + " · Klausur-Karten"; }
     window.scrollTo(0, bleibe ? y : (!vorwaerts && letzte !== hash && rollen[hash]) || 0);
     letzte = hash; vorwaerts = false;
@@ -315,27 +316,43 @@
     });
     // Kleine Bereiche (nur Karten, keine Termine) stehen unauffällig ganz unten
     var kleine = nachTermin.filter(function (f) { return f.klein && D.idx.dateien.some(function (e) { return e.fach === f.id; }); });
-    var datei = h("input", { type: "file", accept: ".json,application/json", hidden: true, onchange: function () { if (datei.files[0]) ladeFortschritt(datei.files[0]); } });
-    setze(h("header", { "class": "kopf" }, h("h1", {}, "Klausur-Karten")),
+    setze(h("header", { "class": "kopf start" }, h("h1", {}, "Klausur-Karten"), h("a", { "class": "zahnrad", href: "#/einstellungen", "aria-label": "Einstellungen", html: ZAHNRAD })),
       S.lauf && fachVon(S.lauf.fach) && reihe(knopf(S.lauf.fertig ? "Auswertung fortsetzen" : "Probetest fortsetzen", function () { geh("#/" + S.lauf.fach + "/testlauf"); }, "primaer")),
       listeF.length ? h("nav", { "class": "liste" }, listeF) : h("p", { "class": "grau" }, D.text || "Inhalte werden geladen …"),
       !listeF.length && !!D.text && reihe(knopf("Erneut versuchen", starte)),
-      h("footer", {}, reihe(knopf("Fortschritt sichern", sichereFortschritt), knopf("Fortschritt laden", function () { datei.click(); })), datei,
-        einbau && reihe(knopf("App installieren", function () { var e = einbau; einbau = null; e.prompt(); zeige(true); })),
-        h("p", { id: "meldung", "class": "neben", role: "status" }, S.meldung), h("p", { id: "status", "class": "neben", role: "status" }),
+      h("footer", {}, h("p", { id: "meldung", "class": "neben", role: "status" }, S.meldung), h("p", { id: "status", "class": "neben", role: "status" }),
         kleine.map(function (f) { return h("p", {}, h("a", { "class": "klein", href: "#/" + f.id + "/karten" }, f.name)); })));
     S.meldung = "";
     zeigeStatus();
   }
+  /* ----- Einstellungen: Hell/Dunkel, Fortschritt sichern, installieren ----- */
+  var ZAHNRAD = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg>';
+  function zeigeEinstellungen() {
+    var datei = h("input", { type: "file", accept: ".json,application/json", hidden: true, onchange: function () { if (datei.files[0]) ladeFortschritt(datei.files[0]); } });
+    var alsApp = window.matchMedia("(display-mode: standalone)").matches;
+    function block(titel) { return h("section", { "class": "einstellung" }, h("h2", {}, titel), Array.prototype.slice.call(arguments, 1)); }
+    setze(kopf(zurKnopf("Fächer", "#/")), h("h1", {}, "Einstellungen"),
+      block("Aussehen", segment("Aussehen", [["hell", "Hell"], ["dunkel", "Dunkel"], ["auto", "Wie Handy"]], window.setzeDesign(), function (d) {
+        try { localStorage.setItem("kk.design", d); } catch (e) {} window.setzeDesign(); zeige(true); })),
+      block("Fortschritt", reihe(knopf("Sichern", sichereFortschritt), knopf("Laden", function () { datei.click(); })), datei,
+        h("p", { "class": "neben" }, "Dein Fortschritt liegt nur auf diesem Gerät. „Sichern“ legt eine Datei in den Download-Ordner, „Laden“ holt sie zurück, zum Beispiel auf einem neuen Handy."),
+        h("p", { id: "meldung", "class": "neben", role: "status" }, S.meldung)),
+      !alsApp && block("Als App", einbau ? reihe(knopf("App installieren", function () { var e = einbau; einbau = null; e.prompt(); zeige(true); }))
+        : h("p", { "class": "neben" }, "Chrome-Menü (⋮) öffnen und „App installieren“ oder „Zum Startbildschirm“ wählen.")),
+      block("Inhalte", h("p", { id: "status", "class": "neben", role: "status" })));
+    S.meldung = "";
+    zeigeStatus();
+  }
   var huelleBereit = false, einbau = null; // einbau: Angebot des Browsers, die Seite als App zu installieren
-  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); einbau = e; if (!location.hash || location.hash === "#/") zeige(true); });
-  window.addEventListener("appinstalled", function () { einbau = null; });
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); einbau = e; if (inEinstellungen()) zeige(true); });
+  window.addEventListener("appinstalled", function () { einbau = null; if (inEinstellungen()) zeige(true); });
+  function inEinstellungen() { return location.hash === "#/einstellungen"; }
   function zeigeStatus() {
     var s = document.getElementById("status"); if (!s) return;
     var t = [];
-    if (D.stand) t.push("Stand: " + datum(D.stand));
+    if (D.stand && inEinstellungen()) t.push("Stand: " + datum(D.stand));
     if (D.laedt) t.push("Lade Inhalte …" + (D.prozent ? " " + D.prozent + " %" : ""));
-    else if (D.komplett && huelleBereit) t.push("offline bereit");
+    else if (D.komplett && huelleBereit) { if (inEinstellungen()) t.push("offline bereit"); }
     else if (D.idx && D.fehlt) t.push(mehr(D.fehlt, "Datei fehlt", "Dateien fehlen") + " noch");
     else if (D.idx && !D.netz) t.push("Laden geht mit Internet weiter");
     s.textContent = t.join(" · ");

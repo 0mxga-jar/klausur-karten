@@ -582,6 +582,82 @@
        "text": "**Probe** am ersten Anteil: $u_{xx}=-\\frac14u$, also $u_{xx}-2u=-\\frac94u=u_t$. Passt.\n\nIm Februar 2018 kamen Zusatzterm, „periodisch und nicht konstant“ und der Rand bei $2\\pi$ zusammen in einer Aufgabe.\n\n- $n$ statt $\\frac n2$ in den Exponenten setzen: $e^{-(1+2)t}$ zu $\\sin\\frac x2$ ist falsch\n- den Zusatzterm nur beim ersten Anteil berücksichtigen\n- in a) die Fälle $\\lambda\\ge0$ ohne Begründung weglassen"
       }
      ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Welle: links fest, rechts frei",
+     "aufgabe": "Für $0\\le x\\le\\frac\\pi2$ ist die Wellengleichung $u_{tt}=4u_{xx}$ gegeben.\n\na) Bestimme mit dem Produktansatz alle Lösungen $X(x)T(t)$ mit $u(0,t)=0$ und $u_x(\\frac\\pi2,t)=0$. Du darfst verwenden, dass dafür $X''/X$ negativ sein muss.\n\nb) Bestimme die Lösung mit $u(x,0)=0$ und $u_t(x,0)=10\\sin5x$.",
+     "ergebnis": "a) $$u_k=\\sin((2k+1)x)\\left(a_k\\cos(2(2k+1)t)+b_k\\sin(2(2k+1)t)\\right)$$ mit $k=0,1,2,\\dots$\n\nb) $$u(x,t)=\\sin(10t)\\sin(5x)$$",
+     "loesung": [
+      {
+       "titel": "a) Trennen",
+       "text": "$XT''=4X''T$, geteilt durch $4XT$:\n\n$$\\frac{T''}{4T}=\\frac{X''}X=-m^2$$\n\nLinks nur $t$, rechts nur $x$, also beide konstant. $X=A\\cos mx+B\\sin mx$."
+      },
+      {
+       "titel": "a) Ränder einsetzen",
+       "text": "**Links:** $X(0)=A=0$.\n\n**Rechts** steht die **Ableitung**: $X'(\\frac\\pi2)=Bm\\cos(m\\frac\\pi2)=0$. Der Cosinus ist null bei ungeraden Vielfachen von $\\frac\\pi2$, also\n\n$$m=1,3,5,\\dots=2k+1$$"
+      },
+      {
+       "titel": "a) T lösen",
+       "text": "$T''=-4m^2T$ schwingt mit der Kreisfrequenz $2m$:\n\n$$T=a\\cos(2mt)+b\\sin(2mt)$$"
+      },
+      {
+       "titel": "b) Anfangswerte",
+       "text": "$u(x,0)=0$: Alle Cosinus-Teile fallen weg.\n\n$u_t(x,0)=\\sum b_k\\cdot2m\\,\\sin(mx)=10\\sin5x$: nur $m=5$, und $10\\,b=10$, also $b=1$."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe:** $u_{tt}=-100u$ und $4u_{xx}=4\\cdot(-25)u=-100u$.\n\n**Punkte (von 10, geschätzt):** a) 7, b) 3.\n\n**Typische Fehler**\n\n- $m$ gerade zulassen, weil man $\\sin(m\\frac\\pi2)=0$ statt $\\cos(m\\frac\\pi2)=0$ schreibt\n- in b) nicht durch die Frequenz $10$ teilen\n- begründen vergessen, warum beide Seiten konstant sind"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Welle: Länge 1, in Ruhe losgelassen",
+     "aufgabe": "Gegeben ist $u_{xx}-9u_{tt}=0$ für $0\\le x\\le1$ und $t\\ge0$.\n\na) Finde mit dem Produktansatz Lösungen mit $u(0,t)=u(1,t)=0$ und $u_t(x,0)=0$. Du darfst dich ohne Begründung auf Sinus und Cosinus beschränken.\n\nb) Bestimme durch Superposition die Lösung mit $u(x,0)=4\\sin(3\\pi x)-\\sin(6\\pi x)$.",
+     "ergebnis": "a) $$u_n=\\sin(n\\pi x)\\cos\\left(\\tfrac{n\\pi}3t\\right),\\quad n=1,2,3,\\dots$$\n\nb) $$u=4\\cos(\\pi t)\\sin(3\\pi x)-\\cos(2\\pi t)\\sin(6\\pi x)$$",
+     "loesung": [
+      {
+       "titel": "a) Trennen, auf die 9 achten",
+       "text": "$X''T=9XT''$, geteilt durch $XT$:\n\n$$\\frac{X''}X=9\\,\\frac{T''}T=-m^2$$\n\nDie $9$ steht hier bei $u_{tt}$. Also $X''=-m^2X$ und $T''=-\\frac{m^2}9T$."
+      },
+      {
+       "titel": "a) Bedingungen",
+       "text": "$X(0)=0$ lässt den Sinus übrig. $X(1)=\\sin m=0$ gibt $m=n\\pi$, denn die Länge ist $1$, nicht $\\pi$.\n\n$T=a\\cos(\\frac m3t)+b\\sin(\\frac m3t)$, und $u_t(x,0)=0$ gibt $b=0$."
+      },
+      {
+       "titel": "b) Superposition",
+       "text": "Die DGL ist linear und homogen, also darf man addieren. Vergleichen: $n=3$ mit Faktor $4$, $n=6$ mit Faktor $-1$. Frequenzen $\\frac{3\\pi}3=\\pi$ und $\\frac{6\\pi}3=2\\pi$."
+      },
+      {
+       "titel": "Probe, Punkte, typische Fehler",
+       "text": "**Probe** für $n=3$: $u_{xx}=-9\\pi^2u$, $9u_{tt}=-9\\pi^2u$.\n\n**Punkte (von 10, geschätzt):** a) 6, b) 4.\n\n**Typische Fehler**\n\n- Frequenz $3m$ statt $\\frac m3$, weil die $9$ auf der falschen Seite landet\n- $\\sin(nx)$ statt $\\sin(n\\pi x)$"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Zusatzterm: Welche Lösungen klingen ab?",
+     "aufgabe": "Gegeben ist $u_t=u_{xx}+3u$ für $0\\le x\\le\\pi$ mit $u(0,t)=u(\\pi,t)=0$.\n\na) Bestimme alle Produktlösungen, die die Randbedingungen erfüllen.\n\nb) Löse das Problem mit $u(x,0)=2\\sin x+7\\sin3x$.\n\nc) Gib die allgemeine Form einer (endlichen) Überlagerung an, die für $t\\to\\infty$ an jeder Stelle gegen $0$ geht.",
+     "ergebnis": "a) $$u_n=\\sin(nx)\\,e^{(3-n^2)t},\\quad n=1,2,3,\\dots$$\n\nb) $$u=2e^{2t}\\sin x+7e^{-6t}\\sin3x$$\n\nc) $$u=\\sum_{n=2}^Nc_n\\,e^{(3-n^2)t}\\sin(nx)$$ also ohne $n=1$",
+     "loesung": [
+      {
+       "titel": "a) Trennen",
+       "text": "$XT'=X''T+3XT$, geteilt durch $XT$:\n\n$$\\frac{T'}T-3=\\frac{X''}X=\\lambda$$\n\nMit den Rändern $X_n=\\sin(nx)$ und $\\lambda=-n^2$. (Für $\\lambda\\ge0$ bleibt nur $X=0$.) Dann $T'=(3-n^2)T$."
+      },
+      {
+       "titel": "b) Vergleichen",
+       "text": "$n=1$: Exponent $3-1=2$. $n=3$: Exponent $3-9=-6$. Die Faktoren $2$ und $7$ stehen schon da."
+      },
+      {
+       "titel": "c) Vorzeichen der Exponenten",
+       "text": "$3-n^2$ ist positiv für $n=1$ und negativ ab $n=2$. Der Bogen $\\sin x$ wächst also und darf nicht vorkommen. Alle anderen klingen ab."
+      },
+      {
+       "titel": "Punkte, typische Fehler",
+       "text": "**Punkte (von 10, geschätzt):** a) 5, b) 2, c) 3.\n\n**Typische Fehler**\n\n- den Term $3u$ auf der $X$-Seite lassen und dann $\\sin(\\sqrt{\\dots}x)$ bekommen: geht, ist aber umständlicher\n- in c) glauben, dass immer alles abklingt"
+      }
+     ]
     }
    ]
   },
@@ -2015,6 +2091,30 @@
       {
        "titel": "Punkte und typische Fehler",
        "text": "- die 10 transformieren und ohne Not $\\frac{10}{s(s^2+2s+5)}$ zerlegen. Geht auch, dauert aber dreimal so lange\n- $\\sin(2(t-\\pi))$ zu $\\sin(2t)$ vereinfachen und dabei auch $e^{-(t-\\pi)}$ zu $e^{-t}$ machen. Die e-Funktion ist **nicht** periodisch\n- den GGP bei $(0,0)$ suchen, weil man es von $\\vec x\\,'=A\\vec x$ so kennt"
+      }
+     ]
+    },
+    {
+     "stufe": 2,
+     "spielart": "Feder: erst Stoß mit Laplace, dann Resonanz",
+     "aufgabe": "Eine gedämpfte Feder erfüllt $x''+\\gamma x'+20x=b(t)$.\n\na) Sei $\\gamma=8$, $b(t)=6\\,\\delta_3(t)$ und $x(0)=x'(0)=0$. Bestimme $x(t)$ mit der Laplace-Transformation und nenne die Sätze, die du benutzt.\n\nb) Sei nun $\\gamma=0$ und $b(t)=\\cos(\\omega t)$. Für welche $\\omega\\in\\mathbb R$ gibt es keine periodische Lösung? Begründe.",
+     "ergebnis": "a) $$x(t)=3\\,u_3(t)\\,e^{-4(t-3)}\\sin(2(t-3))$$\n\nb) $\\omega=\\pm\\sqrt{20}=\\pm2\\sqrt5$",
+     "loesung": [
+      {
+       "titel": "a) In den Bildbereich",
+       "text": "**Ableitungssatz** mit Startwerten null: $x''\\to s^2X$, $x'\\to sX$. Stoß: $\\delta_3\\to e^{-3s}$.\n\n$$X=\\frac{6\\,e^{-3s}}{s^2+8s+20}=\\frac{6\\,e^{-3s}}{(s+4)^2+4}$$"
+      },
+      {
+       "titel": "a) Zurück mit zwei Verschiebungen",
+       "text": "$\\frac2{s^2+4}$ gehört zu $\\sin2t$. Im Zähler steht $6=3\\cdot2$.\n\n- **Dämpfungssatz** ($s\\to s+4$): $3e^{-4t}\\sin2t$\n- **Verschiebungssatz** (Faktor $e^{-3s}$): Sprung $u_3$ davor und überall $t-3$\n\n$$x=3\\,u_3(t)\\,e^{-4(t-3)}\\sin(2(t-3))$$"
+      },
+      {
+       "titel": "b) Resonanz",
+       "text": "Ohne Dämpfung sind die Nullstellen $\\pm i\\sqrt{20}$, alle homogenen Lösungen schwingen mit $\\sqrt{20}$.\n\n- $\\omega\\neq\\pm\\sqrt{20}$: Der Ansatz $A\\cos\\omega t$ klappt mit $A=\\frac1{20-\\omega^2}$. Das ist periodisch.\n- $\\omega=\\pm\\sqrt{20}$: Resonanz, $x_p=\\frac{t\\sin(\\sqrt{20}t)}{2\\sqrt{20}}$ wächst unbeschränkt. Eine homogene Lösung dazu ist beschränkt und kann das nicht ausgleichen, also ist keine Lösung periodisch."
+      },
+      {
+       "titel": "Punkte, typische Fehler",
+       "text": "**Punkte (von 11, geschätzt):** a) 7, davon 2 für die genannten Sätze, b) 4.\n\n**Typische Fehler**\n\n- im Zähler die Frequenz nicht abspalten: $6$ statt $3$\n- nur $\\sqrt{20}$ angeben, obwohl nach allen reellen $\\omega$ gefragt ist\n- Sätze nicht nennen, wenn die Aufgabe es verlangt. In den Klausuren 2022 stand das ausdrücklich dabei."
       }
      ]
     }
