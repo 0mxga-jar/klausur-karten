@@ -1,11 +1,11 @@
-{"version": "f9975ee92b99", "stand": "2026-12-22",
+{"version": "5ebf5f71bd12", "stand": "2026-12-22",
  "dateien": [
   {"datei": "faecher.json", "hash": "34ba3c62ec2d", "b": 988, "art": "faecher"},
   {"datei": "mam/aufgaben-gehalt-abwandlungen.json", "hash": "9e9cdb95bb79", "b": 361095, "fach": "mam", "art": "aufgaben"},
   {"datei": "mam/aufgaben-gehalt.json", "hash": "4ed94803b6f1", "b": 248078, "fach": "mam", "art": "aufgaben"},
   {"datei": "mam/aufgaben-mam-generalprobe.json", "hash": "2d2d034f6393", "b": 239954, "fach": "mam", "art": "aufgaben"},
   {"datei": "mam/aufgaben-struktur-1-spektroskopie.json", "hash": "b34053d72e86", "b": 300063, "fach": "mam", "art": "aufgaben"},
-  {"datei": "mam/aufgaben-struktur-2-aufklaerung.json", "hash": "9de9a87f663c", "b": 359470, "fach": "mam", "art": "aufgaben"},
+  {"datei": "mam/aufgaben-struktur-2-aufklaerung.json", "hash": "8682e94b6ded", "b": 359478, "fach": "mam", "art": "aufgaben"},
   {"datei": "mam/aufgaben-struktur-3a-ms.json", "hash": "5cef884e5b58", "b": 197848, "fach": "mam", "art": "aufgaben"},
   {"datei": "mam/aufgaben-struktur-3b-ms.json", "hash": "824482e07f94", "b": 266493, "fach": "mam", "art": "aufgaben"},
   {"datei": "mam/karten-gehalt-definitionen.json", "hash": "78d06e5d1bbd", "b": 30810, "fach": "mam", "art": "karten"},

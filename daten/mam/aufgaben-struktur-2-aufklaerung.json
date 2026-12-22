@@ -665,7 +665,7 @@
      "loesung": [
       {
        "titel": "a) Kräftig oder schwach",
-       "text": "**COSY:** 2–3 (schwach), 2–5, 3–4, 3–5, 4–5 (schwach). Punkte auf der Diagonalen zählen nicht.\n\nKräftige Punkte haben mehrere dicht gedrängte Höhenlinien und einen schwarzen Kern. Schwache haben nur ein bis zwei äußere Linien. Im Aromaten heißt das:\n\n- kräftig: ***ortho*-Nachbarn** (³J, 7–9 Hz)\n- schwach: ***meta*-Nachbarn** (⁴J, 1–3 Hz)\n\n![Lösung COSY: jedes Signal hat eine eigene Linie](img/struktur-2-n13-lcosy.svg)"
+       "text": "**COSY:** 2–3 (schwach), 2–5, 3–4, 3–5, 4–5 (schwach). Punkte auf der Diagonalen zählen nicht.\n\nKräftige Punkte haben mehrere dicht gedrängte Höhenlinien und einen ausgefüllten Kern. Schwache haben nur ein bis zwei äußere Linien. Im Aromaten heißt das:\n\n- kräftig: ***ortho*-Nachbarn** (³J, 7–9 Hz)\n- schwach: ***meta*-Nachbarn** (⁴J, 1–3 Hz)\n\n![Lösung COSY: jedes Signal hat eine eigene Linie](img/struktur-2-n13-lcosy.svg)"
       },
       {
        "titel": "b) Reihenfolge",
@@ -2589,7 +2589,7 @@
      "loesung": [
       {
        "titel": "a) Stärke ansehen, nicht nur den Ort",
-       "text": "Im Bild gibt es zwei Sorten Punkte: kräftige mit schwarzem Kern und vielen Höhenlinien, schwache mit nur ein oder zwei dünnen Linien. 6 → B und 5 → C sind **schwach**.\n\nIm Aromaten gilt: ³J (zwei Plätze weiter) ist groß, 7–8 Hz, und gibt kräftige Punkte. ²J (das Nachbar-C) ist klein, 1–3 Hz. Meist sieht man nichts, manchmal einen schwachen Punkt. Er hat ihn wie einen kräftigen behandelt."
+       "text": "Im Bild gibt es zwei Sorten Punkte: kräftige mit ausgefülltem Kern und vielen Höhenlinien, schwache mit nur ein oder zwei dünnen Linien. 6 → B und 5 → C sind **schwach**.\n\nIm Aromaten gilt: ³J (zwei Plätze weiter) ist groß, 7–8 Hz, und gibt kräftige Punkte. ²J (das Nachbar-C) ist klein, 1–3 Hz. Meist sieht man nichts, manchmal einen schwachen Punkt. Er hat ihn wie einen kräftigen behandelt."
       },
       {
        "titel": "b) H 6 richtig lesen",
