@@ -687,7 +687,7 @@
       },
       {
        "titel": "c) Mechanismus zeichnen",
-       "text": "Das Molekül hat drei N. Ionisiert wird am **aliphatischen** N(CH₃)₂: Sein freies Elektronenpaar gehört ihm allein. Das Paar am mittleren N ist in den Pyridinring hinein verteilt und deshalb fester gebunden. Es bricht die CH₂–CH₂-Bindung.\n\n![Mechanismus m/z 289 → m/z 58 (Spektrum C)](img/struktur-3b-mech-N13.svg)\n\n**1. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am N macht aus N–Cα eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung Cα–Cβ kommt dazu, damit ist das neue Paar N–Cα komplett.\n- **3** (halb): das andere Elektron der Bindung Cα–Cβ bleibt am Cβ und ist dort das neue ungepaarte Elektron.\n\nDieselbe Bindung kann auch die Ladung auf der anderen Seite lassen. Dann entsteht 231 und •CH₂N(CH₃)₂ (58 u) geht neutral ab. Kontrolle: 58 + 231 = 289."
+       "text": "Das Molekül hat drei N. Für m/z 58 zeichnest du Ladung und Punkt am **aliphatischen** N(CH₃)₂: Nur von dort führt die α-Spaltung zu CH₂=N⁺(CH₃)₂. Es bricht die CH₂–CH₂-Bindung.\n\n![Mechanismus m/z 289 → m/z 58 (Spektrum C)](img/struktur-3b-mech-N13.svg)\n\n**1. Bild mit Pfeilen:**\n\n- **1** (halb): das ungepaarte Elektron am N macht aus N–Cα eine Doppelbindung.\n- **2** (halb): ein Elektron der Bindung Cα–Cβ kommt dazu, damit ist das neue Paar N–Cα komplett.\n- **3** (halb): das andere Elektron der Bindung Cα–Cβ bleibt am Cβ und ist dort das neue ungepaarte Elektron.\n\nDieselbe Bindung kann auch die Ladung auf der anderen Seite lassen. Dann entsteht 231 und •CH₂N(CH₃)₂ (58 u) geht neutral ab. Kontrolle: 58 + 231 = 289."
       },
       {
        "titel": "d) Sekundärfragmentierungen",

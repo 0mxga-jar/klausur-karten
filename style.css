@@ -200,3 +200,7 @@ details > .text { padding: 0 0 16px 24px; }
 #vb-inhalt img { display: block; max-width: none; height: auto; margin: 0 auto; }
 @media (min-width: 640px) { .reihe { max-width: 100%; } main { padding-left: 24px; padding-right: 24px; } .oben, .unten { margin-left: -24px; margin-right: -24px; padding-left: 24px; padding-right: 24px; } }
 @media (max-width: 420px) { th, td { padding: 6px 8px; } }
+
+/* „Claude fragen“: leise, unter Aufgabe, Karte und Rezept */
+.fragen { margin: 16px 0 0; text-align: center; }
+button.still { border: 0; background: none; min-height: 44px; padding: 8px 12px; font-size: 0.9rem; color: var(--grau); text-decoration: underline; text-underline-offset: 3px; }

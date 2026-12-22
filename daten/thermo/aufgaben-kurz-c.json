@@ -162,7 +162,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Falsch:** *Stärkere Unterkühlung des Kondensats*: Die zusätzlich abgeführte Wärme muss im Kessel wieder zugeführt werden.\n- **Richtig:** *Höherer Kesseldruck*: Höhere Siedetemperatur, höheres $T_m$. Beispiel (550 °C): 36,0 % bei 60 bar, 38,0 % bei 120 bar. Nachteil: mehr Nässe am Austritt.\n- **Richtig:** *Höhere Frischdampftemperatur*: Im Beispiel 38,6 % statt 38,0 % bei 600 °C. Grenze ist der Werkstoff, etwa 620 bis 650 °C.\n- **Richtig:** *Niedrigerer Kondensatordruck*: Wärmeabgabe bei kleinerer Temperatur. Grenze ist die Temperatur des Kühlwassers."
+       "text": "- **Falsch:** *Stärkere Unterkühlung des Kondensats*: Die zusätzlich abgeführte Wärme muss im Kessel wieder zugeführt werden.\n- **Richtig:** *Höherer Kesseldruck*: Höhere Siedetemperatur, höheres $T_m$. Beispiel (550 °C, Turbine mit $\\eta_{sT}=0{,}88$): 36,0 % bei 60 bar, 38,0 % bei 120 bar. Nachteil: mehr Nässe am Austritt.\n- **Richtig:** *Höhere Frischdampftemperatur*: Im Beispiel 38,6 % statt 38,0 % bei 600 °C. Grenze ist der Werkstoff, etwa 620 bis 650 °C.\n- **Richtig:** *Niedrigerer Kondensatordruck*: Wärmeabgabe bei kleinerer Temperatur. Grenze ist die Temperatur des Kühlwassers."
       }
      ]
     },
@@ -185,7 +185,7 @@
      "loesung": [
       {
        "titel": "Begründung",
-       "text": "- **Richtig:** *Der Wirkungsgrad sinkt.* Im Beispiel von 38,4 auf 37,0 %.\n- **Falsch:** *Die Turbine liefert je kg mehr Arbeit.* Das Enthalpiegefälle wird kleiner: 1232 statt 1300 kJ/kg.\n- **Richtig:** *Der Druck im Kondensator steigt.* Er ist der Dampfdruck zur Kondensationstemperatur. Beispiel: 29 °C gehören zu 0,04 bar, 42 °C zu 0,08 bar.\n- **Richtig:** *Der Dampf verlässt die Turbine etwas trockener.* Die Entspannung endet früher, im Beispiel bei x = 0,86 statt 0,85."
+       "text": "- **Richtig:** *Der Wirkungsgrad sinkt.* Im Beispiel (Turbine mit $\\eta_{sT}=0{,}88$) von 38,4 auf 37,0 %.\n- **Falsch:** *Die Turbine liefert je kg mehr Arbeit.* Das Enthalpiegefälle wird kleiner: 1232 statt 1300 kJ/kg.\n- **Richtig:** *Der Druck im Kondensator steigt.* Er ist der Dampfdruck zur Kondensationstemperatur. Beispiel: 29 °C gehören zu 0,04 bar, 42 °C zu 0,08 bar.\n- **Richtig:** *Der Dampf verlässt die Turbine etwas trockener.* Die Entspannung endet früher, im Beispiel bei x = 0,86 statt 0,85."
       }
      ]
     },

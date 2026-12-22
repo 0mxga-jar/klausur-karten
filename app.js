@@ -23,7 +23,7 @@
   function einst(f) {
     var e = S.einst[f] || (S.einst[f] = {});
     e.decks = e.decks || {}; e.aus = e.aus || {}; e.typen = e.typen || {};
-    e.auf = e.auf || {}; if (e.neu === undefined) e.neu = 20; if (e.mischen === undefined) e.mischen = true; e.stufe = e.stufe || 2;
+    e.auf = e.auf || {}; e.gelesen = e.gelesen || {}; if (e.neu === undefined) e.neu = 20; if (e.mischen === undefined) e.mischen = true; e.stufe = e.stufe || 2;
     return e;
   }
 
@@ -166,6 +166,34 @@
     if (!punkte || !punkte.length) return null;
     return h("section", { "class": "abschnitt" }, h("h3", {}, titel), h("ul", {}, punkte.map(function (p) { return zeile(p, fach, "li"); })));
   }
+  /* „Claude fragen“: Aufgabe, Karte oder Rezept als Text teilen (Handy: Teilen-Menü, dort Claude wählen) oder kopieren. teile: [[Überschrift, Text], …] */
+  function fragText(f, bitte, teile) {
+    var F = fachVon(f), t = teile.filter(function (x) { return x[1]; }).map(function (x) { return "## " + x[0] + "\n" + x[1]; }).join("\n\n"), bilder = /!\[/.test(t);
+    return "Ich lerne für die Klausur „" + (F.voll || F.name) + "“ (TU Berlin, 3. Semester). " + bitte + (bilder ? " Bilder sind hier nur als Beschreibung dabei. Wenn du eins sehen musst, sag es mir, dann schicke ich einen Screenshot." : "") +
+      "\n\n" + t.replace(/!\[([^\]]*)\]\([^)]*\)/g, "[Bild: $1]") + "\n\n## Meine Frage\n";
+  }
+  function fragKnopf(bau) {
+    var k = knopf("Claude fragen", function () {
+      var t = bau();
+      function kopiere() {
+        return navigator.clipboard.writeText(t).then(function () { k.textContent = "Kopiert, jetzt bei Claude einfügen"; }).catch(function () { k.textContent = "Kopieren ging nicht"; })
+          .then(function () { setTimeout(function () { k.textContent = "Claude fragen"; }, 4000); });
+      }
+      if (navigator.share && window.matchMedia("(pointer: coarse)").matches) navigator.share({ text: t }).catch(function (e) { if (e.name !== "AbortError") kopiere(); });
+      else kopiere();
+    }, "still");
+    return h("p", { "class": "fragen" }, k);
+  }
+  function wegText(v) { return (v.loesung || []).map(function (x) { return "**" + (x.titel || "Schritt") + "**\n" + x.text; }).join("\n\n"); }
+  function fragAufgabe(f, t, v, mitLoesung) {
+    return fragKnopf(function () {
+      return fragText(f, mitLoesung() ? "Ich verstehe diese Aufgabe oder ihre Lösung nicht ganz. Erkläre sie mir in normaler Sprache und Schritt für Schritt." : "Ich komme bei dieser Aufgabe nicht weiter. Gib mir zuerst nur einen Tipp für den Anfang, noch nicht die ganze Lösung.",
+        [["Aufgabe (" + T.klartext(t.titel) + ")", v.aufgabe + (v.auswahl ? "\n\n" + v.auswahl.map(function (a) { return "- " + a; }).join("\n") : "")], ["Ergebnis", mitLoesung() && v.ergebnis], ["Lösungsweg", mitLoesung() && wegText(v)]]);
+    });
+  }
+  function fragKarte(f, k) {
+    return fragKnopf(function () { return fragText(f, "Ich verstehe diese Karteikarte nicht ganz. Erkläre sie mir in normaler Sprache.", [["Frage", k.frage], ["Antwort", k.antwort]]); });
+  }
   function datum(iso) { var p = iso.split("-"); return p[2] + "." + p[1] + "." + p[0]; }
   function inTagen(n) { return n === 0 ? "heute" : n === 1 ? "morgen" : "in " + n + " Tagen"; }
   function mehr(n, eins, viele) { return n + " " + (n === 1 ? eins : viele); }
@@ -293,12 +321,15 @@
       listeF.length ? h("nav", { "class": "liste" }, listeF) : h("p", { "class": "grau" }, D.text || "Inhalte werden geladen …"),
       !listeF.length && !!D.text && reihe(knopf("Erneut versuchen", starte)),
       h("footer", {}, reihe(knopf("Fortschritt sichern", sichereFortschritt), knopf("Fortschritt laden", function () { datei.click(); })), datei,
+        einbau && reihe(knopf("App installieren", function () { var e = einbau; einbau = null; e.prompt(); zeige(true); })),
         h("p", { id: "meldung", "class": "neben", role: "status" }, S.meldung), h("p", { id: "status", "class": "neben", role: "status" }),
         kleine.map(function (f) { return h("p", {}, h("a", { "class": "klein", href: "#/" + f.id + "/karten" }, f.name)); })));
     S.meldung = "";
     zeigeStatus();
   }
-  var huelleBereit = false;
+  var huelleBereit = false, einbau = null; // einbau: Angebot des Browsers, die Seite als App zu installieren
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); einbau = e; if (!location.hash || location.hash === "#/") zeige(true); });
+  window.addEventListener("appinstalled", function () { einbau = null; });
   function zeigeStatus() {
     var s = document.getElementById("status"); if (!s) return;
     var t = [];
@@ -331,6 +362,7 @@
   /* ----- Fach ----- */
   function kartenVon(f) { return [].concat.apply([], D.fach[f].karten.map(function (d) { return d.karten; })); }
   function schwaechen(f) { return { typen: L.schwacheTypen(typenVon(f), S.aufgaben), gruppen: L.schwacheGruppen(D.fach[f].karten, S.karten, einst(f).aus) }; }
+  function istLesetext(d) { return /^Das Fach verstehen/i.test(d.name || ""); }
   function zeigeFach(f, _, F) {
     if (F.klein) { ersetze("#/" + f + "/karten"); return; }
     var d = D.fach[f], heute = L.tagNr(), bereiche = [];
@@ -338,8 +370,11 @@
     var ueb = d.rezepte.filter(function (x) { return /^Überblick/i.test(x.name || "") && x.rezepte.length; })[0];
     function bereich(name, ziel, text) { bereiche.push(h("a", { "class": "zeile hoch", href: "#/" + f + "/" + ziel }, h("span", { "class": "haupt" }, h("span", { "class": "titel" }, name), h("span", { "class": "neben" }, text)), h("span", { "class": "pfeil" }, "›"))); }
     if (ueb) bereich("Überblick", "rezept/" + ueb.rezepte[0].id, T.klartext(ueb.rezepte[0].info || "zuerst lesen"));
-    var verst = d.rezepte.filter(function (x) { return /^Das Fach verstehen/i.test(x.name || "") && x.rezepte.length; })[0];
-    if (verst) bereich("Verstehen", "rezept/" + verst.rezepte[0].id, mehr(verst.rezepte.length, "kurzes Kapitel", "kurze Kapitel") + " zum Lesen");
+    var verst = d.rezepte.filter(function (x) { return istLesetext(x) && x.rezepte.length; })[0];
+    if (verst) { // weiter beim ersten Kapitel, das noch nicht gelesen ist
+      var offenK = verst.rezepte.filter(function (x) { return !einst(f).gelesen[x.id]; }), nK = verst.rezepte.length, gK = nK - offenK.length;
+      bereich("Verstehen", "rezept/" + (offenK[0] || verst.rezepte[0]).id, gK ? gK + " von " + nK + " Kapiteln gelesen" : mehr(nK, "kurzes Kapitel", "kurze Kapitel") + " zum Lesen");
+    }
     if (karten.length) {
       var z = faelligText(f, heute);
       bereich("Karten", "karten", mehr(karten.length, "Karte", "Karten") + (z ? " · " + z : ""));
@@ -477,7 +512,7 @@
     function zeichne() {
       var frage = h("div", { "class": "frageblock", onclick: auf }, md(k.frage, f, "frage"), info(k.info, f, "p", "neben"));
       setze(kopf(zur, (s.pos + 1) + " / " + s.reihe.length, vorige), h("article", {}, e.w && h("p", { "class": "neben" }, "Wiederholung"), frage,
-        offen ? [kartenRueckseite(k, f, true)] : knopf("Tippen für Antwort", auf, "tippflaeche")),
+        offen ? [kartenRueckseite(k, f, true), fragKarte(f, k)] : knopf("Tippen für Antwort", auf, "tippflaeche")),
         offen && h("div", { "class": "unten" }, reihe(knopf("Falsch", function () { bewerte(0); }), knopf("Unsicher", function () { bewerte(1); }), knopf("Richtig", function () { bewerte(2); }))),
         h("p", { "class": "fuss" }, deckName(f, k.deck) + (k.gruppe ? " · " + k.gruppe : "")));
     }
@@ -523,7 +558,7 @@
     var d = D.fach[f].karten.filter(function (x) { return x.id === k.deck; })[0], i = d.karten.indexOf(k), e = einst(f);
     function nach(n) { return function () { vorwaerts = true; ersetze("#/" + f + "/karte/" + d.karten[i + n].id); }; }
     setze(kopf(zurKnopf("Deck", "#/" + f + "/deck/" + d.id), (i + 1) + " / " + d.karten.length),
-      h("article", {}, md(k.frage, f, "frage"), info(k.info, f, "p", "neben"), kartenRueckseite(k, f, true)),
+      h("article", {}, md(k.frage, f, "frage"), info(k.info, f, "p", "neben"), kartenRueckseite(k, f, true), fragKarte(f, k)),
       haken(!e.aus[id], function (an) { if (an) delete e.aus[id]; else e.aus[id] = 1; sichere("einst"); }, "Diese Karte abfragen"),
       reihe(knopf("‹ Vorige", nach(-1), "", { disabled: i === 0 }), knopf("Nächste ›", nach(1), "", { disabled: i === d.karten.length - 1 })));
   }
@@ -660,7 +695,7 @@
           u.phase === 1 ? reihe(knopf("Lösungsweg zeigen", function () { u.phase = 2; speichern(); zeige(true); })) : loesungsweg(v, f),
           reihe(knopf("Nicht geschafft", function () { bewerte(0); }, u.note === 0 ? "gewaehlt" : "", { "aria-pressed": String(u.note === 0) }),
             knopf("Geschafft", function () { bewerte(1); }, u.note === 1 ? "gewaehlt" : "", { "aria-pressed": String(u.note === 1) })),
-          reihe(knopf("Neue Aufgabe", neu, u.note === null ? "" : "primaer"))]);
+          reihe(knopf("Neue Aufgabe", neu, u.note === null ? "" : "primaer"))], fragAufgabe(f, t, v, function () { return u.phase > 0; }));
   }
   /* Nachschlageblatt, das auch in der echten Klausur beiliegt (Feld „anhang“ an Typ oder Test) */
   function anhang(x, f) { return x.anhang && D.rezept[x.anhang] && h("p", { "class": "neben dicht" }, h("a", { href: "#/" + f + "/rezept/" + x.anhang }, "Beilage zur Klausur öffnen")); }
@@ -726,12 +761,19 @@
   }
   function zeigeRezept(f, id) {
     var r = D.rezept[id]; if (!r) { ersetze("#/" + f + "/rezepte"); return; }
-    var alle = rezepteVon(f), i = alle.indexOf(r), typen = typenVon(f).filter(function (t) { return t.rezept === id; });
+    var buch = D.fach[f].rezepte.filter(function (d) { return istLesetext(d) && d.rezepte.indexOf(r) >= 0; })[0]; // Lesekapitel blättern nur unter sich
+    var alle = buch ? buch.rezepte : rezepteVon(f), i = alle.indexOf(r), typen = typenVon(f).filter(function (t) { return t.rezept === id; });
     function nach(n) { return function () { vorwaerts = true; ersetze("#/" + f + "/rezept/" + alle[i + n].id); }; }
+    var unten = reihe(knopf("‹ Voriges", nach(-1), "", { disabled: i === 0 }), knopf("Nächstes ›", nach(1), "", { disabled: i === alle.length - 1 }));
     var vor = davor(), m = new RegExp("^#/" + f + "/(aufgabe/|gemischt$|fehler$|testlauf$)").exec(vor), vomFach = vor === "#/" + f;
     setze(kopf(m ? zurKnopf(/testlauf$/.test(vor) ? "Test" : "Aufgabe", vor) : vomFach ? zurKnopf(fachVon(f).kurz, vor) : zurKnopf("Rezepte", "#/" + f + "/rezepte"), (i + 1) + " / " + alle.length), zeile(r.titel, f, "h1"), info(r.info, f, "p", "neben"), h("article", {}, md(r.text, f)),
       typen.map(function (t) { var ziel = "#/" + f + "/aufgabe/" + t.id; return reihe(h("a", { "class": "knopf primaer", href: ziel, "data-zurueck": vor === ziel }, typen.length === 1 ? "Aufgabe dazu" : zeile("Aufgabe dazu: " + t.titel, f))); }),
-      reihe(knopf("‹ Voriges", nach(-1), "", { disabled: i === 0 }), knopf("Nächstes ›", nach(1), "", { disabled: i === alle.length - 1 })));
+      fragKnopf(function () { return fragText(f, "Ich verstehe diesen Text nicht ganz. Erkläre ihn mir in normaler Sprache.", [[T.klartext(r.titel), r.text]]); }),
+      unten);
+    if (buch && !einst(f).gelesen[id] && window.IntersectionObserver) { // unten angekommen = gelesen
+      var o = new IntersectionObserver(function (x) { if (x.some(function (y) { return y.isIntersecting; })) { o.disconnect(); einst(f).gelesen[id] = 1; sichere("einst"); } });
+      o.observe(unten);
+    }
   }
 
   /* ----- Probetest -----
@@ -838,13 +880,16 @@
       sichere("karten"); sichere("lauf"); beschrifte();
     });
     function beschrifte() { var n = offeneFehler().length, da = l.aufgaben.some(function (a) { return a.ueb; }); ueb.textContent = n || !da ? "In „Nur Fehler“ übernehmen (" + n + ")" : "In „Nur Fehler“ übernommen"; ueb.disabled = !n; }
+    l.aufgaben.forEach(function (a) { // Ankreuzfragen wertet die App vor, ändern geht weiterhin
+      var v = a.typ && variante(D.typ[a.typ], a.key); if (v && v.auswahl && a.p === undefined) a.p = L.gleicheMenge(a.wahl || [], v.richtig) ? a.punkte : 0;
+    });
     beschrifte();
     setze(kopf(zurKnopf("Probetests", "#/" + f + "/tests")), h("h1", {}, "Auswertung"), h("p", { "class": "neben" }, t.titel + " · " + Math.max(1, Math.round(l.dauer / 60)) + " von " + t.minuten + " min"),
       l.aufgaben.map(function (a, i) {
         var k = a.karte && D.karte[a.karte], v = a.typ && variante(D.typ[a.typ], a.key), rez = v && D.typ[a.typ].rezept;
         return h("section", { "class": "testaufgabe" }, testkopf(i, a), testtext(f, a, true),
           k && h("div", { "class": "ergebnis" }, h("h3", {}, "Antwort"), kartenRueckseite(k, f, false)),
-          v && h("div", { "class": "ergebnis" }, h("h3", {}, "Ergebnis"), md(v.ergebnis, f)), v && loesungsweg(v, f),
+          v && h("div", { "class": "ergebnis" }, h("h3", {}, "Ergebnis"), md(v.ergebnis, f)), v && loesungsweg(v, f), v && fragAufgabe(f, D.typ[a.typ], v, function () { return true; }),
           rez && D.rezept[rez] && h("p", {}, h("a", { href: "#/" + f + "/rezept/" + rez }, "Rezept dazu")), punkte(a));
       }),
       h("section", {}, h("h2", {}, "Nicht geschafft"), h("p", { "class": "neben" }, "Alle Aufgaben mit weniger als der Hälfte der Punkte. Du findest sie danach unter „Nur Fehler“ bei Aufgaben und Karten."), reihe(ueb)),

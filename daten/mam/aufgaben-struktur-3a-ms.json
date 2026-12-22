@@ -876,7 +876,7 @@
      "loesung": [
       {
        "titel": "a) Welches N wird ionisiert?",
-       "text": "- **N(CH₃)₂**, aliphatisch: Das freie Elektronenpaar gehört ihm allein.\n- **N mit Phenyl und Benzyl:** Das Elektronenpaar ist in den Phenylring hinein verteilt und deshalb weniger basisch.\n\nDas Molekül-Ion zeichnest du mit •⁺ am **aliphatischen** N. Für 196 und 91 startet die Reaktion am anderen N oder am Ring, denn bei EI entstehen Molekül-Ionen mit der Lücke an verschiedenen Stellen."
+       "text": "Bei EI kann das Elektron an beiden N fehlen. Es entstehen also Molekül-Ionen mit der Lücke an verschiedenen Stellen.\n\n- **Lücke am N(CH₃)₂** (aliphatisch): Von hier führt die α-Spaltung zu CH₂=N⁺(CH₃)₂, dem stabilsten Ion. Für den Basispeak zeichnest du •⁺ deshalb an **diesem** N.\n- **Lücke am N mit Phenyl und Benzyl:** Von hier starten die Wege zu 196 und 91."
       },
       {
        "titel": "Dieselbe Bindung, zwei Ionen",

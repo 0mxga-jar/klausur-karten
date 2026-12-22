@@ -142,6 +142,11 @@
   }
 
   /* ---------- Probetest ---------- */
+  /* Summe der „(3 P)“ an den Teilaufgaben; null, wenn keine dastehen */
+  function punkteImText(v) {
+    var m = String(v.aufgabe || "").match(/\(\d+(?:,\d+)?[ \u00a0]P(?:unkte?)?\)/g);
+    return m ? m.reduce(function (s, x) { return s + parseFloat(x.slice(1).replace(",", ".")); }, 0) : null;
+  }
   function zieheTest(test, typen, karten, fortAuf, zufall) {
     var z = zufall || Math.random, benutzt = {};
     return test.slots.map(function (slot) {
@@ -158,9 +163,13 @@
       var typ = typen[ts[Math.floor(z() * ts.length)]]; benutzt[typ.id] = 1;
       var vs = typ.varianten.filter(function (v) { return (slot.stufe || [passendeStufe(typ, 2)]).indexOf(v.stufe) >= 0; });
       if (!vs.length) vs = typ.varianten;
+      // Lieber Varianten, deren Punkte im Text zum Platz im Test passen. Gibt es keine, zählen die Punkte aus dem Text.
+      var passt = vs.filter(function (v) { var p = punkteImText(v); return p === null || Math.abs(p - slot.punkte) < 0.01; });
+      if (passt.length) vs = passt;
       var uebrig = vs.filter(function (v) { return !benutzt[typ.id + "|" + v.key]; });
       var v = ziehe(uebrig.length ? uebrig : vs, fortAuf[typ.id], null, z, typ.varianten); benutzt[typ.id + "|" + v.key] = 1;
-      return { typ: typ.id, key: v.key, punkte: slot.punkte };
+      var pt = passt.length ? null : punkteImText(v);
+      return { typ: typ.id, key: v.key, punkte: pt && pt >= 0.6 * slot.punkte ? pt : slot.punkte };
     }).filter(Boolean);
   }
   function gleicheMenge(a, b) { return a.length === b.length && a.every(function (x) { return b.indexOf(x) >= 0; }); }
